@@ -191,5 +191,67 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:52:03Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "2:01",
+      "name": "Single Jhummar Variation 1",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Alternate extending left and right legs forward, tapping on the beat, then returning to the starting position.",
+      "body": "Right arm is raised up, fingers curled, shoulders shake on each count."
+     },
+     {
+      "t": "3:20",
+      "name": "Single Jhummar Variation 2",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Alternate bending left and right legs back, bringing the heel forward with the toe flexed on each beat, and returning weight to the supporting leg.",
+      "body": "Left arm up, right hand on hip, shoulders shake on each count."
+     }
+    ],
+    "pattern": "The steps are performed continuously on alternating legs with upper body arm movements and shoulder shakes.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:30",
+      "name": "Single Jhummar Variation 1",
+      "counts": "1-2-3-4",
+      "feet": "Left leg extends forward and taps, then returns to starting position. Right leg does the same.",
+      "body": "Right arm reaches up to the sky, fingers in a specific mudra, shoulders shake with each beat."
+     },
+     {
+      "t": "2:43",
+      "name": "Single Jhummar Variation 2",
+      "counts": "1-2-3-4",
+      "feet": "Left leg moves back, then lifts the knee and brings the heel forward. Right leg does the same.",
+      "body": "Left arm reaches up to the sky, fingers in a specific mudra, shoulders shake with each beat."
+     }
+    ],
+    "pattern": "The steps are performed in a continuous, repeating cycle of 8 counts, alternating between the two variations.",
+    "cannot_tell": "The exact speed of the music is not specified, and the specific names of the hand mudras are not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.67
  }
 }

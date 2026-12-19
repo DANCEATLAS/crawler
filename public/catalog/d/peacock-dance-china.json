@@ -146,6 +146,19 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "1YC_jIuTVo0",
+    "title": "CHINESE DANCE TUTORIAL: 孔雀舞 (傣族舞) PART1 S2 -ONLINE DANCE CLASS BDDS",
+    "channel": "Butterflydreamdancer",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "merak-dance",
    "peacock-dance"
@@ -563,6 +576,93 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "UtxJhiNceX4",
+   "url": "https://www.youtube.com/watch?v=UtxJhiNceX4",
+   "title": "CHINESE DANCE TUTORIAL: 孔雀舞 (傣族舞) PART5 S2 -ONLINE DANCE CLASS BDDS",
+   "channel": "Butterflydreamdancer",
+   "analysed_on": "2026-12-19",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "counting_scheme": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "intro",
+     "note": "Greeting and introduction to part 5"
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "breakdown",
+     "note": "Demonstrating and explaining the arm and foot positions with counts"
+    },
+    {
+     "t": "3:04",
+     "seconds": 184,
+     "segment": "breakdown",
+     "note": "Repeating the sequence from the back view"
+    },
+    {
+     "t": "6:39",
+     "seconds": 399,
+     "segment": "breakdown",
+     "note": "Demonstrating the second variation with foot crosses and turns"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Peacock arm and foot combination",
+     "counts": "5-6-7-8 1-2-3-4",
+     "description": "Three-bends posture with arm extension and toe point"
+    }
+   ],
+   "cues": [
+    "seperti ini",
+    "kemudian",
+    "buka ke kanan",
+    "mundur"
+   ],
+   "images": [
+    "seperti membuka jendela",
+    "seperti membuka tirai"
+   ],
+   "teacher_style": "The instructor demonstrates combinations facing forward while breaking down the count sequences step by step. He provides spoken guidance and counts aloud while executing the movements.",
+   "distinctive_method": "Combining verbal explanation in Indonesian with traditional Chinese Dai dance vocabulary and counting",
+   "what_works": [
+    "Clear counts and verbal explanations",
+    "Multiple viewing angles from front and back"
+   ],
+   "what_hinders": [
+    "Fast transitions between sequences"
+   ],
+   "evidence": [
+    {
+     "start_s": 153,
+     "end_s": 158,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates hand and arm posture while counting aloud",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 220,
+     "end_s": 227,
+     "topic": "movement",
+     "observation": "Teacher demonstrates sequence facing the back with arm arches",
+     "viewpoint": "back",
+     "cannot_infer": "facial expression",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -574,6 +674,6 @@
   "polished": false,
   "file": "episodes/peacock-dance-china.json"
  },
- "fingerprint": "7c0b7c9b74b5a40d",
- "updated": "2026-12-18"
+ "fingerprint": "ccff495599719583",
+ "updated": "2026-12-19"
 }

@@ -1,8 +1,8 @@
 # Basse danse — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A meticulous Renaissance dancing master, calm and authoritative, emphasizing poise, upright carriage, and mathematical step phrasing.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Stately Glide of the Burgundian Dukes
 NARRATION: This is Basse danse. 15th–16th century.
-ON SCREEN: Hero video, first 10 seconds (2kh1lHNbKKo)
+ON SCREEN: Hero video, first 10 seconds (Dof0DN46nbM)
 ON SCREEN: Title card: Basse danse · France · 15th–16th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ MUSIC: underscore
 NARRATION: The basse danse is performed by couples moving in an open processional cortege.
 NARRATION: Dancers proceed with slow, gliding walking steps without lifting both feet off the floor in jumps or leaps.
 NARRATION: Watch for Révérence, Branle, Démarche (Reprise).
-ON SCREEN: Hero video full screen, 30–45 s (2kh1lHNbKKo)
+ON SCREEN: Hero video full screen, 30–45 s (Dof0DN46nbM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Open cortege procession advancing forward through the hall.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Révérence (R): Solemn bow or curtsy taking place over one measure, beginning on the left foot.
 NARRATION: Branle (b): Step left shifting weight, then close right foot back to left with a slight torso oscillation in 6/4 time.
-NARRATION: Count it: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4-5-6.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars. The meter is Combined 6/4 and 3/2.
+NARRATION: Count: 1-2-3-4-5-6. The meter is Combined 6/4 and 3/2.
 NARRATION: Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,10 +119,10 @@ NARRATION: Step 1: Révérence (R): Solemn bow or curtsy taking place over one m
 NARRATION: Step 2: Branle (b): Step left shifting weight, then close right foot back to left with a slight torso oscillation in 6/4 time.
 NARRATION: Footwork from the sources: Gliding or walking steps along the floor, executing simple steps, doubles, backward démarches on the toes, and sideways branles.
 NARRATION: Drill: Perform the opening révérence bow over one complete measure.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas simples (ss): Two steps taken in sequence—step forward left and close right, then step forward right and close left.
@@ -130,7 +130,7 @@ NARRATION: Step 4: Pas double (d): Three walking steps forward (left, right, lef
 NARRATION: Drill: Practice the lateral branle step to the left with gentle body oscillation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +143,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance.
+NARRATION: Teachers of this dance warn against: walking heel-toe
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars. The meter is Combined 6/4 and 3/2.
+NARRATION: Count: 1-2-3-4-5-6. The meter is Combined 6/4 and 3/2.
 NARRATION: Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,10 +191,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Démarche or Reprise (r): Step back with the right foot on the ball/toe, shift weight forward, then shift weight back to initial position.
 NARRATION: Drill: Execute three progressive walking steps forward (pas double) closing on four.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Révérence: Formal opening or closing bow executed over one full measure starting with the left foot.
@@ -202,7 +203,7 @@ NARRATION: Drill: Drill the démarche stepping back on the right toe and shiftin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +216,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance.
+NARRATION: Teachers of this dance warn against: walking heel-toe
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open cortege procession advancing forward through the hall.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars. The meter is Combined 6/4 and 3/2.
+NARRATION: Count: 1-2-3-4-5-6. The meter is Combined 6/4 and 3/2.
 NARRATION: Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,10 +265,10 @@ NEEDS: tempo
 NARRATION: Step 1: Pas double (d): Three walking steps forward (left, right, left) and join the right foot to the left, spanning 3/2 time.
 NARRATION: Step 2: Démarche or Reprise (r): Step back with the right foot on the ball/toe, shift weight forward, then shift weight back to initial position.
 NARRATION: Drill: Rehearse the five consecutive pas doubles of the grande mesure entry.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Démarche (Reprise): Backward step on the toe followed by a forward and backward weight shift across three motions.
@@ -275,7 +277,7 @@ NARRATION: Drill: Execute the triple démarche sequence (rrr) with controlled ba
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,13 +290,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance.
+NARRATION: Teachers of this dance warn against: walking heel-toe
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open cortege procession advancing forward through the hall.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -323,7 +326,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '2kh1lHNbKKo', 'checked_by_vision_model': False, 'title': 'Pierre Attaingnant: 5 Basses Dances (c.1530)'}
+Hero video: {'youtube_id': 'Dof0DN46nbM', 'checked_by_vision_model': True, 'title': 'Bassa Danza Lauro'}
 Images: 3 licensed — Original uploader was Huster at fr.wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Israhel van Meckenem / Wikimedia Commons / Public domain (Public domain); Matthäus Zasinger / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Close-up of velvet shoes gliding smoothly over stone paving without lifting., Illuminated notation letters R, b, ss, d, r from the Brussels manuscript., The sweeping, dignified cortege of paired nobles moving down a banquet hall.
@@ -333,9 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 50 tutorial(s) of the ballroom-partner family studied · videos studied: 50
-Counting: count the Combined 6/4 and 3/2 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; back it up; walk walk
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: step on one and four; walk on the front half of your feet; never be walking heel-toe; step step step
+Common mistakes the studied teachers name: walking heel-toe
 
 Sources (7): https://en.wikipedia.org/wiki/Basse_danse; https://www.wikidata.org/wiki/Q810479; https://fr.wikipedia.org/wiki/Basse_danse; https://es.wikipedia.org/wiki/Baja_danza; https://pt.wikipedia.org/wiki/Basse_dance; https://de.wikipedia.org/wiki/Basse_danse; https://archive.org/details/capriolsuitefors0000warl

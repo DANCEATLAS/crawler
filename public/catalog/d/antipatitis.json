@@ -29,13 +29,13 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Antipatitis",
   "wikidata_qid": "Q4775089",
   "unesco": false,
-  "hero_video_youtube_id": "BcOrpUQAOws",
+  "hero_video_youtube_id": "bGrZ-umD-jg",
   "video_stack": [
    {
-    "youtube_id": "BcOrpUQAOws",
+    "youtube_id": "bGrZ-umD-jg",
     "role": "hero",
-    "title": "αντιπατητής/antipatitis",
-    "channel": "Semeli Sakellariou",
+    "title": "Αντιπατητής Καρπάθου",
+    "channel": "JoNolis",
     "hd": true
    }
   ],
@@ -45,10 +45,10 @@
   "qc_score": 6.4,
   "last_researched_at": "2026-11-18T20:37:29Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-14T17:34:50Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:08:35Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -60,7 +60,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 0,
+  "have": 1,
   "of": 15,
   "missing": [
    {
@@ -112,10 +112,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -125,6 +121,6 @@
    }
   ]
  },
- "fingerprint": "4f40eda3361469c7",
- "updated": "2026-11-21"
+ "fingerprint": "26706f78ae67c054",
+ "updated": "2026-12-19"
 }

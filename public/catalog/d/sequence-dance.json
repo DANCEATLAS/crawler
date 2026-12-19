@@ -456,62 +456,79 @@
    "url": "https://www.youtube.com/watch?v=rowQaQop-6g",
    "title": "Learn the Mayfair Quickstep at home",
    "channel": "vivaladance",
-   "analysed_on": "2026-11-06",
+   "analysed_on": "2026-12-19",
    "level": "beginner",
    "language": "English",
-   "counting_scheme": "1-2-3-4",
+   "counting_scheme": "1-2-3-4 / 1-2-3-point",
    "parts": [
     {
      "t": "0:08",
      "seconds": 8,
      "segment": "intro",
-     "note": "Teachers introduce themselves and the Mayfair Quickstep"
+     "note": "Teachers introduce themselves and the Mayfair Quickstep sequence dance."
     },
     {
-     "t": "0:48",
-     "seconds": 48,
+     "t": "0:47",
+     "seconds": 47,
      "segment": "context",
-     "note": "Explanation of how the lesson will be structured in three parts"
+     "note": "Explanation of how the lesson will be structured into parts before full music practice."
     },
     {
      "t": "1:01",
      "seconds": 61,
      "segment": "breakdown",
-     "note": "Demonstration and breakdown of the first part starting with holds and steps"
+     "note": "Demonstrating and explaining the starting position and first section of steps."
     }
    ],
    "steps": [
     {
-     "name": "Walks and Point",
+     "name": "Walks forward with point",
      "counts": "1-2-3-4",
-     "description": "Three small steps forward followed by a point."
+     "description": "Three steps forward followed by a point."
     },
     {
-     "name": "Side Close Side",
+     "name": "Side close side",
      "counts": "1-2-3-4",
-     "description": "Swapping places with side-close-side footwork and a point."
-    },
-    {
-     "name": "Three Step Turn",
-     "counts": "1-2-3-4",
-     "description": "A three-step turn ending in a ballroom hold."
+     "description": "Side, close, side, step and point switching places."
     }
    ],
    "cues": [
     "side close side",
     "step and point",
-    "turn turn turn",
-    "replace"
+    "turn turn turn take the hold"
    ],
-   "teacher_style": "The teachers work as a cooperative pair, taking turns explaining and demonstrating steps clearly. They break the sequence down into digestible parts before putting everything together.",
+   "teacher_style": "The teachers break down the routine into manageable sections, demonstrating with verbal counts and frequent check-ins. They guide each other and the viewer through footwork and posture details step by step.",
+   "distinctive_method": "Dual instruction where one teacher explains while both demonstrate facing away from the camera in the same direction as the viewer.",
    "what_works": [
-    "Clear division into three parts",
-    "Constant verbal counting and foot clarification"
+    "Clear breakdown of leader and follower footwork separately",
+    "Frequent repetition of sections"
    ],
    "what_hinders": [
-    "No music during the initial breakdown"
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 8,
+     "end_s": 47,
+     "topic": "teaching",
+     "observation": "Two teachers standing side by side introducing the dance style and lesson plan.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 101,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "Teachers demonstrate opening steps with hand connection and verbal counts.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -567,6 +584,6 @@
   "polished": false,
   "file": "episodes/sequence-dance.json"
  },
- "fingerprint": "3eb47bb45bcf2a55",
- "updated": "2026-12-04"
+ "fingerprint": "2cb695d3e2720072",
+ "updated": "2026-12-19"
 }

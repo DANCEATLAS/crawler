@@ -120,7 +120,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-17T18:40:39Z",
+  "asked_at": "2026-12-19T17:52:12Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -128,6 +128,15 @@
   },
   "human_verified": false,
   "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "4-3-2-1",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dance energizer in a classroom. The teacher does not break down any dance steps; instead, the students perform the dance together following the teacher's cues and counts.",
+    "model": "gemini-3.5-flash-lite"
+   },
    {
     "teaches_steps": true,
     "counts_aloud": true,
@@ -138,21 +147,50 @@
       "name": "Kwassa kwassa",
       "counts": "4-3-2-1",
       "feet": "step side to side, shifting weight",
-      "body": "arms move in a circular motion in front of the chest, hips sway"
+      "body": "arms move in a rhythmic, fluid motion, hands near the chest, hips sway"
      },
      {
       "t": "1:11",
       "name": "Kwassa kwassa",
       "counts": "4-3-2-1",
-      "feet": "step side to side, bending knees",
-      "body": "arms move in a circular motion in front of the chest, hips sway"
+      "feet": "step side to side, shifting weight",
+      "body": "arms move in a rhythmic, fluid motion, hands near the chest, hips sway"
+     },
+     {
+      "t": "1:46",
+      "name": "Kwassa kwassa",
+      "counts": "4-3-2-1",
+      "feet": "step side to side, shifting weight",
+      "body": "arms move in a rhythmic, fluid motion, hands near the chest, hips sway"
+     },
+     {
+      "t": "2:08",
+      "name": "Kwassa kwassa",
+      "counts": "4-3-2-1",
+      "feet": "step side to side, shifting weight",
+      "body": "arms move in a rhythmic, fluid motion, hands near the chest, hips sway"
+     },
+     {
+      "t": "2:49",
+      "name": "Kwassa kwassa",
+      "counts": "4-3-2-1",
+      "feet": "step side to side, shifting weight",
+      "body": "arms move in a rhythmic, fluid motion, hands near the chest, hips sway"
+     },
+     {
+      "t": "3:06",
+      "name": "Kwassa kwassa",
+      "counts": "4-3-2-1",
+      "feet": "step side to side, shifting weight",
+      "body": "arms move in a rhythmic, fluid motion, hands near the chest, hips sway"
      }
     ],
-    "pattern": "The steps are repeated in a continuous loop.",
-    "cannot_tell": "The exact footwork is partially obscured by the students in the foreground.",
+    "pattern": "The dance consists of a repetitive side-to-side step with rhythmic arm and hip movements, performed in a group setting.",
+    "cannot_tell": "The specific origin or cultural context of the dance beyond the name provided.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.0
  }
 }

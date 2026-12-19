@@ -1,13 +1,64 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "777afc04b09fc3bc78cda75adca3bf841abf9f9b8fe507e143c7981a0a4ab436",
+  "fingerprint": "84a0c6bca0d5194b753fbdf2110836e821975d5f2012780fd7ebd7fa5e70a094",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +66,11 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Which specific musical instruments accompany Bardo Chham performances? Evidence needed: Ethnographic field recordings or cultural documentation from Arunachal Pradesh.",
+      "Investigate: What are the exact physical movements and footwork patterns used by dancers? Evidence needed: Detailed dance ethnography or instructional texts on Himalayan mask dances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +97,27 @@
   ],
   "music_options": [],
   "name": "Bardo Chham",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c08302860ff23899",
+      "next_evidence": "Ethnographic field recordings or cultural documentation from Arunachal Pradesh.",
+      "question": "Which specific musical instruments accompany Bardo Chham performances?",
+      "source": "https://en.wikipedia.org/wiki/Bardo_Chham",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile requires instrument and rhythm data."
+    },
+    {
+      "domain": "research",
+      "id": "8696ccd806232481",
+      "next_evidence": "Detailed dance ethnography or instructional texts on Himalayan mask dances.",
+      "question": "What are the exact physical movements and footwork patterns used by dancers?",
+      "source": "https://en.wikipedia.org/wiki/Bardo_Chham",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile and teaching units require foundational steps."
+    }
+  ],
+  "research_file": "research_results/bardo-chham.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +129,7 @@
   "slug": "bardo-chham",
   "sources": [
     "https://en.wikipedia.org/wiki/Bardo_Chham",
-    "https://historyofmonyul.wordpress.com/2017/11/19/bardo-chham/"
+    "https://www.wikidata.org/wiki/Q4860186"
   ],
   "state": "researching",
   "video_evidence": []

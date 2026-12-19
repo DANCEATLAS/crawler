@@ -1,6 +1,6 @@
 # bunny hug — episode pack
 
-*Status: draft · built 2026-12-18 · judge 8.6 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 8.6 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Animal Dance That Shocked Polite Society
 NARRATION: This is bunny hug. Early 20th century.
-ON SCREEN: Hero video, first 10 seconds (Y3mglvFzrdE)
+ON SCREEN: Hero video, first 10 seconds (M8NjAEq2U1g)
 ON SCREEN: Title card: bunny hug · United States · Early 20th century
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: The dance was performed by young people in the early 20th century, though exact technical descriptions of footwork and posture are not detailed in sources.
-ON SCREEN: Hero video full screen, 30–45 s (Y3mglvFzrdE)
+ON SCREEN: Hero video full screen, 30–45 s (M8NjAEq2U1g)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
@@ -276,7 +276,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed in the Barbary Coast dance halls of San Francisco by young people.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'Y3mglvFzrdE', 'checked_by_vision_model': False, 'title': 'Los bailes animales de la era ragtime | Turkey Trot, Bunny Hug, Buzzard Lope'}
+Hero video: {'youtube_id': 'M8NjAEq2U1g', 'checked_by_vision_model': False, 'title': 'Kawaii Studio - Bunny Hug (MOE)'}
 Images: 3 licensed — Titus / Wikimedia Commons / Public domain (Public domain); Titus / Wikimedia Commons / Public domain (Public domain); Titus / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Early 20th-century sheet music covers, Archival footage or stills of Barbary Coast dance halls, Frames from the 1913 silent short 'Bunny Dips Into Society'
@@ -286,9 +286,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 204 tutorial(s) of the street-urban family studied · videos studied: 204
+Source: 208 tutorial(s) of the street-urban family studied · videos studied: 208
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; hit; stop; shoulders back; out; 5 6 7 8; side step; lean back
+Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; hit; slow down; stop; shoulders back; out; 5 6 7 8; side step
 
 Sources (3): https://en.wikipedia.org/wiki/Bunny_hug; https://www.wikidata.org/wiki/Q851981; https://fr.wikipedia.org/wiki/Bunny_hug

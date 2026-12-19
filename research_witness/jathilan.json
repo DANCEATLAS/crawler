@@ -1,0 +1,156 @@
+{
+ "slug": "jathilan",
+ "version": 4,
+ "fingerprint": "d6a477410b8755a9",
+ "asked_at": "2026-12-19T18:36:37Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kuda_Lumping",
+   "kind": "encyclopedia",
+   "chars": 6046
+  },
+  {
+   "url": "https://archive.org/details/ERIC_EJ1157154",
+   "kind": "book",
+   "chars": 2197
+  },
+  {
+   "url": "https://doi.org/10.22146/ikat.v2i1.37389",
+   "kind": "study",
+   "chars": 1384,
+   "index": "doaj",
+   "title": "Jathilan Horse Dance: Spirit Possession Beliefs and Practices in The Present-Day Java"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1157154",
+   "kind": "study",
+   "chars": 1593,
+   "index": "eric",
+   "title": "The Adolescents Overview with Healthy Sexual Behavior in the Risky Environment"
+  },
+  {
+   "url": "https://doi.org/10.62159/dawuh.v7i1.2180",
+   "kind": "study",
+   "chars": 1127,
+   "index": "doaj",
+   "title": "Living Hadith: The Art of Jathilan Suryo Budoyo as a Media for Da'wah: Roland Barthes' Semiotic Analysis"
+  },
+  {
+   "url": "https://doi.org/10.15294/y5qxde98",
+   "kind": "study",
+   "chars": 1404,
+   "index": "doaj",
+   "title": "The Choreography of Gandha Blora Dance at Sanggar Gendrug Pudakpayung Village"
+  },
+  {
+   "url": "http://journal.isi.ac.id/index.php/JOUSA/article/view/767",
+   "kind": "study",
+   "chars": 1915,
+   "index": "doaj",
+   "title": "Transformasi Budaya dalam Kesenian Lengger Temanggung Perkotaan"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Jathilan originated in Ponorogo, East Java, Indonesia, and portrays horsemen.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuda_Lumping",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers ride flat horses made of woven bamboo decorated with paint and cloth.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuda_Lumping",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "One hypothesis connects the dance's origin to Diponegoro's war against Dutch colonial forces.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuda_Lumping",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In East Java, the dance is called Jathilan and constitutes a portion of the Reog Ponorogo performance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuda_Lumping",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A Jathil is a youthful horseman riding a woven bamboo horse who does not perform trances or stunts.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuda_Lumping",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://doi.org/10.22146/ikat.v2i1.37389",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "Trance is its main attraction, though through the lens of local beliefs it is interpreted in terms of spirit possession thus it is understood that spirits can enter performers’ bodies and fulfill their needs while being manifest in material world, but also allow the dancers to perform various feats demonstrating invuln"
+    }
+   ]
+  },
+  {
+   "text": "Traditionally danced by gemblakan, the Jathil is today typically performed by female dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuda_Lumping",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances are accompanied by traditional instruments including angklung, gongs, and dog-dog drums.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuda_Lumping",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Turonggo Wiro Budoyo is an active jathilan art association operating in Yogyakarta.",
+   "stands_on": "https://archive.org/details/ERIC_EJ1157154",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 1,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://doi.org/10.22146/ikat.v2i1.37389",
+   "quote": "It is also described as a horse dance for the horse effigies made of woven bamboo are the hallmark props used by the performers.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://doi.org/10.15294/y5qxde98",
+   "quote": "The supporting elements of the Gandha Blora Dance, which contribute to the creation of its choreography, include the theme, performers, movements, makeup, costumes, props, and floor patterns, all creatively based on the Barongan Blora Dance",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 0,
+  "eric": 1
+ }
+}

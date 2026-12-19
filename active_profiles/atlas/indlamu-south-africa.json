@@ -1,0 +1,172 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-stretching the hamstrings",
+          "Hard surfaces that might hurt the feet (use mats)"
+        ],
+        "counts": "1, 2, 3, Kick-Stomp!",
+        "duration_minutes": "10",
+        "game_version": "Shadow Tag: One child leads with a movement or stomp, and the other must mirror it exactly on the beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High kicks that compromise balance",
+          "Jumping or high-impact landings",
+          "Rapid torso twisting"
+        ],
+        "counts": "1 (lift), 2 (stomp)",
+        "seated_version": "Perform the stomp while seated, lifting the knee as high as comfortable and bringing the foot down firmly on the beat.",
+        "standing_version": "Perform the stomp while holding onto a sturdy chair for balance; reduce the height of the kick to below hip level.",
+        "tempo_and_range": "Slow the tempo of the drum; focus on the rhythm rather than the height of the kick."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Downbeat Stomp",
+          "source": "https://en.wikipedia.org/wiki/Indlamu_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High hamstring flexibility for the overhead kick",
+          "source": "https://en.wikipedia.org/wiki/Indlamu_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Shadowing pairs",
+          "source": "https://en.wikipedia.org/wiki/Indlamu_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "High leg throws followed by sharp, forceful stomps on the downbeat",
+      "formation_and_space": "Two dancers shadowing each other's moves perfectly",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "High vertical leg extensions; no full-body jumps described",
+      "partnering": "Shadowing/mirroring a partner",
+      "posture": "Upright and alert warrior stance",
+      "signature_moves": [
+        {
+          "description": "Lifting one foot over the head before bringing it down sharply",
+          "name": "The High Kick"
+        }
+      ],
+      "tempo_feel": "Sharp and explosive",
+      "what_to_avoid": "Landing off the downbeat; losing synchronization with the partner"
+    },
+    "music_profile": {
+      "instruments": [
+        "izigubhu (drums)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "powerful",
+        "martial",
+        "rhythmic",
+        "celebratory"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Loud, stomping rhythms with a heavy emphasis on the downbeat",
+      "sound_description": "The sound is dominated by the deep, resonant thud of izigubhu drums and the synchronized, percussive impact of feet hitting the earth on every downbeat.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in an alert, upright posture with weight balanced",
+        "Lift one leg high, aiming to bring the foot above head level",
+        "Bring the foot down with maximum force",
+        "Land the foot squarely on the ground on the musical downbeat",
+        "Synchronize movements with a partner to mirror their timing"
+      ],
+      "formation": "Typically two dancers side-by-side shadowing each other",
+      "level_notes": "Requires significant flexibility and leg strength for the high kicks.",
+      "rhythm": "Heavy, percussive downbeat rhythm"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "3a2083a836e5662fd9258bbcbada3f69c7e00e487dc59cdf23eb90b43a0c0f6d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: feedback_rules",
+      "Investigate: What are the specific rhythmic patterns of the izigubhu for Indlamu versus other Zulu dances? Evidence needed: https://eshowe.com"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the specific arm and shield positioning during the high kick? Evidence needed: https://face2faceafrica.com"
+    ]
+  },
+  "id": "atlas:indlamu-south-africa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Indlamu",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e7572bb339de2ce6",
+      "next_evidence": "https://face2faceafrica.com",
+      "question": "What is the specific arm and shield positioning during the high kick?",
+      "source": "https://en.wikipedia.org/wiki/Indlamu_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources focus on the legs, but the full warrior regalia includes shields and spears which must be handled safely and authentically."
+    },
+    {
+      "domain": "research",
+      "id": "cf7357a995d3bdd9",
+      "next_evidence": "https://eshowe.com",
+      "question": "What are the specific rhythmic patterns of the izigubhu for Indlamu versus other Zulu dances?",
+      "source": "https://de.wikipedia.org/wiki/Indlamu_(Tanz)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish Indlamu from similar dances like Ingoma in an interactive music system."
+    }
+  ],
+  "research_file": "research_results/indlamu-south-africa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "indlamu-south-africa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indlamu_(dance)",
+    "https://www.wikidata.org/wiki/Q6025392",
+    "https://de.wikipedia.org/wiki/Indlamu_(Tanz)"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

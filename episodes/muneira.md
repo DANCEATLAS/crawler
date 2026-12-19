@@ -1,6 +1,6 @@
 # Muneira — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the costume & setting section
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Paseo: walk rhythmically in circular or parallel formation matching the 6/8 pulse during copla phrases
 NARRATION: Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -103,7 +103,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,10 +116,10 @@ NARRATION: Step 1: Paseo: walk rhythmically in circular or parallel formation ma
 NARRATION: Step 2: Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line
 NARRATION: Footwork from the sources: Rhythmic alternation between traveling walking figures (paseos) and rapid foot strikes and taps (puntos) in 6/8 meter
 NARRATION: Drill: Step in place on counts 1 and 4 of the 6/8 meter to internalize compound duple timing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike
@@ -127,7 +127,7 @@ NARRATION: Step 4: Vuelta: rotate smoothly through turning figures to signal phr
 NARRATION: Drill: Walk forward four measures in circle formation maintaining upright posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -175,7 +175,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -187,10 +187,10 @@ NEEDS: tempo
 NARRATION: Step 1: Paseo: walk rhythmically in circular or parallel formation matching the 6/8 pulse during copla phrases
 NARRATION: Step 2: Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line
 NARRATION: Drill: Drill basic front-and-back foot points across two 6/8 measures
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike
@@ -201,7 +201,7 @@ NARRATION: Drill: Practice smooth rotational vueltas without losing orientation 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,7 +220,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle or sets of parallel threes in open fiesta grounds, stage platforms, or social halls
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively compound duple 6/8 with syncopated and dotted accents, occasionally shifting accents across local variants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,10 +261,10 @@ NEEDS: tempo
 NARRATION: Step 1: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike
 NARRATION: Step 2: Vuelta: rotate smoothly through turning figures to signal phrase transitions between coplas
 NARRATION: Drill: Isolate vertical jumps timed directly to snare drum accents
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Saltos: Vertical jumps timed precisely to coincide with drum accents from the tamboril or bombo
@@ -273,7 +273,7 @@ NARRATION: Drill: Perform improvised punto footwork while maintaining the group 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,7 +292,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle or sets of parallel threes in open fiesta grounds, stage platforms, or social halls
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: piso adelante; piso atrs; 1-2-3; abro pecho
 
 Sources (5): https://en.wikipedia.org/wiki/Mui%C3%B1eira; https://www.wikidata.org/wiki/Q1550501; https://es.wikipedia.org/wiki/Muñeira; https://fr.wikipedia.org/wiki/Muiñeira; https://de.wikipedia.org/wiki/Muiñeira

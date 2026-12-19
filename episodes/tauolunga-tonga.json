@@ -2,7 +2,7 @@
  "slug": "tauolunga-tonga",
  "name": "Tauolunga",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:58Z",
+ "built_at": "2026-12-19T18:28:24Z",
  "researched_at": "2026-12-18T17:25:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -280,7 +280,7 @@
       "Drill: Maintain bent-knee posture for 30 seconds."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -429,7 +429,7 @@
       "Step 2: Perform rotational wrist and hand movements (haka)."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -579,7 +579,7 @@
       "Step 2: Execute a two-beat head nod (kalo)."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -769,41 +769,62 @@
   ]
  },
  "teaching_formula": {
-  "source": "96 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 96,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
   ],
   "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "uno dos",
-   "deong-ttakki-deongtta-eolssu",
-   "one two three",
-   "satu dua tiga empat",
-   "patia",
-   "lua pati",
-   "le manu",
-   "turn to your right side",
-   "you have to smile",
-   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+   "straight back bend your knees arms up",
+   "be graceful smile and taulalo"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "full_demo",
    "breakdown",
-   "slow_practice",
    "follow_along",
-   "music_practice",
-   "recap"
+   "music_practice"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "taulalo",
+    "counts": "",
+    "description": "Posture with feet together, straight back, bent knees, and arms up."
+   },
+   {
+    "name": "hao'ta",
+    "counts": "",
+    "description": "A clap with hands moving from the side across."
+   },
+   {
+    "name": "vete",
+    "counts": "",
+    "description": "One hand up, one hand down, moving across."
+   },
+   {
+    "name": "kako",
+    "counts": "",
+    "description": "Right hand on top, left on bottom, moving in a circle."
+   },
+   {
+    "name": "tongi'one",
+    "counts": "",
+    "description": "Hands moving to the back around and to the side."
+   },
+   {
+    "name": "teki",
+    "counts": "",
+    "description": "Slight tilt of the head used to emphasize endings."
+   },
+   {
+    "name": "fakataupasi",
+    "counts": "",
+    "description": "Subtle slapping movement with hands."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -819,6 +840,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f68ea5519f1931daf03825aff6373d7cc14b4ea0a18d9d7dd8a3f65d642f0f7c",
+ "input_fingerprint": "d8d60712d4ed7d07292a66b9fa6d95f4e2f867db110c5bb84ab22de0702ef0fc",
  "hero_checked": "pass"
 }

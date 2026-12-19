@@ -5,75 +5,79 @@
  "title": "8 Rumba Basic Steps every Beginner should Learn || Rumba Dance Beginner Steps Tutorial",
  "channel": "DanceSport Explained with Mila",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-05T19:31:29Z",
+ "analysed_at": "2026-12-19T17:34:33Z",
  "url": "https://www.youtube.com/watch?v=9QN9ioeOK2w",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher provides clear, step-by-step instructions for each dance move. She demonstrates the steps from the back to make it easier for the viewer to follow along.",
+  "teacher_style": "The instructor breaks down 8 popular Rumba basic steps systematically, demonstrating each step from the back with spoken explanations. She provides clear structural breakdowns of footwork, timing, and arm placements for solo practice.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:06",
+    "t": "0:07",
     "segment": "intro",
-    "note": "The teacher introduces herself and the topic of the video."
+    "note": "Mila welcomes viewers and introduces the topic of 8 Rumba basic steps"
    },
    {
     "t": "0:22",
     "segment": "breakdown",
-    "note": "The teacher breaks down the basic step of Rumba."
+    "note": "Basic Step breakdown"
    },
    {
     "t": "0:57",
     "segment": "breakdown",
-    "note": "The teacher breaks down the New York step."
+    "note": "New York step breakdown"
    },
    {
-    "t": "2:20",
+    "t": "2:21",
     "segment": "breakdown",
-    "note": "The teacher breaks down the Spot Turn."
+    "note": "Spot Turn breakdown"
    },
    {
     "t": "3:31",
     "segment": "breakdown",
-    "note": "The teacher breaks down the Hand to Hand step."
+    "note": "Hand to Hand step breakdown"
    },
    {
     "t": "4:57",
     "segment": "breakdown",
-    "note": "The teacher breaks down the Basic in Place step."
+    "note": "Basic in Place breakdown"
    },
    {
-    "t": "5:16",
+    "t": "5:17",
     "segment": "breakdown",
-    "note": "The teacher breaks down the Open Basic step."
+    "note": "Open Basic breakdown"
    },
    {
     "t": "5:44",
     "segment": "breakdown",
-    "note": "The teacher breaks down the Alternative Basic step."
+    "note": "Alternative Basic breakdown"
    },
    {
     "t": "6:10",
     "segment": "breakdown",
-    "note": "The teacher breaks down the Progressive Walks Forward & Back."
+    "note": "Progressive Walks Forward and Back breakdown"
    },
    {
     "t": "7:05",
-    "segment": "full_demo",
-    "note": "The teacher performs a short routine incorporating the steps taught."
+    "segment": "other",
+    "note": "Putting steps together into a simple rumba routine with music"
    }
   ],
   "counting_scheme": "4-1-2-3",
   "cues": [
-   "step to side on 4-1",
-   "crossover with your left foot",
-   "transfer your weight fully",
-   "transfer your weight back",
-   "bring your leg back",
-   "pivot 90 degrees to your left",
-   "extend your right arm",
-   "extend your left arm"
+   "a step to side on 4-1",
+   "cross over with your left foot 90 degrees to your right",
+   "transfer your weight fully over this leg and it happens on 2"
   ],
   "metaphors": [],
   "demonstration": {
@@ -81,7 +85,7 @@
     "back"
    ],
    "tempo_progression": [
-    "slow"
+    "full"
    ],
    "repetitions_per_step": null
   },
@@ -90,90 +94,84 @@
   "steps_taught": [
    {
     "name": "Basic Step",
-    "counts": "4-1-2-3",
-    "description": "Consists of a step to the side, a forward break, and a back break."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Consists of three parts: a step to side, a forward break, and a back break."
    },
    {
     "name": "New York",
-    "counts": "4-1-2-3",
-    "description": "Consists of a side step and a forward break, connected by a 90-degree change of direction."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Consists of a side step and a forward break connected by a 90-degree change of direction."
    },
    {
     "name": "Spot Turn",
-    "counts": "4-1-2-3",
-    "description": "A turn that can be danced solo or used by the follower to dance an underarm turn."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Turn danced solo or for underarm turns using side and cross-over steps with weight transfers."
    },
    {
     "name": "Hand to Hand",
-    "counts": "4-1-2-3",
-    "description": "The opposite of a New York, where you cross over into a back break on count 2."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "The opposite of a New York, crossing over into a back break on two."
    },
    {
     "name": "Basic in Place",
-    "counts": "4-1-2-3",
-    "description": "Simply stepping together to the Rumba rhythm."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Stepping together to the rumba rhythm without traveling."
    },
    {
     "name": "Open Basic",
-    "counts": "4-1-2-3",
-    "description": "Contains a forward step and a back step, connected by a forward break and a back break."
+    "counts": "4-1, 2-3, 4-1, 2-3",
+    "description": "Contains a forward step and back step connected by breaks."
    },
    {
     "name": "Alternative Basic",
-    "counts": "4-1-2-3",
-    "description": "Similar to the basic step, but you step together on counts 2 and 3."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Similar to the basic step but stepping together on two and three instead of breaks."
    },
    {
-    "name": "Progressive Walks Forward & Back",
-    "counts": "4-1-2-3",
-    "description": "Can be linked and danced continuously."
+    "name": "Progressive Walks Forward and Back",
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Continuous forward and backward walks linked using forward and back breaks."
    }
   ],
   "absorbability": {
    "what_works": [
-    "The teacher breaks down each step clearly.",
-    "The teacher demonstrates the steps from the back, making it easy to follow."
+    "Clear verbal descriptions accompanying each movement",
+    "Consistent counts spoken throughout demonstrations"
    ],
-   "what_hinders": []
+   "what_hinders": [
+    "Demonstrations are exclusively shown from the back view"
+   ]
   },
   "quotes": [
    {
     "t": "0:22",
-    "text": "The basic step of Rumba consists of three parts."
+    "text": "The basic step of rumba consists of three parts."
    },
    {
     "t": "0:57",
-    "text": "The New York in Rumba consists of two parts."
-   },
-   {
-    "t": "2:20",
-    "text": "The spot turn can be danced solo for both partners."
+    "text": "The New York in rumba consists of two parts."
    },
    {
     "t": "3:31",
     "text": "Hand to hand is in a way the opposite of a New York."
    },
    {
-    "t": "4:57",
-    "text": "The basic in place is simply stepping together to the Rumba rhythm."
-   },
-   {
-    "t": "5:16",
+    "t": "5:17",
     "text": "An open basic contains a forward step on 4-1 and a back step on 4-1."
    }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:59:17Z",
-  "readings": [
+  ],
+  "evidence_segments": [
    {
-    "verdict": "this_dance",
-    "shows": "A tutorial on basic ballroom Rumba steps and figures.",
-    "why": "The steps described, such as New York, Spot Turn, and Hand to Hand, are standard figures in International style ballroom Rumba.",
-    "model": "gemini-3.1-flash-lite"
+    "start_s": 29,
+    "end_s": 47,
+    "topic": "movement",
+    "observation": "Instructor demonstrates the basic step facing away from the camera, executing side steps and breaks.",
+    "viewpoint": "back, unknown if mirrored",
+    "cannot_infer": "exact weight distribution subtleties",
+    "verification": "model_candidate"
    }
   ],
-  "verdict": "this_dance"
- }
+  "distinctive_method": "Categorizing and demonstrating eight distinct fundamental Rumba variations sequentially with continuous vocalized counts."
+ },
+ "attempts": 2
 }

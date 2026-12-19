@@ -1,0 +1,891 @@
+{
+ "slug": "ahidus-morocco",
+ "name": "Ahidus",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:22Z",
+ "researched_at": "2026-12-19T16:37:18Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable community tradition-bearer from the Middle Atlas",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ahidus",
+   "Ahidous",
+   "Haidous",
+   "Tahidoust",
+   "Hidoussi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ahidus",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Wind on the Wheat: Inside Morocco's Ahidus",
+     "This is Ahidus. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Ut-bn3JvaJU)",
+     "Title card: Ahidus · Morocco · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Ahidus is believed to find its origin in the Berber tribe of Zenata, though its exact beginnings remain little known due to a lack of extensive research studies.",
+     "Historically, the dance serves as an expression of victory after conflict or war and materializes the free spirit and unity of the Amazigh people."
+    ],
+    "on_screen": [
+     "Map: Morocco · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Ahidus is the favorite entertainment and most complete expression of central Moroccan Berbers.",
+     "At weddings, the circle provides a socially regulated space for young men and women to communicate.",
+     "It is also performed during summer harvest celebrations and festivals such as the annual gathering in Aïn Leuh in August.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers stand shoulder-to-shoulder or elbow-to-elbow in a large closed circle, semicircle, or two facing lines, forming a compact block.",
+     "Movements are collective, featuring stomping, a propagating tremble, and wide undulations likened to wind passing over wheat fields.",
+     "A leader called the Ammehreb stands in the center to adjust the rhythm.",
+     "Watch for Wind on Wheat Undulation, Central Ammehreb Direction."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Ut-bn3JvaJU)",
+     "Captions name each signature move as it appears",
+     "Formation: Large closed circle, semicircle, or two facing lines with a leader (Ammehreb) in the center"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Accompanied by singing in Tamazight (known as izli, plural izlan) and percussion from the bendir (also called alloun), a traditional frame drum, along with handclaps.",
+     "In some areas like the Taza corridor, songs are performed in Arabic due to historical arabisation.",
+     "Listen for the bendir, alloun.",
+     "A steady, driving pulse of the bendir frame drum interwoven with rhythmic handclaps and layered choral singing in Tamazight, featuring improvised poetic verses delivered by a central leader and echoed by the line."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: percussive beat driven by the bendir frame drum and handclaps"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Men typically wear a white djellaba and a turban as symbols of peace.",
+     "Women wear white or colourful kaftans adorned with silver jewellery.",
+     "It is performed in village squares, at weddings, naming ceremonies, Eid al-Adha, and nightly during the summer after the harvest."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Individual master performers are not explicitly named in the primary sources, but transmission occurs through experienced dancers and female relatives.",
+     "Practiced across Middle and High Atlas provinces (Khenifra, Azrou, Ifrane, Beni Mellal, Azilal, Imilchil, Midelt, Khemisset, Oulmès, El Hajeb) and parts of the southern Rif (Ibdarsen and Aït Bouyahyi).",
+     "Rooted in Zenata Berber traditions, linked broadly to Amazigh expressive culture across northwestern Africa."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ahidus is variant of Ahwash: Southern counterpart practiced by the Chleuh of the Western Atlas.",
+     "Ahidus is variant of Aarfa: Northern Moroccan counterpart."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Shoulder-to-shoulder circle alignment",
+     "Collective stomping and trembling footwork",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the ancient Middle Atlas Amazigh circle dance where communities unite through bendir drums and synchronized undulations.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Learn the shoulder-to-shoulder circle alignment and basic collective stomp",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Learn the shoulder-to-shoulder circle alignment and basic collective stomp.",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable community tradition-bearer from the Middle Atlas"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Standing shoulder-to-shoulder or elbow-to-elbow, forming a tight, compact block",
+      "Linked or close together shoulder-to-shoulder; hands may also clap",
+      "Wide, sweeping undulations passing through the group like wind over a wheat field"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: percussive beat driven by the bendir frame drum and handclaps.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Shoulder-to-shoulder circle alignment",
+      "Step 2: Collective stomping and trembling footwork",
+      "Footwork from the sources: Collective stomping and a propagating tremble",
+      "Drill: Stand shoulder-to-shoulder in a small line"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Wide physical undulation like wind on wheat",
+      "Drill: Practice steady weight shifts and ground stomping"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Sync step timing with a partner"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated circle upper-body sway and handclapping rhythm · For children: Simplified schoolyard circle game imitating swaying wheat"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated circle upper-body sway and handclapping rhythm",
+      "For children: Simplified schoolyard circle game imitating swaying wheat"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn the shoulder-to-shoulder circle alignment and basic collective stomp.",
+      "Ahidus is the favorite entertainment and most complete expression of central Moroccan Berbers.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Ahidus",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Ahidus.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable community tradition-bearer from the Middle Atlas"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Standing shoulder-to-shoulder or elbow-to-elbow, forming a tight, compact block",
+      "Linked or close together shoulder-to-shoulder; hands may also clap",
+      "Wide, sweeping undulations passing through the group like wind over a wheat field"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: percussive beat driven by the bendir frame drum and handclaps.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Shoulder-to-shoulder circle alignment",
+      "Step 2: Collective stomping and trembling footwork"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Wide physical undulation like wind on wheat",
+      "Wind on Wheat Undulation: Wide, sweeping body wave moving collectively through the line of dancers.",
+      "Central Ammehreb Direction: Leader in the center adjusting the rhythm and guiding the group."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated circle upper-body sway and handclapping rhythm · For children: Simplified schoolyard circle game imitating swaying wheat"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated circle upper-body sway and handclapping rhythm",
+      "For children: Simplified schoolyard circle game imitating swaying wheat"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Large closed circle, semicircle, or two facing lines with a leader (Ammehreb) in the center"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Ahidus.",
+      "Individual master performers are not explicitly named in the primary sources, but transmission occurs through experienced dancers and female relatives.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Ahidus",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ahidus.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable community tradition-bearer from the Middle Atlas"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Standing shoulder-to-shoulder or elbow-to-elbow, forming a tight, compact block",
+      "Linked or close together shoulder-to-shoulder; hands may also clap",
+      "Wide, sweeping undulations passing through the group like wind over a wheat field"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: percussive beat driven by the bendir frame drum and handclaps.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Collective stomping and trembling footwork",
+      "Step 2: Wide physical undulation like wind on wheat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Wind on Wheat Undulation: Wide, sweeping body wave moving collectively through the line of dancers.",
+      "Central Ammehreb Direction: Leader in the center adjusting the rhythm and guiding the group."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated circle upper-body sway and handclapping rhythm · For children: Simplified schoolyard circle game imitating swaying wheat"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated circle upper-body sway and handclapping rhythm",
+      "For children: Simplified schoolyard circle game imitating swaying wheat"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Large closed circle, semicircle, or two facing lines with a leader (Ammehreb) in the center"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Ahidus.",
+      "Rooted in Zenata Berber traditions, linked broadly to Amazigh expressive culture across northwestern Africa.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "percussive beat driven by the bendir frame drum and handclaps",
+  "instruments": [
+   "bendir",
+   "alloun"
+  ],
+  "vocal_style": "improvised poetry and collective singing in Tamazight (izli/izlan)",
+  "musical_form": "call and response / collective choral repetition",
+  "mood": [
+   "festive",
+   "communal",
+   "vibrant"
+  ],
+  "sound_description": "A steady, driving pulse of the bendir frame drum interwoven with rhythmic handclaps and layered choral singing in Tamazight, featuring improvised poetic verses delivered by a central leader and echoed by the line.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ahidus (Morocco). Rhythm pattern: percussive beat driven by the bendir frame drum and handclaps. Instruments: bendir, alloun. Vocal style: improvised poetry and collective singing in Tamazight (izli/izlan). Form: call and response / collective choral repetition. Mood: festive, communal, vibrant. It should sound like this: A steady, driving pulse of the bendir frame drum interwoven with rhythmic handclaps and layered choral singing in Tamazight, featuring improvised poetic verses delivered by a central leader and echoed by the line. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Ut-bn3JvaJU",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Men typically wear a white djellaba and a turban as symbols of peace. Women wear white or colourful kaftans adorned with silver jewellery. It is performed in village squares, at weddings, naming ceremonies, Eid al-Adha, and nightly during the summer after the harvest.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Dansgroep_uit_de_Midden-Atlas_tijdens_het_Nationaal_Folkore_Festival_te_Marrakech_TMnr_20017658.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAhidous_Ait_Bouguemez.png",
+    "https://commons.wikimedia.org/wiki/File%3AAhidous_Ain_Fendel.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/COLLECTIE_TROPENMUSEUM_Dansgroep_uit_de_Midden-Atlas_tijdens_het_Nationaal_Folkore_Festival_te_Marrakech_TMnr_20017658.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/COLLECTIE_TROPENMUSEUM_Dansgroep_uit_de_Midden-Atlas_tijdens_het_Nationaal_Folkore_Festival_te_Marrakech_TMnr_20017658.jpg/1280px-COLLECTIE_TROPENMUSEUM_Dansgroep_uit_de_Midden-Atlas_tijdens_het_Nationaal_Folkore_Festival_te_Marrakech_TMnr_20017658.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Fotograaf / photographer: Drs. F.M. (Frits) Cowan (1931 - 2010) / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Dansgroep_uit_de_Midden-Atlas_tijdens_het_Nationaal_Folkore_Festival_te_Marrakech_TMnr_20017658.jpg",
+    "description": "Ahidous dans uit de Midden Atlas, Marokko."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ahidous_Ait_Bouguemez.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ahidous_Ait_Bouguemez.png/1280px-Ahidous_Ait_Bouguemez.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dounia Benjelloun-Mezian / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAhidous_Ait_Bouguemez.png",
+    "description": "Ahidous Ait Bouguemez"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ahidous_Ain_Fendel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ahidous_Ain_Fendel.png/1280px-Ahidous_Ain_Fendel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dounia Benjelloun-Mezian / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAhidous_Ain_Fendel.png",
+    "description": "Ahidous Ain Fendel"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Ahidous_Ain_Leuh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ahidous_Ain_Leuh.png/1280px-Ahidous_Ain_Leuh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dounia Benjelloun-Mezian / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAhidous_Ain_Leuh.png",
+    "description": "Ahidous Ain Leuh"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ahidous_Oulmes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ahidous_Oulmes.png/1280px-Ahidous_Oulmes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dounia Benjelloun-Mezian / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAhidous_Oulmes.png",
+    "description": "Ahidous Oulmes"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ahidous_Sefrou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ahidous_Sefrou.png/1280px-Ahidous_Sefrou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dounia Benjelloun-Mezian / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAhidous_Sefrou.png",
+    "description": "Ahidous Sefrou"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ahidous_Ait_Hadidou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ahidous_Ait_Hadidou.png/1280px-Ahidous_Ait_Hadidou.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dounia Benjelloun-Mezian / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAhidous_Ait_Hadidou.png",
+    "description": "Ahidous Ait Hadidou"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ahidous_Talsint.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ahidous_Talsint.png/1280px-Ahidous_Talsint.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dounia Benjelloun-Mezian / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAhidous_Talsint.png",
+    "description": "Ahidous Talsint"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "White djellabas and turbans",
+   "Colorful kaftans with silver jewelry",
+   "The bendir frame drum",
+   "A closed circle swaying like wheat in the wind"
+  ],
+  "costume_notes": "Men typically wear a white djellaba and a turban as symbols of peace. Women wear white or colourful kaftans adorned with silver jewellery. It is performed in village squares, at weddings, naming ceremonies, Eid al-Adha, and nightly during the summer after the harvest.",
+  "setting_notes": "Ahidus is the favorite entertainment and most complete expression of central Moroccan Berbers. At weddings, the circle provides a socially regulated space for young men and women to communicate. It is also performed during summer harvest celebrations and festivals such as the annual gathering in Aïn Leuh in August.",
+  "map": {
+   "country": "Morocco",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ahidus",
+  "https://www.wikidata.org/wiki/Q2635155",
+  "https://fr.wikipedia.org/wiki/Ahidous",
+  "https://pt.wikipedia.org/wiki/Ahidous",
+  "https://de.wikipedia.org/wiki/Ahidous",
+  "https://it.wikipedia.org/wiki/Ahidous"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "d751aa6252d5c40a2a6767775be0ea3b5f240c6c1b5cc0d9e9bb76e7214baabb",
+ "hero_checked": "pass"
+}

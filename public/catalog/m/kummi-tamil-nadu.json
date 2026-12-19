@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -58,7 +58,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Valli kummi basic step",
+     "counts": "pannam",
+     "teacher": "Pollachi ponnu Mrs Banu",
+     "lesson": "b-NN-B68S_4"
+    }
+   ],
+   "witnesses": [
+    "the teacher Pollachi ponnu Mrs Banu, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -126,7 +137,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "கையை இப்படி வச்சுக்கோங்க",
+     "teachers": 1
+    },
+    {
+     "call": "பன்னாங்கு போட்டு",
+     "teachers": 1
+    },
+    {
+     "call": "பின்னாடி ஒரு தட்டு",
+     "teachers": 1
+    },
+    {
+     "call": "வலது காலை தட்டி",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -150,5 +182,5 @@
   "the_tradition_is_named": "India, South Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

@@ -1,0 +1,124 @@
+{
+ "slug": "cuarteto",
+ "qc_at": "2026-12-19T17:00:23Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 8.9,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Cuarteto"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "79"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "140"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Pianist Leonor Marzano forged the foundational tunga-tunga left-hand bassline in"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "487"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3183"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": false,
+   "detail": "3/6 rate=0.5"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Argentina"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "1 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 9,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The claim that Cuarteto was inscribed on UNESCO’s Representative List on December 9, 2025, is chronologically impossible as the date is in the future.",
+   "The claim that the genre was 'initially dismissed as working-class marginal music' is accurate, but the assertion that it is currently a 'UNESCO intangible cultural heritage' is currently factually incorrect as of early 2025."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 8,
+  "verdict": "publish",
+  "notes": "The profile is highly informative and well-structured. The primary issue is the inclusion of a future date (2025) for a UNESCO inscription, which is factually incorrect. Otherwise, the cultural context and technical descriptions are excellent and respectful."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "citations",
+  "judge_score=8.9",
+  "doubts=2"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 3,
+  "rate": 0.5
+ },
+ "researched_at": "2026-12-19T16:51:33Z"
+}

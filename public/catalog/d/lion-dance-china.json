@@ -523,7 +523,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -533,14 +533,55 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "Bs0GuU0cUtw",
+   "url": "https://www.youtube.com/watch?v=Bs0GuU0cUtw",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "a city street, likely for a festive or celebratory occasion",
+    "dancers": "two pairs of men, each pair operating a lion costume",
+    "formation_and_space": "the lions move around a set of elevated poles, occasionally jumping onto them",
+    "posture": "the dancers are in a deep, crouched, and athletic stance to support the lion costume",
+    "footwork": "the dancers perform quick, precise steps and jumps to navigate the poles and the ground",
+    "arms_and_hands": "the front dancer manipulates the lion's head and eyes, while the rear dancer supports the body",
+    "hips_and_torso": "the dancers use their torsos to create fluid, expressive movements for the lion",
+    "partnering": "the two dancers in each costume work in close coordination to mimic the lion's movements",
+    "levels_jumps_turns": "the lions jump onto and off of elevated poles, and perform turns and leaps",
+    "costume_and_props": "elaborate, colorful lion costumes with fur and decorative elements; elevated poles",
+    "cannot_infer": "the exact weight transfer and footwork are partially obscured by the costume",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "cymbals",
+      "gong"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 3,
+      "end_s": 10,
+      "what": "the lion performs a series of quick, rhythmic head shakes and eye blinks"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -550,6 +591,6 @@
   "polished": false,
   "file": "episodes/lion-dance-china.json"
  },
- "fingerprint": "9caa5d6d85e82306",
- "updated": "2026-12-18"
+ "fingerprint": "0fbc823b8df39a90",
+ "updated": "2026-12-19"
 }

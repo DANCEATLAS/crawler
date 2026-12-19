@@ -2,7 +2,7 @@
  "slug": "maracatu",
  "name": "Maracatu",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:57Z",
+ "built_at": "2026-12-19T18:28:23Z",
  "researched_at": "2026-12-05T19:16:28Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -369,41 +369,34 @@
   ]
  },
  "teaching_formula": {
-  "source": "96 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 96,
-  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4 / 5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front, back",
+   "tempo progression: full"
   ],
   "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "uno dos",
-   "deong-ttakki-deongtta-eolssu",
-   "one two three",
-   "satu dua tiga empat",
-   "patia",
-   "lua pati",
-   "le manu",
-   "turn to your right side",
-   "you have to smile",
-   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+   "pra frente pra trs",
+   "aumenta"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "baixar a cabeça e curvar o corpo em excesso"
+  ],
   "segment_order": [
    "intro",
    "context",
    "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "breakdown"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "passo básico de maracatu",
+    "counts": "1-2-3-4",
+    "description": "Passos processionais alternados com balanço de braços e ombros"
+   }
+  ]
  },
  "gaps": [
   "a verified recording to listen to"
@@ -420,6 +413,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a8e604a91bc58a2eb9d1b9d615c3d37cda36b1463aa52cf8a5ca10602d64aa90",
+ "input_fingerprint": "ebaf1fb7e235eeca0448078457dcbcd8e8734e13d477a1e56bc15a09f59da1eb",
  "hero_checked": "pass"
 }

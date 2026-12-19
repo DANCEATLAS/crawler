@@ -1,6 +1,6 @@
 # Maracatu — episode pack
 
-*Status: withheld-chapters · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -115,9 +115,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4 / 5-6-7-8
+Demonstration: views used by most teachers: front, back; tempo progression: full
+Cues: pra frente pra trs; aumenta
+Common mistakes the studied teachers name: baixar a cabeça e curvar o corpo em excesso
 
 Sources (7): https://en.wikipedia.org/wiki/Maracatu; https://www.wikidata.org/wiki/Q1753071; https://pt.wikipedia.org/wiki/Maracatu; https://es.wikipedia.org/wiki/Maracatú; https://fr.wikipedia.org/wiki/Maracatu; https://de.wikipedia.org/wiki/Maracatu; https://ich.unesco.org/en/RL/02445

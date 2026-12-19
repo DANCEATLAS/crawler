@@ -1,0 +1,443 @@
+{
+ "slug": "zapin-malaysia",
+ "name": "Zapin",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:24Z",
+ "researched_at": "2026-12-19T15:29:54Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder Zapin master from Johor, precise and warm, emphasising discipline, musical listening, and community connection.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Zapin",
+   "Jepin",
+   "Zapin Johor",
+   "Zapin Melayu",
+   "Tarian Zapin Arab"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Zapin",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Lute, the Drum, and the Fourth Beat",
+     "This is Zapin. 14th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (xvW0EgI_PU0)",
+     "Title card: Zapin · Malaysia · 14th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Zapin is believed to have been introduced to the Malay Archipelago around the fourteenth century by Persian and Arab Muslim missionaries and traders, particularly those originating from the Hadramaut region of southeastern Yemen.",
+     "As Malacca emerged as a pivotal maritime trade hub following the ruler Paramesvara's conversion to Islam around 1414, Arab cultural expressions and the gambus lute became embedded in the region."
+    ],
+    "on_screen": [
+     "Map: Malaysia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Zapin originated exclusively in religious contexts and was originally performed solely by men.",
+     "Over time it expanded into secular entertainment and family celebrations, opening participation to female dancers.",
+     "It serves as regular entertainment at weddings and forms a central element of the Islamic celebratory calendar, including Maulud Nabi (Prophet's Birthday), Hari Raya Puasa (Eid al-Fitr), Hari Raya Haji (Eid al-Adha), and Maal Hijrah (Islamic New Year).",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers traditionally perform in pairs or in two facing rows.",
+     "In Zapin Arab, the two ranks advance toward each other and retreat with energetic steps and high jumps.",
+     "In Zapin Melayu (such as Zapin Johor), high leaps are reined in favour of controlled, grounded footwork.",
+     "Watch for Beat-Four Stamp, Row Advance and Retreat."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (xvW0EgI_PU0)",
+     "Captions name each signature move as it appears",
+     "Formation: Two opposing rows advancing and retreating, or paired dancers executing mirroring floor pathways"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for Zapin is led by the gambus (a plucked short-necked lute) or the oud, supported by melodic instruments including the violin (biola), accordion, harmonium, and bamboo flute (seruling).",
+     "The rhythm is driven by an interlocking percussion section combining three or four small two-headed marwas (mirwas) drums, a 48-centimetre dok barrel drum, and frame drums such as the rebana, occasionally reinforced in urban ensembles by a knobbed gong (Buckelgong).",
+     "Listen for the gambus, accordion, violin (biola), marwas (mirwas).",
+     "The pulse is 4/4.",
+     "A Zapin performance opens with the plaintive, unmetered plucking of an acoustic gambus lute during the taksim before locking into a steady 4/4 pulse. Plucked lute melodies weave alongside the accordion and violin across hexatonic or heptatonic lines. Beneath the melody, an interlocking array of small marwas drums, frame rebanas, and a low dok drum generate a dense polyrhythm punctuated by sudden, rapid kopak breaks."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Interlocking syncopated strokes on marwas and rebana drums accenting beat 4 with kopak drum breaks"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Scores of distinct variants exist throughout Maritime Southeast Asia.",
+     "Derived from Yemeni and Middle Eastern dance traditions introduced via maritime trade routes, Zapin developed into distinct Malay court, village, and urban theater forms."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Zapin is shares music of Joget: Shared stage venues and popular dance halls (pentas joget) across Malaysia during the mid-twentieth century.",
+     "Zapin is sibling of Hamdolok: Another Arab-influenced traditional Malay performing art staged alongside Zapin during festive occasions.",
+     "Zapin is parent of Zaffa: Middle Eastern ceremonial processional tradition sharing historical and linguistic roots with Zapin.",
+     "Zapin is influence of Bangsawan: The popular Malay opera format through which Zapin was integrated and popularised among the general public in the 1930s and 1940s."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "While widely danced as secular entertainment and wedding performance today, Zapin originated exclusively in religious ceremonial contexts and continues to serve as dhikr (devotional remembrance of God) during major Islamic feast days."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Across maritime trade routes from Yemen to Johor, discover how sailors and scholars created Zapin, a dance driven by interlocking drums and grounded footwork.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Interlocking syncopated strokes on marwas and rebana drums accenting beat 4 with kopak drum breaks",
+  "instruments": [
+   "gambus",
+   "accordion",
+   "violin (biola)",
+   "marwas (mirwas)",
+   "rebana",
+   "dok",
+   "harmonium",
+   "seruling"
+  ],
+  "vocal_style": "Arabic or Malay singing, sometimes incorporating improvised pantun poetry or choral response refrains by the drummers",
+  "musical_form": "Taksim (free-rhythm solo lute prelude) followed by song alternating with kopak (drum breaks), concluding with wainab or tahtim (rhythmic coda)",
+  "mood": [
+   "devotional",
+   "celebratory",
+   "rhythmic",
+   "interlocking",
+   "dignified"
+  ],
+  "sound_description": "A Zapin performance opens with the plaintive, unmetered plucking of an acoustic gambus lute during the taksim before locking into a steady 4/4 pulse. Plucked lute melodies weave alongside the accordion and violin across hexatonic or heptatonic lines. Beneath the melody, an interlocking array of small marwas drums, frame rebanas, and a low dok drum generate a dense polyrhythm punctuated by sudden, rapid kopak breaks.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Zapin (Malaysia). Meter 4/4. Rhythm pattern: Interlocking syncopated strokes on marwas and rebana drums accenting beat 4 with kopak drum breaks. Instruments: gambus, accordion, violin (biola), marwas (mirwas), rebana, dok, harmonium, seruling. Vocal style: Arabic or Malay singing, sometimes incorporating improvised pantun poetry or choral response refrains by the drummers. Form: Taksim (free-rhythm solo lute prelude) followed by song alternating with kopak (drum breaks), concluding with wainab or tahtim (rhythmic coda). Mood: devotional, celebratory, rhythmic, interlocking, dignified. It should sound like this: A Zapin performance opens with the plaintive, unmetered plucking of an acoustic gambus lute during the taksim before locking into a steady 4/4 pulse. Plucked lute melodies weave alongside the accordion and violin across hexatonic or heptatonic lines. Beneath the melody, an interlocking array of small marwas drums, frame rebanas, and a low dok drum generate a dense polyrhythm punctuated by sudden, rapid kopak breaks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "xvW0EgI_PU0",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AZapin.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Zapin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Zapin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Airiz / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZapin.jpg",
+    "description": "Young schoolchildren performing the Zapin dance."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Iringan_Tari_Jepin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Iringan_Tari_Jepin.jpg/1280px-Iringan_Tari_Jepin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Aliff12 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIringan_Tari_Jepin.jpg",
+    "description": "Tari Jepin diiringi beberapa alat musik yaitu selodang, bernian,biola, beruas, gendang panjang dan tawak-tawak. Seiring perkembangan zaman saat ini selodang dan bernian susah ditemukan, sehingga penggantinya yaitu gambus dan akordeon. Selain itu, dalam musik Jepin Pisau terdapat syair. Syair yang digunakan adalah syair dalam bahasa Indonesia yang mengisahkan tentang kehidupan sehari-hari masyaraka"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tari_Saman_di_TMII.jpg/1280px-Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Herusutimbul / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Saman_di_TMII.jpg",
+    "description": "Tari Saman yg merupakan Tari dari daerah Aceh diperagakan pelajar Jakarta dalam peringatan Ulang tahun TMII"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Zapin_Performance_in_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Zapin_Performance_in_Singapore.jpg/1280px-Zapin_Performance_in_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "ScribblingGeek / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZapin_Performance_in_Singapore.jpg",
+    "description": "Zapin performance at Singapore's Malay Heritage Centre."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Close-up of fingers plucking the double strings of a wooden gambus lute",
+   "Quick hands slapping the skin of the marwas drum",
+   "A synchronised line of leather shoes stamping down on beat four",
+   "Opposing ranks of dancers weaving past each other in symmetrical balance"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Zapin originated exclusively in religious contexts and was originally performed solely by men. Over time it expanded into secular entertainment and family celebrations, opening participation to female dancers. It serves as regular entertainment at weddings and forms a central element of the Islamic celebratory calendar, including Maulud Nabi (Prophet's Birthday), Hari Raya Puasa (Eid al-Fitr), Hari Raya Haji (Eid al-Adha), and Maal Hijrah (Islamic New Year). When danced within devotional settings, Zapin Melayu can function as dhikr, a physicalised form of rhythmic prayer and remembrance of God.",
+  "map": {
+   "country": "Malaysia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "the costume & setting section",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Zapin",
+  "https://www.wikidata.org/wiki/Q147371",
+  "https://fr.wikipedia.org/wiki/Zapin",
+  "https://de.wikipedia.org/wiki/Zapin",
+  "https://it.wikipedia.org/wiki/Zapin"
+ ],
+ "claims_verified": 10,
+ "claims": 10,
+ "polished": false,
+ "input_fingerprint": "f7498860e9bc677958708e2a0cfad55cbf1077ec142fb289c4420cb99734f666",
+ "hero_checked": "pass"
+}

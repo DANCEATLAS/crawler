@@ -2,7 +2,7 @@
  "slug": "english-country-dance",
  "version": 4,
  "fingerprint": "e2050626c9f6e81f",
- "asked_at": "2026-12-18T19:19:47Z",
+ "asked_at": "2026-12-19T18:35:04Z",
  "human_verified": false,
  "read_against": [
   {
@@ -39,17 +39,69 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The dance consists of a predefined sequence of figures fitted to a fixed length of music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "John Playford's 1651 manual was a foundational text for the genre.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance reached the French court in 1684 and became known as the anglaise.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A set must consist of at least six people to perform the figures.",
+   "stands_on": "https://archive.org/details/danceman171",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The longways formation was the most popular setup in the 18th and 19th centuries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves a progression so participants dance with everyone in the set.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cecil Sharp attempted to reconstruct the dances in the early 20th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 2,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 1
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [
   {
@@ -57,9 +109,15 @@
    "source": "https://archive.org/details/danceman168",
    "quote": "An English Country Dance may be composed either of three coüples or one hundred, and have its parts equally complete in both.",
    "why": "not in the source word for word"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Country_dance",
+   "quote": "Thomas Wilson, in 1808, wrote, \"A Country Dance is composed of an indefinite number of persons, not less than six, but as many more as chuse, but six are sufficient to perform any figure in the treatise.\"",
+   "why": "the two readers differed"
   }
  ],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

@@ -1,0 +1,121 @@
+{
+ "slug": "bata-cuba-nigeria",
+ "qc_at": "2026-12-19T16:59:28Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.35,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Bata"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "76"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "147"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1935, the sacred bata drums were heard publicly for the first time on Cuban r"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "594"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "4156"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,regional_variants"
+  },
+  {
+   "gate": "citations",
+   "ok": false,
+   "detail": "5/7 rate=0.714"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Cuba"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Caribbean"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "6 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'possession', 'deity', 'god', 'liturg', 'initiation', 'funeral', 'ancestor', 'spirit', 'purification'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 8,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "notes": "Extremely well-documented and respectful profile of Bata tradition. Highly specific historical and cultural details, adhering strictly to sacred protocols.",
+  "verdict": "publish"
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "citations",
+  "judge_score=9.35",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 5,
+  "rate": 0.714
+ },
+ "researched_at": "2026-12-19T16:39:35Z"
+}

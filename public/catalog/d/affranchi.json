@@ -247,39 +247,76 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "SsG6c9O4hd4",
+   "url": "https://www.youtube.com/watch?v=SsG6c9O4hd4",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "indoor stage performance with colorful striped backdrop and live musicians on the right, under lights",
+    "dancers": "mixed group of men and women, approximately eight dancers (four men, four women)",
+    "formation_and_space": "dancers line up, pair off as couples, and travel across the stage in circles and facing lines",
+    "posture": "upright, erect torso, knees bending in lively steps, weight shifting dynamically",
+    "footwork": "lively lifting steps, high kicks, brisk traveling steps, and kneeling on one knee on beat with the music",
+    "arms_and_hands": "arms extended to the sides, holding fans in hands, holding hands with partners in couple formations",
+    "hips_and_torso": "torso mostly upright with occasional fluid bows and bends, maintaining core posture",
+    "partnering": "couples hold hands, lift female partner into a circle with other couples, and bow to each other",
+    "levels_jumps_turns": "frequent high leg extensions, kneeling on the floor, and couples spinning in turns",
+    "costume_and_props": "men wear pink jackets with white ruffles, white trousers, and tall conical hats; women wear multi-colored colonial-style ruffled dresses and tall conical hats, holding handheld fans",
+    "cannot_infer": "low resolution prevents seeing exact foot placement on the floor and detailed facial expressions",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion",
+      "brass",
+      "woodwinds"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 3,
+      "end_s": 20,
+      "what": "dancers in a line lifting high leg kicks in unison while holding fans"
+     },
+     {
+      "start_s": 131,
+      "end_s": 136,
+      "what": "couples dropping to one knee in a line while holding hands"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -289,6 +326,6 @@
   "polished": false,
   "file": "episodes/affranchi.json"
  },
- "fingerprint": "ce4ef885dada4d3e",
- "updated": "2026-12-17"
+ "fingerprint": "68aa5f086d9eb0af",
+ "updated": "2026-12-19"
 }

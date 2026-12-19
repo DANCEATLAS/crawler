@@ -1,0 +1,158 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex silat applications",
+          "Performances lasting multiple nights"
+        ],
+        "counts": "Simple 1-2-3-4 rhythm.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep squats",
+          "Rapid pivots",
+          "Forceful martial strikes"
+        ],
+        "counts": "Use a simple 4-count beat for the trouser slaps.",
+        "seated_version": "Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle.",
+        "standing_version": "Perform the circular walk at a higher center of gravity to reduce strain on the knees.",
+        "tempo_and_range": "Slow the tempo of the galombang and reduce the depth of the squats."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Martial arts strikes, blocks, and rhythmic slapping of the thighs/trousers.",
+      "difficulty": "intermediate",
+      "footwork": "Circular walking patterns derived from silat footwork.",
+      "formation_and_space": "Theater-in-the-round; performers move in a continuous circle.",
+      "hips_and_torso": "Fluid but grounded, allowing for quick transitions between defensive stances.",
+      "levels_and_jumps": "Primarily low to medium levels; no significant jumps described.",
+      "partnering": "None; individual movement within a collective circle.",
+      "posture": "Low-centered, wide-stanced martial arts posture (silat).",
+      "signature_moves": [
+        {
+          "description": "The circular movement sequence based on silat that transitions between story scenes.",
+          "name": "Galombang"
+        }
+      ],
+      "tempo_feel": "Rhythmic and punctuated.",
+      "what_to_avoid": "Avoid standing too upright; the power and rhythm come from the grounded silat stance."
+    },
+    "music_profile": {
+      "instruments": [
+        "Saluang (bamboo flute)",
+        "Talempong (gong-chimes)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "narrative",
+        "rhythmic",
+        "communal",
+        "dramatic"
+      ],
+      "musical_form": "Synthesis of alternating martial arts dances, songs, and acted-out scenes.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Alternating percussive trouser slaps and melodic gong-chime cycles.",
+      "sound_description": "A blend of melodic bamboo flute and metallic gong-chimes, punctuated by the sharp, organic 'thwack' of hands hitting fabric, accompanied by narrative singing.",
+      "tempo_bpm": "",
+      "vocal_style": "Dendang singing used for narrative delivery."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle facing inward toward the center.",
+        "Execute the galombang: a rhythmic, low-center-of-gravity walk following the circle's perimeter.",
+        "Perform silat-based strikes and blocks in synchronization with the group.",
+        "Slap the sides of the wide-legged trousers to create a percussive 'clap' sound on specific beats.",
+        "Transition from movement to a stationary crouch for the dramatic storytelling segments."
+      ],
+      "formation": "Theater-in-the-round (circular formation).",
+      "level_notes": "Beginners focus on the circular walking rhythm and the basic trouser-slap technique before advancing to complex silat strikes.",
+      "rhythm": "Syncopated percussive beats created by hand-to-trouser slaps, coordinated with talempong gong cycles."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "3612ab3dc75d5478cbb3635d7c3e56d1fe6c5189e2d6755e5b7201fceb570150",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the silat movements differ when performed by women versus the traditional male interpretations? Evidence needed: https://en.wikipedia.org/wiki/Randai"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand-slapping patterns used on the galembong trousers for different kaba stories? Evidence needed: https://en.wikipedia.org/wiki/Randai"
+    ]
+  },
+  "id": "atlas:randai-minangkabau",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Randai",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6284a3fdf8aee580",
+      "next_evidence": "https://en.wikipedia.org/wiki/Randai",
+      "question": "What are the specific hand-slapping patterns used on the galembong trousers for different kaba stories?",
+      "source": "https://en.wikipedia.org/wiki/Randai",
+      "status": "candidate_unreviewed",
+      "why_needed": "The percussive slapping is a primary rhythmic element that needs precise visual and auditory mapping for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "336ca33d12e1c39b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Randai",
+      "question": "How do the silat movements differ when performed by women versus the traditional male interpretations?",
+      "source": "https://en.wikipedia.org/wiki/Randai",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the movement profile accurately reflects the living tradition since the 1960s gender shift."
+    }
+  ],
+  "research_file": "research_results/randai-minangkabau.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "randai-minangkabau",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Randai",
+    "https://www.wikidata.org/wiki/Q2737124",
+    "https://fr.wikipedia.org/wiki/Randai"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

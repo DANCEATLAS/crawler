@@ -1,6 +1,6 @@
 # Sarabande — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -333,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 50 tutorial(s) of the ballroom-partner family studied · videos studied: 50
+Source: 54 tutorial(s) of the ballroom-partner family studied · videos studied: 54
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
 Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; back it up; walk walk

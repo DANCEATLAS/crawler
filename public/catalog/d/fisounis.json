@@ -30,6 +30,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Fisounis",
   "wikidata_qid": "Q8563437",
   "unesco": false,
+  "hero_video_youtube_id": "IxCDTKbyBmU",
+  "video_stack": [
+   {
+    "youtube_id": "IxCDTKbyBmU",
+    "role": "hero",
+    "title": "Fisouni, Epirus, Greece",
+    "channel": "Folklor Wonder",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -42,7 +52,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "Fisounis is a Greek dance tied directly to the northwestern coastal town of Preveza, located in the periphery of Epirus. According to ethnological documentation gathered by researcher Kostas Mitsis, who focused on the dances of Preveza and the wider Epirus area, the dance Fisounis carries a lineage rooted in Constantinople. The tradition holds that travelers or migrants carried the dance across the Greek-speaking world from the imperial capital directly to the shores of Preveza, where it became integrated into the local repertoire of communal celebrations and gatherings.\n\nThe dance takes its name from the physical dynamics of its movement and traditional dress. In Greek, the root term 'fisoun' refers to a strong wind or gust. Mitsis recorded that the name itself originates from the characteristic motion observed when women dance: the swirling patterns cause the fabric of their garments to billow and lift, creating a visual effect likened to a sudden, forceful breeze. This striking visual metaphor gave the dance its lasting identity in Preveza, making the garment's reaction to the dancer's movement the defining image preserved in historical commentary.\n\nWhile the etymology captures a vivid sense of motion, the exact technical footwork, rhythmic meter, and floor patterns of Fisounis are not described in sources. Regional dances of Epirus and urban traditions rooted in Constantinople encompass a wide variety of circle and line formations, but without specific field transcriptions of Fisounis's step sequences, dance instructors and ethnographers rely strictly on Mitsis's qualitative account. The dance represents a synthesis between urban Constantinopolitan dance styles and regional mainland Greek traditions, preserved through oral transmission and local practice in Preveza.\n\nThe musical accompaniment, precise instrumentation, and melodic repertoire supporting Fisounis are likewise not described in sources. In historical Preveza, town gatherings brought together local musicians playing instruments typical of the Ionian and Epirote crossroads, yet the exact songs assigned to Fisounis remain undocumented in the sources. Despite the absence of a detailed kinetic breakdown, the tradition remains an identifiable marker of Preveza's cultural history, preserved through the scholarship of Kostas Mitsis and the living memory of the region's historical ties to Constantinople.",
   "movie_ready": false,
-  "tradition_status": "unknown"
+  "tradition_status": "unknown",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:07:39Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -170,7 +186,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -214,10 +230,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -231,11 +243,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 14,
+  "gaps": 13,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/fisounis.json"
  },
- "fingerprint": "e3a37253693c25ea",
- "updated": "2026-11-21"
+ "fingerprint": "184a832fc35270e6",
+ "updated": "2026-12-19"
 }

@@ -2,7 +2,7 @@
  "slug": "charme",
  "name": "Charme",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:56Z",
+ "built_at": "2026-12-19T18:28:22Z",
  "researched_at": "2026-12-16T05:43:57Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -317,6 +317,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music",
       "Teachers of this dance warn against: dancers often go in different directions, leading to confusion"
      ],
      "on_screen": [
@@ -458,6 +459,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music",
       "Teachers of this dance warn against: dancers often go in different directions, leading to confusion"
      ],
      "on_screen": [
@@ -599,6 +601,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music",
       "Teachers of this dance warn against: dancers often go in different directions, leading to confusion"
      ],
      "on_screen": [
@@ -739,27 +742,29 @@
   ]
  },
  "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror, back",
+   "views used by most teachers: front, back, mirror",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4-5-6-7-8",
    "1-2-3-4",
    "direita esquerda esquerda direita",
    "perna na frente voltou girou",
    "chuta chuta joga pra trs",
    "anda pra frente joga o p",
    "1 2 3 e 4",
-   "1-2-3-4-5-6-7-8",
+   "bate o calcanhar no cho",
    "lento lento rpido rpido lento",
    "deixa o corpo fluir"
   ],
   "common_mistakes": [
+   "people saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music",
    "dancers often go in different directions, leading to confusion"
   ],
   "segment_order": [
@@ -803,6 +808,11 @@
     "description": "Walking cross steps forward."
    },
    {
+    "name": "Passinho Baile Charme (Parte 1)",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Stepping with emphasis on tapping the heel on the floor, starting with the right foot"
+   },
+   {
     "name": "Passinho 1",
     "counts": "1-8",
     "description": "A side-to-side step with a weight shift and a rhythmic bounce."
@@ -816,11 +826,6 @@
     "name": "Passinho 3",
     "counts": "1-8",
     "description": "A side-to-side step with a rhythmic bounce and a specific arm movement."
-   },
-   {
-    "name": "Passinho 4",
-    "counts": "1-8",
-    "description": "A side-to-side step with a rhythmic bounce and a turn."
    }
   ]
  },
@@ -847,6 +852,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7f1bb706386231d966cd4f641a071d4763064d858fba0d52c0f555070dc80dae",
+ "input_fingerprint": "cf7af9b82886e3fcb37b96df52c1b60e0dcaef35468d3d262e3980de2f567753",
  "hero_checked": "pass"
 }

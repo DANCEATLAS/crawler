@@ -276,7 +276,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -284,32 +284,82 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "hWkIsSKWhWc",
+   "url": "https://www.youtube.com/watch?v=hWkIsSKWhWc",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "Basements of downtown men's hostels and a stage, South Africa",
+    "dancers": "Groups of men",
+    "formation_and_space": "Groups standing in lines or semi-circles, with one or more soloists moving in front of the group",
+    "posture": "Torso is upright or slightly bent forward, knees are bent and flexible",
+    "footwork": "Stomping, high-stepping, and rhythmic footwork that emphasizes the beat; exact weight transfer is difficult to see due to camera cuts and low resolution",
+    "arms_and_hands": "Arms are used for expressive gestures, often held out to the sides or in front of the body; hands are sometimes used to clap or make rhythmic motions",
+    "hips_and_torso": "Torso is used for rhythmic movement, with some slight swaying or bending",
+    "partnering": "None",
+    "levels_jumps_turns": "Jumps, squats, and some floor work are visible",
+    "costume_and_props": "Matching suits, bow ties, white gloves, and two-tone shoes",
+    "cannot_infer": "Low-resolution sampled frames do not establish exact weight transfer or fast footwork.",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "Chorus with a lead singer",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "A group of men in suits performing synchronized, rhythmic stomping and high-stepping movements while singing in a chorus."
+     },
+     {
+      "start_s": 30,
+      "end_s": 40,
+      "what": "A soloist in the center of a group performs a high-energy, rhythmic dance with stomping and arm gestures, while the group provides vocal accompaniment."
+     },
+     {
+      "start_s": 47,
+      "end_s": 55,
+      "what": "A group of men on stage in matching suits perform a synchronized, stylized dance with precise arm and leg movements."
+     },
+     {
+      "start_s": 115,
+      "end_s": 125,
+      "what": "A group of men in suits perform a synchronized, rhythmic dance with arm gestures and stomping, while singing in a chorus."
+     },
+     {
+      "start_s": 137,
+      "end_s": 145,
+      "what": "A soloist kneels on the floor and performs a dramatic, expressive movement while the group stands behind him and sings."
+     },
+     {
+      "start_s": 150,
+      "end_s": 160,
+      "what": "A group of men in suits perform a synchronized, rhythmic dance with high-stepping and arm gestures, while singing in a chorus."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -319,6 +369,6 @@
   "polished": false,
   "file": "episodes/isicathamiya-south-africa.json"
  },
- "fingerprint": "c60f9d35475dcbbf",
- "updated": "2026-12-17"
+ "fingerprint": "84c100830a296820",
+ "updated": "2026-12-19"
 }

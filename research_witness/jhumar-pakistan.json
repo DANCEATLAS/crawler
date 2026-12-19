@@ -1,0 +1,102 @@
+{
+ "slug": "jhumar-pakistan",
+ "version": 4,
+ "fingerprint": "c11cad02f6064dd9",
+ "asked_at": "2026-12-19T18:36:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Jhumar",
+   "kind": "encyclopedia",
+   "chars": 455
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 2869
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Jhūmar or Jhoomar (also called Ghūmbar in Sandal Bar) is a traditional Punjabi folk dance originating from the Sandal Bar and Chaj Doab regions of Punjab.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jhumar",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word 'Jhūmar' comes from Jhūm, which means 'to sway' in Punjabi.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jhumar",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is also called Jungle-dance of Jhang-Sials which has a tribal sounding beat - 16 beats on the drum per cycle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jhumar",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Jhumar many elements of Bhangra are there. The only difference is that while dancing die dancers depict the various agricultural operations through dance movements.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dancers also execute gaits of different domesticated animals.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is also danced by men only and accompanying music is only provided by Dholak and singing of folk songs.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "6. HARVEST DANCES 45 ... 10. Jhumar",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Jhumar",
+   "quote": "The dance is also called Jungle-dance of Jhang-Sials which has a tribal sounding beat - 16 beats on the drum per cycle.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

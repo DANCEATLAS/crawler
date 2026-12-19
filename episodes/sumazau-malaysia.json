@@ -1,0 +1,406 @@
+{
+ "slug": "sumazau-malaysia",
+ "name": "Sumazau",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:24Z",
+ "researched_at": "2026-12-19T15:22:56Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Penampang cultural practitioner, patient, grounded, and deeply respectful of the ancestral rhythms.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sumazau",
+   "Sumayau",
+   "Sazau",
+   "Mongigol",
+   "Magarang"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sumazau",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Wings Over the Paddy Fields: The Sumazau of Sabah",
+     "This is Sumazau. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (wb9EE5QCW9w)",
+     "Title card: Sumazau · Malaysia · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Sumazau is rooted in the indigenous traditions of the Kadazan people of Penampang and Papar, alongside the Dusun and Murut communities of western and interior Sabah.",
+     "Historically, its performance was embedded in solemn spiritual practices, including the magang ceremony following headhunting expeditions, ritual appeasement of spirits inhabiting the bangkavan (skull collections), and the moginum healing ritual."
+    ],
+    "on_screen": [
+     "Map: Malaysia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally associated with sacred milestones, Sumazau was performed during post-headhunting magang rites, ceremonies for spirits residing in the bangkavan, healing rituals, and mortuary gatherings marking the 40th night after death.",
+     "In agrarian and modern social life, it is performed throughout the Kaamatan harvest festival to honour the rice spirit, as well as during weddings and major civic receptions.",
+     "The central arm-flapping posture symbolises the flight of an eagle soaring over harvest paddies.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Wikimania 2023 - Plenary - 19 August - Sazau by Wikeint and Manuk Lembukun Dances from Borneo.webm (https://upload.wikimedia.org/wikipedia/commons/9/9d/Wikimania_2023_-_Plenary_-_19_August_-_Sazau_by_Wikeint_and_Manuk_Lembukun_Dances_from_Borneo.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Sumazau is executed by male and female pairs standing in communal formation.",
+     "The dance begins with dancers shifting their weight from foot to foot with knees bent, swinging both arms gently at their sides in time to the percussion.",
+     "When a male dancer cues the group, the dancers transition onto tiptoes with arms raised to shoulder level, flapping their arms in imitation of an eagle taking flight over rice paddies.",
+     "Watch for Eagle Flight Arm Flap, Weight Shift Swing."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (wb9EE5QCW9w)",
+     "Captions name each signature move as it appears",
+     "Formation: Danced in pairs of men and women occupying open floor spaces, community halls, or festival grounds."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for the dance, termed rentak sumazau or magagong, consists of an interlocking rhythmic cycle repeated continuously without distinct separate pieces.",
+     "The ensemble is anchored by the gandang, a double-headed drum carved from a single piece of wood, headed with cowhide or goatskin, laced with cane hoops and wooden tuning pegs, and struck on one head with a stick tipped with beeswax or a hard coconut frond stem.",
+     "Listen for the Sompogogungan (set of 6 to 7 hanging brass/bronze gongs: sanang, sasalakan, naanangong, hahambatan, hotungong, tontoongan, tatavag), Gandang (double-headed wooden drum laced with cane hoops and tuning pegs), Kulintangan (metallophone with 9 keys or chime of 8-9 knobbed gongs).",
+     "A dense, resonant metallic percussion tapestry driven by the deep, hollow strike of the gandang drum. The sompogogungan hanging gongs interlock in rapid, cascading patterns from the higher-pitched sasalakan down to the booming tatavag, punctuated by the metallic ping of the kulintangan chime."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Continuous interlocking pattern beginning on the gandang drum, followed successively by hanging gongs from sasalakan to tatavag, repeated without separate pieces."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear sinombiaka (baju sumazau), tailored from black cloth accented with gold braid.",
+     "Female dancers adorn their waists with the himpogot—a belt assembled from British trade dollar coins minted between 1895 and 1937—and wear the tangkong, consisting of three rows of small brass rings strung on rattan.",
+     "Male dancers wear the sigar, an intricate woven headcloth made by the Iranun people and acquired through Sama-Bajau trade networks."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Documented contemporary figures participating in or demonstrating the dance include Malaysian Queen Consort Tunku Azizah Aminah Maimunah Iskandariah during the 2023 Kembara Kenali Borneo tour in Ranau, medical assistant Norbert Andilah who performed it in protective equipment during the COVID-19 pandemic, and cultural delegations performing under royal patronage at Westminster Abbey in London.",
+     "Variants across Dusunic communities include the sumayau among the Lotud Dusun of Tuaran District, sazau among the Papar Kadazan, magarang among the Liwan Dusun of Tambunan District, mongigol among the Tindal Dusun of Kota Belud District, mongigol sumundai among the Rungus of Kota Marudu, and both mangalai and mongigol among the Tinagas Dusun across Ranau, Telupid, Beluran, and Kota Marudu.",
+     "Sumazau belongs to the traditional indigenous dance forms of the Dusunic-speaking peoples of northern Borneo."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sumazau is variant of Sumayau: Variant danced by the Lotud Dusun of Tuaran District.",
+     "Sumazau is variant of Sazau: Variant danced by the Kadazan of Papar District.",
+     "Sumazau is variant of Magarang: Variant performed by the Liwan Dusun of Tambunan District.",
+     "Sumazau is variant of Mongigol: Variant danced by the Tindal Dusun of Kota Belud District."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Historically performed in sacred rites such as magang after headhunting, rituals for spirits inhabiting skull collections (bangkavan), moginum ceremonies, and to honour the rice spirit during Kaamatan."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how the Kadazan-Dusun turn the flight of the eagle into an enduring community ritual danced to the pulse of ancient hanging gongs.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Continuous interlocking pattern beginning on the gandang drum, followed successively by hanging gongs from sasalakan to tatavag, repeated without separate pieces.",
+  "instruments": [
+   "Sompogogungan (set of 6 to 7 hanging brass/bronze gongs: sanang, sasalakan, naanangong, hahambatan, hotungong, tontoongan, tatavag)",
+   "Gandang (double-headed wooden drum laced with cane hoops and tuning pegs)",
+   "Kulintangan (metallophone with 9 keys or chime of 8-9 knobbed gongs)"
+  ],
+  "vocal_style": null,
+  "musical_form": "Continuous ostinato loop of interlocking gong and drum beats embellished by kulintangan melodic ornamentation.",
+  "mood": [
+   "hypnotic",
+   "interlocking",
+   "resonant",
+   "steady",
+   "ceremonial"
+  ],
+  "sound_description": "A dense, resonant metallic percussion tapestry driven by the deep, hollow strike of the gandang drum. The sompogogungan hanging gongs interlock in rapid, cascading patterns from the higher-pitched sasalakan down to the booming tatavag, punctuated by the metallic ping of the kulintangan chime.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Sumazau (Malaysia). Rhythm pattern: Continuous interlocking pattern beginning on the gandang drum, followed successively by hanging gongs from sasalakan to tatavag, repeated without separate pieces.. Instruments: Sompogogungan (set of 6 to 7 hanging brass/bronze gongs: sanang, sasalakan, naanangong, hahambatan, hotungong, tontoongan, tatavag), Gandang (double-headed wooden drum laced with cane hoops and tuning pegs), Kulintangan (metallophone with 9 keys or chime of 8-9 knobbed gongs). Form: Continuous ostinato loop of interlocking gong and drum beats embellished by kulintangan melodic ornamentation.. Mood: hypnotic, interlocking, resonant, steady, ceremonial. It should sound like this: A dense, resonant metallic percussion tapestry driven by the deep, hollow strike of the gandang drum. The sompogogungan hanging gongs interlock in rapid, cascading patterns from the higher-pitched sasalakan down to the booming tatavag, punctuated by the metallic ping of the kulintangan chime. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "wb9EE5QCW9w",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear sinombiaka (baju sumazau), tailored from black cloth accented with gold braid. Female dancers adorn their waists with the himpogot—a belt assembled from British trade dollar coins minted between 1895 and 1937—and wear the tangkong, consisting of three rows of small brass rings strung on rattan. Male dancers wear the sigar, an intricate woven headcloth made by the Iranun people and acquired through Sama-Bajau trade networks. Contemporary variations include modified sleeves and headcoverings conforming to Islamic modesty requirements. Performances take place in village squares, community halls, ritual venues, and official ceremonial platforms.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-11.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-DansePerformance-01.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKulintangan.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/KgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/KgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-11.jpg/1280px-KgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "CEphoto, Uwe Aranas / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-11.jpg",
+    "description": "Kg. Kuai Kandazon, Penampang, Sabah: traditional gongs, displayed in the House of Skulls of the Monsopiad Cultural Village. Those gongs were used during the seven day long Magang ceremony in May 1999. While the duration of the ceremony is traditionally of this duration, it was easy to get an entry in the Malaysia Book of Records. The Magang Ceremony is held when e.g. changing the location of skull"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/KgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-DansePerformance-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/KgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-DansePerformance-01.jpg/1280px-KgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-DansePerformance-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "CEphoto, Uwe Aranas / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKgKuaiKandazon_Sabah_Monsopiad-Cultural-Village-DansePerformance-01.jpg",
+    "description": "Kg. Kuai Kandazon, Penampang, Sabah: Members of Monsopiad Cultural Village during the performance of traditional danses"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kulintangan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Kulintangan.jpg/1280px-Kulintangan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Michelina Michael / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKulintangan.jpg",
+    "description": "Kulintangan adalah salah satu alat muzik tradisional yang biasa digunakan oleh masyarakat Kadazan Dusun di Sabah. Alat muzik ini terdiri daripada 8 atau 9 gong kecil untuk satu set."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Wikimania 2023 - Plenary - 19 August - Sazau by Wikeint and Manuk Lembukun Dances from Borneo.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Wikimania_2023_-_Plenary_-_19_August_-_Sazau_by_Wikeint_and_Manuk_Lembukun_Dances_from_Borneo.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimania 2023 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Gong & Sazau",
+    "url": "https://archive.org/details/GongSazau",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/my/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Gleaming silver British trade dollar coins on the himpogot belt",
+   "Six suspended bronze gongs struck in rapid rhythmic succession",
+   "Outstretched arms forming bird silhouettes against an open sky"
+  ],
+  "costume_notes": "Dancers wear sinombiaka (baju sumazau), tailored from black cloth accented with gold braid. Female dancers adorn their waists with the himpogot—a belt assembled from British trade dollar coins minted between 1895 and 1937—and wear the tangkong, consisting of three rows of small brass rings strung on rattan. Male dancers wear the sigar, an intricate woven headcloth made by the Iranun people and acquired through Sama-Bajau trade networks. Contemporary variations include modified sleeves and headcoverings conforming to Islamic modesty requirements. Performances take place in village squares, community halls, ritual venues, and official ceremonial platforms.",
+  "setting_notes": "Traditionally associated with sacred milestones, Sumazau was performed during post-headhunting magang rites, ceremonies for spirits residing in the bangkavan, healing rituals, and mortuary gatherings marking the 40th night after death. In agrarian and modern social life, it is performed throughout the Kaamatan harvest festival to honour the rice spirit, as well as during weddings and major civic receptions. The central arm-flapping posture symbolises the flight of an eagle soaring over harvest paddies.",
+  "map": {
+   "country": "Malaysia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sumazau",
+  "https://www.wikidata.org/wiki/Q12711153"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "c15ac4fae3be88574bcafcbf01a51c00baf07b7e7866d3f89dfd80328860cf20",
+ "hero_checked": "pass"
+}

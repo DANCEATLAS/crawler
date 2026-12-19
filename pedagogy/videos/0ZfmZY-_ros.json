@@ -1,0 +1,251 @@
+{
+ "youtube_id": "0ZfmZY-_ros",
+ "slug": "buchaechum-korea",
+ "dance": "Buchaechum",
+ "title": "My Husband Learns Korean Fan Dance For The First Time",
+ "channel": "SLICE n RICE",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-19T17:26:53Z",
+ "url": "https://www.youtube.com/watch?v=0ZfmZY-_ros",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher guides her husband through playful, step-by-step demonstrations, breaking down movements into manageable counts and sequences. She combines humorous encouragement with patient corrections to keep the lesson engaging and lighthearted.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teaser demonstration of the fan dance routine"
+   },
+   {
+    "t": "0:13",
+    "segment": "context",
+    "note": "Introduction of Buchae-chum and background of learning it in Korean school"
+   },
+   {
+    "t": "2:08",
+    "segment": "breakdown",
+    "note": "Demonstration of the fan dance routine before teaching"
+   },
+   {
+    "t": "3:02",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of the first movement sequence with counts"
+   },
+   {
+    "t": "3:33",
+    "segment": "breakdown",
+    "note": "Breakdown of the second partner choreography section"
+   },
+   {
+    "t": "4:07",
+    "segment": "breakdown",
+    "note": "Breakdown of the grand finale wave and butterfly footwork sequence"
+   },
+   {
+    "t": "5:39",
+    "segment": "full_demo",
+    "note": "Full performance in traditional hanbok attire"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5",
+  "cues": [
+   "Five times",
+   "Put your right leg out",
+   "Open"
+  ],
+  "metaphors": [
+   "like a butterfly"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 5
+  },
+  "common_mistakes": [
+   "Moving faster than the requested tempo",
+   "Losing track of hand coordination and footwork sequence"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Fan Opening and Tiptoe Step",
+    "counts": "1 to 5",
+    "description": "Opening fan above head and stepping with right leg"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstrations by the teacher",
+    "Humorous and encouraging partner dynamic"
+   ],
+   "what_hinders": [
+    "Fast transitions between complex fan shapes"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:19",
+    "text": "I only learned this one time when I was younger in my Korean school"
+   },
+   {
+    "t": "2:46",
+    "text": "So I'm going to show you the routine first and then I'm going to teach it to you"
+   },
+   {
+    "t": "3:53",
+    "text": "What are you even doing?"
+   },
+   {
+    "t": "4:20",
+    "text": "Slow and steady, you moving fans out or what?"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 302,
+    "end_s": 315,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates arm positions and counts out loud while facing front",
+    "viewpoint": "front, non-mirrored",
+    "cannot_infer": "exact weight distribution on tiptoes",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching traditional choreography through a lighthearted couple dynamic with home-crafted props and costume reveals"
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:46:42Z",
+  "window": {
+   "start_s": 108,
+   "end_s": 588,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "hana, dul, set / 1-2-3-4-5",
+    "steps": [
+     {
+      "t": "03:03",
+      "name": "Fan open",
+      "counts": "",
+      "feet": "weight on both feet, standing",
+      "body": "right hand opens fan in front of face"
+     },
+     {
+      "t": "03:07",
+      "name": "Leg extension",
+      "counts": "",
+      "feet": "extend right leg forward, toe pointed",
+      "body": "fan held up near head"
+     },
+     {
+      "t": "03:17",
+      "name": "Spin",
+      "counts": "1 to 5",
+      "feet": "stepping around in place",
+      "body": "spinning with fans held up in the air"
+     },
+     {
+      "t": "03:25",
+      "name": "Crouch",
+      "counts": "",
+      "feet": "kneeling down to the floor",
+      "body": "lowering body while bringing fans down"
+     },
+     {
+      "t": "03:36",
+      "name": "Circle and flutter",
+      "counts": "",
+      "feet": "stepping and turning",
+      "body": "making a circle with fans, fluttering and panning up"
+     },
+     {
+      "t": "04:08",
+      "name": "Grand finale wave",
+      "counts": "",
+      "feet": "standing, shifting weight",
+      "body": "waving fans in a slow, steady motion, then bringing them behind like butterfly wings"
+     }
+    ],
+    "pattern": "The routine is taught segment by segment: fan opening, leg extension, spin, crouch, circular fan movements, and a grand finale wave ending in a pose.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5",
+    "steps": [
+     {
+      "t": "3:04",
+      "name": "Fan opening",
+      "counts": "1-2",
+      "feet": "Standing still, feet apart",
+      "body": "Right hand opens fan, then left hand opens fan"
+     },
+     {
+      "t": "3:06",
+      "name": "Step out",
+      "counts": "3-4",
+      "feet": "Right foot steps forward, weight shifts to right foot",
+      "body": "Arms hold fans out to sides"
+     },
+     {
+      "t": "3:15",
+      "name": "Spin",
+      "counts": "1-2-3-4-5",
+      "feet": "Spinning on the spot",
+      "body": "Arms held high above head, fans open"
+     },
+     {
+      "t": "3:25",
+      "name": "Kneel",
+      "counts": "5",
+      "feet": "Right knee drops to floor",
+      "body": "Arms lower to sides"
+     },
+     {
+      "t": "4:25",
+      "name": "Butterfly",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side",
+      "body": "Fans held behind back, arms bent at elbows"
+     },
+     {
+      "t": "4:46",
+      "name": "Final pose",
+      "counts": "1-2",
+      "feet": "Right knee drops to floor",
+      "body": "Arms extend diagonally, fans open"
+     }
+    ],
+    "pattern": "The dance is a sequence of distinct movements that are performed in a specific order and then repeated.",
+    "cannot_tell": "The exact tempo of the music is not clear, and the feet are sometimes partially obscured by the long skirts of the hanbok.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

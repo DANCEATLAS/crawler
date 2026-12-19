@@ -29,14 +29,28 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Aragonaise",
   "wikidata_qid": "Q4783730",
   "unesco": false,
-  "hero_video_youtube_id": "t-UqyIYt9VI",
+  "hero_video_youtube_id": "qFG5zGlEfEI",
   "video_stack": [
    {
-    "youtube_id": "t-UqyIYt9VI",
+    "youtube_id": "qFG5zGlEfEI",
     "role": "hero",
-    "title": "Aragonaise from Le Cid by Jules Massenet | Piano Pieces for Children | Piano Demo",
-    "channel": "Piano Demo",
+    "title": "Stuudio ArteFlamenco  Carmen suite Aragonaise  Koreograafia Maria Rääk",
+    "channel": "Stuudio Arte Flamenco",
     "hd": true
+   },
+   {
+    "youtube_id": "1zWzMlvGy3E",
+    "role": "rendition",
+    "title": "Aragonaise from \"Carmen\": Georges Bizet, arr. by Richard Meyer",
+    "channel": "Mindy Yun",
+    "hd": true
+   },
+   {
+    "youtube_id": "RViXoWPYWl8",
+    "role": "rendition",
+    "title": "Aragonaise Dance from Carmen",
+    "channel": "Z Escudero",
+    "hd": false
    }
   ],
   "tier": "needs_curation",
@@ -45,10 +59,10 @@
   "qc_score": 7.85,
   "last_researched_at": "2026-11-21T18:59:24Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-01T00:02:56Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:09:09Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -61,7 +75,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -105,10 +119,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -118,6 +128,6 @@
    }
   ]
  },
- "fingerprint": "5626e883c23d4b16",
- "updated": "2026-12-01"
+ "fingerprint": "7891ce6da5cfb9f1",
+ "updated": "2026-12-19"
 }

@@ -1,0 +1,68 @@
+{
+ "youtube_id": "dfvDJapWU7Q",
+ "slug": "dekhni-goa",
+ "dance": "Dekhni (Deknni)",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:58:18Z",
+ "url": "https://www.youtube.com/watch?v=dfvDJapWU7Q",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "on a brightly lit outdoor stage at a cultural festival or folk dance event, with a painted backdrop depicting houses and large decorative figures",
+  "dancers": "group of around eight female dancers in colorful sarees, joined briefly by two male actors/dancers",
+  "formation_and_space": "a line across the stage moving laterally, turning, and spreading out in pairs or individuals",
+  "posture": "upright with straight backs, upright head, and slightly bent knees during stepping and squatting",
+  "footwork": "light stepping from side to side, tapping heels or toes on the beat, and pivoting",
+  "arms_and_hands": "arms held out at waist height or overhead, fingers often holding small lamps (diyas), moving fluidly to the rhythm",
+  "hips_and_torso": "gentle swaying of the hips and upper torso matching the side-to-side steps",
+  "partnering": "none; dancers move independently or in parallel lines, occasionally facing each other",
+  "levels_jumps_turns": "standing and deep squatting movements to the floor, gentle turns",
+  "costume_and_props": "traditional colorful sarees draped in Nauvari style, with flower garlands in hair, necklaces, bangles, and holding small glowing lamps (diyas)",
+  "cannot_infer": "exact foot placement and rapid toe-heel nuances are obscured by stage distance and lighting",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "keyboard",
+    "bass guitar",
+    "percussion / cajon"
+   ],
+   "vocals": "chorus and lead vocals",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 22,
+    "end_s": 27,
+    "what": "dancers step sideways in a line holding lit lamps in their hands while swaying arms"
+   },
+   {
+    "start_s": 105,
+    "end_s": 109,
+    "what": "dancers simultaneously squat down to the floor while holding lamps and rise back up"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:40Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the Goan folk dance Dekhni.",
+    "why": "The video features female dancers in traditional sarees holding lamps, performing the narrative-based movements and musical style characteristic of the Goan Dekhni dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

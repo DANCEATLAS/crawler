@@ -244,7 +244,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -284,15 +284,57 @@
     "label": "a hero video that passed the vision check"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "fOMmwVfG-To",
+   "url": "https://www.youtube.com/watch?v=fOMmwVfG-To",
+   "title": "How to Learn Somali Dance | Niiko cusub 2026 | easiest way to learn african dance 🕺 ",
+   "channel": "Washamsi family",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Somali",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Demonstration of Niiko dance in an outdoor setting."
+    }
+   ],
+   "teacher_style": "The video presents a collection of short clips of people dancing outdoors and indoors without verbal instruction or breakdown. It functions as a performance or demonstration reel rather than a step-by-step tutorial.",
+   "distinctive_method": "Music video montage format without tutorial narration.",
+   "what_works": [
+    "Clear visual demonstrations of the dance movement in various settings."
+   ],
+   "what_hinders": [
+    "No verbal instruction, breakdown, or counts are provided in the video."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 21,
+     "topic": "movement",
+     "observation": "Dancer walking and performing hip movements outdoors",
+     "viewpoint": "back and front",
+     "cannot_infer": "exact footwork",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -302,6 +344,6 @@
   "polished": false,
   "file": "episodes/niiko.json"
  },
- "fingerprint": "44f13800b874e1f3",
- "updated": "2026-12-18"
+ "fingerprint": "cac60c7a9d3503f3",
+ "updated": "2026-12-19"
 }

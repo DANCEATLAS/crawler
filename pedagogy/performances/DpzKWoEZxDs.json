@@ -1,0 +1,71 @@
+{
+ "youtube_id": "DpzKWoEZxDs",
+ "slug": "lazgi-uzbekistan",
+ "dance": "Lazgi (Khorezm Dance)",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:56:36Z",
+ "url": "https://www.youtube.com/watch?v=DpzKWoEZxDs",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor courtyard of a historic site in Uzbekistan, with tourists watching",
+  "dancers": "8 men, group",
+  "formation_and_space": "initially a raised platform, then moving into a loose formation on the ground",
+  "posture": "upright torso, knees bent, weight shifts between legs",
+  "footwork": "rhythmic stepping, often on the beat, with some quick, intricate footwork that is hard to see clearly",
+  "arms_and_hands": "arms are held in various positions, often raised or extended, with expressive hand movements",
+  "hips_and_torso": "some torso movement and subtle hip shifts, but generally controlled",
+  "partnering": "none",
+  "levels_jumps_turns": "jumps, squats, and turns are incorporated",
+  "costume_and_props": "some dancers wear black tracksuits and traditional hats, others wear traditional robes over white shirts and trousers",
+  "cannot_infer": "the fast pace and camera movements make it difficult to see the exact footwork and weight transfer",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "flute"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "dancers on a raised platform perform synchronized arm movements and rhythmic steps"
+   },
+   {
+    "start_s": 28,
+    "end_s": 35,
+    "what": "two dancers in traditional robes perform a sequence of jumps and turns while others follow"
+   },
+   {
+    "start_s": 106,
+    "end_s": 115,
+    "what": "dancers perform a series of squats and jumps, emphasizing the rhythmic nature of the dance"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:56Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of men performing the traditional Khorezm Lazgi dance.",
+    "why": "The video features the characteristic rhythmic steps, arm movements, and energetic style associated with the Khorezm Lazgi dance performed by men.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

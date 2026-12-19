@@ -1,0 +1,137 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "frantically moving arms",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "moving through the village ending at a tree",
+      "hips_and_torso": "frantically moving hips and forcefully shaking the body",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "solo dancer accompanied by a group of women and musicians",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Walking or dancing through the village dressed in tattered rags",
+          "name": "Ragged village traversal"
+        },
+        {
+          "description": "Changing out of tattered clothes and burying them at the base of a tree",
+          "name": "Tree burial ritual"
+        }
+      ],
+      "tempo_feel": "begins slowly and progressively speeds up",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "djembe",
+        "balafon",
+        "kora",
+        "bell",
+        "rattles",
+        "horns"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "triumph",
+        "energetic",
+        "delirious joy",
+        "rejuvenation"
+      ],
+      "musical_form": "call and response / traditional rhythm progression",
+      "reference_recordings": [],
+      "rhythm_pattern": "brisk and rhythmic",
+      "sound_description": "A brisk percussion foundation driven by the djembe, layered with the metallic counter-rhythm of a bell and accompanied by vocal ululations.",
+      "tempo_bpm": "",
+      "vocal_style": "ululations and singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Cautious initial body movement",
+        "Progressive speed increase as pounding intensifies",
+        "Forceful shaking of the body",
+        "Frantic movement of hips, arms, and legs"
+      ],
+      "formation": "Group of women accompanying the primary dancer traversing the village",
+      "level_notes": "High intensity physical endurance required",
+      "rhythm": "Brisk and rhythmic djembe pattern with contrasting bell accompaniment"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "e5a7237d3b57a4bf6d40fc0cb2c477b10ccf29c0baa25fca5821602b96c63251",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact regional variations in song lyrics and tree burial rites across different Malinke communities in Guinea? Evidence needed: Ethnomusicological field recordings and detailed anthropological monographs from the Kankan region."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:moribayassa-guinea",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Moribayassa",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "335382ad0220a424",
+      "next_evidence": "Ethnomusicological field recordings and detailed anthropological monographs from the Kankan region.",
+      "question": "What are the exact regional variations in song lyrics and tree burial rites across different Malinke communities in Guinea?",
+      "source": "https://en.wikipedia.org/wiki/Moribayassa",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources mention general regional traditions but lack specific textual breakdowns of the songs and ritual variations."
+    }
+  ],
+  "research_file": "research_results/moribayassa-guinea.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "moribayassa-guinea",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Moribayassa",
+    "https://www.wikidata.org/wiki/Q3324074",
+    "https://fr.wikipedia.org/wiki/Moribayassa"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

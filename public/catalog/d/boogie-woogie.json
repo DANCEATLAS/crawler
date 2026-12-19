@@ -80,23 +80,172 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "published",
     "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "hCYSITp-qhg",
+   "url": "https://www.youtube.com/watch?v=hCYSITp-qhg",
+   "title": "SWING DANCE CLASS - Boogie Woogie 1",
+   "channel": "Dimitri & Alexsia",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / quick-quick-slow-slow",
+   "parts": [
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "intro",
+     "note": "Welcome to the first boogie woogie beginner course"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "breakdown",
+     "note": "Explanation of the bounce"
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "breakdown",
+     "note": "Breakdown of leader step shifts"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Demonstration of leader steps from front and back"
+    },
+    {
+     "t": "2:41",
+     "seconds": 161,
+     "segment": "breakdown",
+     "note": "Explanation of follower role and opposite direction"
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "music_practice",
+     "note": "Leader and follower steps together with bounce"
+    },
+    {
+     "t": "5:31",
+     "seconds": 331,
+     "segment": "breakdown",
+     "note": "Introduction of the triple step"
+    },
+    {
+     "t": "7:36",
+     "seconds": 456,
+     "segment": "recap",
+     "note": "Review of basic boogie woogie steps in couple"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Bounce",
+     "counts": "5-6-7-8",
+     "description": "Rhythm bounce from ankle, knee, and hips with straight back."
+    },
+    {
+     "name": "Rock step",
+     "counts": "1-2 / quick-quick",
+     "description": "Weight shift from left to right foot."
+    },
+    {
+     "name": "Triple step",
+     "counts": "in and out",
+     "description": "Weight changes moving in and out with triple action."
+    }
+   ],
+   "cues": [
+    "Bounce",
+    "Rock step",
+    "Step step",
+    "In and out"
+   ],
+   "images": [
+    "The rhythm of the music that travel on our body"
+   ],
+   "common_mistakes": [
+    "Bending the back instead of keeping it straight in frame"
+   ],
+   "teacher_style": "Dimitri and Alexsia teach as a duo, taking turns explaining leader and follower roles with structured breakdowns. They use verbal repetition and demonstrate from multiple angles to ensure clarity.",
+   "distinctive_method": "Breaking down the partner dance into independent solo footwork drills for leaders and followers before connecting.",
+   "what_works": [
+    "Clear separation between leader and follower instructions",
+    "Close-up footwork demonstrations from front and back angles"
+   ],
+   "what_hinders": [
+    "Slightly accented English making some phrasing hard to catch"
+   ],
+   "evidence": [
+    {
+     "start_s": 45,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Instructor demonstrates knee and ankle flexion for the bounce.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 217,
+     "end_s": 226,
+     "topic": "movement",
+     "observation": "Close-up of footwork showing rock step from front angle.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "subtle weight shifts on soles",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 230,
+     "end_s": 240,
+     "topic": "movement",
+     "observation": "Close-up of footwork showing rock step from back angle.",
+     "viewpoint": "back view, unknown if mirrored",
+     "cannot_infer": "precise muscular engagement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 300,
+     "end_s": 308,
+     "topic": "movement",
+     "observation": "Follower footwork demonstrated from front angle.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "full body posture alignment",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 313,
+     "end_s": 328,
+     "topic": "movement",
+     "observation": "Follower footwork demonstrated from back angle.",
+     "viewpoint": "back view, unknown if mirrored",
+     "cannot_infer": "weight transfer speed",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "krlwzuCQvM4",
@@ -160,6 +309,6 @@
    }
   }
  ],
- "fingerprint": "0e864ab8bae34f55",
- "updated": "2026-12-02"
+ "fingerprint": "d835ffb8fada68ae",
+ "updated": "2026-12-19"
 }

@@ -695,6 +695,117 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "yL5yo5tk9Vo",
+   "url": "https://www.youtube.com/watch?v=yL5yo5tk9Vo",
+   "title": "Cotton Eye Joe beginner line dance lesson with Kyle (Modern Version)",
+   "channel": "Urban Cowboy Line Dancing",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Teacher introduces the dance called Cotton-Eyed Joe."
+    },
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the right side steps."
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the left side steps."
+    },
+    {
+     "t": "1:39",
+     "seconds": 99,
+     "segment": "slow_practice",
+     "note": "Teacher runs through the dance three times in a row at a moderate pace."
+    },
+    {
+     "t": "2:38",
+     "seconds": 158,
+     "segment": "layering",
+     "note": "Teacher demonstrates optional bounce variations."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "layering",
+     "note": "Teacher demonstrates optional turn variations."
+    },
+    {
+     "t": "3:51",
+     "seconds": 231,
+     "segment": "recap",
+     "note": "Teacher does a final practice with turns included."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Heel Heel Toe Toe",
+     "counts": "1-2-3-4",
+     "description": "Tap right heel twice, then tap right toe twice."
+    },
+    {
+     "name": "Out Front Out Back",
+     "counts": "5-6-7-8",
+     "description": "Tap right foot out to the side, across front, out to the side, and back."
+    },
+    {
+     "name": "Grapevine Right",
+     "counts": "1-2-3-4",
+     "description": "Step right, cross behind with left, step right, and clap."
+    }
+   ],
+   "cues": [
+    "heel heel toe toe",
+    "out front out back",
+    "right left right clap",
+    "left right left clap"
+   ],
+   "teacher_style": "The teacher breaks down the line dance step-by-step from the back, demonstrating both the right and left sides clearly. He adds optional variations like bounces and turns while keeping a steady counting rhythm.",
+   "distinctive_method": "Teaching the full sequence on the right side first, then repeating the exact same sequence on the left side before practicing them together.",
+   "what_works": [
+    "Breaking down the right and left sides separately before combining them",
+    "Gradually increasing the tempo and adding variations at the end"
+   ],
+   "what_hinders": [
+    "Only teaching facing the back wall throughout the video"
+   ],
+   "evidence": [
+    {
+     "start_s": 8,
+     "end_s": 35,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates footwork slowly from the back facing the wall.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact weight distribution on the floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 36,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher demonstrates grapevine steps to the right and left with a clap.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "upper body posture details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -771,6 +882,6 @@
   ],
   "file": "episodes/cotton-eyed-joe.json"
  },
- "fingerprint": "de18cece830fbcb0",
- "updated": "2026-12-18"
+ "fingerprint": "1694806abd345461",
+ "updated": "2026-12-19"
 }

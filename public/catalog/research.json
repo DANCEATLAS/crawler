@@ -3,31 +3,31 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 144,
-  "read": 115,
+  "read": 120,
   "next": 6,
   "waiting": 4,
-  "thin": 19,
+  "thin": 14,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 56,
-  "papers": 72,
-  "papers_shown": 72,
-  "findings_checked": 536,
+  "owner_read": 61,
+  "papers": 75,
+  "papers_shown": 75,
+  "findings_checked": 557,
   "searches": 58,
-  "searches_asked": 38
+  "searches_asked": 39
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "dancing_and_feeling_less_alone",
-  "what_keeps_people_from_dancing",
-  "a_first_step_for_a_person_who_does_not_move",
-  "moving_in_a_heavy_body",
-  "speaking_without_pressure",
-  "one_habit_opens_the_door_to_others"
+  "online_dance_learning",
+  "teacher_enthusiasm",
+  "self_compassion",
+  "human_tutoring",
+  "adaptive_tutors",
+  "virtual_coaches"
  ],
  "groups": [
   {
@@ -3022,54 +3022,241 @@
     {
      "key": "dancing_and_feeling_less_alone",
      "name": "dancing and feeling less alone",
-     "state": "next",
+     "state": "read",
      "tags": [
       "social_connection"
+     ],
+     "on": "2026-12-19",
+     "principle": "Dance movement therapy and group-based exercise programs can significantly decrease loneliness in older adults, though program features like social support and stress reduction are key mechanisms.",
+     "when_it_does_not_apply": "Long-term dance movement therapy effects require maintaining persistent levels of activity with adequate intensity and duration.",
+     "findings": [
+      {
+       "finding": "The dance movement therapy group showed significant decreases in depression, loneliness, and negative mood among older adults with mild dementia.",
+       "quote": "The DMT group showed significant decreases in depression, loneliness, and negative mood (d = 0.33-0.42, p",
+       "source": "https://europepmc.org/article/MED/30496547"
+      },
+      {
+       "finding": "Group-based exercise interventions including dance resulted in increased perceived social support and decreased stress and perceived loneliness among 247 older adults.",
+       "quote": "Perceived social support increased ( p = 0.003), while stress ( p p = 0.001) decreased over the intervention.",
+       "source": "https://europepmc.org/article/MED/28487648"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/30496547",
+       "title": "Psychophysiological Effects of Dance Movement Therapy and Physical Exercise on Older Adults With Mild Dementia: A Randomized Controlled Trial",
+       "authors": "Ho RTH, Fong TCT, Chan WC, Kwan JSK, Chiu PKC, Yau JCY, Lam LCW.",
+       "year": "2020",
+       "journal": "The journals of gerontology. Series B, Psychological sciences and social sciences"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/28487648",
+       "title": "Regional Brain Volumes Moderate, but Do Not Mediate, the Effects of Group-Based Exercise Training on Reductions in Loneliness in Older Adults",
+       "authors": "Ehlers DK, Daugherty AM, Burzynska AZ, Fanning J, Awick EA, Chaddock-Heyman L, Kramer AF, McAuley E.",
+       "year": "2017",
+       "journal": "Frontiers in aging neuroscience"
+      }
      ]
     },
     {
      "key": "what_keeps_people_from_dancing",
      "name": "what keeps people from dancing",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "dance_is_for_everyone",
       "normalise_mistakes"
-     ]
+     ],
+     "on": "2026-12-19"
     },
     {
      "key": "a_first_step_for_a_person_who_does_not_move",
      "name": "a first step for a person who does not move",
-     "state": "next",
+     "state": "read",
      "tags": [
       "quick_win",
       "regression"
+     ],
+     "on": "2026-12-19",
+     "principle": "Replacing small amounts of sitting time with light physical activity is beneficially associated with metabolic health and blood glucose markers for adults.",
+     "findings": [
+      {
+       "finding": "In a cross-sectional analysis of 1,937 adults, replacing sedentary behavior with light-intensity physical activity was associated with more favorable outcomes for diabetes risk markers.",
+       "quote": "For diabetes risk markers, replacing SB with LIPA was associated with more favorable outcomes.",
+       "source": "https://europepmc.org/article/MED/26461112"
+      },
+      {
+       "finding": "In a study of 173 adults (67 men and 106 women with a mean age of 53.3 years), objectively measured light-intensity physical activity was negatively and significantly associated with 2-h plasma glucose.",
+       "quote": "light-intensity activity time (b = -0.25, -0.45 to -0.06, P = 0.012) and moderate- to vigorous-intensity activity time (b = -1.07, -1.77 to -0.37, P = 0.003) were negatively associated.",
+       "source": "https://europepmc.org/article/MED/17473059"
+      },
+      {
+       "finding": "Substitute light-intensity activity for sedentary time as a practical preventive strategy to reduce health risks.",
+       "quote": "suggest that substituting light-intensity activity for television viewing or other sedentary time may be a practical and achievable preventive strategy to reduce the risk of type 2 diabetes and cardiovascular disease.",
+       "source": "https://europepmc.org/article/MED/17473059"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/26461112",
+       "title": "Combined Effects of Time Spent in Physical Activity, Sedentary Behaviors and Sleep on Obesity and Cardio-Metabolic Health Markers: A Novel Compositional Data Analysis Approach",
+       "authors": "Chastin SF, Palarea-Albaladejo J, Dontje ML, Skelton DA.",
+       "year": "2015",
+       "journal": "PloS one"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/17473059",
+       "title": "Objectively measured light-intensity physical activity is independently associated with 2-h plasma glucose",
+       "authors": "Healy GN, Dunstan DW, Salmon J, Cerin E, Shaw JE, Zimmet PZ, Owen N.",
+       "year": "2007",
+       "journal": "Diabetes care"
+      }
      ]
     },
     {
      "key": "moving_in_a_heavy_body",
      "name": "moving in a heavy body",
-     "state": "next",
+     "state": "read",
      "tags": [
       "body_adaptation",
       "dance_is_for_everyone"
+     ],
+     "on": "2026-12-19",
+     "principle": "For adults with higher BMI, physical activity and weight management are hindered by motivation barriers, mental health declines, and weight stigma, but supported by high autonomous motivation, self-efficacy, and enjoyable, low-cost, group-based activities.",
+     "findings": [
+      {
+       "finding": "UK adults with higher BMI reported more barriers to weight management, including motivation and control problems during the COVID-19 lockdown.",
+       "quote": "A large number of participants reported negative changes in eating and physical activity behavior (e.g. 56% reported snacking more frequently) and experiencing barriers to weight management (e.g. problems with motivation and control around food) compared to before lockdown. These trends were particularly pronounced amo",
+       "source": "https://europepmc.org/article/MED/33038479"
+      },
+      {
+       "finding": "Higher autonomous motivation, self-efficacy, and use of self-regulation skills emerged as significant predictors of physical activity outcomes in obesity interventions.",
+       "quote": "For physical activity, significant putative mediators were high autonomous motivation, self-efficacy, and use of self-regulation skills.",
+       "source": "https://europepmc.org/article/MED/25907778"
+      },
+      {
+       "finding": "Older adults may be encouraged to increase physical activities through lower costs, higher enjoyment, group-based activities, and raised self-efficacy.",
+       "quote": "Older people may be encouraged to increase their activities if influenced by clinicians, family or friends, keeping costs low and enjoyment high, facilitating group-based activities and raising self-efficacy for exercise.",
+       "source": "https://europepmc.org/article/MED/26936444"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/33038479",
+       "title": "Obesity, eating behavior and physical activity during COVID-19 lockdown: A study of UK adults",
+       "authors": "Robinson E, Boyland E, Chisholm A, Harrold J, Maloney NG, Marty L, Mead BR, Noonan R, Hardman CA.",
+       "year": "2021",
+       "journal": "Appetite"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/25907778",
+       "title": "Successful behavior change in obesity interventions in adults: a systematic review of self-regulation mediators",
+       "authors": "Teixeira PJ, Carraça EV, Marques MM, Rutter H, Oppert JM, De Bourdeaudhuij I, Lakerveld J, Brug J.",
+       "year": "2015",
+       "journal": "BMC medicine"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/26936444",
+       "title": "Physical activity in older age: perspectives for healthy ageing and frailty",
+       "authors": "McPhee JS, French DP, Jackson D, Nazroo J, Pendleton N, Degens H.",
+       "year": "2016",
+       "journal": "Biogerontology"
+      }
      ]
     },
     {
      "key": "speaking_without_pressure",
      "name": "speaking without pressure",
-     "state": "next",
+     "state": "read",
      "tags": [
       "autonomy",
       "rest_and_kindness"
+     ],
+     "on": "2026-12-19",
+     "principle": "Motivational interviewing uses empathetic, autonomy-supportive, person-centered conversation to help people explore ambivalence and find their own reasons for physical activity and healthy behavior change.",
+     "findings": [
+      {
+       "finding": "Motivational interviewing helps families identify their own motivation for making change regarding nutrition and physical activity.",
+       "quote": "patient-centered counseling techniques such as motivational interviewing, which helps families identify their own motivation for making change.",
+       "source": "https://europepmc.org/article/MED/18055651"
+      },
+      {
+       "finding": "Autonomy-supportive and person-centred methods as in Motivational Interviewing, along with goal setting and feedback, explained all of the between-study variations in effects at long term in a systematic review of 48 studies of overweight and obese adults.",
+       "quote": "Autonomy supportive and person-centred methods as in Motivational Interviewing, the BCTs goal setting of behaviour, and receiving feedback on the outcome of behaviour, explained all of the between study variations in effects at long term.",
+       "source": "https://europepmc.org/article/MED/28351367"
+      },
+      {
+       "finding": "Weight stigma and shame do not motivate positive weight loss, but instead contribute to decreased physical activity, binge eating, and social isolation.",
+       "quote": "Weight stigma is often propagated and tolerated in society because of beliefs that stigma and shame will motivate people to lose weight. However, rather than motivating positive change, this stigma contributes to behaviors such as binge eating, social isolation, avoidance of health care services, decreased physical act",
+       "source": "https://europepmc.org/article/MED/29158228"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/18055651",
+       "title": "Expert committee recommendations regarding the prevention, assessment, and treatment of child and adolescent overweight and obesity: summary report",
+       "authors": "Barlow SE, Expert Committee.",
+       "year": "2007",
+       "journal": "Pediatrics"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/28351367",
+       "title": "Effective behaviour change techniques for physical activity and healthy eating in overweight and obese adults; systematic review and meta-regression analyses",
+       "authors": "Samdal GB, Eide GE, Barth T, Williams G, Meland E.",
+       "year": "2017",
+       "journal": "The international journal of behavioral nutrition and physical activity"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/29158228",
+       "title": "Stigma Experienced by Children and Adolescents With Obesity",
+       "authors": "Pont SJ, Puhl R, Cook SR, Slusser W, SECTION ON OBESITY, OBESITY SOCIETY.",
+       "year": "2017",
+       "journal": "Pediatrics"
+      }
      ]
     },
     {
      "key": "one_habit_opens_the_door_to_others",
      "name": "one habit opens the door to others",
-     "state": "next",
+     "state": "read",
      "tags": [
       "reason_to_return",
       "long_road"
+     ],
+     "on": "2026-12-19",
+     "principle": "Research on multiple health behavior change shows mixed evidence regarding whether taking up physical activity reliably carries over to other healthy habits.",
+     "when_it_does_not_apply": "Evidence on multiple health behavior changes shows that carry-over effects between physical activity and other health habits are inconsistent, particularly among youth.",
+     "findings": [
+      {
+       "finding": "Findings were largely disappointing for studies of diet and physical activity, particularly with youth.",
+       "quote": "Findings were largely disappointing for studies of diet and physical activity, particularly with youth.",
+       "source": "https://europepmc.org/article/MED/24358034"
+      },
+      {
+       "finding": "In a study of 410 colorectal cancer survivors, a health coaching intervention targeting multiple behaviors found significant improvements at 12 months for moderate physical activity, body mass index, and certain dietary fats.",
+       "quote": "At 12 months, significant intervention effects were observed for moderate physical activity (28.5 minutes; P = .003), body mass index (-0.9 kg/m(2); P = .001), energy from total fat (-7.0%; P = .006), and energy from saturated fat (-2.8%; P = .016).",
+       "source": "https://europepmc.org/article/MED/23690410"
+      },
+      {
+       "finding": "In the same intervention with colorectal cancer survivors, no significant group differences were found at 6 or 12 months for several other health behaviors and outcomes including fruit, fiber, or alcohol intake, or smoking.",
+       "quote": "No significant group differences were found at 6 or 12 months for HRQoL, cancer-related fatigue, fruit, fiber, or alcohol intake, or smoking.",
+       "source": "https://europepmc.org/article/MED/23690410"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/24358034",
+       "title": "A Review of Multiple Health Behavior Change Interventions for Primary Prevention",
+       "authors": "Prochaska JJ, Prochaska JO.",
+       "year": "2011",
+       "journal": "American journal of lifestyle medicine"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/23690410",
+       "title": "Effects of a telephone-delivered multiple health behavior change intervention (CanChange) on health and behavioral outcomes in survivors of colorectal cancer: a randomized controlled trial",
+       "authors": "Hawkes AL, Chambers SK, Pakenham KI, Patrao TA, Baade PD, Lynch BM, Aitken JF, Meng X, Courneya KS.",
+       "year": "2013",
+       "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology"
+      }
      ]
     }
    ]
@@ -3274,7 +3461,7 @@
     {
      "key": "online_dance_learning",
      "name": "online dance learning",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "split_screen",
       "mirror_view",
@@ -5055,7 +5242,7 @@
     {
      "key": "teacher_enthusiasm",
      "name": "teacher enthusiasm",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "fun_and_energy"
      ],
@@ -5967,7 +6154,7 @@
     {
      "key": "self_compassion",
      "name": "self compassion",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "rest_and_kindness",
       "normalise_mistakes"
@@ -6202,7 +6389,7 @@
     {
      "key": "human_tutoring",
      "name": "human tutoring",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "checks_in",
       "regression",
@@ -6213,7 +6400,7 @@
     {
      "key": "adaptive_tutors",
      "name": "adaptive tutors",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "checks_in",
       "regression",
@@ -6224,7 +6411,7 @@
     {
      "key": "virtual_coaches",
      "name": "virtual coaches",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "checks_in",
       "reason_to_return"
@@ -6388,6 +6575,129 @@
   }
  ],
  "papers": [
+  {
+   "key": "paper-med-20356643",
+   "title": "Differences in motor learning success are associated with differences in M1 excitability",
+   "on": "2026-12-19",
+   "tags": [
+    "recap_and_practice_plan"
+   ],
+   "authors": "Smyth C, Summers JJ, Garry MI.",
+   "year": "2010",
+   "journal": "Human movement science",
+   "url": "https://europepmc.org/article/MED/20356643",
+   "cited_by": 56,
+   "principle": "Reducing augmented feedback frequency during practice enhances memory consolidation and long-term retention of motor skills compared to giving feedback after every trial.",
+   "for_the_teacher": [
+    "Withhold feedback on a portion of the practice trials rather than providing it after every single attempt to improve long-term retention."
+   ],
+   "findings": [
+    {
+     "finding": "Reducing augmented feedback scheduling leads to better retention performance.",
+     "quote": "The 50% FB group performed better at retention than the 100% FB group, indicative of enhanced learning due to reduced FB scheduling.",
+     "source": "https://europepmc.org/article/MED/20356643"
+    },
+    {
+     "finding": "Elevated motor cortex excitability is associated with the retention phase of motor learning.",
+     "quote": "the 50% FB group had elevated M1 excitability at retention, suggesting M1 involvement in the consolidation of learning.",
+     "source": "https://europepmc.org/article/MED/20356643"
+    },
+    {
+     "finding": "Motor skill acquisition is accompanied by a decrease in intracortical inhibition.",
+     "quote": "Reduced SICI following practice suggests a reduction of intracortical inhibition during motor skill acquisition.",
+     "source": "https://europepmc.org/article/MED/20356643"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/20356643",
+     "title": "Differences in motor learning success are associated with differences in M1 excitability",
+     "authors": "Smyth C, Summers JJ, Garry MI.",
+     "year": "2010",
+     "journal": "Human movement science"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-22973257",
+   "title": "The effects of self-controlled video feedback on the learning of the basketball set shot",
+   "on": "2026-12-19",
+   "tags": [
+    "autonomy",
+    "self_check"
+   ],
+   "authors": "Aiken CA, Fairbrother JT, Post PG.",
+   "year": "2012",
+   "journal": "Frontiers in psychology",
+   "url": "https://europepmc.org/article/MED/22973257",
+   "cited_by": 56,
+   "principle": "Allowing learners to choose when they receive video feedback helps them learn motor skills better.",
+   "for_the_teacher": [
+    "Allow learners to decide when they want to view video feedback of their performance during practice."
+   ],
+   "findings": [
+    {
+     "finding": "Giving learners control over video feedback helps them acquire motor skills more effectively.",
+     "quote": "Allowing learners to control some aspect of instructional support (e.g., augmented feedback) appears to facilitate motor skill acquisition.",
+     "source": "https://europepmc.org/article/MED/22973257"
+    },
+    {
+     "finding": "Self-controlled video feedback provides learning benefits even without extra attentional cues.",
+     "quote": "Importantly, however, the results indicated that SC video feedback conferred a learning benefit without the provision of explicit additional attentional cueing.",
+     "source": "https://europepmc.org/article/MED/22973257"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/22973257",
+     "title": "The effects of self-controlled video feedback on the learning of the basketball set shot",
+     "authors": "Aiken CA, Fairbrother JT, Post PG.",
+     "year": "2012",
+     "journal": "Frontiers in psychology"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-12453791",
+   "title": "Augmented Feedback Presented in a Virtual Environment Accelerates Learning of a Difficult Motor Task",
+   "on": "2026-12-19",
+   "tags": [
+    "mirror_view",
+    "demo_first",
+    "self_check"
+   ],
+   "authors": "Todorov E, Shadmehr R, Bizzi E.",
+   "year": "1997",
+   "journal": "Journal of motor behavior",
+   "url": "https://europepmc.org/article/MED/12453791",
+   "cited_by": 107,
+   "principle": "Practicing complex motor skills using virtual augmented feedback that directs attention to essential details accelerates learning and transfers effectively to real-world tasks.",
+   "for_the_teacher": [
+    "Focus the learner's attention on a minimal set of movement details that are most relevant to the task."
+   ],
+   "when_it_does_not_apply": "When a critical component of the virtual environment is removed, subjects show no transfer to the real task.",
+   "findings": [
+    {
+     "finding": "Augmented feedback is most effective when it directs the learner's attention specifically to the most important movement details.",
+     "quote": "Augmented feedback focused the attention of the subject on a minimum set of movement details that were most relevant to the task",
+     "source": "https://europepmc.org/article/MED/12453791"
+    },
+    {
+     "finding": "Practicing with an expert's trajectory in a virtual environment helps learners build a foundation that transfers to real-world performance.",
+     "quote": "Kinematic analysis indicated that practice with the expert's trajectory served as a basis for performance on the real-world task",
+     "source": "https://europepmc.org/article/MED/12453791"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/12453791",
+     "title": "Augmented Feedback Presented in a Virtual Environment Accelerates Learning of a Difficult Motor Task",
+     "authors": "Todorov E, Shadmehr R, Bizzi E.",
+     "year": "1997",
+     "journal": "Journal of motor behavior"
+    }
+   ]
+  },
   {
    "key": "paper-med-31795815",
    "title": "Real-time feedback by wearables in running: Current approaches, challenges and suggestions for improvements",
@@ -9445,6 +9755,6 @@
    ]
   }
  ],
- "fingerprint": "babab528e902a30b",
- "updated": "2026-12-18"
+ "fingerprint": "13b1e915eccd52f7",
+ "updated": "2026-12-19"
 }

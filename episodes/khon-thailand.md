@@ -1,6 +1,6 @@
 # Khon — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -121,7 +121,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume the foundational grounded stance with flexed knees and aligned spine
 NARRATION: Step 2: Perform codified head gestures, such as shaking the head sideways to signify refusal
 NARRATION: Drill: Practice the torso and shoulder posture of court drama
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -189,7 +189,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume the foundational grounded stance with flexed knees and aligned spine
 NARRATION: Step 2: Perform codified head gestures, such as shaking the head sideways to signify refusal
 NARRATION: Drill: Rehearse the deep-knee martial stance of the demon warrior
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -260,7 +260,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute character-specific physical vocabulary using synchronized movements of the neck, shoulders, and arms
 NARRATION: Step 2: Practice Vanara acrobatic drills including back flips and agile postures for monkey roles
 NARRATION: Drill: Execute the Vanara back flip and landing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 78 tutorial(s) of the classical-court family studied · videos studied: 78
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui; thng; 1 2 3 start
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (6): https://en.wikipedia.org/wiki/Khon; https://www.wikidata.org/wiki/Q915953; https://es.wikipedia.org/wiki/Khon; https://fr.wikipedia.org/wiki/Khon; https://de.wikipedia.org/wiki/Khon; https://archive.org/details/ERIC_EJ1135105

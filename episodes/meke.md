@@ -1,6 +1,6 @@
 # Meke — episode pack
 
-*Status: withheld-chapters · built 2026-12-17 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves
 
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow; repetitions per step: about 8
-Cues: vura vura vura
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 8
+Cues: row row meke; vura vura vura
 
 Sources (3): https://en.wikipedia.org/wiki/Meke; https://www.wikidata.org/wiki/Q6810549; https://fr.wikipedia.org/wiki/Meke

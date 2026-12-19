@@ -1,0 +1,87 @@
+{
+ "youtube_id": "SH2uBEIc_9M",
+ "slug": "buchaechum-korea",
+ "dance": "Buchaechum",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:53:38Z",
+ "url": "https://www.youtube.com/watch?v=SH2uBEIc_9M",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "a studio with a light wood floor and dark blue curtains in the background",
+  "dancers": "one female solo dancer",
+  "formation_and_space": "solo dancer moving across the center of the studio space",
+  "posture": "upright torso with soft, fluid carriage and slightly bent knees during turns and movement",
+  "footwork": "sliding, gliding steps and turning on the balls of the feet; exact weight transfer cannot be seen clearly due to long skirt",
+  "arms_and_hands": "holding large white folding fans in both hands, moving arms in sweeping, circular motions with long flowing sleeve extensions",
+  "hips_and_torso": "minimal hip movement; torso remains upright and turns smoothly with the arms and fans",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent spinning turns on the spot and traveling across the floor; low level crouching position at 0:33",
+  "costume_and_props": "white crop-top jacket over a patterned top, long white flared skirt, and large white folding fans",
+  "cannot_infer": "exact footwork details and weight shifts are hidden by the long floor-length skirt",
+  "music_heard": {
+   "instruments": [
+    "flute",
+    "percussion",
+    "traditional Korean strings"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 6,
+    "what": "The dancer holds one white fan high open above her head while extending the other arm horizontally with a long flowing sleeve."
+   },
+   {
+    "start_s": 32,
+    "end_s": 36,
+    "what": "The dancer kneels on the floor holding both fans closed before rising while opening them."
+   },
+   {
+    "start_s": 40,
+    "end_s": 44,
+    "what": "The dancer performs rapid circular wrist rotations while holding the fans open above her head."
+   },
+   {
+    "start_s": 50,
+    "end_s": 57,
+    "what": "The dancer executes continuous spinning turns while holding one fan open and extending the other arm."
+   },
+   {
+    "start_s": 100,
+    "end_s": 105,
+    "what": "The dancer alternates opening and closing the fans in front of her torso while stepping in a circle."
+   },
+   {
+    "start_s": 120,
+    "end_s": 125,
+    "what": "The dancer holds both fans together overhead to form a full circle shape at the end of the dance."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:02:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a solo instructional class for Buchaechum",
+    "why": "The video teaches Buchaechum, using traditional fans, specific kneeling-to-rising movements, and the characteristic gliding footwork associated with this Korean creative dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

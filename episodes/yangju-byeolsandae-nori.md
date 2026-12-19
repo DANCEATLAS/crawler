@@ -1,8 +1,8 @@
 # Yangju byeolsandae nori — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A traditional Korean cultural arts practitioner
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Mask Drama Born From Broken Promises
 NARRATION: This is Yangju byeolsandae nori. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (tBm3daH3JYc)
 ON SCREEN: Title card: Yangju byeolsandae nori · South Korea · Traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The performance is organized primarily around dancing, miming, and drama with actors executing set lines in prose.
 NARRATION: The dance style is divided into geodeureumsik and kkaekkisik.
 NARRATION: Some character roles rely entirely on dancing and gestures without spoken words, while others combine dialogue with movement.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (tBm3daH3JYc)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
@@ -291,7 +291,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'tBm3daH3JYc', 'checked_by_vision_model': True, 'title': 'Yangju Byeolsandae Nori (Mask Dance Drama of Yangju) 국가무형문화재 양주별산대놀이 민속가면무극 2022양주왕실축제'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Traditional carved wooden and paper masks, Ritual food tables set with jora, tteok, and meat offerings, Piri flutes and janggu drums, Performances unfolding from night into dawn
@@ -301,7 +301,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
+Source: 109 tutorial(s) of the ritual-sacred family studied · videos studied: 109
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2

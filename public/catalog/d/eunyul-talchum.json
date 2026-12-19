@@ -34,6 +34,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Eunyul_talchum",
   "wikidata_qid": "Q16255632",
   "unesco": false,
+  "hero_video_youtube_id": "-WdWxl_nSjY",
+  "video_stack": [
+   {
+    "youtube_id": "-WdWxl_nSjY",
+    "role": "hero",
+    "title": "황해도의 해학과 풍자, 은율탈춤 [통일로 미래로] / KBS  2023.10.07.",
+    "channel": "KBS News",
+    "hd": true
+   },
+   {
+    "youtube_id": "34ZzKwVXDo4",
+    "role": "rendition",
+    "title": "제2회 모여라! 국악영재들 탈춤 부문 대상  - 은율탈춤 (탈누리) (5분35초)",
+    "channel": "크라운해태",
+    "hd": true
+   },
+   {
+    "youtube_id": "3cHUHNvzksM",
+    "role": "rendition",
+    "title": "은율탈춤(Traditional Korean Eunnyul Masked Dance)",
+    "channel": "kculturechannel",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -104,6 +128,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:07:11Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
+  },
   "related_slugs": [
    "talchum"
   ]
@@ -306,7 +338,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 4,
   "of": 15,
   "missing": [
    {
@@ -350,10 +382,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -363,11 +391,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 14,
+  "gaps": 13,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/eunyul-talchum.json"
  },
- "fingerprint": "08ad7c2798889ba4",
- "updated": "2026-11-21"
+ "fingerprint": "e87a30f4ecb768ba",
+ "updated": "2026-12-19"
 }

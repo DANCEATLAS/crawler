@@ -1,0 +1,118 @@
+{
+ "youtube_id": "HCU1W8uBLWQ",
+ "slug": "jingle-dress",
+ "dance": "Jingle Dress",
+ "title": "How to Dance Powwow Jingle Dress Edition",
+ "channel": "Pow wow Times",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-19T17:37:14Z",
+ "url": "https://www.youtube.com/watch?v=HCU1W8uBLWQ",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the dance routines continuously to music, providing gentle encouragement and structuring the lesson with warm-up, practice, and song transitions. She does not break down steps verbally but guides the viewer through full follow-along sessions.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Nea Littlechild introduces herself and the Jingle Dress dance tutorial."
+   },
+   {
+    "t": "0:05",
+    "segment": "warmup",
+    "note": "Warm up with 3 Jingle Dress songs."
+   },
+   {
+    "t": "3:08",
+    "segment": "music_practice",
+    "note": "Song #2 practice."
+   },
+   {
+    "t": "6:17",
+    "segment": "music_practice",
+    "note": "Keep it up, last song."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "Keep it up"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Full song demonstrations allow learners to practice stamina and continuous movement."
+   ],
+   "what_hinders": [
+    "Lack of verbal breakdowns or step-by-step explanations for beginners."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:00",
+    "text": "Hi, I'm Nea Littlechild."
+   },
+   {
+    "t": "3:06",
+    "text": "Beautiful!"
+   },
+   {
+    "t": "6:14",
+    "text": "killer"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 4,
+    "topic": "teaching",
+    "observation": "Teacher speaks directly to the camera introducing herself and her nation.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 15,
+    "end_s": 35,
+    "topic": "movement",
+    "observation": "Teacher dances in place and turns while stepping to the rhythm of the music.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact foot weight distribution due to wide shot",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 320,
+    "end_s": 340,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork with alternating knee lifts to the beat.",
+    "viewpoint": "side and back, unknown mirror",
+    "cannot_infer": "exact foot placement angles",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching exclusively through continuous dance along with full songs rather than verbal step-by-step breakdowns."
+ },
+ "attempts": 1
+}

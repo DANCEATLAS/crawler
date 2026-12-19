@@ -1,0 +1,149 @@
+{
+ "slug": "rigaudon",
+ "version": 4,
+ "fingerprint": "3c7ccd7b60ce3665",
+ "asked_at": "2026-12-19T18:42:00Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Rigaudon",
+   "kind": "encyclopedia",
+   "chars": 2070
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Rigodón",
+   "kind": "encyclopedia",
+   "chars": 783
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rigaudon",
+   "kind": "encyclopedia",
+   "chars": 5409
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Rigaudon",
+   "kind": "encyclopedia",
+   "chars": 1890
+  },
+  {
+   "url": "https://archive.org/details/birch_122up",
+   "kind": "book",
+   "chars": 2027
+  },
+  {
+   "url": "https://archive.org/details/birch_023up",
+   "kind": "book",
+   "chars": 4295
+  },
+  {
+   "url": "https://doi.org/10.16926/em.2019.14.13",
+   "kind": "study",
+   "chars": 2377,
+   "index": "doaj",
+   "title": "Rękopisy utworów skrzypcowych Marcelego Popławskiego ze zbiorów Biblioteki Narodowej w Warszawie"
+  },
+  {
+   "url": "https://doi.org/10.16926/em.2019.14.14",
+   "kind": "study",
+   "chars": 2417,
+   "index": "doaj",
+   "title": "Manuscripts of violin works by Marceli Popławski from the collections of the National Library in Warsaw"
+  },
+  {
+   "url": "https://doi.org/10.24193/subbmusica.2021.1.20",
+   "kind": "study",
+   "chars": 1630,
+   "index": "doaj",
+   "title": "MINUET - THE REMINISCENCE OF THE INDIVIDUAL DANCE FORM IN MAURICE RAVEL’S PIANO WORKS"
+  },
+  {
+   "url": "https://doi.org/10.24193/subbmusica.2020.2.19",
+   "kind": "study",
+   "chars": 896,
+   "index": "doaj",
+   "title": "MAURICE RAVEL : LE TOMBEAU DE COUPERIN – PART II. THE REMINISCENCE OF BAROQUE DANCE FORMS"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The rigaudon is a French baroque dance with a lively duple metre.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Madame de Sévigné noted its popularity among the nobility in Provence in 1672.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features a specific hopping step called the pas de rigaudon.",
+   "stands_on": "https://de.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It was inscribed on the inventory of Intangible Cultural Heritage in France in 2022.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rigaudon step is performed in place without advancing or retreating.",
+   "stands_on": "https://es.wikipedia.org/wiki/Rigodón",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It spread to Quebec and became a common traditional dance there.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Rigaudon",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Außerhalb Frankreichs hat sich der volkstümliche französische Rigaudon nach Kanada verbreitet, in der Region von Québec."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -36,6 +36,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yangju_byeolsandae_nori",
   "wikidata_qid": "Q8048597",
   "unesco": false,
+  "hero_video_youtube_id": "tBm3daH3JYc",
+  "video_stack": [
+   {
+    "youtube_id": "tBm3daH3JYc",
+    "role": "hero",
+    "title": "Yangju Byeolsandae Nori (Mask Dance Drama of Yangju) 국가무형문화재 양주별산대놀이 민속가면무극 2022양주왕실축제",
+    "channel": "Hi Korea",
+    "hd": true
+   },
+   {
+    "youtube_id": "qI02UsDCxkg",
+    "role": "rendition",
+    "title": "제58회 양주별산대놀이 정기공연",
+    "channel": "양주시",
+    "hd": true
+   },
+   {
+    "youtube_id": "rU2CXO9iZjA",
+    "role": "rendition",
+    "title": "제51회 양주별산대놀이 정기공연",
+    "channel": "양주시",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -50,7 +74,13 @@
   "needs_eyes_on": true,
   "sacred_note": "not described in sources",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:06:39Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -203,7 +233,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -239,10 +269,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -257,11 +283,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/yangju-byeolsandae-nori.json"
  },
- "fingerprint": "afa624811f9751b4",
- "updated": "2026-11-21"
+ "fingerprint": "68240e4d2a7c94cb",
+ "updated": "2026-12-19"
 }

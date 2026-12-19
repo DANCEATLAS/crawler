@@ -31,6 +31,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-18"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch shows no instruction regarding safety, learner choice, or pacing.",
+   "made_for": "Vals Para Tu Boda",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-19"
   }
  ],
  "moves": [
@@ -66,10 +87,21 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "14:32",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher suggests adjusting the embrace to be more romantic rather than overly theatrical, explaining that it is not a quinceanera waltz.",
+   "cue": "podemos quedar acá o el hombre puede abrazar un poquito más",
+   "case": "These learners are dancing a wedding waltz.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "vals para tu boda"

@@ -2,7 +2,7 @@
  "slug": "reog-ponorogo",
  "name": "Reog Ponorogo",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-19T18:28:24Z",
  "researched_at": "2026-12-08T22:23:05Z",
  "qc_score": 9.55,
  "status": "withheld-chapters",
@@ -364,19 +364,21 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow"
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full"
   ],
   "cues": [
    "usahakan badan anda tegap",
    "jangan sering menghadap ke kendang",
    "usahakan menghadap ke penonton",
-   "usahakan kaki jempol mengangkat"
+   "usahakan kaki jempol mengangkat",
+   "teteg",
+   "gedruk"
   ],
   "common_mistakes": [
    "dancer facing the kendang player instead of the audience",
@@ -384,6 +386,7 @@
   ],
   "segment_order": [
    "intro",
+   "full_demo",
    "context",
    "breakdown",
    "follow_along",
@@ -394,6 +397,11 @@
     "name": "Langkah dasar Reog",
     "counts": "1-2-3-4",
     "description": "A basic four-count step involving specific footwork and arm positioning."
+   },
+   {
+    "name": "Solah Pembarong",
+    "counts": "free rhythm",
+    "description": "Traditional movement sequence for Reog Ponorogo mask bearer."
    }
   ]
  },
@@ -413,6 +421,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b0c049bac0877768aae6d3c6b8b182bd070a9c1ad4c2e117fa44042b4f496118",
+ "input_fingerprint": "7fbe0fe9fd884bf4f4b0f71602bc58458c8bc8f8886afd067741a6b459f12ac5",
  "hero_checked": "pass"
 }

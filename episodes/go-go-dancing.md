@@ -1,6 +1,6 @@
 # go-go dancing — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the how-it-is-danced section; two or more connections; teaching steps written out
 
@@ -132,8 +132,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving too fast
-NARRATION: Teachers of this dance warn against: overthinking the next move
+NARRATION: Teachers of this dance warn against: dancing only to one genre of music
+NARRATION: Teachers of this dance warn against: falling off platforms or boxes due to lack of spatial awareness
+NARRATION: Teachers of this dance warn against: looking bored or upset
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music.
 MUSIC: silence
@@ -200,8 +201,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving too fast
-NARRATION: Teachers of this dance warn against: overthinking the next move
+NARRATION: Teachers of this dance warn against: dancing only to one genre of music
+NARRATION: Teachers of this dance warn against: falling off platforms or boxes due to lack of spatial awareness
+NARRATION: Teachers of this dance warn against: looking bored or upset
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music.
 MUSIC: silence
@@ -268,8 +270,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving too fast
-NARRATION: Teachers of this dance warn against: overthinking the next move
+NARRATION: Teachers of this dance warn against: dancing only to one genre of music
+NARRATION: Teachers of this dance warn against: falling off platforms or boxes due to lack of spatial awareness
+NARRATION: Teachers of this dance warn against: looking bored or upset
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music.
 MUSIC: silence
@@ -315,10 +318,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: soft on your toes; push your hips to the side; open the door; finish all the moves
-Common mistakes the studied teachers name: moving too fast; overthinking the next move
+Cues: make it your own style; be versatile; practice in a small space; slow down; stage presence; soft on your toes; push your hips to the side; open the door; finish all the moves
+Common mistakes the studied teachers name: dancing only to one genre of music; falling off platforms or boxes due to lack of spatial awareness; looking bored or upset; going too fast and looking sloppy; moving too fast; overthinking the next move
 
 Sources (5): https://en.wikipedia.org/wiki/Go-go_dancing; https://www.wikidata.org/wiki/Q862488; https://es.wikipedia.org/wiki/Gogó; https://fr.wikipedia.org/wiki/Go-go_dancing; https://pt.wikipedia.org/wiki/Go-go_dancing

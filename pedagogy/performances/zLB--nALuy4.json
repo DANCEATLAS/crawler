@@ -1,0 +1,81 @@
+{
+ "youtube_id": "zLB--nALuy4",
+ "slug": "te-buki-kiribati",
+ "dance": "Te Buki (Kiribati dance)",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:59:50Z",
+ "url": "https://www.youtube.com/watch?v=zLB--nALuy4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Indoor stage performance with a lit backdrop and seated audience visible in foreground silhouettes.",
+  "dancers": "Group of women initially, followed by a group of men; dancers wear matching traditional outfits.",
+  "formation_and_space": "A straight horizontal line across the stage, occasionally shifting or turning.",
+  "posture": "Upright torso with slight knee bend and weight shifted dynamically.",
+  "footwork": "Shifting steps and weight transfers on the beat; intricate footwork cannot be clearly seen due to low resolution and long grass skirts.",
+  "arms_and_hands": "Arms extended out to the sides or overhead, making expressive sweeping gestures.",
+  "hips_and_torso": "Prominent hip movements and swaying synchronized with the rhythm.",
+  "partnering": "None; dancers perform in unison without physical contact.",
+  "levels_jumps_turns": "Standing level throughout with occasional pivots and turns.",
+  "costume_and_props": "Elaborate grass skirts, white tops, beaded necklaces, and feather-like white headbands.",
+  "cannot_infer": "Precise foot placement and subtle facial expressions are occluded by distance and low resolution.",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "vocals"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 22,
+    "end_s": 26,
+    "what": "Dancers extend arms sideways and sway hips in unison."
+   },
+   {
+    "start_s": 42,
+    "end_s": 46,
+    "what": "Dancers raise arms overhead while stepping side to side."
+   },
+   {
+    "start_s": 52,
+    "end_s": 56,
+    "what": "Dancers perform synchronized hip shifts with outstretched arms."
+   },
+   {
+    "start_s": 114,
+    "end_s": 118,
+    "what": "Dancers rapidly sway hips while keeping arms extended."
+   },
+   {
+    "start_s": 228,
+    "end_s": 234,
+    "what": "Dancers spin and pivot in a line while keeping arms outstretched."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Kiribati cultural dance performance featuring traditional hip movements and arm gestures.",
+    "why": "The description of synchronized hip movements, outstretched arms, and traditional grass skirts aligns with the characteristics of Kiribati dance traditions like Te Buki.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

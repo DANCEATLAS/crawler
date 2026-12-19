@@ -1,0 +1,71 @@
+{
+ "youtube_id": "7NUjDKOiyas",
+ "slug": "agbekor-ghana",
+ "dance": "Agbekor",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:01:23Z",
+ "url": "https://www.youtube.com/watch?v=7NUjDKOiyas",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor sandy clearing in a village setting with buildings, trees, and seated audience members",
+  "dancers": "group of young men dancing, accompanied by seated male drummers and a backing group of men singing and clapping",
+  "formation_and_space": "dancers perform in a loose row or semicircle facing the drummers, moving dynamically across the open space",
+  "posture": "torso upright or leaning forward slightly, knees bent with weight on the balls of the feet in a low, athletic stance",
+  "footwork": "fast-paced stepping, high kicks, leaps, and deep squats synchronized with the drumbeats",
+  "arms_and_hands": "arms swing dynamically; one dancer holds a tail-like prop (horsetail switch) in one hand",
+  "hips_and_torso": "torso remains relatively stable with sharp bends and low squatting movements",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent explosive jumps, high leg kicks, and deep crouches down to the ground",
+  "costume_and_props": "dancers wear vibrant colorful shorts/skirts with red sashes across the bare chest and beaded necklaces; one holds a horsetail switch; seated drummers wear patterned shirts",
+  "cannot_infer": "exact footwork details during rapid foot shuffling are obscured by distance and low resolution",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 108,
+    "end_s": 115,
+    "what": "dancers execute high, energetic leg kicks while advancing forward with dynamic arm swings"
+   },
+   {
+    "start_s": 141,
+    "end_s": 147,
+    "what": "dancers perform synchronized high jumps with arms raised overhead"
+   },
+   {
+    "start_s": 231,
+    "end_s": 240,
+    "what": "dancers drop down into a deep squat while maintaining rhythmic arm movements and foot taps"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Ewe Agbekor war dance performance in a village setting.",
+    "why": "The description matches the Ewe Agbekor dance, including the use of traditional percussion, specific military-style movements, and the use of a horsetail switch.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

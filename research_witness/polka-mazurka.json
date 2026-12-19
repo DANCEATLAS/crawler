@@ -1,0 +1,145 @@
+{
+ "slug": "polka-mazurka",
+ "version": 4,
+ "fingerprint": "243ffe373d81a440",
+ "asked_at": "2026-12-19T18:41:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Polka-mazurka",
+   "kind": "encyclopedia",
+   "chars": 1900
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Polka-mazurka",
+   "kind": "encyclopedia",
+   "chars": 890
+  },
+  {
+   "url": "https://archive.org/details/danceman235",
+   "kind": "book",
+   "chars": 2215
+  },
+  {
+   "url": "https://archive.org/details/danceman084",
+   "kind": "book",
+   "chars": 1960
+  },
+  {
+   "url": "https://archive.org/details/dancesocietyacr00garmgoog",
+   "kind": "book",
+   "chars": 4298
+  },
+  {
+   "url": "https://doi.org/10.5965/1808312904062009434",
+   "kind": "study",
+   "chars": 611,
+   "index": "doaj",
+   "title": "Duas danças no contexto do salão burguês"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482840",
+   "kind": "study",
+   "chars": 761,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume I: The Romance of Mid-19th Century Couple Dances. Beginning Level. [Videotape]."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The polka-mazurka is a dance, musically similar to the mazurka, but danced much like the polka.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polka-mazurka",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Polka-mazurka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La polka-mazurka est une danse proche de la mazurka musicalement mais dont les mouvements ressemblent plus à la polka."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first polka-mazurka example written by the Strauss family was in the year 1854 by Johann Strauss II, entitled La Viennoise op. 144.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polka-mazurka",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Polka-mazurka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La première polka-mazurka écrite par la famille Strauss est La Viennoise op. 144 de Johann Strauss II en 1854."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Its tempo of 3 beats to the bar (3/4 time) meant that it was similar in rhythm to the waltz, but the emphasis of the polka-mazurka was on the first beat of the bar.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polka-mazurka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is composed of one Mazurka and one Polka step, counting three to each step—six in all—taking two measures of music.",
+   "stands_on": "https://archive.org/details/dancesocietyacr00garmgoog",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Redowa or Pas de Basque was originally adapted to Polka-Mazurka music.",
+   "stands_on": "https://archive.org/details/dancesocietyacr00garmgoog",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The polka-mazurka is a historical dance form that is no longer practised as a living social tradition.",
+   "stands_on": "https://archive.org/details/danceman084",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 0,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://archive.org/details/danceman084",
+   "quote": "La musique est A trois-quatre, d'un monvement ant; cette danse se compose pour le cavalier et la ame de valses à droite ct à gauche, de poursuites réciproques ct de balances.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://archive.org/details/danceman235",
+   "quote": "La RÉDOWA, Danse bohême, est une combinaison de la Valse à deux temps et de la Polka-Mazurka.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 1
+ }
+}

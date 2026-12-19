@@ -322,29 +322,212 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "WELEGABO AFLAO GBADZA",
+    "url": "https://archive.org/details/welegabo-aflao-gbadza",
+    "year": 2022,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Agbadza is an Ewe music and dance that evolved from the times of war into a very popular recreational dance. It came from a very old war dance called Atrikpui and usually performed by the Ewe people of the Volta Region of Ghana, particularly during the Hogbetsotso Festival, a celebration by the Anlo",
+    "source": "archive"
+   },
+   {
+    "title": "File:African Rhythm - Agbadja.mpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/African_Rhythm_-_Agbadja.mpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Komavo / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Agbadja danse and song",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAfrican_Rhythm_-_Agbadja.mpg",
+    "source": "commons"
+   },
+   {
+    "title": "File:Danse Agbadja avec à Cotonou au Bénin avec Gessi Zolawadji.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Danse_Agbadja_avec_%C3%A0_Cotonou_au_B%C3%A9nin_avec_Gessi_Zolawadji.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Adoscam / Wikimedia Commons / CC0",
+    "description": "Danse Agbaja avec à Cotonou au Bénin avec Gessi Zolawadji",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanse_Agbadja_avec_%C3%A0_Cotonou_au_B%C3%A9nin_avec_Gessi_Zolawadji.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-18T17:15:04Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "OKmqbWRBcWA",
+   "url": "https://www.youtube.com/watch?v=OKmqbWRBcWA",
+   "title": "Virtual Tour of Ghana 2021 | Learn to dance Agbadza",
+   "channel": "Pali Online",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and overview of Agbadza dance background"
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of preparatory steps"
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of the main dance movement"
+    },
+    {
+     "t": "2:36",
+     "seconds": 156,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of the climax/conclusion movement"
+    },
+    {
+     "t": "3:04",
+     "seconds": 184,
+     "segment": "recap",
+     "note": "Reviewing all three moves together"
+    },
+    {
+     "t": "4:01",
+     "seconds": 241,
+     "segment": "follow_along",
+     "note": "Practicing the full routine with the beat"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Preparatory Steps"
+    },
+    {
+     "name": "Main Dance Movement"
+    },
+    {
+     "name": "Climax Movement"
+    }
+   ],
+   "cues": [
+    "Right, left, right, left",
+    "Contract and release the torso",
+    "Keep going",
+    "Right, left, and center"
+   ],
+   "images": [
+    "Earthbound position",
+    "As if you're flying",
+    "As if you are pouring"
+   ],
+   "teacher_style": "The instructor provides calm, structured breakdowns of movements, dividing the dance into preparatory, main, and climax phases. He demonstrates each section clearly before encouraging the learner to practice along with the beat.",
+   "distinctive_method": "Structuring the traditional dance into three explicitly numbered and labeled instructional phases: preparatory, main movement, and climax.",
+   "what_works": [
+    "Clear division into three distinct parts",
+    "Demonstrations from both front and back angles"
+   ],
+   "what_hinders": [
+    "Lack of explicit verbal counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "Instructor demonstrating Agbadza arm and shoulder movements in a loose shirt and patterned wrap.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact footwork placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 141,
+     "end_s": 147,
+     "topic": "movement",
+     "observation": "Close up of feet stepping right and left alternately.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "upper body posture",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "z-0_WiARq7c",
+   "url": "https://www.youtube.com/watch?v=z-0_WiARq7c",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "open-air concrete patio near a beach with boats and palm trees in the background",
+    "dancers": "group of mixed men and women; musicians and seated chorus flanking the dancing space, soloists and pairs dancing in the center",
+    "formation_and_space": "semi-circular arrangement of seated singers and drummers surrounding an open performance space where dancers step forward",
+    "posture": "upright torso with flexible knees; frequent deep knee bends and low stances",
+    "footwork": "fast rhythmic stepping, low squatting bounces, and rapid foot shifts on the beat; exact micro-weight transfers obscured by resolution",
+    "arms_and_hands": "arms move fluidly with elbows bent, hands gesturing or hanging loosely; seated chorus claps hands",
+    "hips_and_torso": "bouncing and undulating torso movements with low-level squatting turns",
+    "partnering": "none; dancers perform solo or alongside each other without physical contact",
+    "levels_jumps_turns": "frequent dips and low squatting levels, brief jumps, and spinning turns",
+    "costume_and_props": "women wear matching green patterned dresses with ruffled shoulders; men wear white polo shirts and matching patterned wrap-around skirts; lead singer wears a white shirt, red wrap, and patterned sash",
+    "cannot_infer": "exact foot placement and micro-timing of weight shifts due to camera resolution and frame rate",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 125,
+      "end_s": 133,
+      "what": "dancer squats low to the ground while stepping rapidly in place with arms bent"
+     },
+     {
+      "start_s": 140,
+      "end_s": 154,
+      "what": "dancer performs rapid deep knee-bending bounces while turning in a low level"
+     },
+     {
+      "start_s": 246,
+      "end_s": 260,
+      "what": "dancer bounces rhythmically in a low squat, stepping side to side with arms moving freely"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -354,6 +537,6 @@
   "polished": false,
   "file": "episodes/agbadza-ghana.json"
  },
- "fingerprint": "e69dc2e17cc1a2cd",
- "updated": "2026-12-18"
+ "fingerprint": "84fd44c1a614d7ff",
+ "updated": "2026-12-19"
 }

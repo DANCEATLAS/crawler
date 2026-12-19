@@ -1,0 +1,832 @@
+{
+ "slug": "xaxado",
+ "name": "Xaxado",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:24Z",
+ "researched_at": "2026-12-19T15:35:27Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative northeastern Brazilian folklorist who emphasizes grounded foot pressure and percussive precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Xaxado"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Xaxado",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Sandals, Sand, and Guns: The Outlaw Dance of the Sertão",
+     "This is Xaxado. 1920s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (FKZU0oeTH-E)",
+     "Title card: Xaxado · Brazil · 1920s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Xaxado originated in the Sertão of Pernambuco state in the Northeast region of Brazil during the second decade of the twentieth century.",
+     "It arose directly from the cangaço, the armed social banditry of the arid interior.",
+     "It was famously practiced and popularized by outlaw bands, particularly the group led by Lampião, who performed it to celebrate their combat victories."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "In its earliest context, xaxado served as a martial celebration performed by cangaceiros following victorious clashes or successful evasions of regional police forces.",
+     "In contemporary Brazilian life, it functions as a folkloric preservation of regional history, celebrating sertanejo resilience, rural memory, and the aesthetic legacy of the cangaço.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:\"Luiz Gonzaga fortaleceu o xaxado\", diz pesquisador do cangaço.webm (https://upload.wikimedia.org/wikipedia/commons/2/2c/%22Luiz_Gonzaga_fortaleceu_o_xaxado%22%2C_diz_pesquisador_do_canga%C3%A7o.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed either in a circle or in a single file (fila indiana).",
+     "Dancers execute a rhythmic, sliding sequence defined by lateral steps with the right foot followed immediately by a dragging of the left foot across the floor.",
+     "This dragging action creates a marked cadence and generates the characteristic scraping sound of sandals on the ground.",
+     "Watch for Arraste lateral, Batida de fuzil."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (FKZU0oeTH-E)",
+     "Captions name each signature move as it appears",
+     "Formation: Circle or Indian file (fila indiana), advancing in a directional path."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Originally, xaxado lacked an instrumental ensemble; the foundational rhythm and melody were produced by the acoustic sound of traditional leather sandals (alpercatas) scraping the sand alongside the heavy beat of gunstocks striking the dirt.",
+     "Over time, the dance adopted the musical rhythm of baião, a foundational style of forró.",
+     "Listen for the Alpercatas (leather sandals scraped on the ground), Rifles / muskets (butts struck against the floor).",
+     "The acoustic identity of xaxado is anchored by the rhythmic 'xa-xa-xa' scrape of leather sandal soles dragging across sand or dirt, punctuated by the sharp, heavy thud of rifle butts striking the ground on the beat, historically played within or alongside northeastern baião rhythms."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear attire directly evoking the clothing of the cangaço era, characterized by traditional leather garments and alpercatas (flat leather sandals).",
+     "Historically danced outdoors in the sands and dirt of the sertão scrubland, contemporary stagings occur in public plazas, folkloric performances, and cultural heritage festivals across Brazil."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The historical outlaw leader Lampião (Virgulino Ferreira da Silva) was instrumental in establishing and popularizing the dance among his cangaceiro band.",
+     "Decades later, northeastern accordionist and singer Luiz Gonzaga popularized xaxado across Brazil by incorporating its rhythm and aesthetic into his national repertoire.",
+     "Originating among cangaço groups in Pernambuco, the dance evolved from an isolated male warrior tradition into an open, mixed-gender Brazilian folk dance integrated into the baião and forró musical lineages."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Xaxado is shares music of Baião: Xaxado is performed to the musical rhythm of baião.",
+     "Xaxado is parent of Forró: Xaxado is classified as a type of forró."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step laterally to the right side with the right foot.",
+     "Drag the left foot across the floor toward the right foot, producing an audible scraping sound.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how Lampião's outlaw band created a national Brazilian rhythm using only the scraping soles of leather sandals and the butts of muskets.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the continuous scraping drag of the foot on the floor.",
+   "level": "Level 1: The Sandal Drag",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the continuous scraping drag of the foot on the floor..",
+      "Level: Level 1: The Sandal Drag. Difficulty of the dance overall: beginner.",
+      "Your instructor: An authoritative northeastern Brazilian folklorist who emphasizes grounded foot pressure and percussive precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Carrying and rhythmically striking rifles or muskets onto the floor."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step laterally to the right side with the right foot.",
+      "Step 2: Drag the left foot across the floor toward the right foot, producing an audible scraping sound.",
+      "Footwork from the sources: Lateral step with the right foot followed by a dragging slide of the left foot along the ground.",
+      "Drill: Practice right-foot lateral step in place."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Ground the step with a firm rhythmic posture or downward strike of a prop simulating a rifle butt.",
+      "Step 4: Advance along the circular path or single file line while maintaining the lateral-slide pattern.",
+      "Drill: Add the trailing drag of the left foot to produce an audible floor scrape."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Link lateral steps and drags continuously in a straight line."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid lifting the left foot cleanly off the floor, which destroys the foundational scraping sound."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair.",
+      "For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the continuous scraping drag of the foot on the floor..",
+      "In its earliest context, xaxado served as a martial celebration performed by cangaceiros following victorious clashes or successful evasions of regional police forces.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Maintain sliding cadence within line and circle formations.",
+   "level": "Level 2: Spatial Paths",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Maintain sliding cadence within line and circle formations..",
+      "Level: Level 2: Spatial Paths. Difficulty of the dance overall: beginner.",
+      "Your instructor: An authoritative northeastern Brazilian folklorist who emphasizes grounded foot pressure and percussive precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Carrying and rhythmically striking rifles or muskets onto the floor."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step laterally to the right side with the right foot.",
+      "Step 2: Drag the left foot across the floor toward the right foot, producing an audible scraping sound.",
+      "Drill: Follow a leader in single file (fila indiana) maintaining uniform step spacing."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Ground the step with a firm rhythmic posture or downward strike of a prop simulating a rifle butt.",
+      "Step 4: Advance along the circular path or single file line while maintaining the lateral-slide pattern.",
+      "Arraste lateral: Lateral step of the right foot followed by a dragging slide of the left foot creating a scraping sound.",
+      "Batida de fuzil: Percussive downward strike of a rifle butt onto the ground in sync with the footwork.",
+      "Drill: Transition file into a closed circle while sustaining the lateral slide."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate step timing to an external baião pulse."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid lifting the left foot cleanly off the floor, which destroys the foundational scraping sound."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair.",
+      "For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circle or Indian file (fila indiana), advancing in a directional path."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Maintain sliding cadence within line and circle formations..",
+      "The historical outlaw leader Lampião (Virgulino Ferreira da Silva) was instrumental in establishing and popularizing the dance among his cangaceiro band.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Synchronize upper-body rhythmic strikes with lower-body sliding steps.",
+   "level": "Level 3: Prop Percussion",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Synchronize upper-body rhythmic strikes with lower-body sliding steps..",
+      "Level: Level 3: Prop Percussion. Difficulty of the dance overall: beginner.",
+      "Your instructor: An authoritative northeastern Brazilian folklorist who emphasizes grounded foot pressure and percussive precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Carrying and rhythmically striking rifles or muskets onto the floor."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Ground the step with a firm rhythmic posture or downward strike of a prop simulating a rifle butt.",
+      "Step 2: Advance along the circular path or single file line while maintaining the lateral-slide pattern.",
+      "Drill: Hold a simulated staff or prop upright while stepping."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Arraste lateral: Lateral step of the right foot followed by a dragging slide of the left foot creating a scraping sound.",
+      "Batida de fuzil: Percussive downward strike of a rifle butt onto the ground in sync with the footwork.",
+      "Drill: Strike the prop butt against the floor in unison with the right foot placement."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform complete sequence in mixed-gender group formation with costume elements."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid lifting the left foot cleanly off the floor, which destroys the foundational scraping sound."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair.",
+      "For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circle or Indian file (fila indiana), advancing in a directional path."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Synchronize upper-body rhythmic strikes with lower-body sliding steps..",
+      "Originating among cangaço groups in Pernambuco, the dance evolved from an isolated male warrior tradition into an open, mixed-gender Brazilian folk dance integrated into the baião and forró musical lineages.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Alpercatas (leather sandals scraped on the ground)",
+   "Rifles / muskets (butts struck against the floor)"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "rhythmic",
+   "martial",
+   "celebratory",
+   "sliding",
+   "percussive"
+  ],
+  "sound_description": "The acoustic identity of xaxado is anchored by the rhythmic 'xa-xa-xa' scrape of leather sandal soles dragging across sand or dirt, punctuated by the sharp, heavy thud of rifle butts striking the ground on the beat, historically played within or alongside northeastern baião rhythms.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Xaxado (Brazil). Instruments: Alpercatas (leather sandals scraped on the ground), Rifles / muskets (butts struck against the floor). Mood: rhythmic, martial, celebratory, sliding, percussive. It should sound like this: The acoustic identity of xaxado is anchored by the rhythmic 'xa-xa-xa' scrape of leather sandal soles dragging across sand or dirt, punctuated by the sharp, heavy thud of rifle butts striking the ground on the beat, historically played within or alongside northeastern baião rhythms. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "FKZU0oeTH-E",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performers wear attire directly evoking the clothing of the cangaço era, characterized by traditional leather garments and alpercatas (flat leather sandals). Historically danced outdoors in the sands and dirt of the sertão scrubland, contemporary stagings occur in public plazas, folkloric performances, and cultural heritage festivals across Brazil.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABal%C3%A9_Folcl%C3%B3rico_Sisais.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Bal%C3%A9_Folcl%C3%B3rico_Sisais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bal%C3%A9_Folcl%C3%B3rico_Sisais.jpg/1280px-Bal%C3%A9_Folcl%C3%B3rico_Sisais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Veveldepocinhos / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABal%C3%A9_Folcl%C3%B3rico_Sisais.jpg",
+    "description": "Dança do Xaxado no Festival de Folclore de Olímpia-SP (2018)"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:\"Luiz Gonzaga fortaleceu o xaxado\", diz pesquisador do cangaço.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%22Luiz_Gonzaga_fortaleceu_o_xaxado%22%2C_diz_pesquisador_do_canga%C3%A7o.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "EBC na Rede / Wikimedia Commons / CC BY 3.0"
+   }
+  ],
+  "motifs": [
+   "Flat leather alpercatas kicking up fine sand",
+   "Historical cangaço-style leather hats and bandoliers",
+   "Musket stocks making unison contact with hard dirt",
+   "Single file of dancers moving across dry scrubland"
+  ],
+  "costume_notes": "Performers wear attire directly evoking the clothing of the cangaço era, characterized by traditional leather garments and alpercatas (flat leather sandals). Historically danced outdoors in the sands and dirt of the sertão scrubland, contemporary stagings occur in public plazas, folkloric performances, and cultural heritage festivals across Brazil.",
+  "setting_notes": "In its earliest context, xaxado served as a martial celebration performed by cangaceiros following victorious clashes or successful evasions of regional police forces. In contemporary Brazilian life, it functions as a folkloric preservation of regional history, celebrating sertanejo resilience, rural memory, and the aesthetic legacy of the cangaço.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Xaxado",
+  "https://www.wikidata.org/wiki/Q3570841",
+  "https://pt.wikipedia.org/wiki/Xaxado"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "166a50f0249cf87ecc4bca44cbb6d5705f2571332a7b178481faa098a3722e25",
+ "hero_checked": "pass"
+}

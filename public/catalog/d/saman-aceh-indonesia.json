@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "saman-aceh-indonesia",
  "name": "Saman Dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -454,20 +454,230 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "3TzcjV8rGjY",
+   "url": "https://www.youtube.com/watch?v=3TzcjV8rGjY",
+   "title": "[N'-124] Learning Tari Saman🕺",
+   "channel": "채널 NCT DAILY",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Korean / English",
+   "counting_scheme": "5-6-7-8 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of the teacher and the lesson topic"
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "context",
+     "note": "Explanation of the Saman dance background"
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "warmup",
+     "note": "Warm-up and posture preparation"
+    },
+    {
+     "t": "2:09",
+     "seconds": 129,
+     "segment": "breakdown",
+     "note": "Step 1: singing and upper body posture"
+    },
+    {
+     "t": "2:25",
+     "seconds": 145,
+     "segment": "breakdown",
+     "note": "Step 2: crossed arms placement"
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "breakdown",
+     "note": "Step 3: singing while entering / moving"
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "breakdown",
+     "note": "Step 4: kneeling down posture"
+    },
+    {
+     "t": "3:41",
+     "seconds": 221,
+     "segment": "breakdown",
+     "note": "Step 5: left and right chest/floor percussions"
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "breakdown",
+     "note": "Step 6: upper body bounce rhythm"
+    },
+    {
+     "t": "5:30",
+     "seconds": 330,
+     "segment": "slow_practice",
+     "note": "Step 7: practicing rhythm at an increased speed"
+    },
+    {
+     "t": "5:54",
+     "seconds": 354,
+     "segment": "breakdown",
+     "note": "Step 8: final movement and group practice"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Singing and upper body posture",
+     "counts": "1-2-3",
+     "description": "Standing and practicing vocal cues with shoulder posture."
+    },
+    {
+     "name": "Crossed arms placement",
+     "counts": "1-2-3-4",
+     "description": "Placing right arm on left shoulder with body swaying."
+    },
+    {
+     "name": "Kneeling position",
+     "counts": "1-2",
+     "description": "Transitioning from standing to kneeling posture."
+    },
+    {
+     "name": "Chest and floor percussions",
+     "counts": "left-right",
+     "description": "Alternating percussive slaps on the chest and floor while kneeling."
+    },
+    {
+     "name": "Bounce movement",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Bouncing upper body up and down with arm gestures."
+    }
+   ],
+   "cues": [
+    "left right left right",
+    "bounce bounce",
+    "up down"
+   ],
+   "common_mistakes": [
+    "crossing arms incorrectly",
+    "mirroring the wrong arm position"
+   ],
+   "safety": [
+    "remove shoes before dancing"
+   ],
+   "teacher_style": "The teacher guides a group of students step-by-step through traditional Indonesian dance sequences, combining verbal instruction with physical demonstration. She breaks down the choreography into numbered steps and uses group practice to reinforce the rhythm.",
+   "distinctive_method": "Dividing the students into competing groups to perform the traditional percussive sequence and check progress.",
+   "what_works": [
+    "breaking choreography into numbered steps",
+    "practicing in small groups"
+   ],
+   "what_hinders": [
+    "fast pacing in certain breakdown segments"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher greeting the students and introducing the lesson structure",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 225,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "Demonstrating arm placement across the shoulders while swaying",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 334,
+     "end_s": 343,
+     "topic": "movement",
+     "observation": "Transitioning from standing to kneeling posture",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "weight distribution on knees",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 412,
+     "topic": "teaching",
+     "observation": "Demonstrating floor percussions and body bounces from a kneeling position",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "impact force on hands",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "vzit4ewJdb8",
+   "url": "https://www.youtube.com/watch?v=vzit4ewJdb8",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "A stage in an auditorium, likely a school or community event, with a large screen behind the dancers.",
+    "dancers": "A group of about 20 young women, all dressed in matching traditional costumes.",
+    "formation_and_space": "The dancers are arranged in a single, long, straight line across the stage, facing the audience.",
+    "posture": "The dancers are kneeling on the floor throughout the performance, with their torsos upright and straight.",
+    "footwork": "None, as the dancers remain kneeling throughout the performance.",
+    "arms_and_hands": "The dancers perform intricate, synchronized hand and arm movements, including clapping, waving, and touching their shoulders, chests, and heads, often in a rapid, rhythmic fashion.",
+    "hips_and_torso": "The dancers perform rhythmic torso swaying and bending, moving in unison with the arm movements.",
+    "partnering": "None; the dancers perform as a synchronized group.",
+    "levels_jumps_turns": "The dancers remain at a single level, kneeling on the floor, with no jumps or turns.",
+    "costume_and_props": "The dancers wear matching long-sleeved, brightly colored tops with gold embroidery, long skirts, and traditional headpieces.",
+    "cannot_infer": "The video quality is low, making it difficult to see the precise hand movements or the exact timing of the dancers' actions.",
+    "music_heard": {
+     "instruments": [
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 5,
+      "what": "The dancers perform a synchronized sequence of hand movements, touching their shoulders and chests in a rhythmic pattern."
+     },
+     {
+      "start_s": 214,
+      "end_s": 216,
+      "what": "The dancers perform a synchronized, sharp, and rhythmic clap, followed by a series of rapid hand movements."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -477,6 +687,6 @@
   "polished": false,
   "file": "episodes/saman-aceh-indonesia.json"
  },
- "fingerprint": "7836161ac15e7f0c",
- "updated": "2026-12-18"
+ "fingerprint": "3005fa53fae75dd4",
+ "updated": "2026-12-19"
 }

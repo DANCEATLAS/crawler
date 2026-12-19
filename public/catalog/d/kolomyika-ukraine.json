@@ -329,19 +329,75 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "XT1gU2ixqyk",
+   "url": "https://www.youtube.com/watch?v=XT1gU2ixqyk",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "A large tent at night, likely a wedding or party, with a dance floor and a live band.",
+    "dancers": "A large group of mixed men and women, mostly young adults, dancing in a group.",
+    "formation_and_space": "The dancers form a large circle, holding hands, and move in a clockwise direction. Later, they break into smaller groups and pairs.",
+    "posture": "The torso is upright, with knees slightly bent and active.",
+    "footwork": "The footwork is fast and energetic, involving quick steps, hops, and kicks. The steps are performed on the beat.",
+    "arms_and_hands": "The dancers hold hands in a circle, with arms extended. In smaller groups, they may hold hands or have arms free.",
+    "hips_and_torso": "The torso is generally upright, with some movement in the hips and legs during the steps.",
+    "partnering": "There is some partnering, with couples holding hands or performing lifts.",
+    "levels_jumps_turns": "The dance includes jumps, kicks, and some floor work, with dancers squatting and performing turns.",
+    "costume_and_props": "The dancers are wearing casual party attire, such as dresses and shirts.",
+    "cannot_infer": "The video is shot from a distance, and the lighting is dim, making it difficult to see the exact footwork and details of the movements.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "violin",
+      "drums"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The dancers in a large circle, holding hands, moving in a clockwise direction with quick steps."
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "The men in the circle performing high kicks while holding hands."
+     },
+     {
+      "start_s": 134,
+      "end_s": 140,
+      "what": "Two men in the center of the circle performing a squatting step."
+     },
+     {
+      "start_s": 210,
+      "end_s": 215,
+      "what": "A group of men in the center of the circle performing a synchronized squatting step."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -351,6 +407,6 @@
   "polished": false,
   "file": "episodes/kolomyika-ukraine.json"
  },
- "fingerprint": "5fe01a9228b75936",
- "updated": "2026-12-18"
+ "fingerprint": "c41695b99426ede3",
+ "updated": "2026-12-19"
 }

@@ -272,20 +272,186 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "0ZfmZY-_ros",
+   "url": "https://www.youtube.com/watch?v=0ZfmZY-_ros",
+   "title": "My Husband Learns Korean Fan Dance For The First Time",
+   "channel": "SLICE n RICE",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teaser demonstration of the fan dance routine"
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "context",
+     "note": "Introduction of Buchae-chum and background of learning it in Korean school"
+    },
+    {
+     "t": "2:08",
+     "seconds": 128,
+     "segment": "breakdown",
+     "note": "Demonstration of the fan dance routine before teaching"
+    },
+    {
+     "t": "3:02",
+     "seconds": 182,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the first movement sequence with counts"
+    },
+    {
+     "t": "3:33",
+     "seconds": 213,
+     "segment": "breakdown",
+     "note": "Breakdown of the second partner choreography section"
+    },
+    {
+     "t": "4:07",
+     "seconds": 247,
+     "segment": "breakdown",
+     "note": "Breakdown of the grand finale wave and butterfly footwork sequence"
+    },
+    {
+     "t": "5:39",
+     "seconds": 339,
+     "segment": "full_demo",
+     "note": "Full performance in traditional hanbok attire"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Fan Opening and Tiptoe Step",
+     "counts": "1 to 5",
+     "description": "Opening fan above head and stepping with right leg"
+    }
+   ],
+   "cues": [
+    "Five times",
+    "Put your right leg out",
+    "Open"
+   ],
+   "images": [
+    "like a butterfly"
+   ],
+   "common_mistakes": [
+    "Moving faster than the requested tempo",
+    "Losing track of hand coordination and footwork sequence"
+   ],
+   "teacher_style": "The teacher guides her husband through playful, step-by-step demonstrations, breaking down movements into manageable counts and sequences. She combines humorous encouragement with patient corrections to keep the lesson engaging and lighthearted.",
+   "distinctive_method": "Teaching traditional choreography through a lighthearted couple dynamic with home-crafted props and costume reveals",
+   "what_works": [
+    "Clear visual demonstrations by the teacher",
+    "Humorous and encouraging partner dynamic"
+   ],
+   "what_hinders": [
+    "Fast transitions between complex fan shapes"
+   ],
+   "evidence": [
+    {
+     "start_s": 302,
+     "end_s": 315,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates arm positions and counts out loud while facing front",
+     "viewpoint": "front, non-mirrored",
+     "cannot_infer": "exact weight distribution on tiptoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "SH2uBEIc_9M",
+   "url": "https://www.youtube.com/watch?v=SH2uBEIc_9M",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "a studio with a light wood floor and dark blue curtains in the background",
+    "dancers": "one female solo dancer",
+    "formation_and_space": "solo dancer moving across the center of the studio space",
+    "posture": "upright torso with soft, fluid carriage and slightly bent knees during turns and movement",
+    "footwork": "sliding, gliding steps and turning on the balls of the feet; exact weight transfer cannot be seen clearly due to long skirt",
+    "arms_and_hands": "holding large white folding fans in both hands, moving arms in sweeping, circular motions with long flowing sleeve extensions",
+    "hips_and_torso": "minimal hip movement; torso remains upright and turns smoothly with the arms and fans",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent spinning turns on the spot and traveling across the floor; low level crouching position at 0:33",
+    "costume_and_props": "white crop-top jacket over a patterned top, long white flared skirt, and large white folding fans",
+    "cannot_infer": "exact footwork details and weight shifts are hidden by the long floor-length skirt",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "percussion",
+      "traditional Korean strings"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 6,
+      "what": "The dancer holds one white fan high open above her head while extending the other arm horizontally with a long flowing sleeve."
+     },
+     {
+      "start_s": 32,
+      "end_s": 36,
+      "what": "The dancer kneels on the floor holding both fans closed before rising while opening them."
+     },
+     {
+      "start_s": 40,
+      "end_s": 44,
+      "what": "The dancer performs rapid circular wrist rotations while holding the fans open above her head."
+     },
+     {
+      "start_s": 50,
+      "end_s": 57,
+      "what": "The dancer executes continuous spinning turns while holding one fan open and extending the other arm."
+     },
+     {
+      "start_s": 100,
+      "end_s": 105,
+      "what": "The dancer alternates opening and closing the fans in front of her torso while stepping in a circle."
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "The dancer holds both fans together overhead to form a full circle shape at the end of the dance."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -295,6 +461,6 @@
   "polished": false,
   "file": "episodes/buchaechum-korea.json"
  },
- "fingerprint": "bf137a44e4d25093",
- "updated": "2026-12-18"
+ "fingerprint": "17ed280e16dec364",
+ "updated": "2026-12-19"
 }

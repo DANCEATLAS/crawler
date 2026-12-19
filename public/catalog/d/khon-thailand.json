@@ -512,24 +512,246 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "OHB70uO-KI8",
+   "url": "https://www.youtube.com/watch?v=OHB70uO-KI8",
+   "title": "การฝึกหัดเบื้องต้น โขนลิง เสนอ อาจารย์ขวัญฟ้า ศิวิจารย์",
+   "channel": "Rayya Saranya",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Thai",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Introduction explaining that Khon training is divided into categories like giant, monkey, and hero."
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of posture 1: Yong Sai"
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of posture 2: Krasod Longwong"
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of posture 3: Kratuep Fan Khwam Meu"
+    },
+    {
+     "t": "2:01",
+     "seconds": 121,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of posture 4: Kratuep Klap"
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of posture 5: Loe Loe"
+    },
+    {
+     "t": "3:09",
+     "seconds": 189,
+     "segment": "breakdown",
+     "note": "Demonstration of gesture 1: Kao (scratching)"
+    },
+    {
+     "t": "3:36",
+     "seconds": 216,
+     "segment": "breakdown",
+     "note": "Demonstration of gesture 2: Rong Hai (crying)"
+    },
+    {
+     "t": "4:01",
+     "seconds": 241,
+     "segment": "breakdown",
+     "note": "Demonstration of gesture 3: Khen (shyness)"
+    },
+    {
+     "t": "4:26",
+     "seconds": 266,
+     "segment": "breakdown",
+     "note": "Demonstration of gesture 4: Krot Mohio (anger)"
+    },
+    {
+     "t": "4:47",
+     "seconds": 287,
+     "segment": "breakdown",
+     "note": "Demonstration of gesture 5: Di Jai (joy)"
+    },
+    {
+     "t": "5:02",
+     "seconds": 302,
+     "segment": "recap",
+     "note": "Concluding remarks by the narrator"
+    }
+   ],
+   "steps": [
+    {
+     "name": "ย่องสะเอเ",
+     "description": "Basic monkey stance with lower body bent and hands positioned."
+    },
+    {
+     "name": "กระโดดลงวง",
+     "description": "Jumping down backward movement starting from left leg."
+    },
+    {
+     "name": "กระที่บฟันกระบิล",
+     "description": "Stomping foot next to the other with hand movement."
+    },
+    {
+     "name": "กระที่บกลับ",
+     "description": "Alternating stomping movement with body rotation."
+    },
+    {
+     "name": "เลาะโละ",
+     "description": "Transition movement between stances using toe taps."
+    }
+   ],
+   "teacher_style": "The instructor demonstrates foundational Khon monkey postures with precise physical execution and step-by-step narration. On-screen text labels and voiceover describe the mechanical details of each stance and gesture.",
+   "distinctive_method": "Categorizing traditional monkey postures and expressive gestures with corresponding textual titles displayed on screen for each movement.",
+   "what_works": [
+    "Clear on-screen labels naming each posture and gesture",
+    "Close-up full body framing to observe foot and hand placement"
+   ],
+   "what_hinders": [
+    "No spoken instruction from a live teacher during demonstration",
+    "Lack of repetition counts or musical accompaniment"
+   ],
+   "evidence": [
+    {
+     "start_s": 36,
+     "end_s": 57,
+     "topic": "movement",
+     "observation": "Performer demonstrates Yong Sai stance with wide leg bend and hand placement.",
+     "viewpoint": "front",
+     "cannot_infer": "exact muscular tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 98,
+     "end_s": 122,
+     "topic": "movement",
+     "observation": "Performer executes jumping and squatting posture with hand gestures.",
+     "viewpoint": "front",
+     "cannot_infer": "impact force on floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 129,
+     "end_s": 154,
+     "topic": "movement",
+     "observation": "Performer executes foot stomp beside the standing leg with arm raised.",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 221,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "Performer executes alternating toe taps and stepping transitions.",
+     "viewpoint": "front",
+     "cannot_infer": "foot pressure nuances",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 312,
+     "end_s": 334,
+     "topic": "movement",
+     "observation": "Performer demonstrates scratching gestures associated with monkey roles.",
+     "viewpoint": "front",
+     "cannot_infer": "exact finger articulation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "-FLLOQ45Fag",
+   "url": "https://www.youtube.com/watch?v=-FLLOQ45Fag",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "A stage with a dark background and a large, ornate, glowing emblem in the center, suggesting a formal, traditional performance.",
+    "dancers": "A group of 14 female dancers, all dressed in traditional Thai dance attire.",
+    "formation_and_space": "The dancers move in synchronized lines and groups, often shifting between standing and kneeling formations across the stage.",
+    "posture": "The dancers maintain an upright, elegant posture with a slight, graceful bend in the knees and a distinct, arched back.",
+    "footwork": "The footwork is precise and deliberate, involving slow, controlled steps and weight shifts that align with the rhythmic, melodic structure of the music. The specific details of the footwork are partially obscured by the long, flowing skirts.",
+    "arms_and_hands": "The arms and hands are highly expressive, with fingers often held in delicate, curved positions. The movements are fluid and continuous, emphasizing grace and precision.",
+    "hips_and_torso": "The torso remains relatively stable, with subtle, controlled movements that emphasize the grace of the arm and hand gestures.",
+    "partnering": "There is no direct physical contact between the dancers; they move in unison, creating a cohesive, ensemble performance.",
+    "levels_jumps_turns": "The dancers frequently transition between standing and kneeling positions, creating varied levels throughout the performance. There are no jumps or rapid turns.",
+    "costume_and_props": "The dancers wear elaborate, traditional Thai costumes, including ornate, pointed headpieces, intricate, gold-embroidered tops, and long, flowing skirts. They do not use any handheld props.",
+    "cannot_infer": "The long, flowing skirts obscure the specific footwork and weight transfer details, making it difficult to fully analyze the lower body movements.",
+    "music_heard": {
+     "instruments": [
+      "traditional Thai percussion",
+      "flute",
+      "stringed instruments"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "slow",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The dancers stand in a line, performing a slow, synchronized movement where they gracefully extend their arms and hands, fingers curved, while maintaining a slight, elegant bend in their knees."
+     },
+     {
+      "start_s": 45,
+      "end_s": 55,
+      "what": "The dancers move in a synchronized, flowing sequence, transitioning from a standing position to a graceful, low-level pose, emphasizing the fluidity of their arm and hand movements."
+     },
+     {
+      "start_s": 103,
+      "end_s": 113,
+      "what": "The dancers perform a series of slow, controlled steps, their arms and hands moving in a delicate, rhythmic pattern that emphasizes the grace and precision of the dance."
+     },
+     {
+      "start_s": 212,
+      "end_s": 222,
+      "what": "The dancers transition from a standing position to a graceful, kneeling pose, their arms and hands held in a delicate, curved position, creating a visually striking, low-level formation."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -539,6 +761,6 @@
   "polished": false,
   "file": "episodes/khon-thailand.json"
  },
- "fingerprint": "2fbf0838ffca4d66",
- "updated": "2026-12-18"
+ "fingerprint": "86669fe682b5edb5",
+ "updated": "2026-12-19"
 }

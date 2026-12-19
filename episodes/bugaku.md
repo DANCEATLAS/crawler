@@ -1,6 +1,6 @@
 # Bugaku — episode pack
 
-*Status: withheld-chapters · built 2026-12-18 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -114,7 +114,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 78 tutorial(s) of the classical-court family studied · videos studied: 78
+Source: 82 tutorial(s) of the classical-court family studied · videos studied: 82
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui; thng; 1 2 3 start

@@ -2,7 +2,7 @@
  "slug": "farruca",
  "version": 4,
  "fingerprint": "f05485eddcaad6e6",
- "asked_at": "2026-12-18T19:19:54Z",
+ "asked_at": "2026-12-19T18:35:13Z",
  "human_verified": false,
  "read_against": [
   {
@@ -39,17 +39,70 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The farruca is a palo of flamenco that developed in the late nineteenth and early twentieth centuries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farruca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The modern form is associated with dancer Faíco and guitarist Ramón Montoya.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farruca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The farruca is typically performed in A minor.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farruca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The compás is often counted as two measures of 4/4.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farruca",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Farruca",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "con ogni compás equivalente a 2 misure di 4/4 e con enfasi sulla 1ª, 3ª, 5ª, e 7º tempo: [1] 2 [3] 4 [5] 6 [7] 8"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Women have challenged the masculine associations of the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farruca",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The farruca is often compared to the garrotín.",
+   "stands_on": "https://en.wikipedia.org/wiki/Farruca",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
   "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 1
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [
   {
@@ -57,9 +110,33 @@
    "source": "https://fr.wikipedia.org/wiki/Farruca",
    "quote": "Cette musique s’appuie sur des tons mineurs et elle suit le tempo du tanguillo. ... traditionnellement dans les tonalités mineures, notamment en la mineur ou en mi mineur.",
    "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Farruca",
+   "quote": "Eine andere Theorie besagt, dass es sich um einen Bühnentanz aus dem Milieu der volkstümlichen Zarzuela, dem Varieté und Café cantante (wie das Café Madrid und das Café del Recreo in der Hafenstadt Cádiz) des ersten Jahrzehnts des 20. Jahrh",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Farruca",
+   "quote": "Als Schöpfer des Flamenco-Tanzes zur Farruca gilt El Gato. Der Tänzer Faico schuf 1908 die erste Choreografie zu einer Musik von Ramón Montoya.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Farruca",
+   "quote": "Viene ballata tradizionalmente dagli uomini ed esprime la linearità e l'energia del baile maschile, ma viene interpretata anche dalle donne, vestite in abiti maschili.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Farruca",
+   "quote": "Die Instrumentalbegleitung beschränkt sich in der getanzten Farruca oftmals auf ostinate Wechsel von Dominante und Tonika, ähnlich wie in den Tanguillos aus Cádiz und im Garrotín.",
+   "why": "part"
   }
  ],
- "verdict": "one_reading",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

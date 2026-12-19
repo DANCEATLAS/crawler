@@ -2,7 +2,7 @@
  "slug": "tranky-doo",
  "name": "Tranky Doo",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:58Z",
+ "built_at": "2026-12-19T18:28:24Z",
  "researched_at": "2026-11-23T22:28:57Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -768,17 +768,22 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, back",
    "tempo progression: slow → full"
   ],
   "cues": [
-   "here we go",
    "apple jacks",
+   "fall off the log",
+   "rock step rocks",
+   "boogie back",
+   "shorty george",
+   "break step",
+   "here we go",
    "that's crazy again",
    "8 and 1",
    "2 3 4 5 6 7 8"
@@ -788,9 +793,40 @@
    "intro",
    "full_demo",
    "context",
-   "breakdown"
+   "breakdown",
+   "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Fall off the Log",
+    "counts": "5-6-7-8",
+    "description": "Vernacular jazz basic starting with a kick on 8."
+   },
+   {
+    "name": "Apple Jacks",
+    "counts": "8 and 1-2-3-4-5-6-7-8",
+    "description": "Swiveling foot movement traveling or in place."
+   },
+   {
+    "name": "Rock Step Rocks",
+    "counts": "5-6-7-8",
+    "description": "Rock step variation with upper body or hip movement."
+   },
+   {
+    "name": "Boogie Back",
+    "counts": "8 and 1-2-3-4-5-6-7",
+    "description": "Traveling back step sequence."
+   },
+   {
+    "name": "Shorty George",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Low stance jazz walking step with loose knees."
+   },
+   {
+    "name": "Break Step",
+    "counts": "8-1-2-3-4-5-6-7-8",
+    "description": "Transition step ending a phrase."
+   },
    {
     "name": "Apple Jacks",
     "counts": "8-count",
@@ -810,36 +846,6 @@
     "name": "Suzie Q",
     "counts": "8-count",
     "description": "Cross-step travelling movement"
-   },
-   {
-    "name": "Lock Turn",
-    "counts": "8-count",
-    "description": "Locking turn pattern"
-   },
-   {
-    "name": "Eagle Slide",
-    "counts": "8-count",
-    "description": "Sliding jazz movement"
-   },
-   {
-    "name": "Chase",
-    "counts": "8-count",
-    "description": "Chasing step pattern"
-   },
-   {
-    "name": "Fall-off-the-Log",
-    "counts": "8 counts",
-    "description": "Kick right leg, step behind, cross over, and repeat on the left."
-   },
-   {
-    "name": "Shuffle Forward Low Downs",
-    "counts": "8 counts",
-    "description": "Shuffle forward followed by low down steps on each foot."
-   },
-   {
-    "name": "Shoe Shine",
-    "counts": "8 counts",
-    "description": "Shining the shoe while stepping back and forward."
    }
   ]
  },
@@ -853,6 +859,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a49da427175e85e1f47a7d522226c8b5ff1a06cf21788581e963bb016f1210cd",
+ "input_fingerprint": "fac8dd3acf85ccf2cffab9e7ebcf5bb57cb3a4792b37142e9da97c5896536a2c",
  "hero_checked": "pass"
 }

@@ -2,13 +2,13 @@
  "slug": "kathakali",
  "name": "Kathakali",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:56Z",
- "researched_at": "2026-12-11T03:43:47Z",
+ "built_at": "2026-12-19T18:28:23Z",
+ "researched_at": "2026-12-19T15:07:52Z",
  "qc_score": 10.0,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -45,13 +45,12 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A stern but graceful 'Asan' (master) from the Kerala Kalamandalam, emphasizing discipline and the 'inner eye'.",
+   "persona": "An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Kathakali",
-   "Story play",
-   "Katha kali",
+   "Attakatha",
    "Ramanattam"
   ]
  },
@@ -63,7 +62,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Silent Scream of the Gods",
+     "The Painted Gods of Kerala",
      "This is Kathakali. 17th century."
     ],
     "on_screen": [
@@ -77,8 +76,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Kathakali emerged as a distinct genre in the 16th and 17th centuries in Kerala, though its roots in temple arts like Krishnanattam and Kutiyattam date back to the 1st millennium CE.",
-     "It was historically performed in royal courts and temple festivals, earning it the title of 'suvarna' or golden art form."
+     "Kathakali originated as a distinct genre of performance art in Kerala during the 16th and 17th centuries, drawing roots from ancient temple and folk forms traceable to the 1st millennium CE.",
+     "Elements of its dramatic theory, including tandava dance, rasa, bhava, and hand gestures, trace to the Sanskrit treatise Natya Shastra, compiled between 200 BCE and 200 CE.",
+     "Its immediate predecessor was Krishnanattam, a dance-drama focused on the life of Krishna developed under Sri Manavedan Raja of Calicut (1585–1658 CE)."
     ],
     "on_screen": [
      "Map: India · South Asia",
@@ -91,12 +91,13 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "The dance symbolizes the fight between good and evil, drawing themes from the Puranas and Hindu epics.",
-     "Traditionally performed all night at temple festivals, it serves as both a spiritual ritual and a public dramatization of sacred texts.",
+     "Traditionally staged during temple festivals and palace celebrations, Kathakali enactments traditionally began at dusk and ran continuously through dawn, culminating at daybreak with the climactic defeat or slaying of an evil character.",
+     "The plays dramatize cosmic conflicts between virtue and vice drawn from the Mahabharata, Ramayana, and Bhagavata Purana.",
+     "The archetypes reflect the Guna philosophical framework of Samkhya: sattva (purity and harmony), rajas (passion and ego), and tamas (darkness and destruction).",
      "Today it is a living tradition."
     ],
     "on_screen": [
-     "Footage: File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (1).webm (https://upload.wikimedia.org/wikipedia/commons/9/9d/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%281%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+     "Footage: Kathak ( Dance of India ) (https://archive.org/details/kathakdanceofindia)"
     ],
     "music": "underscore"
    },
@@ -105,15 +106,14 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dance uses a square and rectangular basic position with weight on the outer feet.",
-     "It employs 24 main mudras (hand signs) and nine facial expressions (navarasas).",
-     "Actors use specialized muscle control to express emotions like Sringara (love) and Raudra (anger) without speaking.",
-     "Watch for Tiranokku, Sari."
+     "The performance combines pure abstract dance with narrative drama, drawing physical conditioning and stances from the martial art Kalaripayattu.",
+     "The actor-dancers do not speak, expressing dialogue entirely through 24 root mudras outlined in the Hastha Lakshanadeepika text and executing emotional states through the nine facial rasas (navarasas) and eye movements.",
+     "Watch for Kalasham, Tiranokku, Navarasa display."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (4YT45tBCW_E)",
      "Captions name each signature move as it appears",
-     "Formation: Linear or circular paths around a central lamp; characters often enter through the audience or from behind a handheld curtain (Tiranokku)."
+     "Formation: Frontal orientation facing the central oil lamp and audience, moving between deep stage positions and proximity to the light source."
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
    },
@@ -122,16 +122,16 @@
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "Performances are accompanied by the Chenda, Maddalam, and Idakka drums.",
-     "Vocalists sing in the Sopanam style, using Sanskritized Malayalam to deliver the 'Attakatha' (enacted story) verses while the dancers perform.",
-     "Listen for the Chenda, Maddalam, Idakka, Chengila (gong).",
-     "The pulse is Various talas (Chempata, Atantha, Muri-atantha).",
-     "A powerful wall of percussion from the Chenda and Maddalam supports high-pitched, soaring vocal melodies that stretch syllables to match the dancer's elaborate gestures."
+     "Kathakali music is sung by vocalists positioned on stage, historically placed forward to project before electronic amplification.",
+     "The sung text is delivered in Sanskritised Malayalam and Manipravalam, set to Carnatic ragas and the regional sopanam sangitam style based on Vedic hymns.",
+     "Listen for the chenda, madhalam, idakka.",
+     "The pulse is Traditional Indian classical talas.",
+     "A roaring, textured wall of percussion led by the crisp, piercing strikes of the vertical chenda and the deep resonance of the horizontal madhalam, interwoven with the oscillating tones of the idakka. Above the continuous rhythmic cycles, trained vocalists project sustained, emotive verses in the sopanam style, varying dynamic tension to match heroic battles, sorrowful pleas, and demonic rages."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Listen later: Kalamandalam Neelakantan Nambisan (Sopanam style) — Kalamandalam Neelakantan Nambisan",
-     "Waveform or rhythm-pattern graphic: Syncopated drumming on Chenda and Maddalam"
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Chempata rhythm and other metered tala cycles corresponding to dramatic action"
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
@@ -143,9 +143,8 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Costumes include elaborate head dresses (kireedam), vests, and vividly painted faces.",
-     "Makeup types include Pachcha (green for heroes), Kathi (green with red for villains), and Kari (black for demons).",
-     "Performances traditionally occur in front of a large oil lamp called a Kalivilakku."
+     "Costumes are exceptionally voluminous, featuring tiered headgear (kireetam), broad flared skirts, and layers of vests and ornaments.",
+     "The makeup (chutti) uses rice paste and mineral pigments applied over several evening hours to construct specific archetypes."
     ],
     "on_screen": [
      "Image gallery: 8 licensed images with attribution",
@@ -158,9 +157,10 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Key figures include the poet Vallathol Narayana Menon, who founded the Kerala Kalamandalam in 1930, and legendary performers like Kalamandalam Gopi, Ramankutty Nair, and Kottakkal Sivaraman.",
-     "While standardized by the Kerala Kalamandalam, historical schools include the Vettathu, Kalladikkodan, and Kaplingadu styles, which differed in their emphasis on ritual and acting perfection.",
-     "Directly descended from Ramanattam and Krishnanattam; shares architectural and theoretical roots with Kutiyattam, the oldest surviving Sanskrit theatre form."
+     "Prominent historical figures in the development of Kathakali include playwright and ruler Kottarakkara Thampuran, Kottayathu Thampuran, and the 18th-century reformer Kaplingad Narayanan Nambudiri.",
+     "Major 20th-century actor-dancers and teachers include Kavungal Chathunni Panicker (born 1922), Ramankutty Nair (1925–2013), Kottakkal Sivaraman (1936–2010), Kalamandalam Gopi (born 1937), Vasu Pisharody (born 1943), K. Radhakrishnan (born 1949), and Kalamandalam Kesavan Namboodiri (born 1955).",
+     "Regional styles of Kathakali evolved into distinct northern and southern schools across Kerala, distinguished by differences in vocal phrasing, rhythmic ornamentation, and acting pedagogy.",
+     "Kathakali incorporates technical, aesthetic, and structural elements from older Kerala theatrical and ritual forms, including Kutiyattam, Krishnanattam, and Ashtapadiyattom."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -173,9 +173,10 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Kathakali is influence of Kalaripayattu: Provides the athletic foundation and leg exercises for Kathakali.",
-     "Kathakali is parent of Kutiyattam: The ancient Sanskrit theatre from which Kathakali inherited its makeup and stagecraft.",
-     "Kathakali is sibling of Mohiniyattam: The feminine counterpart to Kathakali's masculine (Tandava) energy."
+     "Kathakali is parent of Kutiyattam: Ancient Sanskrit temple drama of Kerala that provided staging conventions, makeup elements, and the ritual Kalivilakku lamp to Kathakali.",
+     "Kathakali is parent of Krishnanattam: 17th-century devotional dance-drama created by the Zamorin of Calicut, which directly inspired the creation of Ramanattam and Kathakali.",
+     "Kathakali is influence of Kalaripayattu: Ancient martial art of Kerala from which Kathakali inherited its physical conditioning, low stance, and dynamic choreography.",
+     "Kathakali is influence of Mudiyettu: Ritual drama of Kerala depicting the battle between the goddess Kali and demon Darika, influencing Kathakali's character design and face paint."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -184,23 +185,27 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Traditionally performed in temple compounds (Kuttampalam) as a ritual offering; involves specific preliminary abstract dances (Thodayam) performed behind a curtain."
+     "Before we go, one step. Assume the foundational stance adapted from Kalaripayattu, knees bent outward with feet planted wide.",
+     "Execute basic rhythmic stamp patterns in sync with the percussion beats.",
+     "Count it: count the Traditional Indian classical talas bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Witness the transformation of a man into a green-faced deity through a 400-year-old ritual of paint, percussion, and precision.",
-     "Sources: 7 references are listed with the profile."
+     "Step into the night-long world of Kathakali, where martial acrobatics, drumming, and micro-movements of the eyes bring Hindu epics to life before an ancient brass lamp.",
+     "Sources: 6 references are listed with the profile."
     ],
     "on_screen": [
      "Credits: sources, image and footage licences, music provenance"
@@ -208,36 +213,485 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish the basic wide stance and primary finger codifications.",
+   "level": "Level 1: Stance and Mudra Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish the basic wide stance and primary finger codifications..",
+      "Level: Level 1: Stance and Mudra Foundations. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, wide-seated stance influenced by Kalaripayattu, featuring deeply bent knees, outward-turned feet, and an erect, balanced spine.",
+      "Articulate, codified manual signs using 24 root mudras from the Hastha Lakshanadeepika, held with muscular precision and clear spatial lines.",
+      "Grounded, stable torso capable of athletic lunges, turns, and controlled shifts of weight."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Traditional Indian classical talas bar out loud, then in pairs of bars. The meter is Traditional Indian classical talas.",
+      "Rhythm pattern: Chempata rhythm and other metered tala cycles corresponding to dramatic action.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume the foundational stance adapted from Kalaripayattu, knees bent outward with feet planted wide.",
+      "Step 2: Execute basic rhythmic stamp patterns in sync with the percussion beats.",
+      "Footwork from the sources: Rhythmic, precise foot patterns matching the drum cycles, executed with firm floor contact and athletic agility.",
+      "Drill: Practice holding the wide-seated bent-knee stance for two minutes."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Traditional Indian classical talas bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Isolate facial muscle movements across the eyes, eyebrows, cheeks, and lips to project basic bhavas.",
+      "Step 4: Form the primary mudras of the Hastha Lakshanadeepika with precise thumb and finger positioning.",
+      "Drill: Execute the foundational hand positions of the 24 basic mudras."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Traditional Indian classical talas bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronize simple eye sweeps across horizontal planes without head movement."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Casual upright posture; slack finger positioning during mudras; uncontrolled blinking or shifting of the gaze; rushing past rhythmic drum cadences."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend.",
+      "For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Traditional Indian classical talas bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish the basic wide stance and primary finger codifications..",
+      "Traditionally staged during temple festivals and palace celebrations, Kathakali enactments traditionally began at dusk and ran continuously through dawn, culminating at daybreak with the climactic defeat or slaying of an evil character.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Isolate facial expressions while stepping in meter.",
+   "level": "Level 2: The Navarasas and Rhythmic Stepping",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Isolate facial expressions while stepping in meter..",
+      "Level: Level 2: The Navarasas and Rhythmic Stepping. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, wide-seated stance influenced by Kalaripayattu, featuring deeply bent knees, outward-turned feet, and an erect, balanced spine.",
+      "Articulate, codified manual signs using 24 root mudras from the Hastha Lakshanadeepika, held with muscular precision and clear spatial lines.",
+      "Grounded, stable torso capable of athletic lunges, turns, and controlled shifts of weight."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Traditional Indian classical talas bar out loud, then in pairs of bars. The meter is Traditional Indian classical talas.",
+      "Rhythm pattern: Chempata rhythm and other metered tala cycles corresponding to dramatic action.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step through the Kalasham transition sequence, synchronizing rhythmic foot strikes with the chenda and madhalam.",
+      "Drill: Drill individual eyebrow, cheek, and lip isolations for Raudra (anger) and Sringara (love)."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Traditional Indian classical talas bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Kalasham: A standardized pure dance rhythmic sequence used to conclude or punctuate narrative dialogue verses.",
+      "Tiranokku: The dramatic 'curtain-look' entrance where villainous or fierce characters slowly peer over a hand-held silk sheet.",
+      "Drill: Step in four-beat cycles matching the basic strike of the madhalam drum."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Traditional Indian classical talas bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine a two-step turn with the presentation of a mudra phrase."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Casual upright posture; slack finger positioning during mudras; uncontrolled blinking or shifting of the gaze; rushing past rhythmic drum cadences."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend.",
+      "For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Traditional Indian classical talas bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Frontal orientation facing the central oil lamp and audience, moving between deep stage positions and proximity to the light source."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Isolate facial expressions while stepping in meter..",
+      "Prominent historical figures in the development of Kathakali include playwright and ruler Kottarakkara Thampuran, Kottayathu Thampuran, and the 18th-century reformer Kaplingad Narayanan Nambudiri.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform a complete pure dance punctuation pattern with full coordination.",
+   "level": "Level 3: The Kalasham Sequence",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform a complete pure dance punctuation pattern with full coordination..",
+      "Level: Level 3: The Kalasham Sequence. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, wide-seated stance influenced by Kalaripayattu, featuring deeply bent knees, outward-turned feet, and an erect, balanced spine.",
+      "Articulate, codified manual signs using 24 root mudras from the Hastha Lakshanadeepika, held with muscular precision and clear spatial lines.",
+      "Grounded, stable torso capable of athletic lunges, turns, and controlled shifts of weight."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Traditional Indian classical talas bar out loud, then in pairs of bars. The meter is Traditional Indian classical talas.",
+      "Rhythm pattern: Chempata rhythm and other metered tala cycles corresponding to dramatic action.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form the primary mudras of the Hastha Lakshanadeepika with precise thumb and finger positioning.",
+      "Step 2: Step through the Kalasham transition sequence, synchronizing rhythmic foot strikes with the chenda and madhalam.",
+      "Drill: Rehearse the rapid footwork pattern of a standard Kalasham in Chempata rhythm."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Traditional Indian classical talas bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Navarasa display: Rapid, isolated facial expressions conveying nine distinct emotional states through intense eye and facial muscle manipulation.",
+      "Drill: Integrate full arm extensions, mudra locks, and sudden eye focus at the final cadence."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Traditional Indian classical talas bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute a dynamic lunge and recovery into the neutral grounded stance."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Casual upright posture; slack finger positioning during mudras; uncontrolled blinking or shifting of the gaze; rushing past rhythmic drum cadences."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend.",
+      "For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Traditional Indian classical talas bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Frontal orientation facing the central oil lamp and audience, moving between deep stage positions and proximity to the light source."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform a complete pure dance punctuation pattern with full coordination..",
+      "Kathakali incorporates technical, aesthetic, and structural elements from older Kerala theatrical and ritual forms, including Kutiyattam, Krishnanattam, and Ashtapadiyattom.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
-  "meter": "Various talas (Chempata, Atantha, Muri-atantha)",
-  "rhythm_pattern": "Syncopated drumming on Chenda and Maddalam",
+  "meter": "Traditional Indian classical talas",
+  "rhythm_pattern": "Chempata rhythm and other metered tala cycles corresponding to dramatic action",
   "instruments": [
-   "Chenda",
-   "Maddalam",
-   "Idakka",
-   "Chengila (gong)",
-   "Elathalam (cymbals)"
+   "chenda",
+   "madhalam",
+   "idakka"
   ],
-  "vocal_style": "Sopanam (slow, rhythmic, emotive singing)",
-  "musical_form": "Alternation between Sloka (narrative) and Pada (dialogue)",
+  "vocal_style": "Operatic Sanskritised Malayalam and Manipravalam singing in Carnatic ragas and sopanam sangitam style",
+  "musical_form": "Alternation of sloka (metrical third-person narrative verse) and pada (first-person lyrical dialogue)",
   "mood": [
-   "epic",
+   "heroic",
    "dramatic",
-   "rhythmic",
-   "devotional"
+   "intense",
+   "percussive",
+   "epic"
   ],
-  "sound_description": "A powerful wall of percussion from the Chenda and Maddalam supports high-pitched, soaring vocal melodies that stretch syllables to match the dancer's elaborate gestures.",
-  "listen_before_composing": [
-   "Kalamandalam Neelakantan Nambisan (Sopanam style) — Kalamandalam Neelakantan Nambisan"
-  ],
-  "prompt": "Original instrumental composition in the musical world of Kathakali (India). Meter Various talas (Chempata, Atantha, Muri-atantha). Rhythm pattern: Syncopated drumming on Chenda and Maddalam. Instruments: Chenda, Maddalam, Idakka, Chengila (gong), Elathalam (cymbals). Vocal style: Sopanam (slow, rhythmic, emotive singing). Form: Alternation between Sloka (narrative) and Pada (dialogue). Mood: epic, dramatic, rhythmic, devotional. It should sound like this: A powerful wall of percussion from the Chenda and Maddalam supports high-pitched, soaring vocal melodies that stretch syllables to match the dancer's elaborate gestures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "sound_description": "A roaring, textured wall of percussion led by the crisp, piercing strikes of the vertical chenda and the deep resonance of the horizontal madhalam, interwoven with the oscillating tones of the idakka. Above the continuous rhythmic cycles, trained vocalists project sustained, emotive verses in the sopanam style, varying dynamic tension to match heroic battles, sorrowful pleas, and demonic rages.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Kathakali (India). Meter Traditional Indian classical talas. Rhythm pattern: Chempata rhythm and other metered tala cycles corresponding to dramatic action. Instruments: chenda, madhalam, idakka. Vocal style: Operatic Sanskritised Malayalam and Manipravalam singing in Carnatic ragas and sopanam sangitam style. Form: Alternation of sloka (metrical third-person narrative verse) and pada (first-person lyrical dialogue). Mood: heroic, dramatic, intense, percussive, epic. It should sound like this: A roaring, textured wall of percussion led by the crisp, piercing strikes of the vertical chenda and the deep resonance of the horizontal madhalam, interwoven with the oscillating tones of the idakka. Above the continuous rhythmic cycles, trained vocalists project sustained, emotive verses in the sopanam style, varying dynamic tension to match heroic battles, sorrowful pleas, and demonic rages. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -279,7 +733,7 @@
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
    "restricted_attire": true,
-   "from_sources": "Costumes include elaborate head dresses (kireedam), vests, and vividly painted faces. Makeup types include Pachcha (green for heroes), Kathi (green with red for villains), and Kari (black for demons). Performances traditionally occur in front of a large oil lamp called a Kalivilakku.",
+   "from_sources": "Costumes are exceptionally voluminous, featuring tiered headgear (kireetam), broad flared skirts, and layers of vests and ornaments. The makeup (chutti) uses rice paste and mineral pigments applied over several evening hours to construct specific archetypes. Pachcha (green base) denotes noble heroes and gods such as Rama and Krishna; Kathi (green base with red knife markings and white nose knobs) denotes arrogant or flawed warriors; Chuvanna Thaadi (red beard and dark face) denotes vicious, power-hungry characters; Kari (black face) denotes forest dwellers and demonesses; and Minukku (warm yellow or orange) represents sages and noble women. Performances traditionally take place outdoors on bare ground or within temple theatre structures called kuttampalam, centered in front of a huge bronze oil lamp (kalivilakku) burning thick wicks in coconut oil.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AMani_Madhava_Chakyar-Sringara-new.jpg",
     "https://commons.wikimedia.org/wiki/File%3AMaddalam.jpg",
@@ -360,63 +814,28 @@
   ],
   "footage": [
    {
-    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (1).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%281%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
-    "license": "CC BY-SA 4.0",
-    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
-   },
-   {
-    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (2).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%282%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
-    "license": "CC BY-SA 4.0",
-    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
-   },
-   {
-    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (3).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%283%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
-    "license": "CC BY-SA 4.0",
-    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
-   },
-   {
-    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (4).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%284%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
-    "license": "CC BY-SA 4.0",
-    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
-   },
-   {
-    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (7).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%287%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
-    "license": "CC BY-SA 4.0",
-    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
-   },
-   {
-    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (9).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%289%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
-    "license": "CC BY-SA 4.0",
-    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
-   },
-   {
     "title": "Kathak ( Dance of India )",
     "url": "https://archive.org/details/kathakdanceofindia",
     "year": 1945,
     "license": "unknown (Internet Archive)",
     "attribution": "Internet Archive"
+   },
+   {
+    "title": "Bharat Ek Khoj, Supplement 06",
+    "url": "https://archive.org/details/HindSwaraj-BEK-S06",
+    "year": 1988,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
    }
   ],
   "motifs": [
-   "The flickering flame of the oil lamp",
-   "The white paper ridges (Chutti) on the jawline",
-   "The massive circular kireedam (headgear)",
-   "The red seed (Chundappoo) used to redden the eyes"
+   "The warm golden glow of the thick-wicked brass Kalivilakku lamp against the night.",
+   "Close-ups of meticulously crafted white chutti ridges along the actor's jawline.",
+   "Rapid, darting movements of the performers' red-rimmed eyes.",
+   "The vibrant contrast of brilliant green face paint and towering golden kireetam headgear."
   ],
-  "costume_notes": "Costumes include elaborate head dresses (kireedam), vests, and vividly painted faces. Makeup types include Pachcha (green for heroes), Kathi (green with red for villains), and Kari (black for demons). Performances traditionally occur in front of a large oil lamp called a Kalivilakku.",
-  "setting_notes": "The dance symbolizes the fight between good and evil, drawing themes from the Puranas and Hindu epics. Traditionally performed all night at temple festivals, it serves as both a spiritual ritual and a public dramatization of sacred texts.",
+  "costume_notes": "Costumes are exceptionally voluminous, featuring tiered headgear (kireetam), broad flared skirts, and layers of vests and ornaments. The makeup (chutti) uses rice paste and mineral pigments applied over several evening hours to construct specific archetypes. Pachcha (green base) denotes noble heroes and gods such as Rama and Krishna; Kathi (green base with red knife markings and white nose knobs) denotes arrogant or flawed warriors; Chuvanna Thaadi (red beard and dark face) denotes vicious, power-hungry characters; Kari (black face) denotes forest dwellers and demonesses; and Minukku (warm yellow or orange) represents sages and noble women. Performances traditionally take place outdoors on bare ground or within temple theatre structures called kuttampalam, centered in front of a huge bronze oil lamp (kalivilakku) burning thick wicks in coconut oil.",
+  "setting_notes": "Traditionally staged during temple festivals and palace celebrations, Kathakali enactments traditionally began at dusk and ran continuously through dawn, culminating at daybreak with the climactic defeat or slaying of an evil character. The plays dramatize cosmic conflicts between virtue and vice drawn from the Mahabharata, Ramayana, and Bhagavata Purana. The archetypes reflect the Guna philosophical framework of Samkhya: sattva (purity and harmony), rajas (passion and ego), and tamas (darkness and destruction). Modern presentations are often shortened to three or four hours and encompass new literary adaptations, including Shakespearean drama and biblical narratives.",
   "map": {
    "country": "India",
    "region": "South Asia",
@@ -429,9 +848,9 @@
   ]
  },
  "teaching_formula": {
-  "source": "78 tutorial(s) of the classical-court family studied",
-  "videos_studied": 78,
-  "counting": "count the Various talas (Chempata, Atantha, Muri-atantha) bar out loud, then in pairs of bars",
+  "source": "82 tutorial(s) of the classical-court family studied",
+  "videos_studied": 82,
+  "counting": "count the Traditional Indian classical talas bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
    "views used by most teachers: front, side, back",
@@ -476,12 +895,11 @@
   "https://es.wikipedia.org/wiki/Kathakali",
   "https://fr.wikipedia.org/wiki/Kathakali",
   "https://de.wikipedia.org/wiki/Kathakali",
-  "https://it.wikipedia.org/wiki/Kathakali",
-  "https://archive.org/details/kathakalidance00cent"
+  "https://it.wikipedia.org/wiki/Kathakali"
  ],
- "claims_verified": 6,
- "claims": 6,
+ "claims_verified": 9,
+ "claims": 9,
  "polished": false,
- "input_fingerprint": "de3051af7cdf074607913efd09d198ab177f9b69a272bec4fcadfb570a41efec",
+ "input_fingerprint": "3bbc8c0611dbaba79eb2b32c9211f698dcf2cbe899b30c4792a5da17737ce9a9",
  "hero_checked": null
 }

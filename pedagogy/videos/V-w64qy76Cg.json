@@ -72,9 +72,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Pravo horo basic step",
+    "name": "step right, step left, step right, step left, step right",
     "counts": "1-2-3-4-5",
-    "description": "Three steps traveling to the right followed by two ground taps starting with the left and right foot"
+    "description": "right foot forward, left foot forward, right foot forward, left foot forward, right foot forward; arms bent at elbows, hands open, palms facing forward",
+    "t": "2:31"
+   },
+   {
+    "name": "step left, step right",
+    "counts": "1-2",
+    "description": "left foot back, right foot back; arms bent at elbows, hands open, palms facing forward",
+    "t": "3:47"
    }
   ],
   "absorbability": {
@@ -129,12 +136,19 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Breaking the dance into two distinct components (traveling steps and ground taps) before merging them together."
+  "distinctive_method": "Breaking the dance into two distinct components (traveling steps and ground taps) before merging them together.",
+  "steps_first_study": [
+   {
+    "name": "Pravo horo basic step",
+    "counts": "1-2-3-4-5",
+    "description": "Three steps traveling to the right followed by two ground taps starting with the left and right foot"
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-17T18:36:00Z",
+  "asked_at": "2026-12-19T17:48:27Z",
   "window": {
    "start_s": 129,
    "end_s": 609,
@@ -145,42 +159,68 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
+    "counting": "1-2-3-4-5 / 7-8",
+    "steps": [
+     {
+      "t": "02:31",
+      "name": "First part",
+      "counts": "1-2-3-4-5",
+      "feet": "Walking steps forward starting with the right foot",
+      "body": "Hands raised, elbows bent, palms facing forward"
+     },
+     {
+      "t": "03:47",
+      "name": "Second part",
+      "counts": "1-2",
+      "feet": "Step left back, then step right back",
+      "body": "Arms at sides"
+     }
+    ],
+    "pattern": "Combines walking forward (counts 1-5) and stepping back (counts 1-2), repeating continuously to the right.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
     "counting": "1-2-3-4-5",
     "steps": [
      {
       "t": "2:31",
-      "name": "step right, step left, step right, step left, lift left",
+      "name": "step right, step left, step right, step left, step right",
       "counts": "1-2-3-4-5",
-      "feet": "right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot stays on ground, left foot lifts",
-      "body": "arms are bent at elbows, hands at shoulder height, palms facing forward"
+      "feet": "right foot forward, left foot forward, right foot forward, left foot forward, right foot forward",
+      "body": "arms bent at elbows, hands open, palms facing forward"
      },
      {
       "t": "2:36",
-      "name": "step left, step right, step left, step right, lift right",
+      "name": "step left, step right, step left, step right, step left",
       "counts": "1-2-3-4-5",
-      "feet": "left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot stays on ground, right foot lifts",
-      "body": "arms are bent at elbows, hands at shoulder height, palms facing forward"
+      "feet": "left foot forward, right foot forward, left foot forward, right foot forward, left foot forward",
+      "body": "arms bent at elbows, hands open, palms facing forward"
      },
      {
       "t": "3:00",
       "name": "step right, step left, step right",
       "counts": "1-2-3",
-      "feet": "right foot steps forward, left foot steps forward, right foot steps forward",
-      "body": "arms are bent at elbows, hands at shoulder height, palms facing forward"
+      "feet": "right foot forward, left foot forward, right foot forward",
+      "body": "arms bent at elbows, hands open, palms facing forward"
      },
      {
       "t": "3:47",
       "name": "step left, step right",
       "counts": "1-2",
-      "feet": "left foot steps back, right foot steps back",
-      "body": "arms are bent at elbows, hands at shoulder height, palms facing forward"
+      "feet": "left foot back, right foot back",
+      "body": "arms bent at elbows, hands open, palms facing forward"
      }
     ],
-    "pattern": "The dance is a simple, repetitive sequence of steps moving forward and backward, performed in a line.",
-    "cannot_tell": "The exact number of steps in the full dance, as the video only shows a breakdown of the basic steps.",
+    "pattern": "The dance consists of a sequence of forward steps followed by a sequence of backward steps, repeating in a continuous loop.",
+    "cannot_tell": "The speed of the dance is not specified, and the language spoken is English.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "same_moments"
  }
 }

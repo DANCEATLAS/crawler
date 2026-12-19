@@ -2,7 +2,7 @@
  "slug": "yangju-byeolsandae-nori",
  "name": "Yangju byeolsandae nori",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:58Z",
+ "built_at": "2026-12-19T18:28:24Z",
  "researched_at": "2026-11-06T17:15:39Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Yangju byeolsandae nori. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (tBm3daH3JYc)",
      "Title card: Yangju byeolsandae nori · South Korea · Traditional"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Some character roles rely entirely on dancing and gestures without spoken words, while others combine dialogue with movement."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (tBm3daH3JYc)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -709,7 +709,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "tBm3daH3JYc",
+   "checked_by_vision_model": true,
+   "title": "Yangju Byeolsandae Nori (Mask Dance Drama of Yangju) 국가무형문화재 양주별산대놀이 민속가면무극 2022양주왕실축제"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -745,8 +749,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "96 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 96,
+  "source": "109 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 109,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -785,7 +789,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -800,6 +803,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e4e0d79df52e1ab4de8db724c2fe1662a7c51c8d81fdb7e7df10878d20a91e2d",
- "hero_checked": null
+ "input_fingerprint": "0f38eeb22668b61ac9c5181c9165b842963b029ecd065a230e244ed44b0dd712",
+ "hero_checked": "pass"
 }

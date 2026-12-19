@@ -2,7 +2,7 @@
  "slug": "mirzayi",
  "name": "Mirzayi",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:57Z",
+ "built_at": "2026-12-19T18:28:23Z",
  "researched_at": "2026-11-18T20:03:12Z",
  "qc_score": 7.5,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Mirzayi. 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (8uAHOqYiE7g)",
      "Title card: Mirzayi · Azerbaijan, Armenia · 19th century"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (8uAHOqYiE7g)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -694,7 +694,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "8uAHOqYiE7g",
+   "checked_by_vision_model": true,
+   "title": "Məmmədli Ləman - Vağzalı Mirzəyi rəqsi"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -729,8 +733,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "391 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 391,
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -745,12 +749,12 @@
    "1 2 3 4",
    "5-6-7-8",
    "hop back",
+   "un dos",
    "remate",
    "let's go",
    "putar",
-   "golpe",
-   "1 2 3 4 5 6",
-   "step kick step kick"
+   "adelante atrs",
+   "mundur"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -769,7 +773,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -787,6 +790,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "513a7448d1891c21f3e73e43e7a78078f1d85ebd8fc4d2cfa773068080e6f8cf",
- "hero_checked": null
+ "input_fingerprint": "d7fc934070851a62b0224b8afaa7a91248b7d332e80fe1c86b065220a07eacfd",
+ "hero_checked": "pass"
 }

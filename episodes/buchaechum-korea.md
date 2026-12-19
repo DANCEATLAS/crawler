@@ -1,6 +1,6 @@
 # Buchaechum — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -78,7 +78,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Seated posture with face obscured by folded fan
 NARRATION: Slow unmasking gesture while standing smoothly to open music
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count it: 1-2-3-4-5.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).
+NARRATION: Count: 1-2-3-4-5. The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).
 NARRATION: Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,10 +119,10 @@ NARRATION: Step 1: Seated posture with face obscured by folded fan
 NARRATION: Step 2: Slow unmasking gesture while standing smoothly to open music
 NARRATION: Footwork from the sources: Concealed rapid tiptoe step (tippelnde Schritt) producing a smooth gliding effect across the floor
 NARRATION: Drill: Seated posture and opening fan smoothly in front of face
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Gliding tiptoe step beneath long skirt to maintain smooth upper-body level
@@ -130,7 +130,7 @@ NARRATION: Step 4: Synchronized fan snap opening to produce mulberry paper acous
 NARRATION: Drill: Rising to standing position while opening fan into full arch
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +143,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound.
+NARRATION: Teachers of this dance warn against: moving faster than the requested tempo
+NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -180,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).
+NARRATION: Count: 1-2-3-4-5. The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).
 NARRATION: Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,10 +192,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Group formation into flower blossom, wave, or butterfly patterns
 NARRATION: Drill: Tiptoe gliding across floor without bouncing the shoulders
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Face Reveal: Lowering folded or open fans from the face while rising from a seated position with a smile.
@@ -202,7 +204,7 @@ NARRATION: Drill: Combining tiptoe walk with continuous fan waving
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +217,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound.
+NARRATION: Teachers of this dance warn against: moving faster than the requested tempo
+NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupe formation creating dynamic floral blossoms, wave ripples, and organic nature shapes
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -252,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).
+NARRATION: Count: 1-2-3-4-5. The meter is 3/4 or 6/8 traditional Korean rhythmic cycles (jangdan).
 NARRATION: Rhythm pattern: Traditional folk minyo or instrumental sanjo phrasing punctuated by unison fan snaps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,10 +267,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Synchronized fan snap opening to produce mulberry paper acoustic accent
 NARRATION: Step 2: Group formation into flower blossom, wave, or butterfly patterns
 NARRATION: Drill: Sequential fan snapping across a line to create a ripple effect
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Peony Blossom Group Formation: Troupe gathering into a circular cluster with fans angled outward to mimic a blooming flower.
@@ -274,7 +278,7 @@ NARRATION: Drill: Peony blossom formation assembly and dissolution
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,13 +291,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound.
+NARRATION: Teachers of this dance warn against: moving faster than the requested tempo
+NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupe formation creating dynamic floral blossoms, wave ripples, and organic nature shapes
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -330,9 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the stage-contemporary family studied · videos studied: 26
-Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; satu dua tiga empat lima enam tujuh lapan; dilakukan 1 kali gong; bergeser ke kiri 1 gong ke kanan 1 gong
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 5
+Cues: five times; put your right leg out; open
+Common mistakes the studied teachers name: moving faster than the requested tempo; losing track of hand coordination and footwork sequence
 
 Sources (6): https://en.wikipedia.org/wiki/Buchaechum; https://www.wikidata.org/wiki/Q1049193; https://es.wikipedia.org/wiki/Buchaechum; https://fr.wikipedia.org/wiki/Buchaechum; https://de.wikipedia.org/wiki/Buchaechum; https://it.wikipedia.org/wiki/Buchaechum

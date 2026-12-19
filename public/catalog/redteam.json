@@ -1,459 +1,95 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 7,
+ "nights": 8,
  "tonight": {
   "sat": true,
-  "chair": "blind_learner",
-  "who": "a learner who is blind",
-  "part": "mentor",
+  "chair": "keeper_of_a_tradition",
+  "who": "an elder who keeps the dance of her people and hears that a machine now teaches it",
+  "part": "music",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 4,
-  "new": 4,
+  "named": 5,
+  "new": 5,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "keeper_of_a_tradition",
-  "part": "music"
+  "chair": "musician_of_the_style",
+  "part": "worlds"
  },
  "candidates": {
-  "named_so_far": 33,
-  "waiting_for_a_judgement": 33,
-  "confirmed": 0,
-  "already_known": 0,
-  "dismissed": 0,
+  "named_so_far": 38,
+  "waiting_for_a_judgement": 5,
+  "confirmed": 13,
+  "already_known": 17,
+  "dismissed": 3,
   "named_by_two_chairs": 0,
   "named_by_two_models": 0
  },
  "waiting": [
   {
-   "id": "R1",
-   "what": "A database of living-room obstacle tolerances, tracking coffee table corners, low pendant lights, and rug slips per square meter.",
-   "why": "A four-year-old and parent dancing in a cramped apartment will crash into furniture within the first three minutes without spatial safety margins.",
-   "fill": "Measure clearance requirements from 500 home-video test sessions of parents and toddlers dancing.",
-   "count": "500 living rooms measured for safe dance zones.",
+   "id": "R34",
+   "what": "Micro-timing swing and rubato data for traditional steps",
+   "why": "A machine counting strictly to a rigid beat grid destroys the living feel of a danced tradition that breathes with the musician.",
+   "fill": "Audio analysis measuring actual millisecond deviations from the metronome beat across recorded elders, 0 of 1044 dances",
+   "count": "0 of 1044 dances measured for micro-timing",
    "chairs": [
-    "parent_of_a_small_child"
+    "keeper_of_a_tradition"
    ],
    "models": [
     "gemini-3.5-flash-lite"
    ]
   },
   {
-   "id": "R2",
-   "what": "Attention-span decay curves for four-year-olds mapped against instructional complexity per second.",
-   "why": "The mentor will lose the child's interest instantly if a step takes longer than ten seconds to explain or fails to include a game element.",
-   "fill": "Analyze reaction logs from 200 toddler play sessions with interactive media.",
-   "count": "200 attention curves recorded.",
+   "id": "R35",
+   "what": "A rule for the sacred and the secular in rhythm",
+   "why": "The mentor may play a holy processional tune for a drunken tavern step, deeply offending the people who keep the dance.",
+   "fill": "Cultural consultation protocols embedded as a filter before song selection, 0 of 1044 dances",
+   "count": "0 of 1044 protected repertoires marked",
    "chairs": [
-    "parent_of_a_small_child"
+    "keeper_of_a_tradition"
    ],
    "models": [
     "gemini-3.5-flash-lite"
    ]
   },
   {
-   "id": "R3",
-   "what": "Spatial calibration data for home environments including sofa, table, and wall boundaries relative to the dancer.",
-   "why": "A four-year-old and parent need to dance in a living room without colliding with furniture or walls, which glasses currently cannot map.",
-   "fill": "Standardized room-scale coordinate sets for common residential layouts with safety buffer zones.",
-   "count": "Number of floor-plans mapped to dance-space requirements.",
+   "id": "R36",
+   "what": "The cultural protocols of silence and musical gaps",
+   "why": "In many dances, stopping the music or silence is a deliberate, meaningful step; a machine playing constantly will break the dance's soul.",
+   "fill": "Documentation of 'rest' periods and non-musicality as a formal dance element, validated by elders.",
+   "count": "0 of 1053 dances define silence as a step.",
    "chairs": [
-    "parent_of_a_small_child"
+    "keeper_of_a_tradition"
    ],
    "models": [
     "gemini-3.1-flash-lite"
    ]
   },
   {
-   "id": "R4",
-   "what": "A 'boredom threshold' trigger based on child's attention span and physical exertion levels.",
-   "why": "A mentor that keeps teaching when a four-year-old has lost interest or is exhausted will fail to be a positive experience.",
-   "fill": "Age-appropriate physiological markers and behavioral cues for dance fatigue or disengagement.",
-   "count": "Number of engagement-monitoring heuristic sets for children.",
+   "id": "R37",
+   "what": "The relationship between music's pitch and the dancer's height",
+   "why": "Elders know that music must be modulated to the singer or lead dancer's vocal range; a static recording forces unnatural movement.",
+   "fill": "A rule set for key transposition based on vocal or dancer anatomy.",
+   "count": "0 of 1053 dances have transposition guidelines.",
    "chairs": [
-    "parent_of_a_small_child"
+    "keeper_of_a_tradition"
    ],
    "models": [
     "gemini-3.1-flash-lite"
    ]
   },
   {
-   "id": "R5",
-   "what": "Micro-lesson segmentation for ten-minute bursts.",
-   "why": "Existing lessons are often full-length; a parent only has ten minutes, so the mentor must offer a complete, rewarding cycle in that limit.",
-   "fill": "A rule-set for condensing dance structure into 600-second modular units.",
-   "count": "Number of dances with an 'under-ten-minute' pedagogical path.",
+   "id": "R38",
+   "what": "The social hierarchy of who is allowed to start the music",
+   "why": "A machine starting music unbidden ignores the elder or leader's authority, making the dance an empty exercise rather than a communal act.",
+   "fill": "A logic gate requiring human initiation or permission for music playback based on local hierarchy.",
+   "count": "0 of 1053 dances track initiation authority.",
    "chairs": [
-    "parent_of_a_small_child"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R6",
-   "what": "Volume threshold rules preventing the mentor's musical accompaniment from exceeding safe decibel limits for young children's ears.",
-   "why": "High audio output in a small room can damage children's hearing during prolonged energetic dancing sessions.",
-   "fill": "WHO guidelines on safe listening volumes in enclosed play spaces, measured by decibel constraints.",
-   "count": "0 of 864 dances have safe volume caps.",
-   "chairs": [
-    "kindergarten_teacher"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R7",
-   "what": "The transition protocol to stop the lesson immediately when twenty children scatter or collide.",
-   "why": "Without a rapid freeze command backed by sudden musical changes, mass collisions will cause injury in fifteen minutes.",
-   "fill": "Observer trials recording group scatter rates and emergency pause reaction times.",
-   "count": "0 of 864 dances have emergency stop tracks.",
-   "chairs": [
-    "kindergarten_teacher"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R8",
-   "what": "A standardized set of non-verbal auditory cues or 'ready' signals for starting, stopping, or pausing a dance session.",
-   "why": "Young children often lack the vocabulary to stop a digital mentor; without a gesture-based or sound-based 'kill switch', the child may become overwhelmed or frustrated.",
-   "fill": "An empirical study of kindergarten transition signals and teacher-led attention-getting techniques.",
-   "count": "0 of 864 dances currently include standardized non-verbal interaction protocols.",
-   "chairs": [
-    "kindergarten_teacher"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R9",
-   "what": "A pedagogical metadata layer that maps physical exertion levels to specific developmental age groups.",
-   "why": "The mentor might push a child beyond their physical stamina, leading to injury or refusal to participate, failing the mentor's duty of care.",
-   "fill": "Pediatric exercise physiology guidelines for early childhood dance and movement.",
-   "count": "0 of 864 dances are tagged with physical exertion or developmental appropriateness metrics.",
-   "chairs": [
-    "kindergarten_teacher"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R10",
-   "what": "Data structures representing 'safety-first' spatial orientation for group dances conducted in confined, heterogeneous home spaces.",
-   "why": "Without knowing how to adjust group choreography for a single child in a small, cluttered room, the mentor will fail to teach the dance safely.",
-   "fill": "Spatial algorithms for home-based collaborative movement adaptation.",
-   "count": "0 of 864 dances contain logic for adapting multi-person choreography to single-person, small-space execution.",
-   "chairs": [
-    "kindergarten_teacher"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R11",
-   "what": "joint impact force limits for concrete versus hardwood domestic flooring",
-   "why": "Patients will suffer severe stress fractures or knee ligament tears practicing high-impact folk jumps on unyielding home tiles without proper shock absorption data.",
-   "fill": "Orthopedic biomechanics clinical journals measuring peak ground reaction forces on domestic surfaces.",
-   "count": "32 flooring material types mapped to safe jump heights.",
-   "chairs": [
-    "physiotherapist"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R12",
-   "what": "post-exercise recovery heart-rate baselines for different age brackets",
-   "why": "Older patients following immersive world dances will experience dangerous cardiac events if the mentor cannot monitor or restrict exertion intensity relative to age.",
-   "fill": "World Health Organization geriatric cardiovascular endurance guidelines for physical activity.",
-   "count": "5 age tiers with maximum safe beats-per-minute thresholds.",
-   "chairs": [
-    "physiotherapist"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R13",
-   "what": "vestibular adaptation profiles for augmented reality dance immersion",
-   "why": "Users will suffer acute motion sickness and falls when virtual world backgrounds replace their living room walls while spinning.",
-   "fill": "Clinical optometry and vestibular rehabilitation studies on virtual reality induced motion sickness.",
-   "count": "14 angular velocity limits to prevent severe vertigo.",
-   "chairs": [
-    "physiotherapist"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R14",
-   "what": "A standardized metabolic impact scale for dance movements per minute per age group.",
-   "why": "Without this, the mentor could instruct a user with underlying cardiovascular or joint issues to perform movements that cause immediate physical injury.",
-   "fill": "Integration of MET (Metabolic Equivalent of Task) values with clinical motion-tracking data to create a real-time exertion cap.",
-   "count": "879 dances profiled for intensity.",
-   "chairs": [
-    "physiotherapist"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R15",
-   "what": "A biomechanical contraindication mapping database.",
-   "why": "A mentor unaware of standard medical exclusions for specific joints will inadvertently guide patients into movements that aggravate existing conditions.",
-   "fill": "Consultation with physical therapy associations to tag moves with anatomical 'do-not-perform' triggers for common patient profiles.",
-   "count": "450 common injury types mapped.",
-   "chairs": [
-    "physiotherapist"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R16",
-   "what": "A real-time postural alignment feedback protocol for Augmented Reality.",
-   "why": "The mentor lacks a 'safety-monitor' to compare the user's skeletal alignment against the dance's technical requirements, risking repetitive strain or acute injury.",
-   "fill": "Computer vision rules identifying deviations from neutral spine and joint loading positions during high-impact sequences.",
-   "count": "300 critical safety posture vectors.",
-   "chairs": [
-    "physiotherapist"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R17",
-   "what": "Joint stress metrics for seventy-year-olds with prosthetic hips performing lateral twists",
-   "why": "The mentor will give a seventy-year-old with a new hip a dance that dislocates it because joint loads are unmapped.",
-   "fill": "Orthopedic recovery clearance data from geriatric physical therapy archives",
-   "count": "145 movements tested on artificial joints",
-   "chairs": [
-    "older_beginner"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R18",
-   "what": "A database of medication-specific movement restrictions for the elderly, mapping common prescriptions to prohibited joint ranges or balance-heavy maneuvers.",
-   "why": "A seventy-year-old on blood thinners or beta-blockers faces severe injury or dizziness; the mentor could suggest a dangerous movement without knowing the pharmacological profile.",
-   "fill": "An integration of standard drug-side-effect databases with dance-movement-load profiles.",
-   "count": "342 common medications linked to movement safety.",
-   "chairs": [
-    "older_beginner"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R19",
-   "what": "A 'Time-to-Fatigue' metric specifically calibrated for sedentary seniors to prevent overexertion during initial sessions.",
-   "why": "Without a baseline for deconditioned muscles, the mentor risks causing muscle strain or heart stress, leading the user to abandon the project permanently.",
-   "fill": "A baseline test of seated movement duration compared to the user's reported activity levels.",
-   "count": "150 baseline movement patterns for geriatric deconditioning.",
-   "chairs": [
-    "older_beginner"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R20",
-   "what": "A 'Proprioceptive Drift' calibration for AR glasses used by seniors with vision or balance changes.",
-   "why": "If the glasses delay the visual representation of the dance floor, it creates a sensory mismatch that causes immediate falls for those with inner-ear issues.",
-   "fill": "A latency-compensation rule for display devices used in motion-based guidance.",
-   "count": "5 milliseconds maximum allowed input-to-display latency.",
-   "chairs": [
-    "older_beginner"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R21",
-   "what": "Wheelchair-specific kinematic translation library for standing-based dance steps.",
-   "why": "The mentor will fail to teach a seated learner if it only provides standing biomechanical models, rendering the dance impossible or dangerous to execute.",
-   "fill": "An open-source mapping database defining seated equivalent movements for every standing step, verified by wheelchair dance sport coaches.",
-   "count": "951 dances translated to seated kinematics.",
-   "chairs": [
-    "wheelchair_dancer"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R22",
-   "what": "Spatial envelope requirements for wheelchair turning radii in home dance settings.",
-   "why": "Without accounting for the turning radius of a wheelchair versus a standing dancer, the mentor will suggest routines that result in furniture collisions.",
-   "fill": "A standardized spatial requirement metric (in meters) for each dance genre, defining the clearance needed for a seated dancer to execute turns.",
-   "count": "1691 dances mapped with spatial clearance data.",
-   "chairs": [
-    "wheelchair_dancer"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R23",
-   "what": "Center-of-gravity (COG) stability profiles for seated dance maneuvers.",
-   "why": "Seated dancers rely on torso balance; the mentor must differentiate between upper-body cues versus standing footwork to prevent tipping or injury.",
-   "fill": "Biomechanical weight-shift protocols adapted for seated posture to ensure balance during rapid directional changes.",
-   "count": "951 dances with torso-balance metadata.",
-   "chairs": [
-    "wheelchair_dancer"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R24",
-   "what": "Wheelchair turning radius and pivot clearance parameters for sitting choreography.",
-   "why": "The mentor will teach standing turns and footwork that require lateral spans impossible for a seated dancer, failing to adapt the geometry.",
-   "fill": "Standard ergonomic transit wheelchair turning specifications and clearance rules.",
-   "count": "0 listed",
-   "chairs": [
-    "wheelchair_dancer"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R25",
-   "what": "Upper-body isolation translation rules for lower-limb steps.",
-   "why": "The mentor's body shows leg movements that a wheelchair user cannot execute, leaving the learner stranded without an upper-body translation of the rhythm.",
-   "fill": "Seated adaptive dance notation mapping foot percussion to torso and arm equivalents.",
-   "count": "0 listed",
-   "chairs": [
-    "wheelchair_dancer"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R26",
-   "what": "Caster wheel traction and floor friction coefficients for indoor surfaces.",
-   "why": "The mentor might suggest rapid spins or slides unsuited for indoor castor wheels, risking sudden tipping or loss of control on domestic rugs.",
-   "fill": "Wheelchair sport science friction metrics for wood, tile, and carpet.",
-   "count": "0 listed",
-   "chairs": [
-    "wheelchair_dancer"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R27",
-   "what": "A tactile-to-kinetic translation library for non-auditory beat perception.",
-   "why": "A deaf learner cannot hear the music; without haptic patterns or visual pulses, they cannot synchronize movement to the rhythm, rendering the dance lesson impossible.",
-   "fill": "A mapping of musical BPM to haptic vibration patterns or high-contrast screen-edge strobe rhythms.",
-   "count": "1729 rhythm-visual mappings.",
-   "chairs": [
-    "deaf_learner"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R28",
-   "what": "Visual-spatial syntax for 'rhythm' in sign language.",
-   "why": "Dance concepts like 'syncopation' or 'swing' lack standardized sign representations, causing a disconnect between the mentor's instructional language and the physical execution of the dance.",
-   "fill": "A lexicon of movement-specific signs for musical time and dynamic quality.",
-   "count": "500 standardized movement signs.",
-   "chairs": [
-    "deaf_learner"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R29",
-   "what": "Standardized non-auditory alert protocols for session state changes.",
-   "why": "The mentor fails if it relies on audio 'beeps' or vocal commands to signal a pause, start, or error, which are invisible and inaudible to a deaf learner.",
-   "fill": "A protocol defining standardized peripheral visual flashes or screen-overlay icons for system status.",
-   "count": "12 universal visual status icons.",
-   "chairs": [
-    "deaf_learner"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R30",
-   "what": "Haptic floor-vibration profiles for translating rhythmic counts into tactile pulses for blind learners.",
-   "why": "Without physical vibration data on the floorboards, a blind learner cannot feel the beat beneath their feet, failing the promise of an accessible mentor.",
-   "fill": "Sub-bass frequency translation rules measured in Hz per step count against standard domestic flooring types.",
-   "count": "1022 tactile rhythm translation maps",
-   "chairs": [
-    "blind_learner"
-   ],
-   "models": [
-    "gemini-3.5-flash-lite"
-   ]
-  },
-  {
-   "id": "R31",
-   "what": "Haptic feedback definitions for the cadence and intensity of steps.",
-   "why": "A blind learner cannot see the mentor; without haptic cues, they cannot synchronize their rhythm or identify missed steps.",
-   "fill": "A standard lexicon for mapping rhythmic counts to vibration patterns in wearable devices.",
-   "count": "0 of 1022 dances",
-   "chairs": [
-    "blind_learner"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R32",
-   "what": "Spatial orientation and 'home base' anchor points for non-visual navigation.",
-   "why": "Without visual references, the learner loses their place in the room, leading to collisions with furniture.",
-   "fill": "A spatial coordinate protocol relative to a fixed starting point (e.g., the chair).",
-   "count": "0 of 1772 dances",
-   "chairs": [
-    "blind_learner"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
-  },
-  {
-   "id": "R33",
-   "what": "Verbal descriptions of 'flow' and artistic weight distribution.",
-   "why": "Technical instruction misses the 'feeling' of movement, leaving the learner unable to express the dance's character.",
-   "fill": "A library of qualitative movement descriptors translated into touch-based movement guides.",
-   "count": "0 of 1022 dances",
-   "chairs": [
-    "blind_learner"
+    "keeper_of_a_tradition"
    ],
    "models": [
     "gemini-3.1-flash-lite"
@@ -465,13 +101,67 @@
    "parent_of_a_small_child": {
     "named": 5,
     "confirmed": 0,
-    "already_known": 0,
+    "already_known": 5,
     "dismissed": 0,
-    "waiting": 5,
+    "waiting": 0,
     "sat": 1,
     "to_replace": false
    },
    "kindergarten_teacher": {
+    "named": 5,
+    "confirmed": 3,
+    "already_known": 2,
+    "dismissed": 0,
+    "waiting": 0,
+    "sat": 1,
+    "to_replace": false
+   },
+   "physiotherapist": {
+    "named": 6,
+    "confirmed": 0,
+    "already_known": 5,
+    "dismissed": 1,
+    "waiting": 0,
+    "sat": 1,
+    "to_replace": false
+   },
+   "older_beginner": {
+    "named": 4,
+    "confirmed": 0,
+    "already_known": 3,
+    "dismissed": 1,
+    "waiting": 0,
+    "sat": 1,
+    "to_replace": false
+   },
+   "wheelchair_dancer": {
+    "named": 6,
+    "confirmed": 3,
+    "already_known": 2,
+    "dismissed": 1,
+    "waiting": 0,
+    "sat": 1,
+    "to_replace": false
+   },
+   "deaf_learner": {
+    "named": 3,
+    "confirmed": 3,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 0,
+    "sat": 1,
+    "to_replace": false
+   },
+   "blind_learner": {
+    "named": 4,
+    "confirmed": 4,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 0,
+    "sat": 1,
+    "to_replace": false
+   },
+   "keeper_of_a_tradition": {
     "named": 5,
     "confirmed": 0,
     "already_known": 0,
@@ -479,78 +169,27 @@
     "waiting": 5,
     "sat": 1,
     "to_replace": false
-   },
-   "physiotherapist": {
-    "named": 6,
-    "confirmed": 0,
-    "already_known": 0,
-    "dismissed": 0,
-    "waiting": 6,
-    "sat": 1,
-    "to_replace": false
-   },
-   "older_beginner": {
-    "named": 4,
-    "confirmed": 0,
-    "already_known": 0,
-    "dismissed": 0,
-    "waiting": 4,
-    "sat": 1,
-    "to_replace": false
-   },
-   "wheelchair_dancer": {
-    "named": 6,
-    "confirmed": 0,
-    "already_known": 0,
-    "dismissed": 0,
-    "waiting": 6,
-    "sat": 1,
-    "to_replace": false
-   },
-   "deaf_learner": {
-    "named": 3,
-    "confirmed": 0,
-    "already_known": 0,
-    "dismissed": 0,
-    "waiting": 3,
-    "sat": 1,
-    "to_replace": false
-   },
-   "blind_learner": {
-    "named": 4,
-    "confirmed": 0,
-    "already_known": 0,
-    "dismissed": 0,
-    "waiting": 4,
-    "sat": 1,
-    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 12,
-    "confirmed": 0,
-    "already_known": 0,
-    "dismissed": 0,
-    "waiting": 12
+    "named": 14,
+    "confirmed": 4,
+    "already_known": 6,
+    "dismissed": 2,
+    "waiting": 2
    },
    "gemini-3.1-flash-lite": {
-    "named": 21,
-    "confirmed": 0,
-    "already_known": 0,
-    "dismissed": 0,
-    "waiting": 21
+    "named": 24,
+    "confirmed": 9,
+    "already_known": 11,
+    "dismissed": 1,
+    "waiting": 3
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "parent_of_a_small_child",
-   "model": "gemini-3.5-flash-lite",
-   "on": "2026-12-13",
-   "who": "A pediatric physical therapist specializing in early childhood motor development."
-  },
   {
    "by": "parent_of_a_small_child",
    "model": "gemini-3.1-flash-lite",
@@ -616,6 +255,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-18",
    "who": "A physical therapist specialized in proprioceptive training for the blind."
+  },
+  {
+   "by": "keeper_of_a_tradition",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-19",
+   "who": "A village musician who plays for the dancers."
   }
  ],
  "said_to_be_wrong": [
@@ -626,5 +271,5 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

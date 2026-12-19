@@ -25,10 +25,120 @@
     "said elsewhere"
    ],
    "on": "2026-12-18"
+  },
+  {
+   "start": 0,
+   "end": 370,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show step-by-step physical corrections given to individual performers during training.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-19"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "1:25",
+   "who": "Joseph Alford",
+   "kind": "order_of_work",
+   "says": "An ensemble is built through warm-up exercises at the start of the day to level the playing field and foster trust.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "2:16",
+   "who": "Imogen Knight",
+   "kind": "the_reason",
+   "says": "For 'Edward II', the movement director worked with actors to physically express tension and horror for characters called 'the dogs'.",
+   "cue": "",
+   "case": "Edward II",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "2:32",
+   "who": "Joseph Alford",
+   "kind": "exact_and_free",
+   "says": "Unlike a choreographer who sets specific dance steps, a movement director creates an overarching framework for actors.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "3:24",
+   "who": "Kate Flatt",
+   "kind": "studying_the_mover",
+   "says": "Movement language stems from diverse sources like Javanese dance, waltz, or constructed physical exercises focusing on weight and strength.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "4:09",
+   "who": "Diane Alison-Mitchell",
+   "kind": "studying_the_mover",
+   "says": "In 'The Island', movement was used to build a physical vocabulary showing the connection between two men rather than setting a dance sequence.",
+   "cue": "",
+   "case": "The Island",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "4:33",
+   "who": "Joseph Alford",
+   "kind": "studying_the_mover",
+   "says": "Movement is inspired by observing the world, whether watching human interactions or objects like a leaf blowing across a bridge.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 1
- }
+ },
+ "read_to": 370,
+ "speakers": [
+  {
+   "name": "Kate Flatt",
+   "role": "choreographer"
+  },
+  {
+   "name": "Imogen Knight",
+   "role": "choreographer"
+  },
+  {
+   "name": "Joseph Alford",
+   "role": "director"
+  },
+  {
+   "name": "Diane Alison-Mitchell",
+   "role": "choreographer"
+  }
+ ],
+ "people_of_the_craft": [
+  "Kate Flatt",
+  "Imogen Knight",
+  "Joseph Alford",
+  "Diane Alison-Mitchell"
+ ]
 }

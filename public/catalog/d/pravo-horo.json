@@ -249,19 +249,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "sound": "performance",
    "study_video": "lesson"
   }
@@ -310,9 +307,18 @@
    ],
    "steps": [
     {
-     "name": "Pravo horo basic step",
+     "name": "step right, step left, step right, step left, step right",
      "counts": "1-2-3-4-5",
-     "description": "Three steps traveling to the right followed by two ground taps starting with the left and right foot"
+     "description": "right foot forward, left foot forward, right foot forward, left foot forward, right foot forward; arms bent at elbows, hands open, palms facing forward",
+     "t": "2:31",
+     "seconds": 151
+    },
+    {
+     "name": "step left, step right",
+     "counts": "1-2",
+     "description": "left foot back, right foot back; arms bent at elbows, hands open, palms facing forward",
+     "t": "3:47",
+     "seconds": 227
     }
    ],
    "cues": [
@@ -360,6 +366,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 129,
+    "to_s": 609,
+    "asked_on": "2026-12-19",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -427,6 +445,6 @@
   "polished": false,
   "file": "episodes/pravo-horo.json"
  },
- "fingerprint": "21f3c1be17ecde90",
- "updated": "2026-12-16"
+ "fingerprint": "7d5a338731522b5b",
+ "updated": "2026-12-19"
 }

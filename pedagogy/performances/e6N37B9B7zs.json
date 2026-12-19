@@ -1,0 +1,76 @@
+{
+ "youtube_id": "e6N37B9B7zs",
+ "slug": "danmye-martinique",
+ "dance": "Danmye",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:58:10Z",
+ "url": "https://www.youtube.com/watch?v=e6N37B9B7zs",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor hall with a large seated crowd surrounding an open performance space or ring on a matted floor",
+  "dancers": "two pairs of dancers appearing sequentially, one man and one woman in each pair, mixed group",
+  "formation_and_space": "dancers face each other in the center of a large circle formed by spectators",
+  "posture": "athletic, upright yet leaning forward with bent knees and wide stance",
+  "footwork": "quick shifting, stepping, and sliding on the balls of the feet with intermittent light leaps and rapid footwork",
+  "arms_and_hands": "held up near chest/face level with open hands, gesturing or maintaining guard-like positioning",
+  "hips_and_torso": "mobile and fluid with subtle leans, turns, and occasional drops",
+  "partnering": "none during main interaction; brief embraces at the conclusion",
+  "levels_jumps_turns": "frequent level changes including crouching low, floor sweeps, somersaults, and rapid turns",
+  "costume_and_props": "athletic wear: dark pants, t-shirts or sleeveless tops, bare feet; one dancer wears a light-colored hat",
+  "cannot_infer": "exact foot placement and weight transfer cannot be determined precisely due to camera distance and compression",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 1,
+    "end_s": 5,
+    "what": "two dancers facing each other bouncing lightly with open hands up in a sparring stance"
+   },
+   {
+    "start_s": 18,
+    "end_s": 22,
+    "what": "one dancer drops low to the floor while circling around the other partner"
+   },
+   {
+    "start_s": 118,
+    "end_s": 122,
+    "what": "fast sweep low to the mat followed by a swift recovery and transition"
+   },
+   {
+    "start_s": 210,
+    "end_s": 217,
+    "what": "acrobatic flip/somersault onto the matted floor followed by quick recovery"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:36Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Danmyé combat dance performance in a ring",
+    "why": "The video depicts the characteristic sparring, low-to-the-floor movements, and acrobatic techniques of Danmyé within a circle of spectators, matching the described martial art.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

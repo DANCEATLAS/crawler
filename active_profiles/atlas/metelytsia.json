@@ -1,54 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex choral harmonies",
+          "Extended duration"
+        ],
+        "counts": "Simple 1-2-3-4 counts for the circle walk",
+        "duration_minutes": "3",
+        "game_version": "The 'Snowstorm' game: dancers must spin when the music speeds up and freeze when it stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid spinning",
+          "Swift direction changes",
+          "High-speed rotations"
+        ],
+        "counts": "4/4 walking pace",
+        "seated_version": "Perform the choral singing while using arm rotations to mimic the spinning figures.",
+        "standing_version": "Slow the tempo significantly; walk the circle without the rapid spinning to protect balance.",
+        "tempo_and_range": "Reduced tempo; focus on the circular path rather than the rotation."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group dancing in a circle form with many figures.",
+          "source": "https://en.wikipedia.org/wiki/Metelitsa"
+        }
+      ]
+    },
     "movement_profile": {
       "arms_and_hands": "not described in sources",
-      "difficulty": "not described in sources",
+      "difficulty": "intermediate",
       "footwork": "not described in sources",
-      "formation_and_space": "circle",
+      "formation_and_space": "Group dancing in a circle form with many choreographed figures.",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
-      "partnering": "not described in sources",
+      "partnering": "Group-based (Khorovod style)",
       "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "Swift changes of choreographed figures of a spinning nature.",
-          "name": "Spinning figures"
+          "description": "Swift, choreographed rotations that symbolize a snowstorm.",
+          "name": "Spinning Figures"
         }
       ],
-      "tempo_feel": "swift",
+      "tempo_feel": "Swift",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "voice",
-        "violin"
+        "Violin",
+        "Choral singing",
+        "Instrumental ensemble"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
         "swift",
-        "spinning"
+        "spinning",
+        "stormy",
+        "communal"
       ],
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "Historically choral, later incorporating violin or instrumental ensembles.",
+      "sound_description": "Originally a purely vocal choral piece, the sound evolved to feature the sharp, rapid melodic lines of a violin, creating a fast-paced accompaniment suitable for spinning.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "choral singing"
+      "vocal_style": "Choral singing"
     },
     "teaching": {
       "basic_steps": [
-        "Spinning figures",
-        "Circular group movement"
+        "Form a closed circle with the group",
+        "Begin choral singing or wait for the violin cue",
+        "Execute rapid spinning movements while maintaining the circle",
+        "Transition swiftly between choreographed figures to mimic wind patterns"
       ],
-      "formation": "Circle",
-      "level_notes": "Not described in sources.",
-      "rhythm": "Not described in sources."
+      "formation": "Circle (Khorovod character)",
+      "level_notes": "Requires high coordination for group transitions at speed.",
+      "rhythm": "Swift and driving, matching the spinning nature of the figures"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "18651cafb2dfe5080a269b7e68388ada6ed635910fd9203861b1792c8ffd1b48",
+  "fingerprint": "1948158a337770117c9aad550251e90f86010c4671f15a7b6f63f90e0bb8d3f8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -58,7 +95,8 @@
     "research": [
       "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What is the standard musical meter and tempo for the violin-led version of Metelytsia? Evidence needed: https://en.wikipedia.org/wiki/Metelitsa"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -74,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used during the 'swift changes' of figures? Evidence needed: https://en.wikipedia.org/wiki/Metelitsa"
     ]
   },
   "id": "atlas:metelytsia",
@@ -85,7 +124,26 @@
   ],
   "music_options": [],
   "name": "Metelytsia",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b2cddb6f829b2959",
+      "next_evidence": "https://en.wikipedia.org/wiki/Metelitsa",
+      "question": "What are the specific footwork patterns used during the 'swift changes' of figures?",
+      "source": "https://en.wikipedia.org/wiki/Metelitsa",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention 'spinning nature' but do not provide the mechanics of the steps, which is essential for interactive teaching."
+    },
+    {
+      "domain": "research",
+      "id": "9bfe6db9a315dd8b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Metelitsa",
+      "question": "What is the standard musical meter and tempo for the violin-led version of Metelytsia?",
+      "source": "https://en.wikipedia.org/wiki/Metelitsa",
+      "status": "candidate_unreviewed",
+      "why_needed": "To recreate the sound profile and synchronize movement, the rhythmic structure must be defined beyond 'swift'."
+    }
+  ],
   "research_file": "research_results/metelytsia.json",
   "runtime_active": false,
   "scope": {

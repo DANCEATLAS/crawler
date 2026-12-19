@@ -1,0 +1,72 @@
+{
+ "youtube_id": "5fAHh_EB7x0",
+ "slug": "muneira",
+ "dance": "Muneira",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:58:25Z",
+ "url": "https://www.youtube.com/watch?v=5fAHh_EB7x0",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "television studio stage with blue and yellow lights, a screen displaying a landscape background, and individual mini trampolines set up for the dancers",
+  "dancers": "group of mixed gender dancers, approximately 12 to 14 participants including one male lead",
+  "formation_and_space": "each dancer stands on their own individual hexagonal mini trampoline arranged in a grouped semi-circle formation",
+  "posture": "upright torso, knees slightly bent to absorb the trampoline bounce, weight shifting continuously between feet",
+  "footwork": "bouncing, stepping, and high-knee skipping on place on mini trampolines, synchronized to the beat; exact contact points on the elastic mats cannot be precisely determined",
+  "arms_and_hands": "hands on hips, raised overhead clapping, or swinging alongside the body during bounces",
+  "hips_and_torso": "minimal isolated hip movement, torso remains upright and responsive to the bouncing momentum",
+  "partnering": "none; solo execution in a group setting",
+  "levels_jumps_turns": "continuous vertical bouncing and high jumps leveraging the mini trampolines, no floor work",
+  "costume_and_props": "dancers wear white t-shirts, dark trousers or black leggings, some with red skirts over pants and red sashes around the waist, dark shoes; mini trampolines used as props",
+  "cannot_infer": "exact foot placement on the ground versus the trampoline surface, subtle weight transfers masked by elastic mats",
+  "music_heard": {
+   "instruments": [
+    "gaita (bagpipe)",
+    "snare drum",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "compound"
+  },
+  "signature_moments": [
+   {
+    "start_s": 24,
+    "end_s": 32,
+    "what": "dancers bounce rhythmically on trampolines with hands on hips to fast bagpipe music"
+   },
+   {
+    "start_s": 40,
+    "end_s": 47,
+    "what": "high-knee bouncing with arms raised overhead, clapping and shouting"
+   },
+   {
+    "start_s": 122,
+    "end_s": 130,
+    "what": "energetic synchronized bouncing and arm movements across the trampoline array"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:44Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performing a choreographed muiñeira on mini trampolines.",
+    "why": "The performance uses traditional Galician music, instrumentation, and dance style, even though the trampolines are a modern, unconventional staging choice.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

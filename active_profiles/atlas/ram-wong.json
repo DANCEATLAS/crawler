@@ -1,24 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Staged on open-air platforms, palace halls, and indoor theatre floors.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Fixed patterns of movement reflecting Javanese court culture and specific character archetypes.",
+      "signature_moves": [
+        {
+          "description": "very slow, elegant and smooth movement for refined kshatriyas like Arjuna",
+          "name": "Alus"
+        },
+        {
+          "description": "more masculine and powerful dance movement for soldiers and generals",
+          "name": "Gagah"
+        }
+      ],
+      "tempo_feel": "Ranges from very slow, elegant, and smooth to powerful, athletic, and coarse.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "gamelan orchestra"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "classical",
+        "formal",
+        "theatrical",
+        "epic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by music from a substantial gamelan orchestra that supports traditional Javanese dancing, stylized fighting, and dramatic dialogue.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
     "teaching": {
       "basic_steps": [
-        "Alus: very slow, elegant and smooth movement",
-        "Gagah: masculine and powerful dance movement",
-        "Kambeng: powerful and athletic dance movement",
-        "Kasar: coarse style for evil characters",
-        "Gecul: funny movements for court jesters"
+        "Alus refined movement",
+        "Gagah powerful masculine movement",
+        "Nggruda female classical posture"
       ],
-      "formation": "Not specified in sources",
-      "level_notes": "There are about 45 distinct character types, each with specific movement patterns.",
-      "rhythm": "Not specified in sources"
+      "formation": "Staged formations in open-air theatres, palace halls, and proscenium spaces.",
+      "level_notes": "Requires mastery of distinct character styles ranging from refined slow gestures to athletic warrior movements.",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0f09a2aee6dfa7375a0b43d8f5df18a332f77627764c214642a3c525bdd39986",
+  "fingerprint": "f3e24abdd666f8663dfafa3ec2838806d55c0dfd5f5bf67be8c319ad1758d259",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -26,9 +86,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific temporal counts or rhythmic cycles govern the alus and gagah movement variations? Evidence needed: Detailed ethnomusicological monographs on Javanese court dance notation."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,7 +105,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are spatial pathways and formations mapped across open-air stages versus indoor theatre floors during battle scenes? Evidence needed: Choreographic stage direction manuals from Yogyakarta or Surakarta court troupes."
     ]
   },
   "id": "atlas:ram-wong",
@@ -54,8 +116,27 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Ram wong",
-  "open_questions": [],
+  "name": "Wayang wong",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "947066b758debe43",
+      "next_evidence": "Detailed ethnomusicological monographs on Javanese court dance notation.",
+      "question": "What specific temporal counts or rhythmic cycles govern the alus and gagah movement variations?",
+      "source": "https://en.wikipedia.org/wiki/Wayang_wong",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for precise pedagogical translation and footwork structuring."
+    },
+    {
+      "domain": "video",
+      "id": "a36ac54424c6f7b6",
+      "next_evidence": "Choreographic stage direction manuals from Yogyakarta or Surakarta court troupes.",
+      "question": "How are spatial pathways and formations mapped across open-air stages versus indoor theatre floors during battle scenes?",
+      "source": "https://en.wikipedia.org/wiki/Wayang_wong",
+      "status": "candidate_unreviewed",
+      "why_needed": "To construct accurate interactive spatial drills for learners."
+    }
+  ],
   "research_file": "research_results/ram-wong.json",
   "runtime_active": false,
   "scope": {

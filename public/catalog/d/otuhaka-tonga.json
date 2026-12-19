@@ -256,7 +256,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -268,20 +268,49 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "aiWc1GLzNSI",
+   "url": "https://www.youtube.com/watch?v=aiWc1GLzNSI",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "A stage in a large auditorium, likely a public performance.",
+    "dancers": "A large group of men and women, mixed.",
+    "formation_and_space": "The dancers are arranged in a wide, multi-row formation, facing the audience.",
+    "posture": "The dancers are seated on the floor, with torsos upright.",
+    "footwork": "None visible, as the dancers are seated.",
+    "arms_and_hands": "The dancers perform synchronized arm and hand movements, including extending arms, rotating wrists, and making specific hand gestures.",
+    "hips_and_torso": "The dancers maintain a relatively upright torso, with some subtle swaying and rotation.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancers remain seated throughout the performance.",
+    "costume_and_props": "The dancers wear traditional Tongan attire, including skirts and decorative waist garments.",
+    "cannot_infer": "The low resolution and distance of the camera make it difficult to see the finer details of the hand and arm movements.",
+    "music_heard": {
+     "instruments": [
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    }
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -291,6 +320,6 @@
   "polished": false,
   "file": "episodes/otuhaka-tonga.json"
  },
- "fingerprint": "8f7cc28cf21b2b2f",
- "updated": "2026-12-18"
+ "fingerprint": "9050d3ee75e5dbe9",
+ "updated": "2026-12-19"
 }

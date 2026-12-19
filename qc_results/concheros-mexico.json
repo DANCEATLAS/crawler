@@ -1,0 +1,120 @@
+{
+ "slug": "concheros-mexico",
+ "qc_at": "2026-12-19T17:00:15Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 8.95,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Concheros"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "66"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "171"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Originating after the 16th-century conquest, concheros dance in concentric circl"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "455"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "5189"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Mexico"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "North America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "7 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'worship', 'prayer', 'ancestor', 'spirit', 'religious', 'offering'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "An excellent, well-researched profile. It correctly identifies the syncretic nature of the dance and distinguishes between traditional Concheros and the secular Mexica movement. The handling of sacred status is appropriate, and the structural details regarding mesas and cardinal directions are highly specific."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.95",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-19T16:50:13Z"
+}

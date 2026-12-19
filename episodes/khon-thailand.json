@@ -2,7 +2,7 @@
  "slug": "khon-thailand",
  "name": "Khon",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:56Z",
+ "built_at": "2026-12-19T18:28:23Z",
  "researched_at": "2026-12-17T16:28:25Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -281,7 +281,7 @@
       "Drill: Practice the torso and shoulder posture of court drama"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -427,7 +427,7 @@
       "Drill: Rehearse the deep-knee martial stance of the demon warrior"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -576,7 +576,7 @@
       "Drill: Execute the Vanara back flip and landing"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -854,41 +854,52 @@
   ]
  },
  "teaching_formula": {
-  "source": "78 tutorial(s) of the classical-court family studied",
-  "videos_studied": 78,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: full"
   ],
   "cues": [
-   "shoulders down",
-   "sindhet",
-   "one two",
-   "pull that belly button in",
-   "lift the chest",
-   "breathe inhale up",
-   "soft knees",
-   "5 6 7 8",
-   "phm thp thp",
-   "chui",
-   "thng",
-   "1 2 3 start"
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "warmup",
    "breakdown",
-   "full_demo",
-   "slow_practice",
-   "follow_along",
-   "music_practice"
+   "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "ย่องสะเอเ",
+    "counts": "",
+    "description": "Basic monkey stance with lower body bent and hands positioned."
+   },
+   {
+    "name": "กระโดดลงวง",
+    "counts": "",
+    "description": "Jumping down backward movement starting from left leg."
+   },
+   {
+    "name": "กระที่บฟันกระบิล",
+    "counts": "",
+    "description": "Stomping foot next to the other with hand movement."
+   },
+   {
+    "name": "กระที่บกลับ",
+    "counts": "",
+    "description": "Alternating stomping movement with body rotation."
+   },
+   {
+    "name": "เลาะโละ",
+    "counts": "",
+    "description": "Transition movement between stances using toe taps."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -906,6 +917,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c521b46bc8e80489a1d41bcb2fed22bfaf3b5e6194ee5b7d6946f8d6a6d08a41",
+ "input_fingerprint": "e1d46783adca3f7c0bf6ef45a7cac6fbcca05d16df16a15be42e1f55ab338099",
  "hero_checked": "pass"
 }

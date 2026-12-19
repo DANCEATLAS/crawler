@@ -19,13 +19,13 @@ _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the 
 
 1. The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 16 are free to read and are not read; 7 wait for a step of the owner's; 20 are closed; 13 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1351 published dances, 652 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 2972 times, and nothing compares them 2924 times. Of 9003 statements in words, 12 are held by a second kind of source.
-4. To the agent: 208 dances have a small ready file for an agent; 0 of those files carry a grade on what they state; 0 agents were ever given the door.
+3. The one body: of 1391 published dances, 644 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3332 times, and nothing compares them 3284 times. Of 9287 statements in words, 25 are held by a second kind of source.
+4. To the agent: 215 dances have a small ready file for an agent; 0 of those files carry a grade on what they state; 0 agents were ever given the door.
 
 The product in four parts, by the project's own list (lines that work / work in part / do not work):
-- The best teacher: partial (8 / 185 / 68)
-- The widest knowledge: partial (21 / 87 / 140)
-- Its behaviour fitted to each person: nothing (4 / 29 / 78)
+- The best teacher: partial (8 / 190 / 65)
+- The widest knowledge: partial (21 / 87 / 141)
+- Its behaviour fitted to each person: nothing (4 / 29 / 79)
 - People want to keep using it: nothing (2 / 8 / 51)
 
 ## The walls: what holds the work back, and whose each is to move

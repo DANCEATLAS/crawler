@@ -53,8 +53,15 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-17T19:01:43Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-19T18:04:25Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple dancing Argentine/Uruguayan tango in a social style.",
+    "why": "The video features a couple performing standard tango movements like ganchos and close embrace to the music of La Cumparsita, a quintessential Uruguayan tango.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

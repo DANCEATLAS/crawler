@@ -1,6 +1,6 @@
 # Malaysian Lion Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
@@ -112,9 +112,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
+Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
 
 Sources (6): https://en.wikipedia.org/wiki/Lion_dance; https://www.wikidata.org/wiki/Q713866; https://es.wikipedia.org/wiki/Danza_del_león; https://fr.wikipedia.org/wiki/Danse_du_lion; https://pt.wikipedia.org/wiki/Dança_do_leão; https://de.wikipedia.org/wiki/Löwentanz

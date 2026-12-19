@@ -1,0 +1,193 @@
+{
+ "slug": "reel-scotland",
+ "version": 4,
+ "fingerprint": "132a273cad455eb8",
+ "asked_at": "2026-12-19T18:41:53Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "kind": "encyclopedia",
+   "chars": 3265
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Reel",
+   "kind": "encyclopedia",
+   "chars": 1089
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Reel",
+   "kind": "encyclopedia",
+   "chars": 2558
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Reel",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Reel",
+   "kind": "encyclopedia",
+   "chars": 2549
+  },
+  {
+   "url": "https://archive.org/details/autossacramenta01candgoog",
+   "kind": "book",
+   "chars": 1907
+  },
+  {
+   "url": "https://archive.org/details/evolutionlitera00mackgoog",
+   "kind": "book",
+   "chars": 1923
+  },
+  {
+   "url": "http://www.analisiqualitativa.com/magma/1801/articolo_08.htm",
+   "kind": "study",
+   "chars": 2108,
+   "index": "doaj",
+   "title": "Des arts silencieux : modalités du silence et expériences poétiques du coloris"
+  },
+  {
+   "url": "https://lilloa.hal.science/hal-05094623v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Des danses pour se mettre en mouvement (social)"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED212445",
+   "kind": "study",
+   "chars": 1191,
+   "index": "eric",
+   "title": "Folk Dances of the Southern Mountains: A Beginner's Collection."
+  },
+  {
+   "url": "https://doi.org/10.7202/1075181ar",
+   "kind": "study",
+   "chars": 680,
+   "index": "doaj",
+   "title": "Du degré zéro de l’écriture chorégraphique à la dramaturgie du vivant"
+  },
+  {
+   "url": "https://univ-paris8.hal.science/tel-02208299v2",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Questions pour une étude de la chorégraphie située / Questions for site spectific dance studies"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The earliest reference to the reel was recorded in a Scottish trial from 1590.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Reel music is notated in simple metre, typically in 2/2 or 4/4 time signatures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "All reels consist primarily of quaver movement with accents on the first and third beats.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Reel",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "I reel sono caratterizzati da una struttura prestabilita, composta per larga parte da ottavi, con l'accento sul primo e il terzo quarto della battuta."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional reel alternated between travelling in a figure of eight and setting on the spot.",
+   "stands_on": "https://de.wikipedia.org/wiki/Reel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In its basic form, the Highland reel was danced by three or four people tracing a figure of eight.",
+   "stands_on": "https://de.wikipedia.org/wiki/Reel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The reel is danced in sets of couples forming a line of men facing a line of women.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Reel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional shouts like Hooch are used to punctuate Highland reels and strathspeys.",
+   "stands_on": "https://archive.org/details/evolutionlitera00mackgoog",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Reel",
+   "quote": "Der erste Beleg für den Namen stammt aus dem Jahr 1590.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Reel",
+   "quote": "Il s'écrit en  ou .",
+   "why": "no"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Reel",
+   "quote": "di solito è scritta in tempo binario in 44 o, più rado, in 24.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Reel",
+   "quote": "Tous les reels ont la même structure, constituée d'un mouvement de trille avec un accent sur le premier et le troisième temps.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://eric.ed.gov/?id=ED212445",
+   "quote": "contra dances (Stoke Golding Country Dance, Virginia Reel, and Comical Fellow) performed by couples face to face, line facing line",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 7,
+  "hal": 7,
+  "eric": 3
+ }
+}

@@ -1,22 +1,27 @@
 {
  "contract": "da_dance_v1",
  "slug": "ram-wong",
- "name": "Ram wong",
- "state": "not_published",
+ "name": "Wayang wong",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
+  "ID",
   "TH"
  ],
  "card": {
   "slug": "ram-wong",
-  "name": "Ram wong",
+  "name": "Wayang wong",
   "country": "Thailand",
+  "country_code": "ID",
+  "flag_emoji": "🇮🇩",
   "region": "Southeast Asia",
+  "family": "classical-court",
   "era": "WWII era",
   "tagline": "Thailand’s circle partner dance.",
   "profile": "Thai social circle dance from ramthon; promoted by Phibun.",
   "aliases": [
-   "Ram wong"
+   "Ram wong",
+   "wayang orang"
   ],
   "related": [
    "khon",
@@ -24,6 +29,12 @@
    "burmese-dance",
    "rom-kbach"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wayang_wong",
+   "https://www.wikidata.org/wiki/Q2001912"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Wayang_wong",
+  "wikidata_qid": "Q2001912",
   "unesco": false,
   "hero_video_youtube_id": "gj9_WoQkrBQ",
   "video_stack": [
@@ -41,10 +52,103 @@
   },
   "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "review",
-  "qc_score": 8.6,
-  "last_researched_at": "2026-10-29T16:38:38Z",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-19T16:42:54Z",
   "pipeline_version": "v3.3",
+  "profile_long": "Wayang wong, also recognized by the name wayang orang, represents a classical Javanese and Balinese dance theatrical tradition where performers bring epic Hindu narratives from the Ramayana and Mahabharata to life. Rooted in the visual and dramatic style of wayang kulit shadow theatre, the genre translates two-dimensional puppet figures into living human choreography. The earliest historical traces of this tradition appear on the ninth-century bas relief panels of the Prambanan temple, depicting episodes of the Ramayana. Furthermore, the first explicit written reference to the form is preserved on the Wimalarama stone inscription originating from East Java and dated to 930 CE. Over subsequent centuries, the adaptation of Mahabharata stories became deeply embedded in Javanese literature, highlighted by texts such as the eleventh-century Arjunawiwaha composed by Mpu Kanwa. Historically, wayang wong functioned exclusively as elite aristocratic entertainment within the four royal palaces of Yogyakarta, Pakualaman, Surakarta, and Mangkunegaran, before eventually expanding into popular and folk spheres across the region. The performance architecture embodies total theatre, uniting dance, dramatic acting, vocal and instrumental music, visual arts, and refined literary language under a strict sense of courtly formality. Movement vocabulary within wayang wong is rigorously categorized into distinct character types. For male roles, styles range from alus, characterized by very slow, elegant, and smooth movements for refined kshatriyas like Arjuna, to gagah for powerful soldiers, kambeng for athletic heroes like Bima, and kasar for demonic antagonists. Female performers utilize classical high-style movements such as nggruda or ngenceng encot, drawing from a repertoire of core and secondary movements shared with bedoyo and srimpi traditions. Overall, the tradition encompasses roughly forty-five distinct character profiles, including comedic commoners and clown figures like Semar who offer satirical commentary on high-born nobility. Music is provided by a substantial gamelan orchestra, driving the theatrical pacing, stylized fights, and dramatic dialogue sequences. Regional variants have flourished across Indonesia, including Balinese interpretations often integrated with kecak chanting, Cirebon palace and village styles featuring masked and unmasked presentations, and Sundanese Priangan variations. Today, public stagings continue regularly at cultural hubs and open-air stages such as the Prambanan temple complex, the Sriwedari park in Solo, and the Bharata Theatre in Jakarta, preserving an ancient court tradition as a living theatrical art form.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ramayana_Java.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ramayana_Java.jpg/1280px-Ramayana_Java.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1984,
+    "height": 2409,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARamayana_Java.jpg",
+    "description": "Ramayana Javanese ballet dance depicting Rama and Sita (upper right) accompanied by Lakshmana (bottom left) during their exile in Dandaka Forest."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ramayana_Bali_Ubud_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ramayana_Bali_Ubud_1.jpg/1280px-Ramayana_Bali_Ubud_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3060,
+    "height": 1794,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARamayana_Bali_Ubud_1.jpg",
+    "description": "Balinese Ramayana dance drama performance in Pura Taman Saraswati, Ubud, Bali. Sita is in front."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Pementasan_Wayang_Orang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Pementasan_Wayang_Orang.jpg/1280px-Pementasan_Wayang_Orang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1365,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "erditama / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APementasan_Wayang_Orang.jpg",
+    "description": "Pementasan ini merupakan kegiatan budaya dari jawa, biasa dilakukan sekelompok orang yang melakukan kegiatan tarian, pementasan lakon cerita, dll. Untuk pertunjukan biasa menggunakan bahasa jawa."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rama_dan_Sinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Rama_dan_Sinta.jpg/1280px-Rama_dan_Sinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1999,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Duduhsadarachmat / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARama_dan_Sinta.jpg",
+    "description": "Salah satu tari legendaris  yang sangat terkenal baik dalam negeri maupundi luar negeri yaitu tari Rama dan Sinta (suami istri ) yang diambil dari Cerita legendaris juga yaitu Rama dan Sinta.Tari ini menggambarkan kebahgiaan Rama dan Sinta, setelah Sinta bisa kembali kepangkuan suaminya Rama setelah di culik oleh Rahwana,"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3704,
+    "height": 2479,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Wayang_Orang_Taman_Sriwedari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Wayang_Orang_Taman_Sriwedari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 686,
+    "height": 514,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Riza Arif Nur Saputra 26 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWayang_Orang_Taman_Sriwedari.jpg",
+    "description": "Pertunjukan wayang orang yang terselenggara di area Taman Sriwedari Solo menjadi hiburan bagi masyarakat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Punakawan_di_Taman_Budaya_Rahmat_Saleh%2C_Semarang%2C_Jawa_Tengah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Punakawan_di_Taman_Budaya_Rahmat_Saleh%2C_Semarang%2C_Jawa_Tengah.jpg/1280px-Punakawan_di_Taman_Budaya_Rahmat_Saleh%2C_Semarang%2C_Jawa_Tengah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3197,
+    "height": 1798,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Badroe Zaman from Semarang, Central Java, Indonesia / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APunakawan_di_Taman_Budaya_Rahmat_Saleh%2C_Semarang%2C_Jawa_Tengah.jpg",
+    "description": "Pertunjukan wayang wong dengan tokoh Punakawan di Taman Budaya Rahmat Saleh, Semarang, Jawa Tengah, Indonesia."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -60,19 +164,303 @@
    "rom-kbach"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Bas relief panels on the ninth-century Prambanan temple show episodes of the Ramayana epic, and the adaptation of Mahabharata episodes has been integrated into Javanese literature since the Kahuripan and Kediri era. The first written reference to the form is on the stone inscription Wimalarama from East Java dated 930 CE. Originally performed exclusively as aristocratic entertainment in the four palaces of Yogyakarta, Pakualaman, Surakarta, and Mangkunegaran, it eventually evolved into popular and folk forms.",
+   "how_it_is_danced": "Wayang wong features fixed patterns of movement divided into specific styles for male and female performers. Male roles include alus (very slow, elegant, and smooth), gagah (masculine and powerful), kambeng (athletic), bapang, kalang kinantang, kasar (coarse for demons), gecul (jesters), and various ape-warrior styles. Female performers use classical movements like nggruda or ngenceng encot. There are about 45 distinct character types.",
+   "music_and_instruments": "Performances are accompanied by music from a substantial gamelan orchestra that supports the traditional Javanese dancing, stylized fighting, and dramatic dialogue.",
+   "costume_and_setting": "Performances feature both masked and unmasked variations depending on the regional style and character. They are staged in royal courts, cultural halls, open-air stages such as the Prambanan temple, and dedicated local theatres like the Sriwedari park and Bharata Theatre.",
+   "occasions_and_meaning": "Wayang wong represents total theatre involving dance, drama, music, visual arts, language, and literature, permeated by a cultured sense of formality. Episodes draw from the Ramayana and Mahabharata, often featuring comedic clown characters like Semar who mock the self-important lives of high-born warriors.",
+   "notable_figures": "Notable literary figures include Mpu Kanwa, who composed the 11th-century Arjunawiwaha. Important performance groups and troupes include Ngesti Pandawa, Wayang Orang Bharata, Swargaloka, Senawangi, Puspobudoyo, and Sekar Budaya Nusantara.",
+   "regional_variants": "Variants include Wayang wong Bali (often integrated with kecak or performed in Ubud and Buleleng), Wayang wong Cirebon (commoner masked and palace unmasked styles), Wayang wong Priangan (Sundanese style peaking before World War II), and Wayang gedog (combining wayang wong and topeng dance with Panji cycle stories).",
+   "lineage": "Wayang wong developed in the style of wayang kulit, the shadow theatre of Central Java, with actors taking the roles of puppets. It shares thematic and stylistic ties with other regional theatre forms such as the Thai khon and interacts with traditions like topeng dance in the case of wayang gedog."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Alus refined movement",
+    "Gagah powerful masculine movement",
+    "Nggruda female classical posture"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Staged formations in open-air theatres, palace halls, and proscenium spaces.",
+   "level_notes": "Requires mastery of distinct character styles ranging from refined slow gestures to athletic warrior movements."
+  },
+  "claims": [
+   {
+    "text": "Wayang wong, also known as wayang orang, is a type of classical Javanese and Balinese dance theatrical performance with themes taken from episodes of the Ramayāna or Mahabharāta.",
+    "source": "https://en.wikipedia.org/wiki/Wayang_wong"
+   },
+   {
+    "text": "The first written reference to the form is on the stone inscription Wimalarama from East Java dated 930 CE.",
+    "source": "https://en.wikipedia.org/wiki/Wayang_wong"
+   },
+   {
+    "text": "Originally, it was performed only as an aristocratic entertainment in the four palaces of Yogyakarta, Pakualaman, Surakarta, and Mangkunegaran.",
+    "source": "https://en.wikipedia.org/wiki/Wayang_wong"
+   },
+   {
+    "text": "Alus: very slow, elegant and smooth movement. For example, the dance of Arjuna, Puntadewa and all other refined and slimly built kshatriyas.",
+    "source": "https://en.wikipedia.org/wiki/Wayang_wong"
+   },
+   {
+    "text": "Wayang wong Bali refers to a Balinese version of wayang dance drama.",
+    "source": "https://en.wikipedia.org/wiki/Wayang_wong"
+   },
+   {
+    "text": "Presentations involve traditional Javanese dancing, stylised fighting, and periods of dialogue, accompanied by music from a substantial gamelan orchestra.",
+    "source": "https://en.wikipedia.org/wiki/Wayang_wong"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Bali-Danse 0710a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "bali ubud danseur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Ramayana Java.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ramayana_Java.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ramayana_Java.jpg/1280px-Ramayana_Java.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1984,
+    "height": 2409,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Gunawan Kartapranata",
+    "description": "Ramayana Javanese ballet dance depicting Rama and Sita (upper right) accompanied by Lakshmana (bottom left) during their exile in Dandaka Forest.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARamayana_Java.jpg",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Ramayana Bali Ubud 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ramayana_Bali_Ubud_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ramayana_Bali_Ubud_1.jpg/1280px-Ramayana_Bali_Ubud_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3060,
+    "height": 1794,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Gunawan Kartapranata",
+    "description": "Balinese Ramayana dance drama performance in Pura Taman Saraswati, Ubud, Bali. Sita is in front.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARamayana_Bali_Ubud_1.jpg",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Pementasan Wayang Orang.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Pementasan_Wayang_Orang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Pementasan_Wayang_Orang.jpg/1280px-Pementasan_Wayang_Orang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1365,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "erditama",
+    "description": "Pementasan ini merupakan kegiatan budaya dari jawa, biasa dilakukan sekelompok orang yang melakukan kegiatan tarian, pementasan lakon cerita, dll. Untuk pertunjukan biasa menggunakan bahasa jawa.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APementasan_Wayang_Orang.jpg",
+    "attribution": "erditama / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Rama dan Sinta.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rama_dan_Sinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Rama_dan_Sinta.jpg/1280px-Rama_dan_Sinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1999,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Duduhsadarachmat",
+    "description": "Salah satu tari legendaris  yang sangat terkenal baik dalam negeri maupundi luar negeri yaitu tari Rama dan Sinta (suami istri ) yang diambil dari Cerita legendaris juga yaitu Rama dan Sinta.Tari ini menggambarkan kebahgiaan Rama dan Sinta, setelah Sinta bisa kembali kepangkuan suaminya Rama setelah di culik oleh Rahwana,",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARama_dan_Sinta.jpg",
+    "attribution": "Duduhsadarachmat / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Tari Lengger.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3704,
+    "height": 2479,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Haridi123",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Wayang Orang Taman Sriwedari.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Wayang_Orang_Taman_Sriwedari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Wayang_Orang_Taman_Sriwedari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 686,
+    "height": 514,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Riza Arif Nur Saputra 26",
+    "description": "Pertunjukan wayang orang yang terselenggara di area Taman Sriwedari Solo menjadi hiburan bagi masyarakat",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWayang_Orang_Taman_Sriwedari.jpg",
+    "attribution": "Riza Arif Nur Saputra 26 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Punakawan di Taman Budaya Rahmat Saleh, Semarang, Jawa Tengah.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Punakawan_di_Taman_Budaya_Rahmat_Saleh%2C_Semarang%2C_Jawa_Tengah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Punakawan_di_Taman_Budaya_Rahmat_Saleh%2C_Semarang%2C_Jawa_Tengah.jpg/1280px-Punakawan_di_Taman_Budaya_Rahmat_Saleh%2C_Semarang%2C_Jawa_Tengah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3197,
+    "height": 1798,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Badroe Zaman from Semarang, Central Java, Indonesia",
+    "description": "Pertunjukan wayang wong dengan tokoh Punakawan di Taman Budaya Rahmat Saleh, Semarang, Jawa Tengah, Indonesia.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APunakawan_di_Taman_Budaya_Rahmat_Saleh%2C_Semarang%2C_Jawa_Tengah.jpg",
+    "attribution": "Badroe Zaman from Semarang, Central Java, Indonesia / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific footwork step counts and musical meter details are not provided in the sources.",
+   "Detailed technical breakdown of arm and torso movements for all 45 character types is absent."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "gamelan orchestra"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "classical",
+    "formal",
+    "theatrical",
+    "epic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Accompanied by music from a substantial gamelan orchestra that supports traditional Javanese dancing, stylized fighting, and dramatic dialogue."
+  },
+  "movement_profile": {
+   "posture": "Fixed patterns of movement reflecting Javanese court culture and specific character archetypes.",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Staged on open-air platforms, palace halls, and indoor theatre floors.",
+   "partnering": "not described in sources",
+   "tempo_feel": "Ranges from very slow, elegant, and smooth to powerful, athletic, and coarse.",
+   "signature_moves": [
+    {
+     "name": "Alus",
+     "description": "very slow, elegant and smooth movement for refined kshatriyas like Arjuna"
+    },
+    {
+     "name": "Gagah",
+     "description": "more masculine and powerful dance movement for soldiers and generals"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "When Shadow Puppets Become Flesh: The Epic World of Wayang Wong",
+   "logline": "Explore how Indonesian actors embody ancient shadow puppet archetypes to perform grand battles from the Ramayana and Mahabharata.",
+   "beats": [
+    "Introduction to the court origins of wayang wong in Central Javanese palaces.",
+    "Examination of stone inscriptions and temple reliefs dating back to the 9th century.",
+    "Demonstration of male character movement styles, contrasting alus and gagah.",
+    "Exploration of female classical movements and character variations.",
+    "The role of the gamelan orchestra in driving dialogue and combat scenes.",
+    "Comic relief by clown characters like Semar.",
+    "Regional diversity spanning Java and Bali."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Understand character classification and basic posture aesthetics.",
+     "drills": [
+      "Study the distinction between refined alus and powerful gagah postures.",
+      "Examine facial and bodily representations of the 45 character types."
+     ]
+    },
+    {
+     "level": "intermediate",
+     "goal": "Execute basic smooth and powerful movement transitions.",
+     "drills": [
+      "Practice slow, controlled arm and torso alignment.",
+      "Coordinate movements with gamelan musical cues."
+     ]
+    },
+    {
+     "level": "advanced",
+     "goal": "Incorporate stylized combat and character-specific gestures.",
+     "drills": [
+      "Reenact stylized fighting sequences.",
+      "Portray distinct mythological archetypes with accurate theatrical demeanor."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Ornate traditional court costumes and headdresses",
+    "Bas relief temple carvings from Prambanan",
+    "Gamelan orchestra instruments"
+   ],
+   "instructor_persona": "A classical Javanese dance scholar or senior practitioner from a court cultural center.",
+   "music_cue": "Traditional Javanese gamelan overture accompanying theatrical entrance."
+  },
+  "connections": [
+   {
+    "name": "Khon",
+    "relation": "variant",
+    "note": "Thai classical masked dance-drama sharing epic Ramayana themes."
+   },
+   {
+    "name": "Wayang kulit",
+    "relation": "parent",
+    "note": "Shadow puppet theatre whose character forms and stories inspired human theatrical adaptation."
+   },
+   {
+    "name": "Topeng",
+    "relation": "influence",
+    "note": "Masked dance traditions intersecting in forms like wayang gedog."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-19T16:42:54Z",
+  "qc_score": 9.7
+ },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -83,12 +471,8 @@
    }
   ],
   "via": {
-   "posture": "performance",
    "arms": "performance",
-   "formation": "performance",
-   "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
    "study_video": "performance"
   }
  },
@@ -143,6 +527,15 @@
    }
   }
  ],
- "fingerprint": "9a515e8807bcdef0",
- "updated": "2026-11-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ram-wong.json"
+ },
+ "fingerprint": "d3dea93b0257f1dc",
+ "updated": "2026-12-19"
 }

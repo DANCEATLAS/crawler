@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-18T19:25:32Z_
+_Generated 2026-12-19T18:46:31Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -83,6 +83,7 @@ _Generated 2026-12-18T19:25:32Z_
 | chaupai-poetry | reject | 9.7 | profile_long_len, judge_score=9.7, not_a_dance, sacred |  |
 | royal-ballet-of-cambodia | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
 | taarab-tanzania | reject | 9.7 | judge_score=9.7, not_a_dance |  |
+| egungun-nigeria | reject | 9.7 | insight_concrete, judge_score=9.7, not_a_dance, sacred |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -237,6 +238,7 @@ _Generated 2026-12-18T19:25:32Z_
 | tanhu | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | party-of-the-people | reject | 8.65 | citations, profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | the-maid-of-cashmere | reject | 8.65 | sections_filled, sacred_handled, judge_score=8.65, not_a_dance, sacred |  |
+| pilou | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance, sacred |  |
 | crow-hop | reject | 8.65 | citations, sections_filled, judge_score=8.65, not_a_dance, sacred |  |
 | makaya | reject | 8.65 | citations, country, profile_long_len, sections_filled, region, judge_score=8.65, not_a_dance |  |
 | ciuleandra | reject | 8.65 | citations, profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
@@ -301,8 +303,6 @@ _Generated 2026-12-18T19:25:32Z_
 | peru | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 | poland | reject | 8.65 | not_duplicate, judge_score=8.65, not_a_dance | polska |
 | rusyns | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
-| sabaragamuwa-province-sri-lanka | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
-| scotland | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

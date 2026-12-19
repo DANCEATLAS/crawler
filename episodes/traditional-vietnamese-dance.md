@@ -1,6 +1,6 @@
 # Traditional Vietnamese dance — episode pack
 
-*Status: draft · built 2026-12-15 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; teaching steps written out
 
@@ -114,7 +114,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Drill: Practice rhythmic opening and closing of a Vietnamese dance fan
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4 · repetitions: 3
@@ -138,6 +138,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless handling of ceremonial props like lanterns or platters.
+NARRATION: Teachers of this dance warn against: quên không quện hết vào
+NARRATION: Teachers of this dance warn against: đừng có móc thui mông chân lên nhé
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -180,7 +182,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Drill: Two-handed fan patterns moving from low to high positions
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4 · repetitions: 3
@@ -206,6 +208,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless handling of ceremonial props like lanterns or platters.
+NARRATION: Teachers of this dance warn against: quên không quện hết vào
+NARRATION: Teachers of this dance warn against: đừng có móc thui mông chân lên nhé
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -247,7 +251,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Drill: Integrated fan and lantern presentation routine
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4 · repetitions: 3
@@ -274,6 +278,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless handling of ceremonial props like lanterns or platters.
+NARRATION: Teachers of this dance warn against: quên không quện hết vào
+NARRATION: Teachers of this dance warn against: đừng có móc thui mông chân lên nhé
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -315,9 +321,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8 and 1-2-3-4
-Demonstration: views used by most teachers: back; tempo progression: slow → full
-Cues: 5 6 7 8; phm thp thp; chui; thng
+Demonstration: views used by most teachers: back, front, mirror; tempo progression: slow → full; repetitions per step: about 3
+Cues: 5 6 7 8; phm thp thp; chui; thng; qun tay phi ln u; chn phi thng chn; mt la khi; m vo
+Common mistakes the studied teachers name: quên không quện hết vào; đừng có móc thui mông chân lên nhé
 
 Sources (2): https://en.wikipedia.org/wiki/Dance_in_Vietnam; https://www.wikidata.org/wiki/Q10822659

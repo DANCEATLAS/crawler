@@ -3,7 +3,7 @@
  "slug": "affranchi",
  "dance": "Affranchi",
  "kind": "performance",
- "analysed_at": "2026-12-17T18:51:00Z",
+ "analysed_at": "2026-12-19T18:01:13Z",
  "url": "https://www.youtube.com/watch?v=SsG6c9O4hd4",
  "identity_card": false,
  "observation_window": {
@@ -13,6 +13,56 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "status": "ok",
+ "observation": {
+  "setting": "indoor stage performance with colorful striped backdrop and live musicians on the right, under lights",
+  "dancers": "mixed group of men and women, approximately eight dancers (four men, four women)",
+  "formation_and_space": "dancers line up, pair off as couples, and travel across the stage in circles and facing lines",
+  "posture": "upright, erect torso, knees bending in lively steps, weight shifting dynamically",
+  "footwork": "lively lifting steps, high kicks, brisk traveling steps, and kneeling on one knee on beat with the music",
+  "arms_and_hands": "arms extended to the sides, holding fans in hands, holding hands with partners in couple formations",
+  "hips_and_torso": "torso mostly upright with occasional fluid bows and bends, maintaining core posture",
+  "partnering": "couples hold hands, lift female partner into a circle with other couples, and bow to each other",
+  "levels_jumps_turns": "frequent high leg extensions, kneeling on the floor, and couples spinning in turns",
+  "costume_and_props": "men wear pink jackets with white ruffles, white trousers, and tall conical hats; women wear multi-colored colonial-style ruffled dresses and tall conical hats, holding handheld fans",
+  "cannot_infer": "low resolution prevents seeing exact foot placement on the floor and detailed facial expressions",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "percussion",
+    "brass",
+    "woodwinds"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 3,
+    "end_s": 20,
+    "what": "dancers in a line lifting high leg kicks in unison while holding fans"
+   },
+   {
+    "start_s": 131,
+    "end_s": 136,
+    "what": "couples dropping to one knee in a line while holding hands"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 2,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of the Haitian folk dance Affranchi.",
+    "why": "The performance features colonial-style dress, formal figures, and couples, consistent with the historical and revived characteristics of the Haitian Affranchi dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

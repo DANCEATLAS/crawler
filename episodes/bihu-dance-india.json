@@ -2,7 +2,7 @@
  "slug": "bihu-dance-india",
  "name": "Bihu Dance",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:56Z",
+ "built_at": "2026-12-19T18:28:22Z",
  "researched_at": "2026-12-02T04:06:24Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -325,7 +325,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: incorrect hand placement",
-      "Teachers of this dance warn against: incorrect posture"
+      "Teachers of this dance warn against: incorrect posture",
+      "Teachers of this dance warn against: lifting the heel or foot prematurely during turns"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -478,7 +479,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: incorrect hand placement",
-      "Teachers of this dance warn against: incorrect posture"
+      "Teachers of this dance warn against: incorrect posture",
+      "Teachers of this dance warn against: lifting the heel or foot prematurely during turns"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -627,7 +629,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: incorrect hand placement",
-      "Teachers of this dance warn against: incorrect posture"
+      "Teachers of this dance warn against: incorrect posture",
+      "Teachers of this dance warn against: lifting the heel or foot prematurely during turns"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -826,23 +829,25 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back",
-   "tempo progression: slow",
+   "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "keep hands on waist",
    "sway to the rhythm",
-   "keep legs slightly apart"
+   "keep legs slightly apart",
+   "1-2-3-4"
   ],
   "common_mistakes": [
    "incorrect hand placement",
-   "incorrect posture"
+   "incorrect posture",
+   "lifting the heel or foot prematurely during turns"
   ],
   "segment_order": [
    "intro",
@@ -859,6 +864,16 @@
     "name": "Hand Movement",
     "counts": "1-2-3-4",
     "description": "Moving hands in a rhythmic motion."
+   },
+   {
+    "name": "Pokhila Paak",
+    "counts": "1-2-3-4",
+    "description": "Butterfly spin involving arm gestures and turns"
+   },
+   {
+    "name": "Hogun Paak",
+    "counts": "1-2-3-4",
+    "description": "Hawk spin with lowered arm positioning and turns"
    }
   ]
  },
@@ -878,6 +893,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "59c737c7d492fa85d97cceccaf2925df3b8cfd65450f8082e3cde5dfb81cf430",
+ "input_fingerprint": "b5656098664ad37719aa9dd0f70391515253b82a6a61f0f9dd500eb19454ffa8",
  "hero_checked": "pass"
 }

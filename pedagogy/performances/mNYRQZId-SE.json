@@ -1,0 +1,82 @@
+{
+ "youtube_id": "mNYRQZId-SE",
+ "slug": "tamborito-panama",
+ "dance": "Tamborito",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:57:40Z",
+ "url": "https://www.youtube.com/watch?v=mNYRQZId-SE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Indoors in a gallery or hall with artwork on the walls and tables with brochures, people seated watching.",
+  "dancers": "Mixed group of men and women, including several women standing in a line clapping, and couples taking turns dancing in the center.",
+  "formation_and_space": "Women form a line on one side while men stand in a line on the other side; couples step into the center space to dance together.",
+  "posture": "Upright torso, relaxed knees, weight shifting with steps.",
+  "footwork": "Cannot clearly see the exact stepping pattern due to long skirts and low resolution, but dancers move feet in rhythm with the music, stepping and turning.",
+  "arms_and_hands": "Women hold the sides of their long ruffled skirts, extending them outwards; men hold hats in one hand and sometimes raise them or place them on their chest while dancing.",
+  "hips_and_torso": "Natural movement with some swaying as partners circle each other.",
+  "partnering": "Couples dance facing each other without body contact, holding hats or skirts, circling around one another with lead and follow cues.",
+  "levels_jumps_turns": "Standing level, spinning turns by women extending skirts and men turning around them.",
+  "costume_and_props": "Women wear traditional white blouses and full ruffled skirts in red or patterned designs, with flowers in their hair; men wear white shirts, dark trousers, and straw hats.",
+  "cannot_infer": "Exact foot placement and weight transfer cannot be seen due to long skirts covering the feet and camera resolution.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "percussion",
+    "tambourine"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 22,
+    "end_s": 32,
+    "what": "A couple dances in the center, the woman spinning her wide red skirt while the man holds his hat and circles her."
+   },
+   {
+    "start_s": 50,
+    "end_s": 58,
+    "what": "The man holds his hat high in one hand while twirling around his partner."
+   },
+   {
+    "start_s": 115,
+    "end_s": 128,
+    "what": "A couple with a patterned skirt performs a circular turn where the woman fans her skirt wide."
+   },
+   {
+    "start_s": 178,
+    "end_s": 190,
+    "what": "The female dancer spins continuously as the male partner circles her with arms outstretched."
+   },
+   {
+    "start_s": 245,
+    "end_s": 255,
+    "what": "The couple dances closely side-by-side, swirling their skirts and hats in sync."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:17Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the Panamanian Tamborito dance.",
+    "why": "The video features the characteristic courtship style, traditional attire, and circular movement patterns associated with the Panamanian Tamborito.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

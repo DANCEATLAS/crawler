@@ -1,6 +1,6 @@
 # Oleg — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the music & instruments section
 
@@ -117,7 +117,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Oscillating torso tilt with sheer scarf lift simulating bee flight
 NARRATION: Step 2: Agile female garden nectar gathering movement sequence
 NARRATION: Drill: Practice rhythmic side-to-side torso swaying in a low Balinese stance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -186,7 +186,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Oscillating torso tilt with sheer scarf lift simulating bee flight
 NARRATION: Step 2: Agile female garden nectar gathering movement sequence
 NARRATION: Drill: Flick wrists to wave a lightweight scarf rhythmically.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -258,7 +258,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Agile female garden nectar gathering movement sequence
 NARRATION: Step 2: Flirtatious male pursuit step with hand-fan gestures
 NARRATION: Drill: Practice female coy avoidance footwork paired with male fan chase patterns.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the stage-contemporary family studied · videos studied: 26
+Source: 30 tutorial(s) of the stage-contemporary family studied · videos studied: 30
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
 Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; satu dua tiga empat lima enam tujuh lapan; dilakukan 1 kali gong; bergeser ke kiri 1 gong ke kanan 1 gong
 
 Sources (4): https://en.wikipedia.org/wiki/Oleg_dance; https://www.wikidata.org/wiki/Q25240800; https://it.wikipedia.org/wiki/Oleg_(danza); https://archive.org/details/AHeritageOfOpenAirSquareTempleDiscoveredInRussia

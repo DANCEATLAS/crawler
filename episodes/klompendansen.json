@@ -1,0 +1,854 @@
+{
+ "slug": "klompendansen",
+ "name": "Klompendansen",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:23Z",
+ "researched_at": "2026-12-19T16:05:10Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Klompendansen",
+   "Boerendansen",
+   "clog dancing",
+   "Dutch clog dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Klompendansen",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Crack of Ash Wood in The Hague",
+     "This is Klompendansen. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (qiPYDZqWCnA)",
+     "Title card: Klompendansen · Netherlands · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Klompendansen, known alternatively as Boerendansen ('farmer-dancing'), emerged as a traditional folk dance style in the Netherlands.",
+     "The shoes at the center of the tradition derive from an 800-year-old wooden clog design that served working communities across the region."
+    ],
+    "on_screen": [
+     "Map: Netherlands · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally associated with rural and farming celebrations, Klompendansen appears in folk showcases and modern record attempts, such as the 2006 gathering in The Hague where nearly 500 teenagers danced a staged version.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Klompendansen in kleur! Clog dances in The Netherlands between 1923 and 1939 in color! [AI enhanced] (https://archive.org/details/de-oldify-vier-klompendansen-1080p-s-ai-193x)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers produce percussive rhythm by tapping their toes and heels directly on the floor.",
+     "Performance relies on specially modified klompen, constructed lighter than utilitarian work clogs, featuring ash-wood soles and tops cut lower around the ankle to enable mobility.",
+     "Watch for Toe tap, Heel strike."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (qiPYDZqWCnA)",
+     "Captions name each signature move as it appears"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Listen for the Klompen (wooden clogs with ash-wood soles).",
+     "The acoustic profile is defined by the sharp, hollow percussive crack of ash-wood soles and toes striking against a firm floor surface."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear wooden clogs (klompen) alongside traditional Dutch regional costume, termed klederdracht.",
+     "Performances occur on flat floors suitable for tapping, ranging from folk spaces to urban event plazas like those in The Hague."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Choreographer Stanley Holden (1928–2007) created the celebrated clog choreography within Frederick Ashton's staging of the ballet La fille mal gardée.",
+     "The dance is documented in both traditional Dutch folk variations and theatrical ballet versions, such as the Stanley Holden choreography danced in the 2006 The Hague record bid.",
+     "Categorised as a folk dance of the Netherlands, Klompendansen belongs to the wider European clog dancing lineage, sharing structural and percussive connections with international clogging forms."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Klompendansen is parent of Clog dancing: Klompendansen is classified as a regional style of clog dance.",
+     "Klompendansen is sibling of Clogging: Shares the common lineage of percussive footwear traditions.",
+     "Klompendansen is variant of La fille mal gardée: Contains a famous theatrical clog dance choreographed by Stanley Holden."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Tap the toe of the wooden clog against the floor to produce a crisp strike",
+     "Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how Dutch agricultural wooden clogs were reshaped with ash soles into percussive instruments embraced by folk dancers and ballet stages alike.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Acclimatise to standing and balancing on rigid wooden soles",
+   "level": "Level 1: Grounding and Balance",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Acclimatise to standing and balancing on rigid wooden soles.",
+      "Level: Level 1: Grounding and Balance. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Tap the toe of the wooden clog against the floor to produce a crisp strike",
+      "Step 2: Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat",
+      "Footwork from the sources: Tapping the toes and heels on the floor to sound rhythmic patterns.",
+      "Drill: Weight shifting from side to side in flat-soled clogs"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Alternate toe taps and heel drops between left and right feet to create continuous percussive meter",
+      "Drill: Single toe touch without shifting body weight"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Controlled heel drop while holding a stable upright stance"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy, rigid traditional working clogs; performance requires lighter footwear cut lower at the ankle."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain.",
+      "For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Acclimatise to standing and balancing on rigid wooden soles.",
+      "Traditionally associated with rural and farming celebrations, Klompendansen appears in folk showcases and modern record attempts, such as the 2006 gathering in The Hague where nearly 500 teenagers danced a staged version.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Produce clean, alternating toe and heel acoustics",
+   "level": "Level 2: Basic Rhythmic Strikes",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Produce clean, alternating toe and heel acoustics.",
+      "Level: Level 2: Basic Rhythmic Strikes. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Tap the toe of the wooden clog against the floor to produce a crisp strike",
+      "Step 2: Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat",
+      "Drill: Alternate right toe tap and right heel drop"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Alternate toe taps and heel drops between left and right feet to create continuous percussive meter",
+      "Toe tap: Striking the forward tip of the wooden clog against the floor to produce an acoustic snap.",
+      "Heel strike: Dropping the rear heel of the ash-wood shoe to produce a deeper percussive accent.",
+      "Drill: Alternate left toe tap and left heel drop"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Continuous four-count pattern alternating feet (Toe-Heel-Toe-Heel)"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy, rigid traditional working clogs; performance requires lighter footwear cut lower at the ankle."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain.",
+      "For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Produce clean, alternating toe and heel acoustics.",
+      "Choreographer Stanley Holden (1928–2007) created the celebrated clog choreography within Frederick Ashton's staging of the ballet La fille mal gardée.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Chain toe-heel strikes into continuous motion across the floor",
+   "level": "Level 3: Stepping and Cadence",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Chain toe-heel strikes into continuous motion across the floor.",
+      "Level: Level 3: Stepping and Cadence. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused Dutch folk dance instructor and shoemaker who explains footwear mechanics alongside step precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat",
+      "Step 2: Alternate toe taps and heel drops between left and right feet to create continuous percussive meter",
+      "Drill: Forward stepping toe-heel sequence"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Toe tap: Striking the forward tip of the wooden clog against the floor to produce an acoustic snap.",
+      "Heel strike: Dropping the rear heel of the ash-wood shoe to produce a deeper percussive accent.",
+      "Drill: Rhythm acceleration matching a steady metronome"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Ballet-style clog combination inspired by Holden's stage patterns"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy, rigid traditional working clogs; performance requires lighter footwear cut lower at the ankle."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain.",
+      "For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Chain toe-heel strikes into continuous motion across the floor.",
+      "Categorised as a folk dance of the Netherlands, Klompendansen belongs to the wider European clog dancing lineage, sharing structural and percussive connections with international clogging forms.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Klompen (wooden clogs with ash-wood soles)"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "percussive",
+   "rhythmic",
+   "traditional"
+  ],
+  "sound_description": "The acoustic profile is defined by the sharp, hollow percussive crack of ash-wood soles and toes striking against a firm floor surface.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Klompendansen (Netherlands). Instruments: Klompen (wooden clogs with ash-wood soles). Mood: percussive, rhythmic, traditional. It should sound like this: The acoustic profile is defined by the sharp, hollow percussive crack of ash-wood soles and toes striking against a firm floor surface. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "qiPYDZqWCnA",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dancers wear wooden clogs (klompen) alongside traditional Dutch regional costume, termed klederdracht. Performances occur on flat floors suitable for tapping, ranging from folk spaces to urban event plazas like those in The Hague.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADansdemonstratie_op_de_Dam_boerendansers_uit_Markelo_geven_demonstratie_op_de_%E2%80%A6%2C_Bestanddeelnr_911-0861.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AFloriade_stond_in_het_teken_van_het_oester-_en_mosselseizoen_in_Zeeland%2C_Zeeuwse%2C_Bestanddeelnr_911-5809.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATraditionele_Boerenbruiloft_in_Marken_gehouden%2C_de_bruiloftgangers_dansen_in_een%2C_Bestanddeelnr_914-7575.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Dansdemonstratie_op_de_Dam_boerendansers_uit_Markelo_geven_demonstratie_op_de_%E2%80%A6%2C_Bestanddeelnr_911-0861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dansdemonstratie_op_de_Dam_boerendansers_uit_Markelo_geven_demonstratie_op_de_%E2%80%A6%2C_Bestanddeelnr_911-0861.jpg/1280px-Dansdemonstratie_op_de_Dam_boerendansers_uit_Markelo_geven_demonstratie_op_de_%E2%80%A6%2C_Bestanddeelnr_911-0861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Harry Pot / Anefo / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADansdemonstratie_op_de_Dam_boerendansers_uit_Markelo_geven_demonstratie_op_de_%E2%80%A6%2C_Bestanddeelnr_911-0861.jpg",
+    "description": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Dansdemonstratie op de Dam: boerendansers uit Markelo geven demonstratie op de Dam te Amsterdam\nDatum : 10 maart 1960\nLocatie : Amsterdam, Dam, Noord-Holland\nTrefwoorden : boeren, dansen, demonstraties, volksdansen\nFotograaf : Pot, Harry / Anefo\nAuteursrechthebbende : Nationaal Archief \nMateriaalsoort : Negat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Floriade_stond_in_het_teken_van_het_oester-_en_mosselseizoen_in_Zeeland%2C_Zeeuwse%2C_Bestanddeelnr_911-5809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Floriade_stond_in_het_teken_van_het_oester-_en_mosselseizoen_in_Zeeland%2C_Zeeuwse%2C_Bestanddeelnr_911-5809.jpg/1280px-Floriade_stond_in_het_teken_van_het_oester-_en_mosselseizoen_in_Zeeland%2C_Zeeuwse%2C_Bestanddeelnr_911-5809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Herbert Behrens / Anefo / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFloriade_stond_in_het_teken_van_het_oester-_en_mosselseizoen_in_Zeeland%2C_Zeeuwse%2C_Bestanddeelnr_911-5809.jpg",
+    "description": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Floriade stond in het teken van het oester- en mosselseizoen in Zeeland, Zeeuwse volksdansers in actie\nDatum : 10 september 1960\nTrefwoorden : volksdansen\nInstellingsnaam : Floriade\nFotograaf : Behrens, Herbert / Anefo\nAuteursrechthebbende : Nationaal Archief \nMateriaalsoort : Negatief (zwart/wit)\nNummer arch"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Traditionele_Boerenbruiloft_in_Marken_gehouden%2C_de_bruiloftgangers_dansen_in_een%2C_Bestanddeelnr_914-7575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Traditionele_Boerenbruiloft_in_Marken_gehouden%2C_de_bruiloftgangers_dansen_in_een%2C_Bestanddeelnr_914-7575.jpg/1280px-Traditionele_Boerenbruiloft_in_Marken_gehouden%2C_de_bruiloftgangers_dansen_in_een%2C_Bestanddeelnr_914-7575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Hugo van Gelderen / Anefo / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditionele_Boerenbruiloft_in_Marken_gehouden%2C_de_bruiloftgangers_dansen_in_een%2C_Bestanddeelnr_914-7575.jpg",
+    "description": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Traditionele Boerenbruiloft in Marken gehouden, de bruiloftgangers dansen in een kring om de bruid en bruidegom heen\nDatum : 27 januari 1963\nLocatie : Marken\nTrefwoorden : DANSEN, TRADITIONEEL, boerenbruiloften, bruidegommen\nFotograaf : Gelderen, Hugo van / Anefo\nAuteursrechthebbende : Nationaal Archief \nMate"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Westfriese_Marktdag_voor_de_vijfde_maal_in_Schagen_overzicht_van_de_boerendansen%2C_Bestanddeelnr_910-4881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Westfriese_Marktdag_voor_de_vijfde_maal_in_Schagen_overzicht_van_de_boerendansen%2C_Bestanddeelnr_910-4881.jpg/1280px-Westfriese_Marktdag_voor_de_vijfde_maal_in_Schagen_overzicht_van_de_boerendansen%2C_Bestanddeelnr_910-4881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Joop van Bilsen / Anefo / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWestfriese_Marktdag_voor_de_vijfde_maal_in_Schagen_overzicht_van_de_boerendansen%2C_Bestanddeelnr_910-4881.jpg",
+    "description": "Collectie / Archief : Fotocollectie Anefo\nReportage / Serie : [ onbekend ]\nBeschrijving : Westfriese Marktdag voor de vijfde maal in Schagen overzicht van de boerendansen\nDatum : 2 juli 1959\nLocatie : Schagen, West-Friesland\nTrefwoorden : dansen, klederdrachten, markten, volkscultuur\nFotograaf : Bilsen, Joop van / Anefo\nAuteursrechthebbende : Nationaal Archief \nMateriaalsoort : Negatief (zwart/wit"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Klompendansen in kleur! Clog dances in The Netherlands between 1923 and 1939 in color! [AI enhanced]",
+    "url": "https://archive.org/details/de-oldify-vier-klompendansen-1080p-s-ai-193x",
+    "year": 1930,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Carved ash-wood clogs showing the low ankle cut",
+   "Close-up of wooden heel striking floorboards",
+   "Traditional klederdracht regional clothing",
+   "Massed circle of teenage dancers in The Hague"
+  ],
+  "costume_notes": "Dancers wear wooden clogs (klompen) alongside traditional Dutch regional costume, termed klederdracht. Performances occur on flat floors suitable for tapping, ranging from folk spaces to urban event plazas like those in The Hague.",
+  "setting_notes": "Traditionally associated with rural and farming celebrations, Klompendansen appears in folk showcases and modern record attempts, such as the 2006 gathering in The Hague where nearly 500 teenagers danced a staged version.",
+  "map": {
+   "country": "Netherlands",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "posture, arms and hands",
+  "the music & instruments section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Klompendansen",
+  "https://www.wikidata.org/wiki/Q25497462"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "546376815dd6167ef50cd7d1db275bf41f11ff1861b070919ee190f8bd366441",
+ "hero_checked": "fail"
+}

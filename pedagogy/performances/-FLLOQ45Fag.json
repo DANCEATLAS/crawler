@@ -1,0 +1,77 @@
+{
+ "youtube_id": "-FLLOQ45Fag",
+ "slug": "khon-thailand",
+ "dance": "Khon",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:56:30Z",
+ "url": "https://www.youtube.com/watch?v=-FLLOQ45Fag",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage with a dark background and a large, ornate, glowing emblem in the center, suggesting a formal, traditional performance.",
+  "dancers": "A group of 14 female dancers, all dressed in traditional Thai dance attire.",
+  "formation_and_space": "The dancers move in synchronized lines and groups, often shifting between standing and kneeling formations across the stage.",
+  "posture": "The dancers maintain an upright, elegant posture with a slight, graceful bend in the knees and a distinct, arched back.",
+  "footwork": "The footwork is precise and deliberate, involving slow, controlled steps and weight shifts that align with the rhythmic, melodic structure of the music. The specific details of the footwork are partially obscured by the long, flowing skirts.",
+  "arms_and_hands": "The arms and hands are highly expressive, with fingers often held in delicate, curved positions. The movements are fluid and continuous, emphasizing grace and precision.",
+  "hips_and_torso": "The torso remains relatively stable, with subtle, controlled movements that emphasize the grace of the arm and hand gestures.",
+  "partnering": "There is no direct physical contact between the dancers; they move in unison, creating a cohesive, ensemble performance.",
+  "levels_jumps_turns": "The dancers frequently transition between standing and kneeling positions, creating varied levels throughout the performance. There are no jumps or rapid turns.",
+  "costume_and_props": "The dancers wear elaborate, traditional Thai costumes, including ornate, pointed headpieces, intricate, gold-embroidered tops, and long, flowing skirts. They do not use any handheld props.",
+  "cannot_infer": "The long, flowing skirts obscure the specific footwork and weight transfer details, making it difficult to fully analyze the lower body movements.",
+  "music_heard": {
+   "instruments": [
+    "traditional Thai percussion",
+    "flute",
+    "stringed instruments"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "slow",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The dancers stand in a line, performing a slow, synchronized movement where they gracefully extend their arms and hands, fingers curved, while maintaining a slight, elegant bend in their knees."
+   },
+   {
+    "start_s": 45,
+    "end_s": 55,
+    "what": "The dancers move in a synchronized, flowing sequence, transitioning from a standing position to a graceful, low-level pose, emphasizing the fluidity of their arm and hand movements."
+   },
+   {
+    "start_s": 103,
+    "end_s": 113,
+    "what": "The dancers perform a series of slow, controlled steps, their arms and hands moving in a delicate, rhythmic pattern that emphasizes the grace and precision of the dance."
+   },
+   {
+    "start_s": 212,
+    "end_s": 222,
+    "what": "The dancers transition from a standing position to a graceful, kneeling pose, their arms and hands held in a delicate, curved position, creating a visually striking, low-level formation."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:52Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A formal Thai classical dance performance by female dancers.",
+    "why": "The performance features traditional Thai classical dance movements and attire, which are integral to the broader context of Thai court dance-drama like Khon.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

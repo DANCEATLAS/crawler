@@ -1,6 +1,6 @@
 # Jingle Dress — episode pack
 
-*Status: withheld-chapters · built 2026-12-04 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -108,10 +108,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2 / 1-2 shuffle / 1-2-3
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: tap body weight tap; keep it really basic; lift two three hop
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: tap body weight tap; keep it really basic; lift two three hop; keep it up
 Common mistakes the studied teachers name: going backwards; doing footwork; doing spins; contemporary jingle elements
 
 Sources (3): https://en.wikipedia.org/wiki/Jingle_dress; https://www.wikidata.org/wiki/Q6202380; https://archive.org/details/ERIC_ED451021

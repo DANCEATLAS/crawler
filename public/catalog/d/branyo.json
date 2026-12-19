@@ -30,14 +30,35 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Branyo",
   "wikidata_qid": "Q4957734",
   "unesco": false,
-  "hero_video_youtube_id": "_l3bArOHHIM",
+  "hero_video_youtube_id": "nOEEhCkJ1bM",
   "video_stack": [
    {
-    "youtube_id": "_l3bArOHHIM",
+    "youtube_id": "nOEEhCkJ1bM",
     "role": "hero",
-    "title": "Warisan Kita: Portuguese Music & Dance of Malacca",
-    "channel": "PentasPusaka",
+    "title": "Branyo by Kelinci Emas Dancers 2016 (SMKBMSARATOK)",
+    "channel": "Eliza Kantan",
+    "hd": true
+   },
+   {
+    "youtube_id": "Fd9RQqOn2R4",
+    "role": "rendition",
+    "title": "BRANYO",
+    "channel": "Donny De Costa",
     "hd": false
+   },
+   {
+    "youtube_id": "g-JLMarJTXo",
+    "role": "rendition",
+    "title": "LAGU JINGLI NONA | TARIAN BRANYO | LAGU RAKYAT",
+    "channel": "MADAM SHAH MAHADAMI",
+    "hd": true
+   },
+   {
+    "youtube_id": "VKYsIWj2_OQ",
+    "role": "rendition",
+    "title": "Explaining Heritage to the Next Gen Through Branyo",
+    "channel": "RICE Media",
+    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -53,14 +74,11 @@
   "profile_long": "The origins and history of the Branyo trace back to the early 16th century following the arrival of Portuguese colonists in Malacca. Transported by sailors and settlers from southern Portugal, the dance developed directly from the corridinho, a traditional folk dance native to the Algarve region. Over the following five centuries, the Kristang (Malaccan Portuguese) community preserved and adapted this dance as an essential element of their cultural heritage, using it as a cornerstone for major social gatherings and religious celebrations in the settlement.\n\nIn terms of how it is danced, the movement pattern reflects its roots in European folk social dance, modified by centuries of adaptation in Maritime Southeast Asia. Dancers move in social pairs or communal formations, responding to rhythmic switches between four core tempo patterns. While detailed technical footwork sequences are not described in sources, the performance is structured around these four distinct rhythmic styles: Jingli Nona, Canji Papa, Che Corte, and Sarampeh, each demanding subtle shifts in musical timing and execution.\n\nMusic and instruments play a central role in driving the performance of the Branyo. The dance is strictly tied to its four fundamental rhythms, which provide the distinct metrical backbone for each segment. As the dancers navigate through Jingli Nona, Canji Papa, Che Corte, and Sarampeh, the music creates an energetic backdrop that bridges 16th-century Iberian folk melodic structures with regional Southeast Asian musical aesthetics.\n\nCostume and setting are deeply tied to the community's festive calendar. The Branyo is traditionally showcased during major public celebrations in Malacca, most notably during the festival of Introdu. Introdu, which corresponds to Shrove Sunday or Quinquagesima (the Sunday immediately preceding Ash Wednesday and the start of Lent), provides the primary seasonal setting for the performance, transforming streets and community spaces into vibrant dance grounds.\n\nRegarding occasions and meaning, the Branyo represents both religious festive celebration and intercultural heritage. Beyond its primary role as a pre-Lenten celebration for the Kristang community, the dance holds significant historical weight as a cross-cultural catalyst. By enriching local Malay cultural traditions, the Branyo directly influenced the creation and evolution of the Joget, one of Malaysia's most widespread popular dance forms.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-17T21:14:06Z",
-   "soft_fail": [
-    "hd",
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:04:19Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "joget",
@@ -214,7 +232,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -258,10 +276,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -275,11 +289,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 15,
+  "gaps": 14,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/branyo.json"
  },
- "fingerprint": "4840672a73755c65",
- "updated": "2026-12-16"
+ "fingerprint": "e1ef497c3d895e54",
+ "updated": "2026-12-19"
 }

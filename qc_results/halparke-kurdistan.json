@@ -1,0 +1,120 @@
+{
+ "slug": "halparke-kurdistan",
+ "qc_at": "2026-12-19T17:00:32Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.0,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Kurdish dance (Halparke)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "91"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "144"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "On March 3, 2023, Iranian police shut down a sports centre over mixed-gender Kur"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "408"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2689"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": false,
+   "detail": "1"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Iraq"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Middle East"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 9,
+  "specificity": 10,
+  "teaching_value": 5,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "The profile is highly accurate and well-researched. It provides a comprehensive list of regional variants and clear structural descriptions. While the teaching section is sparse due to the lack of source material on specific steps, the structural and formation details are sufficient for a general overview."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "sources",
+  "judge_score=9.0"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-19T16:52:55Z"
+}

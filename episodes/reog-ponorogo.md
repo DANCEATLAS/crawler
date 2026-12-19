@@ -1,6 +1,6 @@
 # Reog Ponorogo — episode pack
 
-*Status: withheld-chapters · built 2026-12-17 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the music & instruments section
 
@@ -105,10 +105,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: usahakan badan anda tegap; jangan sering menghadap ke kendang; usahakan menghadap ke penonton; usahakan kaki jempol mengangkat
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: usahakan badan anda tegap; jangan sering menghadap ke kendang; usahakan menghadap ke penonton; usahakan kaki jempol mengangkat; teteg; gedruk
 Common mistakes the studied teachers name: dancer facing the kendang player instead of the audience; slouching or not keeping the body upright
 
 Sources (3): https://en.wikipedia.org/wiki/Reog; https://www.wikidata.org/wiki/Q5263743; https://ich.unesco.org/en/USL/01969

@@ -1,0 +1,70 @@
+{
+ "youtube_id": "AFMWiWqRLIo",
+ "slug": "cotillion-france",
+ "dance": "Cotillion",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:53:52Z",
+ "url": "https://www.youtube.com/watch?v=AFMWiWqRLIo",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Inside a wood-paneled room at Chawton House with an audience seated on both sides watching the performance",
+  "dancers": "Eight dancers forming four couples: four men and four women, mixed group of adults",
+  "formation_and_space": "Couples begin in a square formation and travel in a circle holding hands while stepping",
+  "posture": "Upright torso, slightly bent knees during stepping movements, weight shifting between feet",
+  "footwork": "Traveling side steps and bouncing steps on the beat, exact weight transfer and precise foot positions are obscured by long skirts and low camera resolution",
+  "arms_and_hands": "Dancers hold hands in a ring, raise arms overhead during specific figures, or keep hands clasped with partners",
+  "hips_and_torso": "Torso remains upright and relatively still while traveling around the room",
+  "partnering": "Couples hold hands, lead and follow in circular progressions and partner turns",
+  "levels_jumps_turns": "No jumps or floor work; couples perform turns holding hands with partners",
+  "costume_and_props": "19th-century style costumes: women in long Regency-style dresses in blue, white, green, and brown with bonnets and white gloves; men in tailcoats, breeches or trousers, and boots",
+  "cannot_infer": "Exact foot placement and precise weight shifts cannot be inferred due to long skirts and low video resolution.",
+  "music_heard": {
+   "instruments": [
+    "accordion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 32,
+    "end_s": 42,
+    "what": "Dancers join hands in a ring and side-step in a circle around the room"
+   },
+   {
+    "start_s": 103,
+    "end_s": 110,
+    "what": "Couples raise joined hands high overhead while turning and moving around each other"
+   },
+   {
+    "start_s": 139,
+    "end_s": 145,
+    "what": "Partners raise hands overhead in an arch while walking in place with light stepping"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:02:57Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A historical performance of a four-couple square formation cotillion.",
+    "why": "The video depicts the correct four-couple square formation, historical Regency-style attire, and characteristic figures like the ring and partner turns described for the cotillion.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

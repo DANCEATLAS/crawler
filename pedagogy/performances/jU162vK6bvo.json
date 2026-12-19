@@ -1,0 +1,83 @@
+{
+ "youtube_id": "jU162vK6bvo",
+ "slug": "khanchobany",
+ "dance": "Khanchobany",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:00:54Z",
+ "url": "https://www.youtube.com/watch?v=jU162vK6bvo",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "not_the_dance",
+ "observation": {
+  "setting": "stage, public performance",
+  "dancers": "group of 10, mixed gender",
+  "formation_and_space": "lines, circle, and couples",
+  "posture": "upright, knees slightly bent",
+  "footwork": "rhythmic stepping, hops, and kicks",
+  "arms_and_hands": "held in various positions, sometimes linked with partners",
+  "hips_and_torso": "mostly upright, some slight swaying",
+  "partnering": "some contact in couples, mostly group coordination",
+  "levels_jumps_turns": "jumps, turns, and some floor work",
+  "costume_and_props": "traditional Azerbaijani dance costumes, including hats for men",
+  "cannot_infer": "exact weight transfer and fast footwork due to camera distance and lighting",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 8,
+    "end_s": 15,
+    "what": "group of men dancing in a line with linked arms, performing rhythmic steps"
+   },
+   {
+    "start_s": 41,
+    "end_s": 48,
+    "what": "men kneeling while women dance around them"
+   },
+   {
+    "start_s": 100,
+    "end_s": 108,
+    "what": "women dancing in a circle, holding hands"
+   },
+   {
+    "start_s": 202,
+    "end_s": 210,
+    "what": "a man and a woman dancing as a couple in the center of the group"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:18Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a mixed-gender stage choreography featuring men and women",
+    "why": "Khanchobany is a traditional men-only dance; the inclusion of women and partner-based choreography indicates a modern stage adaptation rather than the traditional folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "a mixed-gender staged Azerbaijani folk dance performance",
+    "why": "The video features a mixed-gender group including women dancing as couples and in circles, whereas Khanchobany is strictly a men's dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
+}

@@ -1,6 +1,6 @@
 # Cuban Rumba — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -118,7 +118,7 @@ NARRATION: Step 1: Pelvic and hip movement in a figure-eight pattern
 NARRATION: Step 2: Semi-flexed leg position
 NARRATION: Footwork from the sources: Alternating steps synchronized with arm movements
 NARRATION: Drill: Rhythmic hip swaying
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
@@ -142,6 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing chest posture when bending knees
 NARRATION: Teachers of this dance warn against: making side steps massive and messing up weight transfer
+NARRATION: Teachers of this dance warn against: forgetting to alternate arms with the opposite leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -188,7 +189,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pelvic and hip movement in a figure-eight pattern
 NARRATION: Step 2: Semi-flexed leg position
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
@@ -212,6 +213,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing chest posture when bending knees
 NARRATION: Teachers of this dance warn against: making side steps massive and messing up weight transfer
+NARRATION: Teachers of this dance warn against: forgetting to alternate arms with the opposite leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -258,7 +260,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Semi-flexed leg position
 NARRATION: Step 2: Alternating arm and leg movement
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / ba-change-ba-ru-pa-change · repetitions: 3
@@ -281,6 +283,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing chest posture when bending knees
 NARRATION: Teachers of this dance warn against: making side steps massive and messing up weight transfer
+NARRATION: Teachers of this dance warn against: forgetting to alternate arms with the opposite leg
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -324,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / ba-change-ba-ru-pa-change
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: press and then a step; opposite arm drives the upper body movement; press change weight
-Common mistakes the studied teachers name: losing chest posture when bending knees; making side steps massive and messing up weight transfer
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: press and then a step; opposite arm drives the upper body movement; press change weight; derecho derecho izquierdo izquierdo; derecho detrs izquierdo izquierdo
+Common mistakes the studied teachers name: losing chest posture when bending knees; making side steps massive and messing up weight transfer; forgetting to alternate arms with the opposite leg
 
 Sources (6): https://en.wikipedia.org/wiki/Cuban_rumba; https://www.wikidata.org/wiki/Q388475; https://es.wikipedia.org/wiki/Rumba; https://fr.wikipedia.org/wiki/Rumba; https://pt.wikipedia.org/wiki/Rumba_cubana; https://de.wikipedia.org/wiki/Afrokubanische_Rumba

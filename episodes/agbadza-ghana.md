@@ -1,6 +1,6 @@
 # Agbadza — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -124,7 +124,7 @@ NARRATION: Step 1: Assume the dooplé position with knees flexed and torso sligh
 NARRATION: Step 2: Position arms partially folded near the chest to prepare for wing-like movements.
 NARRATION: Footwork from the sources: Feet strike the ground alternately (battent tour à tour la terre).
 NARRATION: Drill: Bounce in place with flexed knees to the Gankogui beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
@@ -196,7 +196,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Increase the intensity of shoulder movements as the Sogo drum signals a faster tempo.
 NARRATION: Drill: Isolate shoulder blade movements while keeping arms relaxed.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
@@ -269,7 +269,7 @@ NEEDS: tempo
 NARRATION: Step 1: Alternate foot strikes against the ground in time with the bell's timeline.
 NARRATION: Step 2: Increase the intensity of shoulder movements as the Sogo drum signals a faster tempo.
 NARRATION: Drill: Listen for the Sogo's signal to start the Vutsortsor.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: right left right left; contract and release the torso; keep going; right left and center
 
 Sources (3): https://en.wikipedia.org/wiki/Agbadza; https://www.wikidata.org/wiki/Q30632442; https://fr.wikipedia.org/wiki/Agbadja

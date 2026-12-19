@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 3,
-  "one_witness": 8,
-  "missing": 18
+  "one_witness": 12,
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -43,7 +43,19 @@
  },
  "time": {
   "tempo": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "its music runs at about 117 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Homeless, Ladysmith Black Mambazo"
+   ],
+   "beats_a_minute": [
+    108,
+    126
+   ],
+   "measured": [
+    117.0
+   ],
+   "say_otherwise": 0
   },
   "meter": {
    "state": "missing"
@@ -65,7 +77,14 @@
    "state": "missing"
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "31bfcb7f-3d61-4f70-982d-b50f667016c8"
+   ]
   }
  },
  "sound": {
@@ -89,7 +108,17 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "F# major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -107,7 +136,15 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "shortest": 226,
+    "middle": 226,
+    "longest": 226
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
   }
  },
  "canon": {
@@ -285,5 +322,5 @@
   "the_tradition_is_named": "South Africa, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

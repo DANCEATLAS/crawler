@@ -1,8 +1,8 @@
 # Contradanza — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); posture, arms and hands; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); posture, arms and hands; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A musicologist and dance historian specializing in 19th-century Caribbean creolization.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The European Country Dance That Invented the Afro-Cuban Beat
 NARRATION: This is Contradanza. Late 18th-19th centuries.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ZNC1cs5ycqk)
 ON SCREEN: Title card: Contradanza · Cuba · Late 18th-19th centuries
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: The Cuban contradanza historically featured two slow movements, paseo and cadena, and two faster movements, sostenido and cedazo.
 NARRATION: In broader European and colonial salons, it was danced with either a determined number of dancers (four, eight, or twelve) performing regulated figures and steps, or an indeterminate number of couples arranged in two lines facing each other.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ZNC1cs5ycqk)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Determined sets of four, eight, or twelve dancers, or indeterminate numbers placed in two lines facing each other
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -302,7 +302,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ZNC1cs5ycqk', 'checked_by_vision_model': True, 'title': 'Leonardo Martinez Moya: la Contradanza cubana'}
 Images: 1 licensed — Étienne Carjat / Wikimedia Commons / Public domain (Public domain)
 Footage: 2. La Libertadora 1819. Silverio Añez. Arreglo: Blas Emilio Atehortua — https://archive.org/details/youtube-m-jd5Tyg_lA
 Motifs: Sheet music of 'San Pascual Bailón' from 1803, An orquesta típica performing with a güiro and contrabass, Dancers arranged in two parallel lines in a 19th-century salon

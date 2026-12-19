@@ -2,7 +2,7 @@
  "slug": "rhumba",
  "name": "Rhumba",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:57Z",
+ "built_at": "2026-12-19T18:28:24Z",
  "researched_at": "2026-11-09T21:15:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -818,14 +818,9 @@
    "rock replace side",
    "side replace close",
    "side close side",
-   "step to side on 4-1",
-   "crossover with your left foot",
-   "transfer your weight fully",
-   "transfer your weight back",
-   "bring your leg back",
-   "pivot 90 degrees to your left",
-   "extend your right arm",
-   "extend your left arm",
+   "a step to side on 4-1",
+   "cross over with your left foot 90 degrees to your right",
+   "transfer your weight fully over this leg and it happens on 2",
    "side bring it in switch switch"
   ],
   "common_mistakes": [
@@ -835,10 +830,10 @@
    "moving the upper body while dancing"
   ],
   "segment_order": [
+   "full_demo",
    "intro",
    "count_in",
    "context",
-   "full_demo",
    "breakdown"
   ],
   "steps_as_taught": [
@@ -869,28 +864,28 @@
    },
    {
     "name": "Basic Step",
-    "counts": "4-1-2-3",
-    "description": "Consists of a step to the side, a forward break, and a back break."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Consists of three parts: a step to side, a forward break, and a back break."
    },
    {
     "name": "New York",
-    "counts": "4-1-2-3",
-    "description": "Consists of a side step and a forward break, connected by a 90-degree change of direction."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Consists of a side step and a forward break connected by a 90-degree change of direction."
    },
    {
     "name": "Spot Turn",
-    "counts": "4-1-2-3",
-    "description": "A turn that can be danced solo or used by the follower to dance an underarm turn."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Turn danced solo or for underarm turns using side and cross-over steps with weight transfers."
    },
    {
     "name": "Hand to Hand",
-    "counts": "4-1-2-3",
-    "description": "The opposite of a New York, where you cross over into a back break on count 2."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "The opposite of a New York, crossing over into a back break on two."
    },
    {
     "name": "Basic in Place",
-    "counts": "4-1-2-3",
-    "description": "Simply stepping together to the Rumba rhythm."
+    "counts": "4-1, 2, 3, 4-1, 2, 3",
+    "description": "Stepping together to the rumba rhythm without traveling."
    }
   ]
  },
@@ -911,6 +906,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "33e2930bb28a18a289c065da2a5340c8d1d57047de6321978e8253a8b15d487c",
+ "input_fingerprint": "f851a5b3fe84c51767ac1497b998b6a3fda3a3ff0049175c90a12260f61c4c07",
  "hero_checked": "pass"
 }

@@ -1,0 +1,351 @@
+{
+ "youtube_id": "3TzcjV8rGjY",
+ "slug": "saman-aceh-indonesia",
+ "dance": "Saman Dance",
+ "title": "[N'-124] Learning Tari Saman🕺",
+ "channel": "채널 NCT DAILY",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-19T17:28:03Z",
+ "url": "https://www.youtube.com/watch?v=3TzcjV8rGjY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher guides a group of students step-by-step through traditional Indonesian dance sequences, combining verbal instruction with physical demonstration. She breaks down the choreography into numbered steps and uses group practice to reinforce the rhythm.",
+  "language": "Korean / English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction of the teacher and the lesson topic"
+   },
+   {
+    "t": "0:43",
+    "segment": "context",
+    "note": "Explanation of the Saman dance background"
+   },
+   {
+    "t": "1:10",
+    "segment": "warmup",
+    "note": "Warm-up and posture preparation"
+   },
+   {
+    "t": "2:09",
+    "segment": "breakdown",
+    "note": "Step 1: singing and upper body posture"
+   },
+   {
+    "t": "2:25",
+    "segment": "breakdown",
+    "note": "Step 2: crossed arms placement"
+   },
+   {
+    "t": "3:06",
+    "segment": "breakdown",
+    "note": "Step 3: singing while entering / moving"
+   },
+   {
+    "t": "3:34",
+    "segment": "breakdown",
+    "note": "Step 4: kneeling down posture"
+   },
+   {
+    "t": "3:41",
+    "segment": "breakdown",
+    "note": "Step 5: left and right chest/floor percussions"
+   },
+   {
+    "t": "4:03",
+    "segment": "breakdown",
+    "note": "Step 6: upper body bounce rhythm"
+   },
+   {
+    "t": "5:30",
+    "segment": "slow_practice",
+    "note": "Step 7: practicing rhythm at an increased speed"
+   },
+   {
+    "t": "5:54",
+    "segment": "breakdown",
+    "note": "Step 8: final movement and group practice"
+   }
+  ],
+  "counting_scheme": "5-6-7-8 / 1-2-3-4",
+  "cues": [
+   "left right left right",
+   "bounce bounce",
+   "up down"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "crossing arms incorrectly",
+   "mirroring the wrong arm position"
+  ],
+  "safety": [
+   "remove shoes before dancing"
+  ],
+  "steps_taught": [
+   {
+    "name": "Singing and upper body posture",
+    "counts": "1-2-3",
+    "description": "Standing and practicing vocal cues with shoulder posture."
+   },
+   {
+    "name": "Crossed arms placement",
+    "counts": "1-2-3-4",
+    "description": "Placing right arm on left shoulder with body swaying."
+   },
+   {
+    "name": "Kneeling position",
+    "counts": "1-2",
+    "description": "Transitioning from standing to kneeling posture."
+   },
+   {
+    "name": "Chest and floor percussions",
+    "counts": "left-right",
+    "description": "Alternating percussive slaps on the chest and floor while kneeling."
+   },
+   {
+    "name": "Bounce movement",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Bouncing upper body up and down with arm gestures."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "breaking choreography into numbered steps",
+    "practicing in small groups"
+   ],
+   "what_hinders": [
+    "fast pacing in certain breakdown segments"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:43",
+    "text": "I will explain a little bit about the dance."
+   },
+   {
+    "t": "1:10",
+    "text": "Now for warm up a little bit."
+   },
+   {
+    "t": "2:09",
+    "text": "Step one, singing."
+   },
+   {
+    "t": "3:06",
+    "text": "From here, when you're singing A, you will come in."
+   },
+   {
+    "t": "5:30",
+    "text": "And then we change the rhythm."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Teacher greeting the students and introducing the lesson structure",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 225,
+    "end_s": 235,
+    "topic": "movement",
+    "observation": "Demonstrating arm placement across the shoulders while swaying",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "exact muscle tension",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 334,
+    "end_s": 343,
+    "topic": "movement",
+    "observation": "Transitioning from standing to kneeling posture",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "weight distribution on knees",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 403,
+    "end_s": 412,
+    "topic": "teaching",
+    "observation": "Demonstrating floor percussions and body bounces from a kneeling position",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "impact force on hands",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Dividing the students into competing groups to perform the traditional percussive sequence and check progress."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:48:36Z",
+  "window": {
+   "start_s": 109,
+   "end_s": 589,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "02:25",
+      "name": "cross arms on shoulders",
+      "counts": "",
+      "feet": "standing still in place",
+      "body": "right arm over left, hands on opposite shoulders"
+     },
+     {
+      "t": "03:34",
+      "name": "kneeling down",
+      "counts": "",
+      "feet": "kneeling down on the floor",
+      "body": "upper body upright, hands on chest"
+     },
+     {
+      "t": "03:41",
+      "name": "left right bounce",
+      "counts": "",
+      "feet": "kneeling",
+      "body": "bouncing hips left and right, hands tapping knees"
+     },
+     {
+      "t": "04:03",
+      "name": "bounce bounce",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "kneeling",
+      "body": "bouncing upper body up and down, hands clapping low"
+     },
+     {
+      "t": "05:07",
+      "name": "up and down",
+      "counts": "1-2-3-4-5-6",
+      "feet": "kneeling and standing up",
+      "body": "raising and lowering upper body, arms crossing on shoulders"
+     },
+     {
+      "t": "05:40",
+      "name": "speed up rhythm",
+      "counts": "1-and-2 and 3 and 4",
+      "feet": "kneeling",
+      "body": "fast clapping against chest and shoulders"
+     },
+     {
+      "t": "05:54",
+      "name": "final move",
+      "counts": "",
+      "feet": "kneeling",
+      "body": "crossing arms on chest and bobbing up and down"
+     }
+    ],
+    "pattern": "The students practice individual movements step by step, then combine them into two competing group routines with accelerating rhythm.",
+    "cannot_tell": "The exact footwork for entry and transitions is often obscured by the wide formation and camera angles.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "3:35",
+      "name": "Kneeling",
+      "counts": "",
+      "feet": "Kneeling on the floor",
+      "body": "Torso upright, hands on chest"
+     },
+     {
+      "t": "3:41",
+      "name": "Left-right lean",
+      "counts": "",
+      "feet": "Kneeling",
+      "body": "Torso leans left then right, hands on chest"
+     },
+     {
+      "t": "4:03",
+      "name": "Bounce",
+      "counts": "",
+      "feet": "Kneeling",
+      "body": "Torso bounces up and down, hands on chest"
+     },
+     {
+      "t": "4:56",
+      "name": "Arm extension",
+      "counts": "1-2",
+      "feet": "Kneeling",
+      "body": "Arms extend forward, palms facing forward"
+     },
+     {
+      "t": "5:00",
+      "name": "Shoulder touch",
+      "counts": "3-4",
+      "feet": "Kneeling",
+      "body": "Arms cross, hands touch opposite shoulders"
+     },
+     {
+      "t": "5:02",
+      "name": "Shoulder touch",
+      "counts": "5-6",
+      "feet": "Kneeling",
+      "body": "Arms cross, hands touch opposite shoulders"
+     },
+     {
+      "t": "5:04",
+      "name": "Shoulder touch",
+      "counts": "7-8",
+      "feet": "Kneeling",
+      "body": "Arms cross, hands touch opposite shoulders"
+     },
+     {
+      "t": "5:15",
+      "name": "Up-down",
+      "counts": "1-2-3-4-5-6",
+      "feet": "Kneeling",
+      "body": "Torso moves up and down, arms move in sync"
+     },
+     {
+      "t": "5:54",
+      "name": "Final move",
+      "counts": "",
+      "feet": "Kneeling",
+      "body": "Arms cross, hands touch opposite shoulders, torso moves up and down"
+     }
+    ],
+    "pattern": "The dance is performed in a kneeling position, repeating a sequence of arm movements and torso leans.",
+    "cannot_tell": "The exact rhythm of the music and the specific names of the steps in the original language.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.8
+ }
+}

@@ -1,8 +1,8 @@
 # Nacnī — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A documentary narrator and cultural historian of rural eastern Indian expressive arts, focused strictly on verified ethnographic records.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Radha on the Village Stage
 NARRATION: This is Nacnī. Contemporary and historical rural performance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (0l9dBXTSQGE)
 ON SCREEN: Title card: Nacnī · India · Contemporary and historical rural performance
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (0l9dBXTSQGE)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Staged rural performance where the nacnī and her male partner occupy the performance space alongside mobile drummers who actively traverse the stage around her
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -273,7 +273,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '0l9dBXTSQGE', 'checked_by_vision_model': True, 'title': 'নাচনী নাচ শান্তি দেবী  !! এবছরের সুপার হিট  !! Shanti Devi Nachni Nach !!  মন কাড়া ঝুমুরের সঙ্গে'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Circular paths formed by mobile ḍhulkī and nagarā drummers on wooden village stages, Dramatic stage interaction between the Radha dancer and her Krishna partner, Off-stage gatherings showing the nacnī exercising social authority among patrons and fans
@@ -283,9 +283,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
+Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
 
 Sources (2): https://en.wikipedia.org/wiki/Nacn%C4%AB; https://www.wikidata.org/wiki/Q6957294

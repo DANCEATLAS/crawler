@@ -1,6 +1,6 @@
 # pachanga — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -116,7 +116,7 @@ NARRATION: Step 1: Double-bend and straighten knees to establish the bounce.
 NARRATION: Step 2: Shift weight from one foot to the other while maintaining the knee bend.
 NARRATION: Footwork from the sources: Double-bending and straightening of the knees; gliding weight transfers.
 NARRATION: Drill: Rhythmic knee bending in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -189,7 +189,7 @@ NEEDS: tempo
 NARRATION: Step 1: Double-bend and straighten knees to establish the bounce.
 NARRATION: Step 2: Shift weight from one foot to the other while maintaining the knee bend.
 NARRATION: Drill: Weight shift with knee bounce
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -263,7 +263,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shift weight from one foot to the other while maintaining the knee bend.
 NARRATION: Step 2: Execute a glide on the weight transfer to mimic a moonwalk.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -335,8 +335,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: back; together; one heel on the ground; keep your knees relaxed; stay on your knees; don't go down and up; keep your feet together; lean slightly forward; bend the knees; change the weight; turn on the heels; keep it small
-Common mistakes the studied teachers name: having two heels on the ground at the same time; doing squats (going down and up); making big movements; bringing the upper body too far back; bending both ankles; turning on the toes instead of the heels; putting the leg too far behind
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: back; together; one heel on the ground; keep your knees relaxed; stay on your knees; don't go down and up; keep your feet together; lean slightly forward; bend the knees; turn on the heels; keep it small
+Common mistakes the studied teachers name: having two heels on the ground at the same time; doing squats (going down and up); making big movements; bringing the upper body too far back; bending ankles instead of knees (going to the toilet); turning on the toes instead of the heels; putting the leg too far behind
 
 Sources (6): https://en.wikipedia.org/wiki/Pachanga; https://www.wikidata.org/wiki/Q367751; https://es.wikipedia.org/wiki/Pachanga_(música); https://fr.wikipedia.org/wiki/Pachanga; https://de.wikipedia.org/wiki/Pachanga_(Genre); https://it.wikipedia.org/wiki/Pachanga

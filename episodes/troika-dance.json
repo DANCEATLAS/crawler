@@ -2,7 +2,7 @@
  "slug": "troika-dance",
  "name": "Troika (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:58Z",
+ "built_at": "2026-12-19T18:28:24Z",
  "researched_at": "2026-12-12T02:40:55Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Troika (dance). 1948."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (WxAiMVJgBpY)",
      "Title card: Troika (dance) · Russia · 1948"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Under-arm arch duck, Shoulder circle and double stamp, Center ejection."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (WxAiMVJgBpY)",
      "Captions name each signature move as it appears",
      "Formation: Trios positioned in a cortege along a large circle moving counterclockwise."
     ],
@@ -712,7 +712,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "WxAiMVJgBpY",
+   "checked_by_vision_model": false,
+   "title": "Troika"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -747,8 +751,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "391 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 391,
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -763,12 +767,12 @@
    "1 2 3 4",
    "5-6-7-8",
    "hop back",
+   "un dos",
    "remate",
    "let's go",
    "putar",
-   "golpe",
-   "1 2 3 4 5 6",
-   "step kick step kick"
+   "adelante atrs",
+   "mundur"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -788,7 +792,7 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the music & instruments section",
@@ -803,6 +807,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "3e8fcbe98d9337bc6ec1f7f9bc049c86c2a4fd7945a86ac50623a391e535ef99",
+ "input_fingerprint": "aed7715ed7232b157435012ccab594300c668114d5fea4d374ef1820c27e80f2",
  "hero_checked": "fail"
 }

@@ -1,0 +1,129 @@
+{
+ "youtube_id": "2QDZsk8Vy1w",
+ "slug": "lavani",
+ "dance": "Lavani",
+ "title": "For Online Classes 8329424063 Learn Lavani dance Tutorial : 2 | Minoru Gade | #WithMe",
+ "channel": "Minoru Gade",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-12-19T17:36:35Z",
+ "url": "https://www.youtube.com/watch?v=2QDZsk8Vy1w",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher guides students through a series of traditional Lavani steps with verbal explanations and visual demonstrations. She systematically breaks down footwork and hand placements before combining them.",
+  "language": "Hindi",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction and welcoming viewers to the Lavani tutorial."
+   },
+   {
+    "t": "0:23",
+    "segment": "breakdown",
+    "note": "Breaking down the first basic step."
+   },
+   {
+    "t": "1:30",
+    "segment": "breakdown",
+    "note": "Demonstrating the step from the back view."
+   },
+   {
+    "t": "3:00",
+    "segment": "breakdown",
+    "note": "Teaching the next step with heel taps and arm locks."
+   },
+   {
+    "t": "5:58",
+    "segment": "breakdown",
+    "note": "Explaining the leg and hand coordination for the next block."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "one two three start",
+   "one two three four five six seven eight"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "toda step",
+    "counts": "1-8",
+    "description": "Leg tap step performed with turning variation."
+   },
+   {
+    "name": "heel tap step",
+    "counts": "1-6",
+    "description": "Touching the heel forward and bringing it back."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Demonstrating steps from multiple angles including the back view",
+    "Repeating counts consistently for each movement"
+   ],
+   "what_hinders": [
+    "Rapid transitions between step combinations without stopping"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:36",
+    "text": "तो आपको क्या करना है लेग पीछे टैप करना है"
+   },
+   {
+    "t": "1:31",
+    "text": "सर पे आपके पल्लू रहेगा उसको आपको ऐसे करना है"
+   },
+   {
+    "t": "3:18",
+    "text": "हैंड हमें पीछे टर्न करके आगे लॉक करनी है"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 38,
+    "end_s": 46,
+    "topic": "movement",
+    "observation": "Teacher demonstrates foot tapping while facing forward",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 130,
+    "end_s": 148,
+    "topic": "movement",
+    "observation": "Teacher shows footwork from the back view",
+    "viewpoint": "back, unmirrored",
+    "cannot_infer": "precise foot alignment",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Turning around to demonstrate movements from a rear-facing perspective so students can easily follow footwork direction."
+ },
+ "attempts": 1
+}

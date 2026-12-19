@@ -1,13 +1,71 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "3",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "synthesizer",
+        "vocals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "upbeat",
+        "commercial"
+      ],
+      "musical_form": "commercial pop song",
+      "reference_recordings": [
+        {
+          "artist": "Scatman John",
+          "title": "Pripri Scat"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A 1990s Eurodance commercial track featuring fast-paced scat vocalizations set against electronic dance synthesizer beats.",
+      "tempo_bpm": "",
+      "vocal_style": "scat singing"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3725b53f451d10a970e871e28dd1932e3f8c602fd39453bcd0b78a41c4481d7d",
+  "fingerprint": "44585877e525482ac47d5fd5e798959333b99e9d827a400bd44b5fe75349c653",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +73,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there ethnographic or choreographic documentations of Dominican Pri-pri dance traditions outside of the Scatman John commercial track entry? Evidence needed: Ethnomusicological field studies or dance manuals focused on Afro-Dominican traditional music and dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +103,18 @@
   ],
   "music_options": [],
   "name": "Pripri",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "cbc09cafaca0cc35",
+      "next_evidence": "Ethnomusicological field studies or dance manuals focused on Afro-Dominican traditional music and dance.",
+      "question": "Are there ethnographic or choreographic documentations of Dominican Pri-pri dance traditions outside of the Scatman John commercial track entry?",
+      "source": "https://en.wikipedia.org/wiki/Scatman_John",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided sources only contain information about Scatman John's song 'Pripri Scat' and contain zero movement data for Dominican Pri-pri dance."
+    }
+  ],
+  "research_file": "research_results/pripri.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +125,12 @@
   },
   "slug": "pripri",
   "sources": [
-    "https://ojala.do/musica/el-pri-pri-patrimonio-ritmico-y-musical-dominicano",
-    "https://hoy.com.do/vivir/alegria/museo-del-hombre-reconoce-al-creador-del-baile-pri-pri_300341.html"
+    "https://en.wikipedia.org/wiki/Scatman_John",
+    "https://www.wikidata.org/wiki/Q153141",
+    "https://es.wikipedia.org/wiki/Scatman_John",
+    "https://fr.wikipedia.org/wiki/Scatman_John",
+    "https://pt.wikipedia.org/wiki/Scatman_John",
+    "https://de.wikipedia.org/wiki/Scatman_John"
   ],
   "state": "researching",
   "video_evidence": []

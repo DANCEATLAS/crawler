@@ -1,48 +1,89 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex body isolations"
+        ],
+        "counts": "2+2+2+3",
+        "duration_minutes": "10",
+        "game_version": "Play a mirroring game where partners face each other and copy step timing to the 9/8 rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid directional turns",
+          "bouncy impact moves"
+        ],
+        "counts": "2+2+2+3",
+        "seated_version": "Tap feet in place to the 2+2+2+3 count while seated facing a partner.",
+        "standing_version": "Perform four small weight shifts in place facing a partner without traveling across the floor.",
+        "tempo_and_range": "Maintain a smooth, moderate tempo with small step lengths."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Basic four-step pattern in 9/8 meter with 2+2+2+3 beat durations.",
+          "source": "https://en.wikipedia.org/wiki/Karsilamas"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Face-to-face couple dance format.",
+          "source": "https://en.wikipedia.org/wiki/Karsilamas"
+        }
+      ]
+    },
     "movement_profile": {
       "arms_and_hands": "not described in sources",
-      "difficulty": "beginner",
-      "footwork": "Four small steps per cycle.",
-      "formation_and_space": "Two people facing each other.",
+      "difficulty": "intermediate",
+      "footwork": "Four small steps per cycle following a 2+2+2+3 or 2+3+2+2 rhythmic duration pattern",
+      "formation_and_space": "Two people facing each other (face-to-face couple dance)",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
-      "partnering": "Face-to-face interaction.",
+      "partnering": "Face-to-face interaction without rigid codified figures, responding to the partner and music",
       "posture": "not described in sources",
-      "signature_moves": [],
-      "tempo_feel": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Four small steps executed across a 9/8 meter with duration counts of 2+2+2+3.",
+          "name": "Basic Four-Step Move"
+        }
+      ],
+      "tempo_feel": "Bouncy, smooth, or lively depending on regional style",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
-      "instruments": [
-        "not described in sources"
-      ],
+      "instruments": [],
       "meter": "9/8",
       "mood_keywords": [
         "bouncy",
         "smooth",
         "lively"
       ],
-      "musical_form": "Karsilamas",
+      "musical_form": "Balkan and Anatolian 9/8 folk rhythm",
       "reference_recordings": [],
-      "rhythm_pattern": "2+2+2+3 or 2+3+2+2",
-      "sound_description": "A 9/8 rhythmic structure that dictates the dancers' steps, varying in mood and style by region.",
+      "rhythm_pattern": "2+2+2+3 or 2+2+3+2",
+      "sound_description": "An asymmetrical 9/8 rhythmic framework featuring persistent regional Balkan and Anatolian folk melodies, driving a distinct four-beat step cadence.",
       "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Four small steps performed in a 9/8 rhythm."
+        "Step 1 (duration 2 beats)",
+        "Step 2 (duration 2 beats)",
+        "Step 3 (duration 2 beats)",
+        "Step 4 (duration 3 beats)"
       ],
-      "formation": "Couple dance, partners facing each other.",
-      "level_notes": "not described in sources",
-      "rhythm": "9/8 meter (subdivided 2+2+2+3 or 2+3+2+2)"
+      "formation": "Face-to-face couple formation",
+      "level_notes": "Beginners focus on maintaining the four-step weight changes against the asymmetrical 9/8 meter.",
+      "rhythm": "9/8 meter (divided 2+2+2+3 or 2+2+3+2)"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4c3e3fa81edaa741bc289b985d23078fb0839df97ecda8de1ce240ceca8d80ac",
+  "fingerprint": "d334c46f772f094e70036ce86fafd571ee963b19e0889224580cced6a2f3ec6d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -51,7 +92,8 @@
     ],
     "research": [
       "movement: posture, what_to_avoid",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: Which specific instruments traditional ensembles use to lead the 9/8 meter in rural Northwest Turkey? Evidence needed: Ethnomusicological studies of Thracian and Anatolian folk instrumentation."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -67,7 +109,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific arm movements and upper body postures accompany the 9/8 footwork in Turkish versus Greek regional variants? Evidence needed: Field video recordings of Edirne and Thrace regional Karşılama performances."
     ]
   },
   "id": "atlas:karsilama",
@@ -78,7 +121,26 @@
   ],
   "music_options": [],
   "name": "Karşılama",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "9ca32e9b516deedf",
+      "next_evidence": "Field video recordings of Edirne and Thrace regional Karşılama performances.",
+      "question": "What specific arm movements and upper body postures accompany the 9/8 footwork in Turkish versus Greek regional variants?",
+      "source": "https://en.wikipedia.org/wiki/Karsilamas",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile upper body details and posture are not described in the current text sources."
+    },
+    {
+      "domain": "research",
+      "id": "946c8276a6765ca6",
+      "next_evidence": "Ethnomusicological studies of Thracian and Anatolian folk instrumentation.",
+      "question": "Which specific instruments traditional ensembles use to lead the 9/8 meter in rural Northwest Turkey?",
+      "source": "https://en.wikipedia.org/wiki/Karsilamas",
+      "status": "candidate_unreviewed",
+      "why_needed": "Instruments are currently missing from the musical profile."
+    }
+  ],
   "research_file": "research_results/karsilama.json",
   "runtime_active": false,
   "scope": {

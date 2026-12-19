@@ -190,5 +190,108 @@
   ],
   "distinctive_method": "The teacher uses a 'list-based' demonstration approach, showing a sequence of ten distinct steps without verbal instruction or breakdown."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:46:37Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a promotional montage showing 10 named movements without breakdown or counts.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:08",
+      "name": "Basic Step",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "0:13",
+      "name": "1/2 Basic Step",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "0:23",
+      "name": "Elastic",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "0:31",
+      "name": "Viradinha",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "0:42",
+      "name": "Lateral",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "0:56",
+      "name": "Lateral + waves",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "1:05",
+      "name": "Opening",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "1:08",
+      "name": "Yo-yo",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "1:11",
+      "name": "Turn",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     },
+     {
+      "t": "2:07",
+      "name": "Lunge",
+      "counts": "",
+      "feet": "The dancers step forward and back, shifting weight between feet.",
+      "body": "They hold each other in a close embrace, moving together."
+     }
+    ],
+    "pattern": "The steps are performed in a sequence, with the dancers repeating the basic steps and variations in a continuous flow.",
+    "cannot_tell": "The specific counts are not spoken or written, and the exact footwork details are sometimes obscured by the dancers' clothing and the camera angle.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

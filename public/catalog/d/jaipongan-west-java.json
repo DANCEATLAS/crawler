@@ -499,20 +499,76 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "SRAiO5dyk1o",
+   "url": "https://www.youtube.com/watch?v=SRAiO5dyk1o",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor paved courtyard with a basketball hoop, school or community building background",
+    "dancers": "four women, group",
+    "formation_and_space": "diamond formation, shifting to individual movement and linear spacing",
+    "posture": "upright torso, soft knees with weight shifting dynamically",
+    "footwork": "quick stepping and shifting on the beat with heel-toe articulation, precise weight transfer obscured by skirt movement",
+    "arms_and_hands": "arms extended or curved with expressive hand gestures and fluttering sleeve extensions",
+    "hips_and_torso": "gentle swaying and hip shifts coordinated with arm and foot movements",
+    "partnering": "none",
+    "levels_jumps_turns": "low level dips and frequent spinning turns",
+    "costume_and_props": "gold headdresses, patterned beige and black skirts with wide bell sleeves, floral hair accessories",
+    "cannot_infer": "exact foot placement and micro-weight transfers obscured by long flowing skirts and low resolution frames",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion",
+      "keyboard"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 24,
+      "end_s": 30,
+      "what": "dancers spin in place with arms extended while flaring their wide bell sleeves"
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "all four dancers drop to a low squat level while maintaining upper body grace"
+     },
+     {
+      "start_s": 204,
+      "end_s": 210,
+      "what": "synchronized full rotation turns executed simultaneously across the group"
+     },
+     {
+      "start_s": 251,
+      "end_s": 257,
+      "what": "rapid pivot turns with fluid arm styling and coordinated head tilts"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -522,6 +578,6 @@
   "polished": false,
   "file": "episodes/jaipongan-west-java.json"
  },
- "fingerprint": "4e30c5e20b8e57be",
- "updated": "2026-12-18"
+ "fingerprint": "106ad1b57209d56a",
+ "updated": "2026-12-19"
 }

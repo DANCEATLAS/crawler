@@ -1,0 +1,158 @@
+{
+ "slug": "talchum-korea",
+ "version": 4,
+ "fingerprint": "1ccebf8a7c0e7e90",
+ "asked_at": "2026-12-19T18:42:53Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Talchum",
+   "kind": "encyclopedia",
+   "chars": 12471
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Talchum",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Talchum",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01742",
+   "kind": "register",
+   "chars": 1427
+  },
+  {
+   "url": "https://doi.org/10.3390/rel17060656",
+   "kind": "study",
+   "chars": 1556,
+   "index": "doaj",
+   "title": "Reproducing Confucian Patriarchy in Korean Mask Dance (Gamyeon-Geuk): Critical Discourse and Gender Analysis of Hahoe and Bongsan Talchum"
+  },
+  {
+   "url": "https://hal.campus-aar.fr/medihal-01357817v1",
+   "kind": "study",
+   "chars": 950,
+   "index": "hal",
+   "title": "A la découverte de la danse traditionnelle coréenne."
+  },
+  {
+   "url": "https://doi.org/10.2478/mstap-2013-0004",
+   "kind": "study",
+   "chars": 1386,
+   "index": "doaj",
+   "title": "The Yard and Korean Shakespeare"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Talchum was originally a regional term for dances from the Hwanghae Province.",
+   "stands_on": "https://en.wikipedia.org/wiki/Talchum",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Talchum",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In senso stretto il termine identifica solo i tipi di danza della provincia dello Hwanghae"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was used by university students in the 1970s and 80s for social criticism.",
+   "stands_on": "https://ich.unesco.org/en/RL/01742",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance typically includes a ritual to drive out demons.",
+   "stands_on": "https://en.wikipedia.org/wiki/Talchum",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Talchum masks are often made from papier-mâché or gourds.",
+   "stands_on": "https://it.wikipedia.org/wiki/Talchum",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was performed at the royal court during the Goryeo period.",
+   "stands_on": "https://en.wikipedia.org/wiki/Talchum",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition status is living as it was inscribed by UNESCO in 2022.",
+   "stands_on": "https://en.wikipedia.org/wiki/Talchum",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Talchum",
+   "quote": "gli intellettuali ne recuperarono alcune e, modernizzandone il contenuto, le utilizzarono per dileggiare i politici contemporanei, causando un boom di interesse tra gli studenti universitari.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Talchum",
+   "quote": "Facevano parte dei riti sciamanici per purificare case e villaggi",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/RL/01742",
+   "quote": "Talchum is a performing art that encompasses dance, music and theatre.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Talchum",
+   "quote": "Durante il regno di Goryeo, diverse forme di spettacolo furono destinate alle feste buddiste, e le danze venivano eseguite anche a corte nel corso dei banchetti reali",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://ich.unesco.org/en/RL/01742",
+   "quote": "Talchum, mask dance drama in the Republic of Korea \"KR\" 2022 Representative List",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 1,
+  "eric": 0
+ }
+}

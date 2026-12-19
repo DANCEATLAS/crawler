@@ -153,5 +153,66 @@
   ],
   "distinctive_method": "The teacher uses a group of dancers to demonstrate the steps, providing both front and back views for the learners."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:49:49Z",
+  "window": {
+   "start_s": 61,
+   "end_s": 541,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a demonstration and performance of the dance with music and singing, but no step-by-step breakdown or counting.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:22",
+      "name": "forward step",
+      "counts": "",
+      "feet": "step forward with the right foot",
+      "body": "arms are held up and out to the sides"
+     },
+     {
+      "t": "1:23",
+      "name": "stamp",
+      "counts": "",
+      "feet": "stamp the right foot twice",
+      "body": "arms are held up and out to the sides"
+     },
+     {
+      "t": "1:26",
+      "name": "back step",
+      "counts": "",
+      "feet": "step back with the right foot, then back with the left foot",
+      "body": "arms are held up and out to the sides"
+     },
+     {
+      "t": "1:31",
+      "name": "cross step",
+      "counts": "",
+      "feet": "step behind with the left foot",
+      "body": "arms are held up and out to the sides"
+     }
+    ],
+    "pattern": "The steps form a repeating sequence of forward, stamp, back, and cross steps, moving in a line.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the dance is not explicitly stated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

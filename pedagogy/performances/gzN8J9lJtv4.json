@@ -1,0 +1,76 @@
+{
+ "youtube_id": "gzN8J9lJtv4",
+ "slug": "mongol-biyelgee-mongolia",
+ "dance": "Mongol Biyelgee",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:57:07Z",
+ "url": "https://www.youtube.com/watch?v=gzN8J9lJtv4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage with a white curtain backdrop and a tent-like prop, likely a performance in a theater or hall.",
+  "dancers": "A group of 8 dancers, mixed gender, wearing traditional Mongolian clothing.",
+  "formation_and_space": "The dancers move in various formations, including lines, circles, and small groups, utilizing the entire stage space.",
+  "posture": "The dancers maintain a slightly crouched posture with bent knees and a flexible torso, often shifting weight from side to side.",
+  "footwork": "The footwork is varied, including small, rhythmic steps, stomps, and occasional jumps, often synchronized with the music's beat.",
+  "arms_and_hands": "The arms and hands are highly expressive, with fluid, sweeping movements, often held at shoulder height or above, sometimes mimicking daily tasks or animal movements.",
+  "hips_and_torso": "The dancers exhibit subtle hip and torso isolations, including gentle swaying and rhythmic pulses, which are characteristic of the Biyelgee style.",
+  "partnering": "There is minimal physical contact between dancers, with most movements performed independently or in synchronized group patterns.",
+  "levels_jumps_turns": "The dance incorporates various levels, including standing, kneeling, and sitting on the floor, as well as occasional jumps and turns.",
+  "costume_and_props": "The dancers wear traditional Mongolian robes (deel), headbands, and some hold small bowls or other props, which are used in the dance.",
+  "cannot_infer": "The video quality is somewhat low, making it difficult to see the precise footwork and weight transfer in some segments.",
+  "music_heard": {
+   "instruments": [
+    "stringed instrument",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "Dancers perform fluid arm movements while in a crouched position, mimicking the motion of milking or other daily tasks."
+   },
+   {
+    "start_s": 30,
+    "end_s": 40,
+    "what": "The group performs synchronized, rhythmic arm and torso movements while shifting weight from side to side."
+   },
+   {
+    "start_s": 130,
+    "end_s": 140,
+    "what": "Dancers perform a series of turns and jumps, maintaining the characteristic crouched posture."
+   },
+   {
+    "start_s": 200,
+    "end_s": 210,
+    "what": "The dancers move in a circle, performing synchronized arm and torso movements."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:08Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of Mongol Biyelgee by a student group",
+    "why": "The video features traditional Mongolian attire, characteristic upper-body gestures mimicking daily tasks, and crouched postures, which are core elements of the Biyelgee dance tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

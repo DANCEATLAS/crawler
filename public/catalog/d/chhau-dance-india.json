@@ -464,25 +464,93 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Bharat Ek Khoj, Supplement 11",
+    "url": "https://archive.org/details/HindSwaraj-BEK-S11",
+    "year": 1988,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Bharat Ek Khoj—The Discovery of India A Production of Doordarshan, the Government of India’s Public Service Broadcaster Episode 11: Chanakya and Chandragupta, Part I Supplemental Materials [ Return to Episode 11 ] Song, Dance, and the Theatre Arts: Suvasini’s dance in Nand’s Court in Chhau style",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-18T16:54:00Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "Lxhn4vVeWLA",
+   "url": "https://www.youtube.com/watch?v=Lxhn4vVeWLA",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "open-air field or stadium with a large seated audience gathered around the perimeter, under daylight with palm trees visible in the background",
+    "dancers": "multiple dancers in various mythological character costumes, including solo performers and groups, appearing to be male and female masked performers",
+    "formation_and_space": "performers enter and move dynamically across the open field space, scattering and regrouping",
+    "posture": "upright with deep athletic knee bends, wide stances, and leaning upper body for leaps and spins",
+    "footwork": "fast-paced leaps, bounding steps, agile jumps, and rapid turns matched to the dynamic drum beats",
+    "arms_and_hands": "arms outstretched, holding props such as bows, tridents, and swords while making dramatic expressive gestures",
+    "hips_and_torso": "energetic spins and turns with dynamic core movement and abrupt changes in direction",
+    "partnering": "none; solo and ensemble movement without direct physical contact",
+    "levels_jumps_turns": "high leaps, airborne turns, deep low-level squatting lunges, and ground touches",
+    "costume_and_props": "elaborate character masks with dark flowing hair, ornate headpieces, metallic breastplates, vibrant colored garments (blue, pink, white), and long props including bows and tridents; also includes large furry lion/animal puppet costumes worn by dancers",
+    "cannot_infer": "exact footwork details and weight transfers are obscured by rapid camera motion, wide framing, and video compression artifacts",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "drums",
+      "cymbals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 11,
+      "end_s": 16,
+      "what": "a dancer in a blue mask and costume leaps high into the air with arms extended, spinning before landing agilely on the ground"
+     },
+     {
+      "start_s": 35,
+      "end_s": 42,
+      "what": "a blue-masked dancer drops into a deep knee bend while holding a bow prop and moving rapidly from side to side"
+     },
+     {
+      "start_s": 104,
+      "end_s": 110,
+      "what": "a dancer wearing an elaborate gold headpiece and pink dress spins dynamically while holding a trident and bow"
+     },
+     {
+      "start_s": 144,
+      "end_s": 150,
+      "what": "multiple dancers in vibrant costumes leap and tumble across the grass field simultaneously"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -492,6 +560,6 @@
   "polished": false,
   "file": "episodes/chhau-dance-india.json"
  },
- "fingerprint": "2a38f8b3c88d03b1",
- "updated": "2026-12-18"
+ "fingerprint": "b025f1eae9b45a8a",
+ "updated": "2026-12-19"
 }

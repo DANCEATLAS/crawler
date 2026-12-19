@@ -1,6 +1,6 @@
 # Volta (La Volta) — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1002 tutorials across the atlas studied · videos studied: 1002
+Source: 1067 tutorials across the atlas studied · videos studied: 1067
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 5-6-7-8; 1-2-3-4-5-6-7-8; 1 2 3 4; one two three four; bend your knees; let's go; one two; 1 2 3; one two three; right left right
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 5-6-7-8; 1 2 3 4; one two three four; bend your knees; one two; let's go; rock step; 1 2 3; one two three
 
 Sources (6): https://en.wikipedia.org/wiki/Volta_(dance); https://www.wikidata.org/wiki/Q1527755; https://it.wikipedia.org/wiki/Volta_(danza); https://es.wikipedia.org/wiki/Volta_(danza); https://fr.wikipedia.org/wiki/Volte; https://de.wikipedia.org/wiki/Volte_(Tanz)

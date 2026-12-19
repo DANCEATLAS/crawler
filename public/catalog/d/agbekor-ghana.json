@@ -59,6 +59,19 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "TKGbkq8Sdl4",
+    "title": "Agbekor Class Dance SMC",
+    "channel": "MOre MEDIA",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "agbekor"
   ]
@@ -248,45 +261,94 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "MCC World of Muisc Concert Series Presents: Agbekor Drum and Dance Society",
+    "url": "https://archive.org/details/MCC_World_of_Muisc_Concert_Series_Presents_-_Agbekor_Drum_and_Dance_Society",
+    "year": 2017,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-18T17:15:35Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "7NUjDKOiyas",
+   "url": "https://www.youtube.com/watch?v=7NUjDKOiyas",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor sandy clearing in a village setting with buildings, trees, and seated audience members",
+    "dancers": "group of young men dancing, accompanied by seated male drummers and a backing group of men singing and clapping",
+    "formation_and_space": "dancers perform in a loose row or semicircle facing the drummers, moving dynamically across the open space",
+    "posture": "torso upright or leaning forward slightly, knees bent with weight on the balls of the feet in a low, athletic stance",
+    "footwork": "fast-paced stepping, high kicks, leaps, and deep squats synchronized with the drumbeats",
+    "arms_and_hands": "arms swing dynamically; one dancer holds a tail-like prop (horsetail switch) in one hand",
+    "hips_and_torso": "torso remains relatively stable with sharp bends and low squatting movements",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent explosive jumps, high leg kicks, and deep crouches down to the ground",
+    "costume_and_props": "dancers wear vibrant colorful shorts/skirts with red sashes across the bare chest and beaded necklaces; one holds a horsetail switch; seated drummers wear patterned shirts",
+    "cannot_infer": "exact footwork details during rapid foot shuffling are obscured by distance and low resolution",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 108,
+      "end_s": 115,
+      "what": "dancers execute high, energetic leg kicks while advancing forward with dynamic arm swings"
+     },
+     {
+      "start_s": 141,
+      "end_s": 147,
+      "what": "dancers perform synchronized high jumps with arms raised overhead"
+     },
+     {
+      "start_s": 231,
+      "end_s": 240,
+      "what": "dancers drop down into a deep squat while maintaining rhythmic arm movements and foot taps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -296,6 +358,6 @@
   "polished": false,
   "file": "episodes/agbekor-ghana.json"
  },
- "fingerprint": "2fae9ac800e8b242",
- "updated": "2026-12-18"
+ "fingerprint": "3928d4ae784b4256",
+ "updated": "2026-12-19"
 }

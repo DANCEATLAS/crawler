@@ -1,0 +1,175 @@
+{
+ "slug": "cotillion-france",
+ "version": 4,
+ "fingerprint": "47fce2e6312ec336",
+ "asked_at": "2026-12-19T18:33:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cotillion",
+   "kind": "encyclopedia",
+   "chars": 5548
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cotillon_(danse)",
+   "kind": "encyclopedia",
+   "chars": 5074
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cotillón",
+   "kind": "encyclopedia",
+   "chars": 3075
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cotillon_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Cotillon",
+   "kind": "encyclopedia",
+   "chars": 1581
+  },
+  {
+   "url": "https://archive.org/details/EasterCelebrations",
+   "kind": "book",
+   "chars": 2151
+  },
+  {
+   "url": "https://archive.org/details/danceman167",
+   "kind": "book",
+   "chars": 4319
+  },
+  {
+   "url": "https://archive.org/details/winnerstunesofwo00winn",
+   "kind": "book",
+   "chars": 1824
+  },
+  {
+   "url": "https://journalhosting.ucalgary.ca/index.php/cjnse/article/view/30423",
+   "kind": "study",
+   "chars": 795,
+   "index": "doaj",
+   "title": "The Policy Polka and the Curriculum Cotillion: How Catholic Schools Dance Away From Their Obligations Regarding Sexual Diversity"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482848",
+   "kind": "study",
+   "chars": 769,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume VI: A 19th Century Ball--The Charm of Group Dances. [Videotape]."
+  },
+  {
+   "url": "https://doi.org/10.31866/2410-1176.38.2018.141757",
+   "kind": "study",
+   "chars": 2473,
+   "index": "doaj",
+   "title": "INFLUENCE OF WESTERN EUROPEAN CHOREOGRAPHIC CULTURE ON THE FORMATION OF BALLROOM DANCES IN UKRAINE (THE 19TH – EARLY 20TH CENTURY)"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The cotillion is a social dance, popular in 18th-century Europe and North America.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cotillion",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cotillon_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le cotillon (cotillion en anglais, ou danse country française) est une danse de société, populaire dans l'Europe et l'Amérique du XVIIIe siècle."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Originally for four couples in square formation, it was a courtly version of an English country dance, the forerunner of the quadrille and, in the United States, the square dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cotillion",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cotillon_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "À l'origine, c'est une danse pour quatre couples en formation carrée. C'est la version courtoise d'une danse country anglaise, ancêtre du quadrille et, aux États-Unis, du square dance."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name cotillion appears to have been in use as a dance-name at the beginning of the 18th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cotillion",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cotillon_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le nom de cotillon semble avoir été d'usage comme nom de danse au début du XVIIIe siècle."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance 'revealed the underskirt'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cotillion",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Cotillon_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danse révèlerait le jupon"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the United States, quadrilles were termed cotillions until the 1840s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cotillion",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is typically in 2/4 or 6/8 time.",
+   "stands_on": "https://de.wikipedia.org/wiki/Cotillon_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 4,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Cotillon_(danse)",
+   "quote": "Aux États-Unis, cependant, le contraire était vrai : les quadrilles étaient appelés cotillons jusqu'aux années 1840",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 1
+ }
+}

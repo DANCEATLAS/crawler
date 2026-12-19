@@ -1,0 +1,125 @@
+{
+ "slug": "razha",
+ "version": 4,
+ "fingerprint": "438687347047c76f",
+ "asked_at": "2026-12-19T18:41:36Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Music_of_Oman",
+   "kind": "encyclopedia",
+   "chars": 3318
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Musique_omanie",
+   "kind": "encyclopedia",
+   "chars": 5246
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01965",
+   "kind": "register",
+   "chars": 792
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Razha is a traditional war dance involving swords and the exchange of poetry.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Oman",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers perform high leaps with heavy swords and must land without stumbling.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Oman",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was historically used to announce war or mediate between tribes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Music_of_Oman",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance takes place in an outdoor space called Al-Maqam.",
+   "stands_on": "https://ich.unesco.org/en/RL/01965",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Music is provided by Kasir and Rahmani drums and the Al-Burgham horn.",
+   "stands_on": "https://ich.unesco.org/en/RL/01965",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features two facing rows of men exchanging poetry.",
+   "stands_on": "https://ich.unesco.org/en/RL/01965",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Omani music can feature complex polyrhythms and handclaps.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Musique_omanie",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Musique_omanie",
+   "quote": "Les instruments à vent comprennent : bûq, burgham, gim, habban, mizmar, qasaba, et zamr. ... Les percussions comprennent : ... kasir, ... rahmani,",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://ich.unesco.org/en/RL/01965",
+   "quote": "Al-Razha is a traditional performing art featured at events such as weddings, religious festivals and national celebrations. The performers, primarily men, stand in two facing rows, sometimes holding swords and shields.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://ich.unesco.org/en/RL/01965",
+   "quote": "Al-Razha is a traditional performing art featured at events such as weddings, religious festivals and national celebrations.",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Music_of_Oman",
+   "quote": "Al Razfa, also known as the Yowlah, is performed by men of all ages and classes during social occasions, such as weddings and national festivals. Male performers form two facing lines with dancers filling the space between.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "slug": "pasillo",
+ "version": 4,
+ "fingerprint": "6b5939c7d380bc9b",
+ "asked_at": "2026-12-19T18:40:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pasillo",
+   "kind": "encyclopedia",
+   "chars": 4734
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Pasillo_(música)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pasillo",
+   "kind": "encyclopedia",
+   "chars": 4148
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Pasillo",
+   "kind": "encyclopedia",
+   "chars": 4595
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01702",
+   "kind": "register",
+   "chars": 1253
+  },
+  {
+   "url": "https://archive.org/details/elbailedecabezas00brio",
+   "kind": "book",
+   "chars": 2134
+  },
+  {
+   "url": "http://www.redalyc.org/articulo.oa?id=115312527006",
+   "kind": "study",
+   "chars": 756,
+   "index": "doaj",
+   "title": "Autopercepção corporal e preferências motoras de praticantes de dança"
+  },
+  {
+   "url": "https://doi.org/10.17230/ricercare.2017.8.4",
+   "kind": "study",
+   "chars": 1049,
+   "index": "doaj",
+   "title": "De los Andes"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The pasillo originated in the 19th century as an adaptation of the European waltz.",
+   "stands_on": "https://es.wikipedia.org/wiki/Pasillo_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name 'pasillo' refers to the short, quick steps taken during the dance.",
+   "stands_on": "https://es.wikipedia.org/wiki/Pasillo_(música)",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/01702",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "The pasillo, which means ‘small step’, is danced in short steps by a couple."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The pasillo is a symbol of national identity in Ecuador.",
+   "stands_on": "https://ich.unesco.org/en/RL/01702",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Pasillo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Differing from other countries, Ecuadorian pasillo became a national music symbol."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ecuadorian pasillo is characterized by its slow, melancholic nature.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pasillo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was historically a high-energy ballroom dance that could cause dizziness.",
+   "stands_on": "https://es.wikipedia.org/wiki/Pasillo_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The pasillo is performed by soloists, duos, trios, and ensembles.",
+   "stands_on": "https://ich.unesco.org/en/RL/01702",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://ich.unesco.org/en/RL/01702",
+   "quote": "The pasillo is a type of music and dance that emerged in Ecuador in the nineteenth century, during the South American independence wars. It is a fusion of elements of indigenous music, such as the yaraví, with a complex variety of musical g",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

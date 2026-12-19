@@ -1,0 +1,161 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Practiced as a social and festive community dance within Costa Chica towns and mountain areas of Guerrero and Oaxaca, shared by Indigenous, Afro-Mexican, and mestizo groups.",
+          "source": "https://es.wikipedia.org/wiki/Chilena_(género_musical)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Couple dance; specific spatial formations not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Lively sesquiáltero alternating pulse",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Bajoquinto",
+        "Violin",
+        "Harp",
+        "Brass wind instruments"
+      ],
+      "meter": "6/8 and 3/4 alternating sesquiáltero",
+      "mood_keywords": [
+        "festive",
+        "lively",
+        "courtship",
+        "coastal",
+        "picaresque"
+      ],
+      "musical_form": "Alternation of instrumental solos and vocal stanzas with refrain",
+      "reference_recordings": [
+        {
+          "artist": "Álvaro Carrillo / Lila Downs",
+          "title": "Pinotepa"
+        },
+        {
+          "artist": "Conjunto de Eduardo Gallardo (rec. Thomas Stanford, 1963)",
+          "title": "Viborita de la mar"
+        },
+        {
+          "artist": "Traditional (Guerrero)",
+          "title": "Arenita Azul"
+        },
+        {
+          "artist": "Traditional (San Marcos, Guerrero)",
+          "title": "La sanmarqueña"
+        }
+      ],
+      "rhythm_pattern": "Sesquiáltero alternating compound duple and simple triple time",
+      "sound_description": "The chilena is distinguished by its shifting sesquiáltero rhythm in 6/8 and 3/4 time, alternating melodic instrumental leads on violin, harp, or bright brass wind sections with vocal stanzas. A driving rhythmic pulse is anchored by acoustic guitar or the low, raspy chording of the ten-string bajoquinto, sometimes colored by rhythmic hand drumming on the resonant body of an acoustic harp.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Sung coplas in four-line stanzas with refrains, featuring romantic themes, local coastal descriptions, and double entendres"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Couple dance (technique not described in sources)",
+      "level_notes": "Specific instructional steps are not described in sources.",
+      "rhythm": "6/8 alternating with 3/4 sesquiáltero meter"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "891c784df45bfbaca7c1c0d916895144bd18f258c035f1ed28cf2aa110edb31c",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "interaction: learning_units, feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific basic footwork patterns (zapateado or paso básico) executed by dancers during the instrumental breaks versus the sung coplas in traditional Costa Chica chilena? Evidence needed: Ethnochoreological documentation or instructional video recordings filmed at community festivals such as the Festival de la Chilena in Santiago Jamiltepec."
+    ]
+  },
+  "id": "atlas:chilena-mexico",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Chilena",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "61e9724b7a1f06c8",
+      "next_evidence": "Ethnochoreological documentation or instructional video recordings filmed at community festivals such as the Festival de la Chilena in Santiago Jamiltepec.",
+      "question": "What are the specific basic footwork patterns (zapateado or paso básico) executed by dancers during the instrumental breaks versus the sung coplas in traditional Costa Chica chilena?",
+      "source": "https://es.wikipedia.org/wiki/Chilena_(género_musical)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The available texts describe musical structures and historical migration but omit dance steps, preventing technical movement instruction."
+    }
+  ],
+  "research_file": "research_results/chilena-mexico.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "chilena-mexico",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chilena_(musical_genre)",
+    "https://www.wikidata.org/wiki/Q961146",
+    "https://es.wikipedia.org/wiki/Chilena_(género_musical)",
+    "https://archive.org/details/mitosysuperstici00vicu"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

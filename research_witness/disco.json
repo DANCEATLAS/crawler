@@ -2,7 +2,7 @@
  "slug": "disco",
  "version": 4,
  "fingerprint": "cb7cdda39d866c66",
- "asked_at": "2026-12-18T19:19:34Z",
+ "asked_at": "2026-12-19T18:34:38Z",
  "human_verified": false,
  "read_against": [
   {
@@ -67,11 +67,11 @@
    "title": "The Art of Disco Dancing."
   },
   {
-   "url": "https://doi.org/10.5281/hra.v2i3.5356",
+   "url": "https://doi.org/10.3389/fnbeh.2025.1534371",
    "kind": "study",
-   "chars": 2798,
+   "chars": 1746,
    "index": "doaj",
-   "title": "Profil Épidémiologique, Clinique et Évolutif des Traumatismes du Rachis Dorsolombaire à N’Djamena : À Propos de 60 Cas"
+   "title": "Modeling dynamics on the dance floor with directional swarmalators"
   },
   {
    "url": "https://hal.science/hal-05540034v1",
@@ -84,25 +84,91 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "Disco emerged in the late 1960s from the United States urban nightlife scene.",
+   "stands_on": "https://en.wikipedia.org/wiki/Disco",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Disco",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le disco est un genre musical et une danse ayant émergé au milieu des années 1970 aux États-Unis."
+    }
+   ]
+  },
+  {
+   "text": "Discothèques were imported to the United States with the opening of Le Club in Manhattan.",
+   "stands_on": "https://en.wikipedia.org/wiki/Disco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Most disco songs feature a steady four-on-the-floor beat set by a bass drum.",
+   "stands_on": "https://en.wikipedia.org/wiki/Disco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Studio 54 in Midtown Manhattan was operated by Steve Rubell and Ian Schrager.",
+   "stands_on": "https://en.wikipedia.org/wiki/Disco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "By 1979 there were thousands of disco nightclubs across the United States.",
+   "stands_on": "https://en.wikipedia.org/wiki/Disco",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Roller disco arrived in Britain with competitions held in locations like Maidenhead.",
+   "stands_on": "https://archive.org/details/smash-hits-1979-03-22",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 9,
+  "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 3,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 1,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Música_disco",
+   "quote": "Las canciones disco habitualmente estaban estructuradas sobre un compás de 4/4 repetitivo, marcado por una figura de hi hat, de ocho o dieciséis tiempos abierto en los tiempos libres, y una línea predominante de bajo sincopado, con voces fu",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Música_disco",
+   "quote": "A finales de 1970, la mayoría de las principales ciudades de los Estados Unidos tenían prósperas escenas de discotecas y los disc jockeys mezclaban éxitos del género en centros nocturnos como Studio 54 en Manhattan, un lugar popular entre l",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",
   "doaj": 7,
-  "hal": 8,
+  "hal": 5,
   "eric": 8
  }
 }

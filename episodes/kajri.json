@@ -2,7 +2,7 @@
  "slug": "kajri",
  "name": "Kajri",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:56Z",
+ "built_at": "2026-12-19T18:28:23Z",
  "researched_at": "2026-12-15T03:46:42Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -249,7 +249,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -272,7 +272,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -287,7 +287,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -328,7 +328,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -392,7 +392,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -415,7 +415,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -430,7 +430,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -471,7 +471,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -535,7 +535,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -558,7 +558,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -573,7 +573,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -614,7 +614,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -744,41 +744,49 @@
   ]
  },
  "teaching_formula": {
-  "source": "391 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 391,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
+   "views used by most teachers: front",
+   "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1-2-3",
-   "1 2 3 4",
-   "5-6-7-8",
-   "hop back",
-   "remate",
-   "let's go",
-   "putar",
-   "golpe",
-   "1 2 3 4 5 6",
-   "step kick step kick"
+   "one-two-three and four"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "full_demo",
+   "layering",
    "breakdown",
-   "slow_practice",
-   "follow_along",
    "music_practice",
    "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Step 1",
+    "counts": "1-2-3-4",
+    "description": "Wrist twists with toe steps and hip movement"
+   },
+   {
+    "name": "Step 2",
+    "counts": "1-2-3-4",
+    "description": "Hand opening with toe walks and a jump"
+   },
+   {
+    "name": "Step 3",
+    "counts": "1-2-3-4-5",
+    "description": "Hand opening with thumb cross and clap on fingers"
+   },
+   {
+    "name": "Step 4",
+    "counts": "1-2-3-4",
+    "description": "Wrist rotation with toe steps and jump"
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -803,6 +811,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "242744a5eee9072f078c13cc41dd16faa58b9dfa928ca39ba45b6d8445988027",
+ "input_fingerprint": "3e2714fa40b51ff1fd96d0fd7a17812c6a31decf4ea0ebe1bb8177f1f2748b01",
  "hero_checked": "pass"
 }

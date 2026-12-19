@@ -1,6 +1,6 @@
 # Sanjuanito — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands
 
@@ -122,7 +122,7 @@ NARRATION: Step 1: Step forward on the beat in a 2/4 pulse
 NARRATION: Step 2: Maintain a slight bounce in the knees to reflect the binary rhythm
 NARRATION: Footwork from the sources: Rhythmic stepping in 2/4 time; indigenous versions involve circling musicians
 NARRATION: Drill: Marching in place to a steady 2/4 drum beat
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
@@ -192,7 +192,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward on the beat in a 2/4 pulse
 NARRATION: Step 2: Maintain a slight bounce in the knees to reflect the binary rhythm
 NARRATION: Drill: Walking in a circle while maintaining the 2/4 step
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
@@ -263,7 +263,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In indigenous versions, join the circular formation moving counter-clockwise
 NARRATION: Step 2: In mestizo versions, coordinate steps with a partner in a festive manner
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: es necesario que nos pongamos en releve; vamos a comenzar con la derecha; un dos tres un dos tres
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: es necesario que nos pongamos en releve; vamos a comenzar con la derecha; un dos tres un dos tres; con este bsico vamos a irnos hacia la diagonal; ahora con el salto doble; vamos a hacerlo un poquito ms rpido; siempre intenten estirar lo ms posible los brazos
 
 Sources (3): https://en.wikipedia.org/wiki/Sanjuanito; https://www.wikidata.org/wiki/Q6120148; https://es.wikipedia.org/wiki/Sanjuanito

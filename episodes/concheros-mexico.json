@@ -1,0 +1,487 @@
+{
+ "slug": "concheros-mexico",
+ "name": "Concheros",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:23Z",
+ "researched_at": "2026-12-19T16:50:13Z",
+ "qc_score": 8.95,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A traditional mesa captain knowledgeable in oral chants and ritual history.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Concheros",
+   "Danza de concheros",
+   "Aztecas",
+   "Mexicas",
+   "Chichimecas dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Concheros",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Echoes of the Concha",
+     "This is Concheros. ~16th century (post-Conquest syncretic)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (vYywWcilI2E)",
+     "Title card: Concheros · Mexico · ~16th century (post-Conquest syncretic)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance emerged shortly after the Spanish conquest of the Aztec Empire, adapting the old 'mitote' dance with Catholic symbolism to preserve ancient rituals.",
+     "Rooted in northern Chichimeca cultures, it spread through regional lineages such as the Jesús González lineage in Mexico City, endured the Cristero War persecutions, and later spawned the secular Mexica/Azteca movement."
+    ],
+    "on_screen": [
+     "Map: Mexico · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed at major religious festivals honoring the Virgin of Guadalupe, Santa Cruz in Chalma, and Santiago Apóstol.",
+     "Participants dance for personal and spiritual reasons as a sacred rite.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Danza de concheros en Fiestas Patronales del Sagrado Corazón en Orizaba 2021.webm (https://upload.wikimedia.org/wikipedia/commons/0/07/Danza_de_concheros_en_Fiestas_Patronales_del_Sagrado_Coraz%C3%B3n_en_Orizaba_2021.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers form concentric circles around central musicians, with leaders in the inner circle and younger dancers performing vibrant leaps in the outer circle.",
+     "The formation is divided into four sections marking the cardinal directions, with movement restricted primarily to feet and torsos.",
+     "Watch for Outer circle leaps."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (vYywWcilI2E)",
+     "Captions name each signature move as it appears",
+     "Formation: concentric circles divided into four sections with lieutenants marking the cardinal directions"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is driven by pre-Hispanic huehuetl and teponaztli drums, conch shell trumpets, ayoyotes rattles, and the Spanish-inspired concha (an armadillo-shell lute).",
+     "Songs and oral praises were largely unrecorded until 1992.",
+     "Listen for the huehuetl, teponaztli, conch shell trumpets, concha.",
+     "The sound combines the deep acoustic resonance of pre-Hispanic huehuetl and teponaztli drums with the plucked strings of armadillo-shell concha lutes and the resounding blasts of conch shell trumpets."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Attire ranges from traditional naguillas (little skirts), capes, and ostrich-feather headdresses to minimalist loincloths for Mexica dancers.",
+     "Settings include church atriums, sacred outdoor sites, and urban plazas like the Zocalo."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Captain Andrés Segura, Florencio Yescas, Jefe Sonora, Jefe Ortíz, La Nanita, Jefe Aranda, and Jesús González.",
+     "Variants span Querétaro, Guanajuato, Mexico City, and San Luis Potosí (where dancers are known as 'Apaches' wearing sequins and wooden bows), alongside the urban Mexica subgroup.",
+     "Dancers are organized into autonomous 'mesas' (tables) tracing genealogical or spiritual descent from ancestral forebears, directed by officers including captains, lieutenants, sergeants, and malinches."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Concheros is variant of Danza del Venado: Sometimes annexed to conchero and Mexica performances despite originating in northern Mexico."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Performed as a sacred religious ceremony and spiritual ritual honoring saints, ancestors, and deities, featuring strict ritual cleansing and consecrated circles."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the syncretic world of Concheros, blending pre-Hispanic rituals and Catholic devotion through drumbeats and armadillo-shell lutes.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "huehuetl",
+   "teponaztli",
+   "conch shell trumpets",
+   "concha"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "spiritual",
+   "reverent",
+   "devotional"
+  ],
+  "sound_description": "The sound combines the deep acoustic resonance of pre-Hispanic huehuetl and teponaztli drums with the plucked strings of armadillo-shell concha lutes and the resounding blasts of conch shell trumpets.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Concheros (Mexico). Instruments: huehuetl, teponaztli, conch shell trumpets, concha. Mood: spiritual, reverent, devotional. It should sound like this: The sound combines the deep acoustic resonance of pre-Hispanic huehuetl and teponaztli drums with the plucked strings of armadillo-shell concha lutes and the resounding blasts of conch shell trumpets. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "vYywWcilI2E",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Attire ranges from traditional naguillas (little skirts), capes, and ostrich-feather headdresses to minimalist loincloths for Mexica dancers. Settings include church atriums, sacred outdoor sites, and urban plazas like the Zocalo.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AIndigenous_dancers_in_Mexico_City.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADanceDoctores7.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AConcheroMAPDF.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Indigenous_dancers_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Indigenous_dancers_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Diego Lema from Miami Florida - USA / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIndigenous_dancers_in_Mexico_City.jpg",
+    "description": "Indigenous dancers in the Plaza de la Constitución  (El Zócalo) in Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/DanceDoctores7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/DanceDoctores7.JPG/1280px-DanceDoctores7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Thelmadatter / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanceDoctores7.JPG",
+    "description": "Aztec dancer with banner dancing in honor of the Virgin of San Juan de los Lagos in Colonia Doctores, Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/ConcheroMAPDF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/ConcheroMAPDF.JPG/1280px-ConcheroMAPDF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConcheroMAPDF.JPG",
+    "description": "Feathered headdress for the concheros dance on display at the Museum of Artes Populares in Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/ConchShellAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/ConchShellAmeca.JPG/1280px-ConchShellAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConchShellAmeca.JPG",
+    "description": "Dancer in Aztec garb blowing a conch shell at the Feast of the Señor del Sacromonte in Amecameca, Mexico State"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/DancerGuitarAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/DancerGuitarAmeca.JPG/1280px-DancerGuitarAmeca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancerGuitarAmeca.JPG",
+    "description": "Dancer in Aztec garb playing a mandolin or mandolina conchera at the Feast of the Señor del Sacromonte in Amecameca, Mexico State"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/DancersVirginLagosDoctores201111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DancersVirginLagosDoctores201111.jpg/1280px-DancersVirginLagosDoctores201111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancersVirginLagosDoctores201111.jpg",
+    "description": "Dancers at the Feast of the Virgin of San Juan de los Lagos in Colonia Doctores, Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/AztecDanceRitualAsbaje04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/AztecDanceRitualAsbaje04.jpg/1280px-AztecDanceRitualAsbaje04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAztecDanceRitualAsbaje04.jpg",
+    "description": "Aztec dance/ritual at Juana de Asbaje Park in Tlalpan, Mexico City"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AztecDanceRitualAsbaje20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/AztecDanceRitualAsbaje20.jpg/1280px-AztecDanceRitualAsbaje20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAztecDanceRitualAsbaje20.jpg",
+    "description": "Aztec dance/ritual at Juana de Asbaje Park in Tlalpan, Mexico City"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Danza de concheros en Fiestas Patronales del Sagrado Corazón en Orizaba 2021.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Danza_de_concheros_en_Fiestas_Patronales_del_Sagrado_Coraz%C3%B3n_en_Orizaba_2021.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Isaacvp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Danza de concheros en iglesia de Santo Niño Jesús Limosnerito.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Danza_de_concheros_en_iglesia_de_Santo_Ni%C3%B1o_Jes%C3%BAs_Limosnerito.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "ProtoplasmaKid / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Danza de concheros al Niño Limosnerito.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Danza_de_concheros_al_Ni%C3%B1o_Limosnerito.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wotancito / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Danza de concheros al Niño Limosnerito 02.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Danza_de_concheros_al_Ni%C3%B1o_Limosnerito_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wotancito / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Danzantes aztecas en Plaza del Caballito en la Ciudad de México 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Danzantes_aztecas_en_Plaza_del_Caballito_en_la_Ciudad_de_M%C3%A9xico_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Isaacvp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Danzantes aztecas en Plaza del Caballito en la Ciudad de México 02.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Danzantes_aztecas_en_Plaza_del_Caballito_en_la_Ciudad_de_M%C3%A9xico_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Isaacvp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Bailarines Aztecas Concheros, Mexico.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Bailarines_Aztecas_Concheros%2C_Mexico.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Yzhar / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Danza de Aztecas: Intermedio-Sones de danza",
+    "url": "https://archive.org/details/sonesdedanza",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Ostrich feather headdresses",
+   "Armadillo-shell lutes",
+   "Incense smoke",
+   "Concentric dance circles"
+  ],
+  "costume_notes": "Attire ranges from traditional naguillas (little skirts), capes, and ostrich-feather headdresses to minimalist loincloths for Mexica dancers. Settings include church atriums, sacred outdoor sites, and urban plazas like the Zocalo.",
+  "setting_notes": "Performed at major religious festivals honoring the Virgin of Guadalupe, Santa Cruz in Chalma, and Santiago Apóstol. Participants dance for personal and spiritual reasons as a sacred rite.",
+  "map": {
+   "country": "Mexico",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "109 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 109,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Concheros",
+  "https://www.wikidata.org/wiki/Q5158628",
+  "https://es.wikipedia.org/wiki/Concheros"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "d8eed7dcb401aa1c73b4a7c7b0185fde4fbbf7a2fe6b3bd72c890f181edc74c7",
+ "hero_checked": "pass"
+}

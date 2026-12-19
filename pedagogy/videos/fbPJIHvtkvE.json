@@ -5,45 +5,46 @@
  "title": "ARMS technique choreography class / Tribal Fusion Bellydance / by Olga Meos",
  "channel": "TribalPro",
  "viewer_ratio": 8.0,
- "analysed_at": "2026-11-09T21:50:15Z",
+ "analysed_at": "2026-12-19T17:35:36Z",
  "url": "https://www.youtube.com/watch?v=fbPJIHvtkvE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "Olga Meos guides students through warm-up and choreography with structured explanations and encouragement. She speaks in both English and Russian, blending technical instruction with personal engagement.",
+  "teacher_style": "The teacher guides students through a detailed arms technique and choreography class with a welcoming, encouraging tone. She switches between English and Russian to explain concepts and structure.",
   "language": "English / Russian",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "Introduction to the arms technique choreography class"
-   },
-   {
-    "t": "0:24",
-    "segment": "warmup",
-    "note": "Overview of warm-up exercises for arms, wrists, and fingers"
-   },
-   {
-    "t": "1:04",
-    "segment": "other",
-    "note": "Announcement of a choreography contest and cash prize"
+    "note": "Introduction to the arms technique choreography class, mentioning a bilingual format and a prize contest."
    },
    {
     "t": "3:54",
     "segment": "warmup",
-    "note": "Detailed warm-up focusing on upper back, spine, shoulders, and neck"
+    "note": "Warm-up exercises focusing on upper back, shoulders, and chest stretches."
    }
   ],
-  "counting_scheme": "5-6-7-8",
+  "counting_scheme": "no counts",
   "cues": [
-   "<short verbal cue the teacher repeats (<= 8 words)>"
+   "not too much in the beginning",
+   "try to make the head circle"
   ],
   "metaphors": [
-   "<image or comparison the teacher uses>"
+   "arms start from upper back"
   ],
   "demonstration": {
    "angles": [
-    "front"
+    "front",
+    "mirror"
    ],
    "tempo_progression": [
     "slow"
@@ -51,50 +52,57 @@
    "repetitions_per_step": null
   },
   "common_mistakes": [
-   "<mistake the teacher names and corrects>"
+   "stretching too much in the beginning"
   ],
   "safety": [
-   "<body or safety advice given>"
+   "place yoga block under hips if needed for comfortable seating",
+   "do not rush"
   ],
   "steps_taught": [],
   "absorbability": {
    "what_works": [
-    "<what makes this lesson easy to absorb>"
+    "clear physical demonstration",
+    "bilingual explanations for better understanding"
    ],
    "what_hinders": [
-    "<what gets in the way>"
+    "long introductory talk before physical instruction begins"
    ]
   },
   "quotes": [
    {
-    "t": "0:00",
-    "text": "Have a good day and welcome to new tutorial video about the arms technique."
-   },
-   {
     "t": "0:24",
-    "text": "We're going to do some warm-up exercises for the arms, for the wrist, for the fingers."
-   },
-   {
-    "t": "1:04",
-    "text": "And the surprise is I have a prize again."
+    "text": "We're going to do some warm-up exercises for the arms"
    },
    {
     "t": "3:56",
-    "text": "Arms start from upper back and of course I need to stretch a lot of things about my upper back."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:01:06Z",
-  "readings": [
+    "text": "Arms start from upper back"
+   },
    {
-    "verdict": "this_dance",
-    "shows": "A tutorial on arm technique and choreography for Tribal Fusion Bellydance.",
-    "why": "The video explicitly teaches arm technique and choreography within the context of Tribal Fusion Bellydance, which is a core component of the style.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "6:55",
+    "text": "Not too much in the beginning"
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 3,
+    "end_s": 8,
+    "topic": "teaching",
+    "observation": "Teacher sitting cross-legged on a carpet, gesturing with hands while speaking directly to the camera",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "unknown",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 355,
+    "end_s": 361,
+    "topic": "movement",
+    "observation": "Teacher demonstrating upper back and shoulder movements while seated",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "unknown",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Incorporates a giveaway contest announcement and instructions directly into the opening of a technique tutorial."
+ },
+ "attempts": 2
 }

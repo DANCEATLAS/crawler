@@ -46,11 +46,11 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
     "the teacher Kherwuyn Vega Chuco, in a filmed lesson"
    ],
-   "count": 4,
+   "count": 3,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -62,6 +62,12 @@
   "where_the_steps_land": {
    "state": "one witness",
    "value": [
+    {
+     "step": "Paso 1",
+     "counts": "1-2-3",
+     "teacher": "Kherwuyn Vega Chuco",
+     "lesson": "LGB0tXhq9jw"
+    },
     {
      "step": "Marcación 1",
      "counts": "1-2-3-4",
@@ -152,11 +158,19 @@
      "teachers": 1
     },
     {
+     "call": "Derecha izquierda",
+     "teachers": 1
+    },
+    {
      "call": "Marcación 1",
      "teachers": 1
     },
     {
      "call": "Marcación 2",
+     "teachers": 1
+    },
+    {
+     "call": "Un dos tres",
      "teachers": 1
     }
    ],
@@ -186,5 +200,5 @@
   "the_tradition_is_named": "Peru, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-19"
 }

@@ -1,6 +1,6 @@
 # Bollywood — episode pack
 
-*Status: draft · built 2026-12-17 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -287,9 +287,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: lets start with arms; lets start; shoulders - arm waves; back - arms open  shut; upper body - water flow; power up; arms - rope spiral; arms - raise  drop; shoulders - overhead claps; dwd workouts  health  fitness  fun; gratitude - thank mom for joining despite illness; full body - rising throw
+Cues: lets start with arms; get up get up move yourself; shake them do it shake the chest; lets start; shoulders - arm waves; back - arms open  shut; upper body - water flow; power up; arms - rope spiral; arms - raise  drop; shoulders - overhead claps; dwd workouts  health  fitness  fun
 
 Sources (2): https://en.wikipedia.org/wiki/Hindi_dance_music; https://www.wikidata.org/wiki/Q5766029

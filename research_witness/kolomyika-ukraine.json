@@ -1,0 +1,156 @@
+{
+ "slug": "kolomyika-ukraine",
+ "version": 4,
+ "fingerprint": "03d3099f7abe3d19",
+ "asked_at": "2026-12-19T18:38:28Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kolomyika",
+   "kind": "encyclopedia",
+   "chars": 7827
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kolomeika",
+   "kind": "encyclopedia",
+   "chars": 6732
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kolomyika",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kolomyika",
+   "kind": "encyclopedia",
+   "chars": 5109
+  },
+  {
+   "url": "https://archive.org/details/micro_IA41152724_0036",
+   "kind": "book",
+   "chars": 4310
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The kolomyika is a Hutsul music genre that combines a fast-paced folk dance and comedic rhymed verses.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kolomyika",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La kolomyika (Ukrainien: кoлoмийкa, Polonais: kołomyjka; également orthographié kolomeyka ou kolomeike) est un genre musical hutsoul (ukrainien) qui combine une danse folklorique rapide et des vers rimés comiques (танець-приспівка)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance takes its name from the town of Kolomyia in the Hutsul region of western Ukraine.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A 1905 collection of kolomyika texts compiled by Volodymyr Shukhevych contains over 8,000 versions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kolomyika",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Une collection réalisée par Volodymyr Shukhevych en 1905 en contient plus de 8 000."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The verse structure consists of two lines of 14 syllables or four lines of 8 + 6 + 8 + 6 syllables.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Kolomyika",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O verso da canção, no estilo kolomyika, é silábico, consistindo em duas linhas de 14 sílabas (ou de quatro linhas: 8 + 6 + 8 + 6)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the North American diaspora, the kolomyika developed into an athletic showpiece featuring lifts, spins, high kicks, and human pyramids.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hungarian composer Béla Bartók believed the Hungarian swineherd dance and verbunkos derived from Ukrainian kolomyika melodies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The kolomyika continues to be actively danced in Ukraine and Poland during holidays and weddings.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 3,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Kolomeika",
+   "quote": "Su nombre indica el lugar de origen: la ciudad de Kolomyia, en la región de Ivano-Frankivsk (Pocutia).",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Kolomeika",
+   "quote": "La kolomeika de la diáspora se desarrolló a partir de la antigua danza folclórica del país de origen, pero con una influencia predominante de la danza escénica. Surgida en el oeste de Canadá durante las décadas de 1950 y 1960, la kolomeika ",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Kolomyika",
+   "quote": "« Ce dernier (Verbunkos), encore une fois, semble au moins partiellement dériver des mélodies dites de danse du berger hongrois, dont la source est probablement les chants de danse ukrainiens Kolomyjka » (Bela Bartok).",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://pt.wikipedia.org/wiki/Kolomyika",
+   "quote": "As kolomyikas ainda são dançadas na Ucrânia e na Polônia como tradição em certos feriados.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Danced in groups as a circle dance (Kreistanz) or in pairs/couples.",
+          "source": "https://de.wikipedia.org/wiki/Huzulka"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "technique not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Group circle formation (Kreistanz) or danced in couples.",
+      "hips_and_torso": "technique not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples dance within or alongside the group circle structure.",
+      "posture": "Upright, energetic folk dance posture suitable for quick directional shifts in a circle.",
+      "signature_moves": [
+        {
+          "description": "Steady travelling phase set to a kolomyika-style melody.",
+          "name": "Rivna section"
+        },
+        {
+          "description": "Accelerated, high-energy phase featuring kozachok-style energetic movements.",
+          "name": "Do hory section"
+        }
+      ],
+      "tempo_feel": "Starts slow and lyrical, gradually accelerating to a rapid, high-energy climax.",
+      "what_to_avoid": "Failing to adjust energy and speed during the structural transition from Rivna to Do hory."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tsymbal",
+        "Sopilka",
+        "Trembita",
+        "Drymba",
+        "Violin",
+        "Accordion",
+        "Drum"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "cheerful",
+        "energetic",
+        "lyrical",
+        "festive"
+      ],
+      "musical_form": "Multi-part structure: slow intro -> Rivna (kolomyika) -> Do hory (kozachok acceleration) -> Pivtorak (coda)",
+      "reference_recordings": [
+        {
+          "artist": "Argatu'",
+          "title": "Hutulca (feat. Domnica Top)"
+        },
+        {
+          "artist": "Frații Reuț",
+          "title": "Huțulca din Brodina"
+        }
+      ],
+      "rhythm_pattern": "Starts in slow 6/8 or 3/4, then shifts to fast 2/4 with syncopation and scalar patterns.",
+      "sound_description": "Starts with a gentle, lyrical introductory melody in 6/8 or 3/4 meter before bursting into a driving 2/4 pulse driven by hammered dulcimer, fiddle, and flutes, building up energy into a fast kozachok finale.",
+      "tempo_bpm": "110-160",
+      "vocal_style": "Couplet singing or purely instrumental melody"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Begin in a circle or couple holding position during the slow lyrical intro (6/8 or 3/4 meter).",
+        "Transition into the 'Rivna' phase with a steady two-step travelling movement in a circle to a 2/4 kolomyika rhythm.",
+        "Accelerate speed and energy upon reaching the 'Do hory' section, executing energetic foot insertions (bătută style or kozachok steps).",
+        "Conclude during the fast 'Pivtorak' coda with rapid circular turns."
+      ],
+      "formation": "Circle dance (Kreistanz) or danced in pairs/couples.",
+      "level_notes": "Beginners focus on maintaining circle direction and keeping tempo through the transition from the slow intro to the fast 2/4 main section.",
+      "rhythm": "Transitions from a 6/8 or 3/4 lyrical introduction into a fast 2/4 syncopated meter."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "09b32c4487e43e09fa78575e2d342e2695b02e5b6cd39bc6b7bcb6e729d9a678",
+  "fingerprint": "246d41689759b938d8660444f670d6f864dab358dec840ef909170f867061b44",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +103,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +120,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact footwork steps and arm positions during the Rivna and Do hory dance phases? Evidence needed: Video analysis or ethnographic dance notation of traditional Hutsulka step execution."
     ]
   },
   "id": "atlas:hutsulka",
@@ -45,8 +132,18 @@
   ],
   "music_options": [],
   "name": "Hutsulka",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2d658f4f5769c09e",
+      "next_evidence": "Video analysis or ethnographic dance notation of traditional Hutsulka step execution.",
+      "question": "What are the exact footwork steps and arm positions during the Rivna and Do hory dance phases?",
+      "source": "https://de.wikipedia.org/wiki/Huzulka",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile footwork and arm technique are currently marked as not described in sources."
+    }
+  ],
+  "research_file": "research_results/hutsulka.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +153,11 @@
     "session_modes": []
   },
   "slug": "hutsulka",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kolomyika",
+    "https://www.wikidata.org/wiki/Q8273152",
+    "https://de.wikipedia.org/wiki/Huzulka"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -1,0 +1,146 @@
+{
+ "youtube_id": "8VqEdzlgmfg",
+ "slug": "clog-dance",
+ "dance": "clog dance",
+ "title": "Learn to Clog Dance with Brenda Walker",
+ "channel": "Brenda Walker",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-19T17:42:11Z",
+ "url": "https://www.youtube.com/watch?v=8VqEdzlgmfg",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Brenda Walker presents structured instructional content accompanied by voiceover commentary and illustrations. She details step categories, tempos, and practice methods systematically.",
+  "language": "en",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Welcome introduction by Brenda Walker"
+   },
+   {
+    "t": "0:06",
+    "segment": "context",
+    "note": "Overview of DVD contents and manual structure for beginners and intermediate"
+   },
+   {
+    "t": "0:21",
+    "segment": "context",
+    "note": "Index of steps matching the instruction manual"
+   },
+   {
+    "t": "0:26",
+    "segment": "full_demo",
+    "note": "Demonstration of steps at 116 beats per minute"
+   },
+   {
+    "t": "0:38",
+    "segment": "full_demo",
+    "note": "Demonstration at 60 beats per minute with front and back views"
+   },
+   {
+    "t": "1:16",
+    "segment": "context",
+    "note": "Explanation of introduction, breaks, and musical accompaniment"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8 / and-1",
+  "cues": [
+   "Select the step reference number",
+   "Practice is the key to success"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Off the toe",
+    "counts": "8",
+    "description": "Basic break used throughout the instruction"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear dual-tempo demonstrations at 116 and 60 BPM",
+    "Side-by-side or split-screen front and back views"
+   ],
+   "what_hinders": [
+    "Heavy reliance on still illustrations and text menus rather than live instruction"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "Hello and welcome to the clog dancing instruction DVD."
+   },
+   {
+    "t": "0:26",
+    "text": "Each step is shown at first with a tempo of 116 beats per minute."
+   },
+   {
+    "t": "0:39",
+    "text": "The second demonstration, which has a tempo of 60 beats per minute..."
+   },
+   {
+    "t": "1:16",
+    "text": "There will be a two bar introduction for each step..."
+   },
+   {
+    "t": "1:50",
+    "text": "Always remember practice is the key to success."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "topic": "teaching",
+    "observation": "Teacher speaking directly to the camera in an indoor setting.",
+    "viewpoint": "front",
+    "cannot_infer": "body posture and footwork",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 26,
+    "end_s": 37,
+    "topic": "movement",
+    "observation": "Feet performing percussive steps on a wooden floor.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight transfer mechanism inside the shoe",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 38,
+    "end_s": 57,
+    "topic": "movement",
+    "observation": "Split screen showing back view on the left and front view on the right.",
+    "viewpoint": "back and front",
+    "cannot_infer": "upper body posture of the front view",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using dual-tempo demonstrations (116 BPM and 60 BPM) combined with split-screen rear and front camera angles."
+ },
+ "attempts": 1
+}

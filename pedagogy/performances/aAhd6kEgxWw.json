@@ -1,0 +1,67 @@
+{
+ "youtube_id": "aAhd6kEgxWw",
+ "slug": "talchum-korea",
+ "dance": "Talchum",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:55:31Z",
+ "url": "https://www.youtube.com/watch?v=aAhd6kEgxWw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "dance studio with wooden floor and mirrors, and dark stage with black backdrop",
+  "dancers": "six young men",
+  "formation_and_space": "spread out in a loose group or line facing forward in the studio",
+  "posture": "upright torso with flexible knees, bouncing and bending into wide low stances",
+  "footwork": "springy steps, stepping side to side, single leg lifts and hops on the beat",
+  "arms_and_hands": "arms extended, holding and whipping long white fabric sashes",
+  "hips_and_torso": "bouncing torso, dipping and bending from side to side",
+  "partnering": "none, solo dancing in a group",
+  "levels_jumps_turns": "low squatting and crouching levels, standing upright, leg lifts",
+  "costume_and_props": "casual streetwear (sweaters, shirts, trousers, sneakers) and traditional colorful masks with long white fabric sashes held in hands",
+  "cannot_infer": "exact footwork details obscured by wide camera angles and quick editing",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "synthesizer",
+    "traditional Korean percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 28,
+    "end_s": 36,
+    "what": "dancers wearing masks step side to side while swinging and whipping long white fabric sashes"
+   },
+   {
+    "start_s": 102,
+    "end_s": 113,
+    "what": "dancers in wide stance lifting alternate legs high with arms extended holding sashes"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A modern performance of Talchum featuring traditional masks and long sleeve extensions.",
+    "why": "The video features traditional Talchum elements like masks, long sleeve extensions (hansam), and characteristic rhythmic, grounded movements, even if performed in a modern context.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

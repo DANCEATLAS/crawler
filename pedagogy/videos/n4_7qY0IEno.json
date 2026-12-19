@@ -132,5 +132,67 @@
   ],
   "distinctive_method": "The teacher uses a hands-on approach, physically guiding the student's posture and foot placement to ensure correct form."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:49:24Z",
+  "window": {
+   "start_s": 257,
+   "end_s": 737,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "04:37",
+      "name": "foot cross",
+      "counts": "",
+      "feet": "one foot crosses in front of the other, knees in and bent",
+      "body": "standing upper body"
+     },
+     {
+      "t": "05:11",
+      "name": "jump",
+      "counts": "",
+      "feet": "jump in place, then kick out, then back",
+      "body": "arms held by a belt around the waist"
+     }
+    ],
+    "pattern": "",
+    "cannot_tell": "exact counts",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "04:37",
+      "name": "Basic stance",
+      "counts": "",
+      "feet": "One foot is placed in front of the other, with the back foot tucked behind the front foot.",
+      "body": "The knees are bent and turned inward, and the arms are held straight down at the sides, squeezing the body."
+     },
+     {
+      "t": "05:11",
+      "name": "Jump and kick",
+      "counts": "",
+      "feet": "A small jump followed by a kick out with one foot, then placing it back.",
+      "body": "The body remains upright and still."
+     }
+    ],
+    "pattern": "The basic stance is held while the feet move, and the jump and kick is a simple sequence.",
+    "cannot_tell": "The video does not show the full sequence of steps, and the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

@@ -1,86 +1,104 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex flamenco-style zapateos",
+          "Overly romantic themes"
+        ],
+        "counts": "1-2-3, 1-2-3",
+        "duration_minutes": "3",
+        "game_version": "The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid foot stamping",
+          "Deep knee bends",
+          "Fast spins"
+        ],
+        "counts": "Simple 1-2-3 counts to the 'tundete' rhythm.",
+        "seated_version": "Focus on the handkerchief movements and upper body 'picaresque' gestures while seated.",
+        "standing_version": "Perform the circular paths at a walking pace, avoiding the high-impact zapateos.",
+        "tempo_and_range": "Maintain a steady, moderate tempo throughout, skipping the rapid accelerando of the fuga."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Handkerchief use central; flirtatious waving and gestures; male assertive hand movements",
-      "difficulty": "beginner to intermediate",
-      "footwork": "Barefoot, basic steps with turns, hip sways, and cockfight-inspired figures; tempo accelerates through dance",
-      "formation_and_space": "Couple facing each other, interacting closely; spatial path mostly stationary with turns and side steps",
-      "hips_and_torso": "Hip and waist movements influenced by gypsy bulerías style; fluid but assertive",
-      "levels_and_jumps": "No jumps described; levels mostly upright with fluid hip movements",
-      "partnering": "Non-contact flirtation with handkerchief interaction; no lifts or holds described",
-      "posture": "Upright, expressive, close couple formation",
+      "arms_and_hands": "One hand often on the hip or holding the skirt/trousers; the other hand waves a handkerchief high to symbolize flight.",
+      "difficulty": "intermediate",
+      "footwork": "Stumps and zapateos inspired by Romani bulerías; steps mimic the scratching of a rooster or the trot of a mule.",
+      "formation_and_space": "Dancers move in circular paths, approaching and retreating in a courtship display.",
+      "hips_and_torso": "Fluid waist and hip movements derived from African 'zaña' and 'lundero'.",
+      "levels_and_jumps": "Primarily ground-level; no significant jumps, emphasizing the connection to the earth.",
+      "partnering": "Non-contact courtship; the man pursues while the woman flirts and evades.",
+      "posture": "Upright but flexible; the man adopts a proud 'machismo' stance, the woman a flirtatious, light posture.",
       "signature_moves": [
         {
-          "description": "Body and hand gestures mimicking fighting roosters",
-          "name": "Cockfight Figure"
-        },
-        {
-          "description": "Flirtatious waving symbolizing flying birds",
+          "description": "Waving the handkerchief to represent the wings of an errant bird.",
           "name": "Handkerchief Flight"
         },
         {
-          "description": "Gypsy-style hip and waist movements expressing machismo and flirtation",
-          "name": "Hip Sway"
+          "description": "Aggressive, proud movements by the man mimicking a fighting rooster.",
+          "name": "Cockfight Stance"
         }
       ],
-      "tempo_feel": "Starts slow and lyrical, builds to fast, passionate climax",
-      "what_to_avoid": "Avoid imposing external interpretations; respect the dance as a cultural courtship expression; do not perform sacred or restricted gestures not described."
+      "tempo_feel": "Accelerando; the energy builds from a somber start to a frantic finish.",
+      "what_to_avoid": "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
     },
     "music_profile": {
       "instruments": [
-        "Criollo guitar (2)",
-        "Peruvian cajón",
-        "spoons",
-        "checo (dried pumpkin instrument)",
-        "hand claps",
-        "trumpet (occasionally)",
-        "drums (occasionally)"
+        "Guitar",
+        "Cajón",
+        "Spoons",
+        "Checo (pumpkin percussion)",
+        "Trumpet (in bands)",
+        "Drums (in bands)"
       ],
-      "meter": "not explicitly described, implied compound or duple with syncopation",
+      "meter": "6/8",
       "mood_keywords": [
         "tragic",
         "picaresque",
-        "passionate",
-        "flirtatious",
         "errant",
-        "festive"
+        "passionate",
+        "rural"
       ],
-      "musical_form": "Three parts: glosa (intro), dulce (middle), fuga (finale)",
+      "musical_form": "Glosa, Dulce, and Fuga.",
       "reference_recordings": [
         {
           "artist": "Salomón Díaz",
-          "source": "https://en.wikipedia.org/wiki/Tondero",
           "title": "El Borrachito"
         },
         {
           "artist": "Chabuca Granda",
-          "source": "https://en.wikipedia.org/wiki/Tondero",
-          "title": "Ha de Llegar Mi Dueña"
+          "title": "Ha de llegar mi dueña"
         }
       ],
-      "rhythm_pattern": "Characteristic 'tundete' bass line on guitar; 'Golpe de Tierra' percussion accelerates rhythm",
-      "sound_description": "The music opens with a slow, tragic vocal over a steady guitar bass line, gradually accelerating with cajón, spoons, and hand claps into a lively, rhythmic finale evoking mule steps and gypsy trumpet bands.",
-      "tempo_bpm": "variable, slow to fast across sections",
-      "vocal_style": "Principal singer with small chorus; lyrical, tragic ballad style (triste or cumanana), picaresque and passionate"
+      "rhythm_pattern": "The 'tundete' bass line: Ton-Ton-Tun.",
+      "sound_description": "A rhythmic guitar-driven sound featuring a repetitive 'tundete' bass line and percussive handclaps or cajón strikes. It begins with a melancholic, slow vocal introduction (triste) and ends in a fast, explosive rhythmic climax.",
+      "tempo_bpm": "Variable; starts slow in the glosa and accelerates to high speed in the fuga.",
+      "vocal_style": "Tragic, picaresque, and passionate; often starts with a long, tensed cry."
     },
     "teaching": {
       "basic_steps": [
-        "Begin facing partner, both barefoot.",
-        "Woman holds a handkerchief, performs wide skirt turns.",
-        "Man uses handkerchief to gesture assertively.",
-        "Perform flirtatious arm and hip movements.",
-        "Imitate cockfight figures with body and hand gestures.",
-        "Increase tempo progressively through dance sections."
+        "Barefoot stance with weight slightly forward",
+        "Handkerchief held high in the right hand to mimic a bird's wing",
+        "Lateral 'zapateo' (stamping) following the 'tundete' rhythm",
+        "Circular pursuit of the partner mimicking a cockfight",
+        "The 'fuga'—rapid, small steps with increased intensity"
       ],
-      "formation": "Couple dance, facing each other, interacting closely.",
-      "level_notes": "Beginners start with basic handkerchief handling and simple flirtatious steps; intermediate adds cockfight figures and tempo changes; advanced includes nuanced hip and waist movements.",
-      "rhythm": "Three-part rhythm: glosa (slow, lyrical), dulce (medium, choral), fuga (fast, passionate)."
+      "formation": "Couple dance, partners facing each other but maintaining distance during the courtship.",
+      "level_notes": "Beginners should focus on the 'tundete' rhythm and the basic handkerchief wave before attempting complex zapateos.",
+      "rhythm": "Syncopated 6/8 or 12/8 feel characterized by the 'tundete' (Bum-Bum-Bum) bass line."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "55612ab7b368480694d8a823c887274e91c7d0bf00cf5f4b5a94d300dbd9a991",
+  "fingerprint": "fff752882dc0e72724f645be1f2aec78dd8fc8d12335c622e844d23b06c37c19",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -88,8 +106,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: what_to_avoid",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the Tondero styles of La Libertad and Tumbes differ technically from the Piura style? Evidence needed: https://en.wikipedia.org/wiki/Tondero"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -105,7 +123,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns and counts for the 'zapateo' in the Morropón style? Evidence needed: https://es.wikipedia.org/wiki/Tondero"
     ]
   },
   "id": "atlas:tondero",
@@ -116,7 +135,26 @@
   ],
   "music_options": [],
   "name": "Tondero",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "75402cf2f78091bf",
+      "next_evidence": "https://es.wikipedia.org/wiki/Tondero",
+      "question": "What are the specific footwork patterns and counts for the 'zapateo' in the Morropón style?",
+      "source": "https://es.wikipedia.org/wiki/Tondero",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for the 'fuga' section."
+    },
+    {
+      "domain": "research",
+      "id": "904a94bb2b912620",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tondero",
+      "question": "How do the Tondero styles of La Libertad and Tumbes differ technically from the Piura style?",
+      "source": "https://en.wikipedia.org/wiki/Tondero",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately represent regional variants in the movement profile."
+    }
+  ],
   "research_file": "research_results/tondero.json",
   "runtime_active": false,
   "scope": {

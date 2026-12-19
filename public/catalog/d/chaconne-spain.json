@@ -326,7 +326,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -334,15 +334,65 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "j4jaJ_CK6JE",
+   "url": "https://www.youtube.com/watch?v=j4jaJ_CK6JE",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "Indoor stage with dark curtain background and audience silhouetted in the foreground",
+    "dancers": "Solo dancer, appears to be a man with white face paint",
+    "formation_and_space": "Soloist moving in place and turning on center stage",
+    "posture": "Upright torso with slight forward lean, knees bent during steps, weight shifting between feet",
+    "footwork": "Stepping and shifting weight in rhythm with the music, pointing feet, raising legs to the side and back, small jumps and turns",
+    "arms_and_hands": "Arms held out to the sides with elbows slightly bent, hands moving gracefully with wrists flicking, framing the body",
+    "hips_and_torso": "Torso remains upright with subtle rotations during turns and steps",
+    "partnering": "None",
+    "levels_jumps_turns": "Frequent small elevation jumps, pivoting turns on one foot, maintaining medium level throughout",
+    "costume_and_props": "Elaborate historical-style costume including a patterned tunic, breeches, white tights, a short cape draped over one shoulder, and a large headdress adorned with tall light-colored feathers; white face makeup",
+    "cannot_infer": "Exact footwork details and precise weight distribution are difficult to see due to video resolution and lighting.",
+    "music_heard": {
+     "instruments": [
+      "violins",
+      "harpsichord"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 20,
+      "what": "Dancer performs a small jump while turning and extending arms outward."
+     },
+     {
+      "start_s": 44,
+      "end_s": 50,
+      "what": "Dancer executes a complete pivot turn with arms held out to the sides."
+     },
+     {
+      "start_s": 128,
+      "end_s": 133,
+      "what": "Dancer balances on one foot with the other leg extended behind, holding the pose briefly."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -352,6 +402,6 @@
   "polished": false,
   "file": "episodes/chaconne-spain.json"
  },
- "fingerprint": "a3c9204533271775",
- "updated": "2026-12-18"
+ "fingerprint": "7b6cabcf5984b965",
+ "updated": "2026-12-19"
 }

@@ -1,6 +1,6 @@
 # Son de los Diablos — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -116,7 +116,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Comparsa marching formation step led by the caporal
 NARRATION: Step 2: Pasadas de zapateo (percussive foot-tapping)
 NARRATION: Drill: Marching in time to guitar and cajita
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -187,7 +187,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Comparsa marching formation step led by the caporal
 NARRATION: Step 2: Pasadas de zapateo (percussive foot-tapping)
 NARRATION: Drill: Single heel-toe taps
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -261,7 +261,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Acrobatic movement bursts
 NARRATION: Step 2: Theatrical lunges and shouting gestures
 NARRATION: Drill: Trident handling and lunge combinations
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -328,10 +328,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: marcacin 1; marcacin 2; 1-2-3-4; 1-2-3
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 8
+Cues: marcacin 1; marcacin 2; 1-2-3-4; 1-2-3; un dos tres; derecha izquierda; tres dos uno ahora
 Common mistakes the studied teachers name: confusing the steps with the basic step of the jungle
 
 Sources (3): https://en.wikipedia.org/wiki/Son_de_los_Diablos; https://www.wikidata.org/wiki/Q7560621; https://es.wikipedia.org/wiki/Son_de_los_diablos

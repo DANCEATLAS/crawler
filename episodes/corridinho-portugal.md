@@ -1,0 +1,333 @@
+# Corridinho — episode pack
+
+*Status: draft · built 2026-12-19 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
+
+**Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
+**Instructor:** An energetic ethnographic dance leader grounded in Portuguese folk tradition.
+**Say it:** Corridinho, Corridinho algarvio, corrido, corredeana
+
+## Episode 1 · Meet Corridinho · 9 min
+
+### 1. Cold open (35 s) · `hook`
+NARRATION: The Fast-Spinning Circle of the Algarve
+NARRATION: This is Corridinho. 19th century.
+ON SCREEN: Hero video, first 10 seconds (a9klDOiiv4Q)
+ON SCREEN: Title card: Corridinho · Portugal · 19th century
+MUSIC: theme (30 s)
+
+### 2. Where and when (70 s) · `where`
+NARRATION: The origin of the dance itself is unclear and believed older, although it gained popularity in the 1800s.
+NARRATION: The name derives from correr, to run which partly describes this type of dance.
+NARRATION: In Portugal today, the dance is mainly found in the southern region of Faro in the Algarve and is often performed by the ranchos folcloricos as part of the municipality's tourist attraction.
+ON SCREEN: Map: Portugal · Europe
+ON SCREEN: Image — MISSING
+MUSIC: underscore
+
+### 3. When it is danced (60 s) · `occasion`
+NARRATION: The corridinho is considered a product of history and performance that represent Algarvian contexts, depicting Algarve life in plain sound.
+NARRATION: People use it to challenge each other's fitness and enjoy social entertainment in groups.
+NARRATION: Today it is a living tradition.
+ON SCREEN: Footage — MISSING (use images)
+MUSIC: underscore
+
+### 4. Watch it (75 s) · `watch`
+NARRATION: The dance was performed in a round in the open air.
+NARRATION: It is danced by couples who always move together, forming a circle.
+NARRATION: Corridinho is composed of three parts: o corrido, o rodado e an escovinha (the run, the rotation, and cropped).
+NARRATION: Watch for O corrido (The run), O rodado (The rotation), A escovinha (The cropped step).
+ON SCREEN: Hero video full screen, 30–45 s (a9klDOiiv4Q)
+ON SCREEN: Captions name each signature move as it appears
+ON SCREEN: Formation: Circle (dança de roda) with pairs moving side-by-side; rotation typically to the right
+MUSIC: diegetic (the video's own sound), underscore under narration
+
+### 5. Listen (70 s) · `music`
+NARRATION: The oldest musical instruments recorded were small flutes or fifes and harmonicas, until the accordion was implemented and dominated ever since.
+NARRATION: The music features moments where it 'repica' (rebates or has a higher rhythm), signaling physical changes in the dance movement.
+NARRATION: Listen for the small flutes or fifes (pífaro), harmonicas (harmónica), accordion.
+NARRATION: Initially driven by small fifes and harmonicas, later dominated entirely by the accordion, featuring rhythmic intensification where the music repica.
+ON SCREEN: Instrument names on screen as each is mentioned
+ON SCREEN: Verified recording — MISSING
+ON SCREEN: Waveform or rhythm-pattern graphic: 
+MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo, meter
+
+### 6. The costume and the setting (60 s) · `costume`
+NARRATION: Performed originally in the open air in a round (dança de roda).
+NARRATION: Today in Portugal it is frequently performed by ranchos folcloricos as part of regional tourist attractions.
+ON SCREEN: Images — MISSING
+ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
+MUSIC: underscore
+NEEDS: images
+
+### 7. The people (60 s) · `people`
+NARRATION: In India (Goa, Daman and Diu, Dadra and Nagar Haveli, Mangalore) and Sri Lanka (Ceylon), a derivative form is called Baila.
+NARRATION: Bears resemblance to the polka and mazurka.
+ON SCREEN: Names on screen as they are spoken
+ON SCREEN: Variant names as a small list
+MUSIC: underscore
+NEEDS: notable_figures
+
+### 8. Family tree (40 s) · `family`
+NARRATION: Corridinho is variant of Polka: bears some resemblance to the polka.
+NARRATION: Corridinho is variant of Mazurka: bears some resemblance to the mazurka.
+NARRATION: Corridinho is child of Baila: derived in Sri Lanka (Ceylon) and India from the Corridinho.
+NARRATION: Corridinho is child of Joget: derived in Malaysia from the Branyo, which stems from the Corridinho.
+ON SCREEN: Graph: the connections with their relation labels
+MUSIC: underscore
+
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Form a circle in pairs with partners holding each other
+NARRATION: Run or spin together side by side as the circle rotates
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
+
+### 10. Until next time (25 s) · `close`
+NARRATION: Explore the lively Portuguese Corridinho, a three-part folk dance of running, rotation, and accordion rhythms.
+NARRATION: Sources: 4 references are listed with the profile.
+ON SCREEN: Credits: sources, image and footage licences, music provenance
+MUSIC: theme (20 s)
+
+## Chapter 1 · First steps — Learn the circle formation and basic partner hold. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Learn the circle formation and basic partner hold..
+NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An energetic ethnographic dance leader grounded in Portuguese folk tradition.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Couples always holding each other tightly (agarrados) while moving
+NARRATION: Partners enlacing and holding each other while forming a circle
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Form a circle in pairs with partners holding each other
+NARRATION: Step 2: Run or spin together side by side as the circle rotates
+NARRATION: Footwork from the sources: Running steps, foot striking (batem no chão com mais vigor) when music repica, and spinning steps
+NARRATION: Drill: Partner pairing and circle alignment
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Strike the ground vigorously with the feet when the music repica
+NARRATION: Step 4: Execute the escovinha by spinning together in the same place
+NARRATION: Drill: Side-by-side walking in time with the accordion
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Basic spatial awareness in the roda
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Learn the circle formation and basic partner hold..
+NARRATION: The corridinho is considered a product of history and performance that represent Algarvian contexts, depicting Algarve life in plain sound.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Master the three-part structure including the run and rotation. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Master the three-part structure including the run and rotation..
+NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An energetic ethnographic dance leader grounded in Portuguese folk tradition.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Couples always holding each other tightly (agarrados) while moving
+NARRATION: Partners enlacing and holding each other while forming a circle
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Form a circle in pairs with partners holding each other
+NARRATION: Step 2: Run or spin together side by side as the circle rotates
+NARRATION: Drill: Executing o corrido running steps
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Strike the ground vigorously with the feet when the music repica
+NARRATION: Step 4: Execute the escovinha by spinning together in the same place
+NARRATION: O corrido (The run): Initial running and spinning movement in a circle formation.
+NARRATION: O rodado (The rotation): Fast-paced waltz rotation when the music becomes more lively.
+NARRATION: Drill: Transitioning smoothly into the fast-paced waltz rotation
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Responding to the musical cue to stop and strike the ground
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Circle (dança de roda) with pairs moving side-by-side; rotation typically to the right
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the three-part structure including the run and rotation..
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Refine the escovinha and maintain fitness during high-tempo sections. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Refine the escovinha and maintain fitness during high-tempo sections..
+NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: An energetic ethnographic dance leader grounded in Portuguese folk tradition.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Couples always holding each other tightly (agarrados) while moving
+NARRATION: Partners enlacing and holding each other while forming a circle
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Strike the ground vigorously with the feet when the music repica
+NARRATION: Step 2: Execute the escovinha by spinning together in the same place
+NARRATION: Drill: In-place spinning with partner (escovinha)
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: A escovinha (The cropped step): Pairs turning in the same place before the circle resumes its evolution.
+NARRATION: Drill: Vorous foot striking without losing balance
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Sustained group rotation to the right
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Circle (dança de roda) with pairs moving side-by-side; rotation typically to the right
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Refine the escovinha and maintain fitness during high-tempo sections..
+NARRATION: Bears resemblance to the polka and mazurka.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Music brief (original, copyright-free)
+
+Original instrumental composition in the musical world of Corridinho (Portugal). Instruments: small flutes or fifes (pífaro), harmonicas (harmónica), accordion. Mood: lively, intense, joyful. It should sound like this: Initially driven by small fifes and harmonicas, later dominated entirely by the accordion, featuring rhythmic intensification where the music repica. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
+
+Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
+
+## Visual brief
+
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed originally in the open air in a round (dança de roda). Today in Portugal it is frequently performed by ranchos folcloricos as part of regional tourist attractions.
+Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
+
+Hero video: {'youtube_id': 'a9klDOiiv4Q', 'checked_by_vision_model': True, 'title': None}
+Images: 0 licensed
+Footage: MISSING
+Motifs: Traditional folk groups (ranchos folcloricos) in outdoor settings, Accordion player leading the circle, Couples spinning side-by-side in a wheel formation
+Costume notes: Performed originally in the open air in a round (dança de roda). Today in Portugal it is frequently performed by ranchos folcloricos as part of regional tourist attractions.
+
+Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
+
+## Teaching formula
+
+Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Counting: 
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+
+Sources (4): https://en.wikipedia.org/wiki/Corridinho; https://www.wikidata.org/wiki/Q2997953; https://pt.wikipedia.org/wiki/Corridinho; https://fr.wikipedia.org/wiki/Corridinho

@@ -5,7 +5,7 @@
  "title": "😃TUTORIAL 💃🏻Paso a Paso 🕺🏻 SANJUANITO - Nivel Medio",
  "channel": "Ama el Folklore",
  "viewer_ratio": 0.5,
- "analysed_at": "2026-12-16T21:58:53Z",
+ "analysed_at": "2026-12-19T17:33:26Z",
  "url": "https://www.youtube.com/watch?v=-CLwuK_ZQsY",
  "evidence_version": 2,
  "identity_card": true,
@@ -16,6 +16,150 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is encouraging and structures the tutorial step-by-step with progressive variations. She demonstrates each movement clearly from both front and back angles before combining them with music.",
+  "language": "Spanish",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Welcomes viewers and introduces the medium level Sanjuanito tutorial."
+   },
+   {
+    "t": "0:41",
+    "segment": "breakdown",
+    "note": "Teaches step number one."
+   },
+   {
+    "t": "1:18",
+    "segment": "breakdown",
+    "note": "Teaches step number two."
+   },
+   {
+    "t": "1:41",
+    "segment": "breakdown",
+    "note": "Teaches step number three."
+   },
+   {
+    "t": "2:27",
+    "segment": "breakdown",
+    "note": "Teaches step number four."
+   },
+   {
+    "t": "2:55",
+    "segment": "breakdown",
+    "note": "Teaches step number five."
+   },
+   {
+    "t": "3:56",
+    "segment": "music_practice",
+    "note": "Performs all the steps with music."
+   },
+   {
+    "t": "4:42",
+    "segment": "recap",
+    "note": "Closing remarks and encouragement to subscribe."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Con este básico vamos a irnos hacia la diagonal",
+   "Ahora con el salto doble",
+   "Vamos a hacerlo un poquito más rápido",
+   "Siempre intenten estirar lo más posible los brazos"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Paso 1",
+    "counts": "1-8",
+    "description": "Diagonal step with arm extension and turn."
+   },
+   {
+    "name": "Paso 2",
+    "counts": "1-8",
+    "description": "Double jump step while lifting arms."
+   },
+   {
+    "name": "Paso 3",
+    "counts": "1-8",
+    "description": "Front and back leg alternating stepping turn."
+   },
+   {
+    "name": "Paso 4",
+    "counts": "1-8",
+    "description": "Diagonal basic step with open arms."
+   },
+   {
+    "name": "Paso 5",
+    "counts": "1-8",
+    "description": "Traveling side step with arm cross and front leg cross."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Breaking down the choreography into numbered steps",
+    "Showing both front and back views during demonstrations",
+    "Practicing the steps at a slower pace before adding music"
+   ],
+   "what_hinders": [
+    "Lack of detailed verbal breakdown for footwork mechanics"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:10",
+    "text": "El día de hoy vamos a continuar con el tutorial de San Juanito nivel medio."
+   },
+   {
+    "t": "2:41",
+    "text": "Una técnica que les puedo decir es que siempre intenten estirar lo más posible los brazos."
+   },
+   {
+    "t": "3:45",
+    "text": "Recuerden que si algún paso no les salió muy bien pueden retroceder el video."
+   },
+   {
+    "t": "4:43",
+    "text": "Espero les haya gustado muchísimo este tutorial."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 45,
+    "end_s": 60,
+    "topic": "movement",
+    "observation": "Teacher demonstrates step 1 moving diagonally with right arm and leg.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 104,
+    "end_s": 115,
+    "topic": "movement",
+    "observation": "Teacher turns to show the back view while executing footwork.",
+    "viewpoint": "back, unmirrored",
+    "cannot_infer": "precise foot placement accuracy",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Progressive difficulty scaling from basic footwork variations into fully coordinated arm and torso styling."
+ },
+ "attempts": 2
 }

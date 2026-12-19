@@ -1,6 +1,6 @@
 # clog dance — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -322,9 +322,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: go-two-three / step-brush-toe
-Demonstration: views used by most teachers: back; tempo progression: slow → full
-Cues: step brush toe; go two three
+Demonstration: views used by most teachers: back, front, mirror; tempo progression: slow → full
+Cues: step brush toe; go two three; select the step reference number; practice is the key to success
 
 Sources (5): https://en.wikipedia.org/wiki/Clog_dance; https://www.wikidata.org/wiki/Q5134885; https://archive.org/details/clogdancebook00fros; https://archive.org/details/b89738585; https://archive.org/details/roommusictitbits00grai_0

@@ -504,6 +504,116 @@
    }
   },
   {
+   "youtube_id": "tfYE7kBQMbI",
+   "url": "https://www.youtube.com/watch?v=tfYE7kBQMbI",
+   "title": "Learn The Tranky Doo with Counts | Part 1",
+   "channel": "Lark Mervine",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the lesson as week one part one of the Tranky Doo."
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "full_demo",
+     "note": "Teacher demonstrates the first portion of the Tranky Doo routine with counts and step names."
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "full_demo",
+     "note": "Teacher demonstrates additional steps of the routine including boogie backs and break steps."
+    },
+    {
+     "t": "1:58",
+     "seconds": 118,
+     "segment": "recap",
+     "note": "Teacher wraps up the lesson and mentions part two."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Fall off the Log",
+     "counts": "5-6-7-8",
+     "description": "Vernacular jazz basic starting with a kick on 8."
+    },
+    {
+     "name": "Apple Jacks",
+     "counts": "8 and 1-2-3-4-5-6-7-8",
+     "description": "Swiveling foot movement traveling or in place."
+    },
+    {
+     "name": "Rock Step Rocks",
+     "counts": "5-6-7-8",
+     "description": "Rock step variation with upper body or hip movement."
+    },
+    {
+     "name": "Boogie Back",
+     "counts": "8 and 1-2-3-4-5-6-7",
+     "description": "Traveling back step sequence."
+    },
+    {
+     "name": "Shorty George",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Low stance jazz walking step with loose knees."
+    },
+    {
+     "name": "Break Step",
+     "counts": "8-1-2-3-4-5-6-7-8",
+     "description": "Transition step ending a phrase."
+    }
+   ],
+   "cues": [
+    "Fall off the log",
+    "Apple Jacks",
+    "Rock step rocks",
+    "Boogie back",
+    "Shorty George",
+    "Break step"
+   ],
+   "teacher_style": "The teacher guides students through the routine by demonstrating the full sequence with spoken counts and step names while facing away from the camera. She maintains an encouraging and casual tone, presenting standard variations of each step.",
+   "distinctive_method": "Going straight through a multi-step routine demonstration from the back with verbal step names before breaking down individual segments.",
+   "what_works": [
+    "Demonstrating from the back helps viewers follow footwork easily.",
+    "Naming the steps concurrently with the counts provides clarity."
+   ],
+   "what_hinders": [
+    "Lack of a slow-motion breakdown makes catching intricate footwork difficult for beginners."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and introduces the lesson verbally.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Teacher demonstrates 'Fall off the Log' facing away from the camera in front of a mirror.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "weight transfer nuances",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "ynpK9Jf1dMU",
    "url": "https://www.youtube.com/watch?v=ynpK9Jf1dMU",
    "title": "Learn the Tranky Doo - For Lindy Hop & Swing Dance",
@@ -700,6 +810,6 @@
   "polished": false,
   "file": "episodes/tranky-doo.json"
  },
- "fingerprint": "fac1a6df57412790",
- "updated": "2026-12-18"
+ "fingerprint": "83ec1413dacecc5c",
+ "updated": "2026-12-19"
 }

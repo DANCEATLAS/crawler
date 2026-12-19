@@ -1,6 +1,6 @@
 # Bihu Dance — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); the origins & history section; notable figures; two or more connections
 
@@ -140,6 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: incorrect hand placement
 NARRATION: Teachers of this dance warn against: incorrect posture
+NARRATION: Teachers of this dance warn against: lifting the heel or foot prematurely during turns
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body sway with inverted triangle hand placement and shoulder opening. · For children: Group walking and arm-positioning game mimicking spring rain.
 MUSIC: silence
@@ -215,6 +216,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: incorrect hand placement
 NARRATION: Teachers of this dance warn against: incorrect posture
+NARRATION: Teachers of this dance warn against: lifting the heel or foot prematurely during turns
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body sway with inverted triangle hand placement and shoulder opening. · For children: Group walking and arm-positioning game mimicking spring rain.
 MUSIC: silence
@@ -286,6 +288,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: incorrect hand placement
 NARRATION: Teachers of this dance warn against: incorrect posture
+NARRATION: Teachers of this dance warn against: lifting the heel or foot prematurely during turns
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body sway with inverted triangle hand placement and shoulder opening. · For children: Group walking and arm-positioning game mimicking spring rain.
 MUSIC: silence
@@ -329,10 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, back; tempo progression: slow; repetitions per step: about 4
-Cues: keep hands on waist; sway to the rhythm; keep legs slightly apart
-Common mistakes the studied teachers name: incorrect hand placement; incorrect posture
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: keep hands on waist; sway to the rhythm; keep legs slightly apart; 1-2-3-4
+Common mistakes the studied teachers name: incorrect hand placement; incorrect posture; lifting the heel or foot prematurely during turns
 
 Sources (2): https://en.wikipedia.org/wiki/Bihu_dance; https://www.wikidata.org/wiki/Q3351768

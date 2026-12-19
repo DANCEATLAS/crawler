@@ -1,0 +1,164 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "use of different kinds of fans, small towels called tenugui, or small wooden clappers kachi-kachi",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "people lining up in a circle around a high wooden scaffold called a yagura; some proceed clockwise, some counter-clockwise, some in a straight line",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "solo or group dancing in unison in a line or circle",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "mimics the movements of coal miners such as digging, cart pushing, and lantern hanging",
+          "name": "Tankō Bushi mining gestures"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "taiko drums",
+        "shamisen",
+        "flutes"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "festive",
+        "cheerful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "traditional / various",
+          "title": "Tokyo Ondo"
+        },
+        {
+          "artist": "traditional / various",
+          "title": "Tankō Bushi"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A festive soundscape anchored by the deep resonance of taiko drums, accompanied by shamisen, flutes, and min'yō folk songs meant to welcome and entertain ancestral spirits.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "min'yō folk songs and Obon music"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Line up in a circle or line facing the central yagura scaffolding",
+        "Step rhythmically in unison with the group moving around the perimeter",
+        "Execute regional hand and arm gestures, such as mining or harvesting motions"
+      ],
+      "formation": "Concentric circles moving clockwise or counter-clockwise around a central yagura tower, or single straight lines through streets",
+      "level_notes": "Accessible to beginners of all ages and backgrounds, as anyone can join the circle.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "858f390f09860dc1a2c2ca8b8de19f71449a1d8dd9cec50e8362f03df0dd6e05",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: How can large open-circle formations be effectively taught in a digital interactive learning environment? Evidence needed: User testing reports on virtual circle-dance interfaces and community synchronization tools."
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork patterns and postural alignments for specific regional variants like Tankō Bushi? Evidence needed: Instructional dance documentation or field recordings from regional preservation societies in Japan."
+    ]
+  },
+  "id": "atlas:bon-odori-japan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Bon Odori",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "098a9272b6d95d0f",
+      "next_evidence": "Instructional dance documentation or field recordings from regional preservation societies in Japan.",
+      "question": "What are the precise footwork patterns and postural alignments for specific regional variants like Tankō Bushi?",
+      "source": "https://en.wikipedia.org/wiki/Obon",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note the conceptual themes of the movements but lack step-by-step physical breakdown for instruction."
+    },
+    {
+      "domain": "platform",
+      "id": "aeb687f7081c176f",
+      "next_evidence": "User testing reports on virtual circle-dance interfaces and community synchronization tools.",
+      "question": "How can large open-circle formations be effectively taught in a digital interactive learning environment?",
+      "source": "https://en.wikipedia.org/wiki/Obon",
+      "status": "candidate_unreviewed",
+      "why_needed": "Bon Odori inherently relies on communal, circular group spatial dynamics around a physical yagura tower."
+    }
+  ],
+  "research_file": "research_results/bon-odori-japan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "bon-odori-japan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Obon",
+    "https://www.wikidata.org/wiki/Q1152364",
+    "https://es.wikipedia.org/wiki/Bon_Odori",
+    "https://pt.wikipedia.org/wiki/Bon_Odori"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

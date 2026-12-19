@@ -1,0 +1,180 @@
+{
+ "slug": "galliard",
+ "version": 4,
+ "fingerprint": "5336dd1af6794dc2",
+ "asked_at": "2026-12-19T18:35:47Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Galliard",
+   "kind": "encyclopedia",
+   "chars": 4252
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Gagliarda",
+   "kind": "encyclopedia",
+   "chars": 3559
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gallarda",
+   "kind": "encyclopedia",
+   "chars": 4130
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gaillarde",
+   "kind": "encyclopedia",
+   "chars": 2180
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Galharda",
+   "kind": "encyclopedia",
+   "chars": 665
+  },
+  {
+   "url": "https://archive.org/details/histoireanecdot00unkngoog",
+   "kind": "book",
+   "chars": 1099
+  },
+  {
+   "url": "https://archive.org/details/danceman023",
+   "kind": "book",
+   "chars": 1094
+  },
+  {
+   "url": "https://archive.org/details/danceman219",
+   "kind": "book",
+   "chars": 4406
+  },
+  {
+   "url": "https://doi.org/10.5070/D83139679",
+   "kind": "study",
+   "chars": 1449,
+   "index": "doaj",
+   "title": "Melodías para versos silenciosos: Bailes, danzas y canciones para violín en el Manuscrito de Salamanca (ca. 1659)"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482845",
+   "kind": "study",
+   "chars": 939,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume III: The Majesty of Renaissance Dance. [Videotape]."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The galliard is a choreographed dance consisting of patterns occupying measures of music with five steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Galliard",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Gagliarda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Nella gagliarda i ballerini combinavano figure di passi che occupavano una o più misure di musica. In una misura in genere si eseguivano cinque passi saltati, infatti era chiamata anche \"danza dei cinque passi\", in francese danse des cinq pas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Queen Elizabeth I of England was a notable practitioner of the galliard.",
+   "stands_on": "https://en.wikipedia.org/wiki/Galliard",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Gagliarda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La gagliarda era uno dei balli favoriti dalla regina Elisabetta I d'Inghilterra, anche se era una danza vigorosa."
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Gallarda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Fue el baile favorito de la reina Isabel I de Inglaterra."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "La gaillarde est apparue en Lombardie vers 1480.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gaillarde",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La gallarda fue una forma musical y danza del Renacimiento popular en Europa.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gallarda",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Galliard",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The galliard (; French: gaillarde; Italian: gagliarda) is a form of Renaissance dance and music popular all over Europe in the 16th century."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Gagliarda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La gagliarda (gaillarde in lingua francese) fu una danza rinascimentale molto popolare, in tutta Europa, nel corso del XVI secolo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "La gagliarda era una danza atletica caratterizzata da salti e saltelli.",
+   "stands_on": "https://it.wikipedia.org/wiki/Gagliarda",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Galliard",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The galliard is an athletic dance, characterised by leaps, jumps, hops and other similar figures."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "La gaillarde se danse parfois selon la mode lyonnoise avec des changements de partenaires.",
+   "stands_on": "https://archive.org/details/danceman219",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 6,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Gallarda",
+   "quote": "Es semejante al Saltarello y a la Romanesca, con pasos para la danza similares a estos dos pero más vivos, con más fuerza y vigor",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 1
+ }
+}

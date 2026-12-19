@@ -116,6 +116,30 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "9LobaRbrKeQ",
+    "title": "[K-Community Challenge] Talchum Tutorial #1",
+    "channel": "K-Community Festival",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "YxO_vugfRiM",
+    "title": "[K-Community Challenge] Talchum Tutorial #2",
+    "channel": "K-Community Festival",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "cheoyongmu",
    "pungmul"
@@ -377,20 +401,66 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "aAhd6kEgxWw",
+   "url": "https://www.youtube.com/watch?v=aAhd6kEgxWw",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "dance studio with wooden floor and mirrors, and dark stage with black backdrop",
+    "dancers": "six young men",
+    "formation_and_space": "spread out in a loose group or line facing forward in the studio",
+    "posture": "upright torso with flexible knees, bouncing and bending into wide low stances",
+    "footwork": "springy steps, stepping side to side, single leg lifts and hops on the beat",
+    "arms_and_hands": "arms extended, holding and whipping long white fabric sashes",
+    "hips_and_torso": "bouncing torso, dipping and bending from side to side",
+    "partnering": "none, solo dancing in a group",
+    "levels_jumps_turns": "low squatting and crouching levels, standing upright, leg lifts",
+    "costume_and_props": "casual streetwear (sweaters, shirts, trousers, sneakers) and traditional colorful masks with long white fabric sashes held in hands",
+    "cannot_infer": "exact footwork details obscured by wide camera angles and quick editing",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "synthesizer",
+      "traditional Korean percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 28,
+      "end_s": 36,
+      "what": "dancers wearing masks step side to side while swinging and whipping long white fabric sashes"
+     },
+     {
+      "start_s": 102,
+      "end_s": 113,
+      "what": "dancers in wide stance lifting alternate legs high with arms extended holding sashes"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -400,6 +470,6 @@
   "polished": false,
   "file": "episodes/talchum-korea.json"
  },
- "fingerprint": "35489ff2a30528b1",
- "updated": "2026-12-18"
+ "fingerprint": "17143915c1e06b5c",
+ "updated": "2026-12-19"
 }

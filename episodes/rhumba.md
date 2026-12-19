@@ -1,6 +1,6 @@
 # Rhumba — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; the costume & setting section
 
@@ -344,7 +344,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 2-3-4-1
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 2
-Cues: rock replace side; side replace close; side close side; step to side on 4-1; crossover with your left foot; transfer your weight fully; transfer your weight back; bring your leg back; pivot 90 degrees to your left; extend your right arm; extend your left arm; side bring it in switch switch
+Cues: rock replace side; side replace close; side close side; a step to side on 4-1; cross over with your left foot 90 degrees to your right; transfer your weight fully over this leg and it happens on 2; side bring it in switch switch
 Common mistakes the studied teachers name: taking the arm too far behind yourself; over-leading the underarm turn; being too late with the underarm turn; moving the upper body while dancing
 
 Sources (6): https://en.wikipedia.org/wiki/Ballroom_rumba; https://www.wikidata.org/wiki/Q221438; https://es.wikipedia.org/wiki/Rumba_de_salón; https://fr.wikipedia.org/wiki/Rumba_(danse_de_salon); https://pt.wikipedia.org/wiki/Rumba; https://archive.org/details/ERIC_ED146720

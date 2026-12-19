@@ -1,0 +1,400 @@
+{
+ "slug": "jongo-brazil",
+ "name": "Jongo (Caxambu)",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:23Z",
+ "researched_at": "2026-12-19T16:54:52Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder or community culture bearer grounded in the tradition of southeast Brazilian jongueiro lineages.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Jongo (Caxambu)",
+   "Caxambu",
+   "tambu",
+   "corimá",
+   "batuque"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Jongo (Caxambu)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Secret Drums of the Coffee Valleys",
+     "This is Jongo (Caxambu). 19th century coffee plantations to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (BSmWU7bmU-c)",
+     "Title card: Jongo (Caxambu) · Brazil · 19th century coffee plantations to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Jongo originated from the dances performed by slaves who worked at coffee plantations in the Paraíba Valley, between Rio de Janeiro and São Paulo, and also at farms in Minas Gerais and Espírito Santo.",
+     "Brought by Bantu slaves from Ndongo and Kongo, the word jongo derives from the Kimbundu term jihungu."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed on weekends or holidays on coffee plantations as the only available entertainment and spiritual outlet.",
+     "Today, it is performed at community gatherings, cultural festivals, and annual meetings like the Encontro de Jongueiros.",
+     "It carries deep cosmological significance, connecting living participants with ancestors, protecting community memory, and expressing social critique.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Participants form a circle or roda around fire-tuned drums, where individuals dance in pairs or solos.",
+     "The movement centers around the umbigada, a distinctive step where a soloist with outstretched arms and pulled-back shoulders touches their belly to the person they are inviting to enter the center and take their place.",
+     "Women and men participate, honoring elders known as jongueiros cumba who embody ancestral wisdom.",
+     "Watch for Umbigada."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (BSmWU7bmU-c)",
+     "Captions name each signature move as it appears",
+     "Formation: A communal circle (roda) with open space in the center for soloists or pairs."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Jongo is traditionally structured in a 6/8 time signature.",
+     "The musical core consists of fire-tuned drums built from hollow tree trunks covered with animal hide: the large caxambu or tambu and the smaller candongueiro.",
+     "Listen for the caxambu (tambu), candongueiro, puíta (angoma-puíta), guaiá (inguaiá, angóia).",
+     "The pulse is 6/8.",
+     "Deep, resonant beats from bonfire-warmed log drums interlock with the raspy rumble of a friction puíta and rattling beads, overlaid with urgent solo vocals answering in group chorus."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Batuques do Sudeste — Acervo Cachuera!; Jongo da Serrinha — Grupo Cultural Jongo da Serrinha",
+     "Waveform or rhythm-pattern graphic: fire-tuned percussive groove interlocking caxambu and candongueiro drums"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Jongos typically take place during nightlong parties held in rural communities, urban peripheries, or cultural centers.",
+     "A central bonfire is essential, used both to heat-tune the heavy wooden drums and to illuminate the souls of ancestors.",
+     "Dancers wear everyday or celebratory attire characteristic of Afro-Brazilian community gatherings."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical and cultural figures include Maria Teresa dos Santos, Mano Elói, Sebastião Mulequinho, and Tia Eulália (associated with the founding of Império Serrano on Morro da Serrinha), Mestre Darcy, Mestre Geraldo (leader of Caxambu do Salgueiro), Tia Neném, Tia Zezé, singer Clementina de Jesus, and composer Filipe de Matos Rocha.",
+     "The Brazilian National Heritage Institute (IPHAN) identifies multiple jongueira communities across Southeast Brazil, including 8 in Rio de Janeiro (such as Jongo da Serrinha, Valença, Barra do Piraí, Miracema, Paraty, Pinheiral, Santo Antônio de Pádua, Bracuí, and Mambucaba), communities in São Paulo (Guaratinguetá, Cunha, Piquete, São Luís do Paraitinga, Lagoinha, and Dito Ribeiro), and Espírito Santo (São Mateus and Conceição da Barra), alongside related traditions like batuque in São Paulo.",
+     "Jongo is widely acknowledged as the direct grandfather of urban samba carioca."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Jongo (Caxambu) is parent of Samba: Jongo is considered the direct grandfather of urban samba carioca and partido-alto.",
+     "Jongo (Caxambu) is sibling of Batuque: Shares common Bantu origins, drum-tuning methods, and umbigada elements in São Paulo.",
+     "Jongo (Caxambu) is parent of Semba: Shares the umbigada belly-touch tradition brought from Angola."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Jongo maintains sacred aspects tied to African cosmological beliefs, ancestor veneration, and drum consecration; outsiders must approach the roda and sacred drums with respect, avoiding disruptive behavior or inappropriate commercialization."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover Jongo, the Afro-Brazilian drum circle whose coded poetry outwitted overseers and birthed the rhythm of samba.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "6/8",
+  "rhythm_pattern": "fire-tuned percussive groove interlocking caxambu and candongueiro drums",
+  "instruments": [
+   "caxambu (tambu)",
+   "candongueiro",
+   "puíta (angoma-puíta)",
+   "guaiá (inguaiá, angóia)",
+   "urucungo",
+   "viola",
+   "pandeiro"
+  ],
+  "vocal_style": "Call-and-response featuring a soloist singing short improvised or traditional verses (pontos) answered by the group.",
+  "musical_form": "Call-and-response verse structure with improvised topical, spiritual, or satirical points.",
+  "mood": [
+   "evocative",
+   "percussive",
+   "mystical",
+   "challenging",
+   "celebratory"
+  ],
+  "sound_description": "Deep, resonant beats from bonfire-warmed log drums interlock with the raspy rumble of a friction puíta and rattling beads, overlaid with urgent solo vocals answering in group chorus.",
+  "listen_before_composing": [
+   "Batuques do Sudeste — Acervo Cachuera!",
+   "Jongo da Serrinha — Grupo Cultural Jongo da Serrinha"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Jongo (Caxambu) (Brazil). Meter 6/8. Rhythm pattern: fire-tuned percussive groove interlocking caxambu and candongueiro drums. Instruments: caxambu (tambu), candongueiro, puíta (angoma-puíta), guaiá (inguaiá, angóia), urucungo, viola, pandeiro. Vocal style: Call-and-response featuring a soloist singing short improvised or traditional verses (pontos) answered by the group.. Form: Call-and-response verse structure with improvised topical, spiritual, or satirical points.. Mood: evocative, percussive, mystical, challenging, celebratory. It should sound like this: Deep, resonant beats from bonfire-warmed log drums interlock with the raspy rumble of a friction puíta and rattling beads, overlaid with urgent solo vocals answering in group chorus. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "BSmWU7bmU-c",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Jongos typically take place during nightlong parties held in rural communities, urban peripheries, or cultural centers. A central bonfire is essential, used both to heat-tune the heavy wooden drums and to illuminate the souls of ancestors. Dancers wear everyday or celebratory attire characteristic of Afro-Brazilian community gatherings.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ANegro_fandango_scene.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACaxambu_michel_tannus_porciuncula_evento.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Negro_fandango_scene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/65/Negro_fandango_scene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Augustus Earle / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANegro_fandango_scene.jpg",
+    "description": "Negro fandango scene at Campo de St. Anna, Rio de Janeiro. Watercolour; 21 x 34 cm."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Caxambu_michel_tannus_porciuncula_evento.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Caxambu_michel_tannus_porciuncula_evento.JPG/1280px-Caxambu_michel_tannus_porciuncula_evento.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vanessa Freitas / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACaxambu_michel_tannus_porciuncula_evento.JPG",
+    "description": "Foto de uma apresentação do Grupo de Caxambu Michel Tannus em Porciúncula - RJ"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "bonfire crackling in the dark",
+   "hollow tree-trunk drums",
+   "arms outstretched in the umbigada",
+   "interlocking circle of participants"
+  ],
+  "costume_notes": "Jongos typically take place during nightlong parties held in rural communities, urban peripheries, or cultural centers. A central bonfire is essential, used both to heat-tune the heavy wooden drums and to illuminate the souls of ancestors. Dancers wear everyday or celebratory attire characteristic of Afro-Brazilian community gatherings.",
+  "setting_notes": "Historically performed on weekends or holidays on coffee plantations as the only available entertainment and spiritual outlet. Today, it is performed at community gatherings, cultural festivals, and annual meetings like the Encontro de Jongueiros. It carries deep cosmological significance, connecting living participants with ancestors, protecting community memory, and expressing social critique.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": {
+    "lat": -22.77982,
+    "lng": -45.204428
+   }
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "78 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 78,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "rock step",
+   "1-2-3-4",
+   "1 2 3 4 5 6 7 8",
+   "un dos tres",
+   "triple step",
+   "have fun",
+   "1-2-3-4-5-6-7-8",
+   "bend your knees",
+   "flexin de rodillas",
+   "movimiento de cadera",
+   "lado lado"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "music_practice",
+   "follow_along",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jongo",
+  "https://www.wikidata.org/wiki/Q505343",
+  "https://pt.wikipedia.org/wiki/Jongo",
+  "https://es.wikipedia.org/wiki/Jongo",
+  "https://fr.wikipedia.org/wiki/Jongo",
+  "https://de.wikipedia.org/wiki/Jongo"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "d805fed9a3cc4825702abb17883ba6bf2dfa8fa0c0e914d17720f0bc5f258916",
+ "hero_checked": "pass"
+}

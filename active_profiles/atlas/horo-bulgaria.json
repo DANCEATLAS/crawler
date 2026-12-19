@@ -1,0 +1,167 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex asymmetric 25/16 meters",
+          "belt-hold tugging",
+          "crowded line collisions"
+        ],
+        "counts": "Basic quick-quick-slow counts.",
+        "duration_minutes": "15",
+        "game_version": "Simple line follow-the-leader game holding hands in a curved circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "jumps",
+          "rapid asymmetric foot slaps",
+          "unsupported balance shifts"
+        ],
+        "counts": "Simplified 2/4 counts instead of complex asymmetric meters.",
+        "seated_version": "Seated upper body belt-hold simulation and arm swinging motions (V and W holds).",
+        "standing_version": "Supported line dance with stable handholds, reducing step range and omitting hops.",
+        "tempo_and_range": "Reduced tempo with smaller step ranges to accommodate balance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "V handhold at waist level W handhold at shoulder level Teacup hold Shoulder hold Belt hold na lesa",
+      "difficulty": "intermediate",
+      "footwork": "Intricate footwork featuring quick and slow step proportions, hop-steps, stamps, and foot slaps",
+      "formation_and_space": "Straight or curved line, broken circles, moving counterclockwise or forward/backward like a phalanx",
+      "hips_and_torso": "Upright with fluid adjustments to maintain line cohesion while allowing individual embellishments",
+      "levels_and_jumps": "Low to moderate levels with occasional stamps, foot slaps, and hop-steps",
+      "partnering": "Connected via hands, shoulders, or sashes; traditional gender-segregated lines bridged by a handkerchief",
+      "posture": "Upright stance in a connected line or circle facing center",
+      "signature_moves": [
+        {
+          "description": "A right foot diving step toward the center into concentric broken circles",
+          "name": "Pravo diving step"
+        },
+        {
+          "description": "A series of four hop-steps to the right followed by steps to the left crossing in front",
+          "name": "Paydushko step-hop"
+        }
+      ],
+      "tempo_feel": "Varies from graceful slow steps to rapid foot movements",
+      "what_to_avoid": "Joining at the head of the line in front of the leader; demonstrating complex rhythms without music or slowed-down playback"
+    },
+    "music_profile": {
+      "instruments": [
+        "gaida",
+        "tŭpan"
+      ],
+      "meter": "Asymmetrical compound meters (2/4, 6/8, 5/16, 7/16, 9/16, 11/16, 13/16)",
+      "mood_keywords": [
+        "lively",
+        "subtle",
+        "energetic",
+        "syncopated"
+      ],
+      "musical_form": "Folk dance tunes with time bends and regional variations",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Eleno Mome"
+        }
+      ],
+      "rhythm_pattern": "Combinations of quick and slow beats (e.g., 2+2+1+2, 2+3, 4+3+4)",
+      "sound_description": "Characterized by asymmetrical meters pairing quick and slow durations, driven by bagpipes and drums, featuring expressive time bends and regional rhythmic phrasing.",
+      "tempo_bpm": "",
+      "vocal_style": "Traditional singing accompanying 2/4 portions in dances like Pravo horo"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Right foot diving step toward center",
+        "Step-hop pattern (paydushko)",
+        "Grapevine step crossing in front and behind",
+        "Scissor steps and pas-de-bas"
+      ],
+      "formation": "Straight or curved line or open circle, holding hands, shoulders, or belts",
+      "level_notes": "Beginners should start with slower line dances like Lesnoto or Pravo horo using slowed-down playback without full-speed acceleration confusion.",
+      "rhythm": "Asymmetrical meters with quick and slow beats (e.g., 2/4, 5/16, 7/16, 9/16, 11/16)"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a226dc2b919259f99de4d7005c2091e3550eed441ac60ed2bc0b1c04a5c02986",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact kinematic mechanics of the belt hold during rapid 25/16 phalanx reversals? Evidence needed: Biomechanical analysis of traditional group performances."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do contemporary instructors visually cue asymmetric meter transitions to novice dancers without full-speed confusion? Evidence needed: Observation of current Bulgarian folk workshop instructional videos."
+    ]
+  },
+  "id": "atlas:horo-bulgaria",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Horo",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "369a49554dc5015a",
+      "next_evidence": "Observation of current Bulgarian folk workshop instructional videos.",
+      "question": "How do contemporary instructors visually cue asymmetric meter transitions to novice dancers without full-speed confusion?",
+      "source": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note the danger of confusing learners at full speed but do not detail modern visual pedagogy."
+    },
+    {
+      "domain": "research",
+      "id": "d1be2d316028399e",
+      "next_evidence": "Biomechanical analysis of traditional group performances.",
+      "question": "What are the exact kinematic mechanics of the belt hold during rapid 25/16 phalanx reversals?",
+      "source": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interaction profiles require precise physical mechanics for safe digital modeling."
+    }
+  ],
+  "research_file": "research_results/horo-bulgaria.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "horo-bulgaria",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+    "https://www.wikidata.org/wiki/Q3015619",
+    "https://fr.wikipedia.org/wiki/Danse_bulgare",
+    "https://archive.org/details/NPDP19310624"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

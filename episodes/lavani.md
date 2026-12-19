@@ -1,6 +1,6 @@
 # Lavani — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
 
@@ -104,7 +104,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -169,7 +169,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -234,7 +234,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -299,10 +299,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1 and 2 and 3 and 4; 5 6 7 go; flat feet
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: 1 and 2 and 3 and 4; 5 6 7 go; flat feet; one two three start; one two three four five six seven eight
 Common mistakes the studied teachers name: doing dipping on toes instead of flat feet; bending knees incorrectly during slides and hurting knees; knees opening too wide while sitting on the floor
 
 Sources (2): https://en.wikipedia.org/wiki/Lavani; https://www.wikidata.org/wiki/Q2722134

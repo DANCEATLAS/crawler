@@ -1,0 +1,163 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Erotic or seductive movements",
+          "Complex finger isolations",
+          "Long periods of static posture"
+        ],
+        "counts": "Basic 1-2-3-4 rhythmic stepping.",
+        "duration_minutes": "3",
+        "game_version": "A game of 'musical fans' where children take turns being the 'joged' and inviting friends."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee bends",
+          "Rapid torso twists",
+          "Sudden changes in direction"
+        ],
+        "counts": "Simple 4-count sways.",
+        "seated_version": "Perform the 'seledet' (eye movements) and fan gestures while seated in a chair.",
+        "standing_version": "Reduce the depth of the 'agem' stance to protect knees; use a chair for balance during weight shifts.",
+        "tempo_and_range": "Slower bamboo music; limit arm extensions to shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid arm extensions with intricate finger movements; use of a fan is central.",
+      "difficulty": "intermediate",
+      "footwork": "Largely improvised; involves shifting weight in time with the bamboo gamelan.",
+      "formation_and_space": "Starts as a solo in a central clearing, moving into the audience space to select a partner.",
+      "hips_and_torso": "Rhythmic swaying and teasing movements, sometimes described as erotic or seductive.",
+      "levels_and_jumps": "Low to medium levels; no significant jumps described.",
+      "partnering": "Improvisational duet where the female dancer leads and the male partner follows.",
+      "posture": "Standard Balinese 'agem' with a lowered center of gravity and arched back.",
+      "signature_moves": [
+        {
+          "description": "The act of an audience member joining the dancer for an improvised duet.",
+          "name": "Ngibing"
+        },
+        {
+          "description": "Using a folding fan to tap or point at a spectator to invite them to dance.",
+          "name": "Fan Invitation"
+        }
+      ],
+      "tempo_feel": "Lively and responsive to the music.",
+      "what_to_avoid": "Avoid overly 'jaruh' (vulgar) movements that have been criticized by cultural authorities; do not refuse an invitation to dance as it is considered impolite."
+    },
+    "music_profile": {
+      "instruments": [
+        "Gamelan joged bumbung",
+        "Bamboo xylophones",
+        "Suling (bamboo flute)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "earthy",
+        "rhythmic",
+        "playful",
+        "percussive"
+      ],
+      "musical_form": "Cyclical percussive patterns",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated bamboo percussion",
+      "sound_description": "The music is defined by the resonant, woody clatter of bamboo tubes being struck, creating a fast-paced, interlocking rhythmic texture characteristic of Balinese gamelan but with a softer, organic timbre.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Agem (basic Balinese posture with knees bent and toes turned out)",
+        "Solo introduction with expressive eye and hand movements",
+        "Selection of partner using the fan or sash",
+        "Ngibing (improvisational interaction with the partner)",
+        "Evasive footwork to maintain distance from the partner"
+      ],
+      "formation": "Solo female dancer transitioning into a partner duet in an open space",
+      "level_notes": "Requires high confidence and improvisational skills; the female dancer must manage the crowd and her partner.",
+      "rhythm": "Syncopated and percussive bamboo rhythms"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "8c0aeca3f86915eb0844cc661b7a141e981846696d4ac5c116e03f7b4e44d08a",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns (kotekan) used in gamelan joged bumbung? Evidence needed: not described in sources"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific 'erotic' movements that triggered the ban attempt compared to the 'standard' movements? Evidence needed: https://en.wikipedia.org/wiki/Joged_dance"
+    ]
+  },
+  "id": "atlas:joged-bali",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Joged Dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "29fba8434138005d",
+      "next_evidence": "https://en.wikipedia.org/wiki/Joged_dance",
+      "question": "What are the specific 'erotic' movements that triggered the ban attempt compared to the 'standard' movements?",
+      "source": "https://en.wikipedia.org/wiki/Joged_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish between culturally acceptable social interaction and the 'jaruh' style for teaching purposes."
+    },
+    {
+      "domain": "research",
+      "id": "bd02637270908369",
+      "next_evidence": "not described in sources",
+      "question": "What are the specific rhythmic patterns (kotekan) used in gamelan joged bumbung?",
+      "source": "https://en.wikipedia.org/wiki/Joged_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate music profiles for composers or students to follow."
+    }
+  ],
+  "research_file": "research_results/joged-bali.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "joged-bali",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Joged_dance",
+    "https://www.wikidata.org/wiki/Q6214709"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

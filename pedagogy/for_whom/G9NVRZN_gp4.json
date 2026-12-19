@@ -43,6 +43,27 @@
    "limits": "This stretch contains no explicit verbal adaptations or modifications tailored for pregnancy.",
    "made_for": "Pregnancy Dance Cardio Workout",
    "on": "2026-12-17"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "without_the_learner_named": 1,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 2,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any instruction given for learners who are not pregnant or have other physical limitations.",
+   "made_for": "Pregnancy Dance Cardio Workout",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-19"
   }
  ],
  "moves": [
@@ -67,10 +88,32 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "22:45",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher tells learners to pull their baby in while extending and tapping their leg.",
+   "cue": "pulling your baby in",
+   "case": "These learners are pregnant.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "28:51",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher gives learners the choice to stay high on their hands, come down to elbows, or use a block or pillow.",
+   "cue": "come down to your elbows or you can also be on a",
+   "case": "These learners may need different levels of support during lunges.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1800,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Pregnancy dance cardio workout"

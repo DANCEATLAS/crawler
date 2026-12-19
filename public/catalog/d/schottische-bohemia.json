@@ -90,8 +90,22 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "JHWQUEEEcLQ",
+    "title": "\"Sweetheart Schottische\" v2 Lesson / Demo",
+    "channel": "DJ COWBOY JAMES",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
-   "polka"
+   "polka",
+   "chamame"
   ]
  },
  "profile": {
@@ -492,6 +506,82 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "wF11N6JQBK8",
+   "url": "https://www.youtube.com/watch?v=wF11N6JQBK8",
+   "title": "YouTube   Learn how to Dance the Sweetheart Schottische !",
+   "channel": "jean claude DENIS",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-brush",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and his partner and the lesson"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "breakdown",
+     "note": "Teacher walks through the Sweetheart Schottische steps with counts"
+    },
+    {
+     "t": "1:19",
+     "seconds": 79,
+     "segment": "other",
+     "note": "Clips of people dancing at a social event"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sweetheart Schottische",
+     "counts": "1-2-3-brush",
+     "description": "Step-close-step-brush sequence followed by cross steps and turns"
+    }
+   ],
+   "cues": [
+    "step brush",
+    "step cross",
+    "brush"
+   ],
+   "teacher_style": "The teacher demonstrates the steps alongside a partner while verbally counting and explaining the sequence. He breaks down the routine into manageable counts and demonstrates it clearly from the front.",
+   "distinctive_method": "Teaching the couple dance directly with a partner from the start while verbally counting every step.",
+   "what_works": [
+    "Clear counting along with the movement",
+    "Demonstrating with a partner"
+   ],
+   "what_hinders": [
+    "Lighting and grainy video quality make footwork hard to see"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Instructor standing next to partner in front of the camera, introducing the lesson.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement due to graininess",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 10,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Couple performing side-to-side grapevines and turns together.",
+     "viewpoint": "front",
+     "cannot_infer": "precise weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -503,6 +593,6 @@
   "polished": false,
   "file": "episodes/schottische-bohemia.json"
  },
- "fingerprint": "233fe0c54b488b5d",
- "updated": "2026-12-18"
+ "fingerprint": "82d1254cae25632a",
+ "updated": "2026-12-19"
 }

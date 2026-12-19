@@ -1,13 +1,75 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hold shields and swords",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Solo artists perform across various locations of Sirsi town overnight, visiting designated places once",
+      "hips_and_torso": "Two ropes are tied & held to the waist of the performer, balancing the giant headpiece",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Multiple solo artists perform, but one dancer isn't supposed to look at the other face to face",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The dancer performs at complete rage during the concluding part at the Shri Marikamba Temple.",
+          "name": "Temple Rage Performance"
+        }
+      ],
+      "tempo_feel": "Performs at his complete rage",
+      "what_to_avoid": "Dancers are not supposed to look at each other face to face"
+    },
+    "music_profile": {
+      "instruments": [
+        "Tamate (hand drum)",
+        "Whistles"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "frantic",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Coordinated rhythm",
+      "sound_description": "Accompanied by hand drum players with a coordinated rhythm alongside whistle-blowers through the night.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Performer starts from local street and moves overnight to designated locations",
+        "Performer dances with complete rage at the Shri Marikamba Temple"
+      ],
+      "formation": "Solo artists dispersed across different areas and streets of Sirsi town",
+      "level_notes": "Practised for months before performance; requires physical endurance for overnight dancing and balancing giant headpieces",
+      "rhythm": "Coordinated rhythm played by Tamate (hand drum) players"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "1e99725e8087ed9f567adfdb7f725cd6893b3b64280ba9d47d766194067d20d5",
+  "fingerprint": "11d1895283f881480c8645866b58e7d56b71f568056fdeadd25e96fb3e266c0f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +77,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +95,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do performers physically navigate the streets of Sirsi overnight while balancing the giant peacock feather headpiece with waist ropes? Evidence needed: Field recordings and interviews with Bedara Vesha performers in Sirsi."
     ]
   },
   "id": "atlas:bedara-vesha",
@@ -45,8 +107,18 @@
   ],
   "music_options": [],
   "name": "Bedara Vesha",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c231e19ad7203e8b",
+      "next_evidence": "Field recordings and interviews with Bedara Vesha performers in Sirsi.",
+      "question": "How do performers physically navigate the streets of Sirsi overnight while balancing the giant peacock feather headpiece with waist ropes?",
+      "source": "https://en.wikipedia.org/wiki/Bedara_Vesha",
+      "status": "candidate_unreviewed",
+      "why_needed": "Crucial for understanding the physical endurance and balancing mechanics of the dance."
+    }
+  ],
+  "research_file": "research_results/bedara-vesha.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +129,8 @@
   },
   "slug": "bedara-vesha",
   "sources": [
-    "https://en.wikipedia.org/wiki/Bedara_Vesha",
-    "https://satyaagrah.com/sanatan/dharm-sanskriti/2766-folklore"
+    "https://en.wikipedia.org/wiki/Bedara_Vesha"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

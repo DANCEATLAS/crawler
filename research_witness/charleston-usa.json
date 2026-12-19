@@ -2,7 +2,7 @@
  "slug": "charleston-usa",
  "version": 4,
  "fingerprint": "78c83f30f55f7c5b",
- "asked_at": "2026-12-18T19:18:14Z",
+ "asked_at": "2026-12-19T18:30:54Z",
  "human_verified": false,
  "read_against": [
   {
@@ -43,11 +43,11 @@
    "title": "Imagining Cool Fashion Bodies and “Exoticism” in the Literature of the Weimar Republic"
   },
   {
-   "url": "https://hal.science/hal-05240403v1",
+   "url": "https://media.hal.science/medihal-00609162v1",
    "kind": "study",
-   "chars": 3000,
+   "chars": 1143,
    "index": "hal",
-   "title": "De la musique à la danse, l'autre couple du tango"
+   "title": "La cigale marseillaise : les grands succès des éditions Félix Marafioti : Charleston ! ; Biribi... Tsouin-Tsouin ! ; Pour passer l' temps [Félix Marafioti (1881-1935) compositeur-éditeur marseillais]"
   },
   {
    "url": "https://eric.ed.gov/?id=ED482843",
@@ -74,25 +74,118 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The Charleston was popularized by a 1923 tune by James P. Johnson in the Broadway show Runnin' Wild.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Charlestón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "fue popularizado por una melodía de 1923 llamada The Charleston, del compositor James P. Johnson. Esta melodía formaba parte del espectáculo de Broadway Runnin' Wild"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le titre The Charleston est composé par le pianiste de jazz américain James P. Johnson (considéré comme « le père du piano stride ») pour sa comédie musicale de Broadway « Runnin' Wild » créée le 29 octobre 1923"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance originated from African American Juba dance traditions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Tanz lässt sich im Wesentlichen auf den Juba-Dance zurückführen, einen Plantagentanz, den afroamerikanische, aus Westafrika stammende Sklaven tanzten."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Charleston's peak popularity occurred between mid-1926 and 1927.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Charlestón",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El año pico del éxito del charlestón fue desde mediados de 1926 a 1927"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by toes-in, heels-out footwork.",
+   "stands_on": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Josephine Baker helped popularize the dance in Europe.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In Europa wurde er 1925 durch Josephine Baker bekannt."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Charleston is a living tradition often integrated into Lindy Hop.",
+   "stands_on": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 9,
+  "offered": 8,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 5,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "quote": "Il est fondé sur des déplacements du poids du corps d'une jambe à l'autre, pieds tournés vers l'intérieur et genoux légèrement fléchis.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+   "quote": "Der Lindy Hop, ein Swingtanz der 1930er und 1940er Jahre, hat Elemente des Charleston übernommen.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",
   "doaj": 3,
-  "hal": 6,
+  "hal": 3,
   "eric": 2
  }
 }

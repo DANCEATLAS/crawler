@@ -81,6 +81,19 @@
    "checked_at": "2026-11-11T18:45:20Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "1-b5pd3ZbK0",
+    "title": "Philippine Folk Dance | Pandango Sa Ilaw (Tutorial Video)",
+    "channel": "Jaycee Jasmin",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "fandango",
    "carinosa",
@@ -520,6 +533,132 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "O6O-HA5M1rY",
+   "url": "https://www.youtube.com/watch?v=O6O-HA5M1rY",
+   "title": "Pandanggo sa Ilaw Dance Tutorial with FCPC Baliktanaw | Foreigners Trying Pandanggo sa Ilaw",
+   "channel": "Seff Zamora",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "intro",
+     "note": "Teacher introduces the dance workshop for Pandanggo sa Ilaw"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "full_demo",
+     "note": "Full demonstration of Pandanggo sa Ilaw with live acoustic music"
+    },
+    {
+     "t": "3:22",
+     "seconds": 202,
+     "segment": "breakdown",
+     "note": "Teacher instructs participants to remove footwear and lines up the group"
+    },
+    {
+     "t": "3:39",
+     "seconds": 219,
+     "segment": "slow_practice",
+     "note": "Step-by-step practice of basic footwork with counting"
+    },
+    {
+     "t": "3:53",
+     "seconds": 233,
+     "segment": "music_practice",
+     "note": "Practicing footwork with music accompaniment"
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "breakdown",
+     "note": "Teaching arm movements and circular motion"
+    },
+    {
+     "t": "5:38",
+     "seconds": 338,
+     "segment": "music_practice",
+     "note": "Combining footwork and arm movements with music while moving forward"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Footwork",
+     "counts": "1 to 8",
+     "description": "Stepping alternating right and left feet"
+    },
+    {
+     "name": "Arm Movement",
+     "counts": "1 to 8",
+     "description": "Circular motion of arms from chest outward"
+    }
+   ],
+   "cues": [
+    "Good job",
+    "Right and left",
+    "Make a circle"
+   ],
+   "safety": [
+    "remove your sandals and shoes so you can move freely"
+   ],
+   "teacher_style": "The teacher leads a group workshop in a conference room, breaking down footwork and arm movements step-by-step with live music. He uses energetic verbal counts and encourages participants through group practice.",
+   "distinctive_method": "Teaching a traditional folk dance in a large workshop setting accompanied by live acoustic musicians playing guitars and banduria.",
+   "what_works": [
+    "breaking down footwork and arms separately before combining",
+    "live music accompaniment during practice"
+   ],
+   "what_hinders": [
+    "crowded space in the room"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher speaking into a microphone to workshop attendees",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "audio details from silent inspection",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 16,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Couple demonstrating folk dance with props while musicians play",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 339,
+     "end_s": 352,
+     "topic": "movement",
+     "observation": "Group practicing step touches following instructors",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "precise weight transfer for individuals in the back",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 424,
+     "end_s": 439,
+     "topic": "movement",
+     "observation": "Instructor demonstrating circular arm movements facing the group",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -531,6 +670,6 @@
   "polished": false,
   "file": "episodes/pandanggo.json"
  },
- "fingerprint": "d089a13fed75dfcd",
- "updated": "2026-12-18"
+ "fingerprint": "8ccfa7ae8b514ab0",
+ "updated": "2026-12-19"
 }

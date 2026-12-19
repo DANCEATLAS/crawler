@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mudiyettu-india",
  "name": "Mudiyettu",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -42,7 +42,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mudiyettu",
   "wikidata_qid": "Q1479611",
   "unesco": true,
-  "hero_video_youtube_id": "mXZ7JL1lXT4",
+  "hero_video_youtube_id": "DMaTkdRUcQk",
+  "video_stack": [
+   {
+    "youtube_id": "DMaTkdRUcQk",
+    "role": "hero",
+    "title": "Mudiyettu - a ritual art form | മുടിയേറ്റ്",
+    "channel": "Kerala Tourism",
+    "hd": true
+   },
+   {
+    "youtube_id": "e1sg_l0T1dA",
+    "role": "rendition",
+    "title": "തിരുമുടിയേറ്റ് || Thirumudiyettu || കാളി",
+    "channel": "Noopuram Dance Academy",
+    "hd": true
+   },
+   {
+    "youtube_id": "jg0H85ArkQU",
+    "role": "rendition",
+    "title": "മുടിയേറ്റ് | Mudiyettu",
+    "channel": "Bharatha Samskaram",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -93,13 +116,11 @@
   "sacred_note": "Mudiyettu is a consecrated Hindu temple ritual involving divine possession of the Kali performer, ritual fasting, and sacred powder kalam drawings. Performance of the central deity roles is restricted to traditional hereditary caste lineages within consecrated temple grounds.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-10T19:15:30Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:03:08Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "theyyam",
@@ -264,30 +285,96 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "footage": [
+   {
+    "title": "Mudiyettu: A Folk Dance of Kerala (Vol. I)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-29-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indira Gandhi National Centre for the Arts, Delhi ( IGNCA ) Identifier 29 Title Mudiyettu: A Folk Dance of Kerala (Vol. I) Alternative IGNCA-29-VHS Medium Video Home System; (JVCE-120) ExtentOriginal 02:03:37 Spatial Kerala Temporal Documentation Relation 1 of 2 Rights IGNCA De",
+    "source": "archive"
+   },
+   {
+    "title": "Mudiyettu: A Folk Dance of Kerala (Vol. I)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-30-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indira Gandhi National Centre for the Arts, Delhi ( IGNCA ) Identifier 30 Title Mudiyettu: A Folk Dance of Kerala (Vol. I) Alternative IGNCA-30-VHS Medium Video Home System; (JVCE-120) ExtentOriginal 02:03:27 Spatial Kerala Temporal Documentation Relation 2 of 2 Rights IGNCA De",
+    "source": "archive"
+   },
+   {
+    "title": "Kalamezhuthum Pattum and Mudiyettu: Art Forms of Kerala",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1981_C-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indira Gandhi National Centre for the Arts, Delhi ( IGNCA ) Identifier 1981 C Title Kalamezhuthum Pattum and Mudiyettu: Art Forms of Kerala Alternative IGNCA-1981_C-VHS Medium Video Home System; PANASONIC ExtentOriginal 01:04:16 Spatial Kerala Temporal Documentation Rights IGNC",
+    "source": "archive"
+   },
+   {
+    "title": "Documentation of Mudiyettu tradition in Kerala (Vol. IV)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1923-UM",
+    "year": 1999,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indira Gandhi National Centre for the Arts, Delhi ( IGNCA ) Identifier 1923 Title Documentation of Mudiyettu tradition in Kerala (Vol. IV) Alternative IGNCA-1923-UM Medium U-Matic; SONY (KSP-S20) ExtentOriginal 00:19:45 Temporal Documentation Created 29.04.1999 Relation 4 of 12",
+    "source": "archive"
+   },
+   {
+    "title": "Documentation of Mudiyettu tradition in Kerala (Vol. VII)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1926-UM",
+    "year": 1999,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indira Gandhi National Centre for the Arts, Delhi ( IGNCA ) Identifier 1926 Title Documentation of Mudiyettu tradition in Kerala (Vol. VII) Alternative IGNCA-1926-UM Medium U-Matic; SONY (KSP-S20) ExtentOriginal 00:21:37 Temporal Documentation Created 02.05.1999 Relation 7 of 1",
+    "source": "archive"
+   },
+   {
+    "title": "Documentation of Mudiyettu tradition (Vol. II)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1933-UM",
+    "year": 1998,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indira Gandhi National Centre for the Arts, Delhi ( IGNCA ) Identifier 1933 Title Documentation of Mudiyettu tradition (Vol. II) Alternative IGNCA-1933-UM Medium U-Matic; SONY (KSP-S20) ExtentOriginal 00:57:19 Temporal Documentation Created 24.03.1998 Relation 2 of 28 Rights IG",
+    "source": "archive"
+   },
+   {
+    "title": "File:Mudiyettu.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Mudiyettu.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Darikan26 / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Mudiyettu is a ritual folk dance drama originating from Central parts of Kerala, in Southern India. It enacts the mythological battle between the Goddess Kali/ Bhadrakali and the formidable demon Darika. It is a community ritual performed annually 'Bhadrakali temples/kavus' in the months after the s",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMudiyettu.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-18T16:04:18Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Mudiyettu is a consecrated Hindu temple ritual involving divine possession of the Kali performer, ritual fasting, and sacred powder kalam drawings. Performance of the central deity roles is restricted to traditional hereditary caste lineages within consecrated temple grounds.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/mudiyettu-india.json"
  },
- "fingerprint": "dc9b6b2d8f706b3d",
- "updated": "2026-12-18"
+ "fingerprint": "9af6d802c6e60c31",
+ "updated": "2026-12-19"
 }

@@ -1,0 +1,470 @@
+{
+ "slug": "topeng",
+ "name": "Topeng",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:24Z",
+ "researched_at": "2026-12-19T15:26:33Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned practitioner of traditional Indonesian dance-drama who balances deep ritual reverence with comedic, theatrical storytelling.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Topeng",
+   "tari topeng",
+   "wayang topeng",
+   "wayang gedog",
+   "atapukan"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Topeng",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Beneath the Painted Face: The Masked Theater of Java and Bali",
+     "This is Topeng. 9th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (25UcYRdxrE0)",
+     "Title card: Topeng · Indonesia · 9th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Indonesian masked dance predates Hindu-Buddhist arrivals, originating in native ceremonies that honored ancestor spirits and natural forces, as preserved in traditions such as the Dayak Hudoq harvest dance.",
+     "The earliest epigraphic record appears in Central Java on the 840 AD Jaha Inscription from the Medang Kingdom under Maharaja Sri Lokapala, which cites performers termed atapukan (mask dance), aringgit (shadow puppet show), and abanol (comedic art)."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Topeng functions both as sacred ritual and theatrical civic entertainment.",
+     "In religious contexts, dancers serve as interpreters of the gods and ancestor spirits, channeling spiritual protection, good fortune, and cosmic equilibrium.",
+     "Balinese temple rituals culminate in the appearance of Dalem Sidhakarya to seal the ceremony.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Arya-pementasan tari topeng Wotgali 2019.webm (https://upload.wikimedia.org/wikipedia/commons/2/25/Arya-pementasan_tari_topeng_Wotgali_2019.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performances can be executed by a single solo dancer (as in topeng pajegan) or by an ensemble.",
+     "Presentations typically open with an introductory suite of non-speaking full-mask characters where dancers demonstrate technical virtuosity through sharp martial poses (Topeng Kras), poised elegance (Topeng Manis), or the fragile steps of age and ascetism (Topeng Tua).",
+     "Movement relies on deliberate contrasts between grounded wide stances, precise head turns that orient the mask's gaze, and refined hand gestures.",
+     "Watch for Topeng Kras entrance, Topeng Tua movements, Dalem Sidhakarya rites."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (25UcYRdxrE0)",
+     "Captions name each signature move as it appears",
+     "Formation: Courtyard or open arena staging, moving between solo center-stage exhibitions, two-character comedic dialogues, and group ensemble formations."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Topeng is accompanied by the classical gamelan orchestra, with arrangements calibrated to punctuate the dancer's gestures, sudden stops, and dramatic transitions.",
+     "In Cirebon masked dances, the ensemble is dominated by drums and the bowed fiddle, setting a fluid tempo for graceful body articulation.",
+     "Listen for the gamelan, drum, fiddle, metal boot rings.",
+     "A dynamic Indonesian sonic atmosphere dominated by the shimmering percussive resonance of the gamelan, syncopated drum punctuation, and lyrical bowed fiddle lines, punctuated in specific folk variants by the rhythmic jingling of hundreds of metal boot rings."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear ornate regional attire corresponding to character status, ranging from royal silks and headdresses to grotesque or folk garments.",
+     "Masks are carved with precise symbolic features, color symbolism, and expressions.",
+     "Surakarta masks incorporate genuine hair or plant fibers for mustaches, while Yogyakarta masks utilize painted black features."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Historical accounts record King Hayam Wuruk of the 14th-century Majapahit Empire as a skilled mask dancer who performed wearing a golden mask.",
+     "In the 18th century, Sultan Hamengkubuwono I of Yogyakarta formalized the inclusion of topeng within wayang wong court performances.",
+     "Topeng manifests in diverse regional styles across Indonesia.",
+     "Topeng traces its lineage from indigenous pre-Hindu ancestor-spirit dances into courtly Medang and Majapahit dramatic arts, later diverging into royal palace genres and regional folk practices across Java, Bali, Madura, and Kalimantan."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Topeng is variant of Wayang Wong: Topeng mask dances form integrated segments of traditional Javanese wayang wong court dance-drama.",
+     "Topeng is sibling of Barong: Shares Balinese ritual contexts and mask performance lineages involving spiritual balance and protection.",
+     "Topeng is variant of Hudoq: An indigenous Dayak masked thanksgiving harvest dance honoring nature and crop protection in Kalimantan."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "In Balinese and traditional Indonesian practice, masks are tied to ancestral veneration and the interpretation of deities; the topeng pajegan ritual must be completed with the sacred Dalem Sidhakarya mask to finalize religious ceremonies and confer blessing and protection."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the ninth-century inscriptions of Central Java to Balinese temple courts, an actor explores how carved wooden masks channel ancestral spirits, royal lovers, and irreverent clowns.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "gamelan",
+   "drum",
+   "fiddle",
+   "metal boot rings"
+  ],
+  "vocal_style": "Spoken theatrical dialogue and comedic improvisation by half-masked narrators (penasar, punakawan) and singing in Betawi topeng.",
+  "musical_form": "Episodic accompaniment matching dramatic shifts between non-speaking royal dances, spoken comic scenes, combat sequences, and concluding ritual rites.",
+  "mood": [
+   "ceremonial",
+   "regal",
+   "dramatic",
+   "humorous",
+   "martial"
+  ],
+  "sound_description": "A dynamic Indonesian sonic atmosphere dominated by the shimmering percussive resonance of the gamelan, syncopated drum punctuation, and lyrical bowed fiddle lines, punctuated in specific folk variants by the rhythmic jingling of hundreds of metal boot rings.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Topeng (Indonesia). Instruments: gamelan, drum, fiddle, metal boot rings. Vocal style: Spoken theatrical dialogue and comedic improvisation by half-masked narrators (penasar, punakawan) and singing in Betawi topeng.. Form: Episodic accompaniment matching dramatic shifts between non-speaking royal dances, spoken comic scenes, combat sequences, and concluding ritual rites.. Mood: ceremonial, regal, dramatic, humorous, martial. It should sound like this: A dynamic Indonesian sonic atmosphere dominated by the shimmering percussive resonance of the gamelan, syncopated drum punctuation, and lyrical bowed fiddle lines, punctuated in specific folk variants by the rhythmic jingling of hundreds of metal boot rings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "25UcYRdxrE0",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers wear ornate regional attire corresponding to character status, ranging from royal silks and headdresses to grotesque or folk garments. Masks are carved with precise symbolic features, color symbolism, and expressions. Surakarta masks incorporate genuine hair or plant fibers for mustaches, while Yogyakarta masks utilize painted black features. In Magelang's folk Topeng Ireng, performers wear elaborate feather-adorned headdresses, tasseled skirts, and gladiator-style boots embedded with up to two hundred metallic rings. Balinese topeng utilizes full wooden masks for noble archetypes and jawless half-masks for speaking servants and clowns, staged in temple courtyards or performance arenas.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Batak_maskerdans_tijdens_een_dodenfeest_TMnr_60045322.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Batak_maskerdans_tijdens_een_dodenfeest_TMnr_60045324.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/COLLECTIE_TROPENMUSEUM_Batak_maskerdans_tijdens_een_dodenfeest_TMnr_60045322.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/COLLECTIE_TROPENMUSEUM_Batak_maskerdans_tijdens_een_dodenfeest_TMnr_60045322.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Batak_maskerdans_tijdens_een_dodenfeest_TMnr_60045322.jpg",
+    "description": "foto. Batak maskerdans tijdens een dodenfeest"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/COLLECTIE_TROPENMUSEUM_Batak_maskerdans_tijdens_een_dodenfeest_TMnr_60045324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c0/COLLECTIE_TROPENMUSEUM_Batak_maskerdans_tijdens_een_dodenfeest_TMnr_60045324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Batak_maskerdans_tijdens_een_dodenfeest_TMnr_60045324.jpg",
+    "description": "foto. Batak maskerdans tijdens een dodenfeest"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/COLLECTIE_TROPENMUSEUM_Wajang_topeng_voorstelling_TMnr_60008622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/COLLECTIE_TROPENMUSEUM_Wajang_topeng_voorstelling_TMnr_60008622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Wajang_topeng_voorstelling_TMnr_60008622.jpg",
+    "description": "Foto. Wajang topeng voorstelling"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/COLLECTIE_TROPENMUSEUM_Maskerdans_tijdens_de_zaaifeesten_van_de_Bahau_Dajaks_Boven-Mahakam_TMnr_60001698.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/COLLECTIE_TROPENMUSEUM_Maskerdans_tijdens_de_zaaifeesten_van_de_Bahau_Dajaks_Boven-Mahakam_TMnr_60001698.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "J. (Jean) Demmeni (Fotograaf/photographer). / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Maskerdans_tijdens_de_zaaifeesten_van_de_Bahau_Dajaks_Boven-Mahakam_TMnr_60001698.jpg",
+    "description": "Foto. Deze foto is gemaakt tijdens de Commissiereis naar Centraal-Borneo van A.W. Nieuwenhuis. Maskerdans tijdens de zaaifeesten van de Bahau Dajaks, Boven-Mahakam"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/COLLECTIE_TROPENMUSEUM_De_neushoornvogeldans_door_Batak_dansers_met_maskers_TMnr_10004574.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/COLLECTIE_TROPENMUSEUM_De_neushoornvogeldans_door_Batak_dansers_met_maskers_TMnr_10004574.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Tassilo Adam / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_De_neushoornvogeldans_door_Batak_dansers_met_maskers_TMnr_10004574.jpg",
+    "description": "Negatief. De neushoornvogeldans door Batak dansers met maskers"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/COLLECTIE_TROPENMUSEUM_Een_wajang_wong_voorstelling_bij_de_regent_van_Malang_TMnr_10017908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/56/COLLECTIE_TROPENMUSEUM_Een_wajang_wong_voorstelling_bij_de_regent_van_Malang_TMnr_10017908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Een_wajang_wong_voorstelling_bij_de_regent_van_Malang_TMnr_10017908.jpg",
+    "description": "Repronegatief. In Indonesië zijn verschillende dansuitvoeringen waarin het Ramayana als verhaallijn dient. Bijvoorbeeld de Kecak dans en de Wajang wong van Bali.\nWajang wong vindt zijn oorsprong in de laat 18e eeuw, begin 19e eeuw. De koning van Klungkung (Bali), genaamd Dalem Gede Kusumba vroeg zijn hofdansers een nieuw dansdrama te maken met het Ramayana als verhaallijn en de Koninklijk maskers "
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/COLLECTIE_TROPENMUSEUM_Gemaskerde_dansers_Karolanden_TMnr_10017909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b5/COLLECTIE_TROPENMUSEUM_Gemaskerde_dansers_Karolanden_TMnr_10017909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Tassilo Adam / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Gemaskerde_dansers_Karolanden_TMnr_10017909.jpg",
+    "description": "Negatief. Gemaskerde dansers, Karolanden."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Arya-pementasan tari topeng Wotgali 2019.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Arya-pementasan_tari_topeng_Wotgali_2019.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Aris riyanto / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Tari topeng.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Tari_topeng.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Catauaz / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:TarianTopengMalangan.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/TarianTopengMalangan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Ars-arsa / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "TRIP TO INDONESIA 1960s BALI TRAVELOGUE HOME MOVIE w/ BOROBUDUR, GUNUNG KAWI 87694",
+    "url": "https://archive.org/details/87694-bali-travelogue-film-mos",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "GongKetewel | Peliatan | LegongTopengSakral 2015-10-13",
+    "url": "https://archive.org/details/GongKetewelPeliatanLegongTopengSakral2015-10-13",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Intricately carved wooden masks reflecting contrasting archetypes of beauty, age, and grotesque farce.",
+   "Gamelan bronze gongs and kendang drums vibrating with rhythmic precision.",
+   "Gladiator boots strung with dozens of metal rings jingling across the ground in Magelang."
+  ],
+  "costume_notes": "Performers wear ornate regional attire corresponding to character status, ranging from royal silks and headdresses to grotesque or folk garments. Masks are carved with precise symbolic features, color symbolism, and expressions. Surakarta masks incorporate genuine hair or plant fibers for mustaches, while Yogyakarta masks utilize painted black features. In Magelang's folk Topeng Ireng, performers wear elaborate feather-adorned headdresses, tasseled skirts, and gladiator-style boots embedded with up to two hundred metallic rings. Balinese topeng utilizes full wooden masks for noble archetypes and jawless half-masks for speaking servants and clowns, staged in temple courtyards or performance arenas.",
+  "setting_notes": "Topeng functions both as sacred ritual and theatrical civic entertainment. In religious contexts, dancers serve as interpreters of the gods and ancestor spirits, channeling spiritual protection, good fortune, and cosmic equilibrium. Balinese temple rituals culminate in the appearance of Dalem Sidhakarya to seal the ceremony. Beyond ritual, topeng conveys philosophical lessons on leadership, love, and moral conduct, contrasting the sacred with the profane and beauty with caricature while engaging audiences through humor, current events, and local social commentary.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "109 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 109,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Topeng_dances",
+  "https://www.wikidata.org/wiki/Q1528272",
+  "https://fr.wikipedia.org/wiki/Danse_Topeng",
+  "https://de.wikipedia.org/wiki/Tari_Topeng"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "8dc319c4169254c585c181a4027f3d2f845c37255da7473a56ed4aff0c75898d",
+ "hero_checked": "pass"
+}

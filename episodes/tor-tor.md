@@ -1,6 +1,6 @@
 # Tor-Tor — episode pack
 
-*Status: withheld-chapters · built 2026-12-17 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; signature moves; notable figures; two or more connections
 
@@ -107,10 +107,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, side; tempo progression: slow; repetitions per step: about 8
-Cues: putar; sombah; mangurdot
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 7-8 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 8
+Cues: 7 8; 1 2 3 4 5 6 7 8; putar; sombah; mangurdot
 Common mistakes the studied teachers name: the teacher emphasizes that the body should not be stiff or overly dramatic, but rather fluid and controlled
 
 Sources (2): https://en.wikipedia.org/wiki/Tortor; https://www.wikidata.org/wiki/Q19748846

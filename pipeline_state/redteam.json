@@ -494,9 +494,84 @@
      "on": "2026-12-18"
     }
    ]
+  },
+  {
+   "id": "R34",
+   "what": "Micro-timing swing and rubato data for traditional steps",
+   "why": "A machine counting strictly to a rigid beat grid destroys the living feel of a danced tradition that breathes with the musician.",
+   "fill": "Audio analysis measuring actual millisecond deviations from the metronome beat across recorded elders, 0 of 1044 dances",
+   "count": "0 of 1044 dances measured for micro-timing",
+   "named_by": [
+    {
+     "chair": "keeper_of_a_tradition",
+     "part": "music",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "R35",
+   "what": "A rule for the sacred and the secular in rhythm",
+   "why": "The mentor may play a holy processional tune for a drunken tavern step, deeply offending the people who keep the dance.",
+   "fill": "Cultural consultation protocols embedded as a filter before song selection, 0 of 1044 dances",
+   "count": "0 of 1044 protected repertoires marked",
+   "named_by": [
+    {
+     "chair": "keeper_of_a_tradition",
+     "part": "music",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "R36",
+   "what": "The cultural protocols of silence and musical gaps",
+   "why": "In many dances, stopping the music or silence is a deliberate, meaningful step; a machine playing constantly will break the dance's soul.",
+   "fill": "Documentation of 'rest' periods and non-musicality as a formal dance element, validated by elders.",
+   "count": "0 of 1053 dances define silence as a step.",
+   "named_by": [
+    {
+     "chair": "keeper_of_a_tradition",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "R37",
+   "what": "The relationship between music's pitch and the dancer's height",
+   "why": "Elders know that music must be modulated to the singer or lead dancer's vocal range; a static recording forces unnatural movement.",
+   "fill": "A rule set for key transposition based on vocal or dancer anatomy.",
+   "count": "0 of 1053 dances have transposition guidelines.",
+   "named_by": [
+    {
+     "chair": "keeper_of_a_tradition",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "R38",
+   "what": "The social hierarchy of who is allowed to start the music",
+   "why": "A machine starting music unbidden ignores the elder or leader's authority, making the dance an empty exercise rather than a communal act.",
+   "fill": "A logic gate requiring human initiation or permission for music playback based on local hierarchy.",
+   "count": "0 of 1053 dances track initiation authority.",
+   "named_by": [
+    {
+     "chair": "keeper_of_a_tradition",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-19"
+    }
+   ]
   }
  ],
- "last_id": 33,
+ "last_id": 38,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -569,6 +644,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-18",
    "who": "A physical therapist specialized in proprioceptive training for the blind."
+  },
+  {
+   "by": "keeper_of_a_tradition",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-19",
+   "who": "A village musician who plays for the dancers."
   }
  ],
  "said_to_be_wrong": [
@@ -579,7 +660,7 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "turn": 7,
+ "turn": 8,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -587,6 +668,7 @@
   "older_beginner": 1,
   "wheelchair_dancer": 1,
   "deaf_learner": 1,
-  "blind_learner": 1
+  "blind_learner": 1,
+  "keeper_of_a_tradition": 1
  }
 }

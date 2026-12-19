@@ -1,6 +1,6 @@
 # Tamborito — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -81,7 +81,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Listen for the repicador drum to sound three knocks to enter the circle
 NARRATION: Woman performs three curtseys (quiebres) ending in a torso twirl
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (clapping twice to a measure).
+NARRATION: Count: 1-2-3-4. The meter is 2/4 (clapping twice to a measure).
 NARRATION: Rhythm pattern: Audience handclaps twice per measure against staccato caja strokes and high-pitched repicador accents over a deep repujador bass pattern..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,10 +123,10 @@ NARRATION: Step 1: Listen for the repicador drum to sound three knocks to enter 
 NARRATION: Step 2: Woman performs three curtseys (quiebres) ending in a torso twirl
 NARRATION: Footwork from the sources: Shuffling steps across the floor inside the performance circle.
 NARRATION: Drill: Practice clapping twice per measure in cadence with a 2/4 drum beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Man performs three kneels (golpes magistrales) facing his partner
@@ -134,7 +134,7 @@ NARRATION: Step 4: Execute continuous shuffling steps in a circular courtship pa
 NARRATION: Drill: Perform three crisp curtseys (quiebres) ending in a tight spin.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (clapping twice to a measure).
+NARRATION: Count: 1-2-3-4. The meter is 2/4 (clapping twice to a measure).
 NARRATION: Rhythm pattern: Audience handclaps twice per measure against staccato caja strokes and high-pitched repicador accents over a deep repujador bass pattern..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,10 +195,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Woman holds and maneuvers pollera skirt ruffles; man holds arms in protective positions
 NARRATION: Drill: Practice steady foot shuffling while keeping torso upright.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: quiebres: Three curtseys performed by the female dancer upon hearing three drum knocks, ending in a body twirl.
@@ -207,7 +207,7 @@ NARRATION: Drill: Skirt manipulation drill: sweeping pollera ruffles rhythmicall
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Male-female couple dancing within a circular ring formed by spectators.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (clapping twice to a measure).
+NARRATION: Count: 1-2-3-4. The meter is 2/4 (clapping twice to a measure).
 NARRATION: Rhythm pattern: Audience handclaps twice per measure against staccato caja strokes and high-pitched repicador accents over a deep repujador bass pattern..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,10 +269,10 @@ NEEDS: tempo
 NARRATION: Step 1: Execute continuous shuffling steps in a circular courtship path
 NARRATION: Step 2: Woman holds and maneuvers pollera skirt ruffles; man holds arms in protective positions
 NARRATION: Drill: React to repicador three-knock cues for immediate entrance and exit signals.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: quiebres: Three curtseys performed by the female dancer upon hearing three drum knocks, ending in a body twirl.
@@ -281,7 +281,7 @@ NARRATION: Drill: Improvise spatial courtship path within a compact crowd circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Male-female couple dancing within a circular ring formed by spectators.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: un dos; marcar y uno dos tres cuatro; siempre la sonrisa
 
 Sources (5): https://en.wikipedia.org/wiki/Tamborito; https://www.wikidata.org/wiki/Q6138499; https://es.wikipedia.org/wiki/Tamborito; https://it.wikipedia.org/wiki/Tamborito; https://archive.org/details/ERIC_ED342705

@@ -1,0 +1,112 @@
+{
+ "youtube_id": "wF11N6JQBK8",
+ "slug": "schottische-bohemia",
+ "dance": "Schottische",
+ "title": "YouTube   Learn how to Dance the Sweetheart Schottische !",
+ "channel": "jean claude DENIS",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-19T17:42:35Z",
+ "url": "https://www.youtube.com/watch?v=wF11N6JQBK8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the steps alongside a partner while verbally counting and explaining the sequence. He breaks down the routine into manageable counts and demonstrates it clearly from the front.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces himself and his partner and the lesson"
+   },
+   {
+    "t": "0:10",
+    "segment": "breakdown",
+    "note": "Teacher walks through the Sweetheart Schottische steps with counts"
+   },
+   {
+    "t": "1:19",
+    "segment": "other",
+    "note": "Clips of people dancing at a social event"
+   }
+  ],
+  "counting_scheme": "1-2-3-brush",
+  "cues": [
+   "step brush",
+   "step cross",
+   "brush"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Sweetheart Schottische",
+    "counts": "1-2-3-brush",
+    "description": "Step-close-step-brush sequence followed by cross steps and turns"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting along with the movement",
+    "Demonstrating with a partner"
+   ],
+   "what_hinders": [
+    "Lighting and grainy video quality make footwork hard to see"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "We start out with a grapevine going to our left."
+   },
+   {
+    "t": "0:30",
+    "text": "Notice the hand is up here because we're getting ready to turn the lady."
+   },
+   {
+    "t": "0:50",
+    "text": "Now we need to reset so we're just going to get two more beats."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Instructor standing next to partner in front of the camera, introducing the lesson.",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot placement due to graininess",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 10,
+    "end_s": 35,
+    "topic": "movement",
+    "observation": "Couple performing side-to-side grapevines and turns together.",
+    "viewpoint": "front",
+    "cannot_infer": "precise weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching the couple dance directly with a partner from the start while verbally counting every step."
+ },
+ "attempts": 1
+}

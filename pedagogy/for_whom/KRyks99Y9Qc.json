@@ -31,6 +31,26 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-18"
+  },
+  {
+   "start": 600,
+   "end": 999,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 2,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any instruction on equipment, safety warnings against pain, or pacing guidelines.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said to anyone",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-19"
   }
  ],
  "moves": [
@@ -88,10 +108,32 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "10:26",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher tells learners they can lie on the ground if that is what they need.",
+   "cue": "You can lay on the ground if that's what you need",
+   "case": "These learners are lying down on the ground.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "15:02",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher tells learners to find a posture that is comfortable for them, giving options like child's pose, shavasana, or seated meditation.",
+   "cue": "find a posture that is comfortable for you",
+   "case": "These learners are finishing their dance meditation practice.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 999,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "guided dance meditation for emotional release"

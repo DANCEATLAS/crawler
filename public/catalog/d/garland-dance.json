@@ -224,7 +224,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -232,20 +232,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -254,13 +242,55 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "vQlL9VKUJXM",
+   "url": "https://www.youtube.com/watch?v=vQlL9VKUJXM",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoors on a paved area, likely a street or parking lot, with an audience watching",
+    "dancers": "8 men, in a group",
+    "formation_and_space": "a circle, moving in a clockwise direction",
+    "posture": "upright torso, knees slightly bent, weight on the balls of the feet",
+    "footwork": "a rhythmic, repetitive stepping pattern, with feet lifting and landing on the beat; the exact nature of the steps is obscured by the camera angle and distance",
+    "arms_and_hands": "arms are held up, holding large, decorated, circular garlands that are connected to the other dancers' garlands",
+    "hips_and_torso": "the torso remains relatively still, with some slight swaying as the dancers move",
+    "partnering": "the dancers are connected by the garlands they hold, moving as a single unit",
+    "levels_jumps_turns": "the dancers maintain a consistent level, with no jumps or floor work; they turn as they move in the circle",
+    "costume_and_props": "the dancers are wearing white shirts, black trousers with red and white striped sashes, and white hats; they are holding large, decorated, circular garlands",
+    "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the camera angle and distance",
+    "music_heard": {
+     "instruments": [
+      "brass band"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the dancers move in a circle, holding their garlands high, and stepping in a rhythmic, synchronized manner"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -270,6 +300,6 @@
   "polished": false,
   "file": "episodes/garland-dance.json"
  },
- "fingerprint": "50bd92b409d14617",
- "updated": "2026-12-18"
+ "fingerprint": "0810c3b4e69e2d3d",
+ "updated": "2026-12-19"
 }

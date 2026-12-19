@@ -1,0 +1,141 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "tapping steps back and forth across a spear (Rio Grande do Sul); short steps (Bahia)",
+      "formation_and_space": "cyclical movements (Bahia); linear challenge over a spear (Rio Grande do Sul)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "competitive challenge",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Tapping steps back and forth across a four-foot wooden stick on the floor.",
+          "name": "Spear challenge"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Touching the spear during the Rio Grande do Sul challenge."
+    },
+    "music_profile": {
+      "instruments": [
+        "bass drum",
+        "triangle",
+        "cymbals",
+        "violins",
+        "violas",
+        "accordions",
+        "guitar",
+        "percussion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "rhythmic",
+        "competitive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music varies by region: Portuguese versions use a percussion-heavy ensemble with strings and accordions, while Bahian versions emphasize strong drum rhythms and call-and-response strings.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Tapping steps back and forth across a spear (Rio Grande do Sul variant)"
+      ],
+      "formation": "Individual challenge (Rio Grande do Sul); cyclical (Bahia).",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "0f1708ca619ae24632cc1269408eb063325af0b71523ddd99c608fa8857b0f10",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns for the Portuguese Chula? Evidence needed: Ethnographic studies or dance manuals focusing on Northern Portuguese folk traditions."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:chula-portugal",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Chula",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "57f76a7d789137fc",
+      "next_evidence": "Ethnographic studies or dance manuals focusing on Northern Portuguese folk traditions.",
+      "question": "What are the specific footwork patterns for the Portuguese Chula?",
+      "source": "https://en.wikipedia.org/wiki/Chula_(music)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only describe the instrumentation and rhythm for the Portuguese variant, leaving the movement profile incomplete."
+    }
+  ],
+  "research_file": "research_results/chula-portugal.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "chula-portugal",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chula_(music)",
+    "https://www.wikidata.org/wiki/Q5116077"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -554,6 +554,162 @@
  },
  "lessons": [
   {
+   "youtube_id": "OB3OZ2fFJEo",
+   "url": "https://www.youtube.com/watch?v=OB3OZ2fFJEo",
+   "title": "TUTORIAL ZAPIN MELAYU JOHOR | #zapin #ZapinJohor |  Cikgu Sany",
+   "channel": "Cikgu Sany",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title and introduction of Cikgu Sany"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "context",
+     "note": "History and background of Zapin Melayu Johor"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Structure of Zapin Melayu Johor"
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "Gerak Taksim demonstration"
+    },
+    {
+     "t": "2:26",
+     "seconds": 146,
+     "segment": "breakdown",
+     "note": "Les demonstration"
+    },
+    {
+     "t": "2:53",
+     "seconds": 173,
+     "segment": "breakdown",
+     "note": "Gerak Asas"
+    },
+    {
+     "t": "3:22",
+     "seconds": 202,
+     "segment": "breakdown",
+     "note": "Gerak Tapak"
+    },
+    {
+     "t": "4:16",
+     "seconds": 256,
+     "segment": "breakdown",
+     "note": "Gerak Pusar Belanak Besar"
+    },
+    {
+     "t": "4:48",
+     "seconds": 288,
+     "segment": "breakdown",
+     "note": "Gerak Kopak"
+    },
+    {
+     "t": "5:14",
+     "seconds": 314,
+     "segment": "breakdown",
+     "note": "Gerak Wainab"
+    },
+    {
+     "t": "6:03",
+     "seconds": 363,
+     "segment": "music_practice",
+     "note": "Ulangkaji Gerakan with music accompaniment"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gerak Taksim",
+     "counts": "1-8",
+     "description": "Introductory movement sequence"
+    },
+    {
+     "name": "Les",
+     "counts": "1-8",
+     "description": "Transition movement"
+    },
+    {
+     "name": "Gerak Asas",
+     "counts": "1-8",
+     "description": "Basic movement sequence"
+    },
+    {
+     "name": "Gerak Tapak",
+     "counts": "1-8",
+     "description": "Footwork movement"
+    },
+    {
+     "name": "Gerak Pusar Belanak Besar",
+     "counts": "1-8",
+     "description": "Turning movement sequence"
+    },
+    {
+     "name": "Gerak Kopak",
+     "counts": "1-8",
+     "description": "Kopak transition movement"
+    },
+    {
+     "name": "Gerak Wainab",
+     "counts": "1-8",
+     "description": "Closing wainab movement"
+    }
+   ],
+   "cues": [
+    "Sedia",
+    "Maju 1 x 8",
+    "Undur 1 x 8",
+    "Gerak Asas 1 x 8"
+   ],
+   "teacher_style": "The teacher breaks down the Zapin dance systematically by introducing historical context, structural parts, and specific movement sections. He demonstrates each step clearly using counts and visual overlays.",
+   "distinctive_method": "Using picture-in-picture foot position insets alongside the main demonstration to clarify foot placement during counts.",
+   "what_works": [
+    "Clear title screens for each section",
+    "Visual insets showing foot positions",
+    "Step-by-step count-based instruction"
+   ],
+   "what_hinders": [
+    "Lack of spoken audio instruction during movement"
+   ],
+   "evidence": [
+    {
+     "start_s": 137,
+     "end_s": 152,
+     "topic": "movement",
+     "observation": "Instructor performs Gerak Taksim facing front with numbered on-screen counts",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 298,
+     "end_s": 312,
+     "topic": "teaching",
+     "observation": "Inset video showing close-up of foot position while full body is shown in back and front view",
+     "viewpoint": "front",
+     "cannot_infer": "subtle ankle adjustments",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "juQOrIFBw2w",
    "url": "https://www.youtube.com/watch?v=juQOrIFBw2w",
    "title": "JOM BELAJAR : ASAS TARI GERAK ZAPIN",
@@ -803,6 +959,6 @@
   "polished": false,
   "file": "episodes/zapin.json"
  },
- "fingerprint": "86100f18cc0bc489",
- "updated": "2026-12-02"
+ "fingerprint": "f2de8d0c74e91fcc",
+ "updated": "2026-12-19"
 }

@@ -1,0 +1,141 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Wielding replica spears and shields",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic, high-impact, includes leaping",
+      "formation_and_space": "Linear ranks",
+      "hips_and_torso": "Strong, controlled, athletic",
+      "levels_and_jumps": "High jumps are a signature element",
+      "partnering": "not described in sources",
+      "posture": "Upright, alert, warrior-like",
+      "signature_moves": [
+        {
+          "description": "A spectacular form of high jump.",
+          "name": "Gusimbuka"
+        }
+      ],
+      "tempo_feel": "Energetic and rhythmic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Ingoma drums",
+        "Lulunga (eight-stringed harp)",
+        "Traditional horns"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "triumphant",
+        "hypnotic",
+        "powerful"
+      ],
+      "musical_form": "Drum ensemble with melodic harp interludes",
+      "reference_recordings": [],
+      "rhythm_pattern": "Strong, hypnotic set of rhythms provided by drum ensembles",
+      "sound_description": "A powerful, percussive soundscape driven by 7-9 drums, punctuated by the melodic, plucked strings of the lulunga and the resonance of traditional horns.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Chanted poems of triumph"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Line formation",
+        "Rhythmic marching",
+        "Spear and shield coordination",
+        "Athletic leaping (gusimbuka)"
+      ],
+      "formation": "Linear ranks representing battlefield positions",
+      "level_notes": "Requires high physical fitness and coordination",
+      "rhythm": "Strong, hypnotic drum-led rhythm"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "1310e7ba9b23fce356ffae20d6098838e8a51ce3c8f62b0bcda9ba49209239e5",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns (time signatures) used by the ingoma drum ensembles? Evidence needed: Ethnomusicological study of Rwandan drum rhythms."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there high-resolution instructional videos available for the gusimbuka jump to ensure safety? Evidence needed: Professional dance documentation or training manuals."
+    ]
+  },
+  "id": "atlas:intore-rwanda",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Intore",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "22866d2fa0c26f89",
+      "next_evidence": "Ethnomusicological study of Rwandan drum rhythms.",
+      "question": "What are the specific rhythmic patterns (time signatures) used by the ingoma drum ensembles?",
+      "source": "https://ich.unesco.org/en/RL/02129",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow for accurate musical recreation and teaching."
+    },
+    {
+      "domain": "video",
+      "id": "11a85f6feadfd74a",
+      "next_evidence": "Professional dance documentation or training manuals.",
+      "question": "Are there high-resolution instructional videos available for the gusimbuka jump to ensure safety?",
+      "source": "https://fr.wikipedia.org/wiki/Intore",
+      "status": "candidate_unreviewed",
+      "why_needed": "To prevent injury during training."
+    }
+  ],
+  "research_file": "research_results/intore-rwanda.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "intore-rwanda",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Intore",
+    "https://www.wikidata.org/wiki/Q22039472",
+    "https://es.wikipedia.org/wiki/Intore",
+    "https://fr.wikipedia.org/wiki/Intore",
+    "https://ich.unesco.org/en/RL/02129"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -1,0 +1,152 @@
+{
+ "slug": "gwoka",
+ "version": 4,
+ "fingerprint": "80ca1f51e536a2d3",
+ "asked_at": "2026-12-19T18:36:29Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "kind": "encyclopedia",
+   "chars": 7084
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gwoka",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gwoka",
+   "kind": "encyclopedia",
+   "chars": 798
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00991",
+   "kind": "register",
+   "chars": 1424
+  },
+  {
+   "url": "https://doi.org/10.4000/transposition.3468",
+   "kind": "study",
+   "chars": 1922,
+   "index": "doaj",
+   "title": "La notion de patrimoine immatériel comme outil de contournement de l’État : enjeux et ambiguïtés de la fabrique patrimoniale du gwoka en Guadeloupe"
+  },
+  {
+   "url": "https://hal.science/hal-03193407v1",
+   "kind": "study",
+   "chars": 1016,
+   "index": "hal",
+   "title": "Jérôme Camal : Creolized Aurality, Guadeloupean Gwoka and Post Colonial Politics"
+  },
+  {
+   "url": "https://hal.science/hal-02308865v1",
+   "kind": "study",
+   "chars": 1047,
+   "index": "hal",
+   "title": "LE VOISEMENT DANS LE GWOKA : ENTRE LE PARLÉ ET LE CHANTÉ"
+  },
+  {
+   "url": "https://univ-guyane.hal.science/hal-04363164v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Balade Guadeloupéenne"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Gwoka originated in the seventeenth century during the transatlantic slave trade on Guadeloupean plantations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Enslaved Africans developed bouladjèl vocal percussion because drum playing was prohibited by the Code Noir.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ensemble features the larger boula drum maintaining the foundation while the makè drum improvises with the dancer.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional Gwoka incorporates seven fundamental rhythms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gwoka is danced and played within a communal circle named the lawonn, leaving the center open for soloists.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gwoka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gwoka was formally inscribed on the UNESCO Intangible Cultural Heritage Representative List on 26 November 2014.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gwoka",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gwoka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El gwoka guadalupeño fue designado como Patrimonio Cultural Inmaterial de la Humanidad por la Unesco el 26 de noviembre de 2014."
+    },
+    {
+     "source": "https://doi.org/10.4000/transposition.3468",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "Paris, November 26, 2014: Guadeloupe gwoka is inscribed on the Representative List (RL) of the UNESCO Convention for safeguarding Intangible Cultural Heritage (ICH)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lawyer and activist Félix Cotellon created the Festival de Gwoka Sentann in Sainte-Anne in 1988.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gwo_ka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The makè drum tracks the dancer who enters the circle with specific improvisational phrases.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gwoka",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 2,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 3,
+  "eric": 0
+ }
+}

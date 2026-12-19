@@ -262,7 +262,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -270,16 +270,55 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "LCeAAf2XEcU",
+   "url": "https://www.youtube.com/watch?v=LCeAAf2XEcU",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor, public performance",
+    "dancers": "group of men",
+    "formation_and_space": "lines",
+    "posture": "torso upright, knees bent, weight low",
+    "footwork": "rhythmic stepping, cannot see feet clearly",
+    "arms_and_hands": "holding wooden paddles, moving them in unison",
+    "hips_and_torso": "torso remains relatively still, focus on arm movements",
+    "partnering": "none",
+    "levels_jumps_turns": "no jumps or turns, low level",
+    "costume_and_props": "traditional Tongan attire, including skirts made of leaves, and wooden paddles",
+    "cannot_infer": "low resolution makes it difficult to see specific footwork or subtle movements",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "dancers move in unison, holding and manipulating wooden paddles while stepping rhythmically"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -289,6 +328,6 @@
   "polished": false,
   "file": "episodes/meetuupaki-tonga.json"
  },
- "fingerprint": "6d1fa24ff4d5557c",
- "updated": "2026-12-18"
+ "fingerprint": "a1d9fd2fcdfc2315",
+ "updated": "2026-12-19"
 }

@@ -1,0 +1,70 @@
+{
+ "youtube_id": "kM-eJ42lmGE",
+ "slug": "galliard",
+ "dance": "Galliard",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:53:59Z",
+ "url": "https://www.youtube.com/watch?v=kM-eJ42lmGE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor bare white room with a smooth gray floor",
+  "dancers": "one couple, a man and a woman",
+  "formation_and_space": "facing each other, moving side to side and traveling around the room in a circular path while holding hands",
+  "posture": "upright torso, erect posture, knees slightly bending with springy steps and soft landings",
+  "footwork": "springy steps alternating with small hops, leg extensions and kicks forward on beats, stepping in sequence",
+  "arms_and_hands": "holding inside hands extended between them, free arms swaying naturally or held slightly out at sides",
+  "hips_and_torso": "torso remains upright and stable with minimal hip movement",
+  "partnering": "holding hands while stepping and turning around each other",
+  "levels_jumps_turns": "low hops and small jumps off the floor, graceful turns and pivots facing each other",
+  "costume_and_props": "woman wears a green dress over a white blouse and bodice; man wears a white blouse, brown breeches, white stockings, and dark shoes; no props",
+  "cannot_infer": "exact foot placement details and precise weight distribution are obscured by distance and angle",
+  "music_heard": {
+   "instruments": [
+    "keyboard / harpsichord"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 10,
+    "end_s": 25,
+    "what": "dancers spring lightly and extend one leg forward into a kick while facing each other"
+   },
+   {
+    "start_s": 30,
+    "end_s": 40,
+    "what": "couple circles each other with small rhythmic hops and springy steps"
+   },
+   {
+    "start_s": 50,
+    "end_s": 65,
+    "what": "coordinated small jumps and leg extensions while holding hands and shifting position"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:01Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple performing Renaissance-style galliard steps to harpsichord music.",
+    "why": "The description of springy steps, hops, leg extensions, and the harpsichord music aligns with the athletic, five-step cadence characteristic of the Renaissance galliard.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

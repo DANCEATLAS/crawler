@@ -1,0 +1,188 @@
+{
+ "slug": "lakalaka",
+ "version": 4,
+ "fingerprint": "fdbbc82077dbefe8",
+ "asked_at": "2026-12-19T18:38:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lakalaka",
+   "kind": "encyclopedia",
+   "chars": 7072
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Lakalaka",
+   "kind": "encyclopedia",
+   "chars": 1065
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Lakalaka",
+   "kind": "encyclopedia",
+   "chars": 1208
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Lakalaka",
+   "kind": "encyclopedia",
+   "chars": 2565
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lakalaka",
+   "kind": "encyclopedia",
+   "chars": 755
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00072",
+   "kind": "register",
+   "chars": 1877
+  },
+  {
+   "url": "https://hal.science/hal-00632805v1",
+   "kind": "study",
+   "chars": 1677,
+   "index": "hal",
+   "title": "Transmission de la danse et changement social: un exemple tongien"
+  },
+  {
+   "url": "https://hal.science/hal-00488102v1",
+   "kind": "study",
+   "chars": 1868,
+   "index": "hal",
+   "title": "Lakalaka et tourisme: les recontextualisations d'une forme de poésie dansée à Tonga"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Lakalaka is considered the national dance of Tonga and part of intangible human heritage.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lakalaka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The modern Lakalaka developed from the ancient me'elaufola dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lakalaka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was revitalised in the late 19th century by Tuku'aho of Tatakamotonga.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lakalaka",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00072",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "The tradition developed in the nineteenth century and, thanks to the continuous transmission and the patronage of the royal family, it underwent a revival in the twentieth century."
+    }
+   ]
+  },
+  {
+   "text": "The creative leader of a Lakalaka is the punake who writes lyrics, selects music, and choreographs movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lakalaka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performers in the dance stand in gender-divided rows with men on the right and women on the left.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lakalaka",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Lakalaka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Durante unos treinta minutos varios centenares de personas danzan en ritmo en dos grupos, los hombres a la derecha y las mujeres a la izquierda."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The central position between gender rows is known as the vahenga and is reserved for high-ranking nobility.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lakalaka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A reigning Tongan king or queen can never participate as a dancer.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lakalaka",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Lakalaka",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Um rei ou rainha nunca pode dançar."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lakalaka is a living dance tradition with new compositions created regularly.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lakalaka",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00072",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "However, over the past few decades, the number of performances has, diminished and young composers tend to recycle the existing repertory rather than create new compositions."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 2,
+  "otherwise": 2,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Lakalaka",
+   "quote": "El lakalaka es la danza tradicional nacional de Tonga practicada durante las ceremonias importantes como la coronación del rey y el aniversario de la constitución. « Lakalaka, danzas y discursos cantados de Tonga »  fue nombrada en 2003 y d",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Lakalaka",
+   "quote": "La tradición surgió en el siglo XIX a partir de la danza me'elaufola.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/RL/00072",
+   "quote": "The creative force behind the performance is the punake who is at the same time poet, composer, choreographer and performance director.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Lakalaka",
+   "quote": "entre los hombres y las mujeres se sitúa el vahenga, una persona de alto rango que viste a menudo un traje único.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 2,
+  "eric": 0
+ }
+}

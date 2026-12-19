@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
+  "held": 3,
   "one_witness": 6,
-  "missing": 21
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -50,9 +50,10 @@
    "witnesses": [
     "the teacher As Irmãs Frill, in a filmed lesson",
     "the teacher Dança de Salão Online, in a filmed lesson",
+    "the teacher Espaço Cultural Dance Mais, in a filmed lesson",
     "the teacher JEBLACK, in a filmed lesson"
    ],
-   "count": 4,
+   "count": 8,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -104,6 +105,7 @@
    "witnesses": [
     "the teacher As Irmãs Frill, in a filmed lesson",
     "the teacher Dança de Salão Online, in a filmed lesson",
+    "the teacher Espaço Cultural Dance Mais, in a filmed lesson",
     "the teacher JEBLACK, in a filmed lesson"
    ]
   },
@@ -160,14 +162,14 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
-     "call": "1-2-3-4",
-     "teachers": 1
+     "call": "1-2-3-4-5-6-7-8",
+     "teachers": 2
     },
     {
-     "call": "1-2-3-4-5-6-7-8",
+     "call": "1-2-3-4",
      "teachers": 1
     }
    ],
@@ -179,7 +181,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "People saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music",
+     "teacher": "Espaço Cultural Dance Mais"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -203,5 +214,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

@@ -1,0 +1,114 @@
+{
+ "slug": "kolkali",
+ "version": 4,
+ "fingerprint": "69fa825c900212ab",
+ "asked_at": "2026-12-19T18:38:20Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kolkali",
+   "kind": "encyclopedia",
+   "chars": 1483
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 3821
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kolkali is a folk art performed in Malabar region of Kerala, India.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolkali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance performers move in a circle, striking small sticks and keeping rhythm with special steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolkali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The actual kolkali is almost at verge of extinction and Thekkan Koladi is still alive",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolkali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is a muslim art form in kerala",
+   "stands_on": "https://www.wikidata.org/wiki/Q3595225",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The marriage dance of Lakshadweep is called Kolkali. It is performed by men only.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is a vigorous dance in which dancers wield two feet long sticks and move in circular formation attacking and defending with the sticks.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Small cymbals and smaller kind of Chenda, the drum provide the percussion music for the dance.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "It is a vigorous dance in which dancers wield two feet long sticks and move in circular formation attacking and defending with the sticks.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Kolkali",
+   "quote": "The dance performers move in a circle, striking small sticks and keeping rhythm with special steps.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Kolkali",
+   "quote": "The accompanying music gradually rises in pitch and the dance reaches its climax.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "youtube_id": "pjJTBYIoQHA",
+ "slug": "innaby",
+ "dance": "Innaby",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:01:32Z",
+ "url": "https://www.youtube.com/watch?v=pjJTBYIoQHA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoors in a room with curtains and a dining table",
+  "dancers": "one female solo dancer",
+  "formation_and_space": "solo dancer moving in place and turning on a wooden floor",
+  "posture": "upright torso, soft knees",
+  "footwork": "small stepping and turning steps on the balls of the feet",
+  "arms_and_hands": "arms held out at shoulder height with expressive wrist and finger movements, often framing the head or extended sideways",
+  "hips_and_torso": "minimal hip movement with upright torso and gentle turns",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent spinning turns on the spot",
+  "costume_and_props": "red embroidered long-sleeved dress with matching headpiece and draped veil",
+  "cannot_infer": "exact foot placement due to long dress covering feet and low frame rate",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "drum"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 29,
+    "end_s": 35,
+    "what": "continuous graceful spin with one arm raised high and the other extended sideways"
+   },
+   {
+    "start_s": 104,
+    "end_s": 110,
+    "what": "spinning with arms outstretched and wide dress flaring"
+   },
+   {
+    "start_s": 140,
+    "end_s": 146,
+    "what": "head tilt with one hand raised near the crown and torso shifting weight while turning"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:35Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a solo performance of the traditional Azerbaijani Innaby dance",
+    "why": "The dancer's movements, traditional attire, and the title match the characteristics of the Azerbaijani Innaby folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

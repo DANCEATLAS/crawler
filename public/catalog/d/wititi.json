@@ -458,6 +458,116 @@
  },
  "lessons": [
   {
+   "youtube_id": "QNnp1abD1Rg",
+   "url": "https://www.youtube.com/watch?v=QNnp1abD1Rg",
+   "title": "Como bailar Wititi de forma fácil | La danza del amor | Grupo de Danza 🔥\"Fuego Latino\"🔥",
+   "channel": "Yohan Hilpa Pérez",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction of the group Fuego Latino from Camaná"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "context",
+     "note": "Explanation of the musical structure of Wititi (trumpet and bajo)"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "full_demo",
+     "note": "Demonstration of Wititi with music and on-screen beat counter"
+    },
+    {
+     "t": "2:14",
+     "seconds": 134,
+     "segment": "breakdown",
+     "note": "Step-by-step tutorial of the basic steps"
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "recap",
+     "note": "Final encouraging remarks and group dance practice"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pequeños trotes",
+     "counts": "1-2-3-4",
+     "description": "Small trots without lifting the feet off the floor."
+    },
+    {
+     "name": "Coqueteo",
+     "counts": "1-2-3-4",
+     "description": "Shoulder and arm movement representing courtship."
+    },
+    {
+     "name": "Paso de la vuelta",
+     "counts": "1-2-3-4",
+     "description": "Turning step performed in pairs."
+    }
+   ],
+   "cues": [
+    "Pequeños trotes sin despegar el pie",
+    "El coqueteo con los hombros",
+    "Paso de la vuelta"
+   ],
+   "images": [
+    "la danza del amor"
+   ],
+   "teacher_style": "The instructor explains the musical structure and breaks down basic steps sequentially with a supportive group. They use counting beats and verbal cues to guide learners through footwork and upper body posture.",
+   "distinctive_method": "Breaking down the dance explicitly by musical instrumentation, separating trumpet and bass sections with visual count overlays.",
+   "what_works": [
+    "Clear visual breakdown of footwork close-up",
+    "On-screen timing indicators matching trumpet and bass sections"
+   ],
+   "what_hinders": [
+    "Limited alternate angles during the instructional breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Three instructors standing in front of a plain wall, introducing the dance tutorial.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement during introduction",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 34,
+     "end_s": 107,
+     "topic": "movement",
+     "observation": "A dancer in traditional costume performing steps with on-screen counter indicating bajo beats.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "floor texture and exact weight shifts",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 214,
+     "end_s": 225,
+     "topic": "teaching",
+     "observation": "Instructor showing close-up of feet performing small trots on tiled flooring.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "shoe sole traction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "p55EVBRiWsU",
    "url": "https://www.youtube.com/watch?v=p55EVBRiWsU",
    "title": "Tutorial de \"El Wititi\"",
@@ -658,6 +768,6 @@
   "polished": false,
   "file": "episodes/wititi.json"
  },
- "fingerprint": "cbfc30ee82091cd6",
- "updated": "2026-12-06"
+ "fingerprint": "d1cb06b734608395",
+ "updated": "2026-12-19"
 }

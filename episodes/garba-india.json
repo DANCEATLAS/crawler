@@ -2,7 +2,7 @@
  "slug": "garba-india",
  "name": "Garba",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:36Z",
+ "built_at": "2026-12-19T18:28:23Z",
  "researched_at": "2026-11-30T23:29:27Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -357,23 +357,28 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
    "tempo progression: slow → full",
-   "repetitions per step: about 2"
+   "repetitions per step: about 4"
   ],
   "cues": [
    "right left right right",
    "left right left left",
    "1-2-3-4",
-   "5-6-7-8"
+   "5-6-7-8",
+   "1 and 2 and 3 and 4",
+   "step turn step turn"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "putting the foot back on the wrong count"
+  ],
   "segment_order": [
+   "intro",
    "count_in",
    "breakdown",
    "music_practice"
@@ -403,6 +408,31 @@
     "name": "Step 5",
     "counts": "1-2-3-4",
     "description": "A step involving a turn and arm movements."
+   },
+   {
+    "name": "Step 1",
+    "counts": "1-2-3-4",
+    "description": "Step right leg out and tap left toe, then alternate."
+   },
+   {
+    "name": "Step 2",
+    "counts": "1-2-3-4",
+    "description": "Step right leg forward and back with body framing to the side."
+   },
+   {
+    "name": "Step 3",
+    "counts": "1 to 8",
+    "description": "Travel to the sides with alternating arm positions."
+   },
+   {
+    "name": "Step 4",
+    "counts": "1-2",
+    "description": "Step forward and backward pushing hips out."
+   },
+   {
+    "name": "Step 5",
+    "counts": "1-2-3-4",
+    "description": "Step and turn on alternating counts."
    }
   ]
  },
@@ -422,6 +452,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "146f1b767546b56fc1db8f33027d0e3721d8b1e13dbdf9227e1725639973b86a",
+ "input_fingerprint": "50b146ec5c776d520a1e95ecfb2107ada6bd230c1ae3d649069ab08c9a2ac351",
  "hero_checked": "pass"
 }

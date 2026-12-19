@@ -1,0 +1,137 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two large groups of people, typically men and women on opposite sides in a village square",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tara",
+        "tbel",
+        "naqus"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "celebratory",
+        "spiritual",
+        "communal",
+        "ecstatic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Éditions Musée de l'Homme-CNRS",
+          "title": "Berbères du Maroc \"Ahwach\""
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Two large groups of people, typically men and women on opposite sides",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "7d9136c4f9e6f89ea54b3604ef307aefa040d80b2201f9aee7cba08ab7fe0e67",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific step counts and footwork patterns used by male and female participants in village performances? Evidence needed: Fieldwork documentation or detailed ethnomusicological choreography notes of Shilha Amazigh dance.",
+      "Investigate: What is the exact musical meter and rhythmic structure underlying the frame drum patterns? Evidence needed: Detailed audio analysis or transcription of field recordings like the Musée de l'Homme-CNRS collection."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:ahwash-morocco",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Ahwash",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a5988fd720b9f967",
+      "next_evidence": "Fieldwork documentation or detailed ethnomusicological choreography notes of Shilha Amazigh dance.",
+      "question": "What are the specific step counts and footwork patterns used by male and female participants in village performances?",
+      "source": "https://en.wikipedia.org/wiki/Ahwash",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build actionable teaching units for movement profiles."
+    },
+    {
+      "domain": "research",
+      "id": "7c7525e5e3e05401",
+      "next_evidence": "Detailed audio analysis or transcription of field recordings like the Musée de l'Homme-CNRS collection.",
+      "question": "What is the exact musical meter and rhythmic structure underlying the frame drum patterns?",
+      "source": "https://fr.wikipedia.org/wiki/Ahouach",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to construct an accurate music profile for composer recreation."
+    }
+  ],
+  "research_file": "research_results/ahwash-morocco.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "ahwash-morocco",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ahwash",
+    "https://www.wikidata.org/wiki/Q4696445",
+    "https://fr.wikipedia.org/wiki/Ahouach"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

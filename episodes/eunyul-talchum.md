@@ -1,8 +1,8 @@
 # Eunyul talchum — episode pack
 
-*Status: draft · built 2026-12-18 · judge 7.6 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 7.6 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Designated as Important Intangible Cultural Property No. 61, this mask drama preserves the theatrical traditions of Eunyul through six distinct acts, including the Lion Dance and the Dance of the Old Couple.
 NARRATION: This is Eunyul talchum. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (-WdWxl_nSjY)
 ON SCREEN: Title card: Eunyul talchum · North Korea · Traditional
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (-WdWxl_nSjY)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -271,7 +271,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '-WdWxl_nSjY', 'checked_by_vision_model': True, 'title': '황해도의 해학과 풍자, 은율탈춤 [통일로 미래로] / KBS  2023.10.07.'}
 Images: 5 licensed — by lismith28 at Flickr / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); by lismith28 at Flickr / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); by lismith28 at Flickr / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); by lismith28 at Flickr / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); by lismith28 at Flickr / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Traditional Korean masks, Hwanghae Province landscapes
@@ -281,7 +281,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
+Source: 109 tutorial(s) of the ritual-sacred family studied · videos studied: 109
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2

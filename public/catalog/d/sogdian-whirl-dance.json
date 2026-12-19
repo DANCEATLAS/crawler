@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sogdian-whirl-dance",
  "name": "Sogdian Whirl dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -373,22 +373,122 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "4-qdOvWQkvs",
+   "url": "https://www.youtube.com/watch?v=4-qdOvWQkvs",
+   "title": "160 舞蹈片段——自选学习1（最新 《胡旋舞》讲解☆☆ #舞蹈教室 #舞蹈 #dance #chinesedancer #chineseclassicaldance #中国古典舞 #練舞 #身韵",
+   "channel": "Victoria Dancing Studio  維多利亞舞藝堂",
+   "analysed_on": "2026-12-19",
+   "level": "intermediate",
+   "language": "Chinese",
+   "counting_scheme": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "full_demo",
+     "note": "Full demonstration of the Huxuan dance routine with music."
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "intro",
+     "note": "Introduction to the dance and instructions on choosing the right peibo (dance silk/ribbon) length."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the first movement segment with slow practice and counts."
+    },
+    {
+     "t": "3:02",
+     "seconds": 182,
+     "segment": "breakdown",
+     "note": "Breakdown of the second movement segment with scarf throwing and turning."
+    },
+    {
+     "t": "5:22",
+     "seconds": 322,
+     "segment": "slow_practice",
+     "note": "Review and practice of the movements with counts."
+    }
+   ],
+   "steps": [
+    {
+     "name": "横挡与左转",
+     "counts": "5-6-7-8 1-2-3-4",
+     "description": "Left foot steps out into a shield-like block posture followed by a turn."
+    },
+    {
+     "name": "抛手与端腿",
+     "counts": "5-6-7-8 1-2-3-4-5",
+     "description": "Lifting and throwing the peibo ribbon while balancing on one leg with a bent knee."
+    }
+   ],
+   "cues": [
+    "留头甩头",
+    "5678走",
+    "身体往前冲",
+    "抛手"
+   ],
+   "images": [
+    "就像那个盾牌",
+    "手做和一个弹钢琴的手",
+    "一个小佛手的感觉"
+   ],
+   "common_mistakes": [
+    "把缎子往外抛而不是挡住",
+    "手抓得太紧没有虚拿的状态"
+   ],
+   "teacher_style": "The teacher breaks down Chinese classical dance choreography step-by-step with clear counting and verbal guidance. She explains upper body postures and scarf (peibo) technique in detail while facing the mirror.",
+   "distinctive_method": "Detailed emphasis on the coordination between hand ribbon control ('peibo') and head spotting ('liutou shuaitou') in classical Chinese dance.",
+   "what_works": [
+    "Clear mirrors allowing students to see both front and back angles",
+    "Detailed corrections on common errors regarding ribbon control and posture"
+   ],
+   "what_hinders": [
+    "Fast transitions between detailed instructions and full-speed demonstrations"
+   ],
+   "evidence": [
+    {
+     "start_s": 36,
+     "end_s": 56,
+     "topic": "teaching",
+     "observation": "Teacher standing in front of studio mirrors holding a long silk ribbon and explaining equipment selection.",
+     "viewpoint": "front and mirror, unknown mirror correction",
+     "cannot_infer": "exact material stiffness of the ribbon",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 121,
+     "end_s": 138,
+     "topic": "movement",
+     "observation": "Teacher demonstrating arm block and foot point with ribbon movement.",
+     "viewpoint": "mirror",
+     "cannot_infer": "exact weight distribution on feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "kG0kNLrRRfA",
@@ -450,6 +550,6 @@
   "polished": false,
   "file": "episodes/sogdian-whirl-dance.json"
  },
- "fingerprint": "710ca873a6064b5d",
- "updated": "2026-12-16"
+ "fingerprint": "7425f7b28129cec2",
+ "updated": "2026-12-19"
 }

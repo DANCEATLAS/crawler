@@ -232,52 +232,179 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "b-NN-B68S_4",
+   "url": "https://www.youtube.com/watch?v=b-NN-B68S_4",
+   "title": "நம் பாரம்பரியமான வள்ளி கும்மி கலை பயிற்சி || Valli kummi teaching and practice in my village ||",
+   "channel": "Pollachi ponnu Mrs Banu",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Tamil",
+   "counting_scheme": "pannam",
+   "parts": [
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "intro",
+     "note": "Introduction of the master instructor"
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "context",
+     "note": "Participants of all ages waiting for practice"
+    },
+    {
+     "t": "2:46",
+     "seconds": 166,
+     "segment": "context",
+     "note": "Village leaders gather for practice start"
+    },
+    {
+     "t": "2:58",
+     "seconds": 178,
+     "segment": "other",
+     "note": "Traditional worship ritual before dancing"
+    },
+    {
+     "t": "4:16",
+     "seconds": 256,
+     "segment": "warmup",
+     "note": "Participants form a circle in the village square"
+    },
+    {
+     "t": "5:14",
+     "seconds": 314,
+     "segment": "other",
+     "note": "Opening prayer song and chanting"
+    },
+    {
+     "t": "6:03",
+     "seconds": 363,
+     "segment": "breakdown",
+     "note": "Step-by-step instruction of footwork and hand clapping"
+    },
+    {
+     "t": "7:49",
+     "seconds": 469,
+     "segment": "follow_along",
+     "note": "Full group practice with music and singing"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Valli kummi basic step",
+     "counts": "pannam",
+     "description": "Foot tapping and hand clapping in a circle formation"
+    }
+   ],
+   "cues": [
+    "கையை இப்படி வச்சுக்கோங்க",
+    "வலது காலை தட்டி",
+    "பின்னாடி ஒரு தட்டு",
+    "பன்னாங்கு போட்டு"
+   ],
+   "common_mistakes": [
+    "உடம்பு மாறாது"
+   ],
+   "teacher_style": "The teacher explains the cultural context and leads group prayer before demonstrating steps clearly in front of participants. He provides verbal breakdowns with encouragement and repetition to help everyone learn the traditional movements.",
+   "distinctive_method": "Integrating traditional temple worship rituals and community prayer directly into the start of the dance lesson.",
+   "what_works": [
+    "Clear verbal instructions combined with slow demonstration",
+    "Supportive community environment with all age groups participating"
+   ],
+   "what_hinders": [
+    "Large group setting makes individual visibility limited in wider shots"
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "DicPyW77wnE",
+   "url": "https://www.youtube.com/watch?v=DicPyW77wnE",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor courtyard of a school building, during a cultural event",
+    "dancers": "group of 10 young women",
+    "formation_and_space": "circle, lines, and pairs; the group moves in a circular path and also performs in smaller sub-groups",
+    "posture": "upright torso, knees bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, often involving small hops or side-to-side movements, synchronized with the beat",
+    "arms_and_hands": "arms are raised and lowered, hands often clap or are held in specific gestures; sometimes arms are extended to the side or held in front",
+    "hips_and_torso": "slight swaying and rotation of the torso, with some hip movement accompanying the steps",
+    "partnering": "some partner interaction, including holding hands and clapping with a partner",
+    "levels_jumps_turns": "dancers perform squats, small jumps, and turns while maintaining the circular formation",
+    "costume_and_props": "traditional orange sarees with green blouses, hair adorned with flowers",
+    "cannot_infer": "the exact footwork is partially obscured by the long sarees and the camera angle, making it difficult to see the precise weight transfer",
+    "music_heard": {
+     "instruments": [
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers in a circle, clapping hands while moving in a rhythmic step"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "dancers in pairs, clapping hands with their partner while performing a squat"
+     },
+     {
+      "start_s": 118,
+      "end_s": 123,
+      "what": "dancers in a line, performing a rhythmic step with arms raised and hands in a specific gesture"
+     },
+     {
+      "start_s": 200,
+      "end_s": 205,
+      "what": "dancers in a circle, performing a squat and then rising while clapping"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kummi-tamil-nadu.json"
  },
- "fingerprint": "df8507f0158bb7a9",
- "updated": "2026-12-18"
+ "fingerprint": "ea377c05a18a1021",
+ "updated": "2026-12-19"
 }

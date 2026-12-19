@@ -1,0 +1,141 @@
+{
+ "slug": "mongol-biyelgee-mongolia",
+ "version": 4,
+ "fingerprint": "6fa1565a6dcbbca3",
+ "asked_at": "2026-12-19T18:39:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Biyelgee",
+   "kind": "encyclopedia",
+   "chars": 2410
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Biyelgee",
+   "kind": "encyclopedia",
+   "chars": 1777
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bijelgee",
+   "kind": "encyclopedia",
+   "chars": 2549
+  },
+  {
+   "url": "https://ich.unesco.org/en/USL/00311",
+   "kind": "register",
+   "chars": 1634
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Mongol Biyelgee is performed by different ethnic groups in the Khovd and Uvs provinces of Mongolia.",
+   "stands_on": "https://ich.unesco.org/en/USL/00311",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Biyelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Le Biyelgee (mongol : ᠪᠡᠶᠡᠯᠡᠭᠡ, cyrillique : Биелгээ, MNS : Biyelgee) est une danse traditionnelle populaire de Mongolie exécutée par différents groupes ethniques des provinces mongoles de Khovd et d’Uvs."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Biyelgee is considered the original forebear of Mongolian national dances.",
+   "stands_on": "https://ich.unesco.org/en/USL/00311",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Early Mongolian dance history is recorded in The Secret History of the Mongols.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Bijelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der mongolische Tanz entwickelte sich sehr früh, wie eine Erwähnung in der Geheimen Geschichte der Mongolen belegt"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Common instruments accompanying Biyelgee include the tovshuur, morin khuur, and ikhel.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Bijelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die gebräuchlichsten Begleitinstrumente sind die Towschuur (товшуур), die Morin Khuur (Pferdekopfgeige) und die Ikhel (икэлийн), manchmal auch in Kombination mit anderen Instrumenten."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Because Biyelgee is performed in the limited space before the hearth, dancers make practically no use of their feet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Bijelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Biyelgee wird traditionell auf dem begrenzten Raum vor der Feuerstelle aufgeführt, weshalb die Tänzer ihre Füße praktisch nicht benutzen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The majority of Biyelgee transmitters today are elderly, placing the tradition under threat.",
+   "stands_on": "https://ich.unesco.org/en/USL/00311",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Biyelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "« Le Biyelgee mongol : danse populaire traditionnelle mongole » a été inscrit en 2009 par l'UNESCO sur la liste du patrimoine immatériel nécessitant une sauvegarde urgente car les transmetteurs de la danse Biyelgee sont âgés et leur nombre est en constante diminution."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 5,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Biyelgee",
+   "quote": "La danse est souvent exécutée demi-assis ou jambes croisées dans l’espace restreint de l’intérieur des ger (ou yourte), les habitations nomades.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

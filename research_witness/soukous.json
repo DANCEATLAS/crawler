@@ -1,0 +1,154 @@
+{
+ "slug": "soukous",
+ "version": 4,
+ "fingerprint": "fa0f7ec00071f545",
+ "asked_at": "2026-12-19T18:42:19Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Soukous",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Soukous",
+   "kind": "encyclopedia",
+   "chars": 3305
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Soukous",
+   "kind": "encyclopedia",
+   "chars": 3346
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Soukous",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Rumba_africana",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://archive.org/details/breakoutprofiles00stew",
+   "kind": "book",
+   "chars": 3834
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The name soukous is derived from the French word for 'to shake'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Soukous",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Soukous",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Soukous, derivado del término francés sécouer, \"sacudir\", fue el nombre de un baile popularen los años 60 en el Congo Belga y en el Congo Francés."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Rumba_africana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il nome \"soukous\" (probabilmente derivato dalla parola francese secouer, \"agitarsi\") era originariamente il nome di un ballo nato negli anni sessanta sempre in Congo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Soukous emerged as a faster-paced version of Congolese rumba in the 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Soukous",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'sebene' is a long instrumental section featuring improvised guitar.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Soukous",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves shifting body weight between the legs and hip movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Soukous",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The bassline in soukous often follows a 16th-note cadence.",
+   "stands_on": "https://en.wikipedia.org/wiki/Soukous",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Orchestre Sinza Kotoko is credited with pioneering the soukous style in the mid-1960s.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Soukous",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Soukous",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "British music historian Gary Stewart and Ossinondé credit guitarist Jacques Kimbembe and the formation of the Super Band in 1964, later renamed Orchestre Sinza Kotoko, with introducing the soukous style to Brazzaville nightlife around 1966."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Soukous is currently practiced and continues to evolve in Africa.",
+   "stands_on": "https://it.wikipedia.org/wiki/Rumba_africana",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Soukous",
+   "quote": "Dérivé de la rumba congolaise, il est devenu populaire à partir des années 1960.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Soukous",
+   "quote": "Se trata de una variante más rápida de la rumba congoleña.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Soukous",
+   "quote": "American music journalist Morgan Greenstreet similarly argued that Franco transformed the sebene, which had previously served mainly as a short instrumental bridge between vocal sections, into the central element of Congolese popular music.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -37,6 +37,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mirzayi",
   "wikidata_qid": "Q3792025",
   "unesco": false,
+  "hero_video_youtube_id": "8uAHOqYiE7g",
+  "video_stack": [
+   {
+    "youtube_id": "8uAHOqYiE7g",
+    "role": "hero",
+    "title": "Məmmədli Ləman - Vağzalı Mirzəyi rəqsi",
+    "channel": "Roza Ismailova",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -49,7 +59,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "Mirzayi is a traditional dance originating from the South Caucasus, documented as both an Armenian and Azerbaijani folk form. Historical records trace its foundation to a master named Mirza from the Karabakh region, who created the dance between 1860 and 1870. Despite the passage of over a century, the dance remains a consistent feature in the repertoires of regional dancers and musicians. It is deeply embedded in the social fabric of the region, serving as a standard performance during wedding ceremonies. The dance is known for its versatility, as it can be performed by both men and women. In specific artistic interpretations, such as the composition by Alibaba Abdullayev, the dance is performed by young women holding tea cups. The music of Mirzayi is closely related to the Vagzaly dance, though it is distinguished by a slower tempo. Originally composed for the ney, the melody has been adapted for various instrumental settings. The dance has also gained cultural prominence through its inclusion in notable works of Soviet-era cinema and theater, such as the film 'Pepo' and the operetta 'If Not That One, Then This One' by Uzeyir Hajibeyov, where the character Mashadi Ibad performs it during his wedding.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:06:47Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -185,7 +201,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -221,10 +237,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -238,11 +250,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/mirzayi.json"
  },
- "fingerprint": "a48a81c6af7a2445",
- "updated": "2026-11-21"
+ "fingerprint": "af970b0c9e78cf8f",
+ "updated": "2026-12-19"
 }

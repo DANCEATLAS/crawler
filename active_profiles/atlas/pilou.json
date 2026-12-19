@@ -1,46 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
       "arms_and_hands": "not described in sources",
-      "difficulty": "not described in sources",
+      "difficulty": "beginner",
       "footwork": "not described in sources",
-      "formation_and_space": "round-dance around a central pole",
+      "formation_and_space": "not described in sources",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
       "partnering": "not described in sources",
       "posture": "not described in sources",
       "signature_moves": [],
       "tempo_feel": "not described in sources",
-      "what_to_avoid": "Outsiders should avoid attempting to perform Pilou without cultural permission due to its sacred status and historical banning."
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [],
       "meter": "not described in sources",
-      "mood_keywords": [
-        "sacred",
-        "narrative",
-        "ceremonial"
-      ],
+      "mood_keywords": [],
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "",
+      "sound_description": "not described in sources",
       "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
     "teaching": {
-      "basic_steps": [
-        "not described in sources"
-      ],
-      "formation": "round-dance around a central pole",
-      "level_notes": "Due to lack of detailed information, teaching must be approached with cultural sensitivity and respect for its sacred nature.",
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
       "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bcdde820f3149d0d024940bd5ff0b92b04d76543303a6161531a01ee5cf90a00",
+  "fingerprint": "41014d8015578c08923e34bc53a73869bd6836380cb30af94b6a09497bceee61",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -48,7 +62,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture",
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
@@ -89,11 +103,8 @@
   },
   "slug": "pilou",
   "sources": [
-    "https://en.wikipedia.org/wiki/Kanak_people",
-    "https://www.wikidata.org/wiki/Q178631",
-    "https://es.wikipedia.org/wiki/Canaco",
-    "https://fr.wikipedia.org/wiki/Kanak",
-    "https://pt.wikipedia.org/wiki/Canacas"
+    "https://en.wikipedia.org/wiki/Dance_Dance_Revolution_Disney_Mix",
+    "https://www.wikidata.org/wiki/Q5215074"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

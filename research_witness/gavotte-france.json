@@ -2,7 +2,7 @@
  "slug": "gavotte-france",
  "version": 4,
  "fingerprint": "3d62bca953cf596b",
- "asked_at": "2026-12-18T19:20:27Z",
+ "asked_at": "2026-12-19T18:36:23Z",
  "human_verified": false,
  "read_against": [
   {
@@ -74,35 +74,138 @@
    "title": "Penerapan Tangga Nada Pentatonis dalam Penciptaan Musik Gavotte untuk Kuartet Gitar"
   },
   {
-   "url": "https://shs.hal.science/halshs-02070374v1",
+   "url": "https://hal.science/hal-02991144v1",
    "kind": "study",
-   "chars": 2061,
+   "chars": 2341,
    "index": "hal",
-   "title": "Les sociétés de farandoles en Provence et Languedoc (1973), augmenté de deux textes mis en annexe par l’auteur, 1. Résultat d’une enquête de terrain sur la farandole d’Utelle (1973) 2. Conférence (199"
+   "title": "Le vaudeville, médium “populaire” au XVIIIe siècle : étude musicale"
   }
  ],
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
  "readers": [
-  "gemini-3.1-flash-lite"
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
  ],
- "statements": [],
+ "statements": [
+  {
+   "text": "The gavotte originated from the folk dance of the Gavot people in the Pays de Gap region.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gavotte",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Gavotte",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Michael Praetorius’ Werk Terpsichore (1612) beschreibt den Ursprung der Gavotte als einen Tanz der Bauern (Gavots genannt) aus der Alpenregion nahe Gap im südöstlichen Frankreich."
+    },
+    {
+     "source": "https://archive.org/details/danceman085",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "La Gavotte a pris naissance dans le pays des Gavots, mon- tagnards des environs de Gap."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In early courtly use, the dance involved kissing, which was later replaced by flowers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gavotte",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 18th-century court gavotte is characterized by a half-measure upbeat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gavotte",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The gavotte was often paired with a preceding minuet in the ballroom.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gavotte",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic step involves a double à gauche and double à droite.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gavotte",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'Gavotte de Vestris' became a mandatory test for military dance instructors.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term 'dañs tro' is the Breton name for the gavotte in the Quimper region.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gavotte_(danse)",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Gavotta",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il termine, nella variante di gavotte (chiamata anche dañs tro in bretone), indica anche una famiglia di danze tradizionali della Bassa Bretagna."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 7,
+  "offered": 10,
   "names_nothing": 0,
   "from_its_own_source": 2,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 3,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "one_reading",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Gavotte",
+   "quote": "Die Gavotte-Branles unterschieden sich von den anderen Branles aber in mindestens zwei Punkten: Galliarde-Schritte wurden in die Double-Sequenzen eingestreut, und jedes Paar tanzte nacheinander allein in der Kreismitte, wonach sie alle ande",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Gavotte",
+   "quote": "Charakteristisch ist ein halbtaktiger Auftakt, häufig in Form von zwei Vierteln.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Gavotta",
+   "quote": "La gavotta è una danza francese in movimento moderato e in ritmo binario, caratterizzata per lo più da un incipit in levare e da una struttura bipartita.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Gavota",
+   "quote": "En la suite barroca, la gavota es habitualmente interpretada después de la zarabanda y antes de la giga, o junto con otras danzas como son el minuet, la bourée, el rigodón y el passepied.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Gavotta",
+   "quote": "Divenuta danza di corte, ebbe particolare fortuna nel XVII secolo, quando il suo movimento fu moderatamente rallentato, venne introdotta anche nelle rappresentazioni teatrali (comédie-ballet) e fu accolta a pieno titolo nella letteratura mu",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",
   "doaj": 2,
-  "hal": 7,
+  "hal": 5,
   "eric": 1
  }
 }

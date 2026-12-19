@@ -1,0 +1,163 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy masks",
+          "Prolonged high-intensity cardio"
+        ],
+        "counts": "Double-time counts (1-and-2-and).",
+        "duration_minutes": "2",
+        "game_version": "The 'Statue Challenge': move feet as fast as possible while keeping the upper body like a stone statue."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High-speed vibrations",
+          "Unsupported balancing",
+          "Rapid torso shifts"
+        ],
+        "counts": "Simple 1-2-1-2 marching counts.",
+        "seated_version": "Perform the rapid foot tapping while seated to maintain balance, focusing on ankle mobility.",
+        "standing_version": "Hold onto a sturdy rail or chair back to stabilize the torso while attempting slow-motion versions of the steps.",
+        "tempo_and_range": "Reduce tempo to a comfortable walking pace; focus on the rhythm rather than the speed."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands carry tassels (quasten) used to animate the performance.",
+      "difficulty": "advanced",
+      "footwork": "Extremely fast, dexterous steps; recorded at over 200 steps per minute.",
+      "formation_and_space": "Soloist performing within a village square or circle.",
+      "hips_and_torso": "Torso is kept still to contrast with the vibrating feet.",
+      "levels_and_jumps": "Primarily low to the ground; focus is on rapid floor contact rather than height.",
+      "partnering": "A male animator (non-masked) prompts and encourages the main dancer.",
+      "posture": "Rigid upper body, often appearing immobile or moving only in slow horizontal shifts.",
+      "signature_moves": [
+        {
+          "description": "Moving horizontally across the floor while the feet move so fast they appear not to touch the ground.",
+          "name": "The Glide"
+        }
+      ],
+      "tempo_feel": "Blindingly fast and vibrating.",
+      "what_to_avoid": "Excessive upper body bouncing which breaks the illusion of stillness."
+    },
+    "music_profile": {
+      "instruments": [
+        "Flutes",
+        "Drums",
+        "Percussion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "driving",
+        "celebratory",
+        "intense"
+      ],
+      "musical_form": "Introductory call by animator followed by sustained high-tempo rhythmic sections.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Fast, driving percussion with melodic flute overlays.",
+      "sound_description": "A dense layer of rapid drumming and percussion provides a foundation for high-pitched, melodic flute lines that mirror the dancer's agility.",
+      "tempo_bpm": "200",
+      "vocal_style": "Choral accompaniment by the community and band."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Upper body stabilization: Maintain a rigid torso with a slight forward lean.",
+        "Ankle bell activation: Small, rapid weight shifts to engage the bells.",
+        "Rapid vibration: Alternating feet in place at high speed.",
+        "Horizontal glide: Moving the feet rapidly while the torso shifts slowly sideways.",
+        "Quassel manipulation: Holding and shaking hand tassels in sync with footwork."
+      ],
+      "formation": "Solo dancer in a circle of musicians and spectators.",
+      "level_notes": "Highly advanced; requires exceptional cardiovascular endurance and lower-body isolation.",
+      "rhythm": "Extremely fast, polyrhythmic percussion, often exceeding 200 BPM."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "2e25fe197822b37efd35a3115b182cb01815ea890e1198d22c4b7d430cf6e9e1",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic signatures of the 'Zaouli' rhythm used by the percussionists? Evidence needed: http://www.djembefola.fr/rythmes/rythme_djembe.php?r=Zaouli"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific named footwork patterns or 'steps' that distinguish the seven different mask legends? Evidence needed: https://fr.wikipedia.org/wiki/Zaouli"
+    ]
+  },
+  "id": "atlas:zaouli-cote-divoire",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Zaouli",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2f96bcfc9cc0dbc6",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Zaouli",
+      "question": "Are there specific named footwork patterns or 'steps' that distinguish the seven different mask legends?",
+      "source": "https://fr.wikipedia.org/wiki/Zaouli",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a structured curriculum for interactive learning beyond generic 'fast steps'."
+    },
+    {
+      "domain": "research",
+      "id": "f8b81fbd63d6a38a",
+      "next_evidence": "http://www.djembefola.fr/rythmes/rythme_djembe.php?r=Zaouli",
+      "question": "What are the specific rhythmic signatures of the 'Zaouli' rhythm used by the percussionists?",
+      "source": "https://fr.wikipedia.org/wiki/Zaouli",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately recreate the music profile for a composer or interactive rhythm game."
+    }
+  ],
+  "research_file": "research_results/zaouli-cote-divoire.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "zaouli-cote-divoire",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zaouli",
+    "https://www.wikidata.org/wiki/Q3574796",
+    "https://fr.wikipedia.org/wiki/Zaouli",
+    "https://es.wikipedia.org/wiki/Zaouli",
+    "https://de.wikipedia.org/wiki/Zaouli",
+    "https://it.wikipedia.org/wiki/Zaouli",
+    "https://ich.unesco.org/en/RL/01255"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -1,6 +1,6 @@
 # Zeibekiko — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures
 
@@ -321,10 +321,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8-9
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
-Cues: 1-2-3-4-5-6-7-8-9
+Cues: 1-2-3-4-5-6-7-8-9; 1-2-3-4-5-6
 Common mistakes the studied teachers name: losing the center reference point
 
 Sources (4): https://en.wikipedia.org/wiki/Zeibekiko; https://www.wikidata.org/wiki/Q184718; https://fr.wikipedia.org/wiki/Zeimbekiko; https://de.wikipedia.org/wiki/Zeibekiko

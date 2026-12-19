@@ -1,6 +1,6 @@
 # Limbo (dance) — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: How Low Can You Go? The Story of Limbo
 NARRATION: This is Limbo (dance). mid-to-late 19th century.
-ON SCREEN: Hero video, first 10 seconds (cc2-mRp-I78)
+ON SCREEN: Hero video, first 10 seconds (UK7yzgVpnDA)
 ON SCREEN: Title card: Limbo (dance) · Trinidad and Tobago · mid-to-late 19th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Dancers move single-file toward a horizontal bar resting on two verti
 NARRATION: Facing forward, performers bend their knees and lean their chest upward toward the sky, passing under the bar back-first.
 NARRATION: Mechanics require balancing on feet akimbo with knees extended backwards without turning the head or neck to the side.
 NARRATION: Watch for Limbo Arch.
-ON SCREEN: Hero video full screen, 30–45 s (cc2-mRp-I78)
+ON SCREEN: Hero video full screen, 30–45 s (UK7yzgVpnDA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Single-file approach along a linear path passing directly beneath a horizontal bar.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'cc2-mRp-I78', 'checked_by_vision_model': False, 'title': 'Limbo ft Daddy Yankee | Dance Fitness | Zumba Fitness | High On Zumba'}
+Hero video: {'youtube_id': 'UK7yzgVpnDA', 'checked_by_vision_model': False, 'title': 'NATURE(네이처) "LIMBO! (넘어와)" M/V (Performance Ver.)'}
 Images: 4 licensed — Mariegriffiths at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Anneli Salo / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Endlisnis / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Jarek Tuszyński / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: “ JAMAICA ” 1974 TOURISM FILM w/ RAGGAE LEGEND BYRON LEE PORT ROYAL SCUBA DIVING 51304 — https://archive.org/details/51304-jamaica
 Motifs: Flaming limbo bar, Steelpan musicians performing live, Low angle view of dancer passing beneath horizontal pole
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
+Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
 
 Sources (6): https://en.wikipedia.org/wiki/Limbo_(dance); https://www.wikidata.org/wiki/Q1756379; https://es.wikipedia.org/wiki/Limbo_(juego); https://fr.wikipedia.org/wiki/Limbo_(danse); https://de.wikipedia.org/wiki/Limbo_(Tanz); https://it.wikipedia.org/wiki/Limbo_(ballo)

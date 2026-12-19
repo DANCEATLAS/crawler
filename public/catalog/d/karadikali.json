@@ -307,7 +307,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -315,27 +315,83 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "sPrsTbvo74s",
+   "url": "https://www.youtube.com/watch?v=sPrsTbvo74s",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "Outdoor, night, dirt ground, public gathering with spectators standing in a circle.",
+    "dancers": "Two dancers, male, wearing bear costumes.",
+    "formation_and_space": "The dancers move within the circle formed by the spectators, often moving in opposite directions or towards each other.",
+    "posture": "Torso is often bent forward, knees are bent, weight is low.",
+    "footwork": "Quick, rhythmic steps, often involving stomping or shuffling, keeping time with the music.",
+    "arms_and_hands": "Arms are often held out or used to manipulate the costume, sometimes mimicking bear-like movements.",
+    "hips_and_torso": "The torso is often bent, and the dancers perform rhythmic, bear-like movements.",
+    "partnering": "No direct contact, but they coordinate their movements within the space.",
+    "levels_jumps_turns": "Low levels, occasional jumps, and turns.",
+    "costume_and_props": "Full-body bear costumes made of straw or similar material, with bear masks.",
+    "cannot_infer": "The exact footwork is difficult to see due to the costume and the low-light conditions.",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "cymbals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 8,
+      "what": "The dancers perform a rhythmic, bear-like walk, bending their torsos forward and moving their arms."
+     },
+     {
+      "start_s": 17,
+      "end_s": 21,
+      "what": "The dancers jump and turn, maintaining their bear-like posture."
+     },
+     {
+      "start_s": 47,
+      "end_s": 51,
+      "what": "The dancers perform a quick, rhythmic step, moving in a circle."
+     },
+     {
+      "start_s": 105,
+      "end_s": 109,
+      "what": "The dancers move towards each other, then turn and move away, maintaining their bear-like movements."
+     },
+     {
+      "start_s": 139,
+      "end_s": 143,
+      "what": "The dancers crouch low to the ground, then rise and continue their rhythmic steps."
+     },
+     {
+      "start_s": 155,
+      "end_s": 159,
+      "what": "The dancers perform a series of quick, rhythmic jumps and turns."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -345,6 +401,6 @@
   "polished": false,
   "file": "episodes/karadikali.json"
  },
- "fingerprint": "85c09861dbf2e608",
- "updated": "2026-12-18"
+ "fingerprint": "edd65bd931f02e61",
+ "updated": "2026-12-19"
 }

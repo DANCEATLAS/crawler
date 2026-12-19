@@ -378,122 +378,123 @@
    "url": "https://www.youtube.com/watch?v=8R6DU7HUsbE",
    "title": "Pachanga Basic Tutorial - Lisa & Samuel (Salsa)",
    "channel": "Lisa & Samuel",
-   "analysed_on": "2026-11-05",
+   "analysed_on": "2026-12-19",
    "level": "beginner",
    "language": "English",
-   "counting_scheme": "1-and-3-and-5-and-7",
+   "counting_scheme": "1-and-3-and-5-and-7 / 1-2-3-5-6-7",
    "parts": [
     {
      "t": "0:00",
      "seconds": 0,
      "segment": "intro",
-     "note": "The teachers introduce the Pachanga basic step."
+     "note": "Introduction to the Pachanga basic tutorial"
     },
     {
      "t": "0:10",
      "seconds": 10,
      "segment": "breakdown",
-     "note": "The teachers explain the bounce and the knee movement."
+     "note": "Step 1: The bounce and knee bending"
     },
     {
      "t": "0:56",
      "seconds": 56,
      "segment": "breakdown",
-     "note": "The teachers explain the leg movement."
+     "note": "Step 2: Leg placement and weight transfer"
     },
     {
      "t": "1:58",
      "seconds": 118,
      "segment": "breakdown",
-     "note": "The teachers explain the turn on the heels."
+     "note": "Step 3: Turning on the heels"
     },
     {
      "t": "3:13",
      "seconds": 193,
      "segment": "breakdown",
-     "note": "The teachers explain the weight change and the toe movement."
+     "note": "Step 4: Toe lift and leg coordination"
     },
     {
      "t": "4:19",
      "seconds": 259,
-     "segment": "full_demo",
-     "note": "The teachers demonstrate the Salsa basic and the transition to the Pachanga basic."
+     "segment": "breakdown",
+     "note": "Salsa basic and transition to Pachanga basic"
     },
     {
-     "t": "5:43",
-     "seconds": 343,
+     "t": "5:35",
+     "seconds": 335,
      "segment": "layering",
-     "note": "The teachers add upper body movement to the basic step."
+     "note": "Adding upper body: chest and shoulders"
     },
     {
      "t": "7:08",
      "seconds": 428,
      "segment": "music_practice",
-     "note": "The teachers practice the steps with music."
+     "note": "Practicing the steps with music"
+    },
+    {
+     "t": "7:35",
+     "seconds": 455,
+     "segment": "recap",
+     "note": "Closing remarks and channel links"
     }
    ],
    "steps": [
     {
-     "name": "Bounce",
-     "counts": "1-and-3-and-5-and-7",
-     "description": "feet together, weight distributed, knees bending and bouncing; upper body leans forward slightly with each bend",
-     "t": "0:13",
-     "seconds": 13
+     "name": "Bounce & Basic Footwork",
+     "counts": "1-and-3-and-5-and-7-and",
+     "description": "Grounded knee-bouncing glide with alternate leg extension behind."
     },
     {
-     "name": "Basic Step",
-     "counts": "1-and-3-and-5-and-7",
-     "description": "each time legs go up, one leg goes back slightly, closing on the beat, alternating right and left; knees bending and bouncing with each step",
-     "t": "0:56",
-     "seconds": 56
-    },
-    {
-     "name": "Toe Lift Step",
-     "counts": "1-and-3-and-5-and-7",
-     "description": "closing with right leg, left leg comes up to toes, alternating sides, kicking slightly forward; knees bending and bouncing",
-     "t": "3:13",
-     "seconds": 193
+     "name": "Salsa Basic Transition",
+     "counts": "1-2-3-5-6-7",
+     "description": "Transitioning from standard salsa basic into pachanga bounce."
     }
    ],
    "cues": [
     "bend the knees",
-    "change the weight",
     "turn on the heels",
     "keep it small"
    ],
    "images": [
-    "going to the toilet",
-    "kicking this leg to the front"
+    "going to the toilet"
    ],
    "common_mistakes": [
-    "bending both ankles",
+    "bending ankles instead of knees (going to the toilet)",
     "turning on the toes instead of the heels",
     "putting the leg too far behind"
    ],
-   "safety": [
-    "keep the angle between your hip and your upper body"
-   ],
-   "teacher_style": "The teachers provide clear, step-by-step instructions with a focus on body mechanics and weight distribution. They use a combination of verbal cues and visual demonstrations to ensure the student understands each movement.",
+   "teacher_style": "The male teacher explains the mechanics step-by-step while demonstrating alongside a female partner. They break down footwork, weight transfer, and upper body posture in structured segments.",
+   "distinctive_method": "Explicitly contrasts correct heel turns with common toe-turn mistakes during breakdown.",
    "what_works": [
-    "The teachers break down the steps into small, manageable parts.",
-    "They provide clear verbal and visual cues."
+    "Clear breakdown of common mistakes",
+    "Demonstration from different angles (front and back)"
    ],
    "what_hinders": [
-    "The teachers do not provide a slow-motion demonstration of the full step."
+    "Sometimes the explanation of weight changes can be fast"
    ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 0.75,
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 35,
+     "topic": "teaching",
+     "observation": "The male teacher demonstrates knee bending and body alignment while facing the front.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 122,
+     "topic": "movement",
+     "observation": "The teacher steps back on alternate legs while maintaining the knee bounce.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "floor friction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
     "from_s": 0,
     "to_s": 480,
-    "asked_on": "2026-11-30",
-    "checked_by_a_person": false
-   },
-   "seen": {
     "checked_by_a_person": false
    }
   },
@@ -835,6 +836,6 @@
   "polished": false,
   "file": "episodes/pachanga.json"
  },
- "fingerprint": "f1dc63be1d5f38c0",
- "updated": "2026-12-17"
+ "fingerprint": "a81fabe60c5f3d16",
+ "updated": "2026-12-19"
 }

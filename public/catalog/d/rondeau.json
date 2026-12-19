@@ -25,7 +25,16 @@
    "ballet"
   ],
   "unesco": false,
-  "hero_video_youtube_id": "3ZWcyAJ_rcE",
+  "hero_video_youtube_id": "J50AarWNKu4",
+  "video_stack": [
+   {
+    "youtube_id": "J50AarWNKu4",
+    "role": "hero",
+    "title": "Rondeau en couple free-improvisation by Sara and Paulo",
+    "channel": "3temps",
+    "hd": true
+   }
+  ],
   "image_significance": "The Gascon chain that stretches like a spring. A representative image shows folk dress and patterned partner or group figures — Gascony, France.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -33,13 +42,11 @@
   "qc_score": 6.4,
   "last_researched_at": "2026-11-05T18:53:30Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-03T18:30:00Z",
-   "soft_fail": [
-    "not_vertical"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:08:10Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "flamenco",
@@ -50,7 +57,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 0,
+  "have": 1,
   "of": 15,
   "missing": [
    {
@@ -102,10 +109,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -115,6 +118,6 @@
    }
   ]
  },
- "fingerprint": "c290571049b477a6",
- "updated": "2026-11-24"
+ "fingerprint": "0f1de071e427243d",
+ "updated": "2026-12-19"
 }

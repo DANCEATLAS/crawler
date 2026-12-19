@@ -1,0 +1,60 @@
+{
+ "youtube_id": "LCeAAf2XEcU",
+ "slug": "meetuupaki-tonga",
+ "dance": "Me'etu'upaki",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:56:57Z",
+ "url": "https://www.youtube.com/watch?v=LCeAAf2XEcU",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor, public performance",
+  "dancers": "group of men",
+  "formation_and_space": "lines",
+  "posture": "torso upright, knees bent, weight low",
+  "footwork": "rhythmic stepping, cannot see feet clearly",
+  "arms_and_hands": "holding wooden paddles, moving them in unison",
+  "hips_and_torso": "torso remains relatively still, focus on arm movements",
+  "partnering": "none",
+  "levels_jumps_turns": "no jumps or turns, low level",
+  "costume_and_props": "traditional Tongan attire, including skirts made of leaves, and wooden paddles",
+  "cannot_infer": "low resolution makes it difficult to see specific footwork or subtle movements",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "dancers move in unison, holding and manipulating wooden paddles while stepping rhythmically"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Tongan Me'etu'upaki paddle dance performed by men.",
+    "why": "The video features men in traditional attire using wooden paddles in unison, matching the historical and technical description of the Me'etu'upaki.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

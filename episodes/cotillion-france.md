@@ -1,8 +1,8 @@
 # Cotillion — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Historical dance specialist
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Petticoat's Dance
 NARRATION: This is Cotillion. 18th-19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (AFMWiWqRLIo)
 ON SCREEN: Title card: Cotillion · France · 18th-19th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed by four couples in a square formation.
 NARRATION: It alternates between a recurring main figure and various 'changes' such as the Great Ring, moulinet, and allemande.
 NARRATION: Participants exchange partners throughout the set, following the lead of a conductor or the head couple.
 NARRATION: Watch for Great Ring, Moulinet.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (AFMWiWqRLIo)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Square formation with four couples; movement involves shifting between the square and smaller circular or star formations.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -325,7 +325,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically performed in formal courtly attire, the cotillion was a centerpiece of 18th-century ballrooms. In later American contexts, it became associated with formal debutante balls and costume parties.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'AFMWiWqRLIo', 'checked_by_vision_model': True, 'title': 'The Strasbourgeoise Cotillion'}
 Images: 3 licensed — Gryffindor / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jacob Duck / Wikimedia Commons / Public domain (Public domain); James Caldwall / Wikimedia Commons / CC0 (CC0)
 Footage: MISSING
 Motifs: 18th-century ballroom diagrams, Square floor markings, Historical dance manuals

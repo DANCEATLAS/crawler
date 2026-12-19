@@ -58,8 +58,15 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-17T18:54:03Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-19T18:02:36Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Tahitian dance class practicing 'ori Tahiti techniques.",
+    "why": "The video shows a class practicing traditional Tahitian hip movements (fa'arapu) and rhythmic stepping to percussion, which are core elements of 'ori Tahiti/Tamure.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

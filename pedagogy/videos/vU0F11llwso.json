@@ -146,5 +146,102 @@
   ],
   "distinctive_method": "The teacher uses a 'six-stage' breakdown method to teach a single, fundamental movement, focusing heavily on the 'why' behind each technical detail."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:49:08Z",
+  "window": {
+   "start_s": 103,
+   "end_s": 583,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:24",
+      "name": "Point 1: Step on and slide",
+      "counts": "",
+      "feet": "Step on the feet together and slide forward, bending the knees.",
+      "body": "Straight posture in a kimono, arms down by the sides."
+     },
+     {
+      "t": "4:53",
+      "name": "Point 2: Heels straight back",
+      "counts": "",
+      "feet": "Pull the heel straight back when sliding.",
+      "body": "Keep the torso upright and stable."
+     },
+     {
+      "t": "7:09",
+      "name": "Point 3: Low heels",
+      "counts": "",
+      "feet": "Keep the back foot on a low heel, not a high heel.",
+      "body": "Keep the center of gravity in the middle, avoiding leaning forward."
+     },
+     {
+      "t": "8:34",
+      "name": "Point 4: Do not stick out the buttocks",
+      "counts": "",
+      "feet": "Keep feet aligned as you step and lower the body.",
+      "body": "Tighten buttocks and stomach, lowering straight down without pushing the hips back."
+     },
+     {
+      "t": "9:39",
+      "name": "Point 5: Lowering the shoulders",
+      "counts": "",
+      "feet": "Not shown in detail",
+      "body": "Lowering the shoulders down as part of the posture."
+     }
+    ],
+    "pattern": "The teacher demonstrates five sequential technical points for the 'osuberi' step in Nihon Buyo, focusing on foot placement, heel position, center of gravity, and posture.",
+    "cannot_tell": "Music tempo and full performance context are not shown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:24",
+      "name": "Step and slide",
+      "counts": "",
+      "feet": "Step forward with one foot, then slide the other foot to meet it, keeping feet together.",
+      "body": "Keep the body upright and centered."
+     },
+     {
+      "t": "4:59",
+      "name": "Step and slide back",
+      "counts": "",
+      "feet": "Step back with one foot, then slide the other foot to meet it, keeping feet together.",
+      "body": "Keep the heel of the sliding foot moving straight back."
+     },
+     {
+      "t": "7:16",
+      "name": "Step and slide with low heels",
+      "counts": "",
+      "feet": "Step and slide while keeping the heels low to the ground.",
+      "body": "Keep the center of gravity in the middle, not shifting forward."
+     },
+     {
+      "t": "8:49",
+      "name": "Step and slide with tucked hips",
+      "counts": "",
+      "feet": "Step and slide while keeping the hips tucked.",
+      "body": "Keep the buttocks and stomach tight, avoiding sticking the buttocks out."
+     }
+    ],
+    "pattern": "The steps are a series of steps and slides, with variations in foot placement and body posture, repeated to form the basic movement.",
+    "cannot_tell": "The exact rhythm or counts of the steps, as the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

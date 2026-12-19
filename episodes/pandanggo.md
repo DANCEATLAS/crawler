@@ -1,6 +1,6 @@
 # Pandanggo — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step in a lively 3/4 rhythm with sprightly figures
 NARRATION: Incorporate rhythmic clapping or castanet clicking
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 3/4.
+NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 3/4.
 NARRATION: Rhythm pattern: Triple meter with castanet accents and clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,10 +123,10 @@ NARRATION: Step 1: Step in a lively 3/4 rhythm with sprightly figures
 NARRATION: Step 2: Incorporate rhythmic clapping or castanet clicking
 NARRATION: Footwork from the sources: Sprightly and gay figures; specific steps not detailed in sources
 NARRATION: Drill: Basic triple-step in place
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: For Pandanggo sa Ilaw, balance an object on the head
@@ -134,7 +134,7 @@ NARRATION: Step 4: Balance objects on the back of each hand while moving
 NARRATION: Drill: Coordinated clapping on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 3/4.
+NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 3/4.
 NARRATION: Rhythm pattern: Triple meter with castanet accents and clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,10 +194,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Increase tempo progressively as the music accelerates
 NARRATION: Drill: Dancing while balancing a flat book on the head
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Balancing the Tinghoy: Maintaining three lit oil lamps on the head and the backs of both hands while dancing.
@@ -205,7 +205,7 @@ NARRATION: Drill: Maintaining hand position with palms down
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples taking turns in a social space or moving in a religious procession
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 3/4.
+NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 3/4.
 NARRATION: Rhythm pattern: Triple meter with castanet accents and clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,10 +265,10 @@ NEEDS: tempo
 NARRATION: Step 1: Balance objects on the back of each hand while moving
 NARRATION: Step 2: Increase tempo progressively as the music accelerates
 NARRATION: Drill: Balancing three objects simultaneously
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Balancing the Tinghoy: Maintaining three lit oil lamps on the head and the backs of both hands while dancing.
@@ -276,7 +276,7 @@ NARRATION: Drill: Turning while maintaining balance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,7 +295,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples taking turns in a social space or moving in a religious procession
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -332,9 +332,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: 1-2-3-4-5-6-7-8; 1-2-3-4-5-6-7-8 and turn; 1-2-3-4-5-6-7-8 and spin
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: good job; right and left; make a circle; 1-2-3-4-5-6-7-8; 1-2-3-4-5-6-7-8 and turn; 1-2-3-4-5-6-7-8 and spin
 
 Sources (2): https://en.wikipedia.org/wiki/Pandanggo; https://www.wikidata.org/wiki/Q7130492

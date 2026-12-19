@@ -2,7 +2,7 @@
  "slug": "eunyul-talchum",
  "name": "Eunyul talchum",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:56Z",
+ "built_at": "2026-12-19T18:28:23Z",
  "researched_at": "2026-11-13T17:34:51Z",
  "qc_score": 7.6,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Eunyul talchum. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (-WdWxl_nSjY)",
      "Title card: Eunyul talchum · North Korea · Traditional"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (-WdWxl_nSjY)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -680,7 +680,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "-WdWxl_nSjY",
+   "checked_by_vision_model": true,
+   "title": "황해도의 해학과 풍자, 은율탈춤 [통일로 미래로] / KBS  2023.10.07."
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -759,8 +763,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "96 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 96,
+  "source": "109 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 109,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -800,7 +804,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "posture, arms and hands",
   "the how-it-is-danced section",
@@ -818,6 +821,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1144aba8a81eb99ecaeffb24739f1d3a3de93fdf8b75cabeed97f19e788f34ed",
- "hero_checked": null
+ "input_fingerprint": "96a3623c99e11698ca902eb67d39b0ddc15476b7006b1d62099402bebaafeb06",
+ "hero_checked": "pass"
 }

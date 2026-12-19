@@ -149,6 +149,7 @@
    "soft_fail": []
   },
   "related_slugs": [
+   "topeng",
    "kecak"
   ]
  },
@@ -422,7 +423,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -430,31 +431,66 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "PglD1HMA8BM",
+   "url": "https://www.youtube.com/watch?v=PglD1HMA8BM",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor courtyard of a temple in Bali, Indonesia, with a large crowd seated around the performance area",
+    "dancers": "group of multiple performers, mostly men, some in elaborate masks and costumes, others assisting or acting as musicians",
+    "formation_and_space": "performers enter and dance in a circular or semi-circular open space surrounded by seated spectators",
+    "posture": "low, wide stance with deep knee bends, torso upright or slightly leaning",
+    "footwork": "stamping steps, rapid shifting of weight, and sharp turns matching the percussive beat",
+    "arms_and_hands": "arms held wide with elbows bent, hands expressive with long artificial fingernails/claws on some dancers",
+    "hips_and_torso": "minimal hip movement, torso remains steady with occasional subtle shifts and trembling",
+    "partnering": "none; solo movements and group interactions without physical contact",
+    "levels_jumps_turns": "low levels with deep crouching and squatting, abrupt turns and sudden poses",
+    "costume_and_props": "elaborate traditional Balinese masks, ornate layered patterned robes with gold and red details, fringed capes, headpieces, long artificial fingernails",
+    "cannot_infer": "exact foot placement details and subtle weight shifts are obscured by camera distance and low resolution",
+    "music_heard": {
+     "instruments": [
+      "gamelan percussion ensemble",
+      "gongs",
+      "drums",
+      "cymbals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 38,
+      "end_s": 42,
+      "what": "a masked dancer with a long white mane spins and displays long white finger extensions while moving in a low stance"
+     },
+     {
+      "start_s": 149,
+      "end_s": 155,
+      "what": "multiple masked dancers enter the performance circle with wide arm gestures and stamping footwork"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -464,6 +500,6 @@
   "polished": false,
   "file": "episodes/wayang-wong.json"
  },
- "fingerprint": "ec38677077cb39ae",
- "updated": "2026-12-18"
+ "fingerprint": "5c3c3471fec4b8ab",
+ "updated": "2026-12-19"
 }

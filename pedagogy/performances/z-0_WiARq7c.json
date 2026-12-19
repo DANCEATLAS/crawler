@@ -1,0 +1,70 @@
+{
+ "youtube_id": "z-0_WiARq7c",
+ "slug": "agbadza-ghana",
+ "dance": "Agbadza",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:55:52Z",
+ "url": "https://www.youtube.com/watch?v=z-0_WiARq7c",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "open-air concrete patio near a beach with boats and palm trees in the background",
+  "dancers": "group of mixed men and women; musicians and seated chorus flanking the dancing space, soloists and pairs dancing in the center",
+  "formation_and_space": "semi-circular arrangement of seated singers and drummers surrounding an open performance space where dancers step forward",
+  "posture": "upright torso with flexible knees; frequent deep knee bends and low stances",
+  "footwork": "fast rhythmic stepping, low squatting bounces, and rapid foot shifts on the beat; exact micro-weight transfers obscured by resolution",
+  "arms_and_hands": "arms move fluidly with elbows bent, hands gesturing or hanging loosely; seated chorus claps hands",
+  "hips_and_torso": "bouncing and undulating torso movements with low-level squatting turns",
+  "partnering": "none; dancers perform solo or alongside each other without physical contact",
+  "levels_jumps_turns": "frequent dips and low squatting levels, brief jumps, and spinning turns",
+  "costume_and_props": "women wear matching green patterned dresses with ruffled shoulders; men wear white polo shirts and matching patterned wrap-around skirts; lead singer wears a white shirt, red wrap, and patterned sash",
+  "cannot_infer": "exact foot placement and micro-timing of weight shifts due to camera resolution and frame rate",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "call and response",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 125,
+    "end_s": 133,
+    "what": "dancer squats low to the ground while stepping rapidly in place with arms bent"
+   },
+   {
+    "start_s": 140,
+    "end_s": 154,
+    "what": "dancer performs rapid deep knee-bending bounces while turning in a low level"
+   },
+   {
+    "start_s": 246,
+    "end_s": 260,
+    "what": "dancer bounces rhythmically in a low squat, stepping side to side with arms moving freely"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:35Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Agbadza dance performance by a group with traditional drumming and singing.",
+    "why": "The video depicts the characteristic rhythmic stepping, low-level squatting, and arm movements associated with the Ewe Agbadza dance in a social setting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

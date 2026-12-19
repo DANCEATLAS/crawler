@@ -1,0 +1,54 @@
+{
+ "youtube_id": "aiWc1GLzNSI",
+ "slug": "otuhaka-tonga",
+ "dance": "'Otuhaka",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:00:25Z",
+ "url": "https://www.youtube.com/watch?v=aiWc1GLzNSI",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage in a large auditorium, likely a public performance.",
+  "dancers": "A large group of men and women, mixed.",
+  "formation_and_space": "The dancers are arranged in a wide, multi-row formation, facing the audience.",
+  "posture": "The dancers are seated on the floor, with torsos upright.",
+  "footwork": "None visible, as the dancers are seated.",
+  "arms_and_hands": "The dancers perform synchronized arm and hand movements, including extending arms, rotating wrists, and making specific hand gestures.",
+  "hips_and_torso": "The dancers maintain a relatively upright torso, with some subtle swaying and rotation.",
+  "partnering": "None.",
+  "levels_jumps_turns": "The dancers remain seated throughout the performance.",
+  "costume_and_props": "The dancers wear traditional Tongan attire, including skirts and decorative waist garments.",
+  "cannot_infer": "The low resolution and distance of the camera make it difficult to see the finer details of the hand and arm movements.",
+  "music_heard": {
+   "instruments": [
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": []
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:05Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of the traditional Tongan seated dance 'Otuhaka.",
+    "why": "The video features a group performing seated, synchronized arm gestures and percussion-accompanied vocals, which aligns with the traditional description of the 'Otuhaka.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

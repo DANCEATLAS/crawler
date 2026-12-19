@@ -1,0 +1,60 @@
+{
+ "youtube_id": "vQlL9VKUJXM",
+ "slug": "garland-dance",
+ "dance": "Garland dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:02:27Z",
+ "url": "https://www.youtube.com/watch?v=vQlL9VKUJXM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoors on a paved area, likely a street or parking lot, with an audience watching",
+  "dancers": "8 men, in a group",
+  "formation_and_space": "a circle, moving in a clockwise direction",
+  "posture": "upright torso, knees slightly bent, weight on the balls of the feet",
+  "footwork": "a rhythmic, repetitive stepping pattern, with feet lifting and landing on the beat; the exact nature of the steps is obscured by the camera angle and distance",
+  "arms_and_hands": "arms are held up, holding large, decorated, circular garlands that are connected to the other dancers' garlands",
+  "hips_and_torso": "the torso remains relatively still, with some slight swaying as the dancers move",
+  "partnering": "the dancers are connected by the garlands they hold, moving as a single unit",
+  "levels_jumps_turns": "the dancers maintain a consistent level, with no jumps or floor work; they turn as they move in the circle",
+  "costume_and_props": "the dancers are wearing white shirts, black trousers with red and white striped sashes, and white hats; they are holding large, decorated, circular garlands",
+  "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the camera angle and distance",
+  "music_heard": {
+   "instruments": [
+    "brass band"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "the dancers move in a circle, holding their garlands high, and stepping in a rhythmic, synchronized manner"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:06:00Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional English garland dance performed by a group of men.",
+    "why": "The video features dancers using flower-adorned hoops in a processional style, matching the historical description of 19th-century English mill town garland dancing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

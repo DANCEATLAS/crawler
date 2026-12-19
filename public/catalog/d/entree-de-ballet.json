@@ -37,6 +37,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Entr%C3%A9e_de_ballet",
   "wikidata_qid": "Q3055356",
   "unesco": false,
+  "hero_video_youtube_id": "86A21I9GUJY",
+  "video_stack": [
+   {
+    "youtube_id": "86A21I9GUJY",
+    "role": "hero",
+    "title": "Les Danses du Roi - Entree d'Apollon de Lully",
+    "channel": "drewdavis58",
+    "hd": false
+   },
+   {
+    "youtube_id": "JWVcqSkQcyo",
+    "role": "rendition",
+    "title": "DÉFILÉ du BALLET de l'Opéra de Paris (Dorothée Gilbert)",
+    "channel": "Opéra national de Paris",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -50,6 +67,14 @@
   "profile_long": "The entrée de ballet, or 'ballet entrance,' represents a distinct choreographic unit that emerged during the height of the French courtly tradition. As an autonomous scene, it functioned as a modular component within larger, multi-part spectacles such as the ballet de cour, divertissement, comédie-ballet, opéra-ballet, and the tragédie lyrique. Unlike modern dance sequences that might flow seamlessly into one another, the entrée was designed to bring specific groups of dancers into the performance space, execute a defined sequence of movements, and exit, thereby punctuating the narrative flow of the larger work. This structural approach allowed for the inclusion of diverse thematic elements within a single evening of entertainment, as the entrée could be inserted or removed to suit the requirements of the courtly event.\n\nDuring the 17th and 18th centuries, the Baroque dance tradition developed a sophisticated taxonomy for these entrances. Choreographers and dance masters, most notably Raoul-Auger Feuillet, categorized them based on their character and the specific style of the steps employed. These classifications included the 'sérieuse' (serious), 'grave' (grave), 'bouffonne' (buffoonish), and 'grotesque' (grotesque). This categorization was not merely aesthetic; it dictated the physical vocabulary of the dancers, ensuring that the movement matched the dramatic intent of the scene. Feuillet’s 'recueil de danses' further refined this system by classifying entrances based on the number of performers and their gender, such as the 'Entrée seul' (entrance for one), 'Entrée pour une femme' (entrance for a woman), or 'Entrée à deux' (entrance for two). This level of detail highlights the importance of the entrée as a tool for managing the social and artistic hierarchy of the court.\n\nThe historical trajectory of the entrée de ballet is marked by its eventual decline as an independent form. Sources indicate that this specific choreographic structure began to disappear in the 1720s, though some records suggest the form persisted in various guises until the 1790s. Despite the disappearance of the original courtly entrée, the term and its function were absorbed into the emerging language of classical ballet. In the modern era, the entrée is recognized as the first of five parts in a grand pas de deux, or the first of four parts in a pas de trois. Notable examples of this evolution can be seen in the grand pas de deux from 'Don Quixote' or the pas de trois from 'Swan Lake.' In these contemporary contexts, the entrée serves the same foundational purpose as it did in the 17th century: it introduces the characters to the stage, setting the tone for the technical display that follows. While the specific steps of the Baroque entrée are largely lost to time, the concept of the 'entrance' remains a cornerstone of balletic structure, connecting the grand spectacles of the past to the technical precision of the present.",
   "movie_ready": false,
   "tradition_status": "historical",
+  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:07:06Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "ballet-de-cour",
    "pas-de-deux"
@@ -185,7 +210,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 4,
   "of": 15,
   "missing": [
    {
@@ -225,10 +250,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -242,11 +263,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 15,
+  "gaps": 14,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/entree-de-ballet.json"
  },
- "fingerprint": "c9d1242341a0306d",
- "updated": "2026-11-21"
+ "fingerprint": "69234caa4b04e5f2",
+ "updated": "2026-12-19"
 }

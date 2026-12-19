@@ -1,0 +1,62 @@
+{
+ "youtube_id": "Bs0GuU0cUtw",
+ "slug": "lion-dance-china",
+ "dance": "Lion Dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:56:45Z",
+ "url": "https://www.youtube.com/watch?v=Bs0GuU0cUtw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "a city street, likely for a festive or celebratory occasion",
+  "dancers": "two pairs of men, each pair operating a lion costume",
+  "formation_and_space": "the lions move around a set of elevated poles, occasionally jumping onto them",
+  "posture": "the dancers are in a deep, crouched, and athletic stance to support the lion costume",
+  "footwork": "the dancers perform quick, precise steps and jumps to navigate the poles and the ground",
+  "arms_and_hands": "the front dancer manipulates the lion's head and eyes, while the rear dancer supports the body",
+  "hips_and_torso": "the dancers use their torsos to create fluid, expressive movements for the lion",
+  "partnering": "the two dancers in each costume work in close coordination to mimic the lion's movements",
+  "levels_jumps_turns": "the lions jump onto and off of elevated poles, and perform turns and leaps",
+  "costume_and_props": "elaborate, colorful lion costumes with fur and decorative elements; elevated poles",
+  "cannot_infer": "the exact weight transfer and footwork are partially obscured by the costume",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "cymbals",
+    "gong"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 3,
+    "end_s": 10,
+    "what": "the lion performs a series of quick, rhythmic head shakes and eye blinks"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:00Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Southern Chinese lion dance performed on elevated poles.",
+    "why": "The video depicts the Southern style of lion dance, characterized by martial arts-based movements and acrobatic pole jumping, which is consistent with the described tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,0 +1,161 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex pirouettes",
+          "strenuous high bounds"
+        ],
+        "counts": "3-count simple pulse.",
+        "duration_minutes": "3",
+        "game_version": "Castanet rhythm game mimicking a sailor's boat journey (cachucha = small boat)."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "jumps",
+          "rapid turns",
+          "deep knee flexion"
+        ],
+        "counts": "3/4 slow counts.",
+        "seated_version": "Seated castanet rhythm and upper body arm sweeps with gentle torso bends.",
+        "standing_version": "Standing balance support with simplified slow 3/4 weight shifts, omitting jumps.",
+        "tempo_and_range": "Reduced tempo, restricted range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Keeping arms in motion to R and L, sometimes working skirt with both hands or one hand, playing castanets.",
+      "difficulty": "advanced",
+      "footwork": "Step right to 4th front, hop, kick left high, pas marquant on toes, travise, pirouettes, assembly jumps changing feet.",
+      "formation_and_space": "Solo entrance from wings advancing to front, or small group formations.",
+      "hips_and_torso": "Flexible, bending in harmony with leg movements and arm sweeps.",
+      "levels_and_jumps": "Assembly jumps changing feet, leap pirouettes, high bounds.",
+      "partnering": "Solo or duette/corps de ballet formations with salutations.",
+      "posture": "Upright with upper body bending in harmony with leg movements, keeping arms in motion to right and left.",
+      "signature_moves": [
+        {
+          "description": "Traveling side step across the floor.",
+          "name": "Travise"
+        },
+        {
+          "description": "Stepping steps executed on the toes.",
+          "name": "Pas marquant"
+        }
+      ],
+      "tempo_feel": "Begins in a moderate or slow movement, accelerating to a lively finish.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "castanets"
+      ],
+      "meter": "3/4 or 3/8",
+      "mood_keywords": [
+        "lively",
+        "brilliant",
+        "moderato"
+      ],
+      "musical_form": "Spanish waltz / Rondoletto",
+      "reference_recordings": [
+        {
+          "artist": "Johann Strauss I / C. Czerny arrangements",
+          "title": "The Cachucha Dance"
+        }
+      ],
+      "rhythm_pattern": "triple time",
+      "sound_description": "A lively triple-meter Andalusian tune driven by the crisp clack of castanets and the strumming of a guitar, moving from a moderate opening to a brilliant, fast-paced finish.",
+      "tempo_bpm": "",
+      "vocal_style": "sometimes sung"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step right to 4th front, hop on right while kicking left high",
+        "Pas marquant on toes for three steps",
+        "Right pirouette",
+        "Travise to the left"
+      ],
+      "formation": "Solo, duet, quartet, or corps de ballet of 8 or 16 dancers",
+      "level_notes": "Requires coordination of castanets with rapid footwork and upper body bends.",
+      "rhythm": "3/4 or 3/8 triple time"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a0e9a943852c4886c5f81e6e8ae1d75bc89d48db6fe6554cb971fc948a3a0e45",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical scores used in traditional Andalusian street performances prior to its codification in the Paris Opera? Evidence needed: Archival sheet music from 18th-century Cádiz folkloric collections."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:cachucha-spain",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Cachucha",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c178dc7f16d3ce2e",
+      "next_evidence": "Archival sheet music from 18th-century Cádiz folkloric collections.",
+      "question": "What are the specific musical scores used in traditional Andalusian street performances prior to its codification in the Paris Opera?",
+      "source": "https://es.wikipedia.org/wiki/Cachucha_(danza)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Distinguishes folk performance practice from theatrical ballet arrangements."
+    }
+  ],
+  "research_file": "research_results/cachucha-spain.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "cachucha-spain",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cachucha",
+    "https://www.wikidata.org/wiki/Q612561",
+    "https://es.wikipedia.org/wiki/Cachucha_(danza)",
+    "https://fr.wikipedia.org/wiki/Cachucha",
+    "https://pt.wikipedia.org/wiki/Cachucha",
+    "https://de.wikipedia.org/wiki/Cachucha",
+    "https://archive.org/details/danceman123",
+    "https://archive.org/details/hartley00590996",
+    "https://archive.org/details/b88357417"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

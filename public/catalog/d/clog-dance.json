@@ -172,6 +172,7 @@
   ],
   "related_slugs": [
    "clogging",
+   "klompendansen",
    "morris-dance",
    "tap-dance"
   ]
@@ -474,6 +475,108 @@
  },
  "lessons": [
   {
+   "youtube_id": "8VqEdzlgmfg",
+   "url": "https://www.youtube.com/watch?v=8VqEdzlgmfg",
+   "title": "Learn to Clog Dance with Brenda Walker",
+   "channel": "Brenda Walker",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "en",
+   "counting_scheme": "1-2-3-4-5-6-7-8 / and-1",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Welcome introduction by Brenda Walker"
+    },
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "context",
+     "note": "Overview of DVD contents and manual structure for beginners and intermediate"
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "context",
+     "note": "Index of steps matching the instruction manual"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "full_demo",
+     "note": "Demonstration of steps at 116 beats per minute"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "full_demo",
+     "note": "Demonstration at 60 beats per minute with front and back views"
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "context",
+     "note": "Explanation of introduction, breaks, and musical accompaniment"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Off the toe",
+     "counts": "8",
+     "description": "Basic break used throughout the instruction"
+    }
+   ],
+   "cues": [
+    "Select the step reference number",
+    "Practice is the key to success"
+   ],
+   "teacher_style": "Brenda Walker presents structured instructional content accompanied by voiceover commentary and illustrations. She details step categories, tempos, and practice methods systematically.",
+   "distinctive_method": "Using dual-tempo demonstrations (116 BPM and 60 BPM) combined with split-screen rear and front camera angles.",
+   "what_works": [
+    "Clear dual-tempo demonstrations at 116 and 60 BPM",
+    "Side-by-side or split-screen front and back views"
+   ],
+   "what_hinders": [
+    "Heavy reliance on still illustrations and text menus rather than live instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Teacher speaking directly to the camera in an indoor setting.",
+     "viewpoint": "front",
+     "cannot_infer": "body posture and footwork",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 26,
+     "end_s": 37,
+     "topic": "movement",
+     "observation": "Feet performing percussive steps on a wooden floor.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer mechanism inside the shoe",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 57,
+     "topic": "movement",
+     "observation": "Split screen showing back view on the left and front view on the right.",
+     "viewpoint": "back and front",
+     "cannot_infer": "upper body posture of the front view",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "LkoxEk3mm1U",
    "url": "https://www.youtube.com/watch?v=LkoxEk3mm1U",
    "title": "Millennium Waltz: Beginner Combos | English Clog Dance Lesson",
@@ -622,6 +725,6 @@
   "polished": false,
   "file": "episodes/clog-dance.json"
  },
- "fingerprint": "98cff2b65dadaac4",
- "updated": "2026-12-02"
+ "fingerprint": "34b643c1a4ddd246",
+ "updated": "2026-12-19"
 }

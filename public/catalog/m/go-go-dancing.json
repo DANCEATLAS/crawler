@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 9,
+  "held": 1,
+  "one_witness": 8,
   "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
@@ -157,7 +157,19 @@
    "state": "one witness",
    "value": [
     {
+     "call": "be versatile",
+     "teachers": 1
+    },
+    {
      "call": "open the door",
+     "teachers": 1
+    },
+    {
+     "call": "slow down",
+     "teachers": 1
+    },
+    {
+     "call": "stage presence",
      "teachers": 1
     }
    ],
@@ -169,8 +181,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "says": "dancing only to one genre of music",
+     "teacher": "Dani Doll"
+    },
+    {
+     "says": "going too fast and looking sloppy",
+     "teacher": "Dani Doll"
+    },
     {
      "says": "moving too fast",
      "teacher": "Nicole Cole"
@@ -196,5 +216,5 @@
   "the_tradition_is_named": "United States, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-19"
 }

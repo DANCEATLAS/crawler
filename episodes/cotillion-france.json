@@ -2,7 +2,7 @@
  "slug": "cotillion-france",
  "name": "Cotillion",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:56Z",
+ "built_at": "2026-12-19T18:28:23Z",
  "researched_at": "2026-12-16T20:48:22Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Cotillion. 18th-19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (AFMWiWqRLIo)",
      "Title card: Cotillion · France · 18th-19th century"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Great Ring, Moulinet."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (AFMWiWqRLIo)",
      "Captions name each signature move as it appears",
      "Formation: Square formation with four couples; movement involves shifting between the square and smaller circular or star formations."
     ],
@@ -725,7 +725,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "AFMWiWqRLIo",
+   "checked_by_vision_model": true,
+   "title": "The Strasbourgeoise Cotillion"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -830,7 +834,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "what to avoid / common mistakes"
  ],
@@ -848,6 +851,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7962c39fa6313c406e9807b7f3d4a82f020b390b4e0a45979faf9c332ad25a9c",
- "hero_checked": "fail"
+ "input_fingerprint": "a6a5d24efd416eec79b6e51a9780457d6636ff423b04e6103a49127794d6d7cc",
+ "hero_checked": "pass"
 }

@@ -236,28 +236,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -266,13 +250,83 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "5zgOfnlAeOw",
+   "url": "https://www.youtube.com/watch?v=5zgOfnlAeOw",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor stage at night, likely a festival or community event",
+    "dancers": "two women, solo performances in turn",
+    "formation_and_space": "solo performance on a stage",
+    "posture": "upright torso, knees bent, weight shifts between legs",
+    "footwork": "small, rhythmic steps, often on the balls of the feet, synchronized with the music's beat",
+    "arms_and_hands": "fluid, expressive movements, hands often held in specific gestures, arms extended or curved",
+    "hips_and_torso": "subtle hip movements, torso bends and sways",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent transitions between standing and kneeling, graceful turns, no high jumps",
+    "costume_and_props": "traditional Burmese dance costumes, including long skirts (htamein) and fitted tops, ornate headpieces",
+    "cannot_infer": "the exact nature of the footwork is partially obscured by the long skirts and the camera angle",
+    "music_heard": {
+     "instruments": [
+      "traditional Burmese percussion",
+      "gongs",
+      "flute"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 20,
+      "what": "dancer transitions from standing to a kneeling position while maintaining fluid arm movements"
+     },
+     {
+      "start_s": 36,
+      "end_s": 40,
+      "what": "dancer performs a series of graceful arm gestures while kneeling"
+     },
+     {
+      "start_s": 100,
+      "end_s": 105,
+      "what": "dancer performs a sequence of fluid arm and hand movements while standing, then transitions to a kneel"
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "dancer performs a series of rhythmic, fluid arm movements while kneeling"
+     },
+     {
+      "start_s": 202,
+      "end_s": 206,
+      "what": "dancer performs a graceful turn while standing, then transitions to a kneeling position"
+     },
+     {
+      "start_s": 240,
+      "end_s": 245,
+      "what": "dancer performs a series of fluid arm and hand movements while kneeling"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -282,6 +336,6 @@
   "polished": false,
   "file": "episodes/anyeint.json"
  },
- "fingerprint": "fd278136c7b2dd3f",
- "updated": "2026-12-18"
+ "fingerprint": "cce62cb6bbd6ed2d",
+ "updated": "2026-12-19"
 }

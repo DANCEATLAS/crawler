@@ -1,0 +1,372 @@
+{
+ "slug": "big-drum-grenada",
+ "name": "Big Drum",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:22Z",
+ "researched_at": "2026-12-19T15:41:56Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respectful cultural ambassador and storyteller grounded in Carriacou tradition and oral history.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Big Drum",
+   "Nation Dance",
+   "Gwa Tambu",
+   "Carriacou Big Drum",
+   "maroon dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Big Drum",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drums of Carriacou: Calling the Ancestors Home",
+     "This is Big Drum. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (efatPPQT8rg)",
+     "Title card: Big Drum · Grenada · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Big Drum dance is an Afro-Caribbean ritual tradition originating from Carriacou in Grenada, performed to venerate and celebrate West African ancestors brought to the island during the transatlantic slave trade.",
+     "The tradition connects islanders to specific African nations and ethnic groups, including the Cromanti, Moko, Chamba, Temne, Hausa, Kongo, Igbo, Arada, and Mandinka.",
+     "Historical oral traditions trace the early lineage of the tradition's drumming to Viri Kiri, son of a Bakongo woman named Marie Galante."
+    ],
+    "on_screen": [
+     "Map: Grenada · Caribbean",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The primary purpose of the Big Drum is remembering lineage and respecting ancestors.",
+     "It is performed at seasonal village festivals known as 'Maroons', held in spring to request rain, as well as community fetes featuring shared food and drink.",
+     "The dance is integral to rites of passage and family milestones, including wakes and tombstone feasts to lay deceased relatives to rest, wedding ceremonies, fishing boat launchings, and moments of family illness or hardship.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Big Drum dances take place inside a ring formed by community members who sing and observe from the perimeter.",
+     "Dancers, who are primarily women (though men occasionally participate), enter the ring barefoot.",
+     "Movements vary significantly according to the specific nation song being performed.",
+     "Watch for Legba food presentation, Anansi spider dance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (efatPPQT8rg)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular dance ring perimeter with solo or small group dancers entering the center ring space"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for the Big Drum is provided by three primary drums alongside shakers and maracas.",
+     "The drummers are traditionally respected elderly men known as 'old heads'.",
+     "Listen for the Boula drums (tambou dibas / rum cask drums), Cutter drum, Shakers, Maracas.",
+     "Resonant hand-drumming on wooden rum casks (boula and cutter drums named Mama, Papa, and Baby) paired with maracas and shakers, backing a commanding lead chantwell voice calling out ancient nation chants answered by a full community chorus."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Polyrhythmic interplay between two low-pitched boula drums and one lead cutter drum, accompanied by shakers and maracas"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The ceremony takes place outdoors in a dance ring prepared during the day.",
+     "Daytime preparations involve cooking large pots of food over open fires and performing 'wetting of the ground'—pouring libations of rum and water onto the earth to invite ancestors and deities into the dance ring.",
+     "Women dancers wear traditional attire consisting of white dresses, African headscarves, and wide winged skirts crafted with African prints."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Historian, performer, and cultural ambassador Winston Fleary documented and preserved the oral history of the Big Drum tradition.",
+     "Historical figures associated with its songs include Viri Kiri, considered the first Big Drum drummer in Carriacou; his mother Marie Galante, a Bakongo woman; and Kromanti Cudjoe, a Jamaican maroon who fled to Carriacou with Fedon after fighting British colonial forces.",
+     "While the Big Drum was historically practiced on mainland Grenada, its religious presence there was largely supplanted by Yoruba religious traditions, leaving Carriacou as its primary sanctuary.",
+     "The Big Drum lineage connects Carriacou directly to West African ancestral traditions including Cromanti, Moko, Chamba, Temne, Hausa, Kongo, Igbo, Arada, and Mandinka nations."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Big Drum is variant of Gwo ka: Shares the Guadeloupean boula hand drum and rum-cask drum construction traditions.",
+     "Big Drum is influence of Bèlè: Belle and Belle Kawe dances within Big Drum share historical connections to wider Caribbean bèlè traditions.",
+     "Big Drum is shares music of Kalenda: Kalenda stick-fighting songs and rhythms like 'Mawu-Lisa' are integrated into the Big Drum sequence."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The Big Drum is an ancestor-veneration religious tradition. During sacred nation songs such as 'Free Ring' (Bakongo Nation), outsiders and participants must refrain from dancing in the ring, as it is believed the Bakongo ancestors and Nksisi dance alone."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "On the small island of Carriacou, a night of rum-cask drumming and ancient songs awakens the memory of West African nations.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Polyrhythmic interplay between two low-pitched boula drums and one lead cutter drum, accompanied by shakers and maracas",
+  "instruments": [
+   "Boula drums (tambou dibas / rum cask drums)",
+   "Cutter drum",
+   "Shakers",
+   "Maracas"
+  ],
+  "vocal_style": "Call-and-response led by a chantwell (chantuelle) with community chorus singing in indigenous African nation languages and Kayak French creole (patois)",
+  "musical_form": "Sequential ceremony starting with Nation songs ('Anansi-O Sari Baba', 'Kromanti Cudjoe'), moving to Belle and Hallecord songs, Kalenda stick-fight songs, Frivolous Pikes, and closing with 'In My Own Native Land' and 'Bring the Powder'",
+  "mood": [
+   "reverent",
+   "ancestral",
+   "festive",
+   "communal",
+   "defiant"
+  ],
+  "sound_description": "Resonant hand-drumming on wooden rum casks (boula and cutter drums named Mama, Papa, and Baby) paired with maracas and shakers, backing a commanding lead chantwell voice calling out ancient nation chants answered by a full community chorus.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Big Drum (Grenada). Rhythm pattern: Polyrhythmic interplay between two low-pitched boula drums and one lead cutter drum, accompanied by shakers and maracas. Instruments: Boula drums (tambou dibas / rum cask drums), Cutter drum, Shakers, Maracas. Vocal style: Call-and-response led by a chantwell (chantuelle) with community chorus singing in indigenous African nation languages and Kayak French creole (patois). Form: Sequential ceremony starting with Nation songs ('Anansi-O Sari Baba', 'Kromanti Cudjoe'), moving to Belle and Hallecord songs, Kalenda stick-fight songs, Frivolous Pikes, and closing with 'In My Own Native Land' and 'Bring the Powder'. Mood: reverent, ancestral, festive, communal, defiant. It should sound like this: Resonant hand-drumming on wooden rum casks (boula and cutter drums named Mama, Papa, and Baby) paired with maracas and shakers, backing a commanding lead chantwell voice calling out ancient nation chants answered by a full community chorus. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "efatPPQT8rg",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The ceremony takes place outdoors in a dance ring prepared during the day. Daytime preparations involve cooking large pots of food over open fires and performing 'wetting of the ground'—pouring libations of rum and water onto the earth to invite ancestors and deities into the dance ring. Women dancers wear traditional attire consisting of white dresses, African headscarves, and wide winged skirts crafted with African prints. Dancers move barefoot directly on the earth within the ring.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Libations of rum poured onto dark earth",
+   "Elderly male drummers playing wooden rum casks",
+   "Women in headscarves and white dresses fanning winged skirts",
+   "Smoke rising from daytime outdoor cooking pots"
+  ],
+  "costume_notes": "The ceremony takes place outdoors in a dance ring prepared during the day. Daytime preparations involve cooking large pots of food over open fires and performing 'wetting of the ground'—pouring libations of rum and water onto the earth to invite ancestors and deities into the dance ring. Women dancers wear traditional attire consisting of white dresses, African headscarves, and wide winged skirts crafted with African prints. Dancers move barefoot directly on the earth within the ring.",
+  "setting_notes": "The primary purpose of the Big Drum is remembering lineage and respecting ancestors. It is performed at seasonal village festivals known as 'Maroons', held in spring to request rain, as well as community fetes featuring shared food and drink. The dance is integral to rites of passage and family milestones, including wakes and tombstone feasts to lay deceased relatives to rest, wedding ceremonies, fishing boat launchings, and moments of family illness or hardship. The ritual operates as both a religious tradition and a vital social link maintaining ancestral memory.",
+  "map": {
+   "country": "Grenada",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "109 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 109,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Big_Drum",
+  "https://www.wikidata.org/wiki/Q4905606",
+  "https://archive.org/details/NPTG19390404"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "04f670ee61e6a3a7e6f9ddb568dc106ccb0144a5fe2f6988e6a7ae7bddd552ed",
+ "hero_checked": "fail"
+}

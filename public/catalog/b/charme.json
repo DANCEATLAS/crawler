@@ -25,37 +25,38 @@
   "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
-    "name": "1º passo",
-    "counts": "1-2-3-4",
-    "from_lesson": "9lAO800Toko"
+    "name": "Passinho 1",
+    "counts": "1-8",
+    "from_lesson": "phkVJAc_iaA"
    },
    {
-    "name": "2º passo",
-    "counts": "1-2-3-4",
-    "from_lesson": "9lAO800Toko"
+    "name": "Passinho 2",
+    "counts": "1-8",
+    "from_lesson": "phkVJAc_iaA"
    },
    {
-    "name": "3º passo",
-    "counts": "1-2-3-4",
-    "from_lesson": "9lAO800Toko"
+    "name": "Passinho 3",
+    "counts": "1-8",
+    "from_lesson": "phkVJAc_iaA"
    },
    {
-    "name": "4º passo",
-    "counts": "1-2-3-4",
-    "from_lesson": "9lAO800Toko"
+    "name": "Passinho 4",
+    "counts": "1-8",
+    "from_lesson": "phkVJAc_iaA"
    }
   ],
   "avoid": "not described in sources"
  },
  "teach": {
   "what_goes_wrong": [
-   "Dancers often go in different directions, leading to confusion."
+   "Dancers often go in different directions, leading to confusion.",
+   "People saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music"
   ],
   "what_teachers_say": [
-   "Chuta chuta joga pra trás",
-   "Anda pra frente, joga o pé",
-   "1 2 3 e 4",
-   "1-2-3-4"
+   "1-2-3-4-5-6-7-8",
+   "Lento, lento, rápido, rápido, lento",
+   "Deixa o corpo fluir",
+   "Chuta chuta joga pra trás"
   ],
   "pictures_teachers_use": [
    "Viagem no tempo",
@@ -70,20 +71,20 @@
  "show": [
   {
    "what": "demo",
-   "youtube_id": "RKG_0QgsZo0",
-   "start": 46,
-   "end": 86,
-   "note": "The teacher performs the full routine to music.",
-   "from": "the lesson study",
-   "part_ends": 95
+   "youtube_id": "phkVJAc_iaA",
+   "start": 0,
+   "end": 5,
+   "note": "The teachers perform a short, energetic routine to music.",
+   "from": "the lesson study"
   },
   {
    "what": "breakdown",
-   "youtube_id": "9lAO800Toko",
-   "start": 30,
-   "end": 58,
-   "note": "Breakdown of the first basic step.",
-   "from": "the lesson study"
+   "youtube_id": "phkVJAc_iaA",
+   "start": 136,
+   "end": 176,
+   "note": "The teachers explain the counting scheme and the structure of the lesson.",
+   "from": "the lesson study",
+   "part_ends": 180
   },
   {
    "what": "slow",
@@ -96,10 +97,10 @@
   },
   {
    "what": "practice",
-   "youtube_id": "9lAO800Toko",
-   "start": 58,
-   "end": 70,
-   "note": "Practicing the first step to music.",
+   "youtube_id": "phkVJAc_iaA",
+   "start": 365,
+   "end": 405,
+   "note": "The teachers perform the full routine to music, first facing the camera and then with their backs to the camera.",
    "from": "the lesson study"
   }
  ],
@@ -107,6 +108,21 @@
   "film": "BKgBvDIDCww",
   "film_published": "2014-03-01",
   "lessons": [
+   {
+    "youtube_id": "phkVJAc_iaA",
+    "title": "Aprenda os passinhos do Charme Dance/Funky Melody/Flashback (baile das antigas) (aula #01)",
+    "level": "beginner",
+    "published": "2019-11-17",
+    "minutes": 11,
+    "counting": "1-2-3-4-5-6-7-8",
+    "works": "The teachers break down the steps into small, manageable parts.",
+    "hinders": "The teachers talk a lot, which can be distracting.",
+    "learners": {
+     "comments_read": 40,
+     "say_they_are_stuck": 0,
+     "say_it_fell_into_place": 0
+    }
+   },
    {
     "youtube_id": "9lAO800Toko",
     "title": "4 Passinhos Básicos de baile charme(tutorial)",
@@ -136,14 +152,6 @@
      "say_they_are_stuck": 0,
      "say_it_fell_into_place": 0
     }
-   },
-   {
-    "youtube_id": "phkVJAc_iaA",
-    "title": "Aprenda os passinhos do Charme Dance/Funky Melody/Flashback (baile das antigas) (aula #01)",
-    "level": "beginner",
-    "counting": "1-2-3-4-5-6-7-8",
-    "works": "The teachers break down the steps into small, manageable parts.",
-    "hinders": "The teachers talk a lot, which can be distracting."
    }
   ]
  },
@@ -156,10 +164,11 @@
  },
  "next": {
   "entry": {
-   "score": 50,
+   "score": 60,
    "because": [
     "no partner is needed",
     "a lesson was found",
+    "three lessons or more were found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
    ],
@@ -173,6 +182,16 @@
     "why": [
      "one influenced the other",
      "same country"
+    ]
+   },
+   {
+    "slug": "xaxado",
+    "name": "Xaxado",
+    "ready": false,
+    "why": [
+     "same country",
+     "same meter",
+     "both danced in a group"
     ]
    },
    {
@@ -207,7 +226,7 @@
    "oldest_since": "2026-12-02"
   },
   "lesson": {
-   "held": 2,
+   "held": 3,
    "oldest_since": "2026-12-17"
   },
   "picture": {
@@ -221,5 +240,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/charme.json",
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

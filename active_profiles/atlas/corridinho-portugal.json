@@ -1,0 +1,157 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "intense fast waltz rotation",
+          "prolonged dizziness from spinning"
+        ],
+        "counts": "Basic 8-count walking circle.",
+        "duration_minutes": "3",
+        "game_version": "A playful group circle game following accordion cues to run and freeze."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "fast spinning",
+          "vigorous floor strikes",
+          "sudden turns"
+        ],
+        "counts": "Simplified 4-count weight shifts.",
+        "seated_version": "Seated upper-body arm circles and foot taps replacing the running circle.",
+        "standing_version": "Supported standing partner hold without fast spinning or vigorous floor strikes.",
+        "tempo_and_range": "Reduced tempo and eliminated rapid rotation."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Partners enlacing and holding each other while forming a circle",
+      "difficulty": "beginner",
+      "footwork": "Running steps, foot striking (batem no chão com mais vigor) when music repica, and spinning steps",
+      "formation_and_space": "Circle (dança de roda) with pairs moving side-by-side; rotation typically to the right",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Foot strikes on the ground with vigor; continuous rotation",
+      "partnering": "Couples dancing together, woman and man paired in a circle",
+      "posture": "Couples always holding each other tightly (agarrados) while moving",
+      "signature_moves": [
+        {
+          "description": "Initial running and spinning movement in a circle formation.",
+          "name": "O corrido (The run)"
+        },
+        {
+          "description": "Fast-paced waltz rotation when the music becomes more lively.",
+          "name": "O rodado (The rotation)"
+        },
+        {
+          "description": "Pairs turning in the same place before the circle resumes its evolution.",
+          "name": "A escovinha (The cropped step)"
+        }
+      ],
+      "tempo_feel": "Fast-paced, shifting from running motion to intense waltz rotation",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "small flutes or fifes (pífaro)",
+        "harmonicas (harmónica)",
+        "accordion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "lively",
+        "intense",
+        "joyful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Initially driven by small fifes and harmonicas, later dominated entirely by the accordion, featuring rhythmic intensification where the music repica.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle in pairs with partners holding each other",
+        "Run or spin together side by side as the circle rotates",
+        "Strike the ground vigorously with the feet when the music repica",
+        "Execute the escovinha by spinning together in the same place"
+      ],
+      "formation": "Circle (dança de roda) with couples moving together",
+      "level_notes": "Participants challenge each other's fitness through active spinning and foot striking.",
+      "rhythm": "Polka rhythm / lively waltz-like beat with accelerating tempo cues"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "8d4ecc7a94cca071a36c584dd26b11020cde55e504546837c4875d8f432bec00",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise footwork counts and weight shifts for the escovinha step? Evidence needed: Detailed ethnographic notation or instructional manuals from Algarve folklore associations."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:corridinho-portugal",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Corridinho",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "e490b518055f9b5c",
+      "next_evidence": "Detailed ethnographic notation or instructional manuals from Algarve folklore associations.",
+      "question": "What are the precise footwork counts and weight shifts for the escovinha step?",
+      "source": "https://en.wikipedia.org/wiki/Corridinho",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable accurate step-by-step digital instruction for the third part of the dance."
+    }
+  ],
+  "research_file": "research_results/corridinho-portugal.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "corridinho-portugal",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Corridinho",
+    "https://www.wikidata.org/wiki/Q2997953",
+    "https://pt.wikipedia.org/wiki/Corridinho",
+    "https://fr.wikipedia.org/wiki/Corridinho"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

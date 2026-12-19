@@ -134,10 +134,103 @@
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "KN2o6OdJoLE",
+   "url": "https://www.youtube.com/watch?v=KN2o6OdJoLE",
+   "title": "#JHSPONLINE l CONHEÇA O YOSAKOI SORAN E APRENDA UMA COREOGRAFIA DESTA DANÇA",
+   "channel": "Japan House São Paulo",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "pt",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the Grupo Sansey cultural group."
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "context",
+     "note": "Teacher explains what Yosakoi Soran is and introduces the naruko clappers."
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the intro and chorus step by step."
+    },
+    {
+     "t": "5:31",
+     "seconds": 331,
+     "segment": "music_practice",
+     "note": "Teacher performs the choreography to music."
+    },
+    {
+     "t": "6:01",
+     "seconds": 361,
+     "segment": "recap",
+     "note": "Teacher concludes and thanks the viewers."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Intro and Chorus choreography",
+     "counts": "1-8",
+     "description": "Sequence starting in a low kneeling position with arm movements, jumps, and arm rotations."
+    }
+   ],
+   "cues": [
+    "subiu",
+    "abriu",
+    "cruzar"
+   ],
+   "images": [
+    "infinite"
+   ],
+   "teacher_style": "The teacher introduces herself and explains the cultural context and use of naruko clappers before breaking down the choreography step by step. She demonstrates each part clearly from a front-facing perspective, counting out loud to guide practice.",
+   "distinctive_method": "Explaining the historical agricultural use of naruko clappers to scare birds before teaching the physical movements.",
+   "what_works": [
+    "Step-by-step breakdown before dancing to music",
+    "Clear verbal counting alongside demonstration"
+   ],
+   "what_hinders": [
+    "Demonstrations are only shown from a single front-facing angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 14,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a white wall speaking to the camera.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "Teacher demonstrates kneeling and arm movements with naruko clappers.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight transfer on floor",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "06oHQGZoEfc",
@@ -200,6 +293,6 @@
    }
   }
  ],
- "fingerprint": "3217fb1d2d00f716",
- "updated": "2026-12-17"
+ "fingerprint": "d1ac5997149ce116",
+ "updated": "2026-12-19"
 }

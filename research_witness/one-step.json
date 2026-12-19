@@ -1,0 +1,159 @@
+{
+ "slug": "one-step",
+ "version": 4,
+ "fingerprint": "605d221ffd1f2ca4",
+ "asked_at": "2026-12-19T18:39:54Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/One-Step",
+   "kind": "encyclopedia",
+   "chars": 2481
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/One-step",
+   "kind": "encyclopedia",
+   "chars": 1473
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/One-step",
+   "kind": "encyclopedia",
+   "chars": 3080
+  },
+  {
+   "url": "https://archive.org/details/danceman051",
+   "kind": "book",
+   "chars": 4331
+  },
+  {
+   "url": "https://archive.org/details/EasterCelebrations",
+   "kind": "book",
+   "chars": 4339
+  },
+  {
+   "url": "https://archive.org/details/socialdancingto00andegoog",
+   "kind": "book",
+   "chars": 4368
+  },
+  {
+   "url": "https://doi.org/10.5152/rss.2021.21005",
+   "kind": "study",
+   "chars": 2258,
+   "index": "doaj",
+   "title": "Creation of a New Water Exercise Model Including Folk Dances Practices for Adult Groups"
+  },
+  {
+   "url": "https://hal.parisnanterre.fr/hal-04252350v1",
+   "kind": "study",
+   "chars": 1824,
+   "index": "hal",
+   "title": "« La fièvre du fox-trot arrive » ou le retour de la musique de danse américaine en Allemagne entre 1919 et 1920"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ293966",
+   "kind": "study",
+   "chars": 329,
+   "index": "eric",
+   "title": "One Step at a Time for Show Choirs."
+  },
+  {
+   "url": "https://doi.org/10.4119/UNIBI/ijcv.625",
+   "kind": "study",
+   "chars": 1330,
+   "index": "doaj",
+   "title": "How Violence Breeds Violence: Micro-dynamics and Reciprocity of Violent Interaction in the Arab Uprisings"
+  },
+  {
+   "url": "https://media.hal.science/medihal-00583947v1",
+   "kind": "study",
+   "chars": 999,
+   "index": "hal",
+   "title": "Ninetta la créole : valse espagnole sur la célèbre chanson de E. Dumont [Ernest Dumont] - Les orchestres de Louis Bénech 4 passage Reilhac Paris (10e) [avec catalogue des titres pour orchestre] [illus"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The One-Step originated from the Turkey Trot with its mannerisms removed.",
+   "stands_on": "https://en.wikipedia.org/wiki/One-Step",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/One-step",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Troy Kinney écrit que le one-step est né de la danse Turkey trot, dont il a supprimé tous les éléments, de sorte que « du 'trot' original, il ne reste rien d'autre que le pas de base »."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance appeared in the United States around 1910 and peaked in 1914.",
+   "stands_on": "https://es.wikipedia.org/wiki/One-step",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://hal.parisnanterre.fr/hal-04252350v1",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "Au printemps 1914, les Allemands dansent le cakewalk, le one-step et le two-step sur des rythmes de ragtime, depuis déjà 10 ans."
+    }
+   ]
+  },
+  {
+   "text": "The musical compas or meter is 2/4.",
+   "stands_on": "https://es.wikipedia.org/wiki/One-step",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was popularized by Vernon and Irene Castle.",
+   "stands_on": "https://fr.wikipedia.org/wiki/One-step",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/One-step",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El nombre deriva de sus inventores Vernon e Irene Castle."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Turn is a walking step pivoting on one foot.",
+   "stands_on": "https://en.wikipedia.org/wiki/One-Step",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 2,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 5,
+  "hal": 5,
+  "eric": 6
+ }
+}

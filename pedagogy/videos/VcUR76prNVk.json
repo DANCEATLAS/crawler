@@ -1,0 +1,216 @@
+{
+ "youtube_id": "VcUR76prNVk",
+ "slug": "gwoka",
+ "dance": "Gwoka",
+ "title": "Erasmus+: traditional gwoka dance tutorial",
+ "channel": "viviane gustave",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-19T17:26:42Z",
+ "url": "https://www.youtube.com/watch?v=VcUR76prNVk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates movements accompanied by a live drumming group while explaining steps verbally. He breaks down timing using verbal counts and physical demonstrations at varying speeds.",
+  "language": "French",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Title screen for traditional dance tutorial Toublak"
+   },
+   {
+    "t": "0:12",
+    "segment": "context",
+    "note": "Introduction by speaker in front of an informational display"
+   },
+   {
+    "t": "0:47",
+    "segment": "full_demo",
+    "note": "Full demonstration of the dance by instructors with live drummers"
+   },
+   {
+    "t": "3:09",
+    "segment": "breakdown",
+    "note": "Teacher breaks down the first movement step-by-step"
+   },
+   {
+    "t": "5:15",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates leg and arm raises with counting"
+   },
+   {
+    "t": "7:16",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates crossed leg turns, first fast then slow"
+   }
+  ],
+  "counting_scheme": "1-and-2 / 1-2-3-4-5-6-7-8",
+  "cues": [
+   "1 et 2",
+   "Demi-pointe",
+   "Le pied bien à plat"
+  ],
+  "metaphors": [
+   "C'est comme si on écrasait quelque chose au sol"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Premier mouvement",
+    "counts": "1 et 2",
+    "description": "Piler le sol avec demi-pointe et pied à plat tout en repoussant l'autre jambe"
+   },
+   {
+    "name": "Tour",
+    "counts": "1 à 8",
+    "description": "Tourner en 8 temps avec demi-pointe"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Demonstration alongside another dancer showing correct positioning",
+    "Alternating between fast and slow demonstrations"
+   ],
+   "what_hinders": [
+    "Audio quality makes some instructions difficult to catch"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "3:16",
+    "text": "C'est comme si on écrasait quelque chose au sol."
+   },
+   {
+    "t": "4:32",
+    "text": "On reste toujours sur demi-pointe."
+   },
+   {
+    "t": "7:20",
+    "text": "Il faut d'abord, vaut mieux qu'on le fasse rapide et après on fait lentement."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 309,
+    "end_s": 330,
+    "topic": "teaching",
+    "observation": "Teacher stands beside a dancing student, demonstrating foot placement and explaining the motion verbally.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Starting movement instruction with full speed demonstration before breaking it down slowly."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:48:07Z",
+  "window": {
+   "start_s": 169,
+   "end_s": 649,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8 / 1-and-2",
+    "steps": [
+     {
+      "t": "3:21",
+      "name": "Demi-pointe press",
+      "counts": "1-and-2",
+      "feet": "Press demi-pointe of one foot to the floor while repelling the other leg",
+      "body": "Standing straight, hands on hips"
+     },
+     {
+      "t": "4:12",
+      "name": "Demi-pointe and extended leg",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Demi-pointe on one foot and the other leg extended straight, staying on demi-pointe without the heel touching",
+      "body": "Turning in 8 counts, body upright, hands on hips"
+     },
+     {
+      "t": "5:17",
+      "name": "Knee lift and jump",
+      "counts": "1-and-2",
+      "feet": "Knee lifts and lowers, right then left, bending and straightening",
+      "body": "Arms raised up and out, bending and straightening with the legs"
+     },
+     {
+      "t": "7:27",
+      "name": "Turn and jump",
+      "counts": "1-2-3-4",
+      "feet": "Stepping and turning in 4 counts",
+      "body": "Arms raised and turning"
+     }
+    ],
+    "pattern": "Basic pattern combines steps of demi-pointes, knee lifts, and turns repeated to the rhythm of the drums.",
+    "cannot_tell": "None",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2 / 1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "3:21",
+      "name": "Basic step",
+      "counts": "1-2",
+      "feet": "Right foot taps, left foot stays planted; then left foot taps, right foot stays planted",
+      "body": "Torso upright, arms at sides"
+     },
+     {
+      "t": "3:43",
+      "name": "Turning step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Small steps in a circle, alternating feet",
+      "body": "Arms at sides, torso upright"
+     },
+     {
+      "t": "5:18",
+      "name": "Jump step",
+      "counts": "1-2",
+      "feet": "Jump with both feet, landing with one foot raised",
+      "body": "Arms raised above head"
+     },
+     {
+      "t": "7:27",
+      "name": "Crossed legs step",
+      "counts": "1-2-3-4",
+      "feet": "Cross one leg over the other, then jump",
+      "body": "Arms raised above head"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence, often repeating the basic step, turning, and jumping, with variations in arm movements.",
+    "cannot_tell": "The specific names of the steps in the local language, and the exact tempo of the music.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.94
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "youtube_id": "Dof0DN46nbM",
+ "slug": "basse-danse-france",
+ "dance": "Basse danse",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:00:33Z",
+ "url": "https://www.youtube.com/watch?v=Dof0DN46nbM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage at night, in front of a stone building with gothic arches",
+  "dancers": "one man and one woman, a couple",
+  "formation_and_space": "the couple moves in a line, side by side, and occasionally circles each other",
+  "posture": "upright torso, knees slightly bent, weight is shifted smoothly",
+  "footwork": "slow, deliberate steps, often involving a glide or a soft placement of the foot on the beat; the exact weight transfer is difficult to see due to the long costumes",
+  "arms_and_hands": "arms are held at the sides or gently raised, hands are held by the partners at times",
+  "hips_and_torso": "torso remains upright and relatively still, with minimal hip movement",
+  "partnering": "the couple holds hands, leads and follows with gentle guidance",
+  "levels_jumps_turns": "the dancers perform a slow, controlled kneel, no jumps or floor work",
+  "costume_and_props": "historical-style costumes: the woman wears a long, flowing gown with a veil, the man wears a tunic, hose, and a cap",
+  "cannot_infer": "the long, flowing costumes obscure the precise footwork and weight transfer; the low-light conditions make it difficult to see fine details of the movement",
+  "music_heard": {
+   "instruments": [
+    "flute",
+    "lute",
+    "drum"
+   ],
+   "vocals": "none",
+   "tempo_feel": "slow",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 13,
+    "end_s": 16,
+    "what": "the man performs a slow, controlled kneel while the woman continues to move gracefully around him"
+   },
+   {
+    "start_s": 30,
+    "end_s": 33,
+    "what": "the couple holds hands and performs a slow, synchronized turn"
+   },
+   {
+    "start_s": 111,
+    "end_s": 114,
+    "what": "the man kneels again, this time with the woman circling him in a slow, deliberate manner"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:10Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A historical reconstruction of a 15th-century courtly basse danse.",
+    "why": "The slow, gliding steps, historical costumes, and period instrumentation align with the characteristics of the Burgundian basse danse.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

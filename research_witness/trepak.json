@@ -1,0 +1,154 @@
+{
+ "slug": "trepak",
+ "version": 4,
+ "fingerprint": "d87dc70629ee6237",
+ "asked_at": "2026-12-19T18:43:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Trepak",
+   "kind": "encyclopedia",
+   "chars": 3280
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Trepak",
+   "kind": "encyclopedia",
+   "chars": 798
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Trepak",
+   "kind": "encyclopedia",
+   "chars": 2084
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Trepak",
+   "kind": "encyclopedia",
+   "chars": 1230
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Trepak",
+   "kind": "encyclopedia",
+   "chars": 1254
+  },
+  {
+   "url": "https://archive.org/details/suitepetertschai0071unse",
+   "kind": "book",
+   "chars": 2832
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Trepak is a traditional East Slavic folk dance of Russian and Ukrainian origin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Trepak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Trepak is recognized on China's list of intangible cultural heritage in the Xinjiang Uygur Autonomous Region, preserved in Tacheng.",
+   "stands_on": "https://en.wikipedia.org/wiki/Trepak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is executed in a quick 2/4 allegro tempo relying on alternating dominant and tonic chords.",
+   "stands_on": "https://en.wikipedia.org/wiki/Trepak",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Trepak",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A dança é um allegro rápido em um compasso de 2/4 em uma chave principal. O acompanhamento é geralmente em dois acordes alternados; dominante e tônico."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Blind itinerant kobzars played the Trepak on banduras and kobzas.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Trepak",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Trepak",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O Trepak foi uma das danças instrumentais tradicionais tocadas por músicos itinerantes cegos chamados kobzars em suas banduras e kobzas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Trepak differs from the Hopak by accelerating continuously throughout the performance.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Trepak",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features stamping feet, squat steps, and split jumps.",
+   "stands_on": "https://de.wikipedia.org/wiki/Trepak",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 2,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Trepak",
+   "quote": "Le trepak (russe : трeпак) ou tropak (ukrainien : трoпак) est une danse traditionnelle russe et ukrainienne.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Trepak",
+   "quote": "O Trepak (em russo:  трeпак; em ucraniano:  трoпак) é uma tradicional dança folclórica russa e ucraniana, de origem cossaca.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Trepak",
+   "quote": "La danse est un allegro vif en mesure  dans une tonalité majeure. L'accompagnement est généralement sur deux accords alternés : dominante et tonique.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Trepak",
+   "quote": "O trepak difere do hopak mais conhecido no uso de coro e também em que o ritmo gradualmente acelera ao longo da dança.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://pt.wikipedia.org/wiki/Trepak",
+   "quote": "Possui como características a batida com os pés, passos de agachamento e saltos de equilíbrio.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

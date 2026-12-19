@@ -315,25 +315,117 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "VcUR76prNVk",
+   "url": "https://www.youtube.com/watch?v=VcUR76prNVk",
+   "title": "Erasmus+: traditional gwoka dance tutorial",
+   "channel": "viviane gustave",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "1-and-2 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Title screen for traditional dance tutorial Toublak"
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "context",
+     "note": "Introduction by speaker in front of an informational display"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance by instructors with live drummers"
+    },
+    {
+     "t": "3:09",
+     "seconds": 189,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the first movement step-by-step"
+    },
+    {
+     "t": "5:15",
+     "seconds": 315,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates leg and arm raises with counting"
+    },
+    {
+     "t": "7:16",
+     "seconds": 436,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates crossed leg turns, first fast then slow"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Premier mouvement",
+     "counts": "1 et 2",
+     "description": "Piler le sol avec demi-pointe et pied à plat tout en repoussant l'autre jambe"
+    },
+    {
+     "name": "Tour",
+     "counts": "1 à 8",
+     "description": "Tourner en 8 temps avec demi-pointe"
+    }
+   ],
+   "cues": [
+    "1 et 2",
+    "Demi-pointe",
+    "Le pied bien à plat"
+   ],
+   "images": [
+    "C'est comme si on écrasait quelque chose au sol"
+   ],
+   "teacher_style": "The teacher demonstrates movements accompanied by a live drumming group while explaining steps verbally. He breaks down timing using verbal counts and physical demonstrations at varying speeds.",
+   "distinctive_method": "Starting movement instruction with full speed demonstration before breaking it down slowly.",
+   "what_works": [
+    "Demonstration alongside another dancer showing correct positioning",
+    "Alternating between fast and slow demonstrations"
+   ],
+   "what_hinders": [
+    "Audio quality makes some instructions difficult to catch"
+   ],
+   "evidence": [
+    {
+     "start_s": 309,
+     "end_s": 330,
+     "topic": "teaching",
+     "observation": "Teacher stands beside a dancing student, demonstrating foot placement and explaining the motion verbally.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "p1PSgAjqXEU",
@@ -389,6 +481,6 @@
   "polished": false,
   "file": "episodes/gwoka.json"
  },
- "fingerprint": "0e14ae83b1016d9d",
- "updated": "2026-12-18"
+ "fingerprint": "04ea9909172f76c6",
+ "updated": "2026-12-19"
 }

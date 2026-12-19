@@ -1,0 +1,80 @@
+{
+ "youtube_id": "XRngsM1uHLI",
+ "slug": "mizmar",
+ "dance": "Mizmar",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:01:05Z",
+ "url": "https://www.youtube.com/watch?v=XRngsM1uHLI",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor, night, sandy ground, public gathering",
+  "dancers": "large group of men",
+  "formation_and_space": "large circle, with some dancers moving into the center",
+  "posture": "upright, knees slightly bent, weight shifts between feet",
+  "footwork": "rhythmic stepping, often in place or moving in a circle; exact footwork is obscured by the long robes",
+  "arms_and_hands": "arms are held at various heights, sometimes raised above the head, sometimes holding a stick or cane",
+  "hips_and_torso": "slight torso swaying and rhythmic movement",
+  "partnering": "no formal partnering, but dancers interact and move around each other",
+  "levels_jumps_turns": "mostly upright, some small jumps and turns",
+  "costume_and_props": "traditional white thobes, head coverings, some with sashes, some holding wooden sticks or canes",
+  "cannot_infer": "the long robes obscure the footwork and leg movements; the low-light conditions and camera movement make it difficult to see precise details of the dance steps",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "dancers in a large circle clapping and moving rhythmically"
+   },
+   {
+    "start_s": 22,
+    "end_s": 28,
+    "what": "a dancer in the center moves with a stick, interacting with others"
+   },
+   {
+    "start_s": 46,
+    "end_s": 52,
+    "what": "dancers in the circle raise their arms and clap in unison"
+   },
+   {
+    "start_s": 130,
+    "end_s": 135,
+    "what": "a dancer in the center performs a rhythmic movement with a stick"
+   },
+   {
+    "start_s": 210,
+    "end_s": 215,
+    "what": "a dancer in the center gestures with a stick while others clap"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:24Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Saudi Arabian Mizmar stick dance performed by men in a circle.",
+    "why": "The video features men using sticks, drumming, and rhythmic movement, which matches the traditional Hejaz Mizmar dance performance described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,10 +1,10 @@
 {
  "slug": "pilou",
- "qc_at": "2026-11-02T14:49:11Z",
+ "qc_at": "2026-12-19T16:57:34Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
- "qc_score": 5.9,
+ "publish_gate": "reject",
+ "qc_score": 8.65,
  "gates": [
   {
    "gate": "has_name",
@@ -14,52 +14,52 @@
   {
    "gate": "tagline_len",
    "ok": true,
-   "detail": "40"
+   "detail": "24"
   },
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "110"
+   "detail": "132"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "Pilou was a sacred Kanak round-dance banned by France, last reported in 1951, pe"
+   "detail": "Jeuxvideo.com writer Pilou reviewed Dance Dance Revolution Disney Mix, highlight"
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "318"
+   "detail": "362"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "1513"
+   "detail": "1459"
   },
   {
    "gate": "sections_filled",
-   "ok": true,
-   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,lineage"
+   "ok": false,
+   "detail": ""
   },
   {
    "gate": "citations",
-   "ok": false,
-   "detail": "1/4 rate=0.25"
+   "ok": true,
+   "detail": "6/6 rate=1.0"
   },
   {
    "gate": "sources",
    "ok": true,
-   "detail": "5"
+   "detail": "2"
   },
   {
    "gate": "country",
    "ok": true,
-   "detail": "New Caledonia"
+   "detail": "not described in sources"
   },
   {
    "gate": "region",
    "ok": true,
-   "detail": "Oceania"
+   "detail": "Global"
   },
   {
    "gate": "banned_phrasing",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "1 paras"
+   "detail": "8 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,40 +84,39 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'ancestor', 'spirit']"
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon'] read=None"
   }
  ],
  "judge": {
-  "accuracy": 6,
+  "accuracy": 10,
   "respect": 10,
-  "specificity": 4,
-  "teaching_value": 2,
-  "is_a_dance": true,
-  "factual_doubt": [
-   "The claim that Pilou was 'banned by France' is a common historical oversimplification; while colonial policies suppressed many indigenous practices, 'Pilou' is often used as a generic term for Kanak festivals/dances rather than a single specific dance style.",
-   "The claim that it was 'last reported in 1951' is factually dubious as the term 'Pilou' continues to be used in contemporary Kanak cultural contexts."
-  ],
+  "specificity": 10,
+  "teaching_value": 1,
+  "is_a_dance": false,
+  "factual_doubt": [],
   "harm_or_disrespect": [],
   "duplicate_suspicion": null,
-  "insight_ok": true,
+  "insight_ok": false,
   "album_doubt": [],
-  "overall": 5,
-  "verdict": "review",
-  "notes": "The profile treats 'Pilou' as a specific dance, whereas ethnographically it is a broader term for Kanak festivals. The lack of technical detail makes it poor for teaching, though the respectful handling of its sacred status is commendable. Needs clarification on the term's usage."
+  "adaptations_safe": true,
+  "overall": 1,
+  "verdict": "reject",
+  "notes": "The subject is a video game reviewer, not a dance tradition. Must be rejected."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
-  "citations",
-  "judge_score=5.9",
-  "doubts=2",
+  "sections_filled",
+  "judge_score=8.65",
+  "not_a_dance",
   "sacred"
  ],
  "citation": {
-  "claims": 4,
-  "supported": 1,
-  "rate": 0.25
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
  },
- "researched_at": "2026-10-31T16:22:56Z"
+ "researched_at": "2026-12-19T16:17:22Z"
 }

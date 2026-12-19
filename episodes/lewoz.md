@@ -1,6 +1,6 @@
 # Lewoz — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
@@ -311,9 +311,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 72 tutorial(s) of the african-diaspora family studied · videos studied: 72
+Source: 78 tutorial(s) of the african-diaspora family studied · videos studied: 78
 Counting: count the 2-beat bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; 1-2-3-4; triple step; have fun; bend your knees; flexin de rodillas; movimiento de cadera; lado lado; pasitos pasitos; press and then a step; opposite arm drives the upper body movement
+Cues: 1-2-3; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; bend your knees; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (4): https://en.wikipedia.org/wiki/Gwo_ka; https://www.wikidata.org/wiki/Q2915789; https://fr.wikipedia.org/wiki/Gwoka; https://es.wikipedia.org/wiki/Gwoka

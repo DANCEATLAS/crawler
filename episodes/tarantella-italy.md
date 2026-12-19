@@ -1,6 +1,6 @@
 # Tarantella — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Skipping steps backward: 8 hops preceded by a step danced staccato moving backward.
 NARRATION: Skipping steps advancing: 8 hops preceded by a step danced staccato moving forward.
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Driving compound duple with constant staccato tambourine triplets and upbeat accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Skipping steps backward: 8 hops preceded by a step danced sta
 NARRATION: Step 2: Skipping steps advancing: 8 hops preceded by a step danced staccato moving forward.
 NARRATION: Footwork from the sources: Staccato skipping steps (step and hop), cross-steps in front, and turn hops on a single leg.
 NARRATION: Drill: Practice step-hop in place to a 6/8 metronome.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stationary step right: step on right foot, cross left raised in front, hop on right foot.
@@ -133,7 +133,7 @@ NARRATION: Step 4: Stationary step left: step on left foot, cross right raised i
 NARRATION: Drill: 8 skipping steps backward followed by 8 skipping steps forward.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +145,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel strikes, flat-footed landings, or touching partners during couple figures.
+NARRATION: Teachers of this dance warn against: turning on the wrong foot or with weight on the wrong side
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -182,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Driving compound duple with constant staccato tambourine triplets and upbeat accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +193,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Turning hops: four consecutive hops on right leg turning to the right with left leg raised.
 NARRATION: Drill: Step right, cross left in front, hop right.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Skipping Step: A step followed by a sharp staccato hop on the same foot, moving forward or backward.
@@ -204,7 +205,7 @@ NARRATION: Drill: Four hops on right leg while turning 360 degrees to the right.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,13 +217,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel strikes, flat-footed landings, or touching partners during couple figures.
+NARRATION: Teachers of this dance warn against: turning on the wrong foot or with weight on the wrong side
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced within a circular spatial boundary or facing partner lines, moving clockwise and counter-clockwise.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -253,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Driving compound duple with constant staccato tambourine triplets and upbeat accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,10 +266,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Stationary step left: step on left foot, cross right raised in front, hop on left foot.
 NARRATION: Step 2: Turning hops: four consecutive hops on right leg turning to the right with left leg raised.
 NARRATION: Drill: Non-contact courtship spatial weaving with a partner.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Skipping Step: A step followed by a sharp staccato hop on the same foot, moving forward or backward.
@@ -276,7 +278,7 @@ NARRATION: Drill: Accelerating endurance sequence matching a live tambourine pla
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,13 +290,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel strikes, flat-footed landings, or touching partners during couple figures.
+NARRATION: Teachers of this dance warn against: turning on the wrong foot or with weight on the wrong side
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced within a circular spatial boundary or facing partner lines, moving clockwise and counter-clockwise.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -333,9 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, back; tempo progression: full
+Cues: 7-8 e 1; senza peso; gira
+Common mistakes the studied teachers name: turning on the wrong foot or with weight on the wrong side
 
 Sources (9): https://en.wikipedia.org/wiki/Tarantella; https://www.wikidata.org/wiki/Q324617; https://it.wikipedia.org/wiki/Tarantella; https://es.wikipedia.org/wiki/Tarantela; https://fr.wikipedia.org/wiki/Tarentelle; https://pt.wikipedia.org/wiki/Tarantela; https://archive.org/details/12etudesfordevel00macd; https://archive.org/details/dancesongsofnati00marz

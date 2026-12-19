@@ -318,12 +318,24 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "The Volta Dance",
+    "url": "https://archive.org/details/youtube-MnFQSY8s5sc",
+    "year": 2021,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "-The volta (plural: voltas) (Italian: \"the turn\" or \"turning\") is an anglicised name for a dance for couples that was popular during the later Renaissance period. This dance was associated with the galliard and done to the same kind of music. Its main figure consisted of a turn and lift in a sort of",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-18T16:41:06Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -333,17 +345,61 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "LXFHcoiKb5I",
+   "url": "https://www.youtube.com/watch?v=LXFHcoiKb5I",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "indoor rustic hall with a wooden timber-framed ceiling and stone floor, with a seated audience and a live period-instrument ensemble playing on the side",
+    "dancers": "one couple dancing initially, joined by other couples later; mixed men and women in historical costume",
+    "formation_and_space": "couples moving in the open hall space, turning and traveling around",
+    "posture": "upright torso, erect posture, knees bending for lifts and hops",
+    "footwork": "springy steps, hops on beats, pivoting turns and traveling steps; exact heel-toe distribution cannot be seen clearly",
+    "arms_and_hands": "arms held at waist or raised holding hands with partner; hands clasping partner's waist and hand during lifts and turns",
+    "hips_and_torso": "torso upright, turning with partner",
+    "partnering": "close hold, holding hands and waist, lifting the female partner during turns",
+    "levels_jumps_turns": "frequent hops and jumps, lifting the female dancer off the ground into the air, spinning turns",
+    "costume_and_props": "women in long historical dresses with wide skirts; men in doublet, hose, trunk hose, and hats; live musicians playing period instruments",
+    "cannot_infer": "exact foot placement and weight transfer cannot be determined precisely due to long dresses and camera angle",
+    "music_heard": {
+     "instruments": [
+      "recorder",
+      "cello",
+      "drum",
+      "lute"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 35,
+      "end_s": 39,
+      "what": "the male dancer lifts the female dancer high into the air as they spin together in a turn"
+     },
+     {
+      "start_s": 53,
+      "end_s": 57,
+      "what": "repeated lifting jump with the female dancer being hoisted into the air by the male partner during rotation"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -353,6 +409,6 @@
   "polished": false,
   "file": "episodes/volta-dance.json"
  },
- "fingerprint": "ecc0194f4847e075",
- "updated": "2026-12-18"
+ "fingerprint": "f26a64c2912ab164",
+ "updated": "2026-12-19"
 }

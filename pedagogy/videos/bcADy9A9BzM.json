@@ -1,0 +1,220 @@
+{
+ "youtube_id": "bcADy9A9BzM",
+ "slug": "biguine-martinique",
+ "dance": "Biguine (Martinique)",
+ "title": "Biguine Dance Class",
+ "channel": "Chronically Awesome",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-19T17:29:26Z",
+ "url": "https://www.youtube.com/watch?v=bcADy9A9BzM",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is encouraging, calm, and breaks down movements step-by-step with clear verbal explanations. She encourages students to listen to their bodies and adapt movements to their own comfort.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "1:45",
+    "segment": "intro",
+    "note": "Teacher introduces herself and the dance style from Martinique."
+   },
+   {
+    "t": "2:02",
+    "segment": "warmup",
+    "note": "Gentle body warm-up with arm movements and stepping in place."
+   },
+   {
+    "t": "6:34",
+    "segment": "breakdown",
+    "note": "Breakdown of the foundational step with imagery of skirts and bouncing."
+   }
+  ],
+  "counting_scheme": "1-2-3-4 / 5-6-7-8",
+  "cues": [
+   "Copy me",
+   "Bend the knees",
+   "Step and tap"
+  ],
+  "metaphors": [
+   "Holding your skirt with two wings coming down",
+   "Glide it along"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [
+   "Standing up too straight without enough bounce or hip relaxation"
+  ],
+  "safety": [
+   "Make sure you're looking after yourself and not doing anything too difficult"
+  ],
+  "steps_taught": [
+   {
+    "name": "Side tap with wiggling arms",
+    "counts": "1 to 8",
+    "description": "stepping side to side, tapping alternative feet on the floor; arms wiggling sideways, slight bounce in knees and hips",
+    "t": "8:17"
+   },
+   {
+    "name": "Three-step",
+    "counts": "1-2-3",
+    "description": "stepping three times; arms crossed in front of chest, swaying shoulders and chest in opposite direction to hips",
+    "t": "10:33"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstrations from different angles",
+    "Detailed visualization imagery such as holding imaginary skirts"
+   ],
+   "what_hinders": [
+    "The warm-up lacks counts or structured rhythm initially"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:53",
+    "text": "When we begin, we're going to start with a warm-up."
+   },
+   {
+    "t": "2:06",
+    "text": "If you just copy what I'm doing, you should be able to pick it up."
+   },
+   {
+    "t": "7:06",
+    "text": "Imagine that you're holding your skirt."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 2,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Disclaimer text displayed on screen before the lesson begins.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 202,
+    "end_s": 222,
+    "topic": "movement",
+    "observation": "Teacher demonstrates arm movements and upper body swaying in place facing forward.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using imaginary costume elements (long skirts) to guide arm posture and fluid movement quality.",
+  "steps_first_study": [
+   {
+    "name": "Side Step Tap",
+    "counts": "1-2-3-4",
+    "description": "Stepping to the side and tapping the foot with a bounce and upper body movement."
+   }
+  ]
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:50:10Z",
+  "window": {
+   "start_s": 374,
+   "end_s": 854,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8 / 1-2-3",
+    "steps": [
+     {
+      "t": "7:17",
+      "name": "Side tap with arms",
+      "counts": "1 to 8",
+      "feet": "stepping side to side, tapping alternative feet on the floor",
+      "body": "arms out holding imaginary skirt, slight bounce in knees and hips"
+     },
+     {
+      "t": "8:17",
+      "name": "Side tap with wiggling arms",
+      "counts": "1 to 8",
+      "feet": "stepping side to side, tapping alternative feet on the floor",
+      "body": "arms wiggling sideways, slight bounce in knees and hips"
+     },
+     {
+      "t": "10:33",
+      "name": "Three-step",
+      "counts": "1-2-3",
+      "feet": "stepping three times",
+      "body": "arms crossed in front of chest, swaying shoulders and chest in opposite direction to hips"
+     }
+    ],
+    "pattern": "The dance starts with tapping steps side to side facing back, then turns around to face front with three-step turning pattern.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "07:17",
+      "name": "side step and tap",
+      "counts": "1-2",
+      "feet": "step to the side with one foot, tap the other foot",
+      "body": "arms extended to the sides, body pitched forward"
+     },
+     {
+      "t": "08:17",
+      "name": "side step and tap with arm wiggle",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "step to the side with one foot, tap the other foot",
+      "body": "arms extended to the sides, wiggling hands and arms"
+     },
+     {
+      "t": "10:33",
+      "name": "three-step",
+      "counts": "1-2-3",
+      "feet": "three steps in place",
+      "body": "arms at sides"
+     },
+     {
+      "t": "11:51",
+      "name": "three-step with chest movement",
+      "counts": "1-2-3",
+      "feet": "three steps in place",
+      "body": "arms crossed in front of chest, chest and shoulders move in opposite direction to hips"
+     }
+    ],
+    "pattern": "The dance consists of a side step and tap, followed by a three-step, both with variations in arm and body movement, and is performed facing both the back and the front.",
+    "cannot_tell": "The exact speed of the music and the specific names of the steps in the original language.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.67,
+  "agree": "same_moments"
+ }
+}

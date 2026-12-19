@@ -1,0 +1,65 @@
+{
+ "youtube_id": "vzit4ewJdb8",
+ "slug": "saman-aceh-indonesia",
+ "dance": "Saman Dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:55:26Z",
+ "url": "https://www.youtube.com/watch?v=vzit4ewJdb8",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage in an auditorium, likely a school or community event, with a large screen behind the dancers.",
+  "dancers": "A group of about 20 young women, all dressed in matching traditional costumes.",
+  "formation_and_space": "The dancers are arranged in a single, long, straight line across the stage, facing the audience.",
+  "posture": "The dancers are kneeling on the floor throughout the performance, with their torsos upright and straight.",
+  "footwork": "None, as the dancers remain kneeling throughout the performance.",
+  "arms_and_hands": "The dancers perform intricate, synchronized hand and arm movements, including clapping, waving, and touching their shoulders, chests, and heads, often in a rapid, rhythmic fashion.",
+  "hips_and_torso": "The dancers perform rhythmic torso swaying and bending, moving in unison with the arm movements.",
+  "partnering": "None; the dancers perform as a synchronized group.",
+  "levels_jumps_turns": "The dancers remain at a single level, kneeling on the floor, with no jumps or turns.",
+  "costume_and_props": "The dancers wear matching long-sleeved, brightly colored tops with gold embroidery, long skirts, and traditional headpieces.",
+  "cannot_infer": "The video quality is low, making it difficult to see the precise hand movements or the exact timing of the dancers' actions.",
+  "music_heard": {
+   "instruments": [
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "varied",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 2,
+    "end_s": 5,
+    "what": "The dancers perform a synchronized sequence of hand movements, touching their shoulders and chests in a rhythmic pattern."
+   },
+   {
+    "start_s": 214,
+    "end_s": 216,
+    "what": "The dancers perform a synchronized, sharp, and rhythmic clap, followed by a series of rapid hand movements."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:22Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of young women performing a synchronized seated Saman dance.",
+    "why": "The description matches the core characteristics of Saman dance: seated formation, synchronized body percussion, hand movements, and vocal chanting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

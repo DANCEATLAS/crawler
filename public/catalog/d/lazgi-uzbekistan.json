@@ -73,7 +73,20 @@
    "soft_fail": [
     "named"
    ]
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "JWTB5qspcUI",
+    "title": "Lazgi Foundation Lesson by Dilorom Madrakhimova and Sherzod Kenjebaev",
+    "channel": "British-Uzbek Society",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -274,7 +287,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -282,16 +295,66 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "DpzKWoEZxDs",
+   "url": "https://www.youtube.com/watch?v=DpzKWoEZxDs",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor courtyard of a historic site in Uzbekistan, with tourists watching",
+    "dancers": "8 men, group",
+    "formation_and_space": "initially a raised platform, then moving into a loose formation on the ground",
+    "posture": "upright torso, knees bent, weight shifts between legs",
+    "footwork": "rhythmic stepping, often on the beat, with some quick, intricate footwork that is hard to see clearly",
+    "arms_and_hands": "arms are held in various positions, often raised or extended, with expressive hand movements",
+    "hips_and_torso": "some torso movement and subtle hip shifts, but generally controlled",
+    "partnering": "none",
+    "levels_jumps_turns": "jumps, squats, and turns are incorporated",
+    "costume_and_props": "some dancers wear black tracksuits and traditional hats, others wear traditional robes over white shirts and trousers",
+    "cannot_infer": "the fast pace and camera movements make it difficult to see the exact footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "flute"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers on a raised platform perform synchronized arm movements and rhythmic steps"
+     },
+     {
+      "start_s": 28,
+      "end_s": 35,
+      "what": "two dancers in traditional robes perform a sequence of jumps and turns while others follow"
+     },
+     {
+      "start_s": 106,
+      "end_s": 115,
+      "what": "dancers perform a series of squats and jumps, emphasizing the rhythmic nature of the dance"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -301,6 +364,6 @@
   "polished": false,
   "file": "episodes/lazgi-uzbekistan.json"
  },
- "fingerprint": "78622bfd0fae5085",
- "updated": "2026-12-18"
+ "fingerprint": "1e47173af4dab506",
+ "updated": "2026-12-19"
 }

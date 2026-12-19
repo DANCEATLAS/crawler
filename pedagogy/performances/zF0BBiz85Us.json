@@ -1,0 +1,83 @@
+{
+ "youtube_id": "zF0BBiz85Us",
+ "slug": "yangge-china",
+ "dance": "Yangge",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:55:38Z",
+ "url": "https://www.youtube.com/watch?v=zF0BBiz85Us",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "open-air village square with snow on the ground, daytime",
+  "dancers": "mixed group of men, women, and older adults, large group",
+  "formation_and_space": "grid formations, lines, and moving columns that travel through the village square",
+  "posture": "upright torso, slight knee bend, weight shifting rhythmically",
+  "footwork": "short stepping and walking patterns timed with the beat, featuring stilts in some closeups",
+  "arms_and_hands": "arms swinging or held up, holding colorful fans, ribbons, and poles",
+  "hips_and_torso": "minimal torso movement, natural sway accompanying steps",
+  "partnering": "group coordination with occasional pairs moving together, no close physical holds",
+  "levels_jumps_turns": "upright level throughout, occasional small turns and spins",
+  "costume_and_props": "traditional Chinese folk costumes in bright colors, headwear, painted faces, carrying fans, silk ribbons, flags, and drums",
+  "cannot_infer": "exact footwork details are obscured by long costumes and low camera angles in some wide shots",
+  "music_heard": {
+   "instruments": [
+    "suona",
+    "gongs",
+    "drums",
+    "cymbals"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 24,
+    "end_s": 29,
+    "what": "dancers in colourful attire move in unison waving fans and ribbons while stepping forward"
+   },
+   {
+    "start_s": 50,
+    "end_s": 57,
+    "what": "male dancers in yellow tunics and red hats hold long ribbon-decorated poles while stepping rhythmically"
+   },
+   {
+    "start_s": 98,
+    "end_s": 105,
+    "what": "musician plays the suona while others march and play percussion instruments in the snowy street"
+   },
+   {
+    "start_s": 115,
+    "end_s": 121,
+    "what": "dancers on stilts step down the street waving fans and silk ribbons"
+   },
+   {
+    "start_s": 130,
+    "end_s": 137,
+    "what": "group dancing in lines with coordinated arm movements holding fans and percussion props"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:31Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "traditional Manchu-style Yangge folk dance with stilts, fans, and percussion",
+    "why": "The video depicts a regional folk performance featuring stilts, traditional instruments, and rhythmic group movement, which aligns with the described characteristics of Yangge.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

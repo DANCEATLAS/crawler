@@ -483,6 +483,96 @@
  },
  "lessons": [
   {
+   "youtube_id": "PTkTCPZssRw",
+   "url": "https://www.youtube.com/watch?v=PTkTCPZssRw",
+   "title": "Видео-урок танца \"Кочари\" #1",
+   "channel": "МОКАО TV",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Russian",
+   "counting_scheme": "1-2 / right-left-right",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the dance lesson"
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "Teacher explains hand placement and posture"
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Teacher breaks down footwork going right and left"
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "music_practice",
+     "note": "Demonstration of footwork steps with music and assistant"
+    },
+    {
+     "t": "2:10",
+     "seconds": 130,
+     "segment": "full_demo",
+     "note": "Group demonstration of the dance in a line holding hands to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step to the right and left",
+     "counts": "1-2-3",
+     "description": "Step right, left, right with a point or accent on the last count, then repeat to the left with spring bounces."
+    }
+   ],
+   "cues": [
+    "правая левая правая точка",
+    "раз два"
+   ],
+   "images": [
+    "пружинки"
+   ],
+   "teacher_style": "The teacher presents the dance in a structured, step-by-step manner alongside an assistant and later a full group. She combines verbal descriptions with close-up footwork demonstrations.",
+   "distinctive_method": "Using a side-angle footwork close-up insert while explaining the steps to ensure clarity on weight shifts.",
+   "what_works": [
+    "Clear close-up footwork angles",
+    "Gradual progression from solo breakdown to group dance"
+   ],
+   "what_hinders": [
+    "Lack of explicit verbal count naming for every movement"
+   ],
+   "evidence": [
+    {
+     "start_s": 24,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates hand clasping technique with assistant in front of camera.",
+     "viewpoint": "front",
+     "cannot_infer": "exact finger interlocking details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 48,
+     "end_s": 58,
+     "topic": "movement",
+     "observation": "Close-up of feet showing side-to-side steps and weight transfers.",
+     "viewpoint": "side",
+     "cannot_infer": "full body posture during footwork",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "rnTq01ke21Y",
    "url": "https://www.youtube.com/watch?v=rnTq01ke21Y",
    "title": "Видео урок Кочари от Nunik",
@@ -789,6 +879,6 @@
   "polished": false,
   "file": "episodes/kochari.json"
  },
- "fingerprint": "49631291f8f0b5cd",
- "updated": "2026-12-13"
+ "fingerprint": "a78b26799d7359b2",
+ "updated": "2026-12-19"
 }

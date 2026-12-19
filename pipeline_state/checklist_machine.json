@@ -439,6 +439,39 @@
    },
    "added": "2026-12-18",
    "from": "R17"
+  },
+  {
+   "id": "T12.m1",
+   "parent": "T12",
+   "text": "A defined set of benchmark dialogue prompts that test the agent's ability to handle frustration and confusion.",
+   "why": "Without standardized prompts, the examination cannot consistently verify whether BDF responds correctly to difficult human states.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "id": "T12.m2",
+   "parent": "T12",
+   "text": "A grading script that checks if the agent's replies violate any safety or medical advice rules.",
+   "why": "The examination must automatically reject any conversation where BDF prescribes treatments or crosses ethical boundaries.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "id": "E5.m1",
+   "parent": "E5",
+   "text": "Recognizing a bored learner who has not yet walked away",
+   "why": "The teacher needs to change the activity before the person leaves the room entirely.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
   }
  ],
  "ties": [
@@ -727,6 +760,45 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-16"
+  },
+  {
+   "between": [
+    "E5",
+    "R10"
+   ],
+   "kind": "needs",
+   "why": "Understanding why learners leave or feel discouraged is essential to reading boredom and tiredness before they stop.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "between": [
+    "R14",
+    "W9"
+   ],
+   "kind": "needs",
+   "why": "The journey between worlds requires moving smoothly from one style to the next like turning a page.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "between": [
+    "R14",
+    "T10"
+   ],
+   "kind": "needs",
+   "why": "The culture taught beside the steps must be integrated directly into the travel experience.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
   }
  ],
  "questions": [
@@ -1188,6 +1260,78 @@
     "confirmed": "gemini-3.5-flash-lite"
    },
    "added": "2026-12-18"
+  },
+  {
+   "line": "T12",
+   "asks": "How many distinct conversational scenarios must the bank contain before it is considered complete?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "line": "T12",
+   "asks": "What specific automated mechanism determines whether an agent's conversational drift constitutes a failing grade?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "line": "E5",
+   "asks": "How does BDF distinguish between a resting posture and discouragement?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "line": "E5",
+   "asks": "What visible cue signals that a person in pain wants to stop rather than push through?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "line": "E8",
+   "asks": "How does the system detect unexpected furniture moved into the dancing space?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "line": "E8",
+   "asks": "What triggers a safety pause when a person approaches a wall too quickly?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "line": "R14",
+   "asks": "How does the system decide which cultural destination follows the current dance without asking?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
+  },
+  {
+   "line": "R14",
+   "asks": "What keeps the journey feeling like global travel rather than a slide show of separate places?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-19"
   }
  ],
  "refused": [
@@ -1770,6 +1914,36 @@
     "confirmed": "gemini-3.5-flash-lite"
    },
    "on": "2026-12-18"
+  },
+  {
+   "line": "E5",
+   "what": "Sensing physical pain and strain through sudden changes in movement smoothness",
+   "said": "already on the list as E5.1. This is a specific method of sensing, already covered by E5.1.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-19"
+  },
+  {
+   "line": "E8",
+   "what": "Mapping the exact physical boundaries and clear floor space in the room.",
+   "said": "already on the list as V16. Mapping physical boundaries is a task for the device's spatial calibration, not a product element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-19"
+  },
+  {
+   "line": "R14",
+   "what": "A unified narrative flow that connects spoken history, music, and the first physical steps without interruption.",
+   "said": "already on the list as R14. This is a description of the narrative flow, which is the definition of R14.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-19"
   }
  ],
  "nights": [
@@ -2846,6 +3020,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-19",
+   "visited": [
+    {
+     "line": "T12",
+     "how": "gone over",
+     "needed": [
+      "A structured rubric defining what constitutes a passing answer for an agent",
+      "A collection of realistic dialogue scenarios covering movement corrections and encouragement",
+      "A set of recorded reference interactions from human dance teachers",
+      "A automated runner capable of simulating a learner's side of the conversation",
+      "A scoring system that grades the pedagogical safety and clarity of the agent's responses",
+      "A version control log linking each conversation test to the research citation it verifies"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "E5",
+     "how": "gone over",
+     "needed": [
+      "Reliable detection of fatigue and boredom from camera and mic input",
+      "Signs of physical pain or discomfort recognized through posture and movement",
+      "Distinction between temporary hesitation and actual discouragement",
+      "Immediate adjustment of teaching pace when fatigue is detected",
+      "Safety limits for a person continuing while in pain or exhausted",
+      "Clear distinction between a learner's bad mood and technical sensing error"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "E8",
+     "how": "gone over",
+     "needed": [
+      "Spatial boundaries of walls and floors",
+      "Object locations like tables and chairs",
+      "Detection of sharp edges and low obstacles",
+      "Floor surface friction and slipperiness",
+      "Clear pathways for safe movement",
+      "Real-time updates as objects move"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 0,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "R14",
+     "how": "gone over",
+     "needed": [
+      "Seamless transition between places during talk",
+      "Unified source of geography, music, and dance data",
+      "Cultural context woven into movement instruction",
+      "Immediate engagement without manual search",
+      "Real-time generation of immersive scenes",
+      "Natural blending of speech and movement"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 5
+    }
+   ],
+   "documents": [
+    {
+     "document": "MOVIE_PHASE.md",
+     "part": 1,
+     "of": 1,
+     "how": "read: nothing to add",
+     "depends_on": [
+      "Validate the learning-unit/asset contract against contrasting traditions and challenges",
+      "Establish claim-to-instruction coverage and culture-bearer/qualified teacher review",
+      "Benchmark controllable motion, foot/contact/weight behavior, viewpoints, timing, speed changes and feedback co",
+      "Produce and evaluate original music under documented terms and clear actual assets",
+      "Establish native-language equivalence, speech usability and tested accessible alternatives",
+      "Implement BDF's controllable private memory, transparent AI identity and life-stage design",
+      "Build social creation/distribution and AR with appropriate consent, moderation and spatial checks",
+      "Measure learner outcomes and total cost, obtaining the owner's launch decision after review"
+     ],
+     "returned": 0,
+     "offered": 0
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R34",
+     "how": "known"
+    },
+    {
+     "candidate": "R35",
+     "how": "known"
+    }
+   ],
+   "proposed": 17,
+   "confirmed": 14,
+   "refused": 3,
+   "control_failed": 0,
+   "new_lines": 3,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -2880,7 +3170,11 @@
   "X1.3": "2026-12-18",
   "X1.9": "2026-12-18",
   "X1.1": "2026-12-18",
-  "X3": "2026-12-18"
+  "X3": "2026-12-18",
+  "T12": "2026-12-19",
+  "E5": "2026-12-19",
+  "E8": "2026-12-19",
+  "R14": "2026-12-19"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -2930,6 +3224,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-18",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "MOVIE_PHASE.md": {
+   "mark": "bcc252d08312",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-19",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -3052,18 +3353,32 @@
    "on": "2026-12-18",
    "why": "",
    "as": "P5.m1"
+  },
+  "R34": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-19",
+   "why": "The requirement for the body to dance on the beat is already covered by B5.",
+   "as": "B5"
+  },
+  "R35": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-19",
+   "why": "",
+   "as": "C7"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 165,
-   "refused": 56,
-   "confirmed": 107,
+   "proposed": 182,
+   "refused": 59,
+   "confirmed": 121,
    "thrown_out_by_a_session": 14,
    "checked": 4
   },
   "gemini-3.1-flash-lite": {
-   "checked": 163,
+   "checked": 180,
    "failed_the_control": 1,
    "proposed": 8,
    "refused": 2,

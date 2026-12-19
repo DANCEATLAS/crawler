@@ -1,6 +1,6 @@
 # Tranky Doo — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: here we go; apple jacks; that's crazy again; 8 and 1; 2 3 4 5 6 7 8
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: apple jacks; fall off the log; rock step rocks; boogie back; shorty george; break step; here we go; that's crazy again; 8 and 1; 2 3 4 5 6 7 8
 
 Sources (2): https://en.wikipedia.org/wiki/Tranky_Doo; https://www.wikidata.org/wiki/Q7833429

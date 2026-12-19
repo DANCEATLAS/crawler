@@ -1,0 +1,822 @@
+{
+ "slug": "karsilama",
+ "name": "Karşılama",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:23Z",
+ "researched_at": "2026-12-19T16:00:37Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An engaging folk dance ethnographer who breaks down complex Balkan/Anatolian meters into clear step counts.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Karşılama",
+   "karsilamas",
+   "καρσιλαμάς",
+   "antikrystos"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Karşılama",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Face-to-Face Rhythm of the Aegean",
+     "This is Karşılama. traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (paiV5dMEYWY)",
+     "Title card: Karşılama · Turkey · traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Karşılama emerged as a folk dance tradition spread all over Northwest Turkey and was subsequently carried to Greece by Anatolian Greek immigrants.",
+     "The term itself translates from Turkish as encounter, welcoming, or greeting.",
+     "Historically performed across the territories of the former Ottoman Empire—extending from Persia to Serbia—the dance took strong root in the Macedonia and Thrace regions of Northern Greece, as well as the Aegean islands including Syros, Kythnos, and Lesvos."
+    ],
+    "on_screen": [
+     "Map: Turkey · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance embodies a formal and festive ritual of greeting and face-to-face interaction.",
+     "By bringing two individuals together to mirror and respond to each other's footwork, Karşılama reinforces social bonds during critical life-cycle events, most notably weddings.",
+     "Its survival across diverse linguistic groups—Turkish, Greek, Albanian, and Armenian—highlights its role as a shared cultural medium of welcoming.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The central defining physical theme of Karşılama is two people facing each other in a spatial layout where music rhythmically controls their movements.",
+     "Traditionally, dancers do not perform with fixed, codified routines in mind, relying instead on figures observed from their elders.",
+     "The footwork pattern is anchored to a 9/8 time signature.",
+     "Watch for Basic Four-Step Move."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (paiV5dMEYWY)",
+     "Captions name each signature move as it appears",
+     "Formation: Two people facing each other (face-to-face couple dance)"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music provides the precise rhythmic engine for Karşılama, driven primarily by a 9/8 meter.",
+     "Beyond the standard 2+2+2+3 subdivision, related Balkan forms such as the köçekçe or kyuchek utilize a variant 9/8 division of 2+2+3+2, occasionally referred to as gypsy 9.",
+     "The pulse is 9/8.",
+     "An asymmetrical 9/8 rhythmic framework featuring persistent regional Balkan and Anatolian folk melodies, driving a distinct four-beat step cadence."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Karşılama is traditionally performed during festive social gatherings, especially at wedding parties and regional festivals.",
+     "Dancers gather in public or domestic spaces, creating an open floor where pairs face one another within the celebratory crowd.",
+     "Costume details are dependent on specific local tradition, spanning Anatolian regional folk attire to island and Balkan festival garments."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Numerous distinct geographical forms exist across Turkey, Greece, and Cyprus.",
+     "Karşılama sits within the broader ecosystem of Balkan, Anatolian, and Aegean face-to-face folk dances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Karşılama is variant of Antikrystos: Similar face-to-face couple dance in Greece and Cyprus.",
+     "Karşılama is shares music of Köçekçe: Shares common 9/8 time signatures and beat subdivisions in Balkan music."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step 1 (duration 2 beats)",
+     "Step 2 (duration 2 beats)",
+     "Count it: count the 9/8 bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how dancers across Turkey and Greece navigate the complex 9/8 meter of Karşılama through unscripted face-to-face movement.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 9/8 pulse counting 2+2+2+3",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 9/8 pulse counting 2+2+2+3.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An engaging folk dance ethnographer who breaks down complex Balkan/Anatolian meters into clear step counts."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 9/8 bar out loud, then in pairs of bars. The meter is 9/8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step 1 (duration 2 beats)",
+      "Step 2: Step 2 (duration 2 beats)",
+      "Footwork from the sources: Four small steps per cycle following a 2+2+2+3 or 2+3+2+2 rhythmic duration pattern",
+      "Drill: Clap the 2+2+2+3 rhythm while counting aloud"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step 3 (duration 2 beats)",
+      "Step 4: Step 4 (duration 3 beats)",
+      "Drill: March in place taking four steps per 9-beat cycle"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Tap feet in place to the 2+2+2+3 count while seated facing a partner. · For children: Play a mirroring game where partners face each other and copy step timing to the 9/8 rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Tap feet in place to the 2+2+2+3 count while seated facing a partner.",
+      "For children: Play a mirroring game where partners face each other and copy step timing to the 9/8 rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 9/8 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 9/8 pulse counting 2+2+2+3.",
+      "The dance embodies a formal and festive ritual of greeting and face-to-face interaction.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute small steps face-to-face with a partner",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute small steps face-to-face with a partner.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An engaging folk dance ethnographer who breaks down complex Balkan/Anatolian meters into clear step counts."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 9/8 bar out loud, then in pairs of bars. The meter is 9/8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step 1 (duration 2 beats)",
+      "Step 2: Step 2 (duration 2 beats)",
+      "Drill: Step through the four small steps traveling forward and back while maintaining eye contact"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step 3 (duration 2 beats)",
+      "Step 4: Step 4 (duration 3 beats)",
+      "Basic Four-Step Move: Four small steps executed across a 9/8 meter with duration counts of 2+2+2+3.",
+      "Drill: Practice the alternate 2+3+2+2 step rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Tap feet in place to the 2+2+2+3 count while seated facing a partner. · For children: Play a mirroring game where partners face each other and copy step timing to the 9/8 rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Tap feet in place to the 2+2+2+3 count while seated facing a partner.",
+      "For children: Play a mirroring game where partners face each other and copy step timing to the 9/8 rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 9/8 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Two people facing each other (face-to-face couple dance)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute small steps face-to-face with a partner.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Karşılama",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Karşılama.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An engaging folk dance ethnographer who breaks down complex Balkan/Anatolian meters into clear step counts."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 9/8 bar out loud, then in pairs of bars. The meter is 9/8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step 3 (duration 2 beats)",
+      "Step 2: Step 4 (duration 3 beats)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Basic Four-Step Move: Four small steps executed across a 9/8 meter with duration counts of 2+2+2+3."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Tap feet in place to the 2+2+2+3 count while seated facing a partner. · For children: Play a mirroring game where partners face each other and copy step timing to the 9/8 rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Tap feet in place to the 2+2+2+3 count while seated facing a partner.",
+      "For children: Play a mirroring game where partners face each other and copy step timing to the 9/8 rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 9/8 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Two people facing each other (face-to-face couple dance)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Karşılama.",
+      "Karşılama sits within the broader ecosystem of Balkan, Anatolian, and Aegean face-to-face folk dances.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "9/8",
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": "Balkan and Anatolian 9/8 folk rhythm",
+  "mood": [
+   "bouncy",
+   "smooth",
+   "lively"
+  ],
+  "sound_description": "An asymmetrical 9/8 rhythmic framework featuring persistent regional Balkan and Anatolian folk melodies, driving a distinct four-beat step cadence.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Karşılama (Turkey). Meter 9/8. Form: Balkan and Anatolian 9/8 folk rhythm. Mood: bouncy, smooth, lively. It should sound like this: An asymmetrical 9/8 rhythmic framework featuring persistent regional Balkan and Anatolian folk melodies, driving a distinct four-beat step cadence. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "paiV5dMEYWY",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Karşılama is traditionally performed during festive social gatherings, especially at wedding parties and regional festivals. Dancers gather in public or domestic spaces, creating an open floor where pairs face one another within the celebratory crowd. Costume details are dependent on specific local tradition, spanning Anatolian regional folk attire to island and Balkan festival garments.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AVerbreitungskarte_der_t%C3%BCrkischen_Volkst%C3%A4nze.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Verbreitungskarte_der_t%C3%BCrkischen_Volkst%C3%A4nze.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Verbreitungskarte_der_t%C3%BCrkischen_Volkst%C3%A4nze.png/1280px-Verbreitungskarte_der_t%C3%BCrkischen_Volkst%C3%A4nze.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Maximilian Dörrbecker (Chumwa) / Wikimedia Commons / CC BY-SA 2.5",
+    "license": "CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVerbreitungskarte_der_t%C3%BCrkischen_Volkst%C3%A4nze.png",
+    "description": "Verbreitungskarte der türkischen Volkstänze"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Pairs facing each other closely on a dance floor",
+   "Footwork stepping precisely to the asymmetrical 9/8 beat"
+  ],
+  "costume_notes": "Karşılama is traditionally performed during festive social gatherings, especially at wedding parties and regional festivals. Dancers gather in public or domestic spaces, creating an open floor where pairs face one another within the celebratory crowd. Costume details are dependent on specific local tradition, spanning Anatolian regional folk attire to island and Balkan festival garments.",
+  "setting_notes": "The dance embodies a formal and festive ritual of greeting and face-to-face interaction. By bringing two individuals together to mirror and respond to each other's footwork, Karşılama reinforces social bonds during critical life-cycle events, most notably weddings. Its survival across diverse linguistic groups—Turkish, Greek, Albanian, and Armenian—highlights its role as a shared cultural medium of welcoming.",
+  "map": {
+   "country": "Turkey",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "count the 9/8 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "instruments",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "notable figures",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Karsilamas",
+  "https://www.wikidata.org/wiki/Q3556333"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "fa10a9e293020a88ba1af8e4d1f3f43f1fb929b18b5070b46a22fc7cf0173470",
+ "hero_checked": "pass"
+}

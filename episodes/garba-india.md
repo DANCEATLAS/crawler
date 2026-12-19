@@ -1,6 +1,6 @@
 # Garba — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
@@ -109,9 +109,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 2
-Cues: right left right right; left right left left; 1-2-3-4; 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: right left right right; left right left left; 1-2-3-4; 5-6-7-8; 1 and 2 and 3 and 4; step turn step turn
+Common mistakes the studied teachers name: putting the foot back on the wrong count
 
 Sources (5): https://en.wikipedia.org/wiki/Garba_(dance); https://www.wikidata.org/wiki/Q882985; https://fr.wikipedia.org/wiki/Garba_(danse); https://ich.unesco.org/en/RL/01962; https://archive.org/details/celebrationoflif0000pani

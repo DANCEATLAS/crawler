@@ -1,0 +1,71 @@
+{
+ "youtube_id": "Ay09jyHBjRA",
+ "slug": "ganggangsullae-korea",
+ "dance": "Ganggangsullae",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:56:16Z",
+ "url": "https://www.youtube.com/watch?v=Ay09jyHBjRA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "dance studio with wooden floors and white walls",
+  "dancers": "six women",
+  "formation_and_space": "circle formation moving in a rotation, then breaking into individual movements facing forward",
+  "posture": "upright torso, soft knees, relaxed weight transfer",
+  "footwork": "side stepping and circular walking in circle formation, skipping and hopping steps when facing forward",
+  "arms_and_hands": "holding hands in a circle, raising arms overhead, clapping, waving and gesturing",
+  "hips_and_torso": "natural hip sway while walking and stepping, slight body bends",
+  "partnering": "hand-holding in a circle formation",
+  "levels_jumps_turns": "low turns, level changes with a squatting motion at the end",
+  "costume_and_props": "matching black long-sleeved tops with long flowing skirts in different colors (red, pink, purple, light blue, dark blue)",
+  "cannot_infer": "exact foot placement details due to wide camera angle",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "vocals"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 26,
+    "end_s": 35,
+    "what": "dancers hold hands in a circle and side-step in a clockwise rotation"
+   },
+   {
+    "start_s": 35,
+    "end_s": 39,
+    "what": "dancers raise linked hands overhead while stepping in a circle"
+   },
+   {
+    "start_s": 46,
+    "end_s": 55,
+    "what": "dancers face forward in a line and perform synchronized hopping steps with hand gestures"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:47Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A modern performance of the traditional Korean circle dance Ganggangsullae.",
+    "why": "The video features the characteristic circle formation, hand-holding, and rotation associated with the traditional ritual, adapted for a modern performance context.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

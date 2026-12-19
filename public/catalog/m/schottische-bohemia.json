@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
+  "held": 1,
+  "one_witness": 12,
   "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
@@ -63,12 +63,12 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
-    "the teacher DJ COWBOY JAMES, in a filmed lesson"
+    "the teacher jean claude DENIS, in a filmed lesson"
    ],
-   "count": 8,
-   "say_otherwise": 0
+   "count": 3,
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -81,7 +81,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "grapevine",
@@ -100,10 +100,17 @@
      "counts": "5-6-7-8",
      "teacher": "DJ COWBOY JAMES",
      "lesson": "JHWQUEEEcLQ"
+    },
+    {
+     "step": "Sweetheart Schottische",
+     "counts": "1-2-3-brush",
+     "teacher": "jean claude DENIS",
+     "lesson": "wF11N6JQBK8"
     }
    ],
    "witnesses": [
-    "the teacher DJ COWBOY JAMES, in a filmed lesson"
+    "the teacher DJ COWBOY JAMES, in a filmed lesson",
+    "the teacher jean claude DENIS, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -177,7 +184,19 @@
    "state": "one witness",
    "value": [
     {
+     "call": "brush",
+     "teachers": 1
+    },
+    {
      "call": "rock touch",
+     "teachers": 1
+    },
+    {
+     "call": "step brush",
+     "teachers": 1
+    },
+    {
+     "call": "step cross",
      "teachers": 1
     }
    ],
@@ -207,5 +226,5 @@
   "the_tradition_is_named": "Czechia, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

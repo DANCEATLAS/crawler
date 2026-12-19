@@ -1,0 +1,77 @@
+{
+ "youtube_id": "Lxhn4vVeWLA",
+ "slug": "chhau-dance-india",
+ "dance": "Chhau",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:53:44Z",
+ "url": "https://www.youtube.com/watch?v=Lxhn4vVeWLA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "open-air field or stadium with a large seated audience gathered around the perimeter, under daylight with palm trees visible in the background",
+  "dancers": "multiple dancers in various mythological character costumes, including solo performers and groups, appearing to be male and female masked performers",
+  "formation_and_space": "performers enter and move dynamically across the open field space, scattering and regrouping",
+  "posture": "upright with deep athletic knee bends, wide stances, and leaning upper body for leaps and spins",
+  "footwork": "fast-paced leaps, bounding steps, agile jumps, and rapid turns matched to the dynamic drum beats",
+  "arms_and_hands": "arms outstretched, holding props such as bows, tridents, and swords while making dramatic expressive gestures",
+  "hips_and_torso": "energetic spins and turns with dynamic core movement and abrupt changes in direction",
+  "partnering": "none; solo and ensemble movement without direct physical contact",
+  "levels_jumps_turns": "high leaps, airborne turns, deep low-level squatting lunges, and ground touches",
+  "costume_and_props": "elaborate character masks with dark flowing hair, ornate headpieces, metallic breastplates, vibrant colored garments (blue, pink, white), and long props including bows and tridents; also includes large furry lion/animal puppet costumes worn by dancers",
+  "cannot_infer": "exact footwork details and weight transfers are obscured by rapid camera motion, wide framing, and video compression artifacts",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "drums",
+    "cymbals"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 11,
+    "end_s": 16,
+    "what": "a dancer in a blue mask and costume leaps high into the air with arms extended, spinning before landing agilely on the ground"
+   },
+   {
+    "start_s": 35,
+    "end_s": 42,
+    "what": "a blue-masked dancer drops into a deep knee bend while holding a bow prop and moving rapidly from side to side"
+   },
+   {
+    "start_s": 104,
+    "end_s": 110,
+    "what": "a dancer wearing an elaborate gold headpiece and pink dress spins dynamically while holding a trident and bow"
+   },
+   {
+    "start_s": 144,
+    "end_s": 150,
+    "what": "multiple dancers in vibrant costumes leap and tumble across the grass field simultaneously"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:02:53Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Purulia Chhau dance performance featuring masked dancers and mythological characters",
+    "why": "The video depicts the Purulia style of Chhau, characterized by elaborate masks, mythological costumes, and martial movements performed in an open-air setting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

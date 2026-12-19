@@ -423,6 +423,130 @@
    }
   },
   {
+   "youtube_id": "A7zQNK_XZAA",
+   "url": "https://www.youtube.com/watch?v=A7zQNK_XZAA",
+   "title": "PASOS BÁSICOS DEL BAILE DE LA BOMBA por Jorge Estrada",
+   "channel": "Jorge Andres Estrada Arana",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "intro",
+     "note": "Teacher introduces the video and the goal of teaching basic steps to a 9-year-old girl."
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "Introduction to Paso 1."
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "breakdown",
+     "note": "Introduction to Paso 2."
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "breakdown",
+     "note": "Introduction to Paso 3."
+    },
+    {
+     "t": "2:44",
+     "seconds": 164,
+     "segment": "recap",
+     "note": "Child assistant demonstrates all steps learned."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "1-8",
+     "description": "Stepping in place with a slight knee lift and hip movement near the bottle."
+    },
+    {
+     "name": "Paso 2",
+     "counts": "1-8",
+     "description": "Swinging legs across above the bottle alternately."
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-8",
+     "description": "Turning around the bottle in small steps."
+    }
+   ],
+   "cues": [
+    "La siguiente pierna",
+    "1 2 3 4 5 6 7 8"
+   ],
+   "teacher_style": "The teacher explains each step clearly before demonstrating it alongside a young child assistant. He breaks down three basic steps of Bomba using a prop bottle on the floor.",
+   "distinctive_method": "Using a filled water bottle on the floor as a physical marker and balance prop for children learning folkloric steps.",
+   "what_works": [
+    "Using a bottle as a spatial reference and prop",
+    "Having a child demonstrate the steps alongside the explanation"
+   ],
+   "what_hinders": [
+    "Lack of music during the tutorial breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 14,
+     "end_s": 43,
+     "topic": "teaching",
+     "observation": "Teacher stands next to a child assistant and explains the lesson plan while holding a bottle.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot movement around a plastic bottle on the floor.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "precise foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 126,
+     "topic": "movement",
+     "observation": "Child assistant practices step one while counting aloud from 1 to 8.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "balance control",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 146,
+     "topic": "movement",
+     "observation": "Teacher demonstrates leg swings over the bottle.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "height of the swing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 215,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "Teacher walks in a circle around the bottle.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "turn technique",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "KU-PdyJpl3s",
    "url": "https://www.youtube.com/watch?v=KU-PdyJpl3s",
    "title": "Bomba del Chota 👩🏽‍🦱 TUTORIAL 😃 *Paso a Paso* 👦🏾👣Baile",
@@ -565,6 +689,6 @@
   "polished": false,
   "file": "episodes/bomba-del-chota.json"
  },
- "fingerprint": "f5caf2338a29644f",
- "updated": "2026-12-16"
+ "fingerprint": "fb706b93e730de2c",
+ "updated": "2026-12-19"
 }

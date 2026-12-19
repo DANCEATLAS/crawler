@@ -1,0 +1,75 @@
+{
+ "youtube_id": "DicPyW77wnE",
+ "slug": "kummi-tamil-nadu",
+ "dance": "Kummi",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:02:35Z",
+ "url": "https://www.youtube.com/watch?v=DicPyW77wnE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor courtyard of a school building, during a cultural event",
+  "dancers": "group of 10 young women",
+  "formation_and_space": "circle, lines, and pairs; the group moves in a circular path and also performs in smaller sub-groups",
+  "posture": "upright torso, knees bent, weight shifts between feet",
+  "footwork": "rhythmic stepping, often involving small hops or side-to-side movements, synchronized with the beat",
+  "arms_and_hands": "arms are raised and lowered, hands often clap or are held in specific gestures; sometimes arms are extended to the side or held in front",
+  "hips_and_torso": "slight swaying and rotation of the torso, with some hip movement accompanying the steps",
+  "partnering": "some partner interaction, including holding hands and clapping with a partner",
+  "levels_jumps_turns": "dancers perform squats, small jumps, and turns while maintaining the circular formation",
+  "costume_and_props": "traditional orange sarees with green blouses, hair adorned with flowers",
+  "cannot_infer": "the exact footwork is partially obscured by the long sarees and the camera angle, making it difficult to see the precise weight transfer",
+  "music_heard": {
+   "instruments": [
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "dancers in a circle, clapping hands while moving in a rhythmic step"
+   },
+   {
+    "start_s": 45,
+    "end_s": 50,
+    "what": "dancers in pairs, clapping hands with their partner while performing a squat"
+   },
+   {
+    "start_s": 118,
+    "end_s": 123,
+    "what": "dancers in a line, performing a rhythmic step with arms raised and hands in a specific gesture"
+   },
+   {
+    "start_s": 200,
+    "end_s": 205,
+    "what": "dancers in a circle, performing a squat and then rising while clapping"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:06:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A school performance of the traditional Tamil Kummi folk dance.",
+    "why": "The video features women in a circle performing rhythmic hand-clapping and traditional steps, which are the defining characteristics of the Kummi dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

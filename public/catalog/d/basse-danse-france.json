@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "basse-danse-france",
  "name": "Basse danse",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -47,14 +47,21 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Basse_danse",
   "wikidata_qid": "Q810479",
   "unesco": false,
-  "hero_video_youtube_id": "2kh1lHNbKKo",
+  "hero_video_youtube_id": "Dof0DN46nbM",
   "video_stack": [
    {
-    "youtube_id": "2kh1lHNbKKo",
+    "youtube_id": "Dof0DN46nbM",
     "role": "hero",
-    "title": "Pierre Attaingnant: 5 Basses Dances (c.1530)",
-    "channel": "EARLY MUSIC MIDI",
+    "title": "Bassa Danza Lauro",
+    "channel": "Cie Bassa Toscana",
     "hd": true
+   },
+   {
+    "youtube_id": "0-wPfXErors",
+    "role": "rendition",
+    "title": "04 Italian Bassadanza for 4; Pellegrina",
+    "channel": "SheCheburashka SheCheburashka",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -113,13 +120,11 @@
   ],
   "movie_ready": true,
   "tradition_status": "historical",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-14T17:30:28Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:03:43Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "pavane",
@@ -405,45 +410,207 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "arms": "performance",
+   "sound": "performance",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Q6cI7eg5eCc",
+   "url": "https://www.youtube.com/watch?v=Q6cI7eg5eCc",
+   "title": "FULL Medieval Dance Lesson - Bassadanza Gioliva!",
+   "channel": "The Creative Contessa",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teacher introduces the dance, 'Gioliva', and explains its meaning."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "context",
+     "note": "The teacher explains the importance of listening to the music and identifying the rhythm."
+    },
+    {
+     "t": "2:47",
+     "seconds": 167,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic footwork of the dance, emphasizing the importance of walking on the front half of the feet."
+    },
+    {
+     "t": "4:46",
+     "seconds": 286,
+     "segment": "slow_practice",
+     "note": "The teacher practices the 'pas simple' step with music."
+    },
+    {
+     "t": "5:57",
+     "seconds": 357,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'double' step and how it differs from the 'single' step."
+    },
+    {
+     "t": "7:46",
+     "seconds": 466,
+     "segment": "follow_along",
+     "note": "The teacher puts together the 'single' and 'double' steps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "pas simple",
+     "counts": "1-2-3-4-5-6",
+     "description": "stepping on one and four, walking on the front half of the feet"
+    },
+    {
+     "name": "double",
+     "counts": "1-2-3-4-5-6",
+     "description": "three steps and a pause"
+    }
+   ],
+   "cues": [
+    "step on one and four",
+    "walk on the front half of your feet",
+    "never be walking heel-toe",
+    "step, step, step"
+   ],
+   "images": [
+    "stepping over a pile of unpleasantness",
+    "heels lightly kiss the floor"
+   ],
+   "common_mistakes": [
+    "walking heel-toe"
+   ],
+   "safety": [
+    "do not slam your heel into the ground"
+   ],
+   "teacher_style": "The teacher is encouraging and uses clear, descriptive language to explain the movements. She breaks down the steps into manageable parts, emphasizing the importance of rhythm and grace.",
+   "distinctive_method": "The teacher uses a 'pile of unpleasantness' metaphor to help students visualize the movement.",
+   "what_works": [
+    "clear verbal explanations",
+    "demonstrating the steps with music"
+   ],
+   "what_hinders": [
+    "the teacher's movements are sometimes obscured by her clothing"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in a studio and introduces the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of listening to the music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 290,
+     "end_s": 300,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic walking step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 440,
+     "end_s": 450,
+     "topic": "movement",
+     "observation": "The teacher practices the 'pas simple' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "Dof0DN46nbM",
+   "url": "https://www.youtube.com/watch?v=Dof0DN46nbM",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor stage at night, in front of a stone building with gothic arches",
+    "dancers": "one man and one woman, a couple",
+    "formation_and_space": "the couple moves in a line, side by side, and occasionally circles each other",
+    "posture": "upright torso, knees slightly bent, weight is shifted smoothly",
+    "footwork": "slow, deliberate steps, often involving a glide or a soft placement of the foot on the beat; the exact weight transfer is difficult to see due to the long costumes",
+    "arms_and_hands": "arms are held at the sides or gently raised, hands are held by the partners at times",
+    "hips_and_torso": "torso remains upright and relatively still, with minimal hip movement",
+    "partnering": "the couple holds hands, leads and follows with gentle guidance",
+    "levels_jumps_turns": "the dancers perform a slow, controlled kneel, no jumps or floor work",
+    "costume_and_props": "historical-style costumes: the woman wears a long, flowing gown with a veil, the man wears a tunic, hose, and a cap",
+    "cannot_infer": "the long, flowing costumes obscure the precise footwork and weight transfer; the low-light conditions make it difficult to see fine details of the movement",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "lute",
+      "drum"
+     ],
+     "vocals": "none",
+     "tempo_feel": "slow",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 13,
+      "end_s": 16,
+      "what": "the man performs a slow, controlled kneel while the woman continues to move gracefully around him"
+     },
+     {
+      "start_s": 30,
+      "end_s": 33,
+      "what": "the couple holds hands and performs a slow, synchronized turn"
+     },
+     {
+      "start_s": 111,
+      "end_s": 114,
+      "what": "the man kneels again, this time with the woman circling him in a slow, deliberate manner"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/basse-danse-france.json"
  },
- "fingerprint": "1fbb1b5483e24d2f",
- "updated": "2026-12-18"
+ "fingerprint": "42fa973239782c99",
+ "updated": "2026-12-19"
 }

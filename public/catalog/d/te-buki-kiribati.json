@@ -280,27 +280,81 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "zLB--nALuy4",
+   "url": "https://www.youtube.com/watch?v=zLB--nALuy4",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "Indoor stage performance with a lit backdrop and seated audience visible in foreground silhouettes.",
+    "dancers": "Group of women initially, followed by a group of men; dancers wear matching traditional outfits.",
+    "formation_and_space": "A straight horizontal line across the stage, occasionally shifting or turning.",
+    "posture": "Upright torso with slight knee bend and weight shifted dynamically.",
+    "footwork": "Shifting steps and weight transfers on the beat; intricate footwork cannot be clearly seen due to low resolution and long grass skirts.",
+    "arms_and_hands": "Arms extended out to the sides or overhead, making expressive sweeping gestures.",
+    "hips_and_torso": "Prominent hip movements and swaying synchronized with the rhythm.",
+    "partnering": "None; dancers perform in unison without physical contact.",
+    "levels_jumps_turns": "Standing level throughout with occasional pivots and turns.",
+    "costume_and_props": "Elaborate grass skirts, white tops, beaded necklaces, and feather-like white headbands.",
+    "cannot_infer": "Precise foot placement and subtle facial expressions are occluded by distance and low resolution.",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "vocals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 26,
+      "what": "Dancers extend arms sideways and sway hips in unison."
+     },
+     {
+      "start_s": 42,
+      "end_s": 46,
+      "what": "Dancers raise arms overhead while stepping side to side."
+     },
+     {
+      "start_s": 52,
+      "end_s": 56,
+      "what": "Dancers perform synchronized hip shifts with outstretched arms."
+     },
+     {
+      "start_s": 114,
+      "end_s": 118,
+      "what": "Dancers rapidly sway hips while keeping arms extended."
+     },
+     {
+      "start_s": 228,
+      "end_s": 234,
+      "what": "Dancers spin and pivot in a line while keeping arms outstretched."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -310,6 +364,6 @@
   "polished": false,
   "file": "episodes/te-buki-kiribati.json"
  },
- "fingerprint": "73659f06b7d12060",
- "updated": "2026-12-18"
+ "fingerprint": "a64aac55f90f787b",
+ "updated": "2026-12-19"
 }

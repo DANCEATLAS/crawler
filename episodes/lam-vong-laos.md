@@ -1,6 +1,6 @@
 # Lam Vong — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures
 
@@ -340,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: forward forward back; up out down
 Common mistakes the studied teachers name: moving the feet in a way that doesn't attract the audience's attention; not coordinating the hand movements with the steps; not looking at the hand gestures
 
 Sources (3): https://en.wikipedia.org/wiki/Romvong; https://www.wikidata.org/wiki/Q6586192; https://fr.wikipedia.org/wiki/Romvong

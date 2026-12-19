@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher viviane gustave, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +68,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Premier mouvement",
+     "counts": "1 et 2",
+     "teacher": "viviane gustave",
+     "lesson": "VcUR76prNVk"
+    },
+    {
+     "step": "Tour",
+     "counts": "1 à 8",
+     "teacher": "viviane gustave",
+     "lesson": "VcUR76prNVk"
+    }
+   ],
+   "witnesses": [
+    "the teacher viviane gustave, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -131,7 +154,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1 et 2",
+     "teachers": 1
+    },
+    {
+     "call": "Demi-pointe",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -155,5 +191,5 @@
   "the_tradition_is_named": "Guadeloupe, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

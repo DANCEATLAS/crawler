@@ -337,25 +337,117 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Cuba: Bay of Pigs (1964)",
+    "url": "https://archive.org/details/cubabayofpigs",
+    "year": 1963,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Dramatizes the boredom of production - line work in a small papermill town in Quebec, Canada. A discussion of classical ballet by George Balanchine, choreographer for the New York City Ballet. Patricia McBride and Edward Villella dance the \"Tarantella,\" Jacques D'Amboise and Suzanne Farrell dance th",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-18T16:36:40Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "IEGsjE3ADTs",
+   "url": "https://www.youtube.com/watch?v=IEGsjE3ADTs",
+   "title": "02. Lezioni di tarantella il tutorial PIZZICA BALLO DI GRUPPO #tarantelleavvelenate",
+   "channel": "Tarantelle Avvelenate",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Italian",
+   "counting_scheme": "1-2-3-4-5-6-7-8 and 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "intro",
+     "note": "Instructor gives a quick greeting and introduction in the studio"
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance routine with music"
+    },
+    {
+     "t": "2:57",
+     "seconds": 177,
+     "segment": "breakdown",
+     "note": "Instructor explains and breaks down the steps facing away from the mirror"
+    },
+    {
+     "t": "5:22",
+     "seconds": 322,
+     "segment": "recap",
+     "note": "Wrap up and contact information for music requests"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pizzicusa basic turn",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Stepping and turning with clapping and arm movements"
+    }
+   ],
+   "cues": [
+    "7-8 e 1",
+    "senza peso",
+    "gira"
+   ],
+   "images": [
+    "è come se fossimo di spalle"
+   ],
+   "common_mistakes": [
+    "turning on the wrong foot or with weight on the wrong side"
+   ],
+   "teacher_style": "The instructor uses direct counting and verbal explanations while demonstrating face-to-face with a group of students in a studio. He counts out loud and guides the students through turning steps and clapping patterns.",
+   "distinctive_method": "The instructor faces away from the mirror during the breakdown to match the students' perspective directly.",
+   "what_works": [
+    "Clear counting by the instructor",
+    "Repetition of sequences"
+   ],
+   "what_hinders": [
+    "Fast tempo without slow breakdown practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 315,
+     "end_s": 330,
+     "topic": "teaching",
+     "observation": "Instructor stands facing away from the mirror, demonstrating steps with his back to the camera while counting aloud to guide students.",
+     "viewpoint": "back",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -365,6 +457,6 @@
   "polished": false,
   "file": "episodes/tarantella-italy.json"
  },
- "fingerprint": "93b05929109e2f7e",
- "updated": "2026-12-18"
+ "fingerprint": "b9226db8abc76672",
+ "updated": "2026-12-19"
 }

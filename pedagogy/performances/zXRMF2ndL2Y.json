@@ -1,0 +1,82 @@
+{
+ "youtube_id": "zXRMF2ndL2Y",
+ "slug": "plena-puerto-rico",
+ "dance": "Plena",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:54:53Z",
+ "url": "https://www.youtube.com/watch?v=zXRMF2ndL2Y",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "a stage with a black background, likely a performance or demonstration",
+  "dancers": "one woman, solo",
+  "formation_and_space": "the dancer moves in a small area on the stage, often in a circular path",
+  "posture": "upright, with the torso often leaning slightly forward or to the side, knees are flexible and bent",
+  "footwork": "small, rhythmic steps, often involving weight shifts and toe-heel movements that follow the beat of the music",
+  "arms_and_hands": "the dancer uses her arms to manipulate the long, full skirt of her dress, creating large, sweeping movements; hands are often placed on the hips or used to hold the skirt",
+  "hips_and_torso": "the dancer incorporates subtle hip movements and torso twists that are coordinated with the rhythm of the music",
+  "partnering": "none",
+  "levels_jumps_turns": "the dancer performs turns and spins, often while manipulating the skirt; there is no floor work or high jumps",
+  "costume_and_props": "a red sleeveless top and a long, white, full skirt with lace trim; the dancer wears sandals",
+  "cannot_infer": "the video quality is low, making it difficult to see the exact footwork and weight transfer in detail",
+  "music_heard": {
+   "instruments": [
+    "conga drums",
+    "panderetas (frame drums)",
+    "guiro"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 105,
+    "end_s": 115,
+    "what": "the dancer spins while holding the edges of her skirt, causing it to flare out and create a large, circular shape"
+   },
+   {
+    "start_s": 140,
+    "end_s": 145,
+    "what": "the dancer performs a series of quick, rhythmic steps while moving in a small circle, her skirt swaying with her movements"
+   },
+   {
+    "start_s": 155,
+    "end_s": 160,
+    "what": "the dancer performs a turn, her skirt flaring out as she moves, while maintaining a steady, rhythmic footwork"
+   },
+   {
+    "start_s": 200,
+    "end_s": 205,
+    "what": "the dancer performs a series of turns, her skirt flaring out and creating a large, circular shape, while her arms are extended"
+   },
+   {
+    "start_s": 230,
+    "end_s": 235,
+    "what": "the dancer performs a turn, her skirt flaring out as she moves, while her arms are extended and her hands are holding the edges of the skirt"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo performance of Plena dance.",
+    "why": "Plena is a social dance, but solo performances are common in stage demonstrations; the music and movements are consistent with the Plena tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

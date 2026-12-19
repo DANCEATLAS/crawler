@@ -2,7 +2,7 @@
  "slug": "tor-tor",
  "name": "Tor-Tor",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:50Z",
+ "built_at": "2026-12-19T18:28:24Z",
  "researched_at": "2026-12-06T19:23:58Z",
  "qc_score": 9.6,
  "status": "withheld-chapters",
@@ -373,16 +373,18 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "1-2-3-4-5-6-7-8",
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
+  "counting": "7-8 1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side",
-   "tempo progression: slow",
+   "views used by most teachers: front, mirror, side",
+   "tempo progression: slow → full",
    "repetitions per step: about 8"
   ],
   "cues": [
+   "7 8",
+   "1 2 3 4 5 6 7 8",
    "putar",
    "sombah",
    "mangurdot"
@@ -391,11 +393,37 @@
    "the teacher emphasizes that the body should not be stiff or overly dramatic, but rather fluid and controlled"
   ],
   "segment_order": [
+   "full_demo",
    "intro",
    "context",
    "breakdown"
   ],
   "steps_as_taught": [
+   {
+    "name": "Gerak 1",
+    "counts": "7-8 1-8",
+    "description": "Hands placed in front of the center with right hand covering left for women, straight for men."
+   },
+   {
+    "name": "Gerak 2",
+    "counts": "7-8 1-8",
+    "description": "Sembah gesture with hands together in front of the chest."
+   },
+   {
+    "name": "Gerak 3",
+    "counts": "7-8 1-8",
+    "description": "Waving hands up and down beside the head."
+   },
+   {
+    "name": "Gerak 4",
+    "counts": "7-8 1-8",
+    "description": "Moving arms forward, backward and sideways while turning body and head."
+   },
+   {
+    "name": "Gerak 5",
+    "counts": "7-8 1-8",
+    "description": "Stepping and shifting weight with coordinated arm movements."
+   },
    {
     "name": "Mangurdot",
     "counts": "1-8",
@@ -424,6 +452,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e3819d0cb0665ba115dd00bf95ce3ac57403e27ca5bee336392f9b50e4d952f8",
+ "input_fingerprint": "365dc219649cb096e0cdd8c2b68dc79bbbe24d47945c31130303b53bdc689db3",
  "hero_checked": "pass"
 }

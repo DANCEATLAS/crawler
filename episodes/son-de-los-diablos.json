@@ -2,7 +2,7 @@
  "slug": "son-de-los-diablos",
  "name": "Son de los Diablos",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:02Z",
+ "built_at": "2026-12-19T18:28:24Z",
  "researched_at": "2026-11-21T18:18:52Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -274,7 +274,7 @@
       "Drill: Marching in time to guitar and cajita"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -423,7 +423,7 @@
       "Drill: Single heel-toe taps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -575,7 +575,7 @@
       "Drill: Trident handling and lunge combinations"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -771,19 +771,23 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
-   "tempo progression: slow"
+   "tempo progression: slow → full",
+   "repetitions per step: about 8"
   ],
   "cues": [
    "marcacin 1",
    "marcacin 2",
    "1-2-3-4",
-   "1-2-3"
+   "1-2-3",
+   "un dos tres",
+   "derecha izquierda",
+   "tres dos uno ahora"
   ],
   "common_mistakes": [
    "confusing the steps with the basic step of the jungle"
@@ -791,6 +795,7 @@
   "segment_order": [
    "intro",
    "context",
+   "warmup",
    "breakdown"
   ],
   "steps_as_taught": [
@@ -803,6 +808,11 @@
     "name": "Marcación 2",
     "counts": "1-2-3",
     "description": "A basic step involving a small kick before the 1-2-3 rhythm."
+   },
+   {
+    "name": "Paso 1",
+    "counts": "1-2-3",
+    "description": "Basic searching step with arm pointing and jumping footwork."
    }
   ]
  },
@@ -821,6 +831,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "fe91fb8c34761b79703d547ab0546797dc7994d80e541599f2f19323a9348faf",
+ "input_fingerprint": "f12d8be6a7c039cf35565cea349a88a5fde6309e993c51d809b53ec417d059de",
  "hero_checked": "pass"
 }

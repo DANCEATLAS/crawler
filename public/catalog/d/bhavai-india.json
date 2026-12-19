@@ -409,27 +409,63 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "EaaG7qMQPJg",
+   "url": "https://www.youtube.com/watch?v=EaaG7qMQPJg",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "Outdoor paved performance area in front of a stone wall with a banner in Hindi and English",
+    "dancers": "A group of female dancers, approximately 10 dancers",
+    "formation_and_space": "Initially in a curved line facing away from the camera, then moving into staggered formations across the space, circling and kneeling",
+    "posture": "Upright torso, slight knee bends, weight shifting between feet",
+    "footwork": "Stepping and turning in place and travelling, feet striking the ground to the beat with ankle bells sounding",
+    "arms_and_hands": "Arms held out to the sides or raised, hands gesturing, occasionally holding skirt hems",
+    "hips_and_torso": "Subtle hip movements and turns while maintaining balance of stacked pots on the head",
+    "partnering": "None, solo dancing within a group formation",
+    "levels_jumps_turns": "Frequent spinning turns, dancers kneeling on the ground while balancing pots, balancing on a metal plate and on a bed of nails",
+    "costume_and_props": "Colorful flared skirts with panels of red, yellow, green, blue; blouses; head coverings; heavy jewelry and anklets; stacked clay pots balanced on the head; metal plates and a bed of nails used for standing",
+    "cannot_infer": "Exact footwork details obscured by long skirts and low camera angles; weight transfer speed on the nail board is hard to determine from video alone.",
+    "music_heard": {
+     "instruments": [
+      "harmonium",
+      "tabla",
+      "percussion",
+      "ghungroo"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 113,
+      "end_s": 128,
+      "what": "A dancer kneels on the floor while balancing a high stack of painted pots on her head, gesturing with her arms."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -439,6 +475,6 @@
   "polished": false,
   "file": "episodes/bhavai-india.json"
  },
- "fingerprint": "d5c70382a1d2ef5d",
- "updated": "2026-12-18"
+ "fingerprint": "cd137af44cd7b63c",
+ "updated": "2026-12-19"
 }

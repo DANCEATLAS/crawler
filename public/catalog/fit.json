@@ -10,22 +10,23 @@
  },
  "counts": {
   "kinds_of_person": 22,
-  "spoken_to_by_two_kinds_of_witness_or_more": 20,
-  "spoken_to_by_one_kind_of_witness": 1,
+  "spoken_to_by_two_kinds_of_witness_or_more": 19,
+  "spoken_to_by_one_kind_of_witness": 2,
   "spoken_to_by_nothing": 1,
   "kinds_with_a_lesson_made_for_them": 18,
   "kinds_with_such_a_lesson_read": 18,
-  "lessons_made_for_a_kind_of_person": 101,
-  "of_them_read_for_what_is_done_for_them": 30,
-  "minutes_of_them_read": 332,
-  "of_them_read_for_how_they_teach": 65,
-  "things_done_for_them_confirmed_by_a_second_model": 68
+  "lessons_made_for_a_kind_of_person": 107,
+  "of_them_read_for_what_is_done_for_them": 37,
+  "minutes_of_them_read": 453,
+  "of_them_read_for_how_they_teach": 68,
+  "things_done_for_them_confirmed_by_a_second_model": 90
  },
  "spoken_to_by_nothing": [
   "hearing_or_sight"
  ],
  "spoken_to_by_one_kind_of_witness": [
-  "a_teenager"
+  "a_teenager",
+  "a_heavier_or_unfit_body"
  ],
  "no_lesson_made_for_them": [
   "roots",
@@ -35,23 +36,23 @@
  ],
  "what_was_placed": {
   "what learners write under lessons": {
-   "items": 67,
-   "under_a_kind_of_person": 36
+   "items": 68,
+   "under_a_kind_of_person": 35
   },
   "what teachers do when something is hard": {
-   "items": 429,
-   "under_a_kind_of_person": 77
+   "items": 432,
+   "under_a_kind_of_person": 80
   },
   "how teachers answer a feeling": {
    "items": 44,
    "under_a_kind_of_person": 26
   },
   "what studies of learning say": {
-   "items": 536,
-   "under_a_kind_of_person": 151
+   "items": 557,
+   "under_a_kind_of_person": 156
   },
   "what people of the craft of movement say": {
-   "items": 123,
+   "items": 173,
    "under_a_kind_of_person": 20
   }
  },
@@ -73,9 +74,9 @@
      "first-steps"
     ],
     "kept_under_the_topic": 40,
-    "whose_own_title_says_so": 43,
-    "read_for_what_is_done_for_them": 7,
-    "minutes_read": 94,
+    "whose_own_title_says_so": 45,
+    "read_for_what_is_done_for_them": 8,
+    "minutes_read": 114,
     "read_for_how_they_teach": 27
    },
    "done_for_them": [
@@ -157,6 +158,50 @@
      "confirmed_by": "gemini-3.1-flash-lite"
     },
     {
+     "does": "The teacher demonstrates the variation for the other member, explaining how partner choreography differs from solo performance.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners are learning a group dance with different parts for members.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=625s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher gives alternative facing directions depending on whether the learner follows Daniella or another member.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners are choosing which group member's choreography to follow.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=664s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher explains that learners with a partner can face each other, but she will face backward to avoid confusion.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners may be dancing with a partner.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=788s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher offers a simplified straight-arm version if learners find the original tangled arm coordination too difficult.",
+     "what": "when_it_is_hard",
+     "words_given": null,
+     "meant_for": "These learners might find the arm coordination difficult.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=1015s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
      "does": "The teacher tells learners to adjust the video speed in YouTube settings to 0.5x or 0.75x if it is too fast.",
      "what": "pace_and_rest",
      "words_given": "ADJUST THE SPEED TO 0.5X OR 0.75X",
@@ -164,6 +209,17 @@
      "lesson": "No Batidão STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
      "channel": "Ana Bensig",
      "url": "https://www.youtube.com/watch?v=DBRoR68Iluk&t=23s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher tells them to sit down on the floor to do the warm-up.",
+     "what": "because_of_who",
+     "words_given": "sentadas, ¿les parece?",
+     "meant_for": "These learners are starting the class with a warm-up session on the floor.",
+     "lesson": "🟣 Clase completa de ballet para principiantes | Pasos iniciales de ballet | Ballet para niñas 👧🏻👦🏻",
+     "channel": "SAYA Academy",
+     "url": "https://www.youtube.com/watch?v=N3DZEp7WqfQ&t=124s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     },
@@ -769,8 +825,8 @@
     "needs": [
      "easy_to_begin"
     ],
-    "dances_held_by_two_witnesses": 147,
-    "dances_with_one_witness": 505
+    "dances_held_by_two_witnesses": 150,
+    "dances_with_one_witness": 522
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -780,9 +836,9 @@
     "people of the craft"
    ],
    "witnesses": {
-    "lessons_made_for_them": 43,
-    "of_them_read_for_what_is_done_for_them": 7,
-    "things_done_for_them_confirmed_by_a_second_model": 16,
+    "lessons_made_for_them": 45,
+    "of_them_read_for_what_is_done_for_them": 8,
+    "things_done_for_them_confirmed_by_a_second_model": 21,
     "of_them_read_for_how_they_teach": 27,
     "things_learners_say": 1,
     "comments_behind_them": 8,
@@ -911,7 +967,7 @@
    "learners_say": [
     {
      "says": "returning after injuries, surgeries, or long breaks",
-     "comments": 78,
+     "comments": 84,
      "about": "body_adaptation"
     },
     {
@@ -935,7 +991,7 @@
     "things_done_for_them_confirmed_by_a_second_model": 9,
     "of_them_read_for_how_they_teach": 0,
     "things_learners_say": 2,
-    "comments_behind_them": 90,
+    "comments_behind_them": 96,
     "things_teachers_do": 0,
     "teachers": 0,
     "findings_of_studies": 0,
@@ -953,7 +1009,7 @@
     "kept_under_the_topic": 6,
     "whose_own_title_says_so": 6,
     "read_for_what_is_done_for_them": 2,
-    "minutes_read": 22,
+    "minutes_read": 32,
     "read_for_how_they_teach": 1
    },
    "done_for_them": [],
@@ -1021,7 +1077,7 @@
      "for_the_experienced"
     ],
     "dances_held_by_two_witnesses": 3,
-    "dances_with_one_witness": 186
+    "dances_with_one_witness": 192
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -1052,7 +1108,7 @@
     "kept_under_the_topic": 5,
     "whose_own_title_says_so": 3,
     "read_for_what_is_done_for_them": 3,
-    "minutes_read": 27,
+    "minutes_read": 37,
     "read_for_how_they_teach": 2
    },
    "done_for_them": [
@@ -1086,6 +1142,17 @@
      "lesson": "VALS PARA TU BODA | TUTORIAL PASO A PASO 👰‍♀️ ♥️ 🤵‍♂️",
      "channel": "Baila Facilito",
      "url": "https://www.youtube.com/watch?v=RLpNnwAZ-G8&t=88s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher suggests adjusting the embrace to be more romantic rather than overly theatrical, explaining that it is not a quinceanera waltz.",
+     "what": "because_of_who",
+     "words_given": "podemos quedar acá o el hombre puede abrazar un poquito más",
+     "meant_for": "These learners are dancing a wedding waltz.",
+     "lesson": "VALS PARA TU BODA | TUTORIAL PASO A PASO 👰‍♀️ ♥️ 🤵‍♂️",
+     "channel": "Baila Facilito",
+     "url": "https://www.youtube.com/watch?v=RLpNnwAZ-G8&t=872s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -1206,8 +1273,8 @@
     "needs": [
      "weddings"
     ],
-    "dances_held_by_two_witnesses": 3,
-    "dances_with_one_witness": 169
+    "dances_held_by_two_witnesses": 4,
+    "dances_with_one_witness": 176
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -1217,7 +1284,7 @@
    "witnesses": {
     "lessons_made_for_them": 3,
     "of_them_read_for_what_is_done_for_them": 3,
-    "things_done_for_them_confirmed_by_a_second_model": 3,
+    "things_done_for_them_confirmed_by_a_second_model": 4,
     "of_them_read_for_how_they_teach": 2,
     "things_learners_say": 0,
     "comments_behind_them": 0,
@@ -1235,13 +1302,25 @@
     "topics": [
      "party"
     ],
-    "kept_under_the_topic": 9,
-    "whose_own_title_says_so": 8,
-    "read_for_what_is_done_for_them": 3,
-    "minutes_read": 23,
+    "kept_under_the_topic": 10,
+    "whose_own_title_says_so": 9,
+    "read_for_what_is_done_for_them": 4,
+    "minutes_read": 33,
     "read_for_how_they_teach": 3
    },
-   "done_for_them": [],
+   "done_for_them": [
+    {
+     "does": "The teacher greets the learners and introduces a new follow-along dance video for the club that they asked for.",
+     "what": "first_words",
+     "words_given": "Hi guys, something new for you today",
+     "meant_for": "These learners wanted a new dance routine for the club.",
+     "lesson": "Learn How To Dance In The Club - Over 60 Moves For The Club For Guys & Girls - Follow Along",
+     "channel": "Get Dance",
+     "url": "https://www.youtube.com/watch?v=w5JRrTOXDJY",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    }
+   ],
    "in_their_lessons": [
     {
      "lesson": "5 Easy Dance Moves for Weddings & Parties | Solo Edition",
@@ -1433,7 +1512,7 @@
      "social_evenings"
     ],
     "dances_held_by_two_witnesses": 0,
-    "dances_with_one_witness": 234
+    "dances_with_one_witness": 235
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -1442,9 +1521,9 @@
     "people of the craft"
    ],
    "witnesses": {
-    "lessons_made_for_them": 8,
-    "of_them_read_for_what_is_done_for_them": 3,
-    "things_done_for_them_confirmed_by_a_second_model": 0,
+    "lessons_made_for_them": 9,
+    "of_them_read_for_what_is_done_for_them": 4,
+    "things_done_for_them_confirmed_by_a_second_model": 1,
     "of_them_read_for_how_they_teach": 3,
     "things_learners_say": 2,
     "comments_behind_them": 29,
@@ -1898,7 +1977,7 @@
     },
     {
      "says": "difficulty staying consistent with workouts",
-     "comments": 4,
+     "comments": 6,
      "about": "long_road"
     }
    ],
@@ -1982,6 +2061,11 @@
      "key": "music_made_for_exercise"
     },
     {
+     "finding": "Weight stigma and shame do not motivate positive weight loss, but instead contribute to decreased physical activity, binge eating, and social isolation.",
+     "topic": "speaking without pressure",
+     "key": "speaking_without_pressure"
+    },
+    {
      "finding": "The dance intervention group did not show the same training-related gains in cardiorespiratory fitness or executive function as the other exercise groups.",
      "topic": "Brain Network Modularity Predicts Exercise-Related Executive Function Gains in Older Adults",
      "key": "paper-med-29354050"
@@ -1993,7 +2077,7 @@
      "a_workout"
     ],
     "dances_held_by_two_witnesses": 1,
-    "dances_with_one_witness": 26
+    "dances_with_one_witness": 27
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -2007,10 +2091,10 @@
     "things_done_for_them_confirmed_by_a_second_model": 4,
     "of_them_read_for_how_they_teach": 8,
     "things_learners_say": 2,
-    "comments_behind_them": 16,
+    "comments_behind_them": 18,
     "things_teachers_do": 8,
     "teachers": 6,
-    "findings_of_studies": 5,
+    "findings_of_studies": 6,
     "things_the_craft_says": 0
    }
   },
@@ -2066,8 +2150,8 @@
     ],
     "kept_under_the_topic": 5,
     "whose_own_title_says_so": 3,
-    "read_for_what_is_done_for_them": 2,
-    "minutes_read": 20,
+    "read_for_what_is_done_for_them": 3,
+    "minutes_read": 28,
     "read_for_how_they_teach": 2
    },
    "done_for_them": [
@@ -2079,6 +2163,61 @@
      "lesson": "5 Audition Mistakes That Get Dancers Cut (And How to Fix Them!)",
      "channel": "Kathryn Morgan",
      "url": "https://www.youtube.com/watch?v=tZSSw7VFyRY&t=623s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher advises learning the choreography very well so that self-doubt and worrying about how you look don't distract you during the audition.",
+     "what": "because_of_who",
+     "words_given": "learn the combinations",
+     "meant_for": "These learners are preparing for dance auditions.",
+     "lesson": "How to THRIVE in Dance Auditions",
+     "channel": "HannahMartinRG",
+     "url": "https://www.youtube.com/watch?v=nLpMD5gTsyg&t=61s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher suggests choosing a leotard or outfit that makes you feel confident and helps you stand out and look nice.",
+     "what": "their_choice",
+     "words_given": "leotard choice",
+     "meant_for": "These learners are choosing an outfit for an audition.",
+     "lesson": "How to THRIVE in Dance Auditions",
+     "channel": "HannahMartinRG",
+     "url": "https://www.youtube.com/watch?v=nLpMD5gTsyg&t=136s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher advises watching your facial expressions and posture to ensure you make a good overall impression.",
+     "what": "because_of_who",
+     "words_given": "make a good overall impression",
+     "meant_for": "These learners are being watched by auditors at the front of the room.",
+     "lesson": "How to THRIVE in Dance Auditions",
+     "channel": "HannahMartinRG",
+     "url": "https://www.youtube.com/watch?v=nLpMD5gTsyg&t=210s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher states that confidence is key because it helps you look more stable and artistic in your exercises.",
+     "what": "about_them",
+     "words_given": "confidence is key",
+     "meant_for": "These learners want to stand out at an audition without getting lost in the crowd.",
+     "lesson": "How to THRIVE in Dance Auditions",
+     "channel": "HannahMartinRG",
+     "url": "https://www.youtube.com/watch?v=nLpMD5gTsyg&t=267s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher advises enjoying yourself during auditions to let your best self come out and make a great impression.",
+     "what": "what_they_come_for",
+     "words_given": "enjoy yourself",
+     "meant_for": "These learners find auditions stressful and struggle to enjoy them.",
+     "lesson": "How to THRIVE in Dance Auditions",
+     "channel": "HannahMartinRG",
+     "url": "https://www.youtube.com/watch?v=nLpMD5gTsyg&t=370s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -2210,7 +2349,7 @@
      "competitive"
     ],
     "dances_held_by_two_witnesses": 0,
-    "dances_with_one_witness": 181
+    "dances_with_one_witness": 187
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -2221,8 +2360,8 @@
    ],
    "witnesses": {
     "lessons_made_for_them": 3,
-    "of_them_read_for_what_is_done_for_them": 2,
-    "things_done_for_them_confirmed_by_a_second_model": 1,
+    "of_them_read_for_what_is_done_for_them": 3,
+    "things_done_for_them_confirmed_by_a_second_model": 6,
     "of_them_read_for_how_they_teach": 2,
     "things_learners_say": 1,
     "comments_behind_them": 21,
@@ -2242,8 +2381,8 @@
     ],
     "kept_under_the_topic": 14,
     "whose_own_title_says_so": 8,
-    "read_for_what_is_done_for_them": 2,
-    "minutes_read": 21,
+    "read_for_what_is_done_for_them": 3,
+    "minutes_read": 37,
     "read_for_how_they_teach": 8
    },
    "done_for_them": [
@@ -2387,6 +2526,39 @@
      "lesson": "Guided Dance Meditation for Emotional Release",
      "channel": "Sheer Lev",
      "url": "https://www.youtube.com/watch?v=KRyks99Y9Qc&t=86s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher tells learners they can lie on the ground if that is what they need.",
+     "what": "their_choice",
+     "words_given": "You can lay on the ground if that's what you need",
+     "meant_for": "These learners are lying down on the ground.",
+     "lesson": "Guided Dance Meditation for Emotional Release",
+     "channel": "Sheer Lev",
+     "url": "https://www.youtube.com/watch?v=KRyks99Y9Qc&t=626s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher tells learners to find a posture that is comfortable for them, giving options like child's pose, shavasana, or seated meditation.",
+     "what": "their_choice",
+     "words_given": "find a posture that is comfortable for you",
+     "meant_for": "These learners are finishing their dance meditation practice.",
+     "lesson": "Guided Dance Meditation for Emotional Release",
+     "channel": "Sheer Lev",
+     "url": "https://www.youtube.com/watch?v=KRyks99Y9Qc&t=902s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher tells learners to find a comfortable position, whether standing, sitting, or lying down, however they feel like.",
+     "what": "their_choice",
+     "words_given": "find a comfortable position",
+     "meant_for": "These learners can stand, sit, or lie down.",
+     "lesson": "Reconnect With Your Body | Somatic Movement Meditation for Safety & Self-Ownership",
+     "channel": "Guided Dance Meditation",
+     "url": "https://www.youtube.com/watch?v=h3HT3oU9Ph8&t=93s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -2876,7 +3048,7 @@
      "joyful"
     ],
     "dances_held_by_two_witnesses": 0,
-    "dances_with_one_witness": 532
+    "dances_with_one_witness": 550
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -2887,14 +3059,14 @@
    ],
    "witnesses": {
     "lessons_made_for_them": 8,
-    "of_them_read_for_what_is_done_for_them": 2,
-    "things_done_for_them_confirmed_by_a_second_model": 13,
+    "of_them_read_for_what_is_done_for_them": 3,
+    "things_done_for_them_confirmed_by_a_second_model": 16,
     "of_them_read_for_how_they_teach": 8,
     "things_learners_say": 2,
     "comments_behind_them": 44,
     "things_teachers_do": 1,
     "teachers": 1,
-    "findings_of_studies": 63,
+    "findings_of_studies": 64,
     "things_the_craft_says": 1
    }
   },
@@ -2908,8 +3080,8 @@
     ],
     "kept_under_the_topic": 7,
     "whose_own_title_says_so": 4,
-    "read_for_what_is_done_for_them": 2,
-    "minutes_read": 23,
+    "read_for_what_is_done_for_them": 3,
+    "minutes_read": 33,
     "read_for_how_they_teach": 2
    },
    "done_for_them": [
@@ -2921,6 +3093,50 @@
      "lesson": "1 simple tip to make your dancing look less awkward",
      "channel": "Beyond The Moves",
      "url": "https://www.youtube.com/watch?v=55ZnsTGQ9rE&t=47s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher addresses absolute beginners who usually shy away from the dance floor and feel unconfident.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners are absolute beginners who shy away from the dance floor.",
+     "lesson": "How To Dance And Not EMBARRASS Your Kids",
+     "channel": "Get Dance",
+     "url": "https://www.youtube.com/watch?v=bmOlRsANVDM&t=34s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher chooses simple footwork so learners don't look like they are struggling or forcing themselves to dance.",
+     "what": "because_of_who",
+     "words_given": "simple footwork",
+     "meant_for": "These learners look like they are struggling when they dance.",
+     "lesson": "How To Dance And Not EMBARRASS Your Kids",
+     "channel": "Get Dance",
+     "url": "https://www.youtube.com/watch?v=bmOlRsANVDM&t=93s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher advises against leaning down too low because these learners want to look natural and relaxed, not embarrassing.",
+     "what": "because_of_who",
+     "words_given": "Don't lean down too low",
+     "meant_for": "These learners want to look natural and relaxed when they dance.",
+     "lesson": "How To Dance And Not EMBARRASS Your Kids",
+     "channel": "Get Dance",
+     "url": "https://www.youtube.com/watch?v=bmOlRsANVDM&t=350s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher explains that while bigger movements are good for practice to feel the muscles, on the dance floor they should tone everything down to smaller movements.",
+     "what": "because_of_who",
+     "words_given": "smaller movements",
+     "meant_for": "These learners practice big movements to feel their muscles.",
+     "lesson": "How To Dance And Not EMBARRASS Your Kids",
+     "channel": "Get Dance",
+     "url": "https://www.youtube.com/watch?v=bmOlRsANVDM&t=360s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -3234,8 +3450,8 @@
    ],
    "witnesses": {
     "lessons_made_for_them": 4,
-    "of_them_read_for_what_is_done_for_them": 2,
-    "things_done_for_them_confirmed_by_a_second_model": 1,
+    "of_them_read_for_what_is_done_for_them": 3,
+    "things_done_for_them_confirmed_by_a_second_model": 5,
     "of_them_read_for_how_they_teach": 2,
     "things_learners_say": 11,
     "comments_behind_them": 134,
@@ -3256,7 +3472,7 @@
     "kept_under_the_topic": 3,
     "whose_own_title_says_so": 3,
     "read_for_what_is_done_for_them": 3,
-    "minutes_read": 24,
+    "minutes_read": 34,
     "read_for_how_they_teach": 1
    },
    "done_for_them": [
@@ -3268,6 +3484,50 @@
      "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
      "channel": "Ana Bensig",
      "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=23s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher demonstrates the variation for the other member, explaining how partner choreography differs from solo performance.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners are learning a group dance with different parts for members.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=625s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher gives alternative facing directions depending on whether the learner follows Daniella or another member.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners are choosing which group member's choreography to follow.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=664s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher explains that learners with a partner can face each other, but she will face backward to avoid confusion.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners may be dancing with a partner.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=788s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher offers a simplified straight-arm version if learners find the original tangled arm coordination too difficult.",
+     "what": "when_it_is_hard",
+     "words_given": null,
+     "meant_for": "These learners might find the arm coordination difficult.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=1015s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     },
@@ -3351,7 +3611,7 @@
     },
     {
      "says": "confusion with left and right when facing the instructor",
-     "comments": 15,
+     "comments": 16,
      "about": "mirror_view"
     },
     {
@@ -3360,14 +3620,14 @@
      "about": "counts_and_rhythm"
     },
     {
+     "says": "experts going too fast to learn in a day",
+     "comments": 6,
+     "about": "long_road"
+    },
+    {
      "says": "the routine is too fast for beginners",
      "comments": 5,
      "about": "progression"
-    },
-    {
-     "says": "experts going too fast to learn in a day",
-     "comments": 4,
-     "about": "long_road"
     }
    ],
    "teachers_do": [
@@ -3502,12 +3762,12 @@
    "witnesses": {
     "lessons_made_for_them": 3,
     "of_them_read_for_what_is_done_for_them": 3,
-    "things_done_for_them_confirmed_by_a_second_model": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 6,
     "of_them_read_for_how_they_teach": 1,
     "things_learners_say": 5,
-    "comments_behind_them": 49,
-    "things_teachers_do": 38,
-    "teachers": 34,
+    "comments_behind_them": 52,
+    "things_teachers_do": 42,
+    "teachers": 36,
     "findings_of_studies": 0,
     "things_the_craft_says": 2
    }
@@ -3523,7 +3783,7 @@
     "kept_under_the_topic": 3,
     "whose_own_title_says_so": 3,
     "read_for_what_is_done_for_them": 3,
-    "minutes_read": 24,
+    "minutes_read": 34,
     "read_for_how_they_teach": 1
    },
    "done_for_them": [
@@ -3535,6 +3795,50 @@
      "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
      "channel": "Ana Bensig",
      "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=23s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher demonstrates the variation for the other member, explaining how partner choreography differs from solo performance.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners are learning a group dance with different parts for members.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=625s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher gives alternative facing directions depending on whether the learner follows Daniella or another member.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners are choosing which group member's choreography to follow.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=664s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher explains that learners with a partner can face each other, but she will face backward to avoid confusion.",
+     "what": "because_of_who",
+     "words_given": null,
+     "meant_for": "These learners may be dancing with a partner.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=788s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher offers a simplified straight-arm version if learners find the original tangled arm coordination too difficult.",
+     "what": "when_it_is_hard",
+     "words_given": null,
+     "meant_for": "These learners might find the arm coordination difficult.",
+     "lesson": "KATSEYE 'Pinky Up' STEP BY STEP Dance Tutorial (Explained) | Easy to Follow for Beginners",
+     "channel": "Ana Bensig",
+     "url": "https://www.youtube.com/watch?v=FFia0soTExo&t=1015s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     },
@@ -3666,7 +3970,7 @@
    "witnesses": {
     "lessons_made_for_them": 3,
     "of_them_read_for_what_is_done_for_them": 3,
-    "things_done_for_them_confirmed_by_a_second_model": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 6,
     "of_them_read_for_how_they_teach": 1,
     "things_learners_say": 0,
     "comments_behind_them": 0,
@@ -3686,9 +3990,9 @@
     ],
     "kept_under_the_topic": 3,
     "whose_own_title_says_so": 3,
-    "read_for_what_is_done_for_them": 2,
-    "minutes_read": 20,
-    "read_for_how_they_teach": 1
+    "read_for_what_is_done_for_them": 3,
+    "minutes_read": 25,
+    "read_for_how_they_teach": 2
    },
    "done_for_them": [
     {
@@ -3831,6 +4135,64 @@
       }
      ],
      "how_they_are_left": null
+    },
+    {
+     "lesson": "5 Reasons: Why Dancers Forget Steps In Stage or in Dance Shoot | Dance Topic/Knowledge | ONE CHNACE",
+     "channel": "ONE CHANCE",
+     "url": "https://www.youtube.com/watch?v=utXUz_D1010",
+     "how_it_goes": "The teacher identifies common reasons why dancers forget choreography during performances. He explains the importance of musicality, rest, muscle memory, and practicing in different environments. He concludes by advising dancers to practice in various settings to build confidence and consistency.",
+     "first_words": [
+      "The teacher greets the dancers and addresses the common pain of forgetting choreography during performances."
+     ],
+     "when_it_is_hard": [],
+     "their_learners_write": [
+      {
+       "says": "forgetting steps and flow without a mirror",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "feeling nervous and cold on stage",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "lack of confidence on stage",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "feeling shy to perform due to height",
+       "comments": 1,
+       "what": "struggles"
+      },
+      {
+       "says": "the mirror habit advice",
+       "comments": 1,
+       "what": "clicked"
+      },
+      {
+       "says": "video on hip hop",
+       "comments": 1,
+       "what": "requests"
+      },
+      {
+       "says": "video on animation dance",
+       "comments": 1,
+       "what": "requests"
+      },
+      {
+       "says": "tips to improve a dance channel",
+       "comments": 1,
+       "what": "requests"
+      },
+      {
+       "says": "feeling proud and grateful for the teacher",
+       "comments": 2,
+       "what": "meant"
+      }
+     ],
+     "how_they_are_left": "The teacher leaves the learner feeling equipped with actionable mental habits to retain choreography and perform with confidence."
     }
    ],
    "learners_say": [],
@@ -3857,9 +4219,9 @@
    ],
    "witnesses": {
     "lessons_made_for_them": 3,
-    "of_them_read_for_what_is_done_for_them": 2,
+    "of_them_read_for_what_is_done_for_them": 3,
     "things_done_for_them_confirmed_by_a_second_model": 6,
-    "of_them_read_for_how_they_teach": 1,
+    "of_them_read_for_how_they_teach": 2,
     "things_learners_say": 0,
     "comments_behind_them": 0,
     "things_teachers_do": 0,
@@ -4117,9 +4479,9 @@
      "key": "dance_and_troubles_of_the_mind"
     },
     {
-     "finding": "Engaging with AI companion chatbots can lead to both emotional support and negative outcomes like increased loneliness, depression, and suicidal ideation.",
-     "topic": "machines that befriend and loneliness",
-     "key": "machines_that_befriend_and_loneliness"
+     "finding": "The dance movement therapy group showed significant decreases in depression, loneliness, and negative mood among older adults with mild dementia.",
+     "topic": "dancing and feeling less alone",
+     "key": "dancing_and_feeling_less_alone"
     }
    ],
    "the_craft_says": [
@@ -4153,7 +4515,7 @@
     "comments_behind_them": 22,
     "things_teachers_do": 0,
     "teachers": 0,
-    "findings_of_studies": 22,
+    "findings_of_studies": 24,
     "things_the_craft_says": 2
    }
   },
@@ -4165,13 +4527,25 @@
     "topics": [
      "children"
     ],
-    "kept_under_the_topic": 2,
-    "whose_own_title_says_so": 2,
-    "read_for_what_is_done_for_them": 2,
-    "minutes_read": 6,
+    "kept_under_the_topic": 3,
+    "whose_own_title_says_so": 3,
+    "read_for_what_is_done_for_them": 3,
+    "minutes_read": 16,
     "read_for_how_they_teach": 2
    },
-   "done_for_them": [],
+   "done_for_them": [
+    {
+     "does": "The teacher tells them to sit down on the floor to do the warm-up.",
+     "what": "because_of_who",
+     "words_given": "sentadas, ¿les parece?",
+     "meant_for": "These learners are starting the class with a warm-up session on the floor.",
+     "lesson": "🟣 Clase completa de ballet para principiantes | Pasos iniciales de ballet | Ballet para niñas 👧🏻👦🏻",
+     "channel": "SAYA Academy",
+     "url": "https://www.youtube.com/watch?v=N3DZEp7WqfQ&t=124s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    }
+   ],
    "in_their_lessons": [
     {
      "lesson": "Kids Dance Fitness | Zoo - Shakira (Zootropolis 2) | Follow Along | Dance Warm-Up",
@@ -4304,7 +4678,7 @@
      "young_children"
     ],
     "dances_held_by_two_witnesses": 0,
-    "dances_with_one_witness": 7
+    "dances_with_one_witness": 8
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -4314,9 +4688,9 @@
     "people of the craft"
    ],
    "witnesses": {
-    "lessons_made_for_them": 2,
-    "of_them_read_for_what_is_done_for_them": 2,
-    "things_done_for_them_confirmed_by_a_second_model": 0,
+    "lessons_made_for_them": 3,
+    "of_them_read_for_what_is_done_for_them": 3,
+    "things_done_for_them_confirmed_by_a_second_model": 1,
     "of_them_read_for_how_they_teach": 2,
     "things_learners_say": 0,
     "comments_behind_them": 0,
@@ -4378,11 +4752,11 @@
     "topics": [
      "older-beginners"
     ],
-    "kept_under_the_topic": 24,
-    "whose_own_title_says_so": 13,
+    "kept_under_the_topic": 26,
+    "whose_own_title_says_so": 15,
     "read_for_what_is_done_for_them": 1,
     "minutes_read": 30,
-    "read_for_how_they_teach": 9
+    "read_for_how_they_teach": 11
    },
    "done_for_them": [
     {
@@ -4836,7 +5210,7 @@
    "learners_say": [
     {
      "says": "age-related challenges like being in 50s, 60s, or 70s",
-     "comments": 78,
+     "comments": 84,
      "about": "body_adaptation"
     },
     {
@@ -4898,9 +5272,9 @@
      "key": "dance_and_the_brain"
     },
     {
-     "finding": "Maintaining an intellectually engaged and physically active lifestyle promotes successful cognitive aging.",
-     "topic": "meaning and staying",
-     "key": "meaning_and_staying"
+     "finding": "The dance movement therapy group showed significant decreases in depression, loneliness, and negative mood among older adults with mild dementia.",
+     "topic": "dancing and feeling less alone",
+     "key": "dancing_and_feeling_less_alone"
     }
    ],
    "the_craft_says": [],
@@ -4909,7 +5283,7 @@
      "older_people"
     ],
     "dances_held_by_two_witnesses": 0,
-    "dances_with_one_witness": 0
+    "dances_with_one_witness": 1
    },
    "stands_on": "two kinds of witness or more",
    "spoken_to_by": [
@@ -4918,15 +5292,15 @@
     "studies"
    ],
    "witnesses": {
-    "lessons_made_for_them": 13,
+    "lessons_made_for_them": 15,
     "of_them_read_for_what_is_done_for_them": 1,
     "things_done_for_them_confirmed_by_a_second_model": 8,
-    "of_them_read_for_how_they_teach": 9,
+    "of_them_read_for_how_they_teach": 11,
     "things_learners_say": 2,
-    "comments_behind_them": 88,
+    "comments_behind_them": 94,
     "things_teachers_do": 2,
     "teachers": 2,
-    "findings_of_studies": 36,
+    "findings_of_studies": 39,
     "things_the_craft_says": 0
    }
   },
@@ -4938,10 +5312,10 @@
     "topics": [
      "for-sore-joints"
     ],
-    "kept_under_the_topic": 6,
-    "whose_own_title_says_so": 6,
+    "kept_under_the_topic": 7,
+    "whose_own_title_says_so": 7,
     "read_for_what_is_done_for_them": 1,
-    "minutes_read": 20,
+    "minutes_read": 30,
     "read_for_how_they_teach": 6
    },
    "done_for_them": [],
@@ -5279,12 +5653,12 @@
    "learners_say": [
     {
      "says": "returning after injuries, surgeries, or long breaks",
-     "comments": 78,
+     "comments": 84,
      "about": "body_adaptation"
     },
     {
      "says": "knee pain and joint discomfort",
-     "comments": 78,
+     "comments": 84,
      "about": "body_adaptation"
     },
     {
@@ -5381,13 +5755,6 @@
      "url": "https://www.youtube.com/watch?v=HL2g1WuuqKU&t=109s"
     },
     {
-     "when": "The teacher mentions that arthritis in her wrist makes it difficult to achieve the full, straight-fingered shape.",
-     "does": "She encourages the learner to aim for the straightness in their hands, even if they cannot achieve the perfect shape.",
-     "teacher": "DanceGeek",
-     "dance": "Vogueing",
-     "url": "https://www.youtube.com/watch?v=vT8OmUxHb1M&t=475s"
-    },
-    {
      "when": "the learner is frustrated",
      "does": "The teacher addresses the feeling of pain in the legs by suggesting a modification to the movement.",
      "teacher": "Baila Facilito",
@@ -5446,14 +5813,14 @@
     "studies"
    ],
    "witnesses": {
-    "lessons_made_for_them": 6,
+    "lessons_made_for_them": 7,
     "of_them_read_for_what_is_done_for_them": 1,
     "things_done_for_them_confirmed_by_a_second_model": 0,
     "of_them_read_for_how_they_teach": 6,
     "things_learners_say": 9,
-    "comments_behind_them": 226,
-    "things_teachers_do": 10,
-    "teachers": 9,
+    "comments_behind_them": 238,
+    "things_teachers_do": 9,
+    "teachers": 8,
     "findings_of_studies": 9,
     "things_the_craft_says": 0
    }
@@ -5466,13 +5833,25 @@
     "topics": [
      "for-seated"
     ],
-    "kept_under_the_topic": 2,
-    "whose_own_title_says_so": 2,
-    "read_for_what_is_done_for_them": 2,
-    "minutes_read": 6,
+    "kept_under_the_topic": 3,
+    "whose_own_title_says_so": 3,
+    "read_for_what_is_done_for_them": 3,
+    "minutes_read": 16,
     "read_for_how_they_teach": 1
    },
-   "done_for_them": [],
+   "done_for_them": [
+    {
+     "does": "The teacher says this class is for people who prefer exercising from a safer zone for their joints.",
+     "what": "what_they_come_for",
+     "words_given": null,
+     "meant_for": "These learners prefer exercising from a safer zone for their joints.",
+     "lesson": "Baile Sentado: Activa tu corazón sin levantarte.",
+     "channel": "Respirar para Sanar ",
+     "url": "https://www.youtube.com/watch?v=ltDfeHz8J9Q&t=6s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    }
+   ],
    "in_their_lessons": [
     {
      "lesson": "Can't Stop The Feeling - Wheelchair Dance Fitness - SUBSCRIBE to my new on demand wheelchair channel",
@@ -5664,9 +6043,9 @@
     "studies"
    ],
    "witnesses": {
-    "lessons_made_for_them": 2,
-    "of_them_read_for_what_is_done_for_them": 2,
-    "things_done_for_them_confirmed_by_a_second_model": 0,
+    "lessons_made_for_them": 3,
+    "of_them_read_for_what_is_done_for_them": 3,
+    "things_done_for_them_confirmed_by_a_second_model": 1,
     "of_them_read_for_how_they_teach": 1,
     "things_learners_say": 4,
     "comments_behind_them": 47,
@@ -5692,15 +6071,14 @@
    },
    "done_for_them": [],
    "in_their_lessons": [],
-   "learners_say": [
-    {
-     "says": "feeling out of breath and exhausted",
-     "comments": 8,
-     "about": "other"
-    }
-   ],
+   "learners_say": [],
    "teachers_do": [],
    "studies_say": [
+    {
+     "finding": "Autonomy-supportive and person-centred methods as in Motivational Interviewing, along with goal setting and feedback, explained all of the between-study variations in effects at long term in a systematic review of 48 studies of overweight and obese adults.",
+     "topic": "speaking without pressure",
+     "key": "speaking_without_pressure"
+    },
     {
      "finding": "Group-based dance exergaming interventions can significantly improve physical activity self-efficacy in participants.",
      "topic": "Twelve weeks of dance exergaming in overweight and obese adolescent girls: Transfer effects on physical activity, screen time, and self-efficacy",
@@ -5719,9 +6097,8 @@
    ],
    "the_craft_says": [],
    "dances_that_answer": null,
-   "stands_on": "two kinds of witness or more",
+   "stands_on": "one kind of witness",
    "spoken_to_by": [
-    "learners themselves",
     "studies"
    ],
    "witnesses": {
@@ -5729,11 +6106,11 @@
     "of_them_read_for_what_is_done_for_them": 0,
     "things_done_for_them_confirmed_by_a_second_model": 0,
     "of_them_read_for_how_they_teach": 0,
-    "things_learners_say": 1,
-    "comments_behind_them": 8,
+    "things_learners_say": 0,
+    "comments_behind_them": 0,
     "things_teachers_do": 0,
     "teachers": 0,
-    "findings_of_studies": 3,
+    "findings_of_studies": 4,
     "things_the_craft_says": 0
    }
   },
@@ -5748,7 +6125,7 @@
     "kept_under_the_topic": 6,
     "whose_own_title_says_so": 6,
     "read_for_what_is_done_for_them": 1,
-    "minutes_read": 20,
+    "minutes_read": 30,
     "read_for_how_they_teach": 5
    },
    "done_for_them": [
@@ -5771,6 +6148,28 @@
      "lesson": "Pregnancy Dance Cardio Workout | Day 14 - 30 Minute Low Impact Pregnancy Dance Workout!",
      "channel": "Pregnancy and Postpartum TV",
      "url": "https://www.youtube.com/watch?v=G9NVRZN_gp4&t=30s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher tells learners to pull their baby in while extending and tapping their leg.",
+     "what": "because_of_who",
+     "words_given": "pulling your baby in",
+     "meant_for": "These learners are pregnant.",
+     "lesson": "Pregnancy Dance Cardio Workout | Day 14 - 30 Minute Low Impact Pregnancy Dance Workout!",
+     "channel": "Pregnancy and Postpartum TV",
+     "url": "https://www.youtube.com/watch?v=G9NVRZN_gp4&t=1365s",
+     "read_by": "gemini-3.5-flash-lite",
+     "confirmed_by": "gemini-3.1-flash-lite"
+    },
+    {
+     "does": "The teacher gives learners the choice to stay high on their hands, come down to elbows, or use a block or pillow.",
+     "what": "their_choice",
+     "words_given": "come down to your elbows or you can also be on a",
+     "meant_for": "These learners may need different levels of support during lunges.",
+     "lesson": "Pregnancy Dance Cardio Workout | Day 14 - 30 Minute Low Impact Pregnancy Dance Workout!",
+     "channel": "Pregnancy and Postpartum TV",
+     "url": "https://www.youtube.com/watch?v=G9NVRZN_gp4&t=1731s",
      "read_by": "gemini-3.5-flash-lite",
      "confirmed_by": "gemini-3.1-flash-lite"
     }
@@ -6080,7 +6479,7 @@
    "witnesses": {
     "lessons_made_for_them": 6,
     "of_them_read_for_what_is_done_for_them": 1,
-    "things_done_for_them_confirmed_by_a_second_model": 2,
+    "things_done_for_them_confirmed_by_a_second_model": 4,
     "of_them_read_for_how_they_teach": 5,
     "things_learners_say": 0,
     "comments_behind_them": 0,
@@ -6127,5 +6526,5 @@
    }
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

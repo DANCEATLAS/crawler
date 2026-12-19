@@ -237,7 +237,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -269,15 +269,55 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "P1EMiBHV0VQ",
+   "url": "https://www.youtube.com/watch?v=P1EMiBHV0VQ",
+   "title": "AfroStar Kids Academy learning Kpanlogo Traditional Dance for the first time",
+   "channel": "Afrostar Kids Academy ",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "en",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Children in traditional white attire perform Kpanlogo dance in a studio setting with live drummers."
+    }
+   ],
+   "what_works": [
+    "Children learn in a group with live percussion accompaniment"
+   ],
+   "what_hinders": [
+    "No verbal instruction or breakdown is shown in the video"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Group of children dancing in white outfits in a studio with a mirror wall",
+     "viewpoint": "front and mirror reflection",
+     "cannot_infer": "exact footwork details due to wide group shot",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -287,6 +327,6 @@
   "polished": false,
   "file": "episodes/kpanlogo-ghana.json"
  },
- "fingerprint": "425ef9ffeb6a97c0",
- "updated": "2026-12-17"
+ "fingerprint": "de86016c21f97fe6",
+ "updated": "2026-12-19"
 }

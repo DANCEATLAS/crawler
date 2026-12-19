@@ -233,24 +233,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "mistakes",
@@ -262,6 +250,9 @@
    }
   ],
   "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
    "study_video": "lesson"
   }
  },
@@ -350,6 +341,66 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "XRngsM1uHLI",
+   "url": "https://www.youtube.com/watch?v=XRngsM1uHLI",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor, night, sandy ground, public gathering",
+    "dancers": "large group of men",
+    "formation_and_space": "large circle, with some dancers moving into the center",
+    "posture": "upright, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, often in place or moving in a circle; exact footwork is obscured by the long robes",
+    "arms_and_hands": "arms are held at various heights, sometimes raised above the head, sometimes holding a stick or cane",
+    "hips_and_torso": "slight torso swaying and rhythmic movement",
+    "partnering": "no formal partnering, but dancers interact and move around each other",
+    "levels_jumps_turns": "mostly upright, some small jumps and turns",
+    "costume_and_props": "traditional white thobes, head coverings, some with sashes, some holding wooden sticks or canes",
+    "cannot_infer": "the long robes obscure the footwork and leg movements; the low-light conditions and camera movement make it difficult to see precise details of the dance steps",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers in a large circle clapping and moving rhythmically"
+     },
+     {
+      "start_s": 22,
+      "end_s": 28,
+      "what": "a dancer in the center moves with a stick, interacting with others"
+     },
+     {
+      "start_s": 46,
+      "end_s": 52,
+      "what": "dancers in the circle raise their arms and clap in unison"
+     },
+     {
+      "start_s": 130,
+      "end_s": 135,
+      "what": "a dancer in the center performs a rhythmic movement with a stick"
+     },
+     {
+      "start_s": 210,
+      "end_s": 215,
+      "what": "a dancer in the center gestures with a stick while others clap"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -359,6 +410,6 @@
   "polished": false,
   "file": "episodes/mizmar.json"
  },
- "fingerprint": "44a5e0eabfbc1757",
- "updated": "2026-12-18"
+ "fingerprint": "63123051015603f4",
+ "updated": "2026-12-19"
 }

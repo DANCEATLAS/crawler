@@ -44,6 +44,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Contradanza",
   "wikidata_qid": "Q1775526",
   "unesco": false,
+  "hero_video_youtube_id": "ZNC1cs5ycqk",
+  "video_stack": [
+   {
+    "youtube_id": "ZNC1cs5ycqk",
+    "role": "hero",
+    "title": "Leonardo Martinez Moya: la Contradanza cubana",
+    "channel": "LaSalsaVive",
+    "hd": false
+   },
+   {
+    "youtube_id": "o8QHNKJn4r4",
+    "role": "rendition",
+    "title": "CONTRADANZA (cecilia valdes)",
+    "channel": "Reinaldo Adrian",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -78,10 +95,13 @@
   ],
   "movie_ready": false,
   "tradition_status": "revived",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-17T19:00:39Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:01:22Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
    {
@@ -328,32 +348,18 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
    "signature_moves": "lesson",
    "study_video": "lesson"
   }
@@ -511,15 +517,50 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "ZNC1cs5ycqk",
+   "url": "https://www.youtube.com/watch?v=ZNC1cs5ycqk",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "indoor room with tiled floor and tiled-pattern wallpaper",
+    "dancers": "initially one man solo, then joined by one woman as a couple",
+    "formation_and_space": "couple dancing facing each other and turning together in place",
+    "posture": "upright torso, soft knees, relaxed weight shifts",
+    "footwork": "basic step pattern matching rhythm of the music with weight shifts on the beat",
+    "arms_and_hands": "one hand held with partner at shoulder height, free arm extended to the side or hand on hip",
+    "hips_and_torso": "minimal hip movement, torso remains upright and stable",
+    "partnering": "closed and open partner hold with hand connection and lead-follow turns",
+    "levels_jumps_turns": "standing level, turning under raised arms without jumps",
+    "costume_and_props": "casual clothing: man in black long-sleeve shirt and black pants; woman in purple outfit",
+    "cannot_infer": "exact foot placement details obscured by clothing and low resolution",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "piano",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    }
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/contradanza.json"
  },
- "fingerprint": "6029e62fe0480e34",
- "updated": "2026-12-18"
+ "fingerprint": "467112007b9c6552",
+ "updated": "2026-12-19"
 }

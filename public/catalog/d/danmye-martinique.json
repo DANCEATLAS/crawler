@@ -350,7 +350,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -360,18 +360,70 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "e6N37B9B7zs",
+   "url": "https://www.youtube.com/watch?v=e6N37B9B7zs",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "indoor hall with a large seated crowd surrounding an open performance space or ring on a matted floor",
+    "dancers": "two pairs of dancers appearing sequentially, one man and one woman in each pair, mixed group",
+    "formation_and_space": "dancers face each other in the center of a large circle formed by spectators",
+    "posture": "athletic, upright yet leaning forward with bent knees and wide stance",
+    "footwork": "quick shifting, stepping, and sliding on the balls of the feet with intermittent light leaps and rapid footwork",
+    "arms_and_hands": "held up near chest/face level with open hands, gesturing or maintaining guard-like positioning",
+    "hips_and_torso": "mobile and fluid with subtle leans, turns, and occasional drops",
+    "partnering": "none during main interaction; brief embraces at the conclusion",
+    "levels_jumps_turns": "frequent level changes including crouching low, floor sweeps, somersaults, and rapid turns",
+    "costume_and_props": "athletic wear: dark pants, t-shirts or sleeveless tops, bare feet; one dancer wears a light-colored hat",
+    "cannot_infer": "exact foot placement and weight transfer cannot be determined precisely due to camera distance and compression",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 5,
+      "what": "two dancers facing each other bouncing lightly with open hands up in a sparring stance"
+     },
+     {
+      "start_s": 18,
+      "end_s": 22,
+      "what": "one dancer drops low to the floor while circling around the other partner"
+     },
+     {
+      "start_s": 118,
+      "end_s": 122,
+      "what": "fast sweep low to the mat followed by a swift recovery and transition"
+     },
+     {
+      "start_s": 210,
+      "end_s": 217,
+      "what": "acrobatic flip/somersault onto the matted floor followed by quick recovery"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -381,6 +433,6 @@
   "polished": false,
   "file": "episodes/danmye-martinique.json"
  },
- "fingerprint": "c77533bea4b3d7eb",
- "updated": "2026-12-18"
+ "fingerprint": "c5e868d85a267989",
+ "updated": "2026-12-19"
 }

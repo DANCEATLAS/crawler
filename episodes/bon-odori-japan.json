@@ -1,0 +1,923 @@
+{
+ "slug": "bon-odori-japan",
+ "name": "Bon Odori",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:22Z",
+ "researched_at": "2026-12-19T16:46:03Z",
+ "qc_score": 9.1,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bon Odori",
+   "Bon dance",
+   "Obon dance",
+   "Obon Odori",
+   "Bon-odori"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bon Odori",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Summer Circle Around the Yagura",
+     "This is Bon Odori. Muromachi period (~14th-17th c.)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (tIGV4k-TwEk)",
+     "Title card: Bon Odori · Japan · Muromachi period (~14th-17th c.)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bon Odori traces its roots to ancient Japanese beliefs in ancestral spirits combined with Buddhist customs introduced from China.",
+     "According to Buddhist tradition, the practice originates from the disciple Mokuren, who danced with joy after following the Buddha's instructions to release his mother from suffering.",
+     "In recorded history, Obon was observed as a Buddhist court tradition by 733 under Empress Suiko."
+    ],
+    "on_screen": [
+     "Map: Japan · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Observed annually for three days during the summer, Obon serves as a family reunion holiday to welcome, honor, and eventually send off ancestral spirits using guiding fires and floating lanterns.",
+     "While retaining its spiritual foundation of gratitude and remembrance, it functions as a joyful community celebration.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:2025 NAF Atsugi Bon Odori Festival (978230).webm (https://upload.wikimedia.org/wikipedia/commons/0/0c/2025_NAF_Atsugi_Bon_Odori_Festival_%28978230%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance typically involves people lining up in a circle around a high wooden scaffold called a yagura.",
+     "Some dances proceed clockwise, others counter-clockwise, and a few reverse direction or move in straight lines through town streets.",
+     "Dancers perform the same sequence in unison, sometimes utilizing props such as fans, small towels called tenugui, or small wooden clappers known as kachi-kachi.",
+     "Watch for Tankō Bushi mining gestures."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (tIGV4k-TwEk)",
+     "Captions name each signature move as it appears",
+     "Formation: people lining up in a circle around a high wooden scaffold called a yagura; some proceed clockwise, some counter-clockwise, some in a straight line"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music includes Obon-specific songs, regional min'yō folk songs, modern enka hits, and children's tunes adapted to the ondo beat.",
+     "Musicians and singers perform atop the central yagura, accompanied by instruments such as taiko drums, shamisen, and flutes.",
+     "Listen for the taiko drums, shamisen, flutes.",
+     "A festive soundscape anchored by the deep resonance of taiko drums, accompanied by shamisen, flutes, and min'yō folk songs meant to welcome and entertain ancestral spirits."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Tokyo Ondo — traditional / various; Tankō Bushi — traditional / various",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Because Obon takes place during the height of summer, participants traditionally wear yukata, a light cotton kimono.",
+     "Festivals are set in temple grounds, public parks, streets, and school yards, often surrounded by carnival rides, food stalls, and paper lanterns."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Buddhist Reverend Yoshio Iwanaga is credited with popularizing obon and organizing the first public bon odori at the Buddhist Church of San Francisco in 1931, as well as the post-WW2 celebration at San Francisco's City Hall Plaza in 1948.",
+     "Regional styles vary widely across Japan.",
+     "Directly descended from Buddhist Nenbutsu folk dances and ancient Japanese ancestral veneration rites, with historical links to the Chinese Ghost Festival and the Ullambana Sutra."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bon Odori is variant of Eisā: The traditional Obon dance performed in the Ryukyu Islands (Okinawa).",
+     "Bon Odori is variant of Awa Odori: A famous regional Bon dance style performed in straight lines through the streets of Tokushima."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Line up in a circle or line facing the central yagura scaffolding",
+     "Step rhythmically in unison with the group moving around the perimeter",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how an ancient Buddhist ritual honoring ancestors transformed into Japan's most vibrant community summer dance.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Join the circle and move in unison",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Join the circle and move in unison.",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "use of different kinds of fans, small towels called tenugui, or small wooden clappers kachi-kachi"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Line up in a circle or line facing the central yagura scaffolding",
+      "Step 2: Step rhythmically in unison with the group moving around the perimeter",
+      "Drill: Find your place in the circle around the imaginary yagura"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute regional hand and arm gestures, such as mining or harvesting motions",
+      "Drill: Practice rhythmic stepping in time with the group"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Learn basic arm motions using a tenugui towel"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Join the circle and move in unison.",
+      "Observed annually for three days during the summer, Obon serves as a family reunion holiday to welcome, honor, and eventually send off ancestral spirits using guiding fires and floating lanterns.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Bon Odori",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Bon Odori.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "use of different kinds of fans, small towels called tenugui, or small wooden clappers kachi-kachi"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Line up in a circle or line facing the central yagura scaffolding",
+      "Step 2: Step rhythmically in unison with the group moving around the perimeter"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute regional hand and arm gestures, such as mining or harvesting motions",
+      "Tankō Bushi mining gestures: mimics the movements of coal miners such as digging, cart pushing, and lantern hanging"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: people lining up in a circle around a high wooden scaffold called a yagura; some proceed clockwise, some counter-clockwise, some in a straight line"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Bon Odori.",
+      "Buddhist Reverend Yoshio Iwanaga is credited with popularizing obon and organizing the first public bon odori at the Buddhist Church of San Francisco in 1931, as well as the post-WW2 celebration at San Francisco's City Hall Plaza in 1948.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Bon Odori",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Bon Odori.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A welcoming community leader who emphasizes shared joy, inclusivity, and cultural remembrance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "use of different kinds of fans, small towels called tenugui, or small wooden clappers kachi-kachi"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step rhythmically in unison with the group moving around the perimeter",
+      "Step 2: Execute regional hand and arm gestures, such as mining or harvesting motions"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Tankō Bushi mining gestures: mimics the movements of coal miners such as digging, cart pushing, and lantern hanging"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: people lining up in a circle around a high wooden scaffold called a yagura; some proceed clockwise, some counter-clockwise, some in a straight line"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Bon Odori.",
+      "Directly descended from Buddhist Nenbutsu folk dances and ancient Japanese ancestral veneration rites, with historical links to the Chinese Ghost Festival and the Ullambana Sutra.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "taiko drums",
+   "shamisen",
+   "flutes"
+  ],
+  "vocal_style": "min'yō folk songs and Obon music",
+  "musical_form": null,
+  "mood": [
+   "joyful",
+   "festive",
+   "cheerful"
+  ],
+  "sound_description": "A festive soundscape anchored by the deep resonance of taiko drums, accompanied by shamisen, flutes, and min'yō folk songs meant to welcome and entertain ancestral spirits.",
+  "listen_before_composing": [
+   "Tokyo Ondo — traditional / various",
+   "Tankō Bushi — traditional / various"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bon Odori (Japan). Instruments: taiko drums, shamisen, flutes. Vocal style: min'yō folk songs and Obon music. Mood: joyful, festive, cheerful. It should sound like this: A festive soundscape anchored by the deep resonance of taiko drums, accompanied by shamisen, flutes, and min'yō folk songs meant to welcome and entertain ancestral spirits. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "tIGV4k-TwEk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Because Obon takes place during the height of summer, participants traditionally wear yukata, a light cotton kimono. Festivals are set in temple grounds, public parks, streets, and school yards, often surrounded by carnival rides, food stalls, and paper lanterns.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGozanokuribi_Daimonji2.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AOsurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AObon_offering.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gozanokuribi_Daimonji2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Gozanokuribi_Daimonji2.jpg/1280px-Gozanokuribi_Daimonji2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "J_o / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGozanokuribi_Daimonji2.jpg",
+    "description": "Gozan-no-okuribi Daimonji (Letter 大) Kyoto, Japan. Photo taken at Funaokayama Park, Kita-ward, Kyoto."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Osurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Osurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOsurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Obon_offering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Obon_offering.jpg/1280px-Obon_offering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Flickr.com user \"Blue Lotus\" / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AObon_offering.jpg",
+    "description": "An Obon offering at Okunoin Cemetery, Koyasan. Obon or Bon is a Japanese Buddhist holiday to honor the departed spirits of one's ancestors."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG/1280px-Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "katorisi / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASyoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG",
+    "description": "syoryou-uma,obon,katori-city, Japan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg/1280px-Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "U.S. Navy photo by Photographer's Mate 3rd Class Ian W. Anderson (Released, PH3 IAN W. ANDERSON, FLTIMAGFACPAC SASEBO JA) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlbuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg",
+    "description": "Japanese volunteers place candle-lit lanterns into the Sasebo River during Japan's annual summer Bon Festival—Obon festival. *Illuminated by the Albuquerque Bridge, in Sasebo, Nagasaki,  Japan — on August 15, 2004. The Bon or Obon festival originated in the 7th century, and is held to honor the spirits of ancestors and of loved ones who have passed away."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg/1280px-Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jakub Hałun / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg",
+    "description": "Festival  in Zōjō-ji temple, Tokyo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bon_Dance_in_Keei%2C_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bon_Dance_in_Keei%2C_Hawaii.jpg/1280px-Bon_Dance_in_Keei%2C_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yoshi Canopus / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABon_Dance_in_Keei%2C_Hawaii.jpg",
+    "description": "Bon dance in Keei, Island of Hawaii (at Keei Buddhist mission &amp; cemetery), USA"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg/1280px-%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Pocsywe / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg",
+    "description": ""
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:2025 NAF Atsugi Bon Odori Festival (978230).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/2025_NAF_Atsugi_Bon_Odori_Festival_%28978230%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "U.S. Navy AFN-T by Airman 1st Class Austin Wylie / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Bon Odori Festival, Marine Corps Air Station Iwakuni, Japan 2025 (976308).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bon_Odori_Festival%2C_Marine_Corps_Air_Station_Iwakuni%2C_Japan_2025_%28976308%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "U.S. Marine Corps video by Lance Cpl. Eliza Fremont / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Bon Odori Festival, Marine Corps Air Station Iwakuni, Japan 2025 (976309).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bon_Odori_Festival%2C_Marine_Corps_Air_Station_Iwakuni%2C_Japan_2025_%28976309%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "U.S. Marine Corps video by Lance Cpl. Eliza Fremont / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:2025 Camp Zama Bon Odori Festival (973540).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2025_Camp_Zama_Bon_Odori_Festival_%28973540%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "U.S. Navy AFN-T by Airman 1st Class Austin Wylie / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Bon Odori Festival Marine Corps Air Station Iwakuni, Japan 2026 (PACUP) (1021194).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bon_Odori_Festival_Marine_Corps_Air_Station_Iwakuni%2C_Japan_2026_%28PACUP%29_%281021194%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "U.S. Marine Corps video by Lance Cpl. Andrew Knight / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Bon Odori Festival Marine Corps Air Station Iwakuni, Japan 2026 (No Graphic) (1021195).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Bon_Odori_Festival_Marine_Corps_Air_Station_Iwakuni%2C_Japan_2026_%28No_Graphic%29_%281021195%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "U.S. Marine Corps video by Lance Cpl. Andrew Knight / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "Takarazuka Ballet, 05/06/1946 - 05/07/1946",
+    "url": "https://archive.org/details/USAF-11086",
+    "year": 1946,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "79th Bon Odori 2011 featuring Dance Circle",
+    "url": "https://archive.org/details/scm-233702-79thbonodori2011featuringdanc",
+    "year": 2013,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Red paper lanterns glowing at dusk",
+   "Dancers in indigo yukata robes moving in concentric circles",
+   "A drummer striking a large taiko drum atop the yagura"
+  ],
+  "costume_notes": "Because Obon takes place during the height of summer, participants traditionally wear yukata, a light cotton kimono. Festivals are set in temple grounds, public parks, streets, and school yards, often surrounded by carnival rides, food stalls, and paper lanterns.",
+  "setting_notes": "Observed annually for three days during the summer, Obon serves as a family reunion holiday to welcome, honor, and eventually send off ancestral spirits using guiding fires and floating lanterns. While retaining its spiritual foundation of gratitude and remembrance, it functions as a joyful community celebration.",
+  "map": {
+   "country": "Japan",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Obon",
+  "https://www.wikidata.org/wiki/Q1152364",
+  "https://es.wikipedia.org/wiki/Bon_Odori",
+  "https://pt.wikipedia.org/wiki/Bon_Odori"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "2c276dcbc190ea7c0a859ddc11aea178bab61a1f71d575741d17457e6d4809f9",
+ "hero_checked": "pass"
+}

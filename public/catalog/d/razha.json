@@ -331,23 +331,70 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "1M_VXx7RF4o",
+   "url": "https://www.youtube.com/watch?v=1M_VXx7RF4o",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor, public space near a palm grove, likely a festival or community gathering",
+    "dancers": "group of men, with some young boys participating",
+    "formation_and_space": "a long line of men standing side-by-side, with some individuals moving in front of the line",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, often involving a small hop or shift of weight on the beat",
+    "arms_and_hands": "arms held at sides or slightly raised, some men hold canes or sticks, others hold their hands behind their backs or at their sides",
+    "hips_and_torso": "minimal movement, mostly upright and steady",
+    "partnering": "none, the dancers move in unison as a group",
+    "levels_jumps_turns": "mostly standing, with occasional small hops or rhythmic movements",
+    "costume_and_props": "traditional Omani dress (dishdasha), some men wear turbans or caps, some carry canes or sticks",
+    "cannot_infer": "exact footwork details due to camera angle and distance, specific meaning of the dance, or the exact nature of the event",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "flute-like instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "a line of men moving in a rhythmic, synchronized step while holding canes"
+     },
+     {
+      "start_s": 38,
+      "end_s": 45,
+      "what": "a young boy in traditional dress dancing in front of the line of men"
+     },
+     {
+      "start_s": 117,
+      "end_s": 125,
+      "what": "a man in the center of the group performing a rhythmic, slightly more energetic step while others watch"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -357,6 +404,6 @@
   "polished": false,
   "file": "episodes/razha.json"
  },
- "fingerprint": "d12728cad8ae4857",
- "updated": "2026-12-18"
+ "fingerprint": "6a3256ec75003058",
+ "updated": "2026-12-19"
 }

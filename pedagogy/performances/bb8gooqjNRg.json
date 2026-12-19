@@ -1,0 +1,74 @@
+{
+ "youtube_id": "bb8gooqjNRg",
+ "slug": "biguine-martinique",
+ "dance": "Biguine (Martinique)",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:56:04Z",
+ "url": "https://www.youtube.com/watch?v=bb8gooqjNRg",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public spaces in Martinique (street, stone fountain square, lawn in front of traditional houses)",
+  "dancers": "mixed group of men, women and children; soloists and group dancers",
+  "formation_and_space": "group dancers in a circle or facing forward in lines; solo couples dancing together",
+  "posture": "upright torso, soft knees, weight shifting between feet",
+  "footwork": "lively stepping and weight shifts on the beat; exact foot placement occluded by long skirts",
+  "arms_and_hands": "arms held out or raised, hands manipulating and flaring wide flared skirts or holding props",
+  "hips_and_torso": "gentle hip movement and torso turns accompanying footwork and skirt swaying",
+  "partnering": "couple dancing with closed or semi-open hold, leading and following",
+  "levels_jumps_turns": "mostly upright level, occasional turns with skirt flaring",
+  "costume_and_props": "traditional Martinican attire: women in colorful layered skirts with headties/hats and white blouses, some holding fans or parasols; men in white trousers with blue or brown vests",
+  "cannot_infer": "exact footwork details are obscured by long voluminous skirts; low resolution limits precise weight-transfer observation",
+  "music_heard": {
+   "instruments": [
+    "trumpet",
+    "saxophone",
+    "drum kit",
+    "electric guitar",
+    "double bass"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 29,
+    "end_s": 38,
+    "what": "female group dances in a circle on cobblestone, rapidly stepping while flaring their wide colorful skirts outward"
+   },
+   {
+    "start_s": 51,
+    "end_s": 55,
+    "what": "couple dancing close by a stone fountain, holding hands and turning gracefully"
+   },
+   {
+    "start_s": 55,
+    "end_s": 57,
+    "what": "group of women in white dresses holding white parasols walking along a paved path while twirling their skirts"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:39Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Martinican Biguine performed in social and street settings.",
+    "why": "The video depicts the traditional Martinican Biguine, including couple dancing and group performances in traditional attire, consistent with the described cultural tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

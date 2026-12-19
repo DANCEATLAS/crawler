@@ -83,7 +83,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-17T18:40:46Z",
+  "asked_at": "2026-12-19T17:52:18Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -92,12 +92,21 @@
   "human_verified": false,
   "readings": [
    {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a general dance class with drumming and dancing, but no step-by-step breakdown is taught.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
     "teaches_steps": true,
     "counts_aloud": true,
     "counting": "1-2-3-4",
     "steps": [
      {
-      "t": "0:58",
+      "t": "0:57",
       "name": "step 1",
       "counts": "1-2-3-4",
       "feet": "step forward with the right foot, then the left, then the right, then the left",
@@ -107,7 +116,7 @@
       "t": "1:02",
       "name": "step 2",
       "counts": "1-2-3-4",
-      "feet": "lift the right knee high, then step down, then lift the left knee, then step down",
+      "feet": "lift the right knee, then step down, then lift the left knee, then step down",
       "body": "arms are bent at the elbows, moving with the rhythm"
      },
      {
@@ -118,11 +127,11 @@
       "body": "arms are raised above the head, then lowered"
      },
      {
-      "t": "1:54",
+      "t": "1:53",
       "name": "step 4",
       "counts": "1-2-3-4",
       "feet": "kneel on the right knee, then stand up",
-      "body": "arms are extended forward, then pulled back"
+      "body": "arms are extended to the sides, then brought to the chest"
      },
      {
       "t": "2:06",
@@ -132,60 +141,47 @@
       "body": "arms are extended to the sides, moving with the rhythm"
      },
      {
-      "t": "2:14",
+      "t": "2:13",
       "name": "step 6",
       "counts": "1-2-3-4",
-      "feet": "lift the right knee high, then step down, then lift the left knee, then step down",
+      "feet": "lift the right knee, then step down, then lift the left knee, then step down",
       "body": "arms are bent at the elbows, moving with the rhythm"
      },
      {
-      "t": "2:26",
+      "t": "2:25",
       "name": "step 7",
       "counts": "1-2-3-4",
       "feet": "step forward with the right foot, then the left, then the right, then the left",
       "body": "arms are extended to the sides, moving with the rhythm"
      },
      {
-      "t": "2:35",
+      "t": "3:16",
       "name": "step 8",
       "counts": "1-2-3-4",
-      "feet": "lift the right knee high, then step down, then lift the left knee, then step down",
+      "feet": "lift the right knee, then step down, then lift the left knee, then step down",
       "body": "arms are bent at the elbows, moving with the rhythm"
-     },
-     {
-      "t": "3:11",
-      "name": "step 9",
-      "counts": "1-2-3-4",
-      "feet": "jump with both feet, then land",
-      "body": "arms are raised above the head, then lowered"
      },
      {
       "t": "3:33",
-      "name": "step 10",
+      "name": "step 9",
       "counts": "1-2-3-4",
       "feet": "kneel on the right knee, then stand up",
-      "body": "arms are extended forward, then pulled back"
+      "body": "arms are extended to the sides, then brought to the chest"
      },
      {
-      "t": "3:56",
-      "name": "step 11",
+      "t": "3:55",
+      "name": "step 10",
       "counts": "1-2-3-4",
       "feet": "step forward with the right foot, then the left, then the right, then the left",
       "body": "arms are extended to the sides, moving with the rhythm"
-     },
-     {
-      "t": "4:00",
-      "name": "step 12",
-      "counts": "1-2-3-4",
-      "feet": "lift the right knee high, then step down, then lift the left knee, then step down",
-      "body": "arms are bent at the elbows, moving with the rhythm"
      }
     ],
     "pattern": "The steps are performed in a sequence that repeats throughout the dance.",
-    "cannot_tell": "The speed of the music is not constant, and the language spoken by the teacher is not clear.",
+    "cannot_tell": "The exact speed of the dance and the language spoken by the teacher.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.0
  }
 }

@@ -1,0 +1,63 @@
+{
+ "youtube_id": "EaaG7qMQPJg",
+ "slug": "bhavai-india",
+ "dance": "Bhavai",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:58:03Z",
+ "url": "https://www.youtube.com/watch?v=EaaG7qMQPJg",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor paved performance area in front of a stone wall with a banner in Hindi and English",
+  "dancers": "A group of female dancers, approximately 10 dancers",
+  "formation_and_space": "Initially in a curved line facing away from the camera, then moving into staggered formations across the space, circling and kneeling",
+  "posture": "Upright torso, slight knee bends, weight shifting between feet",
+  "footwork": "Stepping and turning in place and travelling, feet striking the ground to the beat with ankle bells sounding",
+  "arms_and_hands": "Arms held out to the sides or raised, hands gesturing, occasionally holding skirt hems",
+  "hips_and_torso": "Subtle hip movements and turns while maintaining balance of stacked pots on the head",
+  "partnering": "None, solo dancing within a group formation",
+  "levels_jumps_turns": "Frequent spinning turns, dancers kneeling on the ground while balancing pots, balancing on a metal plate and on a bed of nails",
+  "costume_and_props": "Colorful flared skirts with panels of red, yellow, green, blue; blouses; head coverings; heavy jewelry and anklets; stacked clay pots balanced on the head; metal plates and a bed of nails used for standing",
+  "cannot_infer": "Exact footwork details obscured by long skirts and low camera angles; weight transfer speed on the nail board is hard to determine from video alone.",
+  "music_heard": {
+   "instruments": [
+    "harmonium",
+    "tabla",
+    "percussion",
+    "ghungroo"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 113,
+    "end_s": 128,
+    "what": "A dancer kneels on the floor while balancing a high stack of painted pots on her head, gesturing with her arms."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:35Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of the Rajasthani Bhavai balancing dance.",
+    "why": "The video features the characteristic balancing of stacked pots, metal plates, and a bed of nails, which are core elements of the Bhavai dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

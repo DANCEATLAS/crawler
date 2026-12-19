@@ -146,5 +146,37 @@
   ],
   "distinctive_method": "The teachers use a skit to introduce the dance, which is an unusual and engaging way to start a tutorial."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:46:26Z",
+  "window": {
+   "start_s": 92,
+   "end_s": 572,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video segment shows a conversation and presentation about Samba de Roda without breaking down specific dance steps or counting.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video is a cultural and historical presentation of Samba de Roda, featuring a conversation between two people, a performance, and a demonstration of the dance's context, but it does not break down the steps for the viewer to learn.",
+    "cannot_tell": "The video does not contain a step-by-step tutorial or breakdown of the dance movements.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

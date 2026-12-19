@@ -1,6 +1,6 @@
 # The Running Man — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
 
@@ -117,7 +117,7 @@ NARRATION: Step 1: Stand with feet together.
 NARRATION: Step 2: Lift one knee while sliding the standing foot backward.
 NARRATION: Footwork from the sources: Shuffling and sliding steps.
 NARRATION: Drill: Practice sliding one foot back while standing.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: down-up-down-up · repetitions: 3
@@ -191,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand with feet together.
 NARRATION: Step 2: Lift one knee while sliding the standing foot backward.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: down-up-down-up · repetitions: 3
@@ -265,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Place the lifted foot down where the standing foot was.
 NARRATION: Step 2: Repeat the motion with the opposite leg.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: down-up-down-up · repetitions: 3
@@ -337,8 +337,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: down-up-down-up
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: land on the balls of your feet; engage your core; down up down up; down slide; right leg out front; jump split your legs; the back foot goes up; lift the left leg up; perch forward back; two-footed flat foot split; weighted foot hop-back; land at the same time
-Common mistakes the studied teachers name: landing heel heavy; standing too straight and robotic; skipping foundational steps; leaning too far forward or backward, causing one foot to land before the other; landing in a lunge-like position instead of the required a-shape
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: land on the balls of your feet; engage your core; down up down up; down slide; one two; back leg goes up; perch forward back; two-footed flat foot split; weighted foot hop-back; land at the same time; split the line
+Common mistakes the studied teachers name: landing heel heavy; standing too straight and robotic; skipping foundational steps; not lifting the back foot up on the count; leaning too far forward or backward, causing one foot to land before the other; landing in a lunge-like position instead of the required a-shape
 
 Sources (2): https://en.wikipedia.org/wiki/Running_man_(dance); https://www.wikidata.org/wiki/Q7761867

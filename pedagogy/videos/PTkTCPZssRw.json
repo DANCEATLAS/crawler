@@ -1,0 +1,126 @@
+{
+ "youtube_id": "PTkTCPZssRw",
+ "slug": "kochari",
+ "dance": "Kochari",
+ "title": "Видео-урок танца \"Кочари\" #1",
+ "channel": "МОКАО TV",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-19T17:40:04Z",
+ "url": "https://www.youtube.com/watch?v=PTkTCPZssRw",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher presents the dance in a structured, step-by-step manner alongside an assistant and later a full group. She combines verbal descriptions with close-up footwork demonstrations.",
+  "language": "Russian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "Teacher introduces herself and the dance lesson"
+   },
+   {
+    "t": "0:24",
+    "segment": "breakdown",
+    "note": "Teacher explains hand placement and posture"
+   },
+   {
+    "t": "0:36",
+    "segment": "breakdown",
+    "note": "Teacher breaks down footwork going right and left"
+   },
+   {
+    "t": "1:46",
+    "segment": "music_practice",
+    "note": "Demonstration of footwork steps with music and assistant"
+   },
+   {
+    "t": "2:10",
+    "segment": "full_demo",
+    "note": "Group demonstration of the dance in a line holding hands to music"
+   }
+  ],
+  "counting_scheme": "1-2 / right-left-right",
+  "cues": [
+   "правая левая правая точка",
+   "раз два"
+  ],
+  "metaphors": [
+   "пружинки"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic step to the right and left",
+    "counts": "1-2-3",
+    "description": "Step right, left, right with a point or accent on the last count, then repeat to the left with spring bounces."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear close-up footwork angles",
+    "Gradual progression from solo breakdown to group dance"
+   ],
+   "what_hinders": [
+    "Lack of explicit verbal count naming for every movement"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:24",
+    "text": "начнем с положения рук"
+   },
+   {
+    "t": "0:36",
+    "text": "переходим к движениям ног"
+   },
+   {
+    "t": "4:54",
+    "text": "сегодняшний урок подошел к концу"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 24,
+    "end_s": 30,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates hand clasping technique with assistant in front of camera.",
+    "viewpoint": "front",
+    "cannot_infer": "exact finger interlocking details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 48,
+    "end_s": 58,
+    "topic": "movement",
+    "observation": "Close-up of feet showing side-to-side steps and weight transfers.",
+    "viewpoint": "side",
+    "cannot_infer": "full body posture during footwork",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using a side-angle footwork close-up insert while explaining the steps to ensure clarity on weight shifts."
+ },
+ "attempts": 1
+}

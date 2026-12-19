@@ -438,10 +438,10 @@
    "url": "https://www.youtube.com/watch?v=268jUcVRdoY",
    "title": "Shim Sham for Absolute Beginners",
    "channel": "Peter & Lauren — Swing Dance Instructors",
-   "analysed_on": "2026-11-04",
+   "analysed_on": "2026-12-19",
    "level": "beginner",
    "language": "English",
-   "counting_scheme": "5-6-7-8 and 1-2-3-4-5-6-7",
+   "counting_scheme": "5-6-7-8",
    "parts": [
     {
      "t": "0:02",
@@ -450,75 +450,93 @@
      "note": "Peter and Lauren introduce themselves and the Shim Sham routine"
     },
     {
-     "t": "0:53",
-     "seconds": 53,
-     "segment": "breakdown",
-     "note": "Demonstrating the basic single-single-double step starting from the left foot with backs to the camera"
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "context",
+     "note": "Peter explains the history of the Shim Sham from tap to swing dance"
     },
     {
-     "t": "1:48",
-     "seconds": 108,
+     "t": "0:52",
+     "seconds": 52,
      "segment": "breakdown",
-     "note": "Adding counts and explaining that steps start on count 8"
+     "note": "They turn around to face the wall and break down the first step"
     },
     {
-     "t": "2:26",
-     "seconds": 146,
+     "t": "2:25",
+     "seconds": 145,
      "segment": "breakdown",
-     "note": "Teaching the break section"
+     "note": "Peter introduces and breaks down the break step"
     },
     {
-     "t": "3:09",
-     "seconds": 189,
+     "t": "3:08",
+     "seconds": 188,
      "segment": "breakdown",
-     "note": "Teaching the half-break section"
+     "note": "Lauren introduces and breaks down Falling Off a Log"
     },
     {
      "t": "4:57",
      "seconds": 297,
      "segment": "breakdown",
-     "note": "Teaching the tack annies / tacky ann section"
+     "note": "Peter introduces and breaks down Tack Annie"
     }
    ],
    "steps": [
     {
-     "name": "Single Single Double",
-     "counts": "8-1-2-3-4-5-6-7",
-     "description": "Single step left, single step right, and double step"
+     "name": "Double Shuffle",
+     "counts": "5-6-7-8",
+     "description": "Single single double pattern moving to the right and left"
     },
     {
-     "name": "The Break",
-     "counts": "8-1-2-3-4-5-6-7",
-     "description": "Step touch, step touch, and four walking steps back"
+     "name": "Break",
+     "counts": "5-6-7-8",
+     "description": "Step and touch followed by four walking steps back"
     },
     {
-     "name": "Half Break",
-     "counts": "8-1-2-3-4-5-6-7",
-     "description": "Step return with kick, cross, and back"
+     "name": "Falling Off a Log",
+     "counts": "5-6-7-8",
+     "description": "Step, return, kick, cross, and back across directions"
     },
     {
-     "name": "Tack Annies",
-     "counts": "8-1-2",
-     "description": "Stomp off with weight on left foot going right then left"
+     "name": "Tack Annie",
+     "counts": "and-8",
+     "description": "Stomp off with right and left foot stomps"
     }
    ],
    "cues": [
-    "left foot",
-    "right foot",
-    "step",
-    "touch",
-    "stomp off",
-    "push"
+    "Right, back, left, back, double right",
+    "Step, touch, step, touch, walk, walk, walk, walk",
+    "Step, return, step, return, step, kick, across and back",
+    "Stomp off, touch, step, touch, step, touch, step"
    ],
-   "teacher_style": "Peter and Lauren break down the Shim Sham routine step-by-step with clear counting and positioning. They face away from the camera to make it easy to follow along.",
+   "teacher_style": "The instructors teach as a pair with one leading the explanation while the other demonstrates alongside him facing away from the camera. They break down each step slowly with clear verbal counts and directional cues.",
+   "distinctive_method": "Instructors face away from the audience throughout the technical breakdowns to allow easy mirroring.",
    "what_works": [
-    "Back-facing angle makes mirroring natural",
-    "Clear counting and breakdown of sections"
+    "Instructors face away from the camera so students can mirror their movements directly",
+    "Clear verbal explanations paired with demonstrations"
    ],
-   "what_hinders": [
-    "None noted"
+   "evidence": [
+    {
+     "start_s": 52,
+     "end_s": 56,
+     "topic": "teaching",
+     "observation": "Both instructors turn their backs to the camera to demonstrate facing the same direction as the viewer.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "exact foot pressure or weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 236,
+     "end_s": 242,
+     "topic": "movement",
+     "observation": "Male instructor steps side to side and touches foot behind while demonstrating the break.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "floor friction or shoe type",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   },
@@ -866,6 +884,6 @@
   "polished": false,
   "file": "episodes/shim-sham.json"
  },
- "fingerprint": "6aab7fae2887eccf",
- "updated": "2026-12-17"
+ "fingerprint": "0b1a42e72961b1ea",
+ "updated": "2026-12-19"
 }

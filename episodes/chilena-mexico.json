@@ -1,0 +1,836 @@
+{
+ "slug": "chilena-mexico",
+ "name": "Chilena",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:22Z",
+ "researched_at": "2026-12-19T15:45:51Z",
+ "qc_score": 9.55,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder Costa Chica musician or community archivist who explains the Pacific maritime history and poetry of the chilenas with deep regional pride.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Chilena",
+   "Chilena guerrerense",
+   "Chilena oaxaqueña"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Chilena",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When Chilean Sails Reached the Costa Chica",
+     "This is Chilena. 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (iWgtCfwGhAQ)",
+     "Title card: Chilena · Mexico · 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The chilena originated from maritime encounters between Chile and southwestern Mexico during the nineteenth century.",
+     "Historian Moisés Ochoa Campos documented that the dance first arrived in Acapulco in 1822 aboard naval vessels dispatched by General Bernardo O'Higgins to assist Mexican insurgents fighting for independence.",
+     "Arriving immediately following the local defeat of colonial rule, Chilean sailors joined street celebrations and danced their homeland cueca."
+    ],
+    "on_screen": [
+     "Map: Mexico · Central America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The chilena embodies the collective identity of coastal Guerrero and Oaxaca, embraced by Afro-Mexican, mestizo, and Indigenous communities including Mixtecs, Amuzgos, and Chatinos.",
+     "The lyrics encompass geographic tributes to local towns and landscapes, romance, playful boastful declarations, and verses featuring deliberate double entendres (doble sentido) or explicit sexual imagery.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (iWgtCfwGhAQ)",
+     "Signature moves — MISSING"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced",
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The chilena is structured in a sesquiáltero rhythm alternating between 6/8 and 3/4 meters, alternating sung coplas with instrumental solos.",
+     "Stanzas are predominantly four-line cuartillas rhyming on the second and fourth verses, concluding with refrains of two to four verses or melodic chorus tags.",
+     "Listen for the Guitar, Bajoquinto, Violin, Harp.",
+     "The pulse is 6/8 and 3/4 alternating sesquiáltero.",
+     "The chilena is distinguished by its shifting sesquiáltero rhythm in 6/8 and 3/4 time, alternating melodic instrumental leads on violin, harp, or bright brass wind sections with vocal stanzas. A driving rhythmic pulse is anchored by acoustic guitar or the low, raspy chording of the ten-string bajoquinto, sometimes colored by rhythmic hand drumming on the resonant body of an acoustic harp."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Pinotepa — Álvaro Carrillo / Lila Downs; Viborita de la mar — Conjunto de Eduardo Gallardo (rec. Thomas Stanford, 1963); Arenita Azul — Traditional (Guerrero)",
+     "Waveform or rhythm-pattern graphic: Sesquiáltero alternating compound duple and simple triple time"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Moisés Ochoa Campos (1917–1985) was an author and historian who documented the 1822 maritime introduction of the dance in Acapulco.",
+     "Álvaro Carrillo was a major twentieth-century composer whose compositions like 'Pinotepa' became anthems of the genre.",
+     "Variants reflect local instrumentation and geography across southern Mexico.",
+     "Directly descended from the Chilean cueca (historically linked to the South American zamacueca), the chilena shares kinships with the Argentine zamba, Bolivian bailecito, and Peruvian marinera."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Chilena is parent of Cueca: Carried to coastal Mexico by Chilean sailors in 1822 and forty-niners heading to California.",
+     "Chilena is parent of Zamacueca: Shared South American ancestor form related across the Pacific coastline.",
+     "Chilena is sibling of Marinera peruana: Sister South American coastal tradition derived from the zamacueca lineage.",
+     "Chilena is shares music of Son calentano: Related Mexican regional son form connected through historical ties with Michoacán and Guerrero."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a maritime courtship dance carried ashore by nineteenth-century sailors became the defining musical heart of Afro-Mexican and Indigenous coastal communities.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Chilena",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Chilena.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder Costa Chica musician or community archivist who explains the Pacific maritime history and poetry of the chilenas with deep regional pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4 alternating sesquiáltero.",
+      "Rhythm pattern: Sesquiáltero alternating compound duple and simple triple time.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Chilena.",
+      "The chilena embodies the collective identity of coastal Guerrero and Oaxaca, embraced by Afro-Mexican, mestizo, and Indigenous communities including Mixtecs, Amuzgos, and Chatinos.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Chilena",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Chilena.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder Costa Chica musician or community archivist who explains the Pacific maritime history and poetry of the chilenas with deep regional pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4 alternating sesquiáltero.",
+      "Rhythm pattern: Sesquiáltero alternating compound duple and simple triple time.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Chilena.",
+      "Moisés Ochoa Campos (1917–1985) was an author and historian who documented the 1822 maritime introduction of the dance in Acapulco.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Chilena",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Chilena.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder Costa Chica musician or community archivist who explains the Pacific maritime history and poetry of the chilenas with deep regional pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 3/4 alternating sesquiáltero.",
+      "Rhythm pattern: Sesquiáltero alternating compound duple and simple triple time.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Chilena.",
+      "Directly descended from the Chilean cueca (historically linked to the South American zamacueca), the chilena shares kinships with the Argentine zamba, Bolivian bailecito, and Peruvian marinera.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "6/8 and 3/4 alternating sesquiáltero",
+  "rhythm_pattern": "Sesquiáltero alternating compound duple and simple triple time",
+  "instruments": [
+   "Guitar",
+   "Bajoquinto",
+   "Violin",
+   "Harp",
+   "Brass wind instruments"
+  ],
+  "vocal_style": "Sung coplas in four-line stanzas with refrains, featuring romantic themes, local coastal descriptions, and double entendres",
+  "musical_form": "Alternation of instrumental solos and vocal stanzas with refrain",
+  "mood": [
+   "festive",
+   "lively",
+   "courtship",
+   "coastal",
+   "picaresque"
+  ],
+  "sound_description": "The chilena is distinguished by its shifting sesquiáltero rhythm in 6/8 and 3/4 time, alternating melodic instrumental leads on violin, harp, or bright brass wind sections with vocal stanzas. A driving rhythmic pulse is anchored by acoustic guitar or the low, raspy chording of the ten-string bajoquinto, sometimes colored by rhythmic hand drumming on the resonant body of an acoustic harp.",
+  "listen_before_composing": [
+   "Pinotepa — Álvaro Carrillo / Lila Downs",
+   "Viborita de la mar — Conjunto de Eduardo Gallardo (rec. Thomas Stanford, 1963)",
+   "Arenita Azul — Traditional (Guerrero)",
+   "La sanmarqueña — Traditional (San Marcos, Guerrero)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Chilena (Mexico). Meter 6/8 and 3/4 alternating sesquiáltero. Rhythm pattern: Sesquiáltero alternating compound duple and simple triple time. Instruments: Guitar, Bajoquinto, Violin, Harp, Brass wind instruments. Vocal style: Sung coplas in four-line stanzas with refrains, featuring romantic themes, local coastal descriptions, and double entendres. Form: Alternation of instrumental solos and vocal stanzas with refrain. Mood: festive, lively, courtship, coastal, picaresque. It should sound like this: The chilena is distinguished by its shifting sesquiáltero rhythm in 6/8 and 3/4 time, alternating melodic instrumental leads on violin, harp, or bright brass wind sections with vocal stanzas. A driving rhythmic pulse is anchored by acoustic guitar or the low, raspy chording of the ten-string bajoquinto, sometimes colored by rhythmic hand drumming on the resonant body of an acoustic harp. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "iWgtCfwGhAQ",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFolkDanceFestivalSanJuan2011.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASones_y_Chilenas_de_Putla_Villa_de_Guerrero%2C_Oaxaca.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AChilenaoaxaque%C3%B1a.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/FolkDanceFestivalSanJuan2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/FolkDanceFestivalSanJuan2011.jpg/1280px-FolkDanceFestivalSanJuan2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolkDanceFestivalSanJuan2011.jpg",
+    "description": "Mexican folk dance at at the Festival del Mariachi, Charrería y Tequila in San Juan de los Lagos, Jalisco, Mexico"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Sones_y_Chilenas_de_Putla_Villa_de_Guerrero%2C_Oaxaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Sones_y_Chilenas_de_Putla_Villa_de_Guerrero%2C_Oaxaca.jpg/1280px-Sones_y_Chilenas_de_Putla_Villa_de_Guerrero%2C_Oaxaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Daycy Joanna / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASones_y_Chilenas_de_Putla_Villa_de_Guerrero%2C_Oaxaca.jpg",
+    "description": "Los niños de entre seis y siete años asisten las clases de baile para que, con el paso del tiempo, sepan que sus sones son una tradición y una cultura de su comunidad. \nOtro caso muy particular del acervo cultural de los Putlecos, es la Comparsa de los Viejos o los llamados “Tiliches”, un baile muy peculiar en donde al principio de su creación únicamente la interpretaban los hombres, pero en la ac"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Chilenaoaxaque%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Chilenaoaxaque%C3%B1a.jpg/1280px-Chilenaoaxaque%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "L8stbefore / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChilenaoaxaque%C3%B1a.jpg",
+    "description": "las chilenas en la costa de Oaxaca, México en la Guelaguetza (2016)"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Pacific coastal breakers along the rocky ports of Huatulco and Acapulco",
+   "Hands strumming the five double courses of an aged bajoquinto",
+   "Archival field equipment and wooden harps being drummed upon during performance",
+   "A village brass wind band playing together under the mountain sun of Oaxaca"
+  ],
+  "costume_notes": null,
+  "setting_notes": "The chilena embodies the collective identity of coastal Guerrero and Oaxaca, embraced by Afro-Mexican, mestizo, and Indigenous communities including Mixtecs, Amuzgos, and Chatinos. The lyrics encompass geographic tributes to local towns and landscapes, romance, playful boastful declarations, and verses featuring deliberate double entendres (doble sentido) or explicit sexual imagery.",
+  "map": {
+   "country": "Mexico",
+   "region": "Central America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "the how-it-is-danced section",
+  "signature moves",
+  "the costume & setting section",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chilena_(musical_genre)",
+  "https://www.wikidata.org/wiki/Q961146",
+  "https://es.wikipedia.org/wiki/Chilena_(género_musical)",
+  "https://archive.org/details/mitosysuperstici00vicu"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "62cc30d480dcc92b9a52bea74ebe4f36d95aab8e6ccf428f61019d6825461b39",
+ "hero_checked": "fail"
+}

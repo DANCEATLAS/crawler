@@ -36,6 +36,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Elaz%C4%B1%C4%9F_dik_halay",
   "wikidata_qid": "Q24913703",
   "unesco": false,
+  "hero_video_youtube_id": "ouNR8PXczYQ",
+  "video_stack": [
+   {
+    "youtube_id": "ouNR8PXczYQ",
+    "role": "hero",
+    "title": "Elazığ Dik Halayı",
+    "channel": "haberasya",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -63,6 +73,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:07:23Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "kochari"
   ]
@@ -237,7 +255,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -281,10 +299,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -298,11 +312,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 14,
+  "gaps": 13,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/elaz-g-dik-halay.json"
  },
- "fingerprint": "e520a1f6e76a8e89",
- "updated": "2026-11-28"
+ "fingerprint": "e089e98a0b22bd33",
+ "updated": "2026-12-19"
 }

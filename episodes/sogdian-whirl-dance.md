@@ -1,6 +1,6 @@
 # Sogdian Whirl dance — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the music & instruments section; the costume & setting section; two or more connections
 
@@ -69,7 +69,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Establish a compact stance inside a small marked circle
 NARRATION: Initiate rotations using multi-rotating foot pedals
-NARRATION: Count it: .
+NARRATION: Count it: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -96,7 +96,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Clear and lively rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -109,15 +109,17 @@ NARRATION: Step 1: Establish a compact stance inside a small marked circle
 NARRATION: Step 2: Initiate rotations using multi-rotating foot pedals
 NARRATION: Footwork from the sources: Multi-rotating pedals generating rapid turns inside a circle
 NARRATION: Drill: Mark a small circle on the floor and hold central balance
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain continuous spinning while remaining centered within the circular boundary
 NARRATION: Drill: Execute quarter-turn foot steps on beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -130,13 +132,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Drifting outside the circular boundary or losing balance during rapid spinning
+NARRATION: Teachers of this dance warn against: 把缎子往外抛而不是挡住
+NARRATION: Teachers of this dance warn against: 手抓得太紧没有虚拿的状态
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -165,7 +169,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Clear and lively rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -177,9 +181,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Establish a compact stance inside a small marked circle
 NARRATION: Step 2: Initiate rotations using multi-rotating foot pedals
 NARRATION: Drill: Practice continuous foot-pedal stepping in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain continuous spinning while remaining centered within the circular boundary
@@ -188,6 +193,7 @@ NARRATION: Drill: Initiate continuous single spins pausing on clear beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -200,13 +206,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Drifting outside the circular boundary or losing balance during rapid spinning
+NARRATION: Teachers of this dance warn against: 把缎子往外抛而不是挡住
+NARRATION: Teachers of this dance warn against: 手抓得太紧没有虚拿的状态
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer confined inside a small circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -235,7 +243,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Clear and lively rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -247,9 +255,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Initiate rotations using multi-rotating foot pedals
 NARRATION: Step 2: Maintain continuous spinning while remaining centered within the circular boundary
 NARRATION: Drill: Perform multi-rotating pedal turns up to speed
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Circular Whirl: Continuous, rapid axial spinning sustained strictly within a small circular boundary.
@@ -257,6 +266,7 @@ NARRATION: Drill: Execute prolonged spinning sequence without leaving the circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -269,13 +279,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Drifting outside the circular boundary or losing balance during rapid spinning
+NARRATION: Teachers of this dance warn against: 把缎子往外抛而不是挡住
+NARRATION: Teachers of this dance warn against: 手抓得太紧没有虚拿的状态
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer confined inside a small circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -312,9 +324,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 50 tutorial(s) of the ballroom-partner family studied · videos studied: 50
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; back it up; walk walk
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
+Cues: 5678
+Common mistakes the studied teachers name: 把缎子往外抛而不是挡住; 手抓得太紧没有虚拿的状态
 
 Sources (2): https://en.wikipedia.org/wiki/Sogdian_Whirl_dance; https://www.wikidata.org/wiki/Q11611770

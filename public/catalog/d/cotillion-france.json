@@ -44,6 +44,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cotillion",
   "wikidata_qid": "Q2998594",
   "unesco": false,
+  "hero_video_youtube_id": "AFMWiWqRLIo",
+  "video_stack": [
+   {
+    "youtube_id": "AFMWiWqRLIo",
+    "role": "hero",
+    "title": "The Strasbourgeoise Cotillion",
+    "channel": "RegencyDancesOrg",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -106,10 +116,13 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-17T18:56:51Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:01:42Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
    {
@@ -353,16 +366,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -489,15 +498,65 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "AFMWiWqRLIo",
+   "url": "https://www.youtube.com/watch?v=AFMWiWqRLIo",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "Inside a wood-paneled room at Chawton House with an audience seated on both sides watching the performance",
+    "dancers": "Eight dancers forming four couples: four men and four women, mixed group of adults",
+    "formation_and_space": "Couples begin in a square formation and travel in a circle holding hands while stepping",
+    "posture": "Upright torso, slightly bent knees during stepping movements, weight shifting between feet",
+    "footwork": "Traveling side steps and bouncing steps on the beat, exact weight transfer and precise foot positions are obscured by long skirts and low camera resolution",
+    "arms_and_hands": "Dancers hold hands in a ring, raise arms overhead during specific figures, or keep hands clasped with partners",
+    "hips_and_torso": "Torso remains upright and relatively still while traveling around the room",
+    "partnering": "Couples hold hands, lead and follow in circular progressions and partner turns",
+    "levels_jumps_turns": "No jumps or floor work; couples perform turns holding hands with partners",
+    "costume_and_props": "19th-century style costumes: women in long Regency-style dresses in blue, white, green, and brown with bonnets and white gloves; men in tailcoats, breeches or trousers, and boots",
+    "cannot_infer": "Exact foot placement and precise weight shifts cannot be inferred due to long skirts and low video resolution.",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 32,
+      "end_s": 42,
+      "what": "Dancers join hands in a ring and side-step in a circle around the room"
+     },
+     {
+      "start_s": 103,
+      "end_s": 110,
+      "what": "Couples raise joined hands high overhead while turning and moving around each other"
+     },
+     {
+      "start_s": 139,
+      "end_s": 145,
+      "what": "Partners raise hands overhead in an arch while walking in place with light stepping"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cotillion-france.json"
  },
- "fingerprint": "a6555e0ef67a89a4",
- "updated": "2026-12-18"
+ "fingerprint": "dc1779d624a6232a",
+ "updated": "2026-12-19"
 }

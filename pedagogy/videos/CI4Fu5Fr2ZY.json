@@ -129,14 +129,98 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-17T18:36:19Z",
+  "asked_at": "2026-12-19T17:46:19Z",
   "window": {
    "start_s": 4,
    "end_s": 484,
    "resolution": "low"
   },
   "human_verified": false,
-  "readings": [],
-  "status": "failed"
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a continuous performance of the dance without any step-by-step breakdown or verbal instructions.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:04",
+      "name": "basic step",
+      "counts": "",
+      "feet": "alternating hops on one foot while the other foot kicks forward and back",
+      "body": "arms are held out to the sides, moving up and down"
+     },
+     {
+      "t": "0:25",
+      "name": "side step",
+      "counts": "",
+      "feet": "step to the side, then bring the other foot to meet it",
+      "body": "arms move in a rhythmic motion"
+     },
+     {
+      "t": "0:40",
+      "name": "hop and kick",
+      "counts": "",
+      "feet": "hop on one foot while the other foot kicks forward",
+      "body": "arms move in a rhythmic motion"
+     },
+     {
+      "t": "1:04",
+      "name": "hop and turn",
+      "counts": "",
+      "feet": "hop on one foot while turning",
+      "body": "arms move in a rhythmic motion"
+     },
+     {
+      "t": "1:24",
+      "name": "hop and kick",
+      "counts": "",
+      "feet": "hop on one foot while the other foot kicks forward",
+      "body": "arms move in a rhythmic motion"
+     },
+     {
+      "t": "1:45",
+      "name": "hop and turn",
+      "counts": "",
+      "feet": "hop on one foot while turning",
+      "body": "arms move in a rhythmic motion"
+     },
+     {
+      "t": "2:13",
+      "name": "hop and kick",
+      "counts": "",
+      "feet": "hop on one foot while the other foot kicks forward",
+      "body": "arms move in a rhythmic motion"
+     },
+     {
+      "t": "2:36",
+      "name": "hop and turn",
+      "counts": "",
+      "feet": "hop on one foot while turning",
+      "body": "arms move in a rhythmic motion"
+     },
+     {
+      "t": "3:06",
+      "name": "kneeling step",
+      "counts": "",
+      "feet": "step forward and kneel on one knee",
+      "body": "arms move in a rhythmic motion"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence, with the dancer repeating the basic step, side step, hop and kick, and hop and turn, before ending with a kneeling step.",
+    "cannot_tell": "The video does not have any audio of the teacher counting, and the steps are not named by the teacher.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

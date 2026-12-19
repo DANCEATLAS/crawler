@@ -568,6 +568,137 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "X2V6AuOFB4E",
+   "url": "https://www.youtube.com/watch?v=X2V6AuOFB4E",
+   "title": "Pasos básicos del pasacalle",
+   "channel": "Gabriela Ruiz",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces the basic steps of the pasacalle."
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "breakdown",
+     "note": "Demonstrates the first basic marching step, explaining body movement."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "Introduces the second step called va y ven with alternating legs."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "Introduces the third step trenzado incorporating a prop hat."
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "recap",
+     "note": "Reviews the steps from the beginning with explanations."
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "breakdown",
+     "note": "Demonstrates the trenzado step using a hat prop."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico",
+     "counts": "1-2-3-4",
+     "description": "Marching step moving torso, hips, and feet side to side or forward and back."
+    },
+    {
+     "name": "Va y ven",
+     "counts": "1-2-3-4",
+     "description": "Step moving legs forward and back with weight changes and optional turns."
+    },
+    {
+     "name": "Trenzado",
+     "counts": "1-2-3-4",
+     "description": "Tangled or crossed step performed with or without a hat prop."
+    }
+   ],
+   "cues": [
+    "1, 2, 3, 4",
+    "Derecha, izquierda",
+    "Adelante, atrás"
+   ],
+   "teacher_style": "The instructor demonstrates basic steps facing the camera, explaining posture hand placement, and counts for each movement. She systematically introduces three distinct foundational steps with repetition.",
+   "distinctive_method": "Explicitly distinguishes hand position requirements based on gender at the start of each step explanation.",
+   "what_works": [
+    "Clear breakdown of hand and foot positions for boys and girls",
+    "Repetition of counts during demonstrations"
+   ],
+   "what_hinders": [
+    "Camera angle is fixed and low, limiting full-body footwork visibility at times"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Instructor stands in front of the camera explaining hand placement for girls and boys.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement during explanation",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "Instructor demonstrates side-to-side and forward-backward marching steps counting aloud from 1 to 4.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 52,
+     "end_s": 70,
+     "topic": "movement",
+     "observation": "Instructor demonstrates alternating leg extensions forward and backward for the va y ven step.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "foot articulation inside shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 123,
+     "end_s": 134,
+     "topic": "movement",
+     "observation": "Instructor turns in a circle while performing the step.",
+     "viewpoint": "changing from front to side and back, unmirrored",
+     "cannot_infer": "full rotational footwork mechanics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 350,
+     "end_s": 370,
+     "topic": "movement",
+     "observation": "Instructor holds a hat in one hand while demonstrating the trenzado step.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "precise foot crossover details due to lower body framing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -639,6 +770,6 @@
   "polished": false,
   "file": "episodes/passacaglia.json"
  },
- "fingerprint": "f0a267b57550842a",
- "updated": "2026-12-16"
+ "fingerprint": "35e12ddf72f981a7",
+ "updated": "2026-12-19"
 }

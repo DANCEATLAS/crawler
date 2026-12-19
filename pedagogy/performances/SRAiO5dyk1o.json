@@ -1,0 +1,77 @@
+{
+ "youtube_id": "SRAiO5dyk1o",
+ "slug": "jaipongan-west-java",
+ "dance": "Jaipongan",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T17:54:10Z",
+ "url": "https://www.youtube.com/watch?v=SRAiO5dyk1o",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor paved courtyard with a basketball hoop, school or community building background",
+  "dancers": "four women, group",
+  "formation_and_space": "diamond formation, shifting to individual movement and linear spacing",
+  "posture": "upright torso, soft knees with weight shifting dynamically",
+  "footwork": "quick stepping and shifting on the beat with heel-toe articulation, precise weight transfer obscured by skirt movement",
+  "arms_and_hands": "arms extended or curved with expressive hand gestures and fluttering sleeve extensions",
+  "hips_and_torso": "gentle swaying and hip shifts coordinated with arm and foot movements",
+  "partnering": "none",
+  "levels_jumps_turns": "low level dips and frequent spinning turns",
+  "costume_and_props": "gold headdresses, patterned beige and black skirts with wide bell sleeves, floral hair accessories",
+  "cannot_infer": "exact foot placement and micro-weight transfers obscured by long flowing skirts and low resolution frames",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "percussion",
+    "keyboard"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 24,
+    "end_s": 30,
+    "what": "dancers spin in place with arms extended while flaring their wide bell sleeves"
+   },
+   {
+    "start_s": 120,
+    "end_s": 125,
+    "what": "all four dancers drop to a low squat level while maintaining upper body grace"
+   },
+   {
+    "start_s": 204,
+    "end_s": 210,
+    "what": "synchronized full rotation turns executed simultaneously across the group"
+   },
+   {
+    "start_s": 251,
+    "end_s": 257,
+    "what": "rapid pivot turns with fluid arm styling and coordinated head tilts"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:03:06Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a group performance of traditional Sundanese Jaipongan dance",
+    "why": "The movements, including low squats, arm gestures, and drum-synchronized footwork, align with the described style of Jaipongan.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

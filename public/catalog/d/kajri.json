@@ -264,16 +264,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 9,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -288,31 +284,141 @@
     "label": "formation and use of space"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "tvUUuITRiF0",
+   "url": "https://www.youtube.com/watch?v=tvUUuITRiF0",
+   "title": "ANK | Online Class | Dance | Kajri dance steps",
+   "channel": "Ank India NGO",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Hindi / English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction to Kajri folk dance steps"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "Step 1 hand movements breakdown"
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "Step 1 footwork breakdown"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "layering",
+     "note": "Step 1 combining hands and feet"
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "breakdown",
+     "note": "Step 2 hand movements and footwork breakdown"
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "breakdown",
+     "note": "Step 3 hand movements and footwork breakdown"
+    },
+    {
+     "t": "3:18",
+     "seconds": 198,
+     "segment": "breakdown",
+     "note": "Step 4 hand movements and footwork breakdown"
+    },
+    {
+     "t": "3:57",
+     "seconds": 237,
+     "segment": "music_practice",
+     "note": "Full steps practice with music"
+    },
+    {
+     "t": "4:15",
+     "seconds": 255,
+     "segment": "recap",
+     "note": "Concluding remarks and sign off"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1",
+     "counts": "1-2-3-4",
+     "description": "Wrist twists with toe steps and hip movement"
+    },
+    {
+     "name": "Step 2",
+     "counts": "1-2-3-4",
+     "description": "Hand opening with toe walks and a jump"
+    },
+    {
+     "name": "Step 3",
+     "counts": "1-2-3-4-5",
+     "description": "Hand opening with thumb cross and clap on fingers"
+    },
+    {
+     "name": "Step 4",
+     "counts": "1-2-3-4",
+     "description": "Wrist rotation with toe steps and jump"
+    }
+   ],
+   "cues": [
+    "1-2-3-4",
+    "One-two-three and four"
+   ],
+   "teacher_style": "The teacher breaks down folk dance steps step-by-step, separating hand movements from footwork before combining them. She speaks in Hindi and English, demonstrating clearly at a slow tempo before practicing with music.",
+   "distinctive_method": "Breaking down each step into isolated hand movements and footwork first, practicing them separately, then combining them before doing a full music run.",
+   "what_works": [
+    "Separating hand and foot movements before combining them",
+    "Repeating counts clearly"
+   ],
+   "what_hinders": [
+    "Single front angle throughout the video"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands facing camera in namaste position while speaking",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -322,6 +428,6 @@
   "polished": false,
   "file": "episodes/kajri.json"
  },
- "fingerprint": "a692bff570451c60",
- "updated": "2026-12-15"
+ "fingerprint": "3e5e40852297bbae",
+ "updated": "2026-12-19"
 }

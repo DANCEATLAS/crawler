@@ -1,6 +1,6 @@
 # Kpanlogo — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; the costume & setting section; what to avoid / common mistakes
 
@@ -116,7 +116,7 @@ NARRATION: Step 1: Adopt a low stance with knees bent and back bowed.
 NARRATION: Step 2: Engage in rhythmic waist twisting.
 NARRATION: Footwork from the sources: Quick footwork synchronized with the bell pattern.
 NARRATION: Drill: Maintain a bent-knee stance for 30 seconds.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -186,7 +186,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Adopt a low stance with knees bent and back bowed.
 NARRATION: Step 2: Engage in rhythmic waist twisting.
 NARRATION: Drill: Twist the waist in time with a 4/4 pulse.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -255,7 +255,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate sweeping arm gestures in response to the music.
 NARRATION: Step 2: Execute quick footwork patterns synchronized with the nono bell.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 72 tutorial(s) of the african-diaspora family studied · videos studied: 72
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; 1-2-3-4; triple step; have fun; bend your knees; flexin de rodillas; movimiento de cadera; lado lado; pasitos pasitos; press and then a step; opposite arm drives the upper body movement
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (3): https://en.wikipedia.org/wiki/Kpanlogo; https://www.wikidata.org/wiki/Q16733731; https://fr.wikipedia.org/wiki/Kpanlogo_(danse)

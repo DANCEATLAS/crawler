@@ -734,6 +734,113 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "TP-hnT_B1w4",
+   "url": "https://www.youtube.com/watch?v=TP-hnT_B1w4",
+   "title": "Family Mission: Learn to dance the Charleston Stroll",
+   "channel": "Imperial War Museums",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Video intro with title and historical imagery"
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "context",
+     "note": "Linda from Jitterbug Jive introduces herself and the VE Day context"
+    },
+    {
+     "t": "1:06",
+     "seconds": 66,
+     "segment": "warmup",
+     "note": "Arm warm-up practicing jazz hands"
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "Breakdown of the Charleston Stroll footwork facing away from the camera"
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "count_in",
+     "note": "Practicing the steps with 5-6-7-8 count in"
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "slow_practice",
+     "note": "Practicing steps twice through with a freeze at the end"
+    },
+    {
+     "t": "4:22",
+     "seconds": 262,
+     "segment": "layering",
+     "note": "Adding taps and directional turns to the footwork"
+    },
+    {
+     "t": "5:08",
+     "seconds": 308,
+     "segment": "music_practice",
+     "note": "Putting the full sequence together with counts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Charleston Stroll Basic",
+     "counts": "5-6-7-8",
+     "description": "Half-circle forward and back with alternating feet and weight shifts"
+    }
+   ],
+   "cues": [
+    "Forward and back",
+    "Put your weight onto that left foot",
+    "Tap tap",
+    "Turn"
+   ],
+   "teacher_style": "The teacher is encouraging and energetic, frequently praising participants with phrases like 'well done everyone.' She provides clear verbal guidance paired with counts and demonstrates steps with her back to the camera for easy following.",
+   "distinctive_method": "Turning her back to the camera for all footwork instruction to provide an immediate mirror view for the viewer.",
+   "what_works": [
+    "Teacher faces away from the camera so viewers can mirror her movements directly",
+    " Gradual progression from arm movements to footwork, then adding complexity"
+   ],
+   "what_hinders": [
+    "Teacher holds a microphone in one hand while demonstrating"
+   ],
+   "evidence": [
+    {
+     "start_s": 106,
+     "end_s": 115,
+     "topic": "teaching",
+     "observation": "Teacher stands facing front while demonstrating arm movements and jazz hands with a microphone in hand.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "footwork",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 132,
+     "end_s": 212,
+     "topic": "movement",
+     "observation": "Teacher turns around to face away from the camera and steps through half-circle footwork weight shifts.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "subtle ankle turns",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -797,6 +904,6 @@
   "polished": false,
   "file": "episodes/charleston-stroll.json"
  },
- "fingerprint": "550b01224516ee86",
- "updated": "2026-12-18"
+ "fingerprint": "6afb83d02bee4ff9",
+ "updated": "2026-12-19"
 }

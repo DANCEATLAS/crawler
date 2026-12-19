@@ -33,20 +33,13 @@
    "https://learning.hku.hk/ccch9051/group-31/items/show/9"
   ],
   "unesco": false,
-  "hero_video_youtube_id": "WauZCw-7xKI",
+  "hero_video_youtube_id": "LLQC_EZZHzQ",
   "video_stack": [
    {
-    "youtube_id": "WauZCw-7xKI",
+    "youtube_id": "LLQC_EZZHzQ",
     "role": "hero",
-    "title": "SUPER BOWL DANCE BATTLE! (Kaycee Rice, Glitch, Amymarie)",
-    "channel": "Scott DW",
-    "hd": true
-   },
-   {
-    "youtube_id": "hnM64WLLzYo",
-    "role": "rendition",
-    "title": "SEC Shorts - SEC teams return to the Bowl Dance",
-    "channel": "SEC Shorts",
+    "title": "顶碗转 - Mongolian Bowl Dance",
+    "channel": "Baigali and Dancers",
     "hd": true
    }
   ],
@@ -61,16 +54,16 @@
   "qc_score": 1.0,
   "last_researched_at": "2026-11-19T20:20:04Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-15T18:00:16Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-19T17:09:04Z",
    "soft_fail": []
   }
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 1,
+  "have": 2,
   "of": 15,
   "missing": [
    {
@@ -122,15 +115,11 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "ef8ce2007ef95f78",
- "updated": "2026-11-21"
+ "fingerprint": "7d1ec838b7d6c939",
+ "updated": "2026-12-19"
 }

@@ -5,36 +5,44 @@
  "title": "Learn the Mayfair Quickstep at home",
  "channel": "vivaladance",
  "viewer_ratio": 4.0,
- "analysed_at": "2026-11-06T18:59:51Z",
+ "analysed_at": "2026-12-19T17:42:43Z",
  "url": "https://www.youtube.com/watch?v=rowQaQop-6g",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teachers work as a cooperative pair, taking turns explaining and demonstrating steps clearly. They break the sequence down into digestible parts before putting everything together.",
+  "teacher_style": "The teachers break down the routine into manageable sections, demonstrating with verbal counts and frequent check-ins. They guide each other and the viewer through footwork and posture details step by step.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:08",
     "segment": "intro",
-    "note": "Teachers introduce themselves and the Mayfair Quickstep"
+    "note": "Teachers introduce themselves and the Mayfair Quickstep sequence dance."
    },
    {
-    "t": "0:48",
+    "t": "0:47",
     "segment": "context",
-    "note": "Explanation of how the lesson will be structured in three parts"
+    "note": "Explanation of how the lesson will be structured into parts before full music practice."
    },
    {
     "t": "1:01",
     "segment": "breakdown",
-    "note": "Demonstration and breakdown of the first part starting with holds and steps"
+    "note": "Demonstrating and explaining the starting position and first section of steps."
    }
   ],
-  "counting_scheme": "1-2-3-4",
+  "counting_scheme": "1-2-3-4 / 1-2-3-point",
   "cues": [
    "side close side",
    "step and point",
-   "turn turn turn",
-   "replace"
+   "turn turn turn take the hold"
   ],
   "metaphors": [],
   "demonstration": {
@@ -51,60 +59,60 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Walks and Point",
+    "name": "Walks forward with point",
     "counts": "1-2-3-4",
-    "description": "Three small steps forward followed by a point."
+    "description": "Three steps forward followed by a point."
    },
    {
-    "name": "Side Close Side",
+    "name": "Side close side",
     "counts": "1-2-3-4",
-    "description": "Swapping places with side-close-side footwork and a point."
-   },
-   {
-    "name": "Three Step Turn",
-    "counts": "1-2-3-4",
-    "description": "A three-step turn ending in a ballroom hold."
+    "description": "Side, close, side, step and point switching places."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear division into three parts",
-    "Constant verbal counting and foot clarification"
+    "Clear breakdown of leader and follower footwork separately",
+    "Frequent repetition of sections"
    ],
    "what_hinders": [
-    "No music during the initial breakdown"
+    "None noted"
    ]
   },
   "quotes": [
    {
-    "t": "0:13",
-    "text": "we're here to show you the wonderful sequence dance the Mayfair Quickstep."
-   },
-   {
     "t": "0:48",
-    "text": "We're going to do it in three different parts just for this space reason."
+    "text": "We're going to do it in three different parts."
    },
    {
     "t": "1:16",
     "text": "We're going to start with the outside foot."
    },
    {
-    "t": "2:31",
-    "text": "face each other, turn to see each other here."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:20:40Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "A tutorial for the Mayfair Quickstep, a recognized sequence dance.",
-    "why": "The Mayfair Quickstep is a well-known sequence dance, and the video teaches a preset pattern of steps intended for ballroom dancing.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "2:12",
+    "text": "Let's start from beginning."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 8,
+    "end_s": 47,
+    "topic": "teaching",
+    "observation": "Two teachers standing side by side introducing the dance style and lesson plan.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 101,
+    "end_s": 150,
+    "topic": "movement",
+    "observation": "Teachers demonstrate opening steps with hand connection and verbal counts.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Dual instruction where one teacher explains while both demonstrate facing away from the camera in the same direction as the viewer."
+ },
+ "attempts": 2
 }

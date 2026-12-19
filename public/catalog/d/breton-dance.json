@@ -80,11 +80,154 @@
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "5WVqJusKqzM",
+   "url": "https://www.youtube.com/watch?v=5WVqJusKqzM",
+   "title": "Fest Noz  Breton dance lesson 1",
+   "channel": "Jim Gold International",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the dance lesson holding a microphone."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Teacher introduces the first figure, the gavotte called la gavotte."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "slow_practice",
+     "note": "Dancers practice la gavotte step slowly with the core group."
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "breakdown",
+     "note": "Teacher explains the second figure, la gerbe."
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "slow_practice",
+     "note": "Dancers practice la gerbe figure slowly."
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "slow_practice",
+     "note": "Repeating la gerbe practice with the group."
+    },
+    {
+     "t": "2:26",
+     "seconds": 146,
+     "segment": "music_practice",
+     "note": "Dancers practice the steps accompanied by music."
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "follow_along",
+     "note": "The large circle of dancers performs the routine together to live music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gavotte",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Starts with left foot stepping into small steps in a chain"
+    },
+    {
+     "name": "Gerbe",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Opening and closing of the ring with advancing and retreating steps"
+    }
+   ],
+   "cues": [
+    "un deux petit pas",
+    "pied gauche",
+    "on recule"
+   ],
+   "images": [
+    "la gerbe is an opening and closing of the ring"
+   ],
+   "teacher_style": "The teacher explains the history and structure of each traditional Breton step using a microphone while standing in front of a circle of dancers. He demonstrates with an inner core group before the entire circle joins in to practice.",
+   "distinctive_method": "Using a core group of three lead dancers facing away from the instructor to demonstrate steps to the wider circle of participants.",
+   "what_works": [
+    "Demonstrating with a smaller inner core group before the full circle joins",
+    "Clear verbal counting by the teacher during practice"
+   ],
+   "what_hinders": [
+    "Audio quality makes some spoken explanations difficult to hear clearly over background noise"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 12,
+     "topic": "teaching",
+     "observation": "Teacher speaks into a microphone facing a group of participants standing in a semicircle on a wooden stage.",
+     "viewpoint": "front",
+     "cannot_infer": "exact words spoken due to audio blend",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 50,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "Core group of three people holding hands demonstrate stepping with left foot starting the counts.",
+     "viewpoint": "back",
+     "cannot_infer": "exact weight distribution on bare feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "Dancers in the small demonstration group step backward and forward while holding hands.",
+     "viewpoint": "back",
+     "cannot_infer": "upper body tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 226,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The group performs steps to live music played by musicians in the background.",
+     "viewpoint": "back",
+     "cannot_infer": "precise foot-to-floor contact timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 345,
+     "topic": "movement",
+     "observation": "Large circle of participants holding hands moves in a coordinated chain formation.",
+     "viewpoint": "back",
+     "cannot_infer": "individual footwork of participants in the distance",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "WhTptJ7Jqx8",
@@ -143,6 +286,6 @@
    }
   }
  ],
- "fingerprint": "8db0ba5019dbf629",
- "updated": "2026-12-14"
+ "fingerprint": "d4941a75eec586d9",
+ "updated": "2026-12-19"
 }

@@ -1,0 +1,87 @@
+{
+ "youtube_id": "jIA78PzTVOE",
+ "slug": "duke-of-perth",
+ "dance": "Duke of Perth",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:02:20Z",
+ "url": "https://www.youtube.com/watch?v=jIA78PzTVOE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large, indoor hall with wooden floors, likely a community center or dance hall, with a band playing on a small stage at the back.",
+  "dancers": "A large group of mixed-gender adults, arranged in couples.",
+  "formation_and_space": "The dancers are arranged in two long, parallel lines facing each other, with couples at the top of the lines.",
+  "posture": "Upright, with a relaxed, natural posture.",
+  "footwork": "The dancers perform a variety of steps, including skipping, hopping, and quick, rhythmic footwork that aligns with the music's beat. The specific footwork is difficult to see clearly due to the camera angle and distance.",
+  "arms_and_hands": "The dancers use their arms and hands to hold their partners, join hands with others in the line, and perform various arm movements as part of the dance figures.",
+  "hips_and_torso": "The torso remains relatively upright, with some natural movement as the dancers turn and move.",
+  "partnering": "The dancers engage in various partner holds, including hand-to-hand, arm-in-arm, and waist holds, as they move through the dance figures.",
+  "levels_jumps_turns": "The dancers perform turns, spins, and occasional small jumps or hops as part of the dance.",
+  "costume_and_props": "The dancers are wearing casual, everyday clothing, such as shirts, trousers, skirts, and dresses.",
+  "cannot_infer": "The specific footwork is difficult to see clearly due to the camera angle and distance. The video is a long-shot, making it difficult to see the details of the dancers' movements.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "fiddle",
+    "piano"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The dancers in the lines perform a series of quick, rhythmic steps while holding hands and moving in a coordinated pattern."
+   },
+   {
+    "start_s": 30,
+    "end_s": 40,
+    "what": "The couples at the top of the lines perform a turn, then move down the line, interacting with other couples."
+   },
+   {
+    "start_s": 60,
+    "end_s": 70,
+    "what": "The dancers perform a series of turns and hand-to-hand movements, creating a dynamic and engaging pattern."
+   },
+   {
+    "start_s": 120,
+    "end_s": 130,
+    "what": "The dancers in the lines perform a series of quick, rhythmic steps while holding hands and moving in a coordinated pattern."
+   },
+   {
+    "start_s": 180,
+    "end_s": 190,
+    "what": "The couples at the top of the lines perform a turn, then move down the line, interacting with other couples."
+   },
+   {
+    "start_s": 240,
+    "end_s": 250,
+    "what": "The dancers perform a series of turns and hand-to-hand movements, creating a dynamic and engaging pattern."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:56Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Scottish country dance performed in longways formation.",
+    "why": "The formation, partner interactions, and rhythmic footwork described are characteristic of the Duke of Perth Scottish country dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

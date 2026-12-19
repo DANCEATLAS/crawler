@@ -2,7 +2,7 @@
  "slug": "clog-dance",
  "name": "clog dance",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:42Z",
+ "built_at": "2026-12-19T18:28:23Z",
  "researched_at": "2026-11-16T20:13:25Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -807,22 +807,27 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "go-two-three / step-brush-toe",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: back",
+   "views used by most teachers: back, front, mirror",
    "tempo progression: slow → full"
   ],
   "cues": [
    "step brush toe",
-   "go two three"
+   "go two three",
+   "select the step reference number",
+   "practice is the key to success"
   ],
   "common_mistakes": [],
   "segment_order": [
    "breakdown",
-   "slow_practice"
+   "intro",
+   "slow_practice",
+   "context",
+   "full_demo"
   ],
   "steps_as_taught": [
    {
@@ -834,6 +839,11 @@
     "name": "step brush hop ball heel toe",
     "counts": "1 2 3",
     "description": "Combined step, brush, hop, ball, heel, and toe combination"
+   },
+   {
+    "name": "Off the toe",
+    "counts": "8",
+    "description": "Basic break used throughout the instruction"
    }
   ]
  },
@@ -850,6 +860,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ee66788594a9d5daeb48e7e310a1e760878a7ac9584c8692ed21eefac7378ad2",
+ "input_fingerprint": "5227f7c4659d483bb28051ba899d94281b3f78a6e2f3785db2d0d08ef1b9cb4e",
  "hero_checked": "pass"
 }

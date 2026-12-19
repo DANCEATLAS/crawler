@@ -290,23 +290,180 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "OnIPT32xUhc",
+   "url": "https://www.youtube.com/watch?v=OnIPT32xUhc",
+   "title": "How to Tau'olunga",
+   "channel": "TheCoconetTV",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "intro",
+     "note": "Introduction of the instructor Sisiuono Helu and topic."
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "Teaching the taulalo posture."
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "Explaining hand movements and differences from Samoan style."
+    },
+    {
+     "t": "1:59",
+     "seconds": 119,
+     "segment": "breakdown",
+     "note": "Teaching specific traditional movements: hao'ta, vete, kako, and tongi'one."
+    },
+    {
+     "t": "2:55",
+     "seconds": 175,
+     "segment": "breakdown",
+     "note": "Teaching the teki head movement."
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "breakdown",
+     "note": "Teaching the fakataupasi movement."
+    },
+    {
+     "t": "3:42",
+     "seconds": 222,
+     "segment": "follow_along",
+     "note": "Putting together the movements learned."
+    },
+    {
+     "t": "4:32",
+     "seconds": 272,
+     "segment": "music_practice",
+     "note": "Demonstrating the dance to the song Afokoula - Hala kuo Papa."
+    }
+   ],
+   "steps": [
+    {
+     "name": "taulalo",
+     "description": "Posture with feet together, straight back, bent knees, and arms up."
+    },
+    {
+     "name": "hao'ta",
+     "description": "A clap with hands moving from the side across."
+    },
+    {
+     "name": "vete",
+     "description": "One hand up, one hand down, moving across."
+    },
+    {
+     "name": "kako",
+     "description": "Right hand on top, left on bottom, moving in a circle."
+    },
+    {
+     "name": "tongi'one",
+     "description": "Hands moving to the back around and to the side."
+    },
+    {
+     "name": "teki",
+     "description": "Slight tilt of the head used to emphasize endings."
+    },
+    {
+     "name": "fakataupasi",
+     "description": "Subtle slapping movement with hands."
+    }
+   ],
+   "cues": [
+    "straight back, bend your knees, arms up",
+    "be graceful, smile, and taulalo"
+   ],
+   "teacher_style": "The instructor explains cultural contexts and breaks down traditional gestures clearly with verbal explanations. She combines historical background with step-by-step demonstrations of posture and hand movements.",
+   "distinctive_method": "Explaining the cultural and historical meaning behind every movement before demonstrating the physical execution.",
+   "what_works": [
+    "Clear naming of each traditional movement",
+    "Demonstration with traditional song accompaniment"
+   ],
+   "what_hinders": [
+    "Lacks counts or rhythm breakdown for steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 106,
+     "end_s": 113,
+     "topic": "movement",
+     "observation": "Instructor demonstrates the taulalo posture with knees bent and back straight.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "zxwta5hnC70",
+   "url": "https://www.youtube.com/watch?v=zxwta5hnC70",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "Indoor banquet hall or reception space decorated with white floral arrangements and candles, with guests seated on the floor or standing around the perimeter.",
+    "dancers": "One central female solo dancer performing, surrounded by seated and standing guests of mixed ages and genders.",
+    "formation_and_space": "Solo dancer in the center of a large open floor space, with guests gathered around in a semi-circle.",
+    "posture": "Upright torso, soft knees, weight shifts slightly from foot to foot.",
+    "footwork": "Subtle stepping and weight shifting in place to the rhythm; exact foot patterns obscured by costume length.",
+    "arms_and_hands": "Fluid, expressive arm and hand gestures at chest and shoulder height, with fingers gently fluttering or extending.",
+    "hips_and_torso": "Subtle hip movement and swaying of the torso responding to the rhythm of the music.",
+    "partnering": "None during the solo dance; guests occasionally approach to place money on the dancer or embrace her.",
+    "levels_jumps_turns": "Stands upright throughout; no jumps or floor work; occasional slight pivots.",
+    "costume_and_props": "Dancer wears a traditional woven skirt and top adorned with shells and decorative elements, a floral lei, and elaborate headpiece. Guests wear a mix of formal attire and traditional clothing.",
+    "cannot_infer": "Exact footwork placement and rapid foot taps are hidden by the long woven skirt.",
+    "music_heard": {
+     "instruments": [
+      "keyboard",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 140,
+      "end_s": 150,
+      "what": "The central dancer stands in place performing graceful, flowing hand and arm gestures while guests approach to tuck money into her costume."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -316,6 +473,6 @@
   "polished": false,
   "file": "episodes/tauolunga-tonga.json"
  },
- "fingerprint": "c581fcf52fb771fa",
- "updated": "2026-12-18"
+ "fingerprint": "0b441a6f3f0429b8",
+ "updated": "2026-12-19"
 }

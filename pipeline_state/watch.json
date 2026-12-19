@@ -59,6 +59,13 @@
     "https://arxiv.org/abs/2612.09197",
     "https://arxiv.org/abs/2612.08536",
     "https://arxiv.org/abs/2612.07578"
+   ],
+   "machines_that_befriend": [
+    "https://europepmc.org/article/MED/43211180",
+    "https://europepmc.org/article/MED/43196329",
+    "https://europepmc.org/article/MED/43189016",
+    "https://europepmc.org/article/MED/43148143",
+    "https://europepmc.org/article/MED/43106173"
    ]
   },
   "last_read": {
@@ -67,7 +74,8 @@
    "teaching_with_devices": "2026-12-15",
    "makers_of_music": "2026-12-16",
    "children_and_devices": "2026-12-17",
-   "natural_behaviour_with_a_person": "2026-12-18"
+   "natural_behaviour_with_a_person": "2026-12-18",
+   "machines_that_befriend": "2026-12-19"
   },
   "read": {
    "makers_of_motion": 5,
@@ -75,7 +83,8 @@
    "teaching_with_devices": 5,
    "makers_of_music": 5,
    "children_and_devices": 5,
-   "natural_behaviour_with_a_person": 5
+   "natural_behaviour_with_a_person": 5,
+   "machines_that_befriend": 5
   },
   "kept": {
    "makers_of_motion": 2,
@@ -83,7 +92,8 @@
    "teaching_with_devices": 3,
    "makers_of_music": 3,
    "children_and_devices": 2,
-   "natural_behaviour_with_a_person": 1
+   "natural_behaviour_with_a_person": 1,
+   "machines_that_befriend": 4
   },
   "found": [
    {
@@ -325,6 +335,70 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-19",
+    "subject": "machines_that_befriend",
+    "title": "Conversational Voice Agents for In-Home Well-Being Monitoring of People Living With Dementia: Longitudinal Observational Study",
+    "published": "2026-12-18",
+    "journal": "JMIR aging",
+    "address": "https://europepmc.org/article/MED/43211180",
+    "says": "Commercial voice agents deployed for dementia home monitoring showed 88.9% accuracy in recognizing affect, but usability was hindered by short response timeouts, rigid speech recognition, and caregiver-mediated activation.",
+    "touches": "E4",
+    "how": "supports",
+    "why": "Highlights the exact speech recognition and timeout limits BDF must overcome when hearing users in real rooms.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-19",
+    "subject": "machines_that_befriend",
+    "title": "AI Chatbot Empathy and Contextual Personalization as Relational Affordances for Psychological Well-Being: The Mediating Roles of Trust, Intimacy, and Emotional Disclosure",
+    "published": "2026-12-16",
+    "journal": "Health communication",
+    "address": "https://europepmc.org/article/MED/43196329",
+    "says": "AI chatbot empathy and contextual personalization positively associated with intimacy, trust, and emotional disclosure, which strongly linked to psychological well-being among 554 students.",
+    "touches": "T4",
+    "how": "supports",
+    "why": "Supports the mentor's warm, relational role in fostering psychological well-being without harmful over-dependence.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-19",
+    "subject": "machines_that_befriend",
+    "title": "Feasibility and health status trajectories of an LLM-based conversational AI care service for older adults living alone: a 10-month national pilot program evaluation",
+    "published": "2026-12-15",
+    "journal": "Annals of geriatric medicine and research",
+    "address": "https://europepmc.org/article/MED/43189016",
+    "says": "A 10-month national pilot of an LLM AI care service for 100 older adults living alone showed 73.7% active participation, high satisfaction, and durable improvements in health-management behaviors.",
+    "touches": "L12.4",
+    "how": "supports",
+    "why": "Provides real-world evidence that daily LLM check-ins improve health behaviors in older adults over 10 months.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-19",
+    "subject": "machines_that_befriend",
+    "title": "An ethical analysis of commercial artificial intelligence companions, loneliness and nursing care",
+    "published": "2026-11-28",
+    "journal": "Nursing ethics",
+    "address": "https://europepmc.org/article/MED/43106173",
+    "says": "Commercial AI companions reduce loneliness short-term, but business models rewarding continued engagement risk fostering dependence and isolation, clashing with the goal of helping users gain independence.",
+    "touches": "R5",
+    "how": "supports",
+    "why": "Emphasizes the critical line between inspiring users and creating unhealthy commercial dependence.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -414,8 +488,23 @@
     ],
     "how": "read",
     "kept": 1
+   },
+   {
+    "day": "2026-12-19",
+    "subject": "machines_that_befriend",
+    "from_the_second_index": 25,
+    "in_the_index": 50,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 4,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 4
    }
   ],
-  "turn": 6
+  "turn": 7
  }
 }

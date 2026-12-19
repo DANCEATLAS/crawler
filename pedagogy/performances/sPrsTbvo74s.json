@@ -1,0 +1,86 @@
+{
+ "youtube_id": "sPrsTbvo74s",
+ "slug": "karadikali",
+ "dance": "Karadikali",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:00:47Z",
+ "url": "https://www.youtube.com/watch?v=sPrsTbvo74s",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor, night, dirt ground, public gathering with spectators standing in a circle.",
+  "dancers": "Two dancers, male, wearing bear costumes.",
+  "formation_and_space": "The dancers move within the circle formed by the spectators, often moving in opposite directions or towards each other.",
+  "posture": "Torso is often bent forward, knees are bent, weight is low.",
+  "footwork": "Quick, rhythmic steps, often involving stomping or shuffling, keeping time with the music.",
+  "arms_and_hands": "Arms are often held out or used to manipulate the costume, sometimes mimicking bear-like movements.",
+  "hips_and_torso": "The torso is often bent, and the dancers perform rhythmic, bear-like movements.",
+  "partnering": "No direct contact, but they coordinate their movements within the space.",
+  "levels_jumps_turns": "Low levels, occasional jumps, and turns.",
+  "costume_and_props": "Full-body bear costumes made of straw or similar material, with bear masks.",
+  "cannot_infer": "The exact footwork is difficult to see due to the costume and the low-light conditions.",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "cymbals"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 4,
+    "end_s": 8,
+    "what": "The dancers perform a rhythmic, bear-like walk, bending their torsos forward and moving their arms."
+   },
+   {
+    "start_s": 17,
+    "end_s": 21,
+    "what": "The dancers jump and turn, maintaining their bear-like posture."
+   },
+   {
+    "start_s": 47,
+    "end_s": 51,
+    "what": "The dancers perform a quick, rhythmic step, moving in a circle."
+   },
+   {
+    "start_s": 105,
+    "end_s": 109,
+    "what": "The dancers move towards each other, then turn and move away, maintaining their bear-like movements."
+   },
+   {
+    "start_s": 139,
+    "end_s": 143,
+    "what": "The dancers crouch low to the ground, then rise and continue their rhythmic steps."
+   },
+   {
+    "start_s": 155,
+    "end_s": 159,
+    "what": "The dancers perform a series of quick, rhythmic jumps and turns."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Karadikali folk dance performance featuring bear-costumed dancers in Kerala.",
+    "why": "The video depicts the traditional bear dance of Kerala, matching the description of bear-costumed performers moving rhythmically during the Onam festival.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

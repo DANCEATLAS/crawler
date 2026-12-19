@@ -1,0 +1,56 @@
+{
+ "youtube_id": "ZNC1cs5ycqk",
+ "slug": "contradanza",
+ "dance": "Contradanza",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:00:05Z",
+ "url": "https://www.youtube.com/watch?v=ZNC1cs5ycqk",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor room with tiled floor and tiled-pattern wallpaper",
+  "dancers": "initially one man solo, then joined by one woman as a couple",
+  "formation_and_space": "couple dancing facing each other and turning together in place",
+  "posture": "upright torso, soft knees, relaxed weight shifts",
+  "footwork": "basic step pattern matching rhythm of the music with weight shifts on the beat",
+  "arms_and_hands": "one hand held with partner at shoulder height, free arm extended to the side or hand on hip",
+  "hips_and_torso": "minimal hip movement, torso remains upright and stable",
+  "partnering": "closed and open partner hold with hand connection and lead-follow turns",
+  "levels_jumps_turns": "standing level, turning under raised arms without jumps",
+  "costume_and_props": "casual clothing: man in black long-sleeve shirt and black pants; woman in purple outfit",
+  "cannot_infer": "exact foot placement details obscured by clothing and low resolution",
+  "music_heard": {
+   "instruments": [
+    "flute",
+    "piano",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": []
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:04:57Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple performing a Cuban contradanza in a salon-style setting.",
+    "why": "The video features a couple performing rhythmic steps and partner turns consistent with the historical Cuban contradanza style and instrumentation.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

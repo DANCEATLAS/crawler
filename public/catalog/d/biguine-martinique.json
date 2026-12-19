@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "biguine-martinique",
  "name": "Biguine (Martinique)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MQ"
@@ -322,24 +322,178 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "bcADy9A9BzM",
+   "url": "https://www.youtube.com/watch?v=bcADy9A9BzM",
+   "title": "Biguine Dance Class",
+   "channel": "Chronically Awesome",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "1:45",
+     "seconds": 105,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the dance style from Martinique."
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "warmup",
+     "note": "Gentle body warm-up with arm movements and stepping in place."
+    },
+    {
+     "t": "6:34",
+     "seconds": 394,
+     "segment": "breakdown",
+     "note": "Breakdown of the foundational step with imagery of skirts and bouncing."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Side tap with wiggling arms",
+     "counts": "1 to 8",
+     "description": "stepping side to side, tapping alternative feet on the floor; arms wiggling sideways, slight bounce in knees and hips",
+     "t": "8:17",
+     "seconds": 497
+    },
+    {
+     "name": "Three-step",
+     "counts": "1-2-3",
+     "description": "stepping three times; arms crossed in front of chest, swaying shoulders and chest in opposite direction to hips",
+     "t": "10:33",
+     "seconds": 633
+    }
+   ],
+   "cues": [
+    "Copy me",
+    "Bend the knees",
+    "Step and tap"
+   ],
+   "images": [
+    "Holding your skirt with two wings coming down",
+    "Glide it along"
+   ],
+   "common_mistakes": [
+    "Standing up too straight without enough bounce or hip relaxation"
+   ],
+   "safety": [
+    "Make sure you're looking after yourself and not doing anything too difficult"
+   ],
+   "teacher_style": "The teacher is encouraging, calm, and breaks down movements step-by-step with clear verbal explanations. She encourages students to listen to their bodies and adapt movements to their own comfort.",
+   "distinctive_method": "Using imaginary costume elements (long skirts) to guide arm posture and fluid movement quality.",
+   "what_works": [
+    "Clear visual demonstrations from different angles",
+    "Detailed visualization imagery such as holding imaginary skirts"
+   ],
+   "what_hinders": [
+    "The warm-up lacks counts or structured rhythm initially"
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Disclaimer text displayed on screen before the lesson begins.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 202,
+     "end_s": 222,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm movements and upper body swaying in place facing forward.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.67,
+    "from_s": 374,
+    "to_s": 854,
+    "asked_on": "2026-12-19",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "bb8gooqjNRg",
+   "url": "https://www.youtube.com/watch?v=bb8gooqjNRg",
+   "analysed_on": "2026-12-19",
+   "observation": {
+    "setting": "outdoor public spaces in Martinique (street, stone fountain square, lawn in front of traditional houses)",
+    "dancers": "mixed group of men, women and children; soloists and group dancers",
+    "formation_and_space": "group dancers in a circle or facing forward in lines; solo couples dancing together",
+    "posture": "upright torso, soft knees, weight shifting between feet",
+    "footwork": "lively stepping and weight shifts on the beat; exact foot placement occluded by long skirts",
+    "arms_and_hands": "arms held out or raised, hands manipulating and flaring wide flared skirts or holding props",
+    "hips_and_torso": "gentle hip movement and torso turns accompanying footwork and skirt swaying",
+    "partnering": "couple dancing with closed or semi-open hold, leading and following",
+    "levels_jumps_turns": "mostly upright level, occasional turns with skirt flaring",
+    "costume_and_props": "traditional Martinican attire: women in colorful layered skirts with headties/hats and white blouses, some holding fans or parasols; men in white trousers with blue or brown vests",
+    "cannot_infer": "exact footwork details are obscured by long voluminous skirts; low resolution limits precise weight-transfer observation",
+    "music_heard": {
+     "instruments": [
+      "trumpet",
+      "saxophone",
+      "drum kit",
+      "electric guitar",
+      "double bass"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 29,
+      "end_s": 38,
+      "what": "female group dances in a circle on cobblestone, rapidly stepping while flaring their wide colorful skirts outward"
+     },
+     {
+      "start_s": 51,
+      "end_s": 55,
+      "what": "couple dancing close by a stone fountain, holding hands and turning gracefully"
+     },
+     {
+      "start_s": 55,
+      "end_s": 57,
+      "what": "group of women in white dresses holding white parasols walking along a paved path while twirling their skirts"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -349,6 +503,6 @@
   "polished": false,
   "file": "episodes/biguine-martinique.json"
  },
- "fingerprint": "0dd2004cb3057aaa",
- "updated": "2026-12-18"
+ "fingerprint": "d572940ffc8f5015",
+ "updated": "2026-12-19"
 }

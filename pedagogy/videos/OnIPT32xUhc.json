@@ -1,0 +1,234 @@
+{
+ "youtube_id": "OnIPT32xUhc",
+ "slug": "tauolunga-tonga",
+ "dance": "Tauolunga",
+ "title": "How to Tau'olunga",
+ "channel": "TheCoconetTV",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-19T17:29:48Z",
+ "url": "https://www.youtube.com/watch?v=OnIPT32xUhc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains cultural contexts and breaks down traditional gestures clearly with verbal explanations. She combines historical background with step-by-step demonstrations of posture and hand movements.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:39",
+    "segment": "intro",
+    "note": "Introduction of the instructor Sisiuono Helu and topic."
+   },
+   {
+    "t": "1:02",
+    "segment": "breakdown",
+    "note": "Teaching the taulalo posture."
+   },
+   {
+    "t": "1:16",
+    "segment": "breakdown",
+    "note": "Explaining hand movements and differences from Samoan style."
+   },
+   {
+    "t": "1:59",
+    "segment": "breakdown",
+    "note": "Teaching specific traditional movements: hao'ta, vete, kako, and tongi'one."
+   },
+   {
+    "t": "2:55",
+    "segment": "breakdown",
+    "note": "Teaching the teki head movement."
+   },
+   {
+    "t": "3:24",
+    "segment": "breakdown",
+    "note": "Teaching the fakataupasi movement."
+   },
+   {
+    "t": "3:42",
+    "segment": "follow_along",
+    "note": "Putting together the movements learned."
+   },
+   {
+    "t": "4:32",
+    "segment": "music_practice",
+    "note": "Demonstrating the dance to the song Afokoula - Hala kuo Papa."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "straight back, bend your knees, arms up",
+   "be graceful, smile, and taulalo"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "taulalo",
+    "counts": "",
+    "description": "Posture with feet together, straight back, bent knees, and arms up."
+   },
+   {
+    "name": "hao'ta",
+    "counts": "",
+    "description": "A clap with hands moving from the side across."
+   },
+   {
+    "name": "vete",
+    "counts": "",
+    "description": "One hand up, one hand down, moving across."
+   },
+   {
+    "name": "kako",
+    "counts": "",
+    "description": "Right hand on top, left on bottom, moving in a circle."
+   },
+   {
+    "name": "tongi'one",
+    "counts": "",
+    "description": "Hands moving to the back around and to the side."
+   },
+   {
+    "name": "teki",
+    "counts": "",
+    "description": "Slight tilt of the head used to emphasize endings."
+   },
+   {
+    "name": "fakataupasi",
+    "counts": "",
+    "description": "Subtle slapping movement with hands."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear naming of each traditional movement",
+    "Demonstration with traditional song accompaniment"
+   ],
+   "what_hinders": [
+    "Lacks counts or rhythm breakdown for steps"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:46",
+    "text": "Tau'olunga, the term itself is a royal term referring to the king's head."
+   },
+   {
+    "t": "1:08",
+    "text": "Like the Samoan taupo, straight back, bend your knees, arms up."
+   },
+   {
+    "t": "4:25",
+    "text": "Remember, be graceful, smile, and taulalo."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 106,
+    "end_s": 113,
+    "topic": "movement",
+    "observation": "Instructor demonstrates the taulalo posture with knees bent and back straight.",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Explaining the cultural and historical meaning behind every movement before demonstrating the physical execution."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-19T17:51:42Z",
+  "window": {
+   "start_s": 42,
+   "end_s": 522,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:06",
+      "name": "The taulalo",
+      "counts": "",
+      "feet": "Feet together, knees bent",
+      "body": "Arms up"
+     }
+    ],
+    "pattern": "The dance combines the taulalo posture with hand movements like hao'ta, vete, kako, tongione, teki, and fakataupasi.",
+    "cannot_tell": "Feet are mostly out of frame during step demonstrations.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:01",
+      "name": "Ha'o ta",
+      "counts": "",
+      "feet": "feet together, knees bent",
+      "body": "clap, hands move to the side, then across"
+     },
+     {
+      "t": "2:16",
+      "name": "Vete",
+      "counts": "",
+      "feet": "feet together, knees bent",
+      "body": "one hand up, one hand down, move across"
+     },
+     {
+      "t": "2:31",
+      "name": "Kako",
+      "counts": "",
+      "feet": "feet together, knees bent",
+      "body": "right hand on top, left on bottom, move in a circle"
+     },
+     {
+      "t": "2:41",
+      "name": "Tongione",
+      "counts": "1",
+      "feet": "feet together, knees bent",
+      "body": "hands move to the back, around, back, and pull to the side"
+     },
+     {
+      "t": "2:56",
+      "name": "Teki",
+      "counts": "",
+      "feet": "feet together, knees bent",
+      "body": "slight tilt of the head"
+     }
+    ],
+    "pattern": "The steps are combined into a sequence that repeats.",
+    "cannot_tell": "The video does not provide counts for the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

@@ -1,6 +1,6 @@
 # Biguine (Martinique) — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -84,7 +84,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Partner connection in closed ballroom hold
 NARRATION: Side-to-side rhythmic sway following the tibwa pattern
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4 / 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -113,7 +113,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -125,10 +125,10 @@ NARRATION: Step 1: Partner connection in closed ballroom hold
 NARRATION: Step 2: Side-to-side rhythmic sway following the tibwa pattern
 NARRATION: Footwork from the sources: Derived from 19th-century French ballroom steps like the polka, adapted to syncopated rhythms.
 NARRATION: Drill: Clapping the tibwa pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Polka-influenced traveling steps
@@ -136,7 +136,7 @@ NARRATION: Step 4: Improvised flourishes guided by the clarinet melody
 NARRATION: Drill: Stepping on the 'one' and 'three' while maintaining the pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,13 +149,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, purely European ballroom posture; the dance requires the 'bélé' rhythmic bounce.
+NARRATION: Teachers of this dance warn against: standing up too straight without enough bounce or hip relaxation
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -186,7 +187,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -197,10 +198,10 @@ NEEDS: tempo
 NARRATION: Step 1: Partner connection in closed ballroom hold
 NARRATION: Step 2: Side-to-side rhythmic sway following the tibwa pattern
 NARRATION: Drill: Establishing the closed ballroom hold
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Polka-influenced traveling steps
@@ -210,7 +211,7 @@ NARRATION: Drill: Basic side-step in unison
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,13 +224,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, purely European ballroom posture; the dance requires the 'bélé' rhythmic bounce.
+NARRATION: Teachers of this dance warn against: standing up too straight without enough bounce or hip relaxation
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples traveling around a dance floor or a mass participatory 'jump up' in street processions.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -260,7 +262,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -271,10 +273,10 @@ NEEDS: tempo
 NARRATION: Step 1: Polka-influenced traveling steps
 NARRATION: Step 2: Improvised flourishes guided by the clarinet melody
 NARRATION: Drill: Transitioning from couple dance to individual 'jump up'
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Biguine Vidé Jump Up: Energetic individual jumping and rhythmic movement during carnival processions.
@@ -282,7 +284,7 @@ NARRATION: Drill: Call-and-response vocalizing while dancing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,13 +297,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, purely European ballroom posture; the dance requires the 'bélé' rhythmic bounce.
+NARRATION: Teachers of this dance warn against: standing up too straight without enough bounce or hip relaxation
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples traveling around a dance floor or a mass participatory 'jump up' in street processions.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -340,9 +343,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4 / 5-6-7-8
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 8
+Cues: copy me; bend the knees; step and tap
+Common mistakes the studied teachers name: standing up too straight without enough bounce or hip relaxation
 
 Sources (3): https://en.wikipedia.org/wiki/Biguine; https://www.wikidata.org/wiki/Q814402; https://fr.wikipedia.org/wiki/Biguine

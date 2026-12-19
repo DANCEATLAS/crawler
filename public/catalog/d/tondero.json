@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tondero",
  "name": "Tondero",
- "state": "not_published",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -11,12 +11,16 @@
   "slug": "tondero",
   "name": "Tondero",
   "country": "Peru",
+  "country_code": "PE",
+  "flag_emoji": "🇵🇪",
   "region": "South America",
+  "family": "folk-circle",
   "era": "colonial",
   "tagline": "Northern Peru’s courtship of the birds.",
   "profile": "Piura/Lambayeque courtship dance; cockfight choreography with handkerchief.",
   "aliases": [
-   "Tondero"
+   "Tondero",
+   "Tondero Piurano"
   ],
   "related": [
    "marinera",
@@ -24,6 +28,15 @@
    "kantu",
    "thirra"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tondero",
+   "https://www.wikidata.org/wiki/Q3531526",
+   "https://es.wikipedia.org/wiki/Tondero",
+   "https://fr.wikipedia.org/wiki/Tondero",
+   "https://it.wikipedia.org/wiki/Tondero"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tondero",
+  "wikidata_qid": "Q3531526",
   "unesco": false,
   "hero_video_youtube_id": "eKx3At7mV0s",
   "video_stack": [
@@ -62,10 +75,34 @@
   },
   "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "review",
-  "qc_score": 8.5,
-  "last_researched_at": "2026-10-31T16:21:46Z",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-19T16:35:04Z",
   "pipeline_version": "v3.3",
+  "profile_long": "Tondero is a traditional dance and musical genre from the northern coastal region of Peru, specifically the areas of Piura and Lambayeque. It is characterized by its rural, provincial spirit and a unique blend of cultural influences, including Spanish Romani (Gypsy), African, and indigenous Andean elements. The dance is performed by a couple and is known for its picaresque and flirtatious nature, often compared to a cockfight or the courtship of birds. The music is typically played on guitars and the cajón, a Peruvian box drum, with a distinctive bass line known as the 'tundete'. The structure of a Tondero performance usually consists of three parts: the glosa (an introductory lyrical part), the dulce (a melodic intermediate section), and the fuga (a fast-paced, explosive ending). The dance is deeply rooted in the identity of the northern Peruvian people, particularly the 'Piajenos' or farmers of the region, and is often preceded by 'tristes' or 'cumananas', which are melancholic or satirical songs. The use of a handkerchief is central to the dance, symbolizing the flight of birds and serving as a tool for flirtation between the dancers. Tondero is not only a form of entertainment but also a reflection of the historical and social experiences of the northern coastal communities, including themes of love, tragedy, and the challenges of rural life.",
+  "album_candidates": [
+   {
+    "title": "Famous Tonderos",
+    "artist": "Various Artists",
+    "source": "https://en.wikipedia.org/wiki/Tondero",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tondero_2014-02-28_19-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tondero_2014-02-28_19-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 639,
+    "height": 898,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "User:Mariaachumbes / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATondero_2014-02-28_19-33_%28cropped%29.jpg",
+    "description": "Tondero"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -81,26 +118,243 @@
    "thirra"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Tondero originated in the northern coastal region of Peru, specifically in the provinces of Piura and Lambayeque, with the oldest versions traced to Morropón. It emerged from a colonial-era synthesis of Spanish Romani (Gypsy) traditions, African rhythms brought by enslaved people, and indigenous Andean influences. The dance is believed to have evolved from earlier forms like the 'Danza de la pava', an indigenous dance mimicking the mating of the white-winged guan. Its name likely derives from 'volero' or 'volandero', terms describing the nomadic life of Romani caravans, eventually morphing into 'Tondero' to reflect the 'tundete' sound of the guitar.",
+   "how_it_is_danced": "The dance is a flirtatious duet between a man and a woman, performed barefoot to symbolize a connection to the earth. Dancers use handkerchiefs as primary expressive tools, waving them to represent the wings of errant birds. The choreography is inspired by cockfighting, with the man adopting a 'machismo' stance—mimicking a rooster or stallion—while the woman flirts and eludes his advances until the finale. Movement includes 'zapateos' (footwork) derived from flamenco bulerías and hip movements influenced by African 'zaña' or 'lundero' styles. The dancers move through the space with a 'caravan-like' feeling, reflecting the nomadic themes of the music.",
+   "music_and_instruments": "A classical Tondero ensemble features a principal singer, a small chorus, and two Criollo-style guitars. One guitar provides the 'tundete' or rhythmic bass line, while the other plays melodic leads. Percussion is provided by the Peruvian cajón, spoons, or the 'checo'—an instrument made from a dried, flattened pumpkin. The music follows a three-part structure: the 'glosa' (a tragic or picaresque ballad), the 'dulce' (a melodic transition with choral interjections), and the 'fuga' (a rapid, high-energy conclusion). The rhythm is often described as mimicking the thumping steps of mules or donkeys in a caravan.",
+   "costume_and_setting": "The attire is designed for the warm northern climate, emphasizing simplicity and natural elegance. Women wear wide, flowing cotton skirts that allow for graceful turns, paired with light short-sleeved blouses and hair adorned with flowers. Men wear light-colored shirts, simple trousers, and a traditional straw hat that provides protection from the sun and serves as a prop for gallantry. Both genders dance barefoot. Performances traditionally took place in 'chinganas' (Creole music bars) marked by white flags, which invited passing 'Piajenos' (farmers on donkeys) to stop for 'Chicha de Jora' and music.",
+   "occasions_and_meaning": "Tondero is a secular dance that expresses three core themes: the wandering life of birds, the intensity of cockfights, and the process of falling in love. It serves as a medium for northern farmers to sing about their hardships, such as the loss of crops to El Niño phenomena or unrequited love. The 'cumananas' (satirical verses) and 'tristes' (melancholic songs) that precede the dance provide a space for social commentary and emotional release, blending tragedy with a picaresque sense of humor.",
+   "notable_figures": "Key figures associated with Tondero include composers and performers who have preserved the genre. Notable songs mentioned in sources include 'El Borrachito' by Salomón Díaz and 'Ha de llegar mi dueña' by the renowned Peruvian composer Chabuca Granda. Other significant titles include 'San Miguel de Piura', 'Rosa Victoria', and 'La Perla del Chira', which celebrate the geography and culture of the Piura and Lambayeque regions.",
+   "regional_variants": "While Piura is considered the official region of origin, styles of Tondero exist across the northern coast, including La Libertad, Lambayeque, and Tumbes. The Morropón style is noted as the oldest. Differences often manifest in the lyrical themes or the specific 'flavor' of the guitar playing, though the core 'tundete' rhythm remains a unifying feature across these northern departments.",
+   "lineage": "Tondero is a member of the 'música criolla' family and shares a lineage with the Marinera and Zamacueca. Unlike the Zamacueca, which is primarily Hispano-African, Tondero retains a stronger Romani influence in its tragic lyrics and 'bulería'-style movements. It also incorporates the 'yaraví', an Andean song form, which evolved into the 'triste' section of the performance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Barefoot stance with weight slightly forward",
+    "Handkerchief held high in the right hand to mimic a bird's wing",
+    "Lateral 'zapateo' (stamping) following the 'tundete' rhythm",
+    "Circular pursuit of the partner mimicking a cockfight",
+    "The 'fuga'—rapid, small steps with increased intensity"
+   ],
+   "rhythm": "Syncopated 6/8 or 12/8 feel characterized by the 'tundete' (Bum-Bum-Bum) bass line.",
+   "formation": "Couple dance, partners facing each other but maintaining distance during the courtship.",
+   "level_notes": "Beginners should focus on the 'tundete' rhythm and the basic handkerchief wave before attempting complex zapateos."
+  },
+  "claims": [
+   {
+    "text": "Tondero is a dance and guitar rhythm from the northern coastal region of Peru.",
+    "source": "https://en.wikipedia.org/wiki/Tondero"
+   },
+   {
+    "text": "The dance is structured into three parts: glosa, dulce, and fuga.",
+    "source": "https://en.wikipedia.org/wiki/Tondero"
+   },
+   {
+    "text": "The choreography is inspired by cockfighting and bird courtship.",
+    "source": "https://en.wikipedia.org/wiki/Tondero"
+   },
+   {
+    "text": "The 'tundete' is the characteristic bass rhythm of the Tondero.",
+    "source": "https://en.wikipedia.org/wiki/Tondero"
+   },
+   {
+    "text": "Dancers traditionally perform the Tondero barefoot.",
+    "source": "https://es.wikipedia.org/wiki/Tondero"
+   },
+   {
+    "text": "The 'checo' is a percussion instrument made from dried pumpkins used in Tondero.",
+    "source": "https://en.wikipedia.org/wiki/Tondero"
+   },
+   {
+    "text": "Tondero is currently practiced in the northern departments of Peru.",
+    "source": "https://es.wikipedia.org/wiki/Tondero"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Tondero 2014-02-28 19-33 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tondero_2014-02-28_19-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tondero_2014-02-28_19-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 639,
+    "height": 898,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "User:Mariaachumbes",
+    "description": "Tondero",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATondero_2014-02-28_19-33_%28cropped%29.jpg",
+    "attribution": "User:Mariaachumbes / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Precise BPM for the different sections is not specified.",
+   "Specific footwork counts for the zapateos are not detailed.",
+   "Detailed partnering techniques beyond 'courtship' are not described."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Variable; starts slow in the glosa and accelerates to high speed in the fuga.",
+   "meter": "6/8",
+   "rhythm_pattern": "The 'tundete' bass line: Ton-Ton-Tun.",
+   "instruments": [
+    "Guitar",
+    "Cajón",
+    "Spoons",
+    "Checo (pumpkin percussion)",
+    "Trumpet (in bands)",
+    "Drums (in bands)"
+   ],
+   "vocal_style": "Tragic, picaresque, and passionate; often starts with a long, tensed cry.",
+   "musical_form": "Glosa, Dulce, and Fuga.",
+   "mood_keywords": [
+    "tragic",
+    "picaresque",
+    "errant",
+    "passionate",
+    "rural"
+   ],
+   "reference_recordings": [
+    {
+     "title": "El Borrachito",
+     "artist": "Salomón Díaz"
+    },
+    {
+     "title": "Ha de llegar mi dueña",
+     "artist": "Chabuca Granda"
+    }
+   ],
+   "sound_description": "A rhythmic guitar-driven sound featuring a repetitive 'tundete' bass line and percussive handclaps or cajón strikes. It begins with a melancholic, slow vocal introduction (triste) and ends in a fast, explosive rhythmic climax."
+  },
+  "movement_profile": {
+   "posture": "Upright but flexible; the man adopts a proud 'machismo' stance, the woman a flirtatious, light posture.",
+   "footwork": "Stumps and zapateos inspired by Romani bulerías; steps mimic the scratching of a rooster or the trot of a mule.",
+   "arms_and_hands": "One hand often on the hip or holding the skirt/trousers; the other hand waves a handkerchief high to symbolize flight.",
+   "hips_and_torso": "Fluid waist and hip movements derived from African 'zaña' and 'lundero'.",
+   "formation_and_space": "Dancers move in circular paths, approaching and retreating in a courtship display.",
+   "partnering": "Non-contact courtship; the man pursues while the woman flirts and evades.",
+   "tempo_feel": "Accelerando; the energy builds from a somber start to a frantic finish.",
+   "signature_moves": [
+    {
+     "name": "Handkerchief Flight",
+     "description": "Waving the handkerchief to represent the wings of an errant bird."
+    },
+    {
+     "name": "Cockfight Stance",
+     "description": "Aggressive, proud movements by the man mimicking a fighting rooster."
+    }
+   ],
+   "levels_and_jumps": "Primarily ground-level; no significant jumps, emphasizing the connection to the earth.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
+  },
+  "episode_brief": {
+   "title_hook": "The Flight of the Northern Rooster",
+   "logline": "Discover the Tondero, where the tragic ballads of Romani nomads meet the explosive rhythms of African-Peruvian heritage in a dance of courtship and cockfights.",
+   "beats": [
+    "A solitary 'Piajeno' farmer arrives at a 'chingana' marked by a white flag.",
+    "The first notes of the 'triste' are played on a guitar, setting a somber mood.",
+    "A couple begins to dance barefoot on the dusty ground, mimicking the flight of birds with their handkerchiefs.",
+    "The rhythm shifts to the 'tundete', and the man begins his 'machismo' display.",
+    "The 'fuga' begins, and the tempo explodes into a flurry of zapateos.",
+    "The dance ends with the woman finally accepting the man's courtship gesture."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the Tundete Rhythm",
+     "drills": [
+      "Clap the 'Ton-Ton-Tun' pattern",
+      "Step in place to the bass line",
+      "Basic handkerchief wave at shoulder height"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "The Courtship Path",
+     "drills": [
+      "Circular walking patterns",
+      "The 'retreat and flirt' movement for women",
+      "The 'proud rooster' chest expansion for men"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Fuga Finale",
+     "drills": [
+      "Rapid zapateo footwork",
+      "Increasing tempo while maintaining handkerchief control",
+      "Coordinated ending pose with partner"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "White flags outside a rustic bar",
+    "Dust rising from barefoot zapateos",
+    "The 'checo' pumpkin instrument",
+    "Straw hats and flowing cotton skirts"
+   ],
+   "instructor_persona": "A seasoned northern 'Piajeno' with a weathered face and a picaresque smile.",
+   "music_cue": "Start with a slow, melancholic guitar 'triste' that transitions into a driving 6/8 'tundete' rhythm."
+  },
+  "connections": [
+   {
+    "name": "Marinera Norteña",
+    "relation": "sibling",
+    "note": "Both are northern Peruvian courtship dances using handkerchiefs, though Tondero has more Romani influence."
+   },
+   {
+    "name": "Zamacueca",
+    "relation": "parent",
+    "note": "Tondero shares roots with the Zamacueca but incorporates Andean 'yaraví' elements."
+   },
+   {
+    "name": "Flamenco",
+    "relation": "influence",
+    "note": "The zapateos and tragic lyrical themes are derived from Romani flamenco bulerías."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on the handkerchief movements and upper body 'picaresque' gestures while seated.",
+    "standing_version": "Perform the circular paths at a walking pace, avoiding the high-impact zapateos.",
+    "tempo_and_range": "Maintain a steady, moderate tempo throughout, skipping the rapid accelerando of the fuga.",
+    "counts": "Simple 1-2-3 counts to the 'tundete' rhythm.",
+    "avoid": [
+     "Rapid foot stamping",
+     "Deep knee bends",
+     "Fast spins"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs.",
+    "duration_minutes": "3",
+    "counts": "1-2-3, 1-2-3",
+    "avoid": [
+     "Complex flamenco-style zapateos",
+     "Overly romantic themes"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-19T16:35:04Z",
+  "qc_score": 10.0
+ },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
@@ -164,6 +418,15 @@
    }
   }
  ],
- "fingerprint": "3d357bac1d6fd17f",
- "updated": "2026-11-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tondero.json"
+ },
+ "fingerprint": "f9f3cd4e72713ce7",
+ "updated": "2026-12-19"
 }

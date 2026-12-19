@@ -1,6 +1,6 @@
 # Saang — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Voices in the Circle: The Storytelling Arts of Saang
 NARRATION: This is Saang. 18th century to present.
-ON SCREEN: Hero video, first 10 seconds (oghn6E4ibJ8)
+ON SCREEN: Hero video, first 10 seconds (n2RP8InVUq0)
 ON SCREEN: Title card: Saang · India · 18th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Saang is primarily dialogue-oriented and narrative-driven rather than
 NARRATION: Presentations begin with the Googa Dhamoda dance form and an invocation song to Bhawani.
 NARRATION: Movement within Saang is tightly woven into dramatic characterization, featuring rapid question-and-answer exchanges and comedic routines led by the stock jester character, the makhaulia.
 NARRATION: Watch for Googa Dhamoda.
-ON SCREEN: Hero video full screen, 30–45 s (oghn6E4ibJ8)
+ON SCREEN: Hero video full screen, 30–45 s (n2RP8InVUq0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular central open area or simple elevated wooden platform surrounded by audience
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -303,7 +303,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'oghn6E4ibJ8', 'checked_by_vision_model': False, 'title': 'Nagada Sang Dhol'}
+Hero video: {'youtube_id': 'n2RP8InVUq0', 'checked_by_vision_model': False, 'title': "'Nagada Sang Dhol Baje' पे Contestants ने दिया Performance | India's Best Dancer | Wedding Season"}
 Images: 2 licensed — Dr. Satish Kashyap / Wikimedia Commons / CC0 (CC0); Dr. Satish Kashyap / Wikimedia Commons / CC0 (CC0)
 Footage: Swang Folk — https://archive.org/details/dni.ncaa.CVI-SUR_R_606-UMHB; Swang Folk — https://archive.org/details/dni.ncaa.CVI-SUR_R_607-UMHB; Swang Folk — https://archive.org/details/dni.ncaa.CVI-SUR_R_608-UMHB
 Motifs: Circular open-air stage surrounded by village audience, Traditional dholak and sarangi players seated alongside performers, Expressive theatrical makeup and classic Haryanvi folk attire
@@ -313,9 +313,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
+Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
 
 Sources (3): https://en.wikipedia.org/wiki/Saang; https://www.wikidata.org/wiki/Q1346068; https://de.wikipedia.org/wiki/Swang

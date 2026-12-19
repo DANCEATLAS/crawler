@@ -92,6 +92,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "phkVJAc_iaA",
+    "title": "Aprenda os passinhos do Charme Dance/Funky Melody/Flashback (baile das antigas) (aula #01)",
+    "channel": "Dança de Salão Online",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "9lAO800Toko",
     "title": "4 Passinhos Básicos de baile charme(tutorial)",
     "channel": "As Irmãs Frill",
@@ -667,6 +678,69 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "tj6QZrcvglY",
+   "url": "https://www.youtube.com/watch?v=tj6QZrcvglY",
+   "title": "Aprenda a dançar sem sair de casa - Primeira semana baile charme online",
+   "channel": "Espaço Cultural Dance Mais",
+   "analysed_on": "2026-12-19",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the third online class and the focus on musicality"
+    },
+    {
+     "t": "6:05",
+     "seconds": 365,
+     "segment": "breakdown",
+     "note": "Teacher introduces and breaks down a more elaborate passinho step"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passinho Baile Charme (Parte 1)",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Stepping with emphasis on tapping the heel on the floor, starting with the right foot"
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8",
+    "Bate o calcanhar no chão"
+   ],
+   "common_mistakes": [
+    "People saying they cannot dance because they lack rhythm, when it is actually a lack of training to hear the music"
+   ],
+   "teacher_style": "The instructor uses a conversational and encouraging approach, frequently explaining the musicality behind the steps before demonstrating them. She breaks down the choreography patiently and checks in with her students throughout the tutorial.",
+   "distinctive_method": "Emphasizing extensive musical listening exercises and counting full songs before executing any dance steps.",
+   "what_works": [
+    "Clear breakdown from multiple angles (front, side, back)",
+    "Focus on understanding the music before dancing"
+   ],
+   "what_hinders": [
+    "Long introductory explanations before starting physical practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher talking while holding a mobile phone to discuss music",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact audio source",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -730,6 +804,6 @@
   "polished": false,
   "file": "episodes/charme.json"
  },
- "fingerprint": "17de72abfa85fb28",
- "updated": "2026-12-18"
+ "fingerprint": "5ec1b62d4ac79cc9",
+ "updated": "2026-12-19"
 }

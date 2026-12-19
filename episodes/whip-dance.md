@@ -1,6 +1,6 @@
 # Whip (dance) — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): meter; instruments; a verified recording to listen to; a hero video; licensed reference footage
 
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 204 tutorial(s) of the street-urban family studied · videos studied: 204
+Source: 208 tutorial(s) of the street-urban family studied · videos studied: 208
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; hit; stop; shoulders back; out; 5 6 7 8; side step; lean back
+Cues: one two three four; cross; 5-6-7-8; bend your knees; let's go; hit; slow down; stop; shoulders back; out; 5 6 7 8; side step
 
 Sources (6): https://en.wikipedia.org/wiki/Swing_(dance); https://www.wikidata.org/wiki/Q123704; https://es.wikipedia.org/wiki/Swing_(baile); https://fr.wikipedia.org/wiki/Swing_(danse); https://pt.wikipedia.org/wiki/Swing_(dança); https://de.wikipedia.org/wiki/Swing_(Tanz)

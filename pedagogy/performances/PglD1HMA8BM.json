@@ -1,0 +1,68 @@
+{
+ "youtube_id": "PglD1HMA8BM",
+ "slug": "wayang-wong",
+ "dance": "Wayang Wong",
+ "kind": "performance",
+ "analysed_at": "2026-12-19T18:01:56Z",
+ "url": "https://www.youtube.com/watch?v=PglD1HMA8BM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor courtyard of a temple in Bali, Indonesia, with a large crowd seated around the performance area",
+  "dancers": "group of multiple performers, mostly men, some in elaborate masks and costumes, others assisting or acting as musicians",
+  "formation_and_space": "performers enter and dance in a circular or semi-circular open space surrounded by seated spectators",
+  "posture": "low, wide stance with deep knee bends, torso upright or slightly leaning",
+  "footwork": "stamping steps, rapid shifting of weight, and sharp turns matching the percussive beat",
+  "arms_and_hands": "arms held wide with elbows bent, hands expressive with long artificial fingernails/claws on some dancers",
+  "hips_and_torso": "minimal hip movement, torso remains steady with occasional subtle shifts and trembling",
+  "partnering": "none; solo movements and group interactions without physical contact",
+  "levels_jumps_turns": "low levels with deep crouching and squatting, abrupt turns and sudden poses",
+  "costume_and_props": "elaborate traditional Balinese masks, ornate layered patterned robes with gold and red details, fringed capes, headpieces, long artificial fingernails",
+  "cannot_infer": "exact foot placement details and subtle weight shifts are obscured by camera distance and low resolution",
+  "music_heard": {
+   "instruments": [
+    "gamelan percussion ensemble",
+    "gongs",
+    "drums",
+    "cymbals"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 38,
+    "end_s": 42,
+    "what": "a masked dancer with a long white mane spins and displays long white finger extensions while moving in a low stance"
+   },
+   {
+    "start_s": 149,
+    "end_s": 155,
+    "what": "multiple masked dancers enter the performance circle with wide arm gestures and stamping footwork"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-19T18:05:47Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Balinese Wayang Wong performance of the Ramayana epic.",
+    "why": "The video depicts a traditional Balinese dance-drama featuring masked performers, gamelan music, and stylized movements consistent with the regional Wayang Wong tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

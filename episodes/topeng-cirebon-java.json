@@ -1,0 +1,877 @@
+{
+ "slug": "topeng-cirebon-java",
+ "name": "Cirebonese Mask Dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:24Z",
+ "researched_at": "2026-12-19T16:35:35Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A village elder from Gegesik who speaks in metaphors about the soul.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Cirebonese Mask Dance",
+   "Tari Topeng Cirebon",
+   "Beksan Topéng Cerbon",
+   "Javanese mask dance",
+   "Topeng Babakan"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Cirebonese Mask Dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Five Faces of the Soul",
+     "This is Cirebonese Mask Dance. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (x6EdclEfPsw)",
+     "Title card: Cirebonese Mask Dance · Indonesia · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance dates back to at least the 17th century, with strong roots in the village of Gegesik.",
+     "It was spread to Beber by artists Mimi Sonten and Surawarcita.",
+     "Experts like Ki Dalang Kardama note that the Beber style has been handed down through several generations of artists, maintaining a distinct identity from other Javanese mask traditions."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed for traditional celebrations, harvest rites, and for local officials.",
+     "The dance represents the stages of the human soul and its struggle with worldly lust.",
+     "The term 'Rumyang' specifically refers to a 'fragrant human' who has overcome materialistic desires.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers perform either solo or in small groups, wearing masks that dictate their movement style.",
+     "Panji requires slow, soft movements; Samba is swift and child-like; Klana involves hotheaded, impatient gestures.",
+     "The dance is characterized by graceful hand and body movements that align with the character's psychological state.",
+     "Watch for Panji Softness, Klana Outburst."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (x6EdclEfPsw)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo dancer typically occupies the center of the performance area."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment is a gamelan ensemble where the drums (kendang) and fiddle (rebab) are the most prominent instruments.",
+     "The music changes tempo and mood to match the specific mask being performed, such as the transition from the delicate sounds of Panji to the aggressive rhythms of Klana.",
+     "Listen for the Kendang (drums), Rebab (fiddle), Gong, Saron.",
+     "The pulse is 4/4 at about 80 beats a minute.",
+     "The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Cirebon Mask Dance Music — Local Cirebon Gamelan Ensembles",
+     "Waveform or rhythm-pattern graphic: Interlocking gamelan cycles with dynamic drum accents."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The central element is the mask, which comes in five primary types: Panji (white/delicate), Samba (child-like), Rumyang, Tumenggung (wise), and Klana (red/angry).",
+     "Performances traditionally occurred at night, with the final acts performed as the sun rose."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include the late Mimi Rasinah, Ki Pandi Surono (maestro of Beber style), Ki Waryo (mask maker and puppeteer), and historical figures like Setian, Mimi Sonten, and Surawarcita who established the village lineages.",
+     "Variants exist across Cirebon, Indramayu, Jatibarang, and Brebes.",
+     "The dance is passed down through 'Dalang' (master) lineages."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Cirebonese Mask Dance is parent of Topeng dance: Cirebonese mask dance is a regional subclass of the broader Indonesian Topeng tradition.",
+     "Cirebonese Mask Dance is sibling of Betawi mask dance: A neighboring mask tradition from the Jakarta region."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Panji: Execute slow, soft gliding steps with minimal torso verticality.",
+     "Samba: Transition to swift, light-footed movements with frequent changes in direction.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "A master dancer transforms through five masks to reveal the journey from infant innocence to the fires of human ego.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the slow-motion control of Panji.",
+   "level": "The Delicate Soul",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the slow-motion control of Panji..",
+      "Level: The Delicate Soul. Difficulty of the dance overall: advanced.",
+      "Your instructor: A village elder from Gegesik who speaks in metaphors about the soul."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Varies by mask: Panji is upright and delicate; Klana is low-centered and aggressive.",
+      "Graceful hand movements are a hallmark; fingers are often extended and curved.",
+      "Controlled torso movements that reflect the 'soul' of the character."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Panji: Execute slow, soft gliding steps with minimal torso verticality.",
+      "Step 2: Samba: Transition to swift, light-footed movements with frequent changes in direction.",
+      "Footwork from the sources: Gliding and soft for Panji; swift and agile for Samba; heavy and stomping for Klana.",
+      "Drill: Slow-motion arm extensions (16 counts)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Tumenggung: Adopt a wide, stable stance representing maturity and wisdom.",
+      "Step 4: Klana: Use heavy, stomping steps and abrupt, impatient head turns.",
+      "Drill: Gliding steps without vertical bobbing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Soft finger positioning"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid generic movements; each mask must have a distinct physical 'personality' and weight."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated.",
+      "For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the slow-motion control of Panji..",
+      "Performed for traditional celebrations, harvest rites, and for local officials.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Develop the swiftness of Samba.",
+   "level": "The Child's Mind",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Develop the swiftness of Samba..",
+      "Level: The Child's Mind. Difficulty of the dance overall: advanced.",
+      "Your instructor: A village elder from Gegesik who speaks in metaphors about the soul."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Varies by mask: Panji is upright and delicate; Klana is low-centered and aggressive.",
+      "Graceful hand movements are a hallmark; fingers are often extended and curved.",
+      "Controlled torso movements that reflect the 'soul' of the character."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn.",
+      "Drill: Quick directional pivots"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Panji Softness: Extremely slow, almost static movements representing a delicate soul.",
+      "Klana Outburst: Sudden, aggressive gestures and heavy steps depicting hotheadedness.",
+      "Drill: Light-footed hopping steps"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Rapid head tilts"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid generic movements; each mask must have a distinct physical 'personality' and weight."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated.",
+      "For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Solo dancer typically occupies the center of the performance area."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Develop the swiftness of Samba..",
+      "Key figures include the late Mimi Rasinah, Ki Pandi Surono (maestro of Beber style), Ki Waryo (mask maker and puppeteer), and historical figures like Setian, Mimi Sonten, and Surawarcita who established the village lineages.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Channel the aggression of Klana.",
+   "level": "The Ego's Fire",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Channel the aggression of Klana..",
+      "Level: The Ego's Fire. Difficulty of the dance overall: advanced.",
+      "Your instructor: A village elder from Gegesik who speaks in metaphors about the soul."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Varies by mask: Panji is upright and delicate; Klana is low-centered and aggressive.",
+      "Graceful hand movements are a hallmark; fingers are often extended and curved.",
+      "Controlled torso movements that reflect the 'soul' of the character."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Klana: Use heavy, stomping steps and abrupt, impatient head turns.",
+      "Step 2: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn.",
+      "Drill: Heavy heel strikes"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Panji Softness: Extremely slow, almost static movements representing a delicate soul.",
+      "Klana Outburst: Sudden, aggressive gestures and heavy steps depicting hotheadedness.",
+      "Drill: Wide-arm 'impatient' gestures"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Low-crouched power walks"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid generic movements; each mask must have a distinct physical 'personality' and weight."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated.",
+      "For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Solo dancer typically occupies the center of the performance area."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Channel the aggression of Klana..",
+      "The dance is passed down through 'Dalang' (master) lineages.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 80,
+  "meter": "4/4",
+  "rhythm_pattern": "Interlocking gamelan cycles with dynamic drum accents.",
+  "instruments": [
+   "Kendang (drums)",
+   "Rebab (fiddle)",
+   "Gong",
+   "Saron",
+   "Bonang"
+  ],
+  "vocal_style": "Occasional dramatic narration or chanting by the dalang.",
+  "musical_form": "Cyclical acts corresponding to the five masks.",
+  "mood": [
+   "spiritual",
+   "dynamic",
+   "archetypal",
+   "rhythmic"
+  ],
+  "sound_description": "The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask.",
+  "listen_before_composing": [
+   "Cirebon Mask Dance Music — Local Cirebon Gamelan Ensembles"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Cirebonese Mask Dance (Indonesia). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents.. Instruments: Kendang (drums), Rebab (fiddle), Gong, Saron, Bonang. Vocal style: Occasional dramatic narration or chanting by the dalang.. Form: Cyclical acts corresponding to the five masks.. Mood: spiritual, dynamic, archetypal, rhythmic. It should sound like this: The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 56
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 80
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "x6EdclEfPsw",
+   "checked_by_vision_model": true,
+   "title": "Tari Topeng Klana Bandopati - Losari Cirebon West Java Indonesia"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The central element is the mask, which comes in five primary types: Panji (white/delicate), Samba (child-like), Rumyang, Tumenggung (wise), and Klana (red/angry). Performances traditionally occurred at night, with the final acts performed as the sun rose.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWayang_Wong_Bharata_Pandawa.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APerbandingan.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Wayang_Wong_Bharata_Pandawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Wayang_Wong_Bharata_Pandawa.jpg/1280px-Wayang_Wong_Bharata_Pandawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWayang_Wong_Bharata_Pandawa.jpg",
+    "description": "Wayang Wong (Wayang Orang) Javanese dance performance in Wayang Orang Bharata Theatre, Senen, Jakarta. Depicting the character Pandawa Lima with their guard in left, and Sri Kresna in the right."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Perbandingan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Perbandingan.jpg/1280px-Perbandingan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Nuke Regiana / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APerbandingan.jpg",
+    "description": "Dimana seorang penari topeng kelana yang dipotret dalam sebuah vihara welas asih untuk nembuat kesan toleransi dan budaya"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Beautiful_of_mask_dance_cirebon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Beautiful_of_mask_dance_cirebon.jpg/1280px-Beautiful_of_mask_dance_cirebon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wildan Mushoffa / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABeautiful_of_mask_dance_cirebon.jpg",
+    "description": "Cirebon mask dance is one of the dances in the Cirebon sultanate.  Cirebon Mask Dance, this art is a native of Cirebon"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Dalam_Balutan_Pagi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Dalam_Balutan_Pagi.jpg/1280px-Dalam_Balutan_Pagi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Masmusdjeprat / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADalam_Balutan_Pagi.jpg",
+    "description": "Tari Topeng Kelana is a traditional dance origin from Cirebon, West Java, Indonesia, that using a special mask while performing it."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The transition of mask colors from white to red.",
+   "The rising sun hitting the Rumyang mask.",
+   "Close-ups of the rebab strings vibrating.",
+   "The dancer's eyes visible behind the mask slits."
+  ],
+  "costume_notes": "The central element is the mask, which comes in five primary types: Panji (white/delicate), Samba (child-like), Rumyang, Tumenggung (wise), and Klana (red/angry). Performances traditionally occurred at night, with the final acts performed as the sun rose.",
+  "setting_notes": "Performed for traditional celebrations, harvest rites, and for local officials. The dance represents the stages of the human soul and its struggle with worldly lust. The term 'Rumyang' specifically refers to a 'fragrant human' who has overcome materialistic desires.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cirebonese_mask_dance",
+  "https://www.wikidata.org/wiki/Q5121857"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "a683112caca42f32342925c7b09d4d7b3c17ea0e22b607671528b21d5244370c",
+ "hero_checked": "pass"
+}

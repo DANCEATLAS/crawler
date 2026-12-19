@@ -1,8 +1,8 @@
 # Mudiyettu — episode pack
 
-*Status: withheld-chapters · built 2026-12-18 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A hereditary elder practitioner from the Marar or Kuruppu lineages sharing the sacred history and community bonds of the tradition.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When a Woman Defeats the Undefeatable
 NARRATION: This is Mudiyettu. 9th-10th century AD origins.
-ON SCREEN: Hero video, first 10 seconds (mXZ7JL1lXT4)
+ON SCREEN: Hero video, first 10 seconds (DMaTkdRUcQk)
 ON SCREEN: Title card: Mudiyettu · India · 9th-10th century AD origins
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The performance unfolds across temple courtyards without standard modern rehearsals, moving through a natural progression of dramatic entries starting with Shiva and Narada, moving to the demons Danavan and Darika, and culminating in Kali's appearance.
 NARRATION: The actor taking the role of Bhadrakali undergoes spiritual transformation, experiencing ritual possession during the performance.
 NARRATION: Watch for Muti wearing, Kuli's comic interlude.
-ON SCREEN: Hero video full screen, 30–45 s (mXZ7JL1lXT4)
+ON SCREEN: Hero video full screen, 30–45 s (DMaTkdRUcQk)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Staged across the enclosed courtyard of a Bhagavati temple, using dynamic movement across consecrated space and ground drawings
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -102,7 +102,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'mXZ7JL1lXT4', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'DMaTkdRUcQk', 'checked_by_vision_model': True, 'title': 'Mudiyettu - a ritual art form | മുടിയേറ്റ്'}
 Images: 3 licensed — Original uploaded by Fotokannan. / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Bobinson K B / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); User:Sivavkm / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: Mudiyettu: A Folk Dance of Kerala (Vol. I) — https://archive.org/details/dni.ncaa.IGNCA-29-VHS; Mudiyettu: A Folk Dance of Kerala (Vol. I) — https://archive.org/details/dni.ncaa.IGNCA-30-VHS; Kalamezhuthum Pattum and Mudiyettu: Art Forms of Kerala — https://archive.org/details/dni.ncaa.IGNCA-1981_C-VHS; Documentation of Mudiyettu tradition in Kerala (Vol. IV) — https://archive.org/details/dni.ncaa.IGNCA-1923-UM; Documentation of Mudiyettu tradition in Kerala (Vol. VII) — https://archive.org/details/dni.ncaa.IGNCA-1926-UM; Documentation of Mudiyettu tradition (Vol. II) — https://archive.org/details/dni.ncaa.IGNCA-1933-UM; File:Mudiyettu.webm — https://upload.wikimedia.org/wikipedia/commons/a/ae/Mudiyettu.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Vibrant multi-colored powder kalam drawing of Kali, Flickering coconut-oil torches held against the night, Towering areca-frond mudi headgear shaking during possession, Breast-shaped wooden plank of the Koratty style Kali
@@ -112,7 +112,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
+Source: 109 tutorial(s) of the ritual-sacred family studied · videos studied: 109
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2

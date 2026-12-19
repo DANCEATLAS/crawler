@@ -1,6 +1,6 @@
 # sanding — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -122,7 +122,7 @@ NARRATION: Step 1: Scatter fine sand evenly across a small wooden board or low-s
 NARRATION: Step 2: Assume an upright posture with knees slightly softened and upper torso held completely motionless from the hips up.
 NARRATION: Footwork from the sources: Rhythmic, swishing slides and shuffles executed from the ankles down with the soles never leaving the ground.
 NARRATION: Drill: Stand erect with a soft weight on both heels, eyes level.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
@@ -193,7 +193,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Alternate sliding strokes between feet in syncopated 2/2 meter, keeping all action confined from the ankles down within a two-foot square.
 NARRATION: Drill: Spread a thin layer of sand on a practice board.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
@@ -266,7 +266,7 @@ NEEDS: tempo
 NARRATION: Step 1: Execute a backward dragging shuffle without lifting the sole entirely from the floor.
 NARRATION: Step 2: Alternate sliding strokes between feet in syncopated 2/2 meter, keeping all action confined from the ankles down within a two-foot square.
 NARRATION: Drill: Combine alternating slides into four-count syncopated phrases.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the stage-contemporary family studied · videos studied: 26
+Source: 30 tutorial(s) of the stage-contemporary family studied · videos studied: 30
 Counting: count the 2/2 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
 Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; satu dua tiga empat lima enam tujuh lapan; dilakukan 1 kali gong; bergeser ke kiri 1 gong ke kanan 1 gong
 
 Sources (3): https://en.wikipedia.org/wiki/Sanding_(dance); https://www.wikidata.org/wiki/Q7416372; https://archive.org/details/CMJ_1955111601

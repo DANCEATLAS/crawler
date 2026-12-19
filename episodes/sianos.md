@@ -1,6 +1,6 @@
 # Sianos — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.2 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-19 · judge 9.2 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves; the music & instruments section; the costume & setting section; notable figures; two or more connections
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Opening the Circle: The Sianos of Karpathos
 NARRATION: This is Sianos.
-ON SCREEN: Hero video, first 10 seconds (4cQERs1EYpw)
+ON SCREEN: Hero video, first 10 seconds (em8udCuElAk)
 ON SCREEN: Title card: Sianos · Greece · not described in sources
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: The dance is structured around six steps in a 2/4 time signature, similar in movement to the Sta Tria.
 NARRATION: Dancers maintain a basket-weave (cross) handhold formation.
 NARRATION: Men initiate the line, with women joining later.
-ON SCREEN: Hero video full screen, 30–45 s (4cQERs1EYpw)
+ON SCREEN: Hero video full screen, 30–45 s (em8udCuElAk)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Open line or chain; men start the dance, women join later; leader and end dancer must be male.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -299,7 +299,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '4cQERs1EYpw', 'checked_by_vision_model': False, 'title': 'Σιανός τραγουδιστός Κω (Παραπονούμαι του Θεού) & σούστα'}
+Hero video: {'youtube_id': 'em8udCuElAk', 'checked_by_vision_model': False, 'title': 'Σιανός και σούστα Κω.'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Interlocked hands in basket-weave hold, Leading steps of the male line leader, The opening moment of a village festival gathering
@@ -309,9 +309,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 391 tutorial(s) of the folk-circle family studied · videos studied: 391
+Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; remate; let's go; putar; golpe; 1 2 3 4 5 6; step kick step kick
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
 
 Sources (2): https://en.wikipedia.org/wiki/Sianos; https://www.wikidata.org/wiki/Q16929850

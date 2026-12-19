@@ -1,0 +1,842 @@
+{
+ "slug": "tondero",
+ "name": "Tondero",
+ "pack_version": "e2",
+ "built_at": "2026-12-19T18:28:24Z",
+ "researched_at": "2026-12-19T16:35:04Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned northern 'Piajeno' with a weathered face and a picaresque smile.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tondero",
+   "Tondero Piurano"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tondero",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Flight of the Northern Rooster",
+     "This is Tondero. Colonial to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (eKx3At7mV0s)",
+     "Title card: Tondero · Peru · Colonial to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Tondero originated in the northern coastal region of Peru, specifically in the provinces of Piura and Lambayeque, with the oldest versions traced to Morropón.",
+     "It emerged from a colonial-era synthesis of Spanish Romani (Gypsy) traditions, African rhythms brought by enslaved people, and indigenous Andean influences.",
+     "The dance is believed to have evolved from earlier forms like the 'Danza de la pava', an indigenous dance mimicking the mating of the white-winged guan."
+    ],
+    "on_screen": [
+     "Map: Peru · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Tondero is a secular dance that expresses three core themes: the wandering life of birds, the intensity of cockfights, and the process of falling in love.",
+     "It serves as a medium for northern farmers to sing about their hardships, such as the loss of crops to El Niño phenomena or unrequited love.",
+     "The 'cumananas' (satirical verses) and 'tristes' (melancholic songs) that precede the dance provide a space for social commentary and emotional release, blending tragedy with a picaresque sense of humor.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is a flirtatious duet between a man and a woman, performed barefoot to symbolize a connection to the earth.",
+     "Dancers use handkerchiefs as primary expressive tools, waving them to represent the wings of errant birds.",
+     "The choreography is inspired by cockfighting, with the man adopting a 'machismo' stance—mimicking a rooster or stallion—while the woman flirts and eludes his advances until the finale.",
+     "Watch for Handkerchief Flight, Cockfight Stance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (eKx3At7mV0s)",
+     "Captions name each signature move as it appears",
+     "Formation: Dancers move in circular paths, approaching and retreating in a courtship display."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "A classical Tondero ensemble features a principal singer, a small chorus, and two Criollo-style guitars.",
+     "One guitar provides the 'tundete' or rhythmic bass line, while the other plays melodic leads.",
+     "Listen for the Guitar, Cajón, Spoons, Checo (pumpkin percussion).",
+     "The pulse is 6/8.",
+     "A rhythmic guitar-driven sound featuring a repetitive 'tundete' bass line and percussive handclaps or cajón strikes. It begins with a melancholic, slow vocal introduction (triste) and ends in a fast, explosive rhythmic climax."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: El Borrachito — Salomón Díaz; Ha de llegar mi dueña — Chabuca Granda",
+     "Waveform or rhythm-pattern graphic: The 'tundete' bass line: Ton-Ton-Tun."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The attire is designed for the warm northern climate, emphasizing simplicity and natural elegance.",
+     "Women wear wide, flowing cotton skirts that allow for graceful turns, paired with light short-sleeved blouses and hair adorned with flowers.",
+     "Men wear light-colored shirts, simple trousers, and a traditional straw hat that provides protection from the sun and serves as a prop for gallantry."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures associated with Tondero include composers and performers who have preserved the genre.",
+     "Notable songs mentioned in sources include 'El Borrachito' by Salomón Díaz and 'Ha de llegar mi dueña' by the renowned Peruvian composer Chabuca Granda.",
+     "While Piura is considered the official region of origin, styles of Tondero exist across the northern coast, including La Libertad, Lambayeque, and Tumbes.",
+     "Tondero is a member of the 'música criolla' family and shares a lineage with the Marinera and Zamacueca."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Tondero is sibling of Marinera Norteña: Both are northern Peruvian courtship dances using handkerchiefs, though Tondero has more Romani influence.",
+     "Tondero is parent of Zamacueca: Tondero shares roots with the Zamacueca but incorporates Andean 'yaraví' elements.",
+     "Tondero is influence of Flamenco: The zapateos and tragic lyrical themes are derived from Romani flamenco bulerías."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Barefoot stance with weight slightly forward",
+     "Handkerchief held high in the right hand to mimic a bird's wing",
+     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the Tondero, where the tragic ballads of Romani nomads meet the explosive rhythms of African-Peruvian heritage in a dance of courtship and cockfights.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the Tundete Rhythm",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the Tundete Rhythm.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned northern 'Piajeno' with a weathered face and a picaresque smile."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible; the man adopts a proud 'machismo' stance, the woman a flirtatious, light posture.",
+      "One hand often on the hip or holding the skirt/trousers; the other hand waves a handkerchief high to symbolize flight.",
+      "Fluid waist and hip movements derived from African 'zaña' and 'lundero'."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: The 'tundete' bass line: Ton-Ton-Tun..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Barefoot stance with weight slightly forward",
+      "Step 2: Handkerchief held high in the right hand to mimic a bird's wing",
+      "Footwork from the sources: Stumps and zapateos inspired by Romani bulerías; steps mimic the scratching of a rooster or the trot of a mule.",
+      "Drill: Clap the 'Ton-Ton-Tun' pattern"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Lateral 'zapateo' (stamping) following the 'tundete' rhythm",
+      "Step 4: Circular pursuit of the partner mimicking a cockfight",
+      "Drill: Step in place to the bass line"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic handkerchief wave at shoulder height"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated.",
+      "For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the Tundete Rhythm.",
+      "Tondero is a secular dance that expresses three core themes: the wandering life of birds, the intensity of cockfights, and the process of falling in love.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Courtship Path",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Courtship Path.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned northern 'Piajeno' with a weathered face and a picaresque smile."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible; the man adopts a proud 'machismo' stance, the woman a flirtatious, light posture.",
+      "One hand often on the hip or holding the skirt/trousers; the other hand waves a handkerchief high to symbolize flight.",
+      "Fluid waist and hip movements derived from African 'zaña' and 'lundero'."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: The 'tundete' bass line: Ton-Ton-Tun..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: The 'fuga'—rapid, small steps with increased intensity",
+      "Drill: Circular walking patterns"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Handkerchief Flight: Waving the handkerchief to represent the wings of an errant bird.",
+      "Cockfight Stance: Aggressive, proud movements by the man mimicking a fighting rooster.",
+      "Drill: The 'retreat and flirt' movement for women"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'proud rooster' chest expansion for men"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated.",
+      "For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Dancers move in circular paths, approaching and retreating in a courtship display."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Courtship Path.",
+      "Key figures associated with Tondero include composers and performers who have preserved the genre.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Fuga Finale",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Fuga Finale.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned northern 'Piajeno' with a weathered face and a picaresque smile."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible; the man adopts a proud 'machismo' stance, the woman a flirtatious, light posture.",
+      "One hand often on the hip or holding the skirt/trousers; the other hand waves a handkerchief high to symbolize flight.",
+      "Fluid waist and hip movements derived from African 'zaña' and 'lundero'."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: The 'tundete' bass line: Ton-Ton-Tun..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Circular pursuit of the partner mimicking a cockfight",
+      "Step 2: The 'fuga'—rapid, small steps with increased intensity",
+      "Drill: Rapid zapateo footwork"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Handkerchief Flight: Waving the handkerchief to represent the wings of an errant bird.",
+      "Cockfight Stance: Aggressive, proud movements by the man mimicking a fighting rooster.",
+      "Drill: Increasing tempo while maintaining handkerchief control"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinated ending pose with partner"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated.",
+      "For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Dancers move in circular paths, approaching and retreating in a courtship display."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Fuga Finale.",
+      "Tondero is a member of the 'música criolla' family and shares a lineage with the Marinera and Zamacueca.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "6/8",
+  "rhythm_pattern": "The 'tundete' bass line: Ton-Ton-Tun.",
+  "instruments": [
+   "Guitar",
+   "Cajón",
+   "Spoons",
+   "Checo (pumpkin percussion)",
+   "Trumpet (in bands)",
+   "Drums (in bands)"
+  ],
+  "vocal_style": "Tragic, picaresque, and passionate; often starts with a long, tensed cry.",
+  "musical_form": "Glosa, Dulce, and Fuga.",
+  "mood": [
+   "tragic",
+   "picaresque",
+   "errant",
+   "passionate",
+   "rural"
+  ],
+  "sound_description": "A rhythmic guitar-driven sound featuring a repetitive 'tundete' bass line and percussive handclaps or cajón strikes. It begins with a melancholic, slow vocal introduction (triste) and ends in a fast, explosive rhythmic climax.",
+  "listen_before_composing": [
+   "El Borrachito — Salomón Díaz",
+   "Ha de llegar mi dueña — Chabuca Granda"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Tondero (Peru). Meter 6/8. Rhythm pattern: The 'tundete' bass line: Ton-Ton-Tun.. Instruments: Guitar, Cajón, Spoons, Checo (pumpkin percussion), Trumpet (in bands), Drums (in bands). Vocal style: Tragic, picaresque, and passionate; often starts with a long, tensed cry.. Form: Glosa, Dulce, and Fuga.. Mood: tragic, picaresque, errant, passionate, rural. It should sound like this: A rhythmic guitar-driven sound featuring a repetitive 'tundete' bass line and percussive handclaps or cajón strikes. It begins with a melancholic, slow vocal introduction (triste) and ends in a fast, explosive rhythmic climax. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "eKx3At7mV0s",
+   "checked_by_vision_model": true,
+   "title": "PERÚ DE MIS AMORES BF - TONDERO"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The attire is designed for the warm northern climate, emphasizing simplicity and natural elegance. Women wear wide, flowing cotton skirts that allow for graceful turns, paired with light short-sleeved blouses and hair adorned with flowers. Men wear light-colored shirts, simple trousers, and a traditional straw hat that provides protection from the sun and serves as a prop for gallantry. Both genders dance barefoot. Performances traditionally took place in 'chinganas' (Creole music bars) marked by white flags, which invited passing 'Piajenos' (farmers on donkeys) to stop for 'Chicha de Jora' and music.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATondero_2014-02-28_19-33_%28cropped%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tondero_2014-02-28_19-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tondero_2014-02-28_19-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "User:Mariaachumbes / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATondero_2014-02-28_19-33_%28cropped%29.jpg",
+    "description": "Tondero"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "White flags outside a rustic bar",
+   "Dust rising from barefoot zapateos",
+   "The 'checo' pumpkin instrument",
+   "Straw hats and flowing cotton skirts"
+  ],
+  "costume_notes": "The attire is designed for the warm northern climate, emphasizing simplicity and natural elegance. Women wear wide, flowing cotton skirts that allow for graceful turns, paired with light short-sleeved blouses and hair adorned with flowers. Men wear light-colored shirts, simple trousers, and a traditional straw hat that provides protection from the sun and serves as a prop for gallantry. Both genders dance barefoot. Performances traditionally took place in 'chinganas' (Creole music bars) marked by white flags, which invited passing 'Piajenos' (farmers on donkeys) to stop for 'Chicha de Jora' and music.",
+  "setting_notes": "Tondero is a secular dance that expresses three core themes: the wandering life of birds, the intensity of cockfights, and the process of falling in love. It serves as a medium for northern farmers to sing about their hardships, such as the loss of crops to El Niño phenomena or unrequited love. The 'cumananas' (satirical verses) and 'tristes' (melancholic songs) that precede the dance provide a space for social commentary and emotional release, blending tragedy with a picaresque sense of humor.",
+  "map": {
+   "country": "Peru",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "419 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 419,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs",
+   "mundur"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tondero",
+  "https://www.wikidata.org/wiki/Q3531526",
+  "https://es.wikipedia.org/wiki/Tondero",
+  "https://fr.wikipedia.org/wiki/Tondero",
+  "https://it.wikipedia.org/wiki/Tondero"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "01dbecdc367be7fc7da2d0735efd4ff889269a4adf9baa7dae0c2aca59b949f9",
+ "hero_checked": "pass"
+}

@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 3,
-  "one_witness": 11,
+  "held": 4,
+  "one_witness": 10,
   "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
@@ -62,6 +62,7 @@
    "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher Lark Mervine, in a filmed lesson",
     "the teacher Laura Glaess, in a filmed lesson",
     "the teacher Lindy Hop Swing Dance, in a filmed lesson"
    ],
@@ -119,6 +120,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Lark Mervine, in a filmed lesson",
     "the teacher Laura Glaess, in a filmed lesson",
     "the teacher Lindy Hop Swing Dance, in a filmed lesson"
    ]
@@ -211,18 +213,34 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "call": "Apple Jacks",
+     "teachers": 2
+    },
     {
      "call": "8 and 1",
      "teachers": 1
     },
     {
-     "call": "apple jacks",
+     "call": "Boogie back",
+     "teachers": 1
+    },
+    {
+     "call": "Break step",
      "teachers": 1
     },
     {
      "call": "here we go",
+     "teachers": 1
+    },
+    {
+     "call": "Rock step rocks",
+     "teachers": 1
+    },
+    {
+     "call": "Shorty George",
      "teachers": 1
     },
     {
@@ -262,5 +280,5 @@
   "the_tradition_is_named": "USA, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-19"
 }

@@ -1,6 +1,6 @@
 # Tari Piring (Plate dance) — episode pack
 
-*Status: withheld-chapters · built 2026-12-18 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-19 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures
 
@@ -109,9 +109,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 96 tutorial(s) of the ritual-sacred family studied · videos studied: 96
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: full
+Cues: maju an; kanan kiri tengah; tetap aja
+Common mistakes the studied teachers name: losing the correct hand and plate position; incorrect stepping direction
 
 Sources (2): https://en.wikipedia.org/wiki/Piring_dance; https://www.wikidata.org/wiki/Q3869424

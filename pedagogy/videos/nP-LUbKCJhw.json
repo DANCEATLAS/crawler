@@ -137,7 +137,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-17T18:35:36Z",
+  "asked_at": "2026-12-19T17:45:56Z",
   "window": {
    "start_s": 33,
    "end_s": 513,
@@ -145,6 +145,44 @@
   },
   "human_verified": false,
   "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:55",
+      "name": "First movement",
+      "counts": "1-2-3-4",
+      "feet": "step back on right foot, step forward with left foot, lunge or step to the side, step back with right foot",
+      "body": "arms crossed in front of chest, then open to the sides"
+     },
+     {
+      "t": "1:59",
+      "name": "Second movement",
+      "counts": "1-2-3-4",
+      "feet": "step and pivot, weight shifts between feet with leg extensions",
+      "body": "arms open with graceful hand positions"
+     },
+     {
+      "t": "3:00",
+      "name": "Third movement",
+      "counts": "1-2-3-4",
+      "feet": "side steps with extensions and pivots",
+      "body": "arms alternate between chest level and open extension"
+     },
+     {
+      "t": "3:57",
+      "name": "Fourth movement",
+      "counts": "1-2-3-4",
+      "feet": "pivoting steps, leg lifts and turns",
+      "body": "arms maintain traditional graceful positioning"
+     }
+    ],
+    "pattern": "The dance combines traveling steps, turns, and leg extensions performed in counts of four, repeating symmetrically.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
    {
     "teaches_steps": true,
     "counts_aloud": true,
@@ -200,7 +238,7 @@
       "body": "Arms crossed in front of the chest"
      },
      {
-      "t": "3:34",
+      "t": "3:33",
       "name": "Step 8",
       "counts": "1-2-3-4",
       "feet": "Step forward with the right foot, then left, then right, then left",
@@ -235,11 +273,12 @@
       "body": "Arms crossed in front of the chest"
      }
     ],
-    "pattern": "The dance consists of a series of steps performed in a 1-2-3-4 count, with the arms crossed in front of the chest throughout.",
-    "cannot_tell": "The language spoken is not English, and the specific names of the steps are not provided.",
+    "pattern": "The dance consists of a series of steps repeated in a 4-count rhythm.",
+    "cannot_tell": "The language spoken is not English.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.5
  }
 }

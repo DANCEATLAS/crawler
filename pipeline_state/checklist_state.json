@@ -73,15 +73,15 @@
    "day": "2026-12-18"
   },
   {
-   "lines": 1242,
-   "by_hand": 549,
-   "by_the_machine": 1,
-   "questions": 609,
-   "questions_by_the_machine": 51,
-   "ties": 1050,
+   "lines": 1249,
+   "by_hand": 552,
+   "by_the_machine": 4,
+   "questions": 619,
+   "questions_by_the_machine": 59,
+   "ties": 1059,
    "hold": 12,
    "do_not_fit": 37,
-   "the_owner_said": 165,
+   "the_owner_said": 168,
    "day": "2026-12-19"
   }
  ],
@@ -339,7 +339,7 @@
   "F.watch.teaching_with_devices": "partial",
   "F.watch.children_and_devices": "partial",
   "F.watch.natural_behaviour_with_a_person": "partial",
-  "F.watch.machines_that_befriend": "nothing",
+  "F.watch.machines_that_befriend": "partial",
   "F.watch.what_dancing_does": "nothing",
   "A5": "partial",
   "A13": "partial",
@@ -680,7 +680,7 @@
   "A10": "partial",
   "A11": "paper",
   "A12": "partial",
-  "O5": "kept",
+  "O5": "partial",
   "O11": "kept",
   "O12": "kept",
   "O13": "partial",
@@ -1105,7 +1105,7 @@
   "X.chair.wheelchair_dancer": "partial",
   "X.chair.deaf_learner": "partial",
   "X.chair.blind_learner": "partial",
-  "X.chair.keeper_of_a_tradition": "nothing",
+  "X.chair.keeper_of_a_tradition": "partial",
   "X.chair.musician_of_the_style": "nothing",
   "X.chair.ethnomusicologist": "nothing",
   "X.chair.competitive_dancer": "nothing",
@@ -1221,7 +1221,7 @@
   "X15.18": "paper",
   "R18": "nothing",
   "K12": "partial",
-  "N.stage.for_whom": "partial",
+  "N.stage.for_whom": "nightly",
   "N.stage.choices": "partial",
   "N.hole.J27": "gap",
   "N.open.44": "gap",
@@ -1275,14 +1275,14 @@
   "T.topic.dance_and_sleep": "partial",
   "T.topic.dance_and_how_a_person_sees_themselves": "partial",
   "T.topic.what_keeps_people_from_dancing": "nothing",
-  "T.topic.a_first_step_for_a_person_who_does_not_move": "nothing",
-  "T.topic.moving_in_a_heavy_body": "nothing",
-  "T.topic.speaking_without_pressure": "nothing",
-  "T.topic.one_habit_opens_the_door_to_others": "nothing",
+  "T.topic.a_first_step_for_a_person_who_does_not_move": "partial",
+  "T.topic.moving_in_a_heavy_body": "partial",
+  "T.topic.speaking_without_pressure": "partial",
+  "T.topic.one_habit_opens_the_door_to_others": "partial",
   "T.topic.dance_and_the_muscles": "partial",
   "T.topic.dance_and_the_brain": "partial",
   "T.topic.dance_and_good_mood": "partial",
-  "T.topic.dancing_and_feeling_less_alone": "nothing",
+  "T.topic.dancing_and_feeling_less_alone": "partial",
   "T.topic.moving_in_place_of_a_screen_that_holds": "partial",
   "T.topic.a_passion_that_is_good_and_one_that_holds": "partial",
   "T.topic.when_moving_itself_becomes_a_compulsion": "partial",
@@ -1327,7 +1327,14 @@
   "P6.2": "nothing",
   "P6.3": "nothing",
   "N.hole.J37": "gap",
-  "P5.m1": "unknown"
+  "O5.2": "paper",
+  "O5.3": "partial",
+  "X15.23": "paper",
+  "N.hole.J38": "gap",
+  "P5.m1": "unknown",
+  "T12.m1": "unknown",
+  "T12.m2": "unknown",
+  "E5.m1": "unknown"
  },
  "moved": [
   {
@@ -4262,6 +4269,118 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "F.watch.machines_that_befriend",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "O5",
+   "how": "worse",
+   "from": "kept",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X.chair.keeper_of_a_tradition",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.stage.for_whom",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "T.topic.a_first_step_for_a_person_who_does_not_move",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "T.topic.moving_in_a_heavy_body",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "T.topic.speaking_without_pressure",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "T.topic.one_habit_opens_the_door_to_others",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "T.topic.dancing_and_feeling_less_alone",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "O5.2",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "O5.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X15.23",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.hole.J38",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "T12.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "T12.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "E5.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }
