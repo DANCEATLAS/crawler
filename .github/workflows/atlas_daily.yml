@@ -26,6 +26,10 @@ on:
         default: ""
 permissions:
   contents: write
+  # 19 December 2026: lets the run's own token ask GitHub Models (pipeline/outside.py: two short questions a night to a model that is not of the maker the night works with).
+  # Free and rate-limited for every account; paid use begins only if the account's owner opts in in GitHub's billing settings (the owner's rule: nothing paid is switched on).
+  # A request over the free limit is refused, not charged.
+  models: read
 concurrency:
   group: atlas-pipeline
   cancel-in-progress: false
@@ -128,6 +132,9 @@ jobs:
           # The open index of scholarship (OpenAlex) is asked one question a dance. It answers without a key on a small free allowance counted by
           # address; a free key raises the allowance tenfold. The secret is the owner's to create or not: unset, the line below gives an empty value.
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          # The run's own token under a name of its own, for pipeline/outside.py only: it goes into the header of a question and never into a record or a log.
+          # pipeline_state/spending_policy.json ("outside_minds") allows the asking and can switch it off.
+          GITHUB_MODELS_TOKEN: ${{ github.token }}
           WITNESS_MAX_MINUTES: "30"
           # teaching research for the Best Dance Friend (BDF_TEACHING_SYSTEM.md): lessons watched a day for HOW the teacher teaches
           # (one free video call each, read together with the public comments; BASICS_SHARE of them teach what every dance shares),
