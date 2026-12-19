@@ -93,9 +93,13 @@ VERSION = 4          # 2: shared wording holds nothing; "otherwise" means cannot
 SHARED_RUN = 8
 AGAIN_HOURS, CONTROL_AGAIN_DAYS, REFRESH_DAYS, NOTHING_AGAIN_DAYS, NO_STUDIES_AGAIN_DAYS = 6, 7, 180, 60, 30
 STUDIES_API, STUDIES_A_DANCE, STUDY_CHARS = "https://api.openalex.org/works", 5, 3000
-STUDY_WORDS = ("dance", "danza", "danse", "baile", "tanz", "dança", "tari", "dans", "taniec", "танец")
+# 19 December 2026: "dans" was among these, the word for dance in Dutch, Turkish and the Scandinavian languages, and the French word for "in". Asked of an archive of
+# French research, it made every French work that names anything called like a dance a work on the dance: a paper on a web server for "apache", one on the heart for
+# "galop", one on a robot for "robot" (read by eye in the titles of two nights: most of 117 works from that archive).
+STUDY_WORDS = ("dance", "danza", "danse", "baile", "tanz", "dança", "tari", "taniec", "танец")
 DANCE_WORDS = ("dance", "dances", "dancing", "danced", "dancer", "dancers", "danza", "danzas", "baile", "bailes", "danse", "danses", "tanz", "tänze", "dança", "danças",
                "ballo", "balli", "dans", "taniec", "tanec", "ples", "tánc", "танец", "танца", "танцы", "χορός", "χορού", "χοροί", "tari", "tarian", "oyun", "رقص", "नृत्य")
+FRENCH = frozenset(("le", "la", "les", "des", "une", "est", "et", "du", "que", "pour", "sur", "avec", "cette", "aux", "nous", "sont"))     # three of these in a text: it is French
 MAIN_CHARS, OTHER_CHARS, QUOTE_CHARS, MAX_PAIRS = 16000, 8000, 320, 16
 YEAR = re.compile(r"(?<!\d)(1[0-9]{3}|20[0-2][0-9])(?!\d)")
 SAID = {"encyclopedia": "the encyclopedia", "register": "the heritage register", "book": "a digitised book (passages around the dance's name)", "site": "a site",
@@ -244,7 +248,11 @@ def speaks_of(text, names):
     the name: a garment, a piece of music, a town."""
     t = " " + _vnorm(text) + " "
     named = any(len(_vnorm(n)) >= 4 and (" " + _vnorm(n) + " ") in t for n in names)
-    return named and bool(set(t.split()) & {_vnorm(w) for w in DANCE_WORDS})
+    words = set(t.split())
+    found = words & {_vnorm(w) for w in DANCE_WORDS}
+    if found == {"dans"} and len(words & FRENCH) >= 3:      # in a French text "dans" is "in": a French text on a dance says "danse"
+        return False
+    return named and bool(found)
 
 
 def _phrase(name):

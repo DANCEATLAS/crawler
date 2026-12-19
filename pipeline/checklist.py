@@ -48,6 +48,8 @@ RANK = {"unknown": 0, "nothing": 0, "gap": 0, "paper": 1, "partial": 2, "nightly
 MOVES_KEPT = 600
 WHOLE = "VISION_AND_LIST.md"                              # the page made to be read in full at the start of every session (rule 19 of the ledger)
 WHOLE_LIMIT = 80000                                      # characters. Chosen by a session on 16 December 2026 from that day's page: what a session reads at its start and still has room to work in
+LINE_ON_THE_PAGE = 170                                   # characters of one line's text on that page. 19 December 2026: the page had grown from 71,000 to 81,600 characters in three days, past the limit above;
+                                                         # 59 of 549 lines were longer than this, and their tails were 2,700 characters. The limit was not raised: the page gives every line, and the tail of a long one is in CHECKLIST.md
 
 
 def moves(before, lines, day):
@@ -754,6 +756,14 @@ def markdown(doc, lines, pic, detail, faults, day):
     return "\n".join(w).rstrip() + "\n"
 
 
+def headline(text):
+    """A line as the page gives it: whole, or its first LINE_ON_THE_PAGE characters cut at a word. Every line is on the page; the long tail of a long line is in CHECKLIST.md."""
+    text = str(text or "")
+    if len(text) <= LINE_ON_THE_PAGE:
+        return text
+    return text[:LINE_ON_THE_PAGE].rsplit(" ", 1)[0].rstrip(",;:( ") + " …"
+
+
 def whole(doc, lines, pic, detail, day):
     """What the product is for, and every line kept by hand with its state, on one page made to be read IN FULL at the start of every session.
 
@@ -806,6 +816,19 @@ def whole(doc, lines, pic, detail, day):
         for x in links[:10]:
             add("- **%s** %s (%d parts of the launch rest on it)" % (x["id"], x["says"], x["the_launch_rests_on_it_in"]))
         add("")
+    if detail.get("road"):
+        add("## The road from crumbs to the agent")
+        add("")
+        add("_Counted every night by `places` from the map kept by hand (`pipeline_state/places.json`). An answer to the owner says these four first (rule 14)._")
+        add("")
+        for n, says in enumerate(detail["road"]):
+            add("%d. %s" % (n + 1, says))
+        add("")
+    if detail.get("walls"):
+        add("**The walls, and whose each is to move**")
+        for wall in detail["walls"]:
+            add("- %s _%s_" % (wall.get("wall"), str(wall.get("whose") or "").capitalize()))
+        add("")
     add("## What moved in the last seven days")
     add("")
     add(", ".join("%s: %d" % (how, n) for how, n in (pic.get("moved_in_the_last_7_days") or {}).items()) or "nothing")
@@ -829,7 +852,8 @@ def whole(doc, lines, pic, detail, day):
     add("")
     add("## Every line kept by hand (%d), by domain" % len(by_hand))
     add("")
-    add("`[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known.")
+    add("`[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. "
+        "A line longer than %d characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole." % LINE_ON_THE_PAGE)
     add("")
     for d in doc.get("domains") or []:
         theirs = sorted((l for l in by_hand if l.get("domain") == d.get("id")), key=lambda l: natural(l["id"]))
@@ -837,7 +861,7 @@ def whole(doc, lines, pic, detail, day):
             continue
         add("### %s. %s (%d lines: %d work, %d in part, %d do not)" % ((d.get("id"), d.get("name"), len(theirs)) + three(theirs)))
         for l in theirs:
-            add("%s- %s **%s** %s" % ("  " * max(0, min(4, int(l.get("depth") or 1) - 1)), box(l), l["id"], l["text"]))
+            add("%s- %s **%s** %s" % ("  " * max(0, min(4, int(l.get("depth") or 1) - 1)), box(l), l["id"], headline(l["text"])))
         add("")
     add("## The lines the machine counts (%d), by kind" % len(counted))
     add("")
@@ -853,7 +877,7 @@ def whole(doc, lines, pic, detail, day):
 
 
 def run(root="."):
-    from .common import Report, today
+    from .common import Report, jload, today
     rep = Report("checklist")
     day = today()
     doc = jread(os.path.join(root, *SOURCE))
@@ -917,6 +941,8 @@ def run(root="."):
     if strip(old) != strip(text):
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(text)
+    detail["road"] = (jload(os.path.join(cat, "places.json"), {}) or {}).get("the_road_in_words") or []        # the road from crumbs to the agent, counted by `places` (19 December 2026)
+    detail["walls"] = (jload(os.path.join(root, "pipeline_state", "places.json"), {}) or {}).get("the_walls") or []
     page = whole(doc, lines, pic, detail, day)               # the page made to be read in full (rule 19 of the ledger)
     path = os.path.join(root, WHOLE)
     try:

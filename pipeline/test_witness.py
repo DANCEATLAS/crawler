@@ -237,6 +237,11 @@ class Scholarship(unittest.TestCase):
         self.assertEqual(("%22Abaku%C3%A1%22%20AND%20%28dance%20OR%20danza" in asked[1], "tari" in asked[1], "q=%22Abaku%C3%A1%22+AND+%28dance+OR" in asked[2], "search=%22Abaku%C3%A1%22+AND+%28dance+OR+dancing%29" in asked[3]), (True,) * 4)
         # by rule: the dance named with a word for dancing, in any of its names; a text about what shares the name is not kept
         self.assertEqual([W.speaks_of(t, ["Bolero"]) for t in ("Ravel wrote his Bolero in 1928 for orchestra", "Le boléro est une danse espagnole à trois temps", "The bolero jacket and the dance of fashion")], [False, True, True])
+        # 19 December 2026: in French "dans" is "in". A French work that names something called like a dance is not a work on the dance (a paper on a web server was kept for
+        # "apache"); a French work on a dance says "danse"; and in Dutch "dans" is the dance. The indexes are no longer asked for "dans" at all
+        self.assertEqual([W.speaks_of(t, ["Apache"]) for t in ("Nous mesurons la charge du serveur Apache dans une grappe et les temps de réponse pour les requêtes",
+                                                               "La danse apache est née dans les bals de Paris", "De apache is een dans uit Parijs")], [False, True, True])
+        self.assertNotIn("dans", W.STUDY_WORDS)
 
     def test_each_index_is_read_in_its_own_shape_and_the_works_are_taken_one_from_each_in_turn(self):
         long = self.LONG

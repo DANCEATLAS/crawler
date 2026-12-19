@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "witness", "crossref", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "checklist_work", "checklist", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "witness", "crossref", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
 
 def stages_of(stage):
@@ -143,6 +143,10 @@ def main(argv=None):
                 from . import returns; results[st] = returns.run()
             elif st == "watch":            # 13 December 2026: one question a night about the world outside, to a free model that searches; a reading with its addresses, never a fact
                 from . import watch; results[st] = watch.run()
+            elif st == "places":           # 19 December 2026: the map of every place where knowledge about dances lives (kept by hand), counted; the open places that have an address are asked whether they answer the night; the road from crumbs to the agent in four links. No model
+                from . import places; results[st] = places.run()
+            elif st == "outside":          # 19 December 2026: the brief any outside mind can read, written from the machine's own files; and two questions a night to a model of another maker, through the repository's own free service. Candidates, never the truth
+                from . import outside; results[st] = outside.run()
             elif st == "checklist_work":   # 13 December 2026: the list works on itself: lines gone over, a document read, candidates judged, by two different models with a control
                 from . import checklist_work; results[st] = checklist_work.run()
             elif st == "checklist":        # 13 December 2026: every element BDF and Dance Atlas depend on, as one list; what exists and has no line, the ties, what a session left undone
