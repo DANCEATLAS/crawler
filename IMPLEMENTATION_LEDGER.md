@@ -1008,3 +1008,26 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Not run on the service when this was written.** The dossier was counted on the working copy with the stage's own code. The three indexes that ask for no key had not been asked from the night's machines. 462 tests.
 
 **The same day, after the first run** (pull request 104; `LEDGER.md`, open item 50, has the reading by eye). atlas_daily 134 by hand at 10:24 UTC, after pull request 103 was merged as `d34523d`: `witness,crossref,dossier,returns,checklist,door`, two and a half minutes, no error (commit `431dbae`). The three indexes that ask for no key answered for all twelve dances; 45 works were read against; none of their sentences stated a statement of a profile. `pipeline/witness.py`: a reading keeps the title of each work it read against. The list: A11.7 and A11.20 raised to "in part", each with what shows it; notes on X1.2, X1.6, X1.7. The order of what is not built changed: the reader of crumbs first. 462 tests.
+
+## 19 December 2026, 12:18: the road from crumbs to the agent; the map of places; a mind from outside; the candidates judged (pull request 105)
+
+**The owner** (in full in `PRODUCT_VISION.md` under this date; the short form is point 13 at the head of `LEDGER.md`): the update of 17 December did not let him see his next mission; he wants to feel absolute control of the road from crumbs to one body of evidence and from it to the agent; he does not know where the assistant's walls are; a package of active behaviour, as one reel passes to the next; other AI platforms to say where the work misses; "a way in which you improve yourself"; the strategic level.
+
+**Read first, in full** (rule 19): `VISION_AND_LIST.md`; then the records of the two nights since (no error on either). What he asked for again already stood on the list as not working: an answer from outside (X8.4, since 13 December), candidates judged (X8.7), the feed (R1), the reader of crumbs (X1.6).
+
+**Built.**
+- `pipeline_state/places.json` (kept by hand): 75 places where knowledge about dances lives, in 15 kinds, each with its state; the nine walls with whose each is to move.
+- `pipeline/places.py` (stage `places`, every night after `watch`, no model): refuses a map that contradicts itself; asks the ten open places that have an address one question each; counts the road in four links; writes `public/catalog/places.json` and `pipeline_state/places_asked.json`. `pipeline/checklist.py` puts the road and the walls at the top of `VISION_AND_LIST.md`.
+- `pipeline/outside.py` (stage `outside`, every night after `checklist`): writes `OUTSIDE_BRIEF.md`; when `pipeline_state/spending_policy.json` ("outside_minds") allows and the run's own token is given (`GITHUB_MODELS_TOKEN`, workflow permission `models: read`), asks a model that is not of the night's maker two questions, the makers by turns; keeps what is named in `pipeline_state/outside.json` as candidates. The token goes into a header and into no file.
+- `pipeline_state/redteam_judged.json`: the 33 candidates judged, for the first time.
+- `pipeline/witness.py`: the indexes are not asked for "dans"; a French text in which "dans" is the only word for dancing does not speak of a dance.
+- `pipeline/purpose.py`: his words of the day (`the_feed`; control of the whole road; other minds; an answer he can steer by) and what they ask.
+- `pipeline/returns.py`, `pipeline/door.py`, `pipeline/run.py`, `pipeline/selftest.py`, `.github/workflows/atlas_daily.yml`: wired.
+
+**The list.** Message 154 with W156 to W165; Q8 and Q9. New lines: A19 with A19.1 to A19.5, X10.8, O5.1, R1.1, R1.2, R5.3, X8.4.1 to X8.4.3, C2.1, P4.1.1, P5.1, P6.1 to P6.3; bound lines for the two stages, the holes J34 to J36 and open item 51. X8.7 raised to "in part" with what shows it. Rule 14 amended: an answer he can steer by.
+
+**The page read in full.** It had grown from 71,000 to 81,600 characters in three days and passed the limit a session chose for it (80,000). The limit stayed: `pipeline/checklist.py` now gives each line on the page by its first 170 characters, cut at a word; every line is still on the page, and `CHECKLIST.md` has each whole. 77,700 characters on the working copy.
+
+**Checks.** 473 tests, under UTC and under Asia/Tokyo. The stages `places` (without asking), `checklist`, `outside` (without a token), `returns` rehearsed on a copy: no error; the brief is 21,000 characters; `OUTSIDE_BRIEF.md` is on the list of documents before the night writes it (the self-test of the next night would have failed otherwise). What the tests cannot show: whether the ten open places answer the night's machines, and whether GitHub Models answers a run of this repository. Both are read after the first run.
+
+**Not built, in order:** `LEDGER.md`, open item 51.

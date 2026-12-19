@@ -2,6 +2,29 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models or launch; Lovable builds only as the prepared batches of `LOVABLE_BATCHES.md` (owner, 21 November).
 
+## Owner update — 19 December 2026: control of the whole road; the feed; other minds
+
+**12:18, translated from Hebrew.** The parts in quotation marks are his words; the rest is shortened.
+
+The update of 17 December "is not an update that helps me much to understand where I want to take the next mission". He understood what was written, "but I do not infer from it the next stage for me, the next mission".
+
+"I want to feel that there is absolute control of the concept of turning crumbs into one piece, and I want to feel absolute control that you command all the available sources that have information in them, and that you know how to take the information out of all these sources, and you know how to consolidate everything into one body of evidence from which one can go quickly to the next stage, of the agent, the PDF that works with the client on the dance. This is critical, and I do not know where your barriers are and where you do good work and where you do not do good work. That you tell me what you do and do not do, we already talked about this in the past, does not help me much." He has to keep talking "at a more philosophical level", and says so with regret, "because I do not know how far you can take a philosophy and break it down now into the thousands of actions, or tens of thousands of actions, that we need for the product to happen".
+
+A package of active behaviour, which he is not sure can be built now: "something that makes people react, talk to you, send messages to people on other platforms; to create the most convincing interaction, for a conversation that does not require the client to be the one who starts the conversation". BDF demonstrates dances itself, shows films, dress, history, interesting facts. It "all the time creates some trigger, exactly as the reel passes to the next reel". It presents a dance style, talks about it, and repeats, "exactly as the reel repeats itself; and then when the client says something, when the client makes some movement, you pass to something else". "You learn to recognise where the client is in fact interested, and where the client connects and makes contact with the PDF." "You need to infer this now into all the actions and ideas of how it is done."
+
+"It could be that you also need to break into other platforms; break in, I am not talking here about hacking or anything like that: to work with other AI platforms, that will give you more information: where you are missing, where more actions have to happen. And of course you work all the time into the checklist, so that every AI you connect with understands absolutely what we are looking for." "What I ask is that we have a way in which you improve yourself." "I am looking for the most comprehensive thing that will give us the chance to succeed."
+
+"The world is full of people who are going to make things that will sell people to unhealthy things. We are trying to do something that is healthy." "Chances of success of 100%; this product is 100%." "I ask you now to do all the processes so that this thing happens, and to reach the strategic level of how you operate, so that you can conduct yourself with me in a way that is maximal: not for me, but to help the human race and planet Earth."
+
+**What the session draws from it** (the lines are in `CHECKLIST.md`):
+
+- **The road has four links, and each is counted every night**: the places where knowledge about dances lives (A19), what is taken from each (A19.3), the one body of evidence (X1.9, X7), and the handing to an agent (A10, L7). Until this day there was no map of the places (`VULNERABILITIES.md`, J36).
+- **An answer he can steer by** (O5.1; `LEDGER.md`, rule 14): the four links, the wall and whose it is to move, and his next mission as options with what each costs.
+- **The walls are written** (X10.8): nine, each with whose it is to move. Two are his to move: the assistant works only when he writes, and reaches the repository only through his open browser.
+- **Minds from outside** (X8.4.1 to X8.4.3): a model of another maker is asked every night; a brief any AI can read is written every night; he can carry it to other platforms. What a mind from outside names is a candidate.
+- **The feed** (R1.1, R1.2, R5.3): his words are entered as he said them. What a review of 2026 names as the exposure in the short-film platforms (the personal choice of the next film, no stopping point, the speed) is what he asks of BDF. What tells BDF's feed from a reel is built and shown: the body moves, each thing ends in something the person does, BDF brings the end of the visit, and the next thing is chosen by what serves the person.
+- **His hundred per cent is written as his.** The work does not rest on it (X15.19).
+
 ## Owner update — 17 December 2026: what comes first; certainty by cross-references
 
 One message, 11:54, in Hebrew (translated). The short form, and what it asks of the work, is at the head of `LEDGER.md` (point 11; open item 49).

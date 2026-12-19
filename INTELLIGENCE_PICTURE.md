@@ -188,3 +188,15 @@ All three indexes that ask for no key answered the night's machines. For twelve 
 3. **The reader of a lesson is not told either**, and the reader that knows a name is tested with a film shown under another dance's name (X1.8).
 4. **Kinds of source never asked**: old encyclopedias and books already transcribed; digitised newspapers; the national inventories of heritage; museums' objects; films in which a person talks about a dance without teaching it; the words of whole lessons.
 5. **A source's record** (rule 12 above), and the grade of every statement in the dance's own file and in the mentor's small file (the list, X7).
+
+## The map of places (19 December 2026)
+
+The owner, that day: "absolute control that you command all the available sources that have information in them, and that you know how to take the information out of all these sources".
+
+The table of families above was written on 30 November from general knowledge, and nothing measured it. It is now kept as data, place by place: `pipeline_state/places.json` (by hand), counted every night by `pipeline/places.py` into `public/catalog/places.json`. A place has one of five states: the night reads it; it is free to read and not read; it waits for a step of the owner's; it is closed, with why; it was never asked. For a place that is read, the map says what is taken: what the place says, or only a check against a profile, a look, a measure.
+
+**Counted on the day it was written:** 75 places in 15 kinds. The night reads 19. From 10 of them what the place says is taken; 4 (the three indexes of scholarship and the digitised books) are read only for whether they state what a profile already states; 5 are looked at or measured. 17 are free to read and not read; 13 were never asked; 6 wait for a free account or key; 20 are closed. 54 of the 75 states were written from general knowledge and checked against nothing.
+
+**The road in four links**, written by the same stage every night and put at the top of the page every session reads: the places; the taking; the one body (from `dossier.json`); to the agent (the small ready files, whether they carry a grade, whether any agent was given the door).
+
+**What this changes in the order.** The reader of crumbs stays first: it is the second link, and the map shows it from the other side (nothing of what scholarship and books say is taken). After it, the open places are wired in one by one, those that answered the night's machines first. A place that a mind from outside names (`pipeline/outside.py`) is a candidate until a session has looked at the place itself.
