@@ -183,6 +183,8 @@ def _run():
     from . import test_crossref                                       # 7 December 2026, rule 12: witnesses compared by rule
     from . import test_witness                                        # 17 December 2026, rule 12: what a profile states in words is read against the dance's other sources; two readers, two controls; the same encyclopedia holds nothing
     from . import test_dossier                                        # 17 December 2026: the dossier counted: which kinds of source speak of each subject of a dance; a film whose reader was told the profile is no second kind
+    from . import test_places                                         # 19 December 2026: the map of every place where knowledge about dances lives; a map that contradicts itself is refused; the road in four links
+    from . import test_outside                                        # 19 December 2026: a model of another maker asked every night, only when the spending policy allows; what it names is a candidate; the token reaches no file
     from . import test_moves                                          # 7 December 2026: the words of movement teachers of different dances share
     from . import test_canon                                          # 7 December 2026: the music of a style and the beat of a recording
     from . import test_experience                                     # 7 December 2026: the drill counts every line of the scene, made or not
@@ -190,6 +192,6 @@ def _run():
     from . import test_bundle                                         # 2 December 2026: near, survival and the bundle, made by rule
     from . import test_music                                          # 2 December 2026: a named recording is looked up, never invented
     suite = unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromModule(module) for module in (test_foundation, test_progress_digest, test_activation, test_readiness_research, test_spending, test_engine, test_teaching, test_door,
-                                                                                                      test_footage, test_pictures, test_crawler_lessons, test_steps, test_identity, test_restriction, test_tradition, test_music, test_bundle, test_free_music, test_experience, test_canon, test_moves, test_crossref, test_witness, test_dossier, test_teaching_music, test_music_orders, test_person, test_redteam, test_checklist, test_checklist_work, test_watch, test_screen, test_returns, test_shield, test_craft, test_fit, test_for_whom, test_purpose, test_choices))
+                                                                                                      test_footage, test_pictures, test_crawler_lessons, test_steps, test_identity, test_restriction, test_tradition, test_music, test_bundle, test_free_music, test_experience, test_canon, test_moves, test_crossref, test_witness, test_dossier, test_places, test_outside, test_teaching_music, test_music_orders, test_person, test_redteam, test_checklist, test_checklist_work, test_watch, test_screen, test_returns, test_shield, test_craft, test_fit, test_for_whom, test_purpose, test_choices))
     result = unittest.TextTestRunner(verbosity=1).run(suite)
     return {"counters": {"failures": len(fails) + len(result.failures) + len(result.errors)}}

@@ -171,7 +171,8 @@ class Run(Base):
 
     def test_a_page_too_long_to_be_read_in_full_is_said(self):
         # the rule that the list is read first, all of it, stood from 13 December while CHECKLIST.md grew to 325,000 characters (X15.21)
-        doc = source([line("L0", "L")] + [line("T%d" % n, "T", "nothing", "a line of the mentor " + "that is long " * 40) for n in range(1, 200)])
+        # (19 December 2026: a long line is given on the page by its first 170 characters, so it takes more lines than before to pass the limit)
+        doc = source([line("L0", "L")] + [line("T%d" % n, "T", "nothing", "a line of the mentor " + "that is long " * 40) for n in range(1, 600)])
         root = self.folder(**{"pipeline_state/checklist.json": doc})
         rec = C.run(root)
         self.assertGreater(rec["counters"]["page_read_in_full_characters"], C.WHOLE_LIMIT)
@@ -240,6 +241,10 @@ class TheRealList(Base):
         # it opens with what the product is for, and it is not counted among the documents a session has to read for the list
         self.assertLess(page.index("## What it is for"), page.index("## Every line kept by hand"))
         self.assertNotIn(C.WHOLE, C.World(ROOT).documents)
+        # 19 December 2026: the page had passed its limit. The limit stayed; a long line is given by its first words, cut at a word, and every line is still on the page
+        long = "The beat for a learner who does not hear " * 8
+        self.assertEqual((C.headline("A short line"), len(C.headline(long)) <= C.LINE_ON_THE_PAGE + 2, C.headline(long).endswith(" …"), C.headline(long)[:-2] in long), ("A short line", True, True, True))
+        self.assertTrue(all("**%s** " % i in page for i, l in self.lines.items() if not l.get("bound") and not l.get("machine")))
 
     def test_everything_the_owner_said_is_carried_by_a_line_and_the_protocol_is_there(self):
         self.assertGreaterEqual(len(self.doc["the_owner_said"]), 100)

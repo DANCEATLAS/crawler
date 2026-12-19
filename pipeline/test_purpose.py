@@ -11,7 +11,15 @@ class Purpose(unittest.TestCase):
     def test_the_purpose_says_what_bdf_is_and_what_it_is_not(self):
         self.assertEqual(SAID_ON, "2026-12-16")
         self.assertEqual(list(PURPOSE), ["said_by", "it_is_not", "the_time_it_is_made_for", "what_bdf_is", "what_one_process_does", "why_dance", "what_dancing_does_in_his_words",
-                                         "how_bdf_comes_to_know_a_person", "how_bdf_is_with_a_person", "how_it_is_worked_on", "what_comes_first", "what_this_asks", "read_more"])
+                                         "how_bdf_comes_to_know_a_person", "how_bdf_is_with_a_person", "the_feed", "how_it_is_worked_on", "what_comes_first", "what_this_asks", "read_more"])
+        # 19 December 2026, 12:18: BDF leads, as one reel passes to the next, and passes to something else when the person moves; control of the whole road from crumbs to
+        # the agent; other minds say where the work misses; an answer he can steer by. And what his words ask: the pull of a reel without what in a reel harms
+        feed = " ".join(PURPOSE["the_feed"])
+        self.assertTrue(all(words in feed for words in ("does not require the client to be the one who starts it", "exactly as the reel passes to the next reel", "exactly as the reel repeats itself",
+                                                        "makes a movement, it passes to something else", "where the person is in fact interested", "something that is healthy")))
+        self.assertTrue(any("absolute control of the concept of turning crumbs into one piece" in line and "one body of evidence" in line for line in PURPOSE["what_comes_first"]))
+        self.assertTrue(any("a way in which you improve yourself" in line for line in PURPOSE["how_it_is_worked_on"]) and any("one he can steer by" in line for line in PURPOSE["how_it_is_worked_on"]))
+        self.assertTrue(any("What in a reel harms has to be named and left out" in line for line in PURPOSE["what_this_asks"]) and any("does not rest on it" in line for line in PURPOSE["what_this_asks"]))
         # 17 December 2026, 11:54: what is human comes first (the dance styles and the knowledge around them; teaching: a positive image, a specific dance), joined into a view of
         # the world and made certain by cross-references; the active conversation leans on the field and goes on only where it takes no resources
         first = " ".join(PURPOSE["what_comes_first"])

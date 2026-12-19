@@ -216,6 +216,24 @@ def measure(root=".", today=None):
                        % (two, bare, compared, held, dances, alone, one_family, told),
             two >= 50 and bare * 2 > two, subjects_two_kinds_speak_of=two, of_those_nothing_compares=bare, subjects_compared=compared, subjects_held=held, dances_known_by_words_alone=alone,
             of_them_from_texts_of_one_family=one_family, dances_whose_only_film_reader_was_told=told)
+    # the map of places (19 December 2026): weak while more places stand open and unread, or never asked, than the night reads
+    c = _c(last, "places")
+    if c:
+        on, read, opn, his, closed, never, taken, less, files, graded, agents = (int(c.get(k) or 0) for k in (
+            "places_on_the_map", "places_read", "places_open", "places_his", "places_closed", "places_unknown", "places_read_whose_words_are_taken",
+            "places_read_and_only_checked_looked_at_or_measured", "dances_with_a_small_ready_file", "small_files_with_a_grade", "agents_ever_given_the_door"))
+        put("places", "of %d places where knowledge about dances lives, the night reads %d (what the place says is taken from %d; %d are only checked, looked at or measured); %d are free to read and not read, "
+                      "%d wait for the owner, %d are closed, %d were never asked; %d dances have a small file for an agent, %d of those files carry a grade on what they state, and %d agents were ever given the door"
+                      % (on, read, taken, less, opn, his, closed, never, files, graded, agents),
+            opn + never > read or not agents, places_on_the_map=on, read=read, what_they_say_is_taken=taken, only_checked_looked_at_or_measured=less, open_and_not_read=opn, waiting_for_the_owner=his,
+            closed=closed, never_asked=never, small_files=files, small_files_with_a_grade=graded, agents_ever_given_the_door=agents)
+    # a mind of another maker (19 December 2026): weak when nothing answered, and while what it named waits for a session
+    c = _c(last, "outside")
+    if c:
+        put_q, answered, named, wrong, waiting = (int(c.get(k) or 0) for k in ("questions_put_to_an_outside_mind", "questions_answered", "things_named_as_missing", "states_said_to_be_wrong", "answers_waiting_for_a_session"))
+        put("outside", "%d questions were put to a model of another maker and %d were answered; it named %d things as missing and said %d states of the map are wrong; %d of what outside minds named waits for a session to judge"
+                       % (put_q, answered, named, wrong, waiting),
+            not answered or waiting >= 30, questions_put=put_q, questions_answered=answered, named_as_missing=named, states_said_to_be_wrong=wrong, waiting_for_a_session=waiting)
     c = _c(last, "moves")
     if c:
         n, d, w = int(c.get("steps_named") or 0), int(c.get("different_names") or 0), int(c.get("words_shared_by_five_dances") or 0)
