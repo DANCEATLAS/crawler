@@ -16,6 +16,8 @@ A package of active behaviour, which he is not sure can be built now: "something
 
 "The world is full of people who are going to make things that will sell people to unhealthy things. We are trying to do something that is healthy." "Chances of success of 100%; this product is 100%." "I ask you now to do all the processes so that this thing happens, and to reach the strategic level of how you operate, so that you can conduct yourself with me in a way that is maximal: not for me, but to help the human race and planet Earth."
 
+**13:30 the same day, translated from Hebrew** (his answer to the reply that ended in three options). "Let us start, first of all, from this: every action that you want me to do, you first say that you cannot do it without me; and the next stage is that you bring the action I need to do to such a state that I do the most focused thing, and you give me a step for how to do it, so that I can get through it easily and immediately." "Put it in again, we have talked about this many times, put it into your mechanism: prepare everything, including the page you want to open, including what you want me to do, including marking it for me on the page, including everything you can do to direct me to do the requested action." Written as rule 7 of `LEDGER.md` and as O5.2 of the list.
+
 **What the session draws from it** (the lines are in `CHECKLIST.md`):
 
 - **The road has four links, and each is counted every night**: the places where knowledge about dances lives (A19), what is taken from each (A19.3), the one body of evidence (X1.9, X7), and the handing to an agent (A10, L7). Until this day there was no map of the places (`VULNERABILITIES.md`, J36).
