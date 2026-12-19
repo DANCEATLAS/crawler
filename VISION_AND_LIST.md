@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 261 | 8 | 185 | 68 |
-| **L0.2** The widest knowledge | partial | 247 | 21 | 85 | 141 |
+| **L0.2** The widest knowledge | partial | 248 | 21 | 87 | 140 |
 | **L0.3** Its behaviour fitted to each person | nothing | 111 | 4 | 29 | 78 |
 | **L0.4** People want to keep using it | nothing | 61 | 2 | 8 | 51 |
 
@@ -93,7 +93,7 @@ The weakest links: the lines where nothing exists that the most of the launch re
 
 _Counted every night by `places` from the map kept by hand (`pipeline_state/places.json`). An answer to the owner says these four first (rule 14)._
 
-1. The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 17 are free to read and are not read; 6 wait for a step of the owner's; 20 are closed; 13 were never asked.
+1. The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 16 are free to read and are not read; 7 wait for a step of the owner's; 20 are closed; 13 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
 3. The one body: of 1351 published dances, 652 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 2972 times, and nothing compares them 2924 times. Of 9003 statements in words, 12 are held by a second kind of source.
 4. To the agent: 208 dances have a small ready file for an agent; 0 of those files carry a grade on what they state; 0 agents were ever given the door.
@@ -101,7 +101,7 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 **The walls, and whose each is to move**
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. _The owner's: regular work for the assistant, once the next wall has moved_
 - The assistant reaches the repository only through the owner's open browser. With the browser closed it can read and think, and change nothing. _The owner's: one connection of the repository, or the browser left open_
-- Every model that reads and writes for the night is small, free, and of one maker: a mistake they share is caught by nobody. _The assistant's: a model of another maker criticises every night; the readers are unchanged_
+- Every model that reads and writes for the night is small, free, and of one maker: a mistake they share is caught by nobody. _The assistant's and the owner's: a brief for other ais is written every night; asking one by itself needs a free key_
 - The night cannot search the web: it reads only places wired in by hand, and never finds a place nobody thought of. _Nobody's without money; a session searches, and a mind from outside names places_
 - The short-film platforms, where most of what is shown and said about dances now lives, have no lawful free door for a machine. _The platforms'; later the community brings what a machine may not take_
 - No instrument here sees movement: a film is described in words by a model, and no body's path is measured. _The technology's and the rights'_
@@ -111,7 +111,12 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 70, worse: 12, new: 297, gone: 14
+better: 73, worse: 14, new: 298, gone: 14
+- worse: **X8.4.1** from paper to nothing (2026-12-19)
+- better: **A19.4** from paper to partial (2026-12-19)
+- better: **A19.1** from paper to partial (2026-12-19)
+- better: **N.stage.outside** from unknown to partial (2026-12-19)
+- worse: **N.stage.places** from nightly to partial (2026-12-19)
 - better: **X8.7** from nothing to partial (2026-12-19)
 - better: **T.topic.dance_and_good_mood** from nothing to partial (2026-12-18)
 - better: **T.topic.dance_and_the_brain** from nothing to partial (2026-12-18)
@@ -127,18 +132,13 @@ better: 70, worse: 12, new: 297, gone: 14
 - better: **T.topic.a_passion_that_is_good_and_one_that_holds** from nothing to partial (2026-12-17)
 - better: **T.topic.moving_in_place_of_a_screen_that_holds** from nothing to partial (2026-12-17)
 - better: **T.topic.dancing_together_and_pain** from nothing to partial (2026-12-17)
-- better: **T.topic.answering_to_another_person** from nothing to partial (2026-12-17)
-- better: **T.topic.bonds_with_one_side_only** from nothing to partial (2026-12-17)
-- better: **X.chair.deaf_learner** from nothing to partial (2026-12-17)
-- better: **A11.20** from paper to partial (2026-12-17)
-- better: **A11.7** from paper to partial (2026-12-17)
 
 ## What waits for a session
 
 - Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 1.
   - **P5.m1** Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction.
 - Candidates of the red team waiting for a judgement: 0.
-- Lines never gone over by a session: 759.
+- Lines never gone over by a session: 760.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -657,7 +657,7 @@ better: 70, worse: 12, new: 297, gone: 14
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 December by a session's search
 
-### A. The library (75 lines: 0 work, 34 in part, 41 do not)
+### A. The library (75 lines: 0 work, 36 in part, 39 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -720,10 +720,10 @@ better: 70, worse: 12, new: 297, gone: 14
   - [ ] **A17.6** Asked in talk: BDF answers 'what is that dance where...' from the library
 - [ ] **A18** A view of the world of the dance styles: the library read across its dances, which families there are, what dances share and what sets each apart, how one leads to …
 - [~] **A19** The map of every place where knowledge about dances lives: for each place whether the night reads it, what is taken from it, and when it is closed, why and whose step …
-  - [ ] **A19.1** The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside the place
+  - [~] **A19.1** The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside the place
   - [ ] **A19.2** Every place on the map is checked against the place itself: its terms for a machine read, one question tried, and the day written
   - [ ] **A19.3** From every place that is read, what the place says is taken: nine of the nineteen places read are only checked against a profile, looked at, or measured
-  - [ ] **A19.4** The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every …
+  - [~] **A19.4** The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every …
   - [ ] **A19.5** A place that a mind from outside or a person names is looked at by a session, and entered on the map with what was found
 - [~] **A2** Dances researched
 - [~] **A3** Dances that may be taught
@@ -734,14 +734,14 @@ better: 70, worse: 12, new: 297, gone: 14
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (691), by kind
+## The lines the machine counts (692), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 144 lines: 0 work, 119 in part, 25 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
-- `hole`: 99 lines: 0 work, 0 in part, 99 do not
+- `hole`: 100 lines: 0 work, 0 in part, 100 do not
 - `ledger`: 82 lines: 0 work, 0 in part, 82 do not
-- `stage`: 46 lines: 28 work, 13 in part, 5 do not
+- `stage`: 46 lines: 27 work, 15 in part, 4 do not
 - `need`: 44 lines: 0 work, 17 in part, 27 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 2 work, 20 in part, 18 do not
@@ -750,4 +750,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 6 in part, 8 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 77475 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 77445 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

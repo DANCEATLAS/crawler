@@ -39,7 +39,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
 | **L0.1** The best teacher | 261 lines | 68 | 185 | 8 | 62 | T2.3, T2.2, T3.8, T3.7, T3.6, T3.4, T6, T6.m2, T6.m1, T12, T11, T14, T15, T16 |
-| **L0.2** The widest knowledge | 247 lines | 141 | 85 | 21 | 151 | V3, X1.9, X1.3, X1.1, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11 |
+| **L0.2** The widest knowledge | 248 lines | 140 | 87 | 21 | 153 | V3, X1.9, X1.3, X1.1, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11 |
 | **L0.3** Its behaviour fitted to each person | 111 lines | 78 | 29 | 4 | 62 | P2, P2.6, P2.5, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P4.1.1, P8, E5 |
 | **L0.4** People want to keep using it | 61 lines | 51 | 8 | 2 | 36 | R1, R1.m1, R1.2, R1.1, R5, R5.2, R5.1, R6, K1, R4, R7.1, R8, R9, R10 |
 
@@ -55,7 +55,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **L1.8** A person's first five minutes succeed with no help | 3 lines | 2 | 1 | 0 | 0 | R4, R13 |
 | **L1.9** The cost of one hour of BDF for one person is known and can be paid from grants | 7 lines | 5 | 0 | 2 | 2 | O3, O1, O2, B9 |
 | **L1.10** The law of the first countries allows it: children, machines that befriend, privacy, music | 27 lines | 20 | 5 | 2 | 10 | C1, C1.m3, C1.m2, C1.m1, C3, C3.m1, C5, C8, C10, C10.m3, C10.m2, C12, D6 |
-| **L1.11** The library is locked in: enough dances stand ready on every line | 43 lines | 13 | 25 | 5 | 47 | X1.9, X1.3, X1.1, X14.2 |
+| **L1.11** The library is locked in: enough dances stand ready on every line | 44 lines | 14 | 25 | 5 | 47 | X1.9, X1.3, X1.1, X14.2 |
 | **L1.12** A written test says when the gate is open, and who decides | 16 lines | 16 | 0 | 0 | 3 | T12 |
 | **L1.13** Reachable by as many people as possible around the world (the owner, 7 December) | 8 lines | 4 | 2 | 2 | 1 | D7, O1 |
 | **L1.14** The body that launches exists: a legal form, names free to use, the few people a launch cannot do without | 5 lines | 5 | 0 | 0 | 3 | O8, O9, O10, K5 |
@@ -64,7 +64,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 *Read from the list's own records every night, with no model (`pipeline/shield.py`). Each number is a question to the session that reads it, never a verdict. The leanings themselves are the lines under X15.*
 
-### The weakest links (183 lines where nothing exists and a part of the launch rests on them; the first 15)
+### The weakest links (184 lines where nothing exists and a part of the launch rests on them; the first 15)
 
 | Line | State | Parts of the product and conditions of the gate that rest on it, directly or through one line between | Lines that need it | Lines under it |
 | --- | --- | --- | --- | --- |
@@ -123,7 +123,7 @@ He is asked only when the work cannot go on without him (O5). What waits is kept
 
 ### Where the night goes
 
-The night feeds 345 lines (counted by the machine and standing at least in part). **30 of them are in the weakest domains** (B, E, K, L, R, F, C, V, W: those where seven lines in ten do not work). In E, L the night feeds nothing.
+The night feeds 346 lines (counted by the machine and standing at least in part). **30 of them are in the weakest domains** (B, E, K, L, R, F, C, V, W: those where seven lines in ten do not work). In E, L the night feeds nothing.
 
 | Domain | Lines | Do not work | Fed by the night | Rose in 30 days |
 | --- | --- | --- | --- | --- |
@@ -138,10 +138,10 @@ The night feeds 345 lines (counted by the machine and standing at least in part)
 | **W** The worlds | 37 | 70% | 8 | 0 |
 | **P** The person | 96 | 69% | 21 | 2 |
 | **D** Devices and platforms | 17 | 65% | 2 | 1 |
-| **N** The machine | 171 | 64% | 49 | 6 |
-| **X** Truth | 129 | 62% | 13 | 12 |
+| **N** The machine | 171 | 63% | 50 | 7 |
+| **X** Truth | 130 | 62% | 13 | 12 |
 | **M** The music school | 90 | 57% | 33 | 0 |
-| **A** The library | 98 | 48% | 17 | 3 |
+| **A** The library | 98 | 46% | 17 | 5 |
 | **O** Money and organisation | 48 | 29% | 2 | 0 |
 | **T** The mentor: how dancing is taught | 256 | 25% | 178 | 33 |
 
@@ -180,7 +180,7 @@ Lines written by hand that are said to work, or to work in part, where nothing i
 - **L.months.10** What takes months: The names and the body: whether "Dance Atlas" and "BDF" are free to use, and the legal form. Not started
 - **L.months.11** What takes months: People: a first circle that tries it and a community take months to gather, and by rule nothing gathers them now
 
-### Ties that can be judged today (139; the first 12)
+### Ties that can be judged today (141; the first 12)
 
 Both ends exist at least in part and nobody wrote what makes the tie hold or why it does not fit. A session, not the machine, writes that.
 
@@ -195,18 +195,18 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 - **X1.2 ↔ A2.** The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py) ↔ Dances researched
 - **F8.1.1 ↔ X1.** The newest studies on the eight subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them ↔ Nothing is put before a person on one witness (rule 12)
 - **P2.2 ↔ P1.** What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ↔ The map of needs: what a person may ask for, and the dances that answer
-- **L0.2 ↔ X1.** The widest knowledge ↔ Nothing is put before a person on one witness (rule 12)
+- **A19.4 ↔ A10.** The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads ↔ The small ready file of each dance, for an agent to answer from at once
 
 ## The picture on 2026-12-19
 
-- **1241 lines**: 549 written by hand, 691 counted by the machine, 1 proposed by the machine and confirmed by a second model. The list grew by 26 since 2026-12-18.
-- **716 do not work, 422 work in part, 103 work.** By state: nightly 71, kept 32, partial 422, unknown 98, nothing 360, paper 96, gap 162.
-- **604 questions nobody has answered** are written on the lines by sessions; 51 more were asked by the machine.
-- **The list works on itself:** 10 nights so far, the last on 2026-12-18; 32 lines gone over, 7 documents read, 17 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 70 lines moved up, 12 fell back, 297 are new, 14 are gone.
+- **1242 lines**: 549 written by hand, 692 counted by the machine, 1 proposed by the machine and confirmed by a second model. The list grew by 27 since 2026-12-18.
+- **714 do not work, 426 work in part, 102 work.** By state: nightly 70, kept 32, partial 426, unknown 97, nothing 361, paper 93, gap 163.
+- **609 questions nobody has answered** are written on the lines by sessions; 51 more were asked by the machine.
+- **The list works on itself:** 10 nights so far, the last on 2026-12-18; 32 lines gone over, 7 documents read, 17 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 73 lines moved up, 14 fell back, 298 are new, 14 are gone.
 - **Ties: 1050 declared. 12 hold, with what made them hold. 37 do not fit. 1001 are open.** In 337 of the open ones a line is ahead of the line it needs. 87 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
-- **759 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 360 are still one line; 98 say nothing of what is not understood.
-- **Documents: 35 in the repository; 9 read for this list, 19 never read for it, 8 made by the machine.** Outside the repository 3 were never read for it.
+- **760 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 360 are still one line; 98 say nothing of what is not understood.
+- **Documents: 36 in the repository; 9 read for this list, 19 never read for it, 8 made by the machine.** Outside the repository 3 were never read for it.
 - **From outside: of the watch's 14 subjects, 0 were answered by a search of the web, 6 are read in studies, and no open index answers 6.** 15 readings of studies are kept, bearing on 10 lines: 1 speak against a line, 0 are about something the list lacks.
 - **Forecasts: 11 made, 0 due.** The next comes due on 2027-02-20.
 - **The red team: 0 candidates wait for a judgement.**
@@ -227,10 +227,10 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 | **W** The worlds | 37 | 16 | 26 (70%) | 8 | 3 | 7 | 0 |
 | **P** The person | 96 | 37 | 66 (69%) | 27 | 3 | 49 | 0 |
 | **D** Devices and platforms | 17 | 12 | 11 (65%) | 4 | 2 | 9 | 0 |
-| **N** The machine | 171 | 18 | 109 (64%) | 29 | 33 | 29 | 0 |
-| **X** Truth | 129 | 71 | 80 (62%) | 44 | 5 | 140 | 0 |
+| **N** The machine | 171 | 18 | 108 (63%) | 31 | 32 | 29 | 0 |
+| **X** Truth | 130 | 71 | 81 (62%) | 44 | 5 | 143 | 0 |
 | **M** The music school | 90 | 25 | 51 (57%) | 37 | 2 | 6 | 0 |
-| **A** The library | 98 | 75 | 47 (48%) | 37 | 14 | 88 | 0 |
+| **A** The library | 98 | 75 | 45 (46%) | 39 | 14 | 90 | 0 |
 | **O** Money and organisation | 48 | 44 | 14 (29%) | 7 | 27 | 19 | 0 |
 | **T** The mentor: how dancing is taught | 256 | 37 | 64 (25%) | 184 | 8 | 60 | 0 |
 
@@ -621,18 +621,24 @@ Every other tie is open: 1001 of them. A tie is not taken to hold because both o
 - **T19** (partial) needs **T2.3** (nothing): The research is embedded: what it finds changes what the mentor does ← What a note tells the mentor to do is checked against its finding: today a note's quotes are checked and its instructions are not
 - **A19** (partial) needs **X1.6** (paper): The map of every place where knowledge about dances lives: for each place whether the night reads it, what is taken from it, and when it is closed, why and whose step opens it ← Every bit that speaks of a dance is gathered from every open place, however small, and kept as a witness to be cross-referenced: a big picture built from crumbs (the owner, 17 December, 15:10)
 - **A19** (partial) needs **A11** (paper): The map of every place where knowledge about dances lives: for each place whether the night reads it, what is taken from it, and when it is closed, why and whose step opens it ← The intelligence picture: every kind of evidence about a dance (the plan of 30 November)
-- **A19** (partial) needs **A19.1** (paper): The map of every place where knowledge about dances lives: for each place whether the night reads it, what is taken from it, and when it is closed, why and whose step opens it ← The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside the place
 - **A19** (partial) needs **A19.2** (nothing): The map of every place where knowledge about dances lives: for each place whether the night reads it, what is taken from it, and when it is closed, why and whose step opens it ← Every place on the map is checked against the place itself: its terms for a machine read, one question tried, and the day written
 - **A11.7** (partial) needs **A19.3** (nothing): Research beyond medicine: ethnochoreology, dance history, theses ← From every place that is read, what the place says is taken: nine of the nineteen places read are only checked against a profile, looked at, or measured
-- **A10** (partial) needs **A19.4** (paper): The small ready file of each dance, for an agent to answer from at once ← The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads
+- **A19.4** (partial) needs **X7** (paper): The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads ← Every statement a learner acts on carries a grade from the sources that hold it (the package)
+- **A19.4** (partial) needs **L7** (nothing): The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads ← The day of activation: every ready profile is given to the agent at once
 - **X10.8** (partial) needs **X8.4** (paper): The assistant's walls are written and said to the owner: what holds its work back, whose each is to move, and where its work is good and where it is not ← The fourth: an answer from outside, taken as a candidate and never as the truth
 - **A10** (partial) needs **R1.1** (nothing): The small ready file of each dance, for an agent to answer from at once ← The feed in the owner's words of 19 December: BDF brings the next thing all the time (a dance shown, a film, a dress, a piece of history, a fact), repeats as a reel repeats, passes on when the person speaks or moves, and learns where the person is interested
 - **A10** (partial) needs **R1.2** (nothing): The small ready file of each dance, for an agent to answer from at once ← The feed as a script any agent can run from the open files: for one dance, what is brought in what order, what each reaction leads to, and where the visit ends; tried against simulated people first
-- **X8.7** (partial) needs **X8.4.1** (paper): The candidates are judged ← A model of another maker is asked every night where the work misses, the makers by turns; what it names is kept as a candidate with who named it
+- **X8.7** (partial) needs **X8.4.1** (nothing): The candidates are judged ← A model of another maker is asked every night where the work misses, the makers by turns; what it names is kept as a candidate with who named it
 - **O5** (kept) needs **X8.4.2** (nothing): The owner's part: told in the chat, in Hebrew, large and short; one step at a time; no documents; asked only when the work cannot go on without him ← The owner carries one brief to other AI platforms and brings their answers back; a session judges each thing named into the list
 
 ## What moved (the newest first)
 
+- 2026-12-19 · **N.hole.J37** is new (by what the machine counts). Built on a service that had been retired.
+- 2026-12-19 · **X8.4.1** fell back: paper → nothing. A model of another maker is asked every night where the work misses, the makers by turns; what it names is kept as a candidate with who named it
+- 2026-12-19 · **A19.4** moved up: paper → partial. The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads
+- 2026-12-19 · **A19.1** moved up: paper → partial. The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside the place
+- 2026-12-19 · **N.stage.outside** moved up: unknown → partial. The night's stage: outside
+- 2026-12-19 · **N.stage.places** fell back: nightly → partial. The night's stage: places
 - 2026-12-19 · **P6.3** is new (by a session). A learner who does not see: every move told in words alone (where the weight is, which way the body faces), a home place in the room to come back to, and the count by sound and by touch
 - 2026-12-19 · **P6.2** is new (by a session). BDF's words for a learner who does not hear: all of it as text, and sign languages, which are languages of their own in each country
 - 2026-12-19 · **P6.1** is new (by a session). The beat for a learner who does not hear: by sight (a pulse shown, the figure's own bounce) and by touch (a phone or a watch that taps the count); every signal of the lesson given without sound
@@ -687,12 +693,6 @@ Every other tie is open: 1001 of them. A tie is not taken to hold because both o
 - 2026-12-17 · **A11.20** is new (by a session). The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares them (the first step of the plan of 30 November: 'count what we have ... it shows where every dance is thin')
 - 2026-12-17 · **X1.9** is new (by a session). What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control
 - 2026-12-17 · **X1.8** is new (by a session). A second kind of witness had not read the first: the reader of a film or of a lesson is not told what the profile says before it writes down what it sees and hears
-- 2026-12-17 · **X1.7** is new (by a session). How a full picture is built from crumbs and made sure of is itself studied: what the field knows, what our own runs and measures show, and the method the machine follows, written down (the owner, 17 December, 16:50: 'this research, to understand how this is done, seems critical')
-- 2026-12-17 · **A11.7** moved up: unknown → paper. Research beyond medicine: ethnochoreology, dance history, theses
-- 2026-12-17 · **X1.6** moved up: nothing → paper. Every bit that speaks of a dance is gathered from every open place, however small, and kept as a witness to be cross-referenced: a big picture built from crumbs (the owner, 17 December, 15:10)
-- 2026-12-17 · **X1.5** moved up: nothing → partial. Whether two sources depend on each other is known: a book the encyclopedia drew on, or one that drew on it, is one witness
-- 2026-12-17 · **X1.2** moved up: paper → partial. The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py)
-- 2026-12-17 · **N.open.49** is new (by what the machine counts). Open work 49: Certainty by cross-reference: what the profiles state in words
 
 ## What the watch read outside (15 readings of studies; the newest first)
 
@@ -2035,7 +2035,7 @@ Why a bored person turns to BDF and not to short videos, and comes back. *34 lin
 
 ### X. Truth
 
-How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *129 lines: 80 do not work, 44 in part, 5 work; 140 questions.*
+How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *130 lines: 81 do not work, 44 in part, 5 work; 143 questions.*
 
 - [~] **X1** Nothing is put before a person on one witness (rule 12) — *partial*
   - ? Held by two witnesses on 17 December: how 114 dances are counted, the tempo of 23, and the songs and performers two catalogues name. Not held: any of the 8,371 statements the profiles make in words (X1.1).
@@ -2106,6 +2106,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
   - [ ] **N.hole.J34** Nobody had judged what the chairs named. — *gap*; a named gap of the register (VULNERABILITIES.md, J34)
   - [ ] **N.hole.J35** A word for "in" counted as a word for dancing. — *gap*; a named gap of the register (VULNERABILITIES.md, J35)
   - [ ] **N.hole.J36** No map of the places. — *gap*; a named gap of the register (VULNERABILITIES.md, J36)
+  - [ ] **N.hole.J37** Built on a service that had been retired. — *gap*; a named gap of the register (VULNERABILITIES.md, J37)
 - [ ] **X10** This list itself: that it grows, that every line is gone over, that it does not flatter — *paper*
   - ? It was written in one sitting by one model. What is not on it because that model cannot see it?
   - [~] **X10.1** The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven' — *partial*
@@ -2214,6 +2215,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
     - with: O5, X10.6, X13
   - [~] **X15.9** A new instrument for every question: each message was answered by building a stage, and what the stage gave back was read only when a browser was open — *partial*
     - ? 38 stages run every night. On 14 December nine of the eleven automations measured gave little for what they spent, and each had reported no error for weeks (rule 17).
+    - ? 19 December: an instrument was built on a service that no longer existed (J37). The search that would have shown it was made after the build, and a line that said so had been read before it and not followed.
     - with: A16, X8.5, N1
   - [ ] **X15.10** Two readers of one family agree with each other: their agreement is counted as two witnesses — *paper*
     - ? The screen of new names, the reading of a film's words and the list's own nightly work each rest on two small models of one provider. A control that is false by construction guards the form of the answer, not a mistake both share (X6).
@@ -2297,7 +2299,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
   - ? Only the versions for children and older people were found. The profiles may hold other fields their writer made up; not swept.
   - [ ] **X.hole.I2** The versions for children and for older people are a writer's proposal. — *gap*; a named gap of the register (VULNERABILITIES.md, I2)
 - [ ] **X6** Two readers that share one mistake: every model that reads and writes is of one family — *nothing*
-  - ? 19 December: a model of another maker is asked every night for criticism (X8.4.1). The readers themselves are unchanged (X8.4.3).
+  - ? 19 December: a model of another maker was to be asked every night for criticism; the service it was built on had been retired (X8.4.1, J37). Nothing changed here.
   - with: O4, X1
   - [ ] **X.hole.C3** One free engine does all the reading and writing. — *gap*; a named gap of the register (VULNERABILITIES.md, C3)
 - [ ] **X7** Every statement a learner acts on carries a grade from the sources that hold it (the package) — *paper*
@@ -2316,13 +2318,15 @@ How anything said to a person is made true: witnesses, identity, sources, and th
     - with: F8
   - [ ] **X8.4** The fourth: an answer from outside, taken as a candidate and never as the truth — *paper*
     - ? 19 December: broken down into three lines (X8.4.1 to X8.4.3) on the day the owner asked for it again: 'work with other AI platforms, that will give you more information, where you are missing'.
-    - [ ] **X8.4.1** A model of another maker is asked every night where the work misses, the makers by turns; what it names is kept as a candidate with who named it — *paper*
-      - ? Through the repository's own service, with the run's own token: no account, no key, no money (pipeline/outside.py; pipeline_state/spending_policy.json, 'outside_minds'). Whether the service answers a run of this repository is known only after a first run.
-      - ? The mind from outside criticises. It does not yet check: the second reader of the night's own readings is still of the night's own maker (X8.4.3).
+    - [ ] **X8.4.1** A model of another maker is asked every night where the work misses, the makers by turns; what it names is kept as a candidate with who named it — *nothing*
+      - ? Built on 19 December to ask through the repository's own service (GitHub Models) with the run's own token. The first run (atlas_daily 137) showed the service gone: every model 'answered' within a second with a plain 'OK'. GitHub had retired it on 30 July 2026 (J37). Switched off the same day (pipeline_state/spending_policy.json, 'outside_minds'); the permission and the token were taken out of the workflow.
+      - ? What is left: the code, its tests, and the rule that what a mind from outside names is a candidate. What it needs: a service of another maker with free use, whose account and key are the owner's step. Which service is free on the day has to be read on that day, with a search for whether it still exists.
+      - ? Until then the only minds from outside are the ones the owner carries the brief to (X8.4.2).
       - with: X6, X15.10, X8.7
     - [ ] **X8.4.2** The owner carries one brief to other AI platforms and brings their answers back; a session judges each thing named into the list — *nothing*
       - ? The brief is written by the machine every night from its own files (OUTSIDE_BRIEF.md), so that every AI reads the same: what is looked for, where it stands, the walls, the map, and six questions. Put to him on 19 December (Q9).
       - ? The largest models of other makers search the web themselves: they can name places and work the night cannot find. Their answers are candidates.
+      - ? OUTSIDE_BRIEF.md was written on the service on 19 December (atlas_daily 137; 21,400 characters): https://github.com/DANCEATLAS/crawler/blob/main/OUTSIDE_BRIEF.md. Since the nightly question has no service to ask (X8.4.1), this is the only way a mind from outside sees the work.
       - with: X15.15, O5
     - [ ] **X8.4.3** The second reader of the night's own readings is of another maker: the judge of a witness's sentence, the checker of the list's own work, the second seat of the red team — *nothing*
       - ? Today both readers are of one maker and their agreement is counted as two (X15.10, X6). The free service allows a small number of short questions a day for each model: whether that is enough for the judge of fifty dances a night is to be measured.
@@ -2496,7 +2500,7 @@ Grants and no investors, costs, continuity, the handover from one AI to the next
 
 ### N. The machine
 
-The nightly work, its engines, its window, its records. *171 lines: 109 do not work, 29 in part, 33 work; 29 questions.*
+The nightly work, its engines, its window, its records. *171 lines: 108 do not work, 31 in part, 32 work; 29 questions.*
 
 - [~] **N1** The night runs by itself; a failure is seen and said — *partial*
   - [~] **N1.1** The record of runs holds real runs and nothing else — *partial*
@@ -2532,7 +2536,7 @@ The nightly work, its engines, its window, its records. *171 lines: 109 do not w
   - [ ] **N.hole.J19** A film is shown and counted before anything has watched it. — *gap*; a named gap of the register (VULNERABILITIES.md, J19)
   - [ ] **N.hole.J27** A waiting run is cancelled when a second one comes to wait. — *gap*; a named gap of the register (VULNERABILITIES.md, J27)
   - [ ] **N.hole.J28** Two nights in one day of the provider: the second gets nothing from the cheap models. — *gap*; a named gap of the register (VULNERABILITIES.md, J28)
-  - 46 lines counted by the machine (stage): 5 do not work, 13 in part, 28 work. Those that do not: activation; bootstrap; door; outside; readiness.
+  - 46 lines counted by the machine (stage): 4 do not work, 15 in part, 27 work. Those that do not: activation; bootstrap; door; readiness.
 - [ ] **N10** The records stay short enough to be read — *nothing*
   - ? Nothing limits the ledger (127,000 characters), the vision file (89,000) or CHECKLIST.md (325,000): they only grow.
   - ? Since 16 December one page is made to be read in full, and its length is counted (N10.1). The longer records are read in part.
@@ -2671,7 +2675,7 @@ Where the technology, the market, the science and the law are going; forecasts t
 
 ### A. The library
 
-Every dance of the world: listed, researched, published, ready. *98 lines: 47 do not work, 37 in part, 14 work; 88 questions.*
+Every dance of the world: listed, researched, published, ready. *98 lines: 45 do not work, 39 in part, 14 work; 90 questions.*
 
 - [ ] **A0** What developing a dance means: the road it travels and the seven fronts that never close — *paper*
   - [~] **F.board.never_ends** What never ends: seven fronts, each with a meter — *partial*; the board: level 2; written 7 December at the head of the register; five of the seven meters run every night, two are not built
@@ -2827,9 +2831,11 @@ Every dance of the world: listed, researched, published, ready. *98 lines: 47 do
   - ? 54 of the 75 places were written from general knowledge on the day the map was made and checked against nothing: a state may be wrong in either direction. The map says so for each place ('checked').
   - ? A place is what a session knew to name. The places nobody here knows of are on no map: that is what a mind from outside is asked (X8.4.1).
   - with: X1.6, A11
-  - [ ] **A19.1** The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside the place — *paper*
+  - [~] **A19.1** The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside the place — *partial*
     - ? Ten places have an address to ask. A place that answers a person's browser may refuse a machine in a data centre: the largest open index of scholarship did, on 17 December.
     - ? A place that answers is a door that opens. It is not a place that is read.
+    - ? The five that answered are the first to be wired in (A19.3). Two of them hold what the library lacks most: steps written down for dances no lesson was filmed of, and old accounts free of rights.
+    - ? The address that answered 'gone' was written from general knowledge: one of 54 states nobody had checked (A19.2).
     - with: A19
   - [ ] **A19.2** Every place on the map is checked against the place itself: its terms for a machine read, one question tried, and the day written — *nothing*
     - ? 54 of 75 are not checked. The order: the 17 open places and the 13 never asked, before the closed ones.
@@ -2839,7 +2845,7 @@ Every dance of the world: listed, researched, published, ready. *98 lines: 47 do
     - ? Pictures are looked at for one thing (people dancing, yes or no). Free films are kept as links. What learners write under a lesson is counted by fixed words.
     - ? This is the reader of crumbs (X1.6), seen from the side of the places.
     - with: X1.6, A11.7
-  - [ ] **A19.4** The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads — *paper*
+  - [~] **A19.4** The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads — *partial*
     - ? The four links are the owner's of 19 December: every source commanded; the way to take the information out of each known; all of it in one body of evidence; and from it quickly to the agent.
     - ? Counted by rule from the machine's own files. The fourth link on the day it was built: 208 dances have a small ready file, none of the files carries a grade on what it states (X7), and no agent was ever given the door (T12, L7).
     - with: X7, A10, L7

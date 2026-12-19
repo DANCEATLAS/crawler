@@ -17,14 +17,14 @@ _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the 
 
 ## Where it stands: the road from crumbs to the agent
 
-1. The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 17 are free to read and are not read; 6 wait for a step of the owner's; 20 are closed; 13 were never asked.
+1. The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 16 are free to read and are not read; 7 wait for a step of the owner's; 20 are closed; 13 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
 3. The one body: of 1351 published dances, 652 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 2972 times, and nothing compares them 2924 times. Of 9003 statements in words, 12 are held by a second kind of source.
 4. To the agent: 208 dances have a small ready file for an agent; 0 of those files carry a grade on what they state; 0 agents were ever given the door.
 
 The product in four parts, by the project's own list (lines that work / work in part / do not work):
 - The best teacher: partial (8 / 185 / 68)
-- The widest knowledge: partial (21 / 85 / 141)
+- The widest knowledge: partial (21 / 87 / 140)
 - Its behaviour fitted to each person: nothing (4 / 29 / 78)
 - People want to keep using it: nothing (2 / 8 / 51)
 
@@ -32,7 +32,7 @@ The product in four parts, by the project's own list (lines that work / work in 
 
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. (the owner's: regular work for the assistant, once the next wall has moved)
 - The assistant reaches the repository only through the owner's open browser. With the browser closed it can read and think, and change nothing. (the owner's: one connection of the repository, or the browser left open)
-- Every model that reads and writes for the night is small, free, and of one maker: a mistake they share is caught by nobody. (the assistant's: a model of another maker criticises every night; the readers are unchanged)
+- Every model that reads and writes for the night is small, free, and of one maker: a mistake they share is caught by nobody. (the assistant's and the owner's: a brief for other AIs is written every night; asking one by itself needs a free key)
 - The night cannot search the web: it reads only places wired in by hand, and never finds a place nobody thought of. (nobody's without money; a session searches, and a mind from outside names places)
 - The short-film platforms, where most of what is shown and said about dances now lives, have no lawful free door for a machine. (the platforms'; later the community brings what a machine may not take)
 - No instrument here sees movement: a film is described in words by a model, and no body's path is measured. (the technology's and the rights')
@@ -131,7 +131,7 @@ People (what no source holds: whether it is right, and whether it works)
 - P1 People who dance a dance, teach it, or belong to its culture [closed: the owner's rule for now: nobody is approached. 'In the future we will ask our community, people who represent cultures']
 - P2 Learners [closed: there are none yet]
 Other minds (where this work misses something)
-- A1 A model of another family, asked every night through the repository's own service [free to read; not read]
+- A1 A model of another maker, asked every night by the machine itself [waits for the owner: a free account and its key at an AI service of another maker]
 - A2 Other AI platforms, by the owner's hand [waits for the owner: he carries one message and brings the answers back]
 - A3 A session of the assistant [the night reads it; takes: facts]
 

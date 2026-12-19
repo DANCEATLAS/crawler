@@ -1,6 +1,6 @@
 {
  "contract": "da_manifest_v1",
- "generated_at": "2026-12-19T06:01:55Z",
+ "generated_at": "2026-12-19T06:13:21Z",
  "library": "Dance Atlas",
  "what_this_is": "The whole Dance Atlas library, readable by a website or by any agent. Start here, read the rules, then index.json, then one file per dance.",
  "what_it_is_for": {
@@ -78,7 +78,7 @@
    "file": "manifest.json",
    "contract": "da_manifest_v1",
    "holds": "where to start: every file, its contract and the standing rules",
-   "bytes": 21760
+   "bytes": 24755
   },
   {
    "file": "index.json",
@@ -162,7 +162,7 @@
    "file": "places.json",
    "contract": "da_places_v1",
    "holds": "the map of every place where knowledge about dances lives, in fifteen kinds (encyclopedias, registers of heritage, scholarship, books, newspapers, museums and archives, films, lessons, people who talk about a dance, steps written down, music, movement as numbers, peoples and places, people, other minds): for each place whether the night reads it, what it takes from it, and when it is closed, why and whose step would open it; the road from crumbs to the agent in four links, counted; kept by hand and mostly not checked, and it says so",
-   "bytes": 32653
+   "bytes": 32853
   },
   {
    "file": "music_cards.json",
@@ -192,7 +192,7 @@
    "file": "checklist.json",
    "contract": "da_checklist_v1",
    "holds": "the checklist: every element BDF and Dance Atlas depend on, as one tree of lines with their state; the product as the owner defined it and what each of its four parts rests on; the conditions of the launch gate; the ties between lines (those that hold with what made them hold, those that do not fit, the open ones); the questions nobody has answered; the forecasts; what exists and has no line; an AI asked for a status reads this first, all of it",
-   "bytes": 747261
+   "bytes": 749728
   },
   {
    "file": "watch.json",
@@ -294,7 +294,7 @@
   ]
  },
  "whole_library": {
-  "bytes_behind_this_door": 70224980,
+  "bytes_behind_this_door": 70230642,
   "copy": "A dated copy of the whole repository is published every month: https://github.com/DANCEATLAS/crawler/releases",
   "note": "Small enough to keep on a phone or to load into an agent that works without a connection."
  },

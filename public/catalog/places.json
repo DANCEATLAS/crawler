@@ -20,13 +20,13 @@
    "on_the_map": 75,
    "kinds": 15,
    "read": 19,
-   "open": 17,
-   "his": 6,
+   "open": 16,
+   "his": 7,
    "closed": 20,
    "unknown": 13,
    "open_places_with_an_address_to_ask": 10,
-   "of_them_answered_the_night_when_last_asked": 5,
-   "written_from_general_knowledge_and_not_checked": 54
+   "of_them_answered_the_night_when_last_asked": 4,
+   "written_from_general_knowledge_and_not_checked": 53
   },
   "the_taking": {
    "places_read": 19,
@@ -49,7 +49,7 @@
   }
  },
  "the_road_in_words": [
-  "The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 17 are free to read and are not read; 6 wait for a step of the owner's; 20 are closed; 13 were never asked.",
+  "The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 16 are free to read and are not read; 7 wait for a step of the owner's; 20 are closed; 13 were never asked.",
   "The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.",
   "The one body: of 1351 published dances, 652 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 2972 times, and nothing compares them 2924 times. Of 9003 statements in words, 12 are held by a second kind of source.",
   "To the agent: 208 dances have a small ready file for an agent; 0 of those files carry a grade on what they state; 0 agents were ever given the door."
@@ -318,8 +318,8 @@
      "takes": "nothing",
      "checked": "not checked: written from general knowledge on 19 December 2026",
      "asked": {
-      "answers": true,
-      "how": "answered",
+      "answers": false,
+      "how": "TimeoutError",
       "on": "2026-12-19",
       "first_answered": "2026-12-19"
      }
@@ -912,12 +912,13 @@
    "places": [
     {
      "id": "A1",
-     "name": "A model of another family, asked every night through the repository's own service",
+     "name": "A model of another maker, asked every night by the machine itself",
      "holds": "what a mind that was trained apart sees as missing",
-     "state": "open",
+     "state": "his",
      "takes": "nothing",
-     "note": "built on 19 December; its first night says whether the service answers",
-     "checked": "not checked: written from general knowledge on 19 December 2026"
+     "note": "the repository's own service, which this was built for on 19 December, had been retired on 30 July 2026: found on the first run",
+     "checked": "run by hand on 19 December 2026 (atlas_daily 137): every model answered 'OK' within a second; the retirement notice was then found by search",
+     "whose": "a free account and its key at an AI service of another maker"
     },
     {
      "id": "A2",

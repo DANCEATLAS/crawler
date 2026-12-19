@@ -73,10 +73,10 @@
    "day": "2026-12-18"
   },
   {
-   "lines": 1241,
+   "lines": 1242,
    "by_hand": 549,
    "by_the_machine": 1,
-   "questions": 604,
+   "questions": 609,
    "questions_by_the_machine": 51,
    "ties": 1050,
    "hold": 12,
@@ -1300,24 +1300,24 @@
   "N.hole.J33": "gap",
   "N.open.49": "gap",
   "N.open.50": "gap",
-  "N.stage.places": "nightly",
-  "N.stage.outside": "unknown",
+  "N.stage.places": "partial",
+  "N.stage.outside": "partial",
   "N.hole.J34": "gap",
   "N.hole.J35": "gap",
   "N.hole.J36": "gap",
   "N.open.51": "gap",
   "A19": "partial",
-  "A19.1": "paper",
+  "A19.1": "partial",
   "A19.2": "nothing",
   "A19.3": "nothing",
-  "A19.4": "paper",
+  "A19.4": "partial",
   "A19.5": "nothing",
   "X10.8": "partial",
   "O5.1": "paper",
   "R1.1": "nothing",
   "R1.2": "nothing",
   "R5.3": "paper",
-  "X8.4.1": "paper",
+  "X8.4.1": "nothing",
   "X8.4.2": "nothing",
   "X8.4.3": "nothing",
   "C2.1": "nothing",
@@ -1326,6 +1326,7 @@
   "P6.1": "nothing",
   "P6.2": "nothing",
   "P6.3": "nothing",
+  "N.hole.J37": "gap",
   "P5.m1": "unknown"
  },
  "moved": [
@@ -4219,6 +4220,48 @@
    "how": "new",
    "to": "nothing",
    "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.stage.places",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.stage.outside",
+   "how": "better",
+   "from": "unknown",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.4",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.4.1",
+   "how": "worse",
+   "from": "paper",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.hole.J37",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }
