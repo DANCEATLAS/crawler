@@ -71,6 +71,18 @@
    "do_not_fit": 37,
    "the_owner_said": 155,
    "day": "2026-12-18"
+  },
+  {
+   "lines": 1241,
+   "by_hand": 549,
+   "by_the_machine": 1,
+   "questions": 604,
+   "questions_by_the_machine": 51,
+   "ties": 1050,
+   "hold": 12,
+   "do_not_fit": 37,
+   "the_owner_said": 165,
+   "day": "2026-12-19"
   }
  ],
  "states": {
@@ -1062,7 +1074,7 @@
   "X8.4": "paper",
   "X8.5": "partial",
   "X8.6": "partial",
-  "X8.7": "nothing",
+  "X8.7": "partial",
   "X8.8": "nothing",
   "O14.1": "kept",
   "O14.2": "kept",
@@ -1288,6 +1300,32 @@
   "N.hole.J33": "gap",
   "N.open.49": "gap",
   "N.open.50": "gap",
+  "N.stage.places": "nightly",
+  "N.stage.outside": "unknown",
+  "N.hole.J34": "gap",
+  "N.hole.J35": "gap",
+  "N.hole.J36": "gap",
+  "N.open.51": "gap",
+  "A19": "partial",
+  "A19.1": "paper",
+  "A19.2": "nothing",
+  "A19.3": "nothing",
+  "A19.4": "paper",
+  "A19.5": "nothing",
+  "X10.8": "partial",
+  "O5.1": "paper",
+  "R1.1": "nothing",
+  "R1.2": "nothing",
+  "R5.3": "paper",
+  "X8.4.1": "paper",
+  "X8.4.2": "nothing",
+  "X8.4.3": "nothing",
+  "C2.1": "nothing",
+  "P4.1.1": "nothing",
+  "P5.1": "nothing",
+  "P6.1": "nothing",
+  "P6.2": "nothing",
+  "P6.3": "nothing",
   "P5.m1": "unknown"
  },
  "moved": [
@@ -3992,6 +4030,195 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.7",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.stage.places",
+   "how": "new",
+   "to": "nightly",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.stage.outside",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.hole.J34",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.hole.J35",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.hole.J36",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.open.51",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.4",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X10.8",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "O5.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "R1.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "R1.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "R5.3",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.4.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.4.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.4.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "C2.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P4.1.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P5.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P6.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P6.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P6.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
   }
  ]
 }

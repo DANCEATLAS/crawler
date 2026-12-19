@@ -1,0 +1,948 @@
+{
+ "contract": "da_places_v1",
+ "what_this_is": "The map of every place where knowledge about dances lives, kept by hand: what each place holds, whether the night reads it, what the night takes from it, and when it is closed, why and whose step would open it. The owner, 19 December 2026: 'I want to feel absolute control that you command all the available sources that have information in them, and that you know how to take the information out of all these sources.' Until that day there was no such map: sources were wired in one at a time, as each message asked.",
+ "states": {
+  "read": "the night reads it",
+  "open": "free to read, and the night does not read it",
+  "his": "waits for a step that is the owner's: a free account, a key, a message carried",
+  "closed": "closed: by money, by its terms, by rights, by a rule of the owner's, or because no machine has a door",
+  "unknown": "never asked"
+ },
+ "takes": {
+  "facts": "what it says is taken, each thing with where it stands",
+  "checks": "it is read only for whether it states what a profile already states",
+  "looks": "it is looked at, and nothing it shows is written down",
+  "measures": "one thing is measured on it",
+  "nothing": "nothing"
+ },
+ "the_road": {
+  "the_places": {
+   "on_the_map": 75,
+   "kinds": 15,
+   "read": 19,
+   "open": 17,
+   "his": 6,
+   "closed": 20,
+   "unknown": 13,
+   "open_places_with_an_address_to_ask": 10,
+   "of_them_answered_the_night_when_last_asked": 5,
+   "written_from_general_knowledge_and_not_checked": 54
+  },
+  "the_taking": {
+   "places_read": 19,
+   "what_they_say_is_taken": 10,
+   "only_checked_against_a_profile": 4,
+   "only_looked_at_or_measured": 5
+  },
+  "the_one_body": {
+   "published_dances": 1351,
+   "known_in_one_way_only_by_words": 652,
+   "subjects_two_kinds_of_source_speak_of": 2972,
+   "of_those_nothing_compares": 2924,
+   "statements_in_words": 9003,
+   "of_them_held_by_a_second_kind_of_source": 12
+  },
+  "to_the_agent": {
+   "dances_with_a_small_ready_file": 208,
+   "of_them_with_a_grade_on_what_they_state": 0,
+   "agents_ever_given_the_door": 0
+  }
+ },
+ "the_road_in_words": [
+  "The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 17 are free to read and are not read; 6 wait for a step of the owner's; 20 are closed; 13 were never asked.",
+  "The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.",
+  "The one body: of 1351 published dances, 652 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 2972 times, and nothing compares them 2924 times. Of 9003 statements in words, 12 are held by a second kind of source.",
+  "To the agent: 208 dances have a small ready file for an agent; 0 of those files carry a grade on what they state; 0 agents were ever given the door."
+ ],
+ "kinds": [
+  {
+   "id": "E",
+   "kind": "Encyclopedias",
+   "what_they_know": "what a dance is, where it comes from, who dances it",
+   "places": [
+    {
+     "id": "E1",
+     "name": "The encyclopedia anyone may edit, in every language (Wikipedia)",
+     "holds": "an article for most dances, written apart in each language",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "research",
+      "witness"
+     ],
+     "note": "the article in English and up to two languages of the dance's own place; each statement is kept with its sentence",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "E2",
+     "name": "The encyclopedia's table of facts (Wikidata)",
+     "holds": "country, names in every language, what a dance is a kind of",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "research"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "E3",
+     "name": "Old encyclopedias and reference books already transcribed (Wikisource, in each language)",
+     "holds": "what was written about a dance a century ago, free of rights",
+     "state": "open",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": true,
+      "how": "answered",
+      "on": "2026-12-19",
+      "first_answered": "2026-12-19"
+     }
+    },
+    {
+     "id": "E4",
+     "name": "National and specialist encyclopedias open to readers (of New Zealand, of Canada, of Norway, of Iran and others)",
+     "holds": "articles on the dances of their own place, by people of that place",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "each has its own terms for a machine; none was read",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "E5",
+     "name": "The scholarly encyclopedias of dance",
+     "holds": "the fullest written account of each dance",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "money: sold by their publishers",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "kind": "Registers of heritage",
+   "what_they_know": "what a people itself declares its dance to be, and whether it lives",
+   "places": [
+    {
+     "id": "H1",
+     "name": "The lists of living heritage of the United Nations' cultural body (UNESCO)",
+     "holds": "a description written with the community, the countries, the year",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "research",
+      "witness"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "H2",
+     "name": "The nations' own inventories of living heritage",
+     "holds": "many more dances than the world lists, each described by its own state",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "every state that signed the convention keeps one; each has its own door; none was asked",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "H3",
+     "name": "Lists kept by regions, cities and federations of folk dance",
+     "holds": "local dances no national list names",
+     "state": "unknown",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "S",
+   "kind": "Scholarship",
+   "what_they_know": "what was studied: history, ethnography, teaching, health, the body",
+   "places": [
+    {
+     "id": "S1",
+     "name": "The directory of open-access journals (DOAJ)",
+     "holds": "articles of open journals, many of them regional, in the language of the place",
+     "state": "read",
+     "takes": "checks",
+     "by": [
+      "witness"
+     ],
+     "note": "asked by the dance's name; an abstract is read only for whether it states what the profile states",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "S2",
+     "name": "The open archive of French research (HAL)",
+     "holds": "theses, articles and chapters; ethnology",
+     "state": "read",
+     "takes": "checks",
+     "by": [
+      "witness"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "S3",
+     "name": "The index of research on education (ERIC)",
+     "holds": "what was written on teaching, in English",
+     "state": "read",
+     "takes": "checks",
+     "by": [
+      "witness"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "S4",
+     "name": "The largest open index of scholarship (OpenAlex)",
+     "holds": "works of every field and language, with abstracts",
+     "state": "his",
+     "takes": "nothing",
+     "whose": "a free account and its key; the address was given to him on 17 December",
+     "checked": "tried by hand on 17 December 2026; refused the night's machines without a key"
+    },
+    {
+     "id": "S5",
+     "name": "The open index of research in medicine and health (Europe PMC)",
+     "holds": "what dancing and moving do to a person; how movement is learned",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "teaching",
+      "watch"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "S6",
+     "name": "The open archive of preprints (arXiv)",
+     "holds": "the newest work of the makers of motion, of music and of talking machines",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "watch"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "S7",
+     "name": "The index of every publisher's records (Crossref)",
+     "holds": "titles of nearly everything published; few abstracts",
+     "state": "open",
+     "takes": "nothing",
+     "note": "tried on 17 December: asked for a dance by name it brings works by authors of that name; left out",
+     "checked": "tried by hand on 17 December 2026",
+     "asked": {
+      "answers": true,
+      "how": "answered",
+      "on": "2026-12-19",
+      "first_answered": "2026-12-19"
+     }
+    },
+    {
+     "id": "S8",
+     "name": "A second open index of papers (Semantic Scholar)",
+     "holds": "abstracts and what cites what",
+     "state": "open",
+     "takes": "nothing",
+     "note": "answers without a key on an allowance shared by everybody",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": false,
+      "how": "HTTP 429",
+      "on": "2026-12-19",
+      "first_answered": null
+     }
+    },
+    {
+     "id": "S9",
+     "name": "The full texts of open papers (CORE)",
+     "holds": "the whole paper, not only its abstract",
+     "state": "his",
+     "takes": "nothing",
+     "whose": "a free key",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "S10",
+     "name": "Catalogues of theses",
+     "holds": "the long studies of single dances",
+     "state": "unknown",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "S11",
+     "name": "The journals of dance research and of ethnochoreology kept behind payment",
+     "holds": "the field's own journals",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "money",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "S12",
+     "name": "The search engine for scholarship (Google Scholar)",
+     "holds": "nearly everything, ranked",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "its terms: no door for a machine",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "kind": "Books",
+   "what_they_know": "long accounts; old manuals that describe steps in words",
+   "places": [
+    {
+     "id": "B1",
+     "name": "Digitised books found by the dance's name in their record (the Internet Archive)",
+     "holds": "passages around the dance's name",
+     "state": "read",
+     "takes": "checks",
+     "by": [
+      "research",
+      "witness"
+     ],
+     "note": "a passage is read for whether it states what the profile states; what else the book says is not taken",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "B2",
+     "name": "Dance instruction manuals from 1490 to 1920 (the Library of Congress)",
+     "holds": "the social dances of four centuries described step by step, free of rights",
+     "state": "open",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": true,
+      "how": "answered",
+      "on": "2026-12-19",
+      "first_answered": "2026-12-19"
+     }
+    },
+    {
+     "id": "B3",
+     "name": "Search inside the text of all digitised books (the Internet Archive, HathiTrust)",
+     "holds": "every book that mentions a dance, not only those named after it",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "no free door for a machine is known",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "B4",
+     "name": "Lines from inside books still in copyright (Google Books)",
+     "holds": "a sentence around the dance's name from millions of books",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "needs a key in the owner's Google project, and its terms read",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "B5",
+     "name": "Free books (Project Gutenberg)",
+     "holds": "older books in full, free of rights",
+     "state": "open",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": false,
+      "how": "HTTP 403",
+      "on": "2026-12-19",
+      "first_answered": null
+     }
+    },
+    {
+     "id": "B6",
+     "name": "The digitised books and press of the French national library (Gallica)",
+     "holds": "French books, manuals and newspapers, free of rights",
+     "state": "open",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": false,
+      "how": "HTTP 403",
+      "on": "2026-12-19",
+      "first_answered": null
+     }
+    },
+    {
+     "id": "B7",
+     "name": "Books still in copyright: histories of dance, manuals of technique",
+     "holds": "the best modern accounts",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "rights and money",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "N",
+   "kind": "Newspapers and magazines",
+   "what_they_know": "when a dance was first seen, what was said of it at the time",
+   "places": [
+    {
+     "id": "N1",
+     "name": "Old American newspapers with their full text (the Library of Congress)",
+     "holds": "first mentions, crazes, advertisements of dance teachers, to 1963",
+     "state": "open",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": false,
+      "how": "TimeoutError",
+      "on": "2026-12-19",
+      "first_answered": null
+     }
+    },
+    {
+     "id": "N2",
+     "name": "Old newspapers of Australia and of Europe (Trove, Europeana)",
+     "holds": "the same for other continents",
+     "state": "his",
+     "takes": "nothing",
+     "whose": "a free key for each",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "N3",
+     "name": "Other national newspaper archives open to readers",
+     "holds": "the press of the dance's own country",
+     "state": "unknown",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "N4",
+     "name": "Paid newspaper archives; the archives of dance magazines",
+     "holds": "the trade's own record",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "money",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "kind": "Museums, libraries and archives",
+   "what_they_know": "dress, instruments, photographs, programmes, objects",
+   "places": [
+    {
+     "id": "M1",
+     "name": "Pictures with an open licence (Wikimedia Commons, Openverse)",
+     "holds": "photographs of the dance, of its dress and instruments",
+     "state": "read",
+     "takes": "looks",
+     "by": [
+      "pictures",
+      "research"
+     ],
+     "note": "a picture is looked at for one thing: people dancing, yes or no. What it shows is written down nowhere",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "M2",
+     "name": "A museum's open catalogue of objects (the Metropolitan Museum)",
+     "holds": "instruments, dress and prints with their descriptions",
+     "state": "open",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": false,
+      "how": "HTTP 410",
+      "on": "2026-12-19",
+      "first_answered": null
+     }
+    },
+    {
+     "id": "M3",
+     "name": "A museum of performance's open catalogue (the Victoria and Albert Museum)",
+     "holds": "costumes, posters, photographs of dance",
+     "state": "open",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": true,
+      "how": "answered",
+      "on": "2026-12-19",
+      "first_answered": "2026-12-19"
+     }
+    },
+    {
+     "id": "M4",
+     "name": "The joined catalogues of many archives (Europeana, the Digital Public Library of America, the Smithsonian)",
+     "holds": "millions of objects and photographs",
+     "state": "his",
+     "takes": "nothing",
+     "whose": "a free key for each",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "M5",
+     "name": "Archives of dance that show their holdings to readers",
+     "holds": "films, programmes and notes of a nation's or a festival's dances",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "terms differ; much is shown only on the premises",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "kind": "Films of the dance being danced",
+   "what_they_know": "how the dance looks and sounds: formation, dress, who dances, instruments",
+   "places": [
+    {
+     "id": "F1",
+     "name": "The public films of the video service, through its own door and player (YouTube)",
+     "holds": "the dance as it is danced now, everywhere",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "footage",
+      "hero_qc",
+      "pedagogy"
+     ],
+     "note": "one film a dance is described by a machine. For about half of them the machine had first been told what the profile says",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "F2",
+     "name": "Films free to reuse (the Internet Archive, Wikimedia Commons)",
+     "holds": "older films and films given freely",
+     "state": "read",
+     "takes": "looks",
+     "by": [
+      "footage"
+     ],
+     "note": "found by the dance's name and kept as links; what a free film shows is written down nowhere",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "F3",
+     "name": "Archives of ethnographic film",
+     "holds": "dances filmed by researchers through the last century",
+     "state": "unknown",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "F4",
+     "name": "Where short films of dance are made now (TikTok, Instagram, Douyin, Bilibili, Facebook)",
+     "holds": "the dance as people do it this week, one move a clip",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "their terms: no lawful free door for a machine",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "F5",
+     "name": "Archives of television and broadcasters",
+     "holds": "performances and documentaries",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "rights",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "L",
+   "kind": "Lessons",
+   "what_they_know": "how the dance is taught: the count, the steps, the cues, the mistakes",
+   "places": [
+    {
+     "id": "L1",
+     "name": "Filmed lessons in every language (YouTube)",
+     "holds": "teachers teaching",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "crawl",
+      "pedagogy"
+     ],
+     "note": "the first minutes of a lesson are studied by a machine: the count as said, steps with counts, cues, mistakes, each with a short quote",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "L5",
+     "name": "What learners write under a filmed lesson (its public comments)",
+     "holds": "where learners get stuck and what made it fall into place, in their own words",
+     "state": "read",
+     "takes": "measures",
+     "by": [
+      "films",
+      "teaching"
+     ],
+     "note": "counted by fixed words (stuck, it clicked) and by the moments they point to; what a learner says is not taken",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "L2",
+     "name": "The words of a whole lesson (its captions)",
+     "holds": "everything the teacher says, to the end",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "the service's terms: captions are given to a film's owner only",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "L3",
+     "name": "Lessons on other platforms (in Chinese, Russian, Korean, Japanese)",
+     "holds": "teaching that never reached the one service read",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "their terms, or no door",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "L4",
+     "name": "Paid courses and schools' own platforms",
+     "holds": "the most complete courses",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "money",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "kind": "People who talk about a dance without teaching it",
+   "what_they_know": "stories, history, opinions, what a dance means to the people who dance it",
+   "places": [
+    {
+     "id": "T1",
+     "name": "Talks, interviews, documentaries and explainers on the video service",
+     "holds": "dancers and historians telling about a dance",
+     "state": "open",
+     "takes": "nothing",
+     "note": "the same door as lessons. Never searched for: the search asks for lessons and for the dance danced; only the talks of movement directors are read (the stage craft)",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "T2",
+     "name": "Podcasts",
+     "holds": "long talks with dancers and teachers",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "finding them needs a search the night does not have",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "T3",
+     "name": "Creators on TikTok and Instagram",
+     "holds": "what is said about dances where most of it is said",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "their terms",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "T4",
+     "name": "Teachers' and schools' own sites and writings",
+     "holds": "a teacher's own account of a dance",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "the night has no search of the open web; a session has",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "T5",
+     "name": "Forums where learners write what they struggle with",
+     "holds": "learners' own words",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "the terms for machines changed; never asked",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "kind": "Steps written down",
+   "what_they_know": "the steps with their counts, for dances no lesson was filmed of",
+   "places": [
+    {
+     "id": "D1",
+     "name": "Old manuals free of rights among the digitised books",
+     "holds": "steps in the words of the time",
+     "state": "open",
+     "takes": "nothing",
+     "note": "some are already gathered (B1); their steps are not taken",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "D2",
+     "name": "The written descriptions of folk dance federations and camps",
+     "holds": "thousands of dances described count by count",
+     "state": "open",
+     "takes": "nothing",
+     "note": "in copyright: may be read as a second witness of a count, not copied. The owner ruled that nobody is asked for permission",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "D3",
+     "name": "Open databases of set dances (Scottish country dances, contra dances, square dance calls)",
+     "holds": "tens of thousands of dances written as figures",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "their terms were not read",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "D4",
+     "name": "The syllabi of the ballroom and competition bodies",
+     "holds": "each figure with its footwork, timing and alignment",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "money and rights",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "D5",
+     "name": "Scores in dance notation",
+     "holds": "the movement of whole works, written in signs",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "catalogues only; reading the signs is a craft",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "U",
+   "kind": "Music",
+   "what_they_know": "what is danced to: songs, recordings, tempo, instruments",
+   "places": [
+    {
+     "id": "U1",
+     "name": "The open catalogue of recordings (MusicBrainz) with the table of facts",
+     "holds": "songs, performers, recordings of a style",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "canon",
+      "music"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "U2",
+     "name": "Recordings free to reuse",
+     "holds": "sound that may be played and measured",
+     "state": "read",
+     "takes": "measures",
+     "by": [
+      "free_music",
+      "tempo"
+     ],
+     "note": "the tempo is measured on some; nothing else is heard in them",
+     "checked": "the night's own record"
+    },
+    {
+     "id": "U7",
+     "name": "Measures of recordings made by volunteers (AcousticBrainz)",
+     "holds": "the tempo of recordings named in the catalogue",
+     "state": "read",
+     "takes": "measures",
+     "by": [
+      "tempo"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "U3",
+     "name": "A database of traditional tunes by type of dance (The Session)",
+     "holds": "jigs, reels, polkas, waltzes: the tunes with their notes",
+     "state": "open",
+     "takes": "nothing",
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "asked": {
+      "answers": true,
+      "how": "answered",
+      "on": "2026-12-19",
+      "first_answered": "2026-12-19"
+     }
+    },
+    {
+     "id": "U4",
+     "name": "Songs of the world's peoples coded by one scheme (the Global Jukebox)",
+     "holds": "how a people sings and plays, set beside all others",
+     "state": "open",
+     "takes": "nothing",
+     "note": "open data; its codings of dance were not found",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "U5",
+     "name": "The catalogues of the listening services and of record collectors",
+     "holds": "what exists to listen to, by style",
+     "state": "his",
+     "takes": "nothing",
+     "whose": "an account and a key for each; terms to be read",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "U6",
+     "name": "The recordings on the listening services",
+     "holds": "the real music of each dance",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "rights: heard only through their own players",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "V",
+   "kind": "Movement as numbers",
+   "what_they_know": "the body's path in time: what a mentor that sees needs",
+   "places": [
+    {
+     "id": "V1",
+     "name": "Open sets of recorded motion of dances",
+     "holds": "joints in time, for a few dances",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "most may be used for research only (the list, B3)",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "V2",
+     "name": "The body's positions computed from a film",
+     "holds": "the movement of any filmed dance",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "the video service's terms forbid taking a film; possible only for films free to reuse, and not built",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "kind": "Peoples, places and the living scene",
+   "what_they_know": "who a dance belongs to, and where it is danced now",
+   "places": [
+    {
+     "id": "G1",
+     "name": "The table of facts for peoples and places (Wikidata)",
+     "holds": "countries, regions, languages",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "research"
+     ],
+     "checked": "the night's own record"
+    },
+    {
+     "id": "G2",
+     "name": "Open data on the world's cultures and languages",
+     "holds": "peoples set beside each other",
+     "state": "open",
+     "takes": "nothing",
+     "note": "open data; not asked",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "G3",
+     "name": "The open map of the world (OpenStreetMap)",
+     "holds": "where dance is taught: schools and halls",
+     "state": "open",
+     "takes": "nothing",
+     "note": "not asked",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "G4",
+     "name": "Calendars of festivals and events",
+     "holds": "where and when a dance is danced this year",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "the platforms' terms, or no door",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "G5",
+     "name": "What people search for, by country",
+     "holds": "where interest in a dance rises",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "no door for a machine",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "P",
+   "kind": "People",
+   "what_they_know": "what no source holds: whether it is right, and whether it works",
+   "places": [
+    {
+     "id": "P1",
+     "name": "People who dance a dance, teach it, or belong to its culture",
+     "holds": "the only proof above agreeing sources",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "the owner's rule for now: nobody is approached. 'In the future we will ask our community, people who represent cultures'",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "P2",
+     "name": "Learners",
+     "holds": "what they say, where they stop, what they learned",
+     "state": "closed",
+     "takes": "nothing",
+     "why": "there are none yet",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "A",
+   "kind": "Other minds",
+   "what_they_know": "where this work misses something",
+   "places": [
+    {
+     "id": "A1",
+     "name": "A model of another family, asked every night through the repository's own service",
+     "holds": "what a mind that was trained apart sees as missing",
+     "state": "open",
+     "takes": "nothing",
+     "note": "built on 19 December; its first night says whether the service answers",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "A2",
+     "name": "Other AI platforms, by the owner's hand",
+     "holds": "the same, from the largest models, with their own search of the web",
+     "state": "his",
+     "takes": "nothing",
+     "whose": "he carries one message and brings the answers back",
+     "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "A3",
+     "name": "A session of the assistant",
+     "holds": "search of the open web, reading by eye, judgement",
+     "state": "read",
+     "takes": "facts",
+     "by": [
+      "session"
+     ],
+     "note": "only when the owner opens a talk, and once a month",
+     "checked": "19 December 2026"
+    }
+   ]
+  }
+ ],
+ "what_is_wrong_with_the_map": [],
+ "updated": "2026-12-19"
+}

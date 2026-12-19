@@ -1,16 +1,16 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-18T19:21:17Z",
+ "updated": "2026-12-19T06:01:55Z",
  "stages": {
   "research": {
-   "says": "of 177 new candidates the writer researched in 7 days, 48 were published; 67 were not dances and 58 were second pages of listed dances; 0 candidates are queued; 127 listed dances were never researched",
+   "says": "of 138 new candidates the writer researched in 7 days, 42 were published; 51 were not dances and 41 were second pages of listed dances; 0 candidates are queued; 127 listed dances were never researched",
    "weak": true,
    "figures": {
-    "new_researched": 177,
-    "published": 48,
-    "not_dances": 67,
-    "listed_already": 58,
+    "new_researched": 138,
+    "published": 42,
+    "not_dances": 51,
+    "listed_already": 41,
     "queued": 0,
     "listed_never_researched": 127,
     "taken_out_before_the_writer": 0
@@ -156,6 +156,34 @@
     "dances_whose_only_film_reader_was_told": 323
    }
   },
+  "places": {
+   "says": "of 75 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 10; 9 are only checked, looked at or measured); 17 are free to read and not read, 6 wait for the owner, 20 are closed, 13 were never asked; 208 dances have a small file for an agent, 0 of those files carry a grade on what they state, and 0 agents were ever given the door",
+   "weak": true,
+   "figures": {
+    "places_on_the_map": 75,
+    "read": 19,
+    "what_they_say_is_taken": 10,
+    "only_checked_looked_at_or_measured": 9,
+    "open_and_not_read": 17,
+    "waiting_for_the_owner": 6,
+    "closed": 20,
+    "never_asked": 13,
+    "small_files": 208,
+    "small_files_with_a_grade": 0,
+    "agents_ever_given_the_door": 0
+   }
+  },
+  "outside": {
+   "says": "2 questions were put to a model of another maker and 0 were answered; it named 0 things as missing and said 0 states of the map are wrong; 0 of what outside minds named waits for a session to judge",
+   "weak": true,
+   "figures": {
+    "questions_put": 2,
+    "questions_answered": 0,
+    "named_as_missing": 0,
+    "states_said_to_be_wrong": 0,
+    "waiting_for_a_session": 0
+   }
+  },
   "moves": {
    "says": "of 2703 steps teachers named, 2246 carry a name no other lesson uses; 103 words are shared by five dances",
    "weak": true,
@@ -256,10 +284,10 @@
    }
   },
   "health": {
-   "says": "the night asked 539 questions of all kinds; about 1000 cheap ones are free each day; 180 lessons found wait to be watched",
+   "says": "the night asked 552 questions of all kinds; about 1000 cheap ones are free each day; 180 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 539,
+    "questions_asked_last_night": 552,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 180
    }
@@ -298,7 +326,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 539,
+  "questions_asked_last_night": 552,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 180
  },
@@ -408,6 +436,30 @@
    "ready": 208,
    "lessons_waiting": 180,
    "questions": 539,
+   "without_a_film": 239
+  },
+  {
+   "night": "2026-12-19",
+   "weak": [
+    "canon",
+    "choices",
+    "crossref",
+    "dossier",
+    "episodes",
+    "for_whom",
+    "free_music",
+    "hero_qc",
+    "moves",
+    "outside",
+    "pedagogy",
+    "places",
+    "research",
+    "tempo",
+    "witness"
+   ],
+   "ready": 208,
+   "lessons_waiting": 180,
+   "questions": 552,
    "without_a_film": 239
   }
  ]

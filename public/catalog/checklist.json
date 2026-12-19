@@ -8,6 +8,7 @@
   "Add what follows from: the red team's candidates, the watch, anything the owner has said since, anything read in a first real run, a forecast that came due.",
   "Write it in pipeline_state/checklist.json: new lines with the day they were added, and the day on every line gone over. Publish it; the night rebuilds CHECKLIST.md.",
   "Answer the owner with the picture, in this order: what does not work, the weakest domain first; what does not work together; what I do not understand; where I recommend looking, and why. Not what was done.",
+  "Since 19 December 2026 (the owner: 'I do not infer from it the next stage for me, the next mission'): the answer is one he can steer by, and short. It says the road from crumbs to the agent in its four links as counted that night (public/catalog/places.json; the top of VISION_AND_LIST.md), the wall that holds the weakest link and whose it is to move, and his next mission as separate numbered options with what each costs. What was done is not the answer (rule 14 of the ledger).",
   "No apology. A mistake is entered as a line with what it showed.",
   "The assumption to work from: what the assistant does not understand is what will bring the project down.",
   "Before answering, run the watch of platforms by search (rule 16 of the ledger): write each reading against the lines L1.1.1 to L1.1.11 with where it comes from and its day, score any forecast whose event is found, and say whether it is time to call the owner to try.",
@@ -60,13 +61,13 @@
     "id": "L0.2",
     "says": "The widest knowledge",
     "state": "partial",
-    "rests_on": 238,
+    "rests_on": 247,
     "work": 21,
-    "partly": 84,
-    "do_not": 133,
-    "by_hand": 117,
-    "by_hand_that_do_not_work": 68,
-    "questions": 135,
+    "partly": 85,
+    "do_not": 141,
+    "by_hand": 123,
+    "by_hand_that_do_not_work": 73,
+    "questions": 151,
     "weakest": [
      "V3",
      "X1.9",
@@ -88,13 +89,13 @@
     "id": "L0.3",
     "says": "Its behaviour fitted to each person",
     "state": "nothing",
-    "rests_on": 105,
+    "rests_on": 111,
     "work": 4,
     "partly": 29,
-    "do_not": 72,
-    "by_hand": 42,
-    "by_hand_that_do_not_work": 32,
-    "questions": 54,
+    "do_not": 78,
+    "by_hand": 48,
+    "by_hand_that_do_not_work": 38,
+    "questions": 62,
     "weakest": [
      "P2",
      "P2.6",
@@ -107,25 +108,27 @@
      "P4.3",
      "P4.2",
      "P4.1",
+     "P4.1.1",
      "P8",
-     "E5",
-     "E5.1"
+     "E5"
     ]
    },
    {
     "id": "L0.4",
     "says": "People want to keep using it",
     "state": "nothing",
-    "rests_on": 58,
+    "rests_on": 61,
     "work": 2,
     "partly": 8,
-    "do_not": 48,
-    "by_hand": 38,
-    "by_hand_that_do_not_work": 35,
-    "questions": 28,
+    "do_not": 51,
+    "by_hand": 41,
+    "by_hand_that_do_not_work": 38,
+    "questions": 36,
     "weakest": [
      "R1",
      "R1.m1",
+     "R1.2",
+     "R1.1",
      "R5",
      "R5.2",
      "R5.1",
@@ -135,9 +138,7 @@
      "R7.1",
      "R8",
      "R9",
-     "R10",
-     "R10.m1",
-     "R11"
+     "R10"
     ]
    }
   ]
@@ -149,19 +150,20 @@
     "id": "L1.1",
     "says": "A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping",
     "state": "nothing",
-    "rests_on": 12,
+    "rests_on": 13,
     "work": 0,
     "partly": 1,
-    "do_not": 11,
-    "by_hand": 8,
-    "by_hand_that_do_not_work": 7,
-    "questions": 7,
+    "do_not": 12,
+    "by_hand": 9,
+    "by_hand_that_do_not_work": 8,
+    "questions": 8,
     "weakest": [
      "C1",
      "C1.m3",
      "C1.m2",
      "C1.m1",
      "P4.1",
+     "P4.1.1",
      "F6"
     ]
    },
@@ -188,16 +190,18 @@
     "id": "L1.3",
     "says": "A bored person turns to BDF where today they turn to short videos",
     "state": "nothing",
-    "rests_on": 10,
+    "rests_on": 13,
     "work": 1,
     "partly": 2,
-    "do_not": 7,
-    "by_hand": 6,
-    "by_hand_that_do_not_work": 6,
-    "questions": 6,
+    "do_not": 10,
+    "by_hand": 9,
+    "by_hand_that_do_not_work": 9,
+    "questions": 14,
     "weakest": [
      "R1",
      "R1.m1",
+     "R1.2",
+     "R1.1",
      "R4",
      "R5",
      "R5.2",
@@ -359,13 +363,13 @@
     "id": "L1.11",
     "says": "The library is locked in: enough dances stand ready on every line",
     "state": "partial",
-    "rests_on": 40,
+    "rests_on": 43,
     "work": 5,
     "partly": 25,
-    "do_not": 10,
+    "do_not": 13,
     "by_hand": 31,
     "by_hand_that_do_not_work": 6,
-    "questions": 46,
+    "questions": 47,
     "weakest": [
      "X1.9",
      "X1.3",
@@ -425,37 +429,37 @@
   ]
  },
  "picture": {
-  "lines": 1215,
-  "written_by_hand": 529,
-  "counted_by_the_machine": 685,
+  "lines": 1241,
+  "written_by_hand": 549,
+  "counted_by_the_machine": 691,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 1,
   "by_state": {
-   "nightly": 70,
+   "nightly": 71,
    "proven": 0,
    "kept": 32,
-   "partial": 419,
-   "unknown": 97,
-   "nothing": 348,
-   "paper": 91,
-   "gap": 158
+   "partial": 422,
+   "unknown": 98,
+   "nothing": 360,
+   "paper": 96,
+   "gap": 162
   },
-  "work": 102,
-  "partly": 419,
-  "do_not_work": 694,
-  "questions_nobody_has_answered": 555,
+  "work": 103,
+  "partly": 422,
+  "do_not_work": 716,
+  "questions_nobody_has_answered": 604,
   "questions_asked_by_the_machine": 51,
-  "never_gone_over_by_a_session": 753,
+  "never_gone_over_by_a_session": 759,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 343,
+  "still_one_line": 360,
   "say_nothing_of_what_is_not_understood": 98,
   "ties": {
-   "declared": 1000,
+   "declared": 1050,
    "hold_with_what_made_them_hold": 12,
    "do_not_fit": 37,
-   "open": 951,
-   "a_line_ahead_of_the_line_it_needs": 326,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 136,
-   "lines_by_hand_tied_to_nothing": 90,
+   "open": 1001,
+   "a_line_ahead_of_the_line_it_needs": 337,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 139,
+   "lines_by_hand_tied_to_nothing": 87,
    "do_not_fit_proposed_by_the_machine": 1
   },
   "not_reached_from_the_launch": 0,
@@ -464,17 +468,17 @@
    "due": 0,
    "next_due": "2027-02-20"
   },
-  "what_the_owner_said": 155,
+  "what_the_owner_said": 165,
   "documents": {
    "in_the_repository": 35,
    "read_for_this_list": 9,
    "never_read_for_this_list": 19,
-   "made_by_the_machine": 7,
+   "made_by_the_machine": 8,
    "outside_the_repository_never_read": 3
   },
   "not_on_the_list": {},
   "bound_to_something_that_is_gone": 0,
-  "red_team_candidates_waiting_for_a_judgement": 33,
+  "red_team_candidates_waiting_for_a_judgement": 0,
   "the_list_works_on_itself": {
    "nights_it_worked": 10,
    "last_worked_on": "2026-12-18",
@@ -494,19 +498,19 @@
    "lines_a_reading_bears_on": 10
   },
   "moved_in_the_last_7_days": {
-   "better": 69,
+   "better": 70,
    "worse": 12,
-   "new": 271,
+   "new": 297,
    "gone": 14
   },
   "shield": {
-   "weakest_links": 178,
-   "said_and_every_line_at_nothing": 46,
-   "oldest_said_at_nothing_days": 37,
-   "messages_of_the_chat": 71,
+   "weakest_links": 183,
+   "said_and_every_line_at_nothing": 50,
+   "oldest_said_at_nothing_days": 38,
+   "messages_of_the_chat": 72,
    "messages_carried_by_no_entry": 0,
    "messages_compared_long_ago": 0,
-   "asked_of_the_owner_and_open": 4,
+   "asked_of_the_owner_and_open": 6,
    "decisions_of_his_never_put_to_him": 4,
    "weak_domains_the_night_feeds_nothing_in": 2,
    "states_on_the_word_of_a_session": 98,
@@ -515,17 +519,17 @@
    "least_ready_part_of_the_world": "Africa",
    "its_share_ready": 0.06,
    "long_lead_items_not_begun": 6,
-   "ties_that_can_be_judged_today": 136
+   "ties_that_can_be_judged_today": 139
   },
-  "grew_by": 1,
-  "since": "2026-12-17",
-  "last_grew_on": "2026-12-18",
+  "grew_by": 26,
+  "since": "2026-12-18",
+  "last_grew_on": "2026-12-19",
   "days_since_it_grew": 0
  },
  "shield": {
   "what_this_is": "Where the work leans, read from the list's own records every night (pipeline/shield.py). A number here is a question to a session, never a verdict.",
   "weakest_links": {
-   "lines_where_nothing_exists_that_the_launch_rests_on": 178,
+   "lines_where_nothing_exists_that_the_launch_rests_on": 183,
    "first": [
     {
      "id": "C1",
@@ -541,7 +545,7 @@
       "L1.10",
       "L1.13"
      ],
-     "lines_that_need_it": 14,
+     "lines_that_need_it": 15,
      "lines_under_it": 6,
      "questions_on_it": 1
     },
@@ -558,7 +562,7 @@
       "L1.5",
       "L1.13"
      ],
-     "lines_that_need_it": 9,
+     "lines_that_need_it": 10,
      "lines_under_it": 3,
      "questions_on_it": 1
     },
@@ -614,6 +618,40 @@
      "questions_on_it": 0
     },
     {
+     "id": "T12",
+     "says": "The examination: a bank of conversations that any future BDF must pass before it meets a person",
+     "state": "nothing",
+     "the_launch_rests_on_it_in": 6,
+     "which": [
+      "L0.1",
+      "L0.2",
+      "L0.4",
+      "L1.1",
+      "L1.3",
+      "L1.12"
+     ],
+     "lines_that_need_it": 6,
+     "lines_under_it": 3,
+     "questions_on_it": 1
+    },
+    {
+     "id": "X1.1",
+     "says": "Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English",
+     "state": "nothing",
+     "the_launch_rests_on_it_in": 6,
+     "which": [
+      "L0.1",
+      "L0.2",
+      "L0.3",
+      "L1.7",
+      "L1.11",
+      "L1.12"
+     ],
+     "lines_that_need_it": 2,
+     "lines_under_it": 0,
+     "questions_on_it": 4
+    },
+    {
      "id": "X1.3",
      "says": "A second source is found for the dances researched from one text: 465 published dances have nothing to be read against",
      "state": "nothing",
@@ -648,23 +686,6 @@
      "questions_on_it": 3
     },
     {
-     "id": "X1.1",
-     "says": "Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English",
-     "state": "nothing",
-     "the_launch_rests_on_it_in": 6,
-     "which": [
-      "L0.1",
-      "L0.2",
-      "L0.3",
-      "L1.7",
-      "L1.11",
-      "L1.12"
-     ],
-     "lines_that_need_it": 1,
-     "lines_under_it": 0,
-     "questions_on_it": 4
-    },
-    {
      "id": "R1",
      "says": "The feed: BDF shows and offers without being asked; moving between styles costs no effort",
      "state": "nothing",
@@ -677,8 +698,8 @@
       "L1.3"
      ],
      "lines_that_need_it": 10,
-     "lines_under_it": 5,
-     "questions_on_it": 0
+     "lines_under_it": 7,
+     "questions_on_it": 1
     },
     {
      "id": "V3",
@@ -759,31 +780,15 @@
      "lines_that_need_it": 7,
      "lines_under_it": 0,
      "questions_on_it": 1
-    },
-    {
-     "id": "W2",
-     "says": "The place as a scene a maker of worlds can build: setting, light, buildings, ground",
-     "state": "nothing",
-     "the_launch_rests_on_it_in": 5,
-     "which": [
-      "L0.2",
-      "L0.3",
-      "L0.4",
-      "L1.2",
-      "L1.13"
-     ],
-     "lines_that_need_it": 7,
-     "lines_under_it": 0,
-     "questions_on_it": 0
     }
    ]
   },
   "what_he_said": {
-   "said": 155,
-   "every_line_at_nothing": 46,
-   "something_exists_in_part": 105,
+   "said": 165,
+   "every_line_at_nothing": 50,
+   "something_exists_in_part": 111,
    "all_of_it_works": 4,
-   "oldest_at_nothing_days": 37,
+   "oldest_at_nothing_days": 38,
    "at_nothing": [
     {
      "id": "W2",
@@ -792,7 +797,7 @@
      "lines": [
       "P2"
      ],
-     "days": 37
+     "days": 38
     },
     {
      "id": "W6",
@@ -801,7 +806,7 @@
      "lines": [
       "P4"
      ],
-     "days": 37
+     "days": 38
     },
     {
      "id": "W7",
@@ -811,7 +816,7 @@
       "K2",
       "K1"
      ],
-     "days": 37
+     "days": 38
     },
     {
      "id": "W8",
@@ -821,7 +826,7 @@
       "V7",
       "W11"
      ],
-     "days": 37
+     "days": 38
     },
     {
      "id": "W11",
@@ -830,7 +835,7 @@
      "lines": [
       "K10"
      ],
-     "days": 37
+     "days": 38
     },
     {
      "id": "W20",
@@ -840,7 +845,7 @@
       "L8",
       "L1.12"
      ],
-     "days": 37
+     "days": 38
     },
     {
      "id": "W77",
@@ -850,7 +855,7 @@
       "K9",
       "K2"
      ],
-     "days": 37
+     "days": 38
     },
     {
      "id": "W106",
@@ -863,7 +868,7 @@
       "K2",
       "W11"
      ],
-     "days": 32
+     "days": 33
     },
     {
      "id": "W81",
@@ -872,7 +877,7 @@
      "lines": [
       "T20"
      ],
-     "days": 31
+     "days": 32
     },
     {
      "id": "W24",
@@ -882,7 +887,7 @@
       "L0",
       "L1"
      ],
-     "days": 27
+     "days": 28
     },
     {
      "id": "W82",
@@ -891,7 +896,7 @@
      "lines": [
       "D10"
      ],
-     "days": 27
+     "days": 28
     },
     {
      "id": "W84",
@@ -901,7 +906,7 @@
       "L2.6",
       "K2"
      ],
-     "days": 27
+     "days": 28
     },
     {
      "id": "W110",
@@ -912,7 +917,7 @@
       "T4",
       "K11"
      ],
-     "days": 27
+     "days": 28
     },
     {
      "id": "W34",
@@ -921,7 +926,7 @@
      "lines": [
       "T15"
      ],
-     "days": 18
+     "days": 19
     },
     {
      "id": "W36",
@@ -930,7 +935,7 @@
      "lines": [
       "A11"
      ],
-     "days": 18
+     "days": 19
     },
     {
      "id": "W86",
@@ -940,7 +945,7 @@
       "O15",
       "A11"
      ],
-     "days": 18
+     "days": 19
     },
     {
      "id": "W42",
@@ -949,7 +954,7 @@
      "lines": [
       "T10"
      ],
-     "days": 17
+     "days": 18
     },
     {
      "id": "W43",
@@ -958,7 +963,7 @@
      "lines": [
       "X7"
      ],
-     "days": 17
+     "days": 18
     },
     {
      "id": "W89",
@@ -968,7 +973,7 @@
       "M8",
       "M6.1"
      ],
-     "days": 17
+     "days": 18
     },
     {
      "id": "W47",
@@ -978,7 +983,7 @@
       "W2",
       "M14"
      ],
-     "days": 16
+     "days": 17
     },
     {
      "id": "W91",
@@ -988,7 +993,7 @@
       "B4",
       "P8"
      ],
-     "days": 16
+     "days": 17
     },
     {
      "id": "W92",
@@ -998,7 +1003,7 @@
       "M16",
       "L2.5"
      ],
-     "days": 16
+     "days": 17
     },
     {
      "id": "W93",
@@ -1007,7 +1012,7 @@
      "lines": [
       "T16"
      ],
-     "days": 16
+     "days": 17
     },
     {
      "id": "W94",
@@ -1017,7 +1022,7 @@
       "O16",
       "X4"
      ],
-     "days": 16
+     "days": 17
     },
     {
      "id": "W95",
@@ -1027,7 +1032,7 @@
       "X3",
       "A8"
      ],
-     "days": 16
+     "days": 17
     },
     {
      "id": "W57",
@@ -1040,7 +1045,7 @@
       "W9",
       "L1.7"
      ],
-     "days": 11
+     "days": 12
     },
     {
      "id": "W60",
@@ -1049,7 +1054,7 @@
      "lines": [
       "V3"
      ],
-     "days": 11
+     "days": 12
     },
     {
      "id": "W63",
@@ -1059,7 +1064,7 @@
       "R1",
       "T6"
      ],
-     "days": 11
+     "days": 12
     },
     {
      "id": "W98",
@@ -1068,7 +1073,7 @@
      "lines": [
       "T14"
      ],
-     "days": 11
+     "days": 12
     },
     {
      "id": "W99",
@@ -1077,7 +1082,7 @@
      "lines": [
       "L1.13"
      ],
-     "days": 11
+     "days": 12
     },
     {
      "id": "W69",
@@ -1088,7 +1093,7 @@
       "F1",
       "F7"
      ],
-     "days": 5
+     "days": 6
     },
     {
      "id": "W72",
@@ -1098,7 +1103,7 @@
       "T7",
       "P2"
      ],
-     "days": 5
+     "days": 6
     },
     {
      "id": "W73",
@@ -1112,7 +1117,7 @@
       "L1.4",
       "L4"
      ],
-     "days": 5
+     "days": 6
     },
     {
      "id": "W76",
@@ -1123,7 +1128,7 @@
       "F2",
       "F6"
      ],
-     "days": 5
+     "days": 6
     },
     {
      "id": "W101",
@@ -1134,7 +1139,7 @@
       "X10",
       "L0"
      ],
-     "days": 5
+     "days": 6
     },
     {
      "id": "W103",
@@ -1156,7 +1161,7 @@
       "R16",
       "R17"
      ],
-     "days": 5
+     "days": 6
     },
     {
      "id": "W113",
@@ -1167,7 +1172,7 @@
       "V4",
       "P10"
      ],
-     "days": 5
+     "days": 6
     },
     {
      "id": "W118",
@@ -1179,7 +1184,7 @@
       "X10.7",
       "L1.12"
      ],
-     "days": 4
+     "days": 5
     },
     {
      "id": "W124",
@@ -1191,7 +1196,7 @@
       "P2.5",
       "B11"
      ],
-     "days": 2
+     "days": 3
     },
     {
      "id": "W126",
@@ -1201,7 +1206,7 @@
       "B11",
       "R19"
      ],
-     "days": 2
+     "days": 3
     },
     {
      "id": "W127",
@@ -1212,7 +1217,7 @@
       "R20",
       "L12.3"
      ],
-     "days": 2
+     "days": 3
     },
     {
      "id": "W128",
@@ -1225,7 +1230,7 @@
       "C1",
       "C9"
      ],
-     "days": 2
+     "days": 3
     },
     {
      "id": "W129",
@@ -1236,7 +1241,7 @@
       "K13",
       "K9"
      ],
-     "days": 2
+     "days": 3
     },
     {
      "id": "W131",
@@ -1247,7 +1252,7 @@
       "P2.1",
       "R15"
      ],
-     "days": 2
+     "days": 3
     },
     {
      "id": "W134",
@@ -1260,7 +1265,7 @@
       "P2",
       "B11"
      ],
-     "days": 2
+     "days": 3
     },
     {
      "id": "W139",
@@ -1274,13 +1279,65 @@
       "P2",
       "B11"
      ],
-     "days": 1
+     "days": 2
+    },
+    {
+     "id": "W160",
+     "on": "2026-12-19",
+     "says": "A package of active behaviour: something that makes people respond, talk, send messages to people on other platforms; the most convincing interaction for a conversation that does not need the client to be the one who starts it",
+     "lines": [
+      "R1",
+      "P2",
+      "F1.7",
+      "R1.1",
+      "R1.2"
+     ],
+     "days": 0
+    },
+    {
+     "id": "W161",
+     "on": "2026-12-19",
+     "says": "BDF brings things all the time: it demonstrates dances itself, shows films, dress, history, interesting facts; always some trigger, exactly as one reel passes to the next. It presents a dance style, talks about it, tells about it, and repeats things exactly as a reel repeats itself; when the client says something or makes a movement, it moves on to something else",
+     "lines": [
+      "R1",
+      "R1.m1",
+      "R14",
+      "W13",
+      "T6",
+      "R1.1",
+      "R5.3"
+     ],
+     "days": 0
+    },
+    {
+     "id": "W162",
+     "on": "2026-12-19",
+     "says": "BDF learns to recognise where the client is interested, and where the client connects and makes contact with it",
+     "lines": [
+      "P2.5",
+      "E5.1",
+      "R12"
+     ],
+     "days": 0
+    },
+    {
+     "id": "W165",
+     "on": "2026-12-19",
+     "says": "The world is full of people who will make things that sell people on what is unhealthy; this is to be healthy: to reach enormous numbers of people and make positive change at a scale that improves society, lowers what health costs people, and makes them more creative, more social and more positive. He asks the assistant, at the level of what it was made for, to understand this, to do all the processes so that it happens, and to reach the strategic level in how it works with him: 'not for me, but to help the human race and the planet'. He holds the chances of success at 100%",
+     "lines": [
+      "L12",
+      "L12.6",
+      "X15.19",
+      "X13",
+      "R5.3"
+     ],
+     "days": 0
     }
    ]
   },
   "the_chat": {
-   "messages": 71,
-   "with_words": 49,
+   "messages": 72,
+   "with_words": 50,
    "steps_of_work_only": 19,
    "documents_he_passed_on": 3,
    "carried_by_no_entry": [],
@@ -1288,16 +1345,16 @@
    "entries_said_in_the_chat_that_no_message_names": [
     "W38"
    ],
-   "last_message_on": "2026-12-17",
-   "last_compared_on": "2026-12-17",
+   "last_message_on": "2026-12-19",
+   "last_compared_on": "2026-12-19",
    "compared_more_than_30_days_ago": []
   },
   "asked_of_the_owner": {
-   "open": 4,
-   "put_to_him_and_waiting": 0,
+   "open": 6,
+   "put_to_him_and_waiting": 2,
    "never_put_to_him": 4,
    "answered": 3,
-   "oldest_days": 5,
+   "oldest_days": 6,
    "waiting": [
     {
      "id": "Q3",
@@ -1309,7 +1366,7 @@
       "A5"
      ],
      "answered": null,
-     "days": 5
+     "days": 6
     },
     {
      "id": "Q4",
@@ -1321,7 +1378,7 @@
       "L1.13"
      ],
      "answered": null,
-     "days": 5
+     "days": 6
     },
     {
      "id": "Q5",
@@ -1333,7 +1390,7 @@
       "L2.6"
      ],
      "answered": null,
-     "days": 5
+     "days": 6
     },
     {
      "id": "Q6",
@@ -1345,12 +1402,36 @@
       "L1.1"
      ],
      "answered": null,
-     "days": 5
+     "days": 6
+    },
+    {
+     "id": "Q8",
+     "on": "2026-12-19",
+     "asks": "May the repository be connected to the assistant's own platform, so that the assistant can change the machine when his browser is closed, and later be given regular work without him?",
+     "put_to_him": "2026-12-19",
+     "lines": [
+      "N9",
+      "X10.4"
+     ],
+     "answered": null,
+     "days": 0
+    },
+    {
+     "id": "Q9",
+     "on": "2026-12-19",
+     "asks": "Does he carry one prepared message to two or three other AI platforms and bring their answers back, so that a session can judge them into the list?",
+     "put_to_him": "2026-12-19",
+     "lines": [
+      "X8.4",
+      "X15.15"
+     ],
+     "answered": null,
+     "days": 0
     }
    ]
   },
   "where_the_night_goes": {
-   "lines_the_night_feeds": 344,
+   "lines_the_night_feeds": 345,
    "of_them_in_the_weakest_domains": 30,
    "the_weakest_domains": [
     "B",
@@ -1359,8 +1440,8 @@
     "L",
     "R",
     "F",
-    "V",
     "C",
+    "V",
     "W"
    ],
    "weak_domains_the_night_feeds_nothing_in": [
@@ -1407,11 +1488,11 @@
     {
      "id": "R",
      "name": "Returning: boredom, the feed, staying",
-     "lines": 31,
-     "do_not_work": 25,
+     "lines": 34,
+     "do_not_work": 28,
      "fed_by_the_night": 5,
      "rose_in_30_days": 0,
-     "share_that_does_not_work": 0.81
+     "share_that_does_not_work": 0.82
     },
     {
      "id": "F",
@@ -1423,6 +1504,15 @@
      "share_that_does_not_work": 0.77
     },
     {
+     "id": "C",
+     "name": "Care and law",
+     "lines": 29,
+     "do_not_work": 22,
+     "fed_by_the_night": 3,
+     "rose_in_30_days": 0,
+     "share_that_does_not_work": 0.76
+    },
+    {
      "id": "V",
      "name": "The movement: the dance itself",
      "lines": 29,
@@ -1430,15 +1520,6 @@
      "fed_by_the_night": 5,
      "rose_in_30_days": 0,
      "share_that_does_not_work": 0.76
-    },
-    {
-     "id": "C",
-     "name": "Care and law",
-     "lines": 28,
-     "do_not_work": 21,
-     "fed_by_the_night": 3,
-     "rose_in_30_days": 0,
-     "share_that_does_not_work": 0.75
     },
     {
      "id": "W",
@@ -1452,11 +1533,11 @@
     {
      "id": "P",
      "name": "The person",
-     "lines": 91,
-     "do_not_work": 61,
+     "lines": 96,
+     "do_not_work": 66,
      "fed_by_the_night": 21,
      "rose_in_30_days": 2,
-     "share_that_does_not_work": 0.67
+     "share_that_does_not_work": 0.69
     },
     {
      "id": "D",
@@ -1470,20 +1551,20 @@
     {
      "id": "N",
      "name": "The machine",
-     "lines": 168,
-     "do_not_work": 107,
-     "fed_by_the_night": 48,
+     "lines": 171,
+     "do_not_work": 109,
+     "fed_by_the_night": 49,
      "rose_in_30_days": 6,
      "share_that_does_not_work": 0.64
     },
     {
      "id": "X",
      "name": "Truth",
-     "lines": 122,
-     "do_not_work": 75,
+     "lines": 129,
+     "do_not_work": 80,
      "fed_by_the_night": 13,
-     "rose_in_30_days": 11,
-     "share_that_does_not_work": 0.61
+     "rose_in_30_days": 12,
+     "share_that_does_not_work": 0.62
     },
     {
      "id": "M",
@@ -1497,20 +1578,20 @@
     {
      "id": "A",
      "name": "The library",
-     "lines": 92,
-     "do_not_work": 42,
+     "lines": 98,
+     "do_not_work": 47,
      "fed_by_the_night": 17,
      "rose_in_30_days": 3,
-     "share_that_does_not_work": 0.46
+     "share_that_does_not_work": 0.48
     },
     {
      "id": "O",
      "name": "Money and organisation",
-     "lines": 47,
-     "do_not_work": 13,
+     "lines": 48,
+     "do_not_work": 14,
      "fed_by_the_night": 2,
      "rose_in_30_days": 0,
-     "share_that_does_not_work": 0.28
+     "share_that_does_not_work": 0.29
     },
     {
      "id": "T",
@@ -1750,7 +1831,7 @@
    ]
   },
   "ties_to_judge_first": {
-   "can_be_judged_today": 136,
+   "can_be_judged_today": 139,
    "first": [
     {
      "between": [
@@ -1937,13 +2018,13 @@
    "name": "Returning: boredom, the feed, staying",
    "he": "לחזור: שעמום, הפיד, להישאר",
    "why": "Why a bored person turns to BDF and not to short videos, and comes back.",
-   "lines": 31,
-   "by_hand": 23,
+   "lines": 34,
+   "by_hand": 26,
    "work": 2,
    "partly": 4,
-   "do_not": 25,
-   "questions": 21,
-   "share_that_does_not_work": 0.81,
+   "do_not": 28,
+   "questions": 29,
+   "share_that_does_not_work": 0.82,
    "not_reached_from_the_launch": 0
   },
   {
@@ -1961,6 +2042,20 @@
    "not_reached_from_the_launch": 0
   },
   {
+   "id": "C",
+   "name": "Care and law",
+   "he": "זהירות וחוק",
+   "why": "Children, health, privacy, rights, the peoples the dances belong to.",
+   "lines": 29,
+   "by_hand": 19,
+   "work": 2,
+   "partly": 5,
+   "do_not": 22,
+   "questions": 11,
+   "share_that_does_not_work": 0.76,
+   "not_reached_from_the_launch": 0
+  },
+  {
    "id": "V",
    "name": "The movement: the dance itself",
    "he": "התנועה: הריקוד עצמו",
@@ -1972,20 +2067,6 @@
    "do_not": 22,
    "questions": 7,
    "share_that_does_not_work": 0.76,
-   "not_reached_from_the_launch": 0
-  },
-  {
-   "id": "C",
-   "name": "Care and law",
-   "he": "זהירות וחוק",
-   "why": "Children, health, privacy, rights, the peoples the dances belong to.",
-   "lines": 28,
-   "by_hand": 18,
-   "work": 2,
-   "partly": 5,
-   "do_not": 21,
-   "questions": 10,
-   "share_that_does_not_work": 0.75,
    "not_reached_from_the_launch": 0
   },
   {
@@ -2007,13 +2088,13 @@
    "name": "The person",
    "he": "האדם",
    "why": "Every person is different: who is dancing, what for, in which body, mind and mood. The mentor finds what fits and changes with the person.",
-   "lines": 91,
-   "by_hand": 32,
+   "lines": 96,
+   "by_hand": 37,
    "work": 3,
    "partly": 27,
-   "do_not": 61,
-   "questions": 42,
-   "share_that_does_not_work": 0.67,
+   "do_not": 66,
+   "questions": 49,
+   "share_that_does_not_work": 0.69,
    "not_reached_from_the_launch": 0
   },
   {
@@ -2035,12 +2116,12 @@
    "name": "The machine",
    "he": "המכונה",
    "why": "The nightly work, its engines, its window, its records.",
-   "lines": 168,
+   "lines": 171,
    "by_hand": 18,
-   "work": 32,
+   "work": 33,
    "partly": 29,
-   "do_not": 107,
-   "questions": 28,
+   "do_not": 109,
+   "questions": 29,
    "share_that_does_not_work": 0.64,
    "not_reached_from_the_launch": 0
   },
@@ -2049,13 +2130,13 @@
    "name": "Truth",
    "he": "אמת",
    "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 122,
-   "by_hand": 67,
+   "lines": 129,
+   "by_hand": 71,
    "work": 5,
-   "partly": 42,
-   "do_not": 75,
-   "questions": 125,
-   "share_that_does_not_work": 0.61,
+   "partly": 44,
+   "do_not": 80,
+   "questions": 140,
+   "share_that_does_not_work": 0.62,
    "not_reached_from_the_launch": 0
   },
   {
@@ -2077,13 +2158,13 @@
    "name": "The library",
    "he": "הספרייה",
    "why": "Every dance of the world: listed, researched, published, ready.",
-   "lines": 92,
-   "by_hand": 69,
+   "lines": 98,
+   "by_hand": 75,
    "work": 14,
-   "partly": 36,
-   "do_not": 42,
-   "questions": 74,
-   "share_that_does_not_work": 0.46,
+   "partly": 37,
+   "do_not": 47,
+   "questions": 88,
+   "share_that_does_not_work": 0.48,
    "not_reached_from_the_launch": 0
   },
   {
@@ -2091,13 +2172,13 @@
    "name": "Money and organisation",
    "he": "כסף וארגון",
    "why": "Grants and no investors, costs, continuity, the handover from one AI to the next.",
-   "lines": 47,
-   "by_hand": 43,
+   "lines": 48,
+   "by_hand": 44,
    "work": 27,
    "partly": 7,
-   "do_not": 13,
-   "questions": 16,
-   "share_that_does_not_work": 0.28,
+   "do_not": 14,
+   "questions": 19,
+   "share_that_does_not_work": 0.29,
    "not_reached_from_the_launch": 0
   },
   {
@@ -4226,6 +4307,10 @@
     "A18"
    ],
    [
+    "L0.2",
+    "A19"
+   ],
+   [
     "L0.3",
     "P1"
    ],
@@ -6320,6 +6405,202 @@
    [
     "T2.4",
     "B11"
+   ],
+   [
+    "A19",
+    "X1.6"
+   ],
+   [
+    "A19",
+    "A11"
+   ],
+   [
+    "A19.1",
+    "A19"
+   ],
+   [
+    "A19.2",
+    "A19"
+   ],
+   [
+    "A19.3",
+    "X1.6"
+   ],
+   [
+    "A19.3",
+    "A11.7"
+   ],
+   [
+    "A19.4",
+    "X7"
+   ],
+   [
+    "A19.4",
+    "A10"
+   ],
+   [
+    "A19.4",
+    "L7"
+   ],
+   [
+    "A19.5",
+    "X8.4"
+   ],
+   [
+    "X10.8",
+    "N9"
+   ],
+   [
+    "X10.8",
+    "X8.4"
+   ],
+   [
+    "X10.8",
+    "X15.2"
+   ],
+   [
+    "O5.1",
+    "X15.14"
+   ],
+   [
+    "O5.1",
+    "X15.17"
+   ],
+   [
+    "R1.1",
+    "R1.m1"
+   ],
+   [
+    "R1.1",
+    "A10"
+   ],
+   [
+    "R1.1",
+    "R14"
+   ],
+   [
+    "R1.1",
+    "P2.5"
+   ],
+   [
+    "R1.2",
+    "A10"
+   ],
+   [
+    "R1.2",
+    "T12"
+   ],
+   [
+    "R1.2",
+    "L7"
+   ],
+   [
+    "R5.3",
+    "R1.1"
+   ],
+   [
+    "R5.3",
+    "R5.2"
+   ],
+   [
+    "R5.3",
+    "L12"
+   ],
+   [
+    "X8.4.1",
+    "X6"
+   ],
+   [
+    "X8.4.1",
+    "X15.10"
+   ],
+   [
+    "X8.4.1",
+    "X8.7"
+   ],
+   [
+    "X8.4.2",
+    "X15.15"
+   ],
+   [
+    "X8.4.2",
+    "O5"
+   ],
+   [
+    "X8.4.3",
+    "X6"
+   ],
+   [
+    "X8.4.3",
+    "X15.10"
+   ],
+   [
+    "X8.4.3",
+    "X1.1"
+   ],
+   [
+    "C2.1",
+    "P4.1"
+   ],
+   [
+    "C2.1",
+    "T9"
+   ],
+   [
+    "C2.1",
+    "C1"
+   ],
+   [
+    "P4.1.1",
+    "C1.m2"
+   ],
+   [
+    "P4.1.1",
+    "T6.m2"
+   ],
+   [
+    "P4.1.1",
+    "E5"
+   ],
+   [
+    "P5.1",
+    "A11.16"
+   ],
+   [
+    "P5.1",
+    "P12"
+   ],
+   [
+    "P5.1",
+    "V14"
+   ],
+   [
+    "P6.1",
+    "T9"
+   ],
+   [
+    "P6.1",
+    "E1"
+   ],
+   [
+    "P6.2",
+    "L8.4"
+   ],
+   [
+    "P6.2",
+    "B1"
+   ],
+   [
+    "P6.3",
+    "T9"
+   ],
+   [
+    "P6.3",
+    "E8"
+   ],
+   [
+    "P6.3",
+    "P12"
    ]
   ],
   "a_line_ahead_of_the_line_it_needs": [
@@ -8278,6 +8559,72 @@
     "state": "partial",
     "waits_for": "T2.3",
     "whose_state_is": "nothing"
+   },
+   {
+    "line": "A19",
+    "state": "partial",
+    "waits_for": "X1.6",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "A19",
+    "state": "partial",
+    "waits_for": "A11",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "A19",
+    "state": "partial",
+    "waits_for": "A19.1",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "A19",
+    "state": "partial",
+    "waits_for": "A19.2",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A11.7",
+    "state": "partial",
+    "waits_for": "A19.3",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A10",
+    "state": "partial",
+    "waits_for": "A19.4",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "X10.8",
+    "state": "partial",
+    "waits_for": "X8.4",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "A10",
+    "state": "partial",
+    "waits_for": "R1.1",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A10",
+    "state": "partial",
+    "waits_for": "R1.2",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "X8.7",
+    "state": "partial",
+    "waits_for": "X8.4.1",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "O5",
+    "state": "kept",
+    "waits_for": "X8.4.2",
+    "whose_state_is": "nothing"
    }
   ],
   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": [
@@ -8520,6 +8867,10 @@
    [
     "L0.2",
     "A16"
+   ],
+   [
+    "L0.2",
+    "A19"
    ],
    [
     "L6",
@@ -8824,10 +9175,207 @@
    [
     "T2.1",
     "L12.4"
+   ],
+   [
+    "X10.8",
+    "N9"
+   ],
+   [
+    "X10.8",
+    "X15.2"
    ]
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-19",
+   "id": "P6.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P6.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P6.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P5.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "P4.1.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "C2.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.4.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.4.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.4.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "R5.3",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "R1.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "R1.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "O5.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X10.8",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.4",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "A19",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.open.51",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.hole.J36",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.hole.J35",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.hole.J34",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.stage.outside",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "N.stage.places",
+   "how": "new",
+   "to": "nightly",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-19",
+   "id": "X8.7",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
   {
    "day": "2026-12-18",
    "id": "P5.m1",
@@ -10031,195 +10579,6 @@
    "how": "new",
    "to": "paper",
    "by": "a session"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P.hole.J26",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "N.open.43",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "N.stage.fit",
-   "how": "new",
-   "to": "partial",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "X15.17",
-   "how": "new",
-   "to": "paper",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P14.5",
-   "how": "new",
-   "to": "unknown",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P14.4",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P14.3",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P14.2",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P14.1",
-   "how": "new",
-   "to": "partial",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P14",
-   "how": "new",
-   "to": "partial",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "T.topic.the_musical_phrase",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "T.topic.saying_the_cue_oneself",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "N.stage.health",
-   "how": "worse",
-   "from": "nightly",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "N16.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P2.m2",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P2.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "R1.m2",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "R1.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "X.chair.physiotherapist",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "T.topic.music_taught_through_movement",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "T.topic.call_and_response",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "T.topic.songs_that_time_the_work",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "T.topic.mouth_music_for_dancing",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "P.need.a_workout",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "F.watch.teaching_with_devices",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "N.open.42",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-15",
-   "id": "L.months.12",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
   }
  ],
  "forecasts": [
@@ -10337,7 +10696,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 753,
+  "never_gone_over_by_a_session": 759,
   "still_one_line": [
    "L1.1.1",
    "L1.1.2",
@@ -10382,7 +10741,6 @@
    "P4.3",
    "P4.4",
    "P4.5",
-   "P6",
    "P10",
    "P11",
    "P13",
@@ -10590,7 +10948,6 @@
    "A16.8",
    "X8.2",
    "X8.3",
-   "X8.4",
    "X8.5",
    "X8.6",
    "X8.7",
@@ -10681,7 +11038,26 @@
    "T2.1",
    "T2.2",
    "T2.3",
-   "T2.4"
+   "T2.4",
+   "A19.1",
+   "A19.2",
+   "A19.3",
+   "A19.4",
+   "A19.5",
+   "X10.8",
+   "O5.1",
+   "R1.1",
+   "R1.2",
+   "R5.3",
+   "X8.4.1",
+   "X8.4.2",
+   "X8.4.3",
+   "C2.1",
+   "P4.1.1",
+   "P5.1",
+   "P6.1",
+   "P6.2",
+   "P6.3"
   ],
   "say_nothing_of_what_is_not_understood": [
    "L1.1.4",
@@ -10776,12 +11152,12 @@
    "A15",
    "X8.2",
    "X8.3",
-   "X8.4",
    "X8.5",
    "X8.6",
    "O7.3",
    "A17.6",
-   "P2.3"
+   "P2.3",
+   "A19.5"
   ],
   "tied_to_nothing": [
    "P4.2",
@@ -10808,7 +11184,6 @@
    "L8.1",
    "L8.2",
    "L8.3",
-   "L8.4",
    "L8.5",
    "L8.6",
    "L8.9",
@@ -10819,7 +11194,6 @@
    "A11.13",
    "A11.14",
    "A11.15",
-   "A11.16",
    "A11.17",
    "A11.19",
    "A11.18",
@@ -10848,7 +11222,6 @@
    "T3.3",
    "M6.1",
    "X8.1",
-   "X8.7",
    "X8.8",
    "O14.1",
    "O14.2",
@@ -10875,41 +11248,7 @@
    "N11.2",
    "O14.23"
   ],
-  "red_team_candidates_waiting": [
-   "R1",
-   "R2",
-   "R3",
-   "R4",
-   "R5",
-   "R6",
-   "R7",
-   "R8",
-   "R9",
-   "R10",
-   "R11",
-   "R12",
-   "R13",
-   "R14",
-   "R15",
-   "R16",
-   "R17",
-   "R18",
-   "R19",
-   "R20",
-   "R21",
-   "R22",
-   "R23",
-   "R24",
-   "R25",
-   "R26",
-   "R27",
-   "R28",
-   "R29",
-   "R30",
-   "R31",
-   "R32",
-   "R33"
-  ]
+  "red_team_candidates_waiting": []
  },
  "documents": {
   "in_the_repository": [
@@ -11181,6 +11520,13 @@
     "made_by_the_machine": true,
     "lines": [
      "N13"
+    ]
+   },
+   {
+    "file": "OUTSIDE_BRIEF.md",
+    "made_by_the_machine": true,
+    "lines": [
+     "X8.4.2"
     ]
    }
   ],
@@ -12775,6 +13121,125 @@
    "says": "He did not see the window that was opened for him: 'I do not see an open window for OpenAlex, I do not see this thing'",
    "lines": [
     "O5"
+   ]
+  },
+  {
+   "id": "W156",
+   "on": "2026-12-19",
+   "says": "An update is to let him see where he wants to take the next mission. The update of 17 December did not: he understood what was written and could not infer from it the next stage for him, the next mission. Being told what is done and what is not done does not help him much",
+   "lines": [
+    "O5",
+    "X15.17",
+    "X15.14",
+    "O5.1"
+   ]
+  },
+  {
+   "id": "W157",
+   "on": "2026-12-19",
+   "says": "He wants to feel that there is absolute control of turning crumbs into one piece: that every available source that holds information is commanded, that the way to take the information out of each is known, and that all of it is consolidated into one body of evidence from which the next stage, the agent that works with the client on the dance, can be reached quickly",
+   "lines": [
+    "X1.6",
+    "A11",
+    "X7",
+    "A10",
+    "L7",
+    "A19",
+    "A19.3",
+    "A19.4"
+   ]
+  },
+  {
+   "id": "W158",
+   "on": "2026-12-19",
+   "says": "He does not know where the assistant's barriers are, where it does good work and where it does not",
+   "lines": [
+    "X10.4",
+    "N9",
+    "X10.8"
+   ]
+  },
+  {
+   "id": "W159",
+   "on": "2026-12-19",
+   "says": "He has to keep talking at a philosophical level, and does not know how far the assistant can take a philosophy and break it down into the thousands or tens of thousands of actions the product needs. The assistant is to infer from the philosophy all the actions and ideas of how it is done",
+   "lines": [
+    "L11",
+    "X12",
+    "X14"
+   ]
+  },
+  {
+   "id": "W160",
+   "on": "2026-12-19",
+   "says": "A package of active behaviour: something that makes people respond, talk, send messages to people on other platforms; the most convincing interaction for a conversation that does not need the client to be the one who starts it",
+   "lines": [
+    "R1",
+    "P2",
+    "F1.7",
+    "R1.1",
+    "R1.2"
+   ]
+  },
+  {
+   "id": "W161",
+   "on": "2026-12-19",
+   "says": "BDF brings things all the time: it demonstrates dances itself, shows films, dress, history, interesting facts; always some trigger, exactly as one reel passes to the next. It presents a dance style, talks about it, tells about it, and repeats things exactly as a reel repeats itself; when the client says something or makes a movement, it moves on to something else",
+   "lines": [
+    "R1",
+    "R1.m1",
+    "R14",
+    "W13",
+    "T6",
+    "R1.1",
+    "R5.3"
+   ]
+  },
+  {
+   "id": "W162",
+   "on": "2026-12-19",
+   "says": "BDF learns to recognise where the client is interested, and where the client connects and makes contact with it",
+   "lines": [
+    "P2.5",
+    "E5.1",
+    "R12"
+   ]
+  },
+  {
+   "id": "W163",
+   "on": "2026-12-19",
+   "says": "The assistant may need to work with other AI platforms (he does not mean hacking), which give it more information: where it misses, where more actions have to happen. It works all the time into the checklist, so that every AI it connects with understands absolutely what is looked for",
+   "lines": [
+    "X8.4",
+    "X15.15",
+    "X6",
+    "O7",
+    "N11.3",
+    "X8.4.1",
+    "X8.4.2"
+   ]
+  },
+  {
+   "id": "W164",
+   "on": "2026-12-19",
+   "says": "A way in which the assistant improves itself: how it understands the philosophy and how another AI understands it are different, and inside it there are many models and ways of dealing with this; he looks for the most comprehensive thing that gives the chance to succeed",
+   "lines": [
+    "X10.2",
+    "X8.7",
+    "X15.10",
+    "X8.4.3"
+   ]
+  },
+  {
+   "id": "W165",
+   "on": "2026-12-19",
+   "says": "The world is full of people who will make things that sell people on what is unhealthy; this is to be healthy: to reach enormous numbers of people and make positive change at a scale that improves society, lowers what health costs people, and makes them more creative, more social and more positive. He asks the assistant, at the level of what it was made for, to understand this, to do all the processes so that it happens, and to reach the strategic level in how it works with him: 'not for me, but to help the human race and the planet'. He holds the chances of success at 100%",
+   "lines": [
+    "L12",
+    "L12.6",
+    "X15.19",
+    "X13",
+    "R5.3"
    ]
   }
  ],
@@ -15031,6 +15496,9 @@
    "domain": "R",
    "text": "The feed: BDF shows and offers without being asked; moving between styles costs no effort",
    "state": "nothing",
+   "not_understood": [
+    "19 December: he described it again and more fully (R1.1), and asked for the actions and ideas of how it is done to be drawn from it. Broken down that day: R1.1, R1.2, and what in a feed harms (R5.3)."
+   ],
    "asked_by_the_machine": [
     "How does the feed determine the exact moment to present a new offer without breaking concentration?",
     "What prevents the endless feed from becoming exhausting rather than inviting?"
@@ -15040,7 +15508,7 @@
     "W9"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-19"
   },
   {
    "id": "R4",
@@ -15260,12 +15728,15 @@
    "domain": "X",
    "text": "Two readers that share one mistake: every model that reads and writes is of one family",
    "state": "nothing",
+   "not_understood": [
+    "19 December: a model of another maker is asked every night for criticism (X8.4.1). The readers themselves are unchanged (X8.4.3)."
+   ],
    "with": [
     "O4",
     "X1"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-19"
   },
   {
    "id": "X8",
@@ -15356,7 +15827,8 @@
    "not_understood": [
     "The library, the counts, the watch and the machine's own lines go on. The lines written by hand stay as they were on the last day a session worked. Is a stale line written by hand worse than a machine's guess? Not decided.",
     "Code is published only through the owner's browser. With no session nothing in the machine itself can be corrected.",
-    "17 December: he asked to know that the assistant is on it all the time. The machine works every night with no session; a session works when he opens a talk; one check of the web opens by itself once a month and changes nothing in the repository. Between talks nothing reads what the night wrote and nothing corrects the code."
+    "17 December: he asked to know that the assistant is on it all the time. The machine works every night with no session; a session works when he opens a talk; one check of the web opens by itself once a month and changes nothing in the repository. Between talks nothing reads what the night wrote and nothing corrects the code.",
+    "19 December: the walls are written (X10.8). The first two are this line: the assistant exists only when he writes, and its hands reach the repository only through his open browser."
    ],
    "with": [
     "N9",
@@ -15364,7 +15836,7 @@
     "N1.2"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-17"
+   "examined": "2026-12-19"
   },
   {
    "id": "X10.4.1",
@@ -15878,10 +16350,11 @@
    "text": "Hand-kept files reach the repository only through the owner's browser",
    "state": "partial",
    "not_understood": [
-    "One path. When the browser is closed, nothing can be corrected."
+    "One path. When the browser is closed, nothing can be corrected.",
+    "Checked on 19 December: the repository is not connected to the assistant's own platform. Connecting it is the owner's step and his decision (Q8)."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-19"
   },
   {
    "id": "N10",
@@ -19469,7 +19942,8 @@
     "17 December, atlas_daily 132: without a key the index refused the night's machines at the first question (HTTP 429). Nothing of scholarship is read until a key is made, and that is the owner's to decide (Q7).",
     "17 December, 16:50, his words on what the crumbs are: 'pictures, texts, different languages, influencers who talk about all kinds of dances'. Of these the machine reads texts in several languages and films of lessons; it looks at pictures and writes down nothing of what they show; and it does not read people who talk about a dance without teaching it: the film search asks for lessons and for the dance danced.",
     "The same day the library's own crumbs were counted for the first time (A11.20): for half of the published dances there is one kind, words; and where two kinds speak of one subject, nothing compares them 2,608 times of 2,651 (X1.9).",
-    "Run 134 (A11.7): the crumbs scholarship brings by a dance's name are real and fall on other parts of the picture than the profile's statements: what dancing does to a person (L12.4), who a dance is taught to (P14), a reader of movement (E3). The second witness asks a source one thing, whether it states what the profile already states, and throws the rest away. So the reader that takes from a source what it says comes before more indexes."
+    "Run 134 (A11.7): the crumbs scholarship brings by a dance's name are real and fall on other parts of the picture than the profile's statements: what dancing does to a person (L12.4), who a dance is taught to (P14), a reader of movement (E3). The second witness asks a source one thing, whether it states what the profile already states, and throws the rest away. So the reader that takes from a source what it says comes before more indexes.",
+    "19 December, seen from the side of the places (A19.3): from nine of the nineteen places the night reads, nothing of what the place says is taken."
    ],
    "with": [
     "X1.3",
@@ -19480,7 +19954,7 @@
     "A11.7"
    ],
    "added": "2026-12-17",
-   "examined": "2026-12-17"
+   "examined": "2026-12-19"
   },
   {
    "id": "X1.7",
@@ -20828,7 +21302,8 @@
     "K7",
     "A16",
     "A17",
-    "A18"
+    "A18",
+    "A19"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -21097,13 +21572,14 @@
    "text": "The small ready file of each dance, for an agent to answer from at once",
    "state": "partial",
    "not_understood": [
-    "Made for an agent nobody has seen. Its shape is a guess."
+    "Made for an agent nobody has seen. Its shape is a guess.",
+    "19 December: none of the 208 small files carries a grade on what it states (X7), and no agent was ever given the door: the fourth link of the road, counted every night (A19.4)."
    ],
    "with": [
     "D3"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-19"
   },
   {
    "id": "A11",
@@ -21536,10 +22012,11 @@
     "A row of the plan of 30 November; not re-read against what was built since.",
     "17 December: the open index of scholarship is asked for every dance that is read for a second witness (X1.6). Abstracts only; the works themselves, and theses in other languages, are read by nothing.",
     "17 December, 16:50, after his yes: four indexes of scholarship are asked one question a dance (pipeline/witness.py). Three ask for no key: the directory of open-access journals (tried by hand: five articles on one dance of Sumatra, with abstracts in Indonesian and English), the open archive of French research (not tried: the session's reader is declined there), the index of research on education (tried: one paper for a Cajun dance). The largest answers the night's machines only with a key; the window to make one was opened for him that day.",
-    "Run 134, read by eye: not one sentence of the 45 works was offered for a statement of a profile. The ten works the directory of open journals holds on one dance are about what is done with the dance (a programme of it for older people and what it did to mood and balance, a sensor that detects its steps, the personalities of people who dance it, teacher training); none says where or when it began. The largest index, with the journals of dance history and ethnology, was not asked: it has no key yet."
+    "Run 134, read by eye: not one sentence of the 45 works was offered for a statement of a profile. The ten works the directory of open journals holds on one dance are about what is done with the dance (a programme of it for older people and what it did to mood and balance, a sensor that detects its steps, the personalities of people who dance it, teacher training); none says where or when it began. The largest index, with the journals of dance history and ethnology, was not asked: it has no key yet.",
+    "19 December, read by eye in the titles of two nights: most of the 117 works from the archive of French research were French works that only contained the dance's name. The question had asked for 'dans', the French word for 'in' (J35; corrected that day). Of 342 works read in two nights, two sentences were kept: a second look at whether asking by a dance's name is the right question at all."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-17"
+   "examined": "2026-12-19"
   },
   {
    "id": "A11.8",
@@ -22114,7 +22591,7 @@
    "domain": "N",
    "text": "The night's stage: checklist",
    "state": "nightly",
-   "figure": "last ran 2026-12-17; no error",
+   "figure": "last ran 2026-12-18; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22153,7 +22630,7 @@
    "domain": "N",
    "text": "The night's stage: sync",
    "state": "nightly",
-   "figure": "last ran 2026-12-17; no error",
+   "figure": "last ran 2026-12-18; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22166,7 +22643,7 @@
    "domain": "N",
    "text": "The night's stage: report",
    "state": "nightly",
-   "figure": "last ran 2026-12-17; no error",
+   "figure": "last ran 2026-12-18; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -26216,8 +26693,11 @@
    "domain": "X",
    "text": "The fourth: an answer from outside, taken as a candidate and never as the truth",
    "state": "paper",
+   "not_understood": [
+    "19 December: broken down into three lines (X8.4.1 to X8.4.3) on the day the owner asked for it again: 'work with other AI platforms, that will give you more information, where you are missing'."
+   ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-19"
   },
   {
    "id": "X8.5",
@@ -26248,12 +26728,14 @@
    "parent": "X8",
    "domain": "X",
    "text": "The candidates are judged",
-   "state": "nothing",
+   "state": "partial",
    "not_understood": [
-    "Five wait since the first night. No judgement is written."
+    "Five wait since the first night. No judgement is written.",
+    "The first judgement was written on 19 December, six days after the first candidates: until then the red team measured itself on nothing (J34).",
+    "Judged by one session of one maker: the mind that built the list decided what the list already holds."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-19"
   },
   {
    "id": "X8.8",
@@ -27555,14 +28037,15 @@
    "state": "partial",
    "not_understood": [
     "Of 118 things he said, 38 stand on lines where nothing exists on 14 December; among them the universal map of movement (7 December), the scene in which BDF offers a song (7 December), the intelligence picture (30 November).",
-    "The guard is in the answer: a status update names the oldest that stands at nothing. Nothing makes a session do so."
+    "The guard is in the answer: a status update names the oldest that stands at nothing. Nothing makes a session do so.",
+    "19 December: he asked again for what the list already held as not working: an answer from outside (X8.4, written 13 December), candidates judged (X8.7, 13 December), the feed (R1), the reader of crumbs (X1.6). Each had waited behind the newest message."
    ],
    "with": [
     "X14",
     "O5"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-14"
+   "examined": "2026-12-19"
   },
   {
    "id": "X15.3",
@@ -29572,6 +30055,429 @@
    }
   },
   {
+   "id": "N.stage.places",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The night's stage: places",
+   "state": "nightly",
+   "figure": "last ran 2026-12-19; no error",
+   "added": "2026-12-19",
+   "bound": {
+    "kind": "stage",
+    "ref": "places"
+   }
+  },
+  {
+   "id": "N.stage.outside",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The night's stage: outside",
+   "state": "unknown",
+   "figure": "no run of it is in the record",
+   "added": "2026-12-19",
+   "bound": {
+    "kind": "stage",
+    "ref": "outside"
+   }
+  },
+  {
+   "id": "N.hole.J34",
+   "parent": "X1",
+   "domain": "X",
+   "text": "Nobody had judged what the chairs named.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J34)",
+   "added": "2026-12-19",
+   "bound": {
+    "kind": "hole",
+    "ref": "J34"
+   }
+  },
+  {
+   "id": "N.hole.J35",
+   "parent": "X1",
+   "domain": "X",
+   "text": "A word for \"in\" counted as a word for dancing.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J35)",
+   "added": "2026-12-19",
+   "bound": {
+    "kind": "hole",
+    "ref": "J35"
+   }
+  },
+  {
+   "id": "N.hole.J36",
+   "parent": "X1",
+   "domain": "X",
+   "text": "No map of the places.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J36)",
+   "added": "2026-12-19",
+   "bound": {
+    "kind": "hole",
+    "ref": "J36"
+   }
+  },
+  {
+   "id": "N.open.51",
+   "parent": "N12",
+   "domain": "N",
+   "text": "Open work 51: The road from crumbs to the agent: the map of places, a mind from outside, the walls",
+   "state": "gap",
+   "figure": "LEDGER.md, open, in order",
+   "added": "2026-12-19",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 51"
+   }
+  },
+  {
+   "id": "A19",
+   "parent": "A",
+   "domain": "A",
+   "text": "The map of every place where knowledge about dances lives: for each place whether the night reads it, what is taken from it, and when it is closed, why and whose step opens it",
+   "state": "partial",
+   "not_understood": [
+    "The owner, 19 December: 'absolute control that you command all the available sources that have information in them, and that you know how to take the information out of all these sources'.",
+    "Until this day no map existed. A source entered the machine when a message asked for it: the encyclopedia and the register in November, books and lessons after, three indexes of scholarship on 17 December. INTELLIGENCE_PICTURE.md held a table of nineteen families 'from general knowledge of the sources' since 30 November, and nothing measured it (J36).",
+    "54 of the 75 places were written from general knowledge on the day the map was made and checked against nothing: a state may be wrong in either direction. The map says so for each place ('checked').",
+    "A place is what a session knew to name. The places nobody here knows of are on no map: that is what a mind from outside is asked (X8.4.1)."
+   ],
+   "with": [
+    "X1.6",
+    "A11"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "A19.1",
+   "parent": "A19",
+   "domain": "A",
+   "text": "The open places that have an address are asked every night whether they answer the night's machines, and what came back is written beside the place",
+   "state": "paper",
+   "not_understood": [
+    "Ten places have an address to ask. A place that answers a person's browser may refuse a machine in a data centre: the largest open index of scholarship did, on 17 December.",
+    "A place that answers is a door that opens. It is not a place that is read."
+   ],
+   "with": [
+    "A19"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "A19.2",
+   "parent": "A19",
+   "domain": "A",
+   "text": "Every place on the map is checked against the place itself: its terms for a machine read, one question tried, and the day written",
+   "state": "nothing",
+   "not_understood": [
+    "54 of 75 are not checked. The order: the 17 open places and the 13 never asked, before the closed ones."
+   ],
+   "with": [
+    "A19"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "A19.3",
+   "parent": "A19",
+   "domain": "A",
+   "text": "From every place that is read, what the place says is taken: nine of the nineteen places read are only checked against a profile, looked at, or measured",
+   "state": "nothing",
+   "not_understood": [
+    "Scholarship and books are read only for whether they state what a profile already states: 342 works of scholarship were read in two nights, and two of their sentences were kept. What the same works say that no profile says is thrown away each night.",
+    "Pictures are looked at for one thing (people dancing, yes or no). Free films are kept as links. What learners write under a lesson is counted by fixed words.",
+    "This is the reader of crumbs (X1.6), seen from the side of the places."
+   ],
+   "with": [
+    "X1.6",
+    "A11.7"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "A19.4",
+   "parent": "A19",
+   "domain": "A",
+   "text": "The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads",
+   "state": "paper",
+   "not_understood": [
+    "The four links are the owner's of 19 December: every source commanded; the way to take the information out of each known; all of it in one body of evidence; and from it quickly to the agent.",
+    "Counted by rule from the machine's own files. The fourth link on the day it was built: 208 dances have a small ready file, none of the files carries a grade on what it states (X7), and no agent was ever given the door (T12, L7)."
+   ],
+   "with": [
+    "X7",
+    "A10",
+    "L7"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "A19.5",
+   "parent": "A19",
+   "domain": "A",
+   "text": "A place that a mind from outside or a person names is looked at by a session, and entered on the map with what was found",
+   "state": "nothing",
+   "with": [
+    "X8.4"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "X10.8",
+   "parent": "X10",
+   "domain": "X",
+   "text": "The assistant's walls are written and said to the owner: what holds its work back, whose each is to move, and where its work is good and where it is not",
+   "state": "partial",
+   "not_understood": [
+    "The owner, 19 December: 'I do not know where your barriers are and where you do good work and where you do not.'",
+    "Where the work is good, by the session's own account: reading and writing in every language, checking a statement against a source, giving knowledge a structure, reading research, writing how a mentor behaves. Where it is weak: it sees no movement; it cannot try the product as a person; it builds an instrument faster than it reads what the instrument brought; it cannot name what it does not know of.",
+    "This is the assistant's account of itself. Nothing outside it has measured it: a mind from outside (X8.4.1) and the owner's own trying are the only checks."
+   ],
+   "with": [
+    "N9",
+    "X8.4",
+    "X15.2"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "O5.1",
+   "parent": "O5",
+   "domain": "O",
+   "text": "An answer to the owner is one he can steer by: the road in its four links, the wall with whose it is to move, and his next mission as separate options with what each costs",
+   "state": "paper",
+   "not_understood": [
+    "The owner, 19 December: 'I do not infer from it the next stage for me, the next mission.'",
+    "Rule 14 of the ledger was amended on 19 December. The answer of 17 December was a picture of what does not work, as the rule then asked, and he could not steer by it.",
+    "Whether the new form lets him steer is his to say."
+   ],
+   "with": [
+    "X15.14",
+    "X15.17"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "R1.1",
+   "parent": "R1",
+   "domain": "R",
+   "text": "The feed in the owner's words of 19 December: BDF brings the next thing all the time (a dance shown, a film, a dress, a piece of history, a fact), repeats as a reel repeats, passes on when the person speaks or moves, and learns where the person is interested",
+   "state": "nothing",
+   "not_understood": [
+    "What the library can already put into such a feed for one dance: its small ready file holds how to open, what the dance is, the moments of a lesson to show with their seconds, what to watch, what to hear and where to go next (A10: 208 dances). What it lacks: the figure (B1), the dress and the place as pictures that may be shown (W13), and anything that reads a reaction (E5.1).",
+    "No agent was ever given the files to run a feed from (T12, L7)."
+   ],
+   "with": [
+    "R1.m1",
+    "A10",
+    "R14",
+    "P2.5"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "R1.2",
+   "parent": "R1",
+   "domain": "R",
+   "text": "The feed as a script any agent can run from the open files: for one dance, what is brought in what order, what each reaction leads to, and where the visit ends; tried against simulated people first",
+   "state": "nothing",
+   "not_understood": [
+    "It can be made by rule from the small ready file, with no model and no money: the one part of the active behaviour that takes no resources (the owner, 17 December: the active conversation goes on only where 'it takes no resources').",
+    "A script is not behaviour: nothing here speaks, moves or sees. What a script can show is whether the library holds enough to fill ten minutes for a dance without repeating itself."
+   ],
+   "with": [
+    "A10",
+    "T12",
+    "L7"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "R5.3",
+   "parent": "R5",
+   "domain": "R",
+   "text": "What in a feed harms is named from the research and left out of BDF's feed: no stopping point, the next thing started without the person, the next thing chosen to keep the person",
+   "state": "paper",
+   "not_understood": [
+    "Read on 19 December by one session's search; nothing was tried. A review of 2026 in a journal of child and adolescent psychiatry treats the interface of the short-film platforms as the exposure, in three parts: the personal choice of the next film, the scroll with no end, and the speed (link.springer.com/article/10.1007/s00787-026-03083-7). A laboratory study that replaced the automatic start of the next film with a start by the person reports more sense of command and less loss of the sense of time; replacing the endless scroll with pages did less (iris.polito.it, handle 11583/3008098). An experiment with 76 viewers of a film service is reported to have found about 21 minutes less a day with the automatic start switched off (reported at gcn.com; the study itself was not read).",
+    "The three parts the review names are the three things the owner asks of BDF: it chooses the next thing for the person, it does not wait to be asked, and it keeps bringing. What tells BDF's feed from a reel has to be built and shown: the person's body moves (in a reel the thumb does), each thing ends in something the person does, BDF itself brings the end of the visit, and the next thing is chosen by what serves the person (R5, R5.2, L12).",
+    "Not understood: whether a feed with stopping points still makes a person long to come back. Nobody here has tried either."
+   ],
+   "with": [
+    "R1.1",
+    "R5.2",
+    "L12"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "X8.4.1",
+   "parent": "X8.4",
+   "domain": "X",
+   "text": "A model of another maker is asked every night where the work misses, the makers by turns; what it names is kept as a candidate with who named it",
+   "state": "paper",
+   "not_understood": [
+    "Through the repository's own service, with the run's own token: no account, no key, no money (pipeline/outside.py; pipeline_state/spending_policy.json, 'outside_minds'). Whether the service answers a run of this repository is known only after a first run.",
+    "The mind from outside criticises. It does not yet check: the second reader of the night's own readings is still of the night's own maker (X8.4.3)."
+   ],
+   "with": [
+    "X6",
+    "X15.10",
+    "X8.7"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "X8.4.2",
+   "parent": "X8.4",
+   "domain": "X",
+   "text": "The owner carries one brief to other AI platforms and brings their answers back; a session judges each thing named into the list",
+   "state": "nothing",
+   "not_understood": [
+    "The brief is written by the machine every night from its own files (OUTSIDE_BRIEF.md), so that every AI reads the same: what is looked for, where it stands, the walls, the map, and six questions. Put to him on 19 December (Q9).",
+    "The largest models of other makers search the web themselves: they can name places and work the night cannot find. Their answers are candidates."
+   ],
+   "with": [
+    "X15.15",
+    "O5"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "X8.4.3",
+   "parent": "X8.4",
+   "domain": "X",
+   "text": "The second reader of the night's own readings is of another maker: the judge of a witness's sentence, the checker of the list's own work, the second seat of the red team",
+   "state": "nothing",
+   "not_understood": [
+    "Today both readers are of one maker and their agreement is counted as two (X15.10, X6). The free service allows a small number of short questions a day for each model: whether that is enough for the judge of fifty dances a night is to be measured."
+   ],
+   "with": [
+    "X6",
+    "X15.10",
+    "X1.1"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "C2.1",
+   "parent": "C2",
+   "domain": "C",
+   "text": "How loud: the music and BDF's voice stay within what is safe for a child's ears, on every device",
+   "state": "nothing",
+   "not_understood": [
+    "Named by a chair of the red team (R6), confirmed on 19 December: no line and no file held anything on loudness. What is safe, for how long, and by whose measure was not read."
+   ],
+   "with": [
+    "P4.1",
+    "T9",
+    "C1"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "P4.1.1",
+   "parent": "P4.1",
+   "domain": "P",
+   "text": "A small child ends or pauses the lesson without words: what BDF takes as 'enough' (walking away, sitting down, crying), and a signal to stop that a group of children knows",
+   "state": "nothing",
+   "not_understood": [
+    "Named by two chairs (R7, R8), confirmed on 19 December. The list held a parent's tool to stop (C1.m2) and BDF stopping when a person speaks (T6.m2); nothing for a child who does not say it."
+   ],
+   "with": [
+    "C1.m2",
+    "T6.m2",
+    "E5"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "P5.1",
+   "parent": "P5",
+   "domain": "P",
+   "text": "A dancer who uses a wheelchair: the chair's own moves are the steps (the roll, the turn, the tilt), the room a turn needs, and which dances have a wheelchair form of their own",
+   "state": "nothing",
+   "not_understood": [
+    "Named three times by the chair of a wheelchair dancer (R21, R22, R24), confirmed on 19 December. The list held 'seated' (P5) and a seated version of a step as a drill; a chair that moves is not a seat.",
+    "Wheelchair forms of dances exist as a sport and as an art. None was looked for (A11.16)."
+   ],
+   "with": [
+    "A11.16",
+    "P12",
+    "V14"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "P6.1",
+   "parent": "P6",
+   "domain": "P",
+   "text": "The beat for a learner who does not hear: by sight (a pulse shown, the figure's own bounce) and by touch (a phone or a watch that taps the count); every signal of the lesson given without sound",
+   "state": "nothing",
+   "not_understood": [
+    "Named by the chair of a deaf learner (R27, R29), confirmed on 19 December: the list held one line for both senses (P6) and nothing under it."
+   ],
+   "with": [
+    "T9",
+    "E1"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "P6.2",
+   "parent": "P6",
+   "domain": "P",
+   "text": "BDF's words for a learner who does not hear: all of it as text, and sign languages, which are languages of their own in each country",
+   "state": "nothing",
+   "not_understood": [
+    "Named by the chair of a deaf learner (R28). Captions stand on L8.4, which nobody has examined. Whether a figure can sign, and in which sign languages, was not read."
+   ],
+   "with": [
+    "L8.4",
+    "B1"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
+   "id": "P6.3",
+   "parent": "P6",
+   "domain": "P",
+   "text": "A learner who does not see: every move told in words alone (where the weight is, which way the body faces), a home place in the room to come back to, and the count by sound and by touch",
+   "state": "nothing",
+   "not_understood": [
+    "Named by the chair of a blind learner (R30 to R33), confirmed on 19 December.",
+    "The lessons studied are read for what the teacher says, and a teacher who points says 'like this'. How much of a studied lesson can be followed with the eyes closed was never counted."
+   ],
+   "with": [
+    "T9",
+    "E8",
+    "P12"
+   ],
+   "added": "2026-12-19",
+   "examined": "2026-12-19"
+  },
+  {
    "id": "P5.m1",
    "parent": "P5",
    "domain": "P",
@@ -29586,5 +30492,5 @@
    "from": "R17"
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
