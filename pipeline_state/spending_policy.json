@@ -18,5 +18,14 @@
   "if_billing_is_ever_attached": "Attaching billing to that Google project would turn these calls into paid ones. Set llm_enabled to false first, or pin exact models and accept the cost knowingly.",
   "external_research": "One bounded ChatGPT pass each Sunday at 16:00 Asia/Tokyo; it uses ChatGPT plan capacity, not this policy.",
   "other_platforms": "No Lovable builds, purchases, subscriptions or paid budget increases. Hosting, database, crawler and GitHub usage stay inside their free allowances; their balances are not measured here.",
-  "scope": "Governs pipeline/common.py model requests. Request and output reservations are run-away guards, not a dollar cap; the free lane costs nothing only while the key stays unbilled."
+  "scope": "Governs pipeline/common.py model requests. Request and output reservations are run-away guards, not a dollar cap; the free lane costs nothing only while the key stays unbilled.",
+  "outside_minds": {
+    "enabled": true,
+    "service": "GitHub Models, asked with the run's own token (workflow permission 'models: read'); no account, no key",
+    "questions_a_night": 2,
+    "tries_a_question": 3,
+    "max_output_tokens_per_request": 900,
+    "reason": "Owner, 19 December 2026: other AI platforms are to say where the work misses. GitHub's page on the billing of this service, read on 19 December 2026: every account has rate-limited access at no cost, and paid usage begins only when an account's owner opts in in the billing settings. By the owner's standing rule nothing paid is switched on, and no session has opted in. A request over the free limit is refused (HTTP 429), not charged.",
+    "if_paid_usage_is_ever_opted_in": "Set enabled to false first: from that moment a question could be charged."
+  }
 }
