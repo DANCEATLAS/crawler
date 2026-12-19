@@ -26,6 +26,14 @@ What this stage does.
      the question it answered, and marked as not judged. Nothing an outside mind says changes the map, the list or any
      file. A session looks at each (the place itself, the claim itself) and writes its judgement by hand.
 
+THE SAME DAY, AFTER THE FIRST RUN (atlas_daily 137). The service of step 2 no longer exists: GitHub retired GitHub Models on
+30 July 2026, after what the assistant knows by itself ends. Every model "answered" within a second with a plain "OK".
+A search made before building had returned the service's own pages as they once were, and one line of one result said
+it was retired; that line was read and not followed (VULNERABILITIES.md, J37). Nothing was spent and nothing false
+entered the library. Step 1 works and is written every night. Step 2 is switched off in the spending policy and no
+token is given to the run; the code and its tests stay for the day a service of another maker is named there (a free
+account and its key are the owner's step). Until then the brief is carried to other AI platforms by hand.
+
 What this is not. A judge: tonight the outside mind names what may be missing; it does not yet check the night's own
 readings (that is the next use: the second reader of `witness` and the checker of `checklist_work` are still of the
 night's own maker). And an answer from outside is no more true than one from inside: on 17 December an abstract's
@@ -37,7 +45,7 @@ import re
 from .common import LLM, HttpError, Report, http, jload, jsave, today, warn
 from .purpose import PURPOSE
 
-API = "https://models.github.ai/inference/chat/completions"
+API = "https://models.github.ai/inference/chat/completions"         # retired on 30 July 2026: answers "OK" to anything. Kept as the shape of the question; not asked (the spending policy)
 CATALOGUE = "https://models.github.ai/catalog/models"
 STATE = os.path.join("pipeline_state", "outside.json")
 BRIEF = "OUTSIDE_BRIEF.md"
