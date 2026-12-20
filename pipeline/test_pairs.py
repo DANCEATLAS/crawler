@@ -205,6 +205,14 @@ class TheExamination(unittest.TestCase):
             if word and len(word) >= 5:
                 self.assertNotIn(word, (x["a"] + " " + x["b"]).lower(), x["id"])
 
+    def test_no_example_of_the_question_is_a_text_of_the_examination(self):
+        examples = re.findall(r"A: (.*?)\. B: (.*?)\. -> ", P.READ)
+        self.assertEqual(len(examples), 10)
+        texts = {t.strip().strip(".").lower() for x in self.items for t in (x["a"], x["b"])}
+        for a, b in examples:
+            self.assertNotIn(a.lower(), texts)
+            self.assertNotIn(b.lower(), texts)                                            # a reader taught the examination's own pairs is not examined by them
+
     def test_the_file_says_what_cannot_be_said_of_it(self):
         self.assertIn("one mind of one maker", self.exam["judged_by"])
         self.assertIn("none was set aside after being read", " ".join(self.exam["how_the_pairs_were_drawn"]))

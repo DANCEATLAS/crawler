@@ -62,7 +62,12 @@ import unicodedata
 
 from .research import _said, _said_not, _vnorm
 
-VERSION = 1                       # of the question: a new question is a new reader, and takes the examination again
+VERSION = 2                       # of the question: a new question is a new reader, and takes the examination again
+# 1 (20 December 2026, morning): the four verdicts and three rules. Read alone by one small model in its first run, it found 30 of 44 'same' and all
+#   11 conflicts, with 4 false yes in 52 and 2 false no in 87. Read by eye, its misses were of one kind: a clear 'same' called 'apart' (an accordion
+#   in both lists; a white handkerchief in both hands), and 'rows' beside 'one row' called a conflict.
+# 2 (the same day): one specific thing stated by both is enough; alternatives; two languages; ten invented examples. None of the examples is a
+#   pair of the examination, and none uses its texts.
 VERDICTS = ("same", "otherwise", "apart", "cannot")
 SUBJECTS = {"occasion": "when and where it is danced", "dress": "what is worn and held", "formation": "the formation and the use of space",
             "partnering": "who dances with whom, and the hold", "posture": "posture", "arms": "arms and hands", "steps": "what the feet do",
@@ -229,9 +234,24 @@ For each pair give one verdict:
 "cannot": one of the texts is too general, too short or too uncertain to compare, or says that the thing could not be seen.
 
 Rules for the hard cases:
+- B does not have to state everything A states. ONE specific thing stated by both is enough for "same", even when B also says things A does not mention: one named instrument that is in both lists; the same object held in the hand; the same arrangement of the dancers.
+- When A offers alternatives ("a line or a circle", "in rows or a semicircle") and B shows one of them, that is "same". One row where A says rows is a small difference, not a conflict.
 - A text that says "often", "typically", "traditionally", "usually", "may" or "primarily" leaves room. When B shows something different from what such a text says, the verdict is "apart", not "otherwise".
 - A small difference in a detail, beside a clear agreement on the main thing, is still "same". When the main thing each text says about the subject conflicts, the verdict is "otherwise", whatever else agrees.
-- When you hesitate between "same" and another verdict, do not answer "same".
+- The two texts may be in different languages: judge what they say.
+- When all that the two texts share is general, the verdict is "cannot", however alike they sound.
+
+Examples (invented; they are about no dance you will be given):
+SUBJECT the instruments. A: fiddle, bagpipe, frame drum. B: bagpipe, clapping. -> "same" (a_words "bagpipe", b_words "bagpipe")
+SUBJECT the instruments. A: kora, balafon, djembe. B: a live band with rhythm instruments. -> "cannot"
+SUBJECT the formation and the use of space. A: A line or an open circle of dancers linked by the arms. B: Eight dancers side by side in one row, arms linked. -> "same" (a_words "A line", b_words "in one row")
+SUBJECT posture. A: Upright, with a lifted chest. B: Upright torso, relaxed shoulders. -> "cannot"
+SUBJECT what is worn and held. A: Dancers typically wear embroidered festival costumes. B: Jeans and T-shirts in a rehearsal room. -> "apart"
+SUBJECT arms and hands. A: Each dancer balances a lit candle on the palm. B: The dancers hold candles in their open hands. -> "same" (a_words "a lit candle on the palm", b_words "hold candles in their open hands")
+SUBJECT who dances with whom, and the hold. A: Danced by men only, with no contact. B: Mixed couples in a closed hold. -> "otherwise" (a_words "men only", b_words "Mixed couples")
+SUBJECT when and where it is danced. A: Danced at weddings and harvest feasts. B: A studio with mirrors; a class in progress. -> "apart"
+SUBJECT what goes wrong, and what to avoid. A: Do not look down at the feet. B: no mires al suelo mientras giras. -> "same" (a_words "look down", b_words "no mires al suelo")
+SUBJECT what the feet do. A: A basic step of three counts with a hop on the third. B: Fast footwork; the exact steps cannot be seen under the long skirts. -> "cannot"
 
 For "same" and "otherwise" copy the words that carry your verdict: a_words from text A and b_words from text B, each copied exactly as written, between 1 and 12 words. For "apart" and "cannot" leave both empty.
 Answer as JSON: {"pairs": [{"pair": 1, "verdict": "same", "a_words": "...", "b_words": "..."}, {"pair": 2, "verdict": "cannot", "a_words": "", "b_words": ""}]}"""
