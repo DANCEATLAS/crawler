@@ -242,7 +242,9 @@ def measure(root=".", today=None):
         lib, read, wait, same, other, apart, cannot, differed, passed, fy, tonight, thrown, ready, ready_done, ctrl, ctrl_same = (int(c.get(k) or 0) for k in (
             "pairs_in_the_library", "pairs_read", "pairs_waiting", "pairs_same", "pairs_otherwise", "pairs_apart", "pairs_cannot", "pairs_differed", "examination_passed", "examination_false_yes",
             "tonight_read", "tonight_batches_thrown_away_for_a_known_pair", "ready_dances_with_pairs", "ready_dances_all_of_whose_pairs_are_read", "tonight_controls_read", "tonight_controls_same"))
-        put("pairs", ("the reader of pairs has not passed its examination and reads nothing; %d pairs lie side by side in the library" % lib) if not passed else
+        put("pairs", ("the examination of the reader of pairs was not answered in full (a second model had no free questions left): nothing is known of the reader yet and it reads nothing; "
+                      "%d pairs lie side by side in the library" % lib) if (not passed and int(c.get("examination_not_answered_in_full") or 0)) else
+                     ("the reader of pairs has not passed its examination and reads nothing; %d pairs lie side by side in the library" % lib) if not passed else
                      ("of %d pairs that lie side by side in the library, %d are read and %d wait; of those read, a second kind of source says the same in %d, says otherwise in %d, speaks of something "
                       "else in %d, cannot be compared in %d, and the two readers differed on %d; tonight %d were read, %d batches were thrown away by a pair whose answer is known, and of %d pairs "
                       "that were never about one dance the reader said 'same' of %d; all the pairs of %d of %d ready dances are read; in its examination the reader made %d false yes"
