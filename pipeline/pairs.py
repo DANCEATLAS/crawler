@@ -373,9 +373,15 @@ def examine(llm, exam, day):
     """The reader takes the examination: every pair read by two models, in batches of BATCH. Returns the record that is
     written: the score of the two together and of each alone, the models, and every pair the reader got wrong."""
     items = exam["pairs"]
-    said, alone, models, wrong = {}, ({}, {}), set(), []
+    said, alone, models, wrong, no_second, stopped = {}, ({}, {}), set(), [], 0, None
     for b in batches(items):
+        if no_second >= NO_SECOND:                                 # the second model has no questions left today: the rest is not asked
+            stopped = "no second reader answered %d batches: the rest was not asked" % no_second
+            for x in b:
+                said[str(x["id"])] = alone[0][str(x["id"])] = alone[1][str(x["id"])] = "unread"
+            continue
         verdicts, readings, (m1, m2) = ask(llm, [dict(x) for x in b])
+        no_second += 1 if not m2 else 0
         models.update(m for m in (m1, m2) if m)
         for x, v, (r1, r2) in zip(b, verdicts, readings):
             i = str(x["id"])
@@ -384,9 +390,15 @@ def examine(llm, exam, day):
             if v not in right(x) and not (x["answer"] in ("apart", "cannot") and v in ("apart", "cannot", "differed", "one_reading", "unread")):
                 wrong.append({"id": i, "subject": x["subject"], "answer": x["answer"], "said": v, "first": alone[0][i], "second": alone[1][i]})
     together = score(items, said)
-    return {"version": VERSION, "on": day, "models": sorted(models), "together": together, "first_reader_alone": score(items, alone[0]), "second_reader_alone": score(items, alone[1]),
-            "the_marks": {"false_yes_at_most": FALSE_YES, "false_no_at_most": FALSE_NO, "yes_found_at_least": FOUND},
-            "passed": together["passed"] and len(models) >= 2, "got_wrong": wrong[:60]}
+    out = {"version": VERSION, "on": day, "models": sorted(models), "together": together, "first_reader_alone": score(items, alone[0]), "second_reader_alone": score(items, alone[1]),
+           "the_marks": {"false_yes_at_most": FALSE_YES, "false_no_at_most": FALSE_NO, "yes_found_at_least": FOUND},
+           "passed": together["passed"] and len(models) >= 2, "got_wrong": wrong[:60],
+           # every pair: the verdict that stands, what the first reader said and what the second said. The first run (20 December) kept
+           # only the pairs whose standing verdict was wrong, and the first reader's false yes could not be read (`VULNERABILITIES.md`, J39)
+           "said": {str(x["id"]): [said[str(x["id"])], alone[0][str(x["id"])], alone[1][str(x["id"])]] for x in items}}
+    if stopped:
+        out["stopped"] = stopped
+    return out
 
 
 def due_for_examination(examined, day):
@@ -409,7 +421,8 @@ def due_for_examination(examined, day):
 
 # ----------------------------------------------------------------- the library, and the night
 STANDING = VERDICTS + ("differed",)       # a pair that was read: a verdict of two readers, or their disagreement
-TRIES = 2                                 # a pair that only one model answered, or none, is asked again once
+TRIES = 2                                 # a pair of which one reading could not be used is asked again once
+NO_SECOND = 2                             # batches no second model answered before the night, or the examination, stops asking
 
 
 def library(root="."):
@@ -507,7 +520,7 @@ def night(llm, lib, state, exam, examined, day, budget, deadline=None):
     work = waiting(lib, state)
     known_all = exam["pairs"]
     dances, known_state, controls = state.setdefault("dances", {}), state.setdefault("known", {"asked": 0, "right": 0, "batches_thrown_away": 0}), state.setdefault("controls", {})
-    n = {k: 0 for k in ("batches", "batches_thrown_away_for_a_known_pair", "batches_of_a_model_that_was_not_examined", "batches_nobody_answered", "read", "controls_read", "controls_same",
+    n = {k: 0 for k in ("batches", "batches_thrown_away_for_a_known_pair", "batches_of_a_model_that_was_not_examined", "batches_nobody_answered", "batches_no_second_reader_answered", "read", "controls_read", "controls_same",
                         "known_asked", "known_right") + STANDING + ("one_reading", "unread")}
     seed = int(hashlib.sha1(day.encode("utf-8")).hexdigest()[:8], 16)
     for b in range(min(budget, (len(work) + BATCH - 1) // BATCH)):
@@ -526,6 +539,11 @@ def night(llm, lib, state, exam, examined, day, budget, deadline=None):
             n["batches_nobody_answered"] += 1
             if n["batches_nobody_answered"] >= 3:
                 break
+            continue
+        if not m2:                                        # one reading is no reading: nothing of the batch is written, and its pairs wait
+            n["batches_no_second_reader_answered"] += 1
+            if n["batches_no_second_reader_answered"] >= NO_SECOND:
+                break                                     # the second model has no questions left tonight
             continue
         if any(m and m not in (examined.get("models") or []) for m in (m1, m2)):
             n["batches_of_a_model_that_was_not_examined"] += 1       # its batch is not kept: nothing is known of how that model reads
@@ -614,6 +632,9 @@ def run(root=".", llm=None, budget=None, minutes=None):
                 jsave(os.path.join(root, EXAMINED), examined)
                 rep.note("a model that had not taken the examination answered: nothing more is read until the examination is taken again")
             state["nights"] = (state.get("nights") or [])[-29:] + [dict(n, on=day)]
+        elif due_for_examination(examined, day):
+            rep.inc("examination_not_answered_in_full", 1)
+            rep.note("the examination was not answered in full and says nothing of the reader: %s; it is taken again the next night" % (examined.get("stopped") or due_for_examination(examined, day)))
         else:
             t = examined.get("together") or {}
             rep.note("the reader did not pass its examination and reads nothing of the library: false yes %s of %s, false no %s of %s, yes found %s of %s, models %s" % (

@@ -1069,3 +1069,13 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Checked.** 504 tests under UTC and Asia/Tokyo. The whole chain rehearsed on a copy with a stand-in reader: the examination, a night's reading, the dossier, the small files, the road, the returns: no error. No real model has read a pair yet.
 
 **The free questions.** The examination is 40 questions (20 batches, two models). A night is 60 (30 batches). The night of 19 December asked 767.
+
+## 20 December 2026, afternoon: the reader's first run, read (pull request 111)
+
+**atlas_daily 141** (by hand, stages `pairs,dossier,bundle,places,returns,checklist,outside,door`, 2m31s, no error). A green run, and the reader had not been examined:
+- `pairs`: 23 questions asked where 40 were meant. The day's free questions of `gemini-3.5-flash-lite` were used up (limit 500, the night before); `gemini-3.1-flash-lite` read all hundred pairs; a second reading was made of nine. Together: 2 of 44 found, 0 false yes, 91 pairs read by one reader only: "not passed". The first reader alone: 4 false yes in 52, 2 false no in 87, 30 of 44 found, 11 of 11 conflicts found, 40 of 45 right doubts.
+- Nothing of the library was read. `pipeline_state/pairs.json` holds no reading.
+- `bundle`: 215 small files written with grades; in 72 a second kind of source holds something (the count by two teachers, the written tempo beside the measured one: what the machine knew before this day).
+- `places`: 14 open places asked, 9 answered.
+
+**Mended** (`VULNERABILITIES.md`, J39). `pipeline/run.py`: the stage stands at the start of the night, after `audit`. `pipeline/pairs.py`: a batch no second model answered is not written and is no try; after two the night stops, and so does the examination; an examination not answered in full is said to be so and taken again; the record keeps, for every pair, the verdict that stands and what each reader said. `pipeline/returns.py` says which of the two it was. 507 tests.
