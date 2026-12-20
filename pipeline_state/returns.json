@@ -1,7 +1,7 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-20T06:02:07Z",
+ "updated": "2026-12-20T06:29:43Z",
  "stages": {
   "research": {
    "says": "of 99 new candidates the writer researched in 7 days, 32 were published; 38 were not dances and 25 were second pages of listed dances; 0 candidates are queued; 121 listed dances were never researched",
@@ -157,7 +157,7 @@
    }
   },
   "places": {
-   "says": "of 86 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 10; 9 are only checked, looked at or measured); 24 are free to read and not read, 8 wait for the owner, 19 are closed, 16 were never asked; 215 dances have a small file for an agent, 0 of those files carry a grade on what they state, and 0 agents were ever given the door",
+   "says": "of 86 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 10; 9 are only checked, looked at or measured); 24 are free to read and not read, 8 wait for the owner, 19 are closed, 16 were never asked; 215 dances have a small file for an agent, 215 of those files carry a grade on what they state, and 0 agents were ever given the door",
    "weak": true,
    "figures": {
     "places_on_the_map": 86,
@@ -169,7 +169,7 @@
     "closed": 19,
     "never_asked": 16,
     "small_files": 215,
-    "small_files_with_a_grade": 0,
+    "small_files_with_a_grade": 215,
     "agents_ever_given_the_door": 0
    }
   },
@@ -184,6 +184,28 @@
     "answers_the_owner_carried": 1,
     "things_named_in_them": 49,
     "waiting_for_a_session": 3
+   }
+  },
+  "pairs": {
+   "says": "the reader of pairs has not passed its examination and reads nothing; 3677 pairs lie side by side in the library",
+   "weak": true,
+   "figures": {
+    "pairs_in_the_library": 3677,
+    "read": 0,
+    "waiting": 3677,
+    "a_second_kind_says_the_same": 0,
+    "says_otherwise": 0,
+    "speaks_of_something_else": 0,
+    "cannot_be_compared": 0,
+    "the_two_readers_differed": 0,
+    "read_tonight": 0,
+    "batches_thrown_away_by_a_known_pair": 0,
+    "controls_read_tonight": 0,
+    "controls_read_same_tonight": 0,
+    "ready_dances_with_pairs": 206,
+    "ready_dances_all_read": 0,
+    "examination_passed": false,
+    "examination_false_yes": 0
    }
   },
   "moves": {
@@ -286,10 +308,10 @@
    }
   },
   "health": {
-   "says": "the night asked 767 questions of all kinds; about 1000 cheap ones are free each day; 115 lessons found wait to be watched",
+   "says": "the night asked 790 questions of all kinds; about 1000 cheap ones are free each day; 115 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 767,
+    "questions_asked_last_night": 790,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 115
    }
@@ -328,7 +350,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 767,
+  "questions_asked_last_night": 790,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 115
  },
@@ -474,6 +496,7 @@
     "free_music",
     "hero_qc",
     "moves",
+    "pairs",
     "pedagogy",
     "places",
     "research",
@@ -482,7 +505,7 @@
    ],
    "ready": 215,
    "lessons_waiting": 115,
-   "questions": 767,
+   "questions": 790,
    "without_a_film": 222
   }
  ]

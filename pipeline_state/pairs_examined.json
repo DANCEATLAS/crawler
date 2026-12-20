@@ -1,0 +1,486 @@
+{
+ "version": 1,
+ "on": "2026-12-20",
+ "models": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "together": {
+  "pairs": 100,
+  "given_a_verdict_by_both_readers": 6,
+  "false_yes": 0,
+  "of_pairs_that_are_not_same": 52,
+  "false_no": 0,
+  "of_pairs_that_are_not_otherwise": 87,
+  "yes_found": 2,
+  "of_pairs_that_are_same": 44,
+  "yes_missed": 42,
+  "conflicts_found": 1,
+  "of_pairs_that_conflict": 11,
+  "right_doubt": 45,
+  "of_pairs_where_doubt_is_right": 45,
+  "the_two_readers_differed": 3,
+  "read_by_one_reader_only": 91,
+  "passed": false
+ },
+ "first_reader_alone": {
+  "pairs": 100,
+  "given_a_verdict_by_both_readers": 95,
+  "false_yes": 4,
+  "of_pairs_that_are_not_same": 52,
+  "false_no": 2,
+  "of_pairs_that_are_not_otherwise": 87,
+  "yes_found": 30,
+  "of_pairs_that_are_same": 44,
+  "yes_missed": 9,
+  "conflicts_found": 11,
+  "of_pairs_that_conflict": 11,
+  "right_doubt": 40,
+  "of_pairs_where_doubt_is_right": 45,
+  "the_two_readers_differed": 0,
+  "read_by_one_reader_only": 5,
+  "passed": false
+ },
+ "second_reader_alone": {
+  "pairs": 100,
+  "given_a_verdict_by_both_readers": 9,
+  "false_yes": 0,
+  "of_pairs_that_are_not_same": 52,
+  "false_no": 1,
+  "of_pairs_that_are_not_otherwise": 87,
+  "yes_found": 3,
+  "of_pairs_that_are_same": 44,
+  "yes_missed": 41,
+  "conflicts_found": 1,
+  "of_pairs_that_conflict": 11,
+  "right_doubt": 44,
+  "of_pairs_where_doubt_is_right": 45,
+  "the_two_readers_differed": 0,
+  "read_by_one_reader_only": 91,
+  "passed": false
+ },
+ "the_marks": {
+  "false_yes_at_most": 0.05,
+  "false_no_at_most": 0.1,
+  "yes_found_at_least": 0.5
+ },
+ "passed": false,
+ "got_wrong": [
+  {
+   "id": "n68",
+   "subject": "instruments",
+   "answer": "same",
+   "said": "differed",
+   "first": "same",
+   "second": "apart"
+  },
+  {
+   "id": "n73",
+   "subject": "partnering",
+   "answer": "same",
+   "said": "differed",
+   "first": "apart",
+   "second": "same"
+  },
+  {
+   "id": "t08",
+   "subject": "partnering",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "k01",
+   "subject": "dress",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n62",
+   "subject": "dress",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n48",
+   "subject": "arms",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "apart",
+   "second": "unread"
+  },
+  {
+   "id": "t02",
+   "subject": "partnering",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "n43",
+   "subject": "mistakes",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n54",
+   "subject": "steps",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "apart",
+   "second": "unread"
+  },
+  {
+   "id": "n35",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n36",
+   "subject": "arms",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n40",
+   "subject": "steps",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n29",
+   "subject": "instruments",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "apart",
+   "second": "unread"
+  },
+  {
+   "id": "n67",
+   "subject": "steps",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n70",
+   "subject": "dress",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "t05",
+   "subject": "steps",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "n76",
+   "subject": "dress",
+   "answer": "same",
+   "said": "unread",
+   "first": "unread",
+   "second": "unread"
+  },
+  {
+   "id": "n57",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "k08",
+   "subject": "partnering",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "n45",
+   "subject": "dress",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n37",
+   "subject": "partnering",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "apart",
+   "second": "unread"
+  },
+  {
+   "id": "n46",
+   "subject": "instruments",
+   "answer": "same",
+   "said": "unread",
+   "first": "unread",
+   "second": "unread"
+  },
+  {
+   "id": "n44",
+   "subject": "posture",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "t04",
+   "subject": "arms",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "n22",
+   "subject": "dress",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "apart",
+   "second": "unread"
+  },
+  {
+   "id": "t07",
+   "subject": "formation",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "n03",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "apart",
+   "second": "unread"
+  },
+  {
+   "id": "n28",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "apart",
+   "second": "unread"
+  },
+  {
+   "id": "t10",
+   "subject": "steps",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "n17",
+   "subject": "partnering",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n50",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "n26",
+   "subject": "partnering",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n64",
+   "subject": "arms",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n20",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "t01",
+   "subject": "formation",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "k06",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n74",
+   "subject": "arms",
+   "answer": "same",
+   "said": "unread",
+   "first": "unread",
+   "second": "unread"
+  },
+  {
+   "id": "n42",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "k05",
+   "subject": "instruments",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "apart",
+   "second": "unread"
+  },
+  {
+   "id": "n56",
+   "subject": "partnering",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n38",
+   "subject": "dress",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "t03",
+   "subject": "partnering",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  },
+  {
+   "id": "n24",
+   "subject": "occasion",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n16",
+   "subject": "arms",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "k07",
+   "subject": "dress",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n71",
+   "subject": "formation",
+   "answer": "same",
+   "said": "unread",
+   "first": "unread",
+   "second": "unread"
+  },
+  {
+   "id": "n21",
+   "subject": "steps",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n63",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "k02",
+   "subject": "posture",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n61",
+   "subject": "instruments",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "n14",
+   "subject": "formation",
+   "answer": "same",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "t06",
+   "subject": "instruments",
+   "answer": "otherwise",
+   "said": "one_reading",
+   "first": "otherwise",
+   "second": "unread"
+  }
+ ]
+}

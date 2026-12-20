@@ -215,6 +215,116 @@
   },
   "clock_started": "2026-12-02"
  },
+ "grades": {
+  "what_this_is": "What stands behind what this file states, subject by subject. One kind of grade only: whether a second kind of source says the same of the dance. It does not say that a statement teaches well, may be taught, or is safe for a body, and no person who dances has confirmed anything. held: two kinds of source say the same. otherwise: a second kind says otherwise (a flag to look at: another community's way, a stage version, another dance, or a mistake). read: two kinds were set side by side and neither confirms the other. not_compared: two kinds speak and nothing has compared them yet. one: one kind of source speaks.",
+  "subjects": {
+   "where_and_when": {
+    "grade": "one",
+    "kinds": [
+     "words"
+    ]
+   },
+   "occasion": {
+    "grade": "not_compared",
+    "kinds": [
+     "words",
+     "film"
+    ],
+    "grades": [
+     "care.where_it_belongs"
+    ]
+   },
+   "dress": {
+    "grade": "not_compared",
+    "kinds": [
+     "words",
+     "film"
+    ]
+   },
+   "formation": {
+    "grade": "one",
+    "kinds": [
+     "film"
+    ]
+   },
+   "partnering": {
+    "grade": "one",
+    "kinds": [
+     "film"
+    ]
+   },
+   "posture": {
+    "grade": "one",
+    "kinds": [
+     "film"
+    ]
+   },
+   "arms": {
+    "grade": "one",
+    "kinds": [
+     "film"
+    ]
+   },
+   "steps": {
+    "grade": "not_compared",
+    "kinds": [
+     "lesson",
+     "film"
+    ],
+    "grades": [
+     "core.basic_steps"
+    ]
+   },
+   "count": {
+    "grade": "read",
+    "kinds": [
+     "lesson"
+    ],
+    "grades": [
+     "core.counted_steps_from_lessons"
+    ]
+   },
+   "tempo": {
+    "grade": "one",
+    "kinds": [
+     "film"
+    ],
+    "grades": [
+     "core.tempo"
+    ]
+   },
+   "instruments": {
+    "grade": "not_compared",
+    "kinds": [
+     "words",
+     "film"
+    ]
+   },
+   "songs": {
+    "grade": "one",
+    "kinds": [
+     "words"
+    ]
+   },
+   "mistakes": {
+    "grade": "one",
+    "kinds": [
+     "lesson"
+    ],
+    "grades": [
+     "core.avoid",
+     "teach.what_goes_wrong"
+    ]
+   }
+  },
+  "counts": {
+   "held": 0,
+   "otherwise": 0,
+   "read": 1,
+   "not_compared": 4,
+   "one": 8
+  }
+ },
  "more": "d/chiapanecas.json",
- "updated": "2026-12-15"
+ "updated": "2026-12-20"
 }

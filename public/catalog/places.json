@@ -25,7 +25,7 @@
    "closed": 19,
    "unknown": 16,
    "open_places_with_an_address_to_ask": 14,
-   "of_them_answered_the_night_when_last_asked": 10,
+   "of_them_answered_the_night_when_last_asked": 9,
    "written_from_general_knowledge_and_not_checked": 51
   },
   "the_taking": {
@@ -44,7 +44,8 @@
   },
   "to_the_agent": {
    "dances_with_a_small_ready_file": 215,
-   "of_them_with_a_grade_on_what_they_state": 0,
+   "of_them_with_a_grade_on_what_they_state": 215,
+   "of_them_in_which_a_second_kind_of_source_holds_something": 72,
    "agents_ever_given_the_door": 0
   }
  },
@@ -52,7 +53,7 @@
   "The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.",
   "The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.",
   "The one body: of 1391 published dances, 644 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3332 times, and nothing compares them 3284 times. Of 9287 statements in words, 25 are held by a second kind of source.",
-  "To the agent: 215 dances have a small ready file for an agent; 0 of those files carry a grade on what they state; 0 agents were ever given the door."
+  "To the agent: 215 dances have a small ready file for an agent; 215 of those files say, subject by subject, what stands behind what they state, and in 72 a second kind of source holds something; 0 agents were ever given the door."
  ],
  "kinds": [
   {
@@ -250,8 +251,8 @@
      "note": "answers without a key on an allowance shared by everybody",
      "checked": "not checked: written from general knowledge on 19 December 2026",
      "asked": {
-      "answers": true,
-      "how": "answered",
+      "answers": false,
+      "how": "HTTP 429",
       "on": "2026-12-20",
       "first_answered": "2026-12-20"
      }
