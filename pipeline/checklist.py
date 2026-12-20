@@ -48,8 +48,9 @@ RANK = {"unknown": 0, "nothing": 0, "gap": 0, "paper": 1, "partial": 2, "nightly
 MOVES_KEPT = 600
 WHOLE = "VISION_AND_LIST.md"                              # the page made to be read in full at the start of every session (rule 19 of the ledger)
 WHOLE_LIMIT = 80000                                      # characters. Chosen by a session on 16 December 2026 from that day's page: what a session reads at its start and still has room to work in
-LINE_ON_THE_PAGE = 170                                   # characters of one line's text on that page. 19 December 2026: the page had grown from 71,000 to 81,600 characters in three days, past the limit above;
-                                                         # 59 of 549 lines were longer than this, and their tails were 2,700 characters. The limit was not raised: the page gives every line, and the tail of a long one is in CHECKLIST.md
+LINE_ON_THE_PAGE = 140                                   # characters of one line's text on that page. 19 December 2026: the page passed the limit above twice in one day (81,600 characters in the morning; again with twenty
+                                                         # more lines in the afternoon). The limit was not raised: every line is on the page, and the tail of a long one is in CHECKLIST.md. 170 in the morning, 140 since the afternoon.
+                                                         # At about twenty lines a session this holds for a few sessions only: what stands on the page has to change, not the length of a line (the list, N10.1)
 
 
 def moves(before, lines, day):

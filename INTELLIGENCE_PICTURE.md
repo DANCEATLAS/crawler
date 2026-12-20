@@ -202,3 +202,18 @@ The table of families above was written on 30 November from general knowledge, a
 **What this changes in the order.** The reader of crumbs stays first: it is the second link, and the map shows it from the other side (nothing of what scholarship and books say is taken). After it, the open places are wired in one by one, those that answered the night's machines first. A place that a mind from outside names (`pipeline/outside.py`) is a candidate until a session has looked at the place itself.
 
 **The first asking** (atlas_daily 137, 19 December). Of the ten open places that have an address, five answered the night's machine: old encyclopedias and reference books already transcribed (Wikisource), the Library of Congress's dance instruction manuals of 1490 to 1920, a museum of performance's open catalogue, a database of traditional tunes by type of dance, and the index of publishers' records. Five did not: two refused a machine in a data centre, one said too many requests, one said its address is gone, one did not answer in 25 seconds. The manuals come first among them: steps written down in words, free of rights, for dances no lesson was filmed of.
+
+## What a mind from outside added to the method (19 December 2026, afternoon)
+
+Another AI read the brief (`OUTSIDE_BRIEF.md`) and answered its six questions; the owner carried it. Each thing was looked at before it was entered (`pipeline_state/outside_carried.json`). Added to "Rules for every chip":
+
+14. **Who said it first.** A statement is traced to the earliest source that can be named. Sources that only repeat it are one witness with it (the list, X1.5.1).
+15. **A fact keeps its place.** Where, when, among whom and of which variant of the dance it is said go with every fact. A profile is one page for one name, and the dance of one valley in 1900 is not the dance of a city's school today (X1.6.1).
+16. **A fact keeps its kind.** Something seen; a reading of what was seen; a claim about the past; a convention of teaching. Each is held by a different witness (X1.6.2).
+17. **One good witness is kept.** It is shown with its grade. A gate of two witnesses, used alone, takes out the dances of the peoples written about least (X1.11).
+18. **A disagreement is told apart**: a mistake, a copy gone wrong, or another community's way of the same dance (X1.10).
+19. **An echo is not a witness.** What this library published, found again on another site, is its own voice (X1.12).
+20. **A grade is of one kind**: true of the dance; teaches well; may be taught; safe for a body (X7.1).
+21. **The reader is examined first.** A hundred pairs with known answers, among them pairs that mislead and pairs where "cannot be known" is right, before a reader of pairs runs on the 2,924 that wait (X1.9.1).
+
+**The order now** replaces the one above: the examination; the reader of pairs on what already lies side by side; the grade into the small ready file; an agent given the door in simulation. The reader of crumbs and new places follow.
