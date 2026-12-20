@@ -223,7 +223,8 @@
      "state": "his",
      "takes": "nothing",
      "whose": "a free account and its key; the address was given to him on 17 December",
-     "checked": "tried by hand on 17 December 2026; refused the night's machines without a key"
+     "checked": "tried by hand on 17 December 2026; refused the night's machines without a key",
+     "note": "a mind from outside said: start without a key. Tried on 17 December: the allowance without a key is counted by address, and the night's machines were refused"
     },
     {
      "id": "S5",
@@ -308,6 +309,18 @@
      "takes": "nothing",
      "why": "its terms: no door for a machine",
      "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "S13",
+     "name": "The index of research data sets (DataCite)",
+     "holds": "data sets and other research outputs that the indexes of papers miss",
+     "state": "open",
+     "takes": "nothing",
+     "probe": {
+      "address": "https://api.datacite.org/dois?query=dance&page[size]=1",
+      "expect": "\"data\""
+     },
+     "checked": "named by a mind from outside; its page read on 19 December 2026: no key is asked; the address asked is from general knowledge"
     }
    ]
   },
@@ -483,12 +496,13 @@
     },
     {
      "id": "M4",
-     "name": "The joined catalogues of many archives (Europeana, the Digital Public Library of America, the Smithsonian)",
+     "name": "The joined catalogues of many archives (Europeana, the Digital Public Library of America)",
      "holds": "millions of objects and photographs",
      "state": "his",
      "takes": "nothing",
      "whose": "a free key for each",
-     "checked": "not checked: written from general knowledge on 19 December 2026"
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "note": "the Smithsonian's records were listed here and need no key: now M8"
     },
     {
      "id": "M5",
@@ -498,6 +512,37 @@
      "takes": "nothing",
      "note": "terms differ; much is shown only on the premises",
      "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "M6",
+     "name": "An archive of endangered languages and cultures of the Pacific region (PARADISEC)",
+     "holds": "field recordings, mainly sound, of more than 1,370 languages",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "its catalogue may be reused for non-commercial ends only; its own page does not speak of dance: whether it holds any was not seen",
+     "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
+    },
+    {
+     "id": "M7",
+     "name": "Japan's joined catalogue of its museums, libraries and archives (Japan Search)",
+     "holds": "pictures and records of Japanese dances and festivals, in Japanese",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "a gallery of dance material stands there (the summer circle dances among them); its door for a machine was not read",
+     "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
+    },
+    {
+     "id": "M8",
+     "name": "The Smithsonian's open-access records in bulk",
+     "holds": "2.8 million pictures and records free of rights, from all its museums",
+     "state": "open",
+     "takes": "nothing",
+     "note": "no account and no key; what of it is about dance was not looked at",
+     "probe": {
+      "address": "https://smithsonian-open-access.s3.us-west-2.amazonaws.com/?list-type=2&max-keys=1",
+      "expect": "ListBucketResult"
+     },
+     "checked": "named by a mind from outside; the registry's page read on 19 December 2026; the address asked is from general knowledge"
     }
    ]
   },
@@ -547,7 +592,8 @@
      "state": "closed",
      "takes": "nothing",
      "why": "their terms: no lawful free door for a machine",
-     "checked": "not checked: written from general knowledge on 19 December 2026"
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "note": "one platform keeps a door for researchers at universities; this project is not one (said by a mind from outside; not read)"
     },
     {
      "id": "F5",
@@ -557,6 +603,19 @@
      "takes": "nothing",
      "why": "rights",
      "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "F6",
+     "name": "A dancer and anthropologist's own films at the Library of Congress (the Katherine Dunham Collection)",
+     "holds": "films of field research in Haiti, Trinidad, Martinique and Jamaica, of her company's performances and of her technique taught",
+     "state": "open",
+     "takes": "nothing",
+     "note": "the catalogue is read by the library's own door; the collection's page says nothing of the rights in the films",
+     "probe": {
+      "address": "https://www.loc.gov/collections/katherine-dunham/?fo=json&c=1",
+      "expect": "\"results\""
+     },
+     "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
     }
    ]
   },
@@ -659,7 +718,8 @@
      "state": "closed",
      "takes": "nothing",
      "why": "the night has no search of the open web; a session has",
-     "checked": "not checked: written from general knowledge on 19 December 2026"
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "note": "the pages of a site already known can be listed through T6"
     },
     {
      "id": "T5",
@@ -669,6 +729,19 @@
      "takes": "nothing",
      "note": "the terms for machines changed; never asked",
      "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "T6",
+     "name": "An open index of web addresses by pattern (Common Crawl)",
+     "holds": "which pages a known site has; not what any page says",
+     "state": "open",
+     "takes": "nothing",
+     "note": "the pages of a site already known can be listed. Words cannot be searched: it does not replace a search of the web",
+     "probe": {
+      "address": "https://index.commoncrawl.org/collinfo.json",
+      "expect": "cdx-api"
+     },
+     "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
     }
    ]
   },
@@ -715,12 +788,21 @@
     },
     {
      "id": "D5",
-     "name": "Scores in dance notation",
+     "name": "Scores in the notations of the last century",
      "holds": "the movement of whole works, written in signs",
      "state": "closed",
      "takes": "nothing",
      "why": "catalogues only; reading the signs is a craft",
      "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "D6",
+     "name": "Old notated scores as pictures (the notation of the 1700s)",
+     "holds": "dances of the French court and stage written in signs, free of rights, among the digitised manuals",
+     "state": "open",
+     "takes": "nothing",
+     "note": "the scores can be had; a reader of the signs does not exist here",
+     "checked": "named by a mind from outside; the scores stand among the manuals of B2 (general knowledge, not looked at today)"
     }
    ]
   },
@@ -803,6 +885,15 @@
      "takes": "nothing",
      "why": "rights: heard only through their own players",
      "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "U8",
+     "name": "Recordings of Brazilian rhythm instruments by rhythm (BRID)",
+     "holds": "367 recordings: samba, partido alto, samba-enredo, capoeira, marcha",
+     "state": "open",
+     "takes": "nothing",
+     "note": "free to reuse with the makers named",
+     "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
     }
    ]
   },
@@ -828,6 +919,24 @@
      "takes": "nothing",
      "why": "the video service's terms forbid taking a film; possible only for films free to reuse, and not built",
      "checked": "not checked: written from general knowledge on 19 December 2026"
+    },
+    {
+     "id": "V3",
+     "name": "Recorded motion of improvised dance (DeepDance)",
+     "holds": "540 one-minute recordings of the whole body, thirty dancers, six pieces of music",
+     "state": "open",
+     "takes": "nothing",
+     "note": "free to reuse with the makers named. Improvised: no dance is named. Recordings with errors were replaced by one subject's: the files are not thirty dancers each on their own",
+     "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
+    },
+    {
+     "id": "V4",
+     "name": "Marked film of breaking competitions (BRACE)",
+     "holds": "64 dancers, 334,538 frames, the body's points marked by hand on one frame in twelve, the kind of move named",
+     "state": "open",
+     "takes": "nothing",
+     "note": "for non-commercial use only: it may be studied; it may not go into a thing that is sold",
+     "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
     }
    ]
   },
@@ -872,16 +981,27 @@
      "state": "closed",
      "takes": "nothing",
      "why": "the platforms' terms, or no door",
-     "checked": "not checked: written from general knowledge on 19 December 2026"
+     "checked": "not checked: written from general knowledge on 19 December 2026",
+     "note": "for social folk dance an open list exists (G6); the rest stands"
     },
     {
      "id": "G5",
      "name": "What people search for, by country",
      "holds": "where interest in a dance rises",
-     "state": "closed",
+     "state": "his",
      "takes": "nothing",
-     "why": "no door for a machine",
-     "checked": "not checked: written from general knowledge on 19 December 2026"
+     "checked": "named by a mind from outside; the maker's page read on 19 December 2026",
+     "whose": "an application to a closed trial of the search engine's own door for trends",
+     "note": "a door exists since 2026 for a small group of testers, by application; nothing says an application would be granted"
+    },
+    {
+     "id": "G6",
+     "name": "An open list of social folk dance events (DanceList)",
+     "holds": "regular dances and festivals of twelve folk styles, with bands and callers, as structured files",
+     "state": "unknown",
+     "takes": "nothing",
+     "note": "public and machine-readable; no licence is stated: what may be done with it is not known",
+     "checked": "named by a mind from outside; its own page read by a session on 19 December 2026"
     }
    ]
   },
@@ -932,7 +1052,8 @@
      "state": "his",
      "takes": "nothing",
      "whose": "he carries one message and brings the answers back",
-     "checked": "not checked: written from general knowledge on 19 December 2026"
+     "checked": "19 December 2026",
+     "note": "carried once, on 19 December: one platform read the brief and answered its six questions; 49 things named, each looked at by a session the same day (pipeline_state/outside_carried.json)"
     },
     {
      "id": "A3",
