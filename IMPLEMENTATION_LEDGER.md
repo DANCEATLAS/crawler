@@ -1051,3 +1051,21 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Written.** `pipeline_state/outside_carried.json` (new, kept by hand): each thing named with the session's judgement: 33 entered, 11 already here, 2 not taken, 3 waiting. `pipeline_state/places.json`: eleven places and four corrected states (86 places). The list: message 156 with W169; Q9 answered; 17 new lines and one bound line for the ledger's open item; X8.4.2 raised to "in part" with what shows it; a tie that does not fit (rule 12 and the lean to what is documented most). `LEDGER.md`, open item 52: the order of work changed by the answer. `INTELLIGENCE_PICTURE.md`: rules 14 to 21.
 
 **Code.** `pipeline/outside.py` counts what was carried and what still waits for a session; `pipeline/returns.py` says it. `pipeline/checklist.py`: a line on the page read in full is given by its first 140 characters (the page had passed its limit again). 474 tests.
+
+## 20 December 2026: the reader of pairs, its examination, and the grade in the small file (pull request 110)
+
+**The owner:** "open, go" (message 157). Pull request 109 (the outside answer judged) was published first and atlas_daily 140 run by hand: of 14 open places asked, 10 answered the night's machine, all four entered the day before among them (a dancer-anthropologist's films at the Library of Congress, the bulk records of a group of museums, the index of research data, the index of web addresses).
+
+**Built, in the order of open item 52.**
+- `pipeline_state/pairs_examination.json` (new, kept by hand): a hundred pairs with the answer a session gave by eye, and how they were drawn.
+- `pipeline/pairs.py` (new; stage `pairs`, every night before `dossier`): what each kind of source says of nine subjects; the pairs; the names taken out; the question; the rule on copied words; two readings settled; the examination and its marks; the night with a known pair and a control in every batch; the state in `pipeline_state/pairs.json`.
+- `pipeline/dossier.py`: a subject read by the reader is compared; held when a second kind says the same and none says otherwise; the subjects on which a second kind says otherwise are listed under the dance.
+- `pipeline/bundle.py`: `grades_of`: the small ready file says, subject by subject, what stands behind what it states.
+- `pipeline/places.py`: the fourth link of the road counts the files that say so, and those in which a second kind of source holds something.
+- `pipeline/returns.py`: the reader's sentence; weak until the examination is passed and while more pairs wait than are read.
+
+**Found while building.** A test of the examination found a dance's name left in a text: the names were taken out by the first three other names and by exact spelling. Now every name the library holds, without what stands in brackets, letter case, accents and hyphens aside.
+
+**Checked.** 504 tests under UTC and Asia/Tokyo. The whole chain rehearsed on a copy with a stand-in reader: the examination, a night's reading, the dossier, the small files, the road, the returns: no error. No real model has read a pair yet.
+
+**The free questions.** The examination is 40 questions (20 batches, two models). A night is 60 (30 batches). The night of 19 December asked 767.
