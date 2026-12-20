@@ -1041,3 +1041,13 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Checked before anything was asked again.** The address given for connecting the repository, opened in his browser: a sign-in page. A mark cannot be run on the pages of the assistant's own platform. Seeing his other apps is not set up on the computer. An attempt to attach the repository with the right to change it was refused by the platform as not authorised: the connection is his decision and was not given.
 
 **Written.** `LEDGER.md`, rule 7 (a request is one action in three parts; never a menu) and rule 14; `VULNERABILITIES.md`, J38; the list: message 155 with W166 to W168, O5 lowered from "kept" to "in part", new lines O5.2, O5.3, X15.23, the bound line for J38; `PRODUCT_VISION.md`. No code changed. 473 tests.
+
+## 19 December 2026, 14:13: the first answer from outside, judged (pull request 109)
+
+**The owner** carried the brief to another AI (one line to copy, prepared as rule 7 says) and pasted its answer: 49 things named.
+
+**Looked at before anything was entered.** A session asked for eighteen pages. Sixteen opened and were read: eight places, four pages on states and doors, three studies, one page of the communities' labels. Two studies did not open and wait, with a handbook that was not asked for. What it said of each place was right where it could be checked; one archive's own page does not mention dance, and one link led to a gallery, not to a door for a machine: both entered as never asked.
+
+**Written.** `pipeline_state/outside_carried.json` (new, kept by hand): each thing named with the session's judgement: 33 entered, 11 already here, 2 not taken, 3 waiting. `pipeline_state/places.json`: eleven places and four corrected states (86 places). The list: message 156 with W169; Q9 answered; 17 new lines and one bound line for the ledger's open item; X8.4.2 raised to "in part" with what shows it; a tie that does not fit (rule 12 and the lean to what is documented most). `LEDGER.md`, open item 52: the order of work changed by the answer. `INTELLIGENCE_PICTURE.md`: rules 14 to 21.
+
+**Code.** `pipeline/outside.py` counts what was carried and what still waits for a session; `pipeline/returns.py` says it. `pipeline/checklist.py`: a line on the page read in full is given by its first 140 characters (the page had passed its limit again). 474 tests.
