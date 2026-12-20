@@ -91,7 +91,41 @@ def _few(lessons, studies, key, n, width=120):
     return out
 
 
-def make(doc, near=None, music=None, held=None, started=None, films=None, studies=None, canon=None):
+GRADES_SAY = ("What stands behind what this file states, subject by subject. One kind of grade only: whether a second kind of source says the same of the dance. "
+              "It does not say that a statement teaches well, may be taught, or is safe for a body, and no person who dances has confirmed anything. "
+              "held: two kinds of source say the same. otherwise: a second kind says otherwise (a flag to look at: another community's way, a stage version, another dance, or a mistake). "
+              "read: two kinds were set side by side and neither confirms the other. not_compared: two kinds speak and nothing has compared them yet. one: one kind of source speaks.")
+GRADED_FIELDS = {"steps": ["core.basic_steps"], "count": ["core.counted_steps_from_lessons"], "tempo": ["core.tempo"], "mistakes": ["core.avoid", "teach.what_goes_wrong"], "occasion": ["care.where_it_belongs"]}
+
+
+def grades_of(e, read=None):
+    """The grades of one dance (the list, X7 and X7.1; 20 December 2026). e: its entry in dossier.json (which kinds of source
+    speak of each subject, what was compared and whether it held); read: its pairs as the reader of pairs wrote them, for
+    the words each kind used. None when the dossier does not know the dance."""
+    if not e:
+        return None
+    out, n = {}, {"held": 0, "otherwise": 0, "read": 0, "not_compared": 0, "one": 0}
+    compared, other = e.get("compared") or {}, set(e.get("a_second_kind_says_otherwise") or [])
+    for subject, kinds in (e.get("subjects") or {}).items():
+        real = [k for k in kinds if k != "film_told"]              # a film whose reader had been told what the profile says is no second kind
+        if not real:
+            continue
+        g = "otherwise" if subject in other else "held" if compared.get(subject) is True else "read" if subject in compared else "not_compared" if len(real) >= 2 else "one"
+        row = {"grade": g, "kinds": real}
+        if g in ("held", "otherwise"):
+            want = "same" if g == "held" else "otherwise"
+            w = next(({"first": x["a_words"], "second": x["b_words"]} for key, x in sorted((read or {}).items())
+                      if key.split("|", 1)[0] == subject and x.get("verdict") == want and x.get("a_words") and x.get("b_words")), None)
+            if w:
+                row["in_their_words"] = w
+        if subject in GRADED_FIELDS:
+            row["grades"] = GRADED_FIELDS[subject]
+        out[subject] = row
+        n[g] += 1
+    return {"what_this_is": GRADES_SAY, "subjects": out, "counts": n}
+
+
+def make(doc, near=None, music=None, held=None, started=None, films=None, studies=None, canon=None, grades=None):
     films, studies, canon = films or {}, studies or {}, canon or {}
     c, p = doc.get("card") or {}, doc.get("profile") or {}
     t, mv, mp, eb = p.get("teaching") or {}, p.get("movement_profile") or {}, p.get("music_profile") or {}, p.get("episode_brief") or {}
@@ -145,6 +179,7 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
                      # 13 December 2026: said beside it, so that no agent offers it as knowledge (LEDGER.md, rule 12)
                      "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"},
             "held": dict(held or {}, clock_started=started),
+            **({"grades": grades} if grades else {}),
             "more": "d/" + str(doc.get("slug")) + ".json"}
 
 
@@ -160,7 +195,7 @@ def studies_for(docs, root="."):
     return out
 
 
-def build(docs, near=None, music=None, state=None, films=None, studies=None, canon=None):
+def build(docs, near=None, music=None, state=None, films=None, studies=None, canon=None, dossier=None, pairs=None):
     """slug -> bundle, for the dances on the starting line."""
     items, out = (state or {}).get("items") or {}, {}
     for slug, doc in docs.items():
@@ -170,7 +205,8 @@ def build(docs, near=None, music=None, state=None, films=None, studies=None, can
         for slot, ids in survival.held_now(doc, (music or {}).get(slug)).items():
             first = [items[k]["first"] for k in (slot + ":" + slug + ":" + i for i in ids) if k in items]
             held[slot] = {"held": len(ids), "oldest_since": min(first) if first else None}
-        out[slug] = make(doc, (near or {}).get(slug), (music or {}).get(slug), held, (state or {}).get("started"), films, studies, (canon or {}).get(slug))
+        out[slug] = make(doc, (near or {}).get(slug), (music or {}).get(slug), held, (state or {}).get("started"), films, studies, (canon or {}).get(slug),
+                         grades_of((dossier or {}).get(slug), ((pairs or {}).get("dances") or {}).get(slug)))
     return out
 
 
@@ -181,7 +217,8 @@ def run(root="."):
     docs = {s: d for s, d in load_docs(root).items() if d.get("state") == "active_ready"}
     studies = studies_for(docs, root)
     bundles = build(docs, (jload(os.path.join(cat, "near.json"), {}) or {}).get("dances") or {}, jload(os.path.join(root, "music_results.json"), {}) or {}, load_state("survival.json", {}) or {},
-                    (load_state("films.json", {}) or {}).get("films") or {}, studies, jload(os.path.join(root, "music_canon.json"), {}) or {})
+                    (load_state("films.json", {}) or {}).get("films") or {}, studies, jload(os.path.join(root, "music_canon.json"), {}) or {},
+                    (jload(os.path.join(cat, "dossier.json"), {}) or {}).get("dances") or {}, load_state("pairs.json", {}) or {})
     day, sizes = today(), []
     for slug, b in bundles.items():
         rep.inc("written", 1 if save_if_changed(os.path.join(cat, "b", slug + ".json"), b, day) else 0)
@@ -191,6 +228,9 @@ def run(root="."):
             os.remove(f)                                           # the dance left the starting line: its small file goes the same night
             rep.inc("removed")
     rep.inc("bundles", len(bundles))
+    rep.inc("with_grades", sum(1 for b in bundles.values() if b.get("grades")))
+    rep.inc("with_a_subject_two_kinds_of_source_hold", sum(1 for b in bundles.values() if ((b.get("grades") or {}).get("counts") or {}).get("held")))
+    rep.inc("with_a_subject_on_which_a_second_kind_says_otherwise", sum(1 for b in bundles.values() if ((b.get("grades") or {}).get("counts") or {}).get("otherwise")))
     rep.inc("with_three_ways_to_open", sum(1 for b in bundles.values() if len(b["open_with"]) >= 3))
     rep.inc("with_a_moment_to_show", sum(1 for b in bundles.values() if b["show"]))
     rep.inc("with_a_moment_from_the_teachers_chapters", sum(1 for b in bundles.values() if any(m["from"] == "the teacher's chapters" for m in b["show"])))

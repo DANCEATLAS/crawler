@@ -217,3 +217,19 @@ Another AI read the brief (`OUTSIDE_BRIEF.md`) and answered its six questions; t
 21. **The reader is examined first.** A hundred pairs with known answers, among them pairs that mislead and pairs where "cannot be known" is right, before a reader of pairs runs on the 2,924 that wait (X1.9.1).
 
 **The order now** replaces the one above: the examination; the reader of pairs on what already lies side by side; the grade into the small ready file; an agent given the door in simulation. The reader of crumbs and new places follow.
+
+## The reader of pairs (20 December 2026)
+
+The first join made by a reader (`pipeline/pairs.py`). Until this day two kinds of source lay side by side on 3,332 subjects of a dance and nothing compared them on 3,284.
+
+- **A pair** is one subject of one dance as two kinds of source state it: the profile's words beside one film, beside one teacher's lesson, or a lesson beside a film. Nine subjects, 3,677 pairs.
+- **Four verdicts.** `same`: B states, in its own words, a specific thing A states (specific: not true of most dances). `otherwise`: on a specific point both speak of, they cannot both be right. `apart`: each is specific, of different things. `cannot`: one side is too general or too uncertain.
+- **Without the name.** Every name the library holds for the dance is taken out of both texts. A reader that knows a famous dance must not answer from what it knows.
+- **Two readings and a rule.** A verdict stands when two models gave it. For `same` and `otherwise` the reader copies the words of each text that carry it, and they have to stand in the texts.
+- **A known pair and a control in every batch.** The known pair is from the examination: when it comes out a false yes the batch is thrown away. The control is this dance's text beside another dance's: it gives how often the reader says `same` of two texts that were never about one dance.
+- **The examination first.** A hundred pairs with the answer a session gave by eye (`pipeline_state/pairs_examination.json`). The reader reads nothing of the library until it passes.
+
+**What a hundred pairs judged by eye showed.**
+- A film is one performance in one setting. Of eighty pairs drawn from the library, 39 are `same`, 27 `apart`, 14 `cannot`, and none a clear `otherwise`. Where the two differ, the film shows a class, a party or a stage and the text describes the dance at home.
+- Neighbours agree. Of ten pairs made of one dance's text and a neighbouring dance's film, five are `same` by what the texts say. A second kind of source that says the same confirms the statement; it does not show that the film is of this dance and of no other.
+- Some subjects carry little. On posture both sides say "upright"; on instruments a film often hears "percussion". Such a pair is `cannot`, and a reader that calls it `same` is making the mistake the examination is there to count.

@@ -8009,7 +8009,10 @@
    "not_understood": [
     "Counted on 17 December (public/catalog/dossier.json): for the 1,258 published dances, two kinds of source or more speak of the same subject 2,651 times, and nothing compares them 2,608 times. What is compared: two teachers' counts for 134 dances and the written tempo beside the measured one for 42.",
     "Measured the same day: a comparison by fixed words is too loose to be one. The written formation and the film's named the same kind of formation for 82 of 100 dances, and for 55 of 100 when each profile was set beside another dance's film; for instruments 59 against 23. So the join is a reader's work, and its control is a pair that should not agree.",
-    "Only films read with the name alone can enter (X1.8). What a picture shows is written down nowhere, so pictures cannot enter at all."
+    "Only films read with the name alone can enter (X1.8). What a picture shows is written down nowhere, so pictures cannot enter at all.",
+    "20 December: the reader is built (pipeline/pairs.py, stage `pairs`, before `dossier` every night). 3,677 pairs lie side by side in 686 dances, on nine subjects whose two sides are prose; 1,203 of them in the 206 ready dances, which are read first. Two models read each pair without the dance's name; a rule checks the words each copies; a pair whose answer is known and a control from another dance sit in every batch. It reads nothing of the library until it has passed the examination (X1.9.1).",
+    "Not read by this reader: the count, the tempo and the songs (compared by rule elsewhere), a picture (nothing it shows is written down), and a film whose reader had been told what the profile says.",
+    "Both models are small, free and of one maker (X6, X15.10): the examination and the known pair of every batch are what is known of the mistakes they share."
    ],
    "with": [
     "X1.8",
@@ -8017,7 +8020,7 @@
     "A11.20"
    ],
    "added": "2026-12-17",
-   "examined": "2026-12-17"
+   "examined": "2026-12-20"
   },
   {
    "id": "W.drill.where_it_belongs",
@@ -9331,9 +9334,10 @@
     "X1"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-17",
+   "examined": "2026-12-20",
    "not_understood": [
-    "17 December: a grade exists from that day for the statements that were read (crossref.json, 'said': held, said too by the same encyclopedia, a source says otherwise). The dance's own file and the mentor's bundle do not carry it."
+    "17 December: a grade exists from that day for the statements that were read (crossref.json, 'said': held, said too by the same encyclopedia, a source says otherwise). The dance's own file and the mentor's bundle do not carry it.",
+    "20 December: the small ready file says, subject by subject, what stands behind what it states (pipeline/bundle.py, `grades_of`): held (two kinds of source say the same), otherwise (a second kind says otherwise), read (set side by side, neither confirms the other), not_compared, one (one kind speaks). It grades subjects, not each statement, and one kind of grade only: true of the dance (X7.1). No night has written one yet."
    ]
   },
   {
@@ -9738,7 +9742,8 @@
    "not_understood": [
     "The plan of 30 November put this first, and it was not built for seventeen days: each message since was answered with something else (X15.2, X15.9). Built on 17 December (pipeline/dossier.py, every night after the cross-reference; no model).",
     "Counted that day on the working copy: 628 of 1,258 published dances are known by words alone, 536 of them from texts of one family; 353 by two kinds of source, 199 by three, 71 by four, 7 by five.",
-    "It counts that a kind speaks of a subject, not what it says. A field of 25 characters counts as speaking. Nothing here is a reading."
+    "It counts that a kind speaks of a subject, not what it says. A field of 25 characters counts as speaking. Nothing here is a reading.",
+    "20 December: the dossier takes the verdicts of the reader of pairs: a subject is 'compared' when a pair of the dance on it was read, and 'held' when a second kind of source says the same and none says otherwise."
    ],
    "with": [
     "X1.9",
@@ -9746,7 +9751,7 @@
     "A16"
    ],
    "added": "2026-12-17",
-   "examined": "2026-12-17",
+   "examined": "2026-12-20",
    "shown_by": "atlas_daily 134, 17 December: the stage wrote public/catalog/dossier.json on the service with the counts of the working copy (1,258 dances; 628 known by words alone; two kinds speak of one subject 2,651 times and nothing compares them 2,608 times). pipeline/test_dossier.py"
   },
   {
@@ -16099,7 +16104,8 @@
    "text": "The road from crumbs to the agent is counted every night in four links (the places, the taking, the one body, to the agent) and stands at the top of the page every session reads",
    "not_understood": [
     "The four links are the owner's of 19 December: every source commanded; the way to take the information out of each known; all of it in one body of evidence; and from it quickly to the agent.",
-    "Counted by rule from the machine's own files. The fourth link on the day it was built: 208 dances have a small ready file, none of the files carries a grade on what it states (X7), and no agent was ever given the door (T12, L7)."
+    "Counted by rule from the machine's own files. The fourth link on the day it was built: 208 dances have a small ready file, none of the files carries a grade on what it states (X7), and no agent was ever given the door (T12, L7).",
+    "20 December: the fourth link now says how many small files say what stands behind what they state, and in how many a second kind of source holds something."
    ],
    "with": [
     "X7",
@@ -16107,7 +16113,7 @@
     "L7"
    ],
    "added": "2026-12-19",
-   "examined": "2026-12-19",
+   "examined": "2026-12-20",
    "shown_by": "atlas_daily 137, 19 December: the road and the walls stand at the top of VISION_AND_LIST.md on main (77,647 characters) and in OUTSIDE_BRIEF.md. Run once, by hand"
   },
   {
@@ -16477,20 +16483,25 @@
   {
    "id": "X1.9.1",
    "parent": "X1.9",
-   "state": "nothing",
+   "state": "partial",
    "text": "A hundred pairs with known answers, judged by eye first: the reader of pairs is measured on them before it runs on the rest",
    "not_understood": [
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
     "From twenty dances: well documented, thinly documented, with regional variants, with a disputed origin. Among the pairs: ones that look alike and are not, and ones where 'cannot be known' is the right answer. The reader is counted on a false yes, a missed yes, and a right doubt.",
     "'By eye' is a session reading both sides: one mind of one maker, and no person who knows the dance. It is an examination of the reader, not proof of the dance.",
-    "The outside mind put this first of all things to do. It stands before the 2,924 subjects that lie side by side and are compared by nothing."
+    "The outside mind put this first of all things to do. It stands before the 2,924 subjects that lie side by side and are compared by nothing.",
+    "20 December: built. pipeline_state/pairs_examination.json holds a hundred pairs from twenty dances (five well documented, five thin, five with a disputed origin, five with variants), each with the answer a session gave by eye: 44 same, 30 apart, 15 cannot, 11 otherwise. Eighty drawn by a fixed rule and all kept; ten with a neighbouring dance's film; ten twins whose B was rewritten by hand with its decisive detail changed.",
+    "What the judging showed: among the eighty drawn pairs none is a clear 'otherwise'. A film mostly shows another setting than the text describes (a class, a party, a stage), not another dance. Without the ten twins the examination could not test a conflict at all, and the twins are blunt: a subtle conflict is tested by nothing.",
+    "For 31 of the hundred the session held a second verdict defensible and wrote it ('or'): the eye was not sure. A 'same' counts as a false yes only on the 52 pairs where 'same' is neither.",
+    "The marks, chosen by a session and written in pipeline/pairs.py: at most 5 in 100 false yes, at most 10 in 100 false no, at least half of the 'same' found. Nobody but the session set them (X10.7)."
    ],
    "with": [
     "X1.2",
     "X6"
    ],
    "added": "2026-12-19",
-   "examined": "2026-12-19"
+   "examined": "2026-12-20",
+   "shown_by": "pipeline_state/pairs_examination.json (a hundred pairs judged by eye, 20 December) and pipeline/test_pairs.py (the file can be used; a reader that says yes to everything fails; one that doubts everything fails); the reader had not yet taken it when this was written"
   },
   {
    "id": "X1.10",
@@ -16499,14 +16510,15 @@
    "text": "A source that says otherwise is told apart: a mistake, a copy gone wrong, or another community's way of the same dance",
    "not_understood": [
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
-    "The night counts 'a source says otherwise' as one figure (21 on 19 December). Two communities may dance the dance of one name differently, and both are right."
+    "The night counts 'a source says otherwise' as one figure (21 on 19 December). Two communities may dance the dance of one name differently, and both are right.",
+    "20 December: where the reader of pairs says 'otherwise' the dossier lists the subject under the dance (`a_second_kind_says_otherwise`) for a session to look at. Nothing tells the three apart yet."
    ],
    "with": [
     "X1.6.1",
     "A15"
    ],
    "added": "2026-12-19",
-   "examined": "2026-12-19"
+   "examined": "2026-12-20"
   },
   {
    "id": "X1.11",
@@ -16517,7 +16529,8 @@
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
     "Rule 12 says nothing is put before a person on one witness. 485 dances were researched from one text. If one witness means silence, the dances of the peoples who were written about least are the ones that disappear: the lean the list already names (X15.6) made into a rule.",
     "Not understood, and it touches the owner's rule: which grade may be put before a learner, and in what words ('one source says').",
-    "The package's grades (X7) already allow it; nothing writes a grade today."
+    "The package's grades (X7) already allow it; nothing writes a grade today.",
+    "20 December: the grade 'one' (one kind of source speaks) is written into the small ready file beside what the file states; nothing is taken out of the file for it. Which grade may be put before a learner, and in what words, stays open."
    ],
    "with": [
     "X15.6",
@@ -16525,7 +16538,7 @@
     "X1.3"
    ],
    "added": "2026-12-19",
-   "examined": "2026-12-19"
+   "examined": "2026-12-20"
   },
   {
    "id": "X1.12",
@@ -16715,6 +16728,41 @@
     "ref": "open 52"
    },
    "added": "2026-12-19"
+  },
+  {
+   "id": "N.stage.pairs",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "pairs"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "id": "N.open.53",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 53"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "id": "X1.9.2",
+   "parent": "X1.9",
+   "state": "nothing",
+   "text": "A 'same' is worth what it is above the control: how often the reader says 'same' of one dance's text beside another dance's, by subject",
+   "not_understood": [
+    "By eye, 20 December: of ten pairs made of one dance's written text and a NEIGHBOURING dance's film, five are 'same' by what the two texts say (dress, an accordion, a line of dancers moving sideways). A 'same' between a text and one film does not tell a dance from its neighbours.",
+    "Every batch of the night holds one such pair from another dance chosen by a hash, not from a neighbour: it gives the rate for any two dances. The rate between neighbours is higher and nothing measures it.",
+    "Not built: the grade in the small ready file does not yet say what a 'held' is worth on each subject."
+   ],
+   "with": [
+    "X2",
+    "X7.1"
+   ],
+   "added": "2026-12-20",
+   "examined": "2026-12-20"
   }
  ],
  "how_it_grows_by_itself": [
