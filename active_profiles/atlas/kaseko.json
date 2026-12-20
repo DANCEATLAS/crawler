@@ -1,0 +1,149 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "fast and energetic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "skratji (large bass drum)",
+        "snare drum",
+        "saxophone",
+        "trumpet",
+        "trombone"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "energetic",
+        "polyrhythmic",
+        "vibrant",
+        "brass-led"
+      ],
+      "musical_form": "Sectional call-and-response driven by brass riffs and percussion breaks",
+      "reference_recordings": [
+        {
+          "artist": "Lieve Hugo",
+          "title": "Works by Lieve Hugo"
+        },
+        {
+          "artist": "Carlo Jones & The Surinam Kaseko Troubadours",
+          "title": "Performances by Carlo Jones & The Surinam Kaseko Troubadours"
+        }
+      ],
+      "rhythm_pattern": "Complex polyrhythmic percussion structures with call-and-response phrasing",
+      "sound_description": "A driving brass and drum sound dominated by the thunderous skratji bass drum, crisp snare syncopations, bright saxophone and trumpet melody riffs, accompanied by energetic call-and-response vocal exchanges.",
+      "tempo_bpm": "",
+      "vocal_style": "Call-and-response with solo lead singer and chorus choir"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "Complex percussion patterns built on call-and-response meter"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "c9f1b88b4e5453dea05136baa35db9e79442ebef34d09ca43340d0f0b5be7fe5",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific physical dance steps and body isolations accompany modern and historic Kaseko music performances? Evidence needed: Archival or contemporary field video of Surinamese dance groups performing to live Kaseko ensembles."
+    ]
+  },
+  "id": "atlas:kaseko",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kaseko",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "832909f89c6de0c9",
+      "next_evidence": "Archival or contemporary field video of Surinamese dance groups performing to live Kaseko ensembles.",
+      "question": "What specific physical dance steps and body isolations accompany modern and historic Kaseko music performances?",
+      "source": "https://en.wikipedia.org/wiki/Kaseko",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles and teaching modules currently state 'technique not described in sources'. Video documentation is required to break down footwork and posture."
+    }
+  ],
+  "research_file": "research_results/kaseko.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kaseko",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kaseko",
+    "https://www.wikidata.org/wiki/Q610022",
+    "https://es.wikipedia.org/wiki/Kaseko",
+    "https://fr.wikipedia.org/wiki/Kaseko",
+    "https://pt.wikipedia.org/wiki/Kaseko",
+    "https://de.wikipedia.org/wiki/Kaseko"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

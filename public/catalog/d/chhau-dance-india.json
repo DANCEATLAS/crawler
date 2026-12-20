@@ -490,10 +490,125 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "-x3Qqn3eEBo",
+   "url": "https://www.youtube.com/watch?v=-x3Qqn3eEBo",
+   "title": "Basics of Chhau Dance - Reviving Indian classics | Episode-1 -Introduction & Exercises| 4K video",
+   "channel": "IM creates",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "Hindi",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "Demonstration with mask and props"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "context",
+     "note": "Historical introduction and voiceover in Hindi"
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "Demonstration of fundamental exercises and body gestures"
+    },
+    {
+     "t": "4:08",
+     "seconds": 248,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of Chowk variations"
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "breakdown",
+     "note": "Body balance exercises"
+    },
+    {
+     "t": "7:10",
+     "seconds": 430,
+     "segment": "breakdown",
+     "note": "Dumka jumps and Sindoor Teeka steps"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Chowk",
+     "description": "Basic stance and fundamental posture variations"
+    },
+    {
+     "name": "Body Balance",
+     "description": "Leg extension and balance exercises"
+    },
+    {
+     "name": "Ghoda Dumka",
+     "description": "Jumping movement exercise"
+    },
+    {
+     "name": "Baagh Dumka",
+     "description": "Tiger-style jumping movement"
+    },
+    {
+     "name": "Sindoor Teeka",
+     "description": "Combination step involving leg kicks and lunges"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates Chhau exercise routines and steps outdoors, accompanied by a voiceover introduction on history and style. The demonstrator performs movements cleanly and repeatedly for practice.",
+   "distinctive_method": "Structuring the tutorial with a formal historical narration followed by clear, labeled demonstrations of specific exercise components without spoken commentary during the physical execution.",
+   "what_works": [
+    "Clear title overlays for each exercise name",
+    "Demonstrations are performed in a natural outdoor setting"
+   ],
+   "what_hinders": [
+    "Lack of spoken breakdown or verbal instruction during the exercises",
+    "Absence of counting or slow tempo breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 9,
+     "topic": "movement",
+     "observation": "Performer demonstrating Chhau dance poses with mask and weapons",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 313,
+     "end_s": 321,
+     "topic": "teaching",
+     "observation": "Instructor performing introductory greetings and stances on grass",
+     "viewpoint": "front",
+     "cannot_infer": "breath control technique",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 408,
+     "end_s": 444,
+     "topic": "movement",
+     "observation": "Demonstration of Chowk variation under stone pavilion",
+     "viewpoint": "front",
+     "cannot_infer": "muscle engagement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Lxhn4vVeWLA",
@@ -560,6 +675,6 @@
   "polished": false,
   "file": "episodes/chhau-dance-india.json"
  },
- "fingerprint": "b025f1eae9b45a8a",
- "updated": "2026-12-19"
+ "fingerprint": "f8145ccdc1e76a7e",
+ "updated": "2026-12-20"
 }

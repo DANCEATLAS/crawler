@@ -1,0 +1,137 @@
+{
+ "slug": "meshrep",
+ "version": 4,
+ "fingerprint": "cf3b4bdfa178c95b",
+ "asked_at": "2026-12-20T17:50:17Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Meshrep",
+   "kind": "encyclopedia",
+   "chars": 7381
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Meshrep",
+   "kind": "encyclopedia",
+   "chars": 945
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Meshrep",
+   "kind": "encyclopedia",
+   "chars": 2956
+  },
+  {
+   "url": "https://ich.unesco.org/en/USL/00304",
+   "kind": "register",
+   "chars": 1362
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Meshrep is a traditional Uyghur gathering that combines music, dance, poetry, and conversation within a structured context.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meshrep",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "During Meshrep gatherings, dutar music accelerates as participants compete in whirling circle dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meshrep",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A traditional meshrep leadership structure includes a yigit bashi, a passip begi, and thirty younger men sitting by seniority.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meshrep",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dolan Uyghurs were famous for hosting gatherings of hundreds of people lasting throughout the night.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meshrep",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1942, modern Chinese literature documented the meshrep in the play Gulnissa as a secular youth tradition.",
+   "stands_on": "https://en.wikipedia.org/wiki/Meshrep",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "UNESCO inscribed Meshrep on the List of Intangible Cultural Heritage in Need of Urgent Safeguarding in 2010.",
+   "stands_on": "https://ich.unesco.org/en/USL/00304",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Meshrep",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "« Le Meshrep » a été inscrit en 2010 par l'UNESCO sur\nla liste du patrimoine immatériel nécessitant une sauvegarde urgente."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Meshrep functions both as an informal court for resolving disputes and as a classroom for passing down customs.",
+   "stands_on": "https://ich.unesco.org/en/USL/00304",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cave paintings at Ghulja, Turpan, and other archaeological sites demonstrate early ritual roots depicting totem dances.",
+   "stands_on": "https://it.wikipedia.org/wiki/Meshrep",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Participants take on both performer and spectator roles, featuring improvised singing known as qoshaq.",
+   "stands_on": "https://it.wikipedia.org/wiki/Meshrep",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://it.wikipedia.org/wiki/Meshrep",
+   "quote": "nel 2010 è stato inserito nella lista del patrimonio culturale immateriale che necessita di urgente tutela dell'UNESCO.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Meshrep",
+   "quote": "Meshreps typically include music of the muqam variety and ad-hoc tribunals on moral questions.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,16 +1,18 @@
 {
  "slug": "courante",
- "name": "courante",
- "researched_at": "2026-10-30T16:37:58Z",
+ "name": "Courante",
+ "researched_at": "2026-12-20T16:33:28Z",
  "evidence": {
-  "fetched_at": "2026-10-30T16:28:09Z",
+  "fetched_at": "2026-12-20T16:33:01Z",
   "sources": [
    "https://en.wikipedia.org/wiki/Courante",
    "https://www.wikidata.org/wiki/Q664056",
-   "https://es.wikipedia.org/wiki/Courante",
    "https://fr.wikipedia.org/wiki/Courante",
+   "https://es.wikipedia.org/wiki/Courante",
    "https://pt.wikipedia.org/wiki/Courante",
+   "https://de.wikipedia.org/wiki/Courante",
    "https://archive.org/details/danceman160",
+   "https://archive.org/details/danceman023",
    "https://archive.org/details/danceman219"
   ],
   "wikipedia": {
@@ -69,19 +71,24 @@
   },
   "wikipedia_other": [
    {
-    "lang": "es",
-    "title": "Courante",
-    "url": "https://es.wikipedia.org/wiki/Courante"
-   },
-   {
     "lang": "fr",
     "title": "Courante",
     "url": "https://fr.wikipedia.org/wiki/Courante"
    },
    {
+    "lang": "es",
+    "title": "Courante",
+    "url": "https://es.wikipedia.org/wiki/Courante"
+   },
+   {
     "lang": "pt",
     "title": "Courante",
     "url": "https://pt.wikipedia.org/wiki/Courante"
+   },
+   {
+    "lang": "de",
+    "title": "Courante",
+    "url": "https://de.wikipedia.org/wiki/Courante"
    }
   ],
   "books": [
@@ -93,6 +100,13 @@
     "url": "https://archive.org/details/danceman160"
    },
    {
+    "identifier": "danceman023",
+    "title": "Traitté contre les danses.",
+    "year": 1606,
+    "language": null,
+    "url": "https://archive.org/details/danceman023"
+   },
+   {
     "identifier": "danceman219",
     "title": "Orchesographie. Et traicte en forme de dialogue, par lequel tovtes personnes peuvent facilement apprendre & practiquer l'honneste exercice des dances.",
     "year": 1589,
@@ -100,7 +114,7 @@
     "url": "https://archive.org/details/danceman219"
    }
   ],
-  "text_hash": "f937bfb0b93d"
+  "text_hash": "0deadb7ad30f"
  },
  "images": [
   {
@@ -118,177 +132,263 @@
   }
  ],
  "status": "researched",
+ "evidence_fingerprint": "debcb435a906c62b891d25b5d825ae3fd375a4325d0e555427fb0a678fea0798",
  "profile": {
   "name": "Courante",
-  "tagline": "A triple-meter Renaissance running dance transformed into a majestic Baroque suite movement.",
-  "insight": "Despite its name meaning running, the Baroque French courante was described by Mattheson as the embodiment of sweet expectation and the most serious rhythm.",
-  "profile": "The courante is a family of triple-meter dances originating in the late Renaissance and flourishing through the Baroque era. Evolving from a fast, jumping Renaissance folk and elite dance into two distinct styles—the majestic, rhythmically complex French courante and the faster Italian corrente—it became a staple movement in the Baroque dance suite, typically placed between the allemande and the sarabande. Characterized by shifting metric accents and an upbeat entry, it captured both courtly solemnity and intimate longing.",
-  "profile_long": "The courante—also known in various historical spellings as corrente, coranto, or corant—began its life as a lively couple dance in the late Renaissance. In 1589, the French canon Thoinot Arbeau described it as a dance executed with fast running and jumping steps performed by the social elite. Originally functioning as a popular couple dance featuring a pantomime of courtship, it required dancers to move forward, sideways, or occasionally backward with leaping movements that distinguished it sharply from the solemn pavane or basse-dance.\n\nAs the aesthetic shifted into the Baroque period, the courante bifurcated into two distinct national styles: the French and the Italian. The French courante, usually notated in 3/2 or 6/4 time, was executed at the slowest tempo of all French court dances. It was marked by profound gravitas, majestic carriage, and intricate metrical ambiguities, particularly hemiolas that blurred the listener's sense of the bar line. Theorist Johann Mattheson characterized the mood of the French courante in 1739 as one of 'sweet expectation,' conveying a heartfelt longing and gratifying hope, while Johann Gottfried Walther noted its rhythm as 'absolutely the most serious one can find.' \n\nIn contrast, the Italian corrente was a significantly faster, more direct, and livelier affair, frequently notated in 3/4 or 3/8 time with a lighter texture. Within the structure of the Baroque dance suite—cemented by masters like Johann Sebastian Bach, Arcangelo Corelli, and George Frideric Handel—the courante invariably followed the allemande as the second or third movement. Whether realized as a stately French meditation in binary form with repeats or a brisk Italian corrente, the dance relied on an upbeat (levée) and alternating simple and double steps that challenged dancers to master sophisticated temporal shifts before the form faded from general use in the late 18th century.",
+  "tagline": "A triple-meter Renaissance running dance transformed into a majestic Baroque suite step.",
+  "insight": "In 1739, Johann Mattheson wrote that the Baroque courante was chiefly characterized by the passion of sweet expectation, carrying a rhythm that Johann Gottfried Walther called the most serious to be found.",
+  "profile": "The courante is a family of triple-meter European dances originating in the late Renaissance and flourishing through the Baroque era. Evolving from a rapid, jumping Renaissance folk and courtly figure into two distinct styles—the majestic, rhythmically complex French courante and the faster Italian corrente—it became an essential movement in the Baroque suite, positioned between the allemande and the sarabande. Characterized by shifting metric accents, an upbeat entry, and intricate stepping, it balanced courtly solemnity with lively physical agility.",
+  "profile_long": "The courante emerged during the sixteenth century as a vibrant, running dance of the social elite. Originally executed with energetic jumps, hops, and continuous travel across court ballrooms, its early form was documented in 1589 by Thoinot Arbeau in his Orchésographie. Arbeau defined its foundational structure as a sequence of light, sprung steps moving forward, sideways, or backward according to the dancer's preference, contrasting with the stately floor-bound progression of the basse danse or pavane.\n\nDuring the seventeenth and early eighteenth centuries, the dance evolved into two distinct stylistic branches across Western Europe: the French courante and the Italian corrente. In France, the dance was slowed and refined into a majestic, grave spectacle. French composers and dance masters favored complex triple meters (3/2 and 6/4), introducing intricate cross-rhythms and metric ambiguities such as the hemiola at cadential points. The French form was considered the most serious of court dances, requiring total spatial control and precise footwork. By contrast, the Italian corrente maintained a brisk tempo, featuring fluid melodies in 3/4 or 3/8 time that emphasized agility and continuous forward momentum.\n\nWithin the Baroque instrumental suite, the courante gained a fixed structural role. Placed immediately after the opening allemande and before the slow sarabande, it served as a transitional movement balancing linear progression with rhythmic vitality. Master composers including Johann Sebastian Bach, François Couperin, Arcangelo Corelli, and Georg Friedrich Händel composed extensive suites centered on the contrasting qualities of the French and Italian forms, often adding rhythmic variations known as doubles.\n\nTechnically, early courante figures relied on combinations of two simples and a double. Dancers executed a step onto the left foot while jumping or rising lightly, bringing the right foot adjacent before repeating the sequence in opposition. As documented by Italian master Cesare Negri in 1604, dancers executed variations including the step-hop (pas sauté) while navigating intricate patterns across the hall floor. Although its popularity as a ballroom dance faded by the mid-eighteenth century, the courante remained a foundational pillar of Baroque musical structure.",
   "sections": {
-   "origins_and_history": "The courante emerged in the late Renaissance as a couple dance among the social elite, initially danced with fast running and jumping steps as recorded by Thoinot Arbeau in 1589. During the Baroque era, it evolved into an instrumental and theatrical staple of the suite, splitting into a solemn, complex French style and a faster Italian corrente before disappearing from active social use by the late 18th century.",
-   "how_it_is_danced": "Danced by couples, the traditional Renaissance and early Baroque courante utilizes combinations of 'simples' and 'doubles' executed with a slight spring or jump (*pas sauté*). The French Baroque style emphasizes a moderate, majestic tempo with hemiolas and crossed accents, while the Italian corrente favors a faster, more continuous flow.",
-   "music_and_instruments": "Composed in triple meter with an upbeat (levée) and structured in binary form with repeats. Instruments of the Baroque court and chamber—such as violins, harpsichords, lutes, and small ensembles—played the repertoire, which ranged from Bach's intricate keyboard partitas to Lullian orchestra pieces.",
-   "costume_and_setting": "Danced in the formal halls of European courts and elite salons, participants wore heavy silk court gowns, doublets, ruffs, and heeled shoes suited for measured steps, jumps, and formal bows.",
-   "occasions_and_meaning": "Performed during opulent court balls and theatrical ballets as an aristocratic social exercise. In the Baroque suite, it bridged the measured Germanic allemande and the meditative Spanish sarabande, embodying a psychological landscape of sweet expectation, longing, and serious reflection.",
-   "notable_figures": "Thoinot Arbeau, Cesare Negri, Johann Mattheson, Johann Gottfried Walther, François Couperin, and Johann Sebastian Bach.",
-   "regional_variants": "The two primary historical variants are the French courante (slower, 3/2 or 6/4 meter, complex hemiolas) and the Italian corrente (faster, 3/4 or 3/8 meter, more direct melodic flow).",
-   "lineage": "Descended from Renaissance couple dances and branles; ancestral or peer movement to the allemande, sarabande, and minuet within the Baroque suite."
+   "origins_and_history": "The courante originated in late sixteenth-century Europe as a fast, jumping social dance for court elites. Thoinot Arbeau documented its early French forms in 1589, noting its light sprung steps and running movement. By 1604, Italian dance master Cesare Negri recorded its step-hop combinations in Nuove inventioni di balli. During the seventeenth century, the genre split into two dominant branches: the majestic, slow French courante and the rapid Italian corrente. It became a permanent fixture of the Baroque instrumental suite between 1600 and 1750.",
+   "how_it_is_danced": "In its late Renaissance form, the courante is danced by couples or individuals moving across the hall floor with running and jumping steps. Thoinot Arbeau described the basic progression as a simple to the left (left step, right join), a simple to the right (right step, left join), and a double to the left (left step, right join-step, left step, right join), followed by the sequence reversed. Cesare Negri noted that steps were primarily variations of the pas sauté, where dancers spring on one foot while advancing with the other.",
+   "music_and_instruments": "Music for the courante is set in triple meter, typically starting on an upbeat. The French courante utilizes 3/2 or 6/4 meter with frequent hemiola alternations between duple and triple pulse subdivisions. The Italian corrente is set in rapid 3/4 or 3/8 time. Instruments historically accompanying the courante included violins, lutes, theorbos, virginals, and harpsichords. Baroque composers including J.S. Bach, François Couperin, Arcangelo Corelli, and Michael Praetorius authored hundreds of courante compositions.",
+   "costume_and_setting": "The courante was performed in Western European royal courts and aristocratic ballrooms. Dancers wore period elite dress: late Renaissance doublets, hose, farthingales, and slashed sleeves, transitioning in the Baroque era to heavily tailored court coats, gowns, and heeled dance shoes suitable for precision footwork on polished wooden floors.",
+   "occasions_and_meaning": "Originally a flirtatious court pairing characterized by galantry, the courante served as a demonstration of physical agility and aristocratic grace. In 1739, Johann Mattheson described the Baroque courante as embodying sweet expectation, hope, and longing, while Johann Gottfried Walther emphasized its grave and serious rhythmic dignity within formal suite structures.",
+   "notable_figures": "Key historical figures who documented or developed the courante include dance theorists Thoinot Arbeau and Cesare Negri, along with music theorists Johann Mattheson and Johann Gottfried Walther. Primary Baroque composers include Johann Sebastian Bach, François Couperin, Arcangelo Corelli, Michael Praetorius, and Michelangelo Rossi.",
+   "regional_variants": "The two primary regional variants are the French courante and the Italian corrente. The French style features a slow, majestic tempo in 3/2 or 6/4 time with complex cross-rhythms and hemiolas. The Italian corrente features a fast tempo in 3/4 or 3/8 time with linear melodic lines. In seventeenth-century Spain, the dance was adapted as the coriente, notably recorded by guitarist Gaspar Sanz.",
+   "lineage": "The courante emerged alongside late Renaissance court dances such as the galliard and volt, replacing older social dances as ballrooms favored lighter running steps. It influenced the development of Baroque suite structures, partnering with the allemande and sarabande, and provided structural foundations for eighteenth-century instrumental works."
   },
-  "era": "16th to 18th century (Late Renaissance and Baroque)",
+  "era": "16th to 18th century",
   "country": "France and Italy",
   "aliases": [
    "coranto",
    "corant",
-   "corrente"
+   "corrente",
+   "curant",
+   "coriente"
   ],
   "related": [
-   "allemande",
-   "sarabande",
-   "minuet",
-   "gavotte",
-   "gigue",
-   "bourrée"
+   "Allemande",
+   "Sarabande",
+   "Galliard",
+   "Volte"
   ],
   "is_sacred": false,
   "sacred_note": "not described in sources",
   "unesco": false,
   "teaching": {
    "basic_steps": [
-    "Simple à gauche: left foot steps to the left, right foot joins.",
-    "Simple à droite: right foot steps to the right, left foot joins.",
-    "Double à gauche: left foot steps left, right closes, left steps left, right joins with a slight spring or greve.",
-    "Double à droite: repeated on the opposite side with reversed footwork."
+    "Simple to the left: Step left to the left side, close right foot to left foot.",
+    "Simple to the right: Step right to the right side, close left foot to right foot.",
+    "Double to the left: Step left to the left side, close right foot, step left to the left side, close right foot to left foot.",
+    "Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways."
    ],
-   "rhythm": "Triple meter with an upbeat (levée) and frequent hemiola shifts.",
-   "formation": "Couple dance, moving forward, sideways, or backward around the hall.",
-   "level_notes": "Requires coordination of upper body dignity with precise foot placement and springy execution."
+   "rhythm": "Triple meter with an upbeat entry, featuring 3/2 or 6/4 in French style and 3/4 or 3/8 in Italian style.",
+   "formation": "Couples or solo dancers moving in linear pathways or traveling around a court ballroom.",
+   "level_notes": "Beginners focus on basic simple and double step pathways in triple time; advanced dancers integrate pas sauté hops, cadential hemiolas, and metric shifts."
   },
   "music_profile": {
    "tempo_bpm": "not described in sources",
-   "meter": "Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian)",
-   "rhythm_pattern": "Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines",
+   "meter": "Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry",
+   "rhythm_pattern": "Half note followed by a quarter note in early forms, alternating binary and ternary subdivisions with cadential hemiolas in French forms",
    "instruments": [
-    "violins",
     "harpsichord",
-    "lute"
+    "violin",
+    "lute",
+    "theorbo",
+    "virginal"
    ],
-   "vocal_style": "Instrumental",
-   "musical_form": "Binary form with two repeated sections",
+   "vocal_style": "Instrumental dance form",
+   "musical_form": "Binary form with repeats (two sections, each repeated)",
    "mood_keywords": [
-    "sweet expectation",
-    "longing",
-    "serious",
     "majestic",
-    "lively"
+    "grave",
+    "lively",
+    "longing",
+    "heartfelt"
    ],
    "reference_recordings": [
     {
-     "title": "Partita for Violin No. 2 (Corrente)",
-     "artist": "Johann Sebastian Bach"
+     "title": "Terpsichore Musarum (1612 Courantes)",
+     "artist": "Michael Praetorius / Pierre-Francisque Caroubel"
     },
     {
-     "title": "Partitas for Clavierübung",
+     "title": "Partitas for Keyboard (BWV 825-830)",
      "artist": "Johann Sebastian Bach"
     }
    ],
-   "sound_description": "A triple-meter texture beginning on an upbeat, characterized by shifting metrical accents, graceful counterpoint, and an interplay between solemn dignity and buoyant forward momentum."
+   "sound_description": "A triple-meter Baroque soundscape characterized by an upbeat entry, two repeated structural sections, linear contrapuntal lines, and metric shifts between duple and triple subdivisions."
   },
   "movement_profile": {
-   "posture": "Upright, aristocratic posture with controlled carriage and turned-out feet.",
-   "footwork": "Alternating simple and double steps featuring springing or jumping movements (*pas sauté*) in the Renaissance style, evolving into measured, gliding, and crossing steps in the Baroque French style.",
-   "arms_and_hands": "Partnered handholds, placing a hand on the partner's hip or bodice, or holding hands while turning in the hall.",
-   "hips_and_torso": "Stable torso with controlled vertical movement accommodating the step and weight shifts.",
-   "formation_and_space": "Couples traveling along the perimeter of the hall, turning, and executing advances and retreats.",
-   "partnering": "Paired dance involving turning together without letting go of the partner, punctuated by brief moments of conversation when instruments pause.",
-   "tempo_feel": "Moderate and grave for the French style; lively and flowing for the Italian style.",
+   "posture": "Upright courtly posture with refined head alignment and controlled torso.",
+   "footwork": "Sprung running and jumping steps, step-hops (pas sauté), and simple and double side-to-side or forward progressions.",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Maintained in stable, upright alignment without loose hip movement.",
+   "formation_and_space": "Traveling pathways across the room, advancing forward, laterally, or backward.",
+   "partnering": "Couples dancing side-by-side or facing, holding hands or traveling independently.",
+   "tempo_feel": "Varies from majestic and grave in French courantes to fast and lively in Italian correntes.",
    "signature_moves": [
     {
-     "name": "Pas sauté",
-     "description": "A jumping step where the dancer springs on one foot and moves forward on the other."
+     "name": "Simple à gauche",
+     "description": "Step left to the left side and bring the right foot joint."
     },
     {
-     "name": "Hemiola cadence",
-     "description": "A rhythmic shift where dancers adjust their phrasing across the metric divisions of the music."
+     "name": "Double à gauche",
+     "description": "Step left, close right, step left, and close right foot to complete a traveling triple step."
+    },
+    {
+     "name": "Pas sauté",
+     "description": "Step onto one foot while executing a light hop on the supporting leg."
     }
    ],
-   "levels_and_jumps": "Includes low springs and jumps in the Renaissance iteration; grounded, gliding elevation in the Baroque court style.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid conflating the brisk, jumping Renaissance courante with the slow, majestic French Baroque courante or ignoring national stylistic differences."
+   "levels_and_jumps": "Incorporates light sprung jumps (pas sauté) off the supporting foot.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid heavy, flat-footed landings or uncontrolled torso twisting."
   },
+  "interaction_profile": {
+   "learning_units": [
+    {
+     "description": "Execute simple à gauche and simple à droite steps in triple meter.",
+     "source": "https://fr.wikipedia.org/wiki/Courante"
+    },
+    {
+     "description": "Perform double à gauche traveling step sequences.",
+     "source": "https://fr.wikipedia.org/wiki/Courante"
+    },
+    {
+     "description": "Execute pas sauté step-hop variations on supporting leg while advancing.",
+     "source": "https://fr.wikipedia.org/wiki/Courante"
+    }
+   ],
+   "prerequisites": [],
+   "feedback_rules": [],
+   "social_formats": []
+  },
+  "activation_questions": [
+   {
+    "question": "Are there high-definition reference video recordings of certified historical dance reconstructors executing authentic French courante versus Italian corrente footwork?",
+    "why_needed": "To provide accurate visual targets for machine-learning motion analysis and instruction.",
+    "next_evidence": "Review archived video recordings from historical dance societies or period performance ensembles.",
+    "source": "https://en.wikipedia.org/wiki/Courante",
+    "domain": "video",
+    "id": "893a3630e1fb0a9b",
+    "status": "candidate_unreviewed"
+   }
+  ],
   "episode_brief": {
-   "title_hook": "The Running Dance That Learned to Wait",
-   "logline": "Discover how a high-speed Renaissance leaping step transformed into the most emotionally ambiguous slow movement of the Baroque court.",
+   "title_hook": "The Swift and Stately Courante",
+   "logline": "Explore how a sixteenth-century running dance transformed into the ultimate expression of Baroque courtly metric complexity.",
    "beats": [
-    "Opening scene in a 16th-century hall examining Thoinot Arbeau's written instructions for jumping steps.",
-    "Transitioning to the French Baroque court where the tempo slows and the music adopts majestic 3/2 meter.",
-    "Unpacking Johann Mattheson's description of the courante's mood as 'sweet expectation.'",
-    "Contrasting the heavy, hemiola-laden French style with the brisk, sparkling Italian corrente.",
-    "Studio demonstration breaking down the basic simple and double footwork patterns.",
-    "Recreating a complete musical phrase with a harpsichord and violin accompaniment."
+    "Demonstrate the basic Renaissance courante step combination as documented by Thoinot Arbeau in 1589.",
+    "Contrast the lively, fast Italian corrente with the slow, majestic French courante.",
+    "Break down the metric ambiguity of the French style, highlighting the shift between 3/2 and 6/4 meters.",
+    "Show how Baroque composers incorporated the dance into instrumental suites between the allemande and sarabande.",
+    "Perform a fully costumed historical reconstruction showing traveling pathways across a court hall."
    ],
    "lesson_ladder": [
     {
      "level": "Beginner",
-     "goal": "Master the basic 3-beat weight shift and upbeat timing.",
+     "goal": "Master basic spatial stepping patterns in triple meter.",
      "drills": [
-      "Foot weight-shifting on beats 1, 2, and 3",
-      "Practicing the upbeat (levée) step start",
-      "Basic side-to-side simple steps"
+      "Practice simple à gauche and simple à droite step-closes on beat.",
+      "Execute double à gauche traveling sequences across the floor."
      ]
     },
     {
      "level": "Intermediate",
-     "goal": "Execute simple and double steps in sequence.",
+     "goal": "Integrate sprung hops and light elevations into traveling steps.",
      "drills": [
-      "Simple à gauche and simple à droite drill",
-      "Double à gauche with closed foot transitions",
-      "Partner connection and shared rotation"
+      "Practice pas sauté step-hop timing in 3/4 meter.",
+      "Combine simples and doubles with continuous forward momentum."
      ]
     },
     {
      "level": "Advanced",
-     "goal": "Incorporate Baroque rhythmic phrasing and hemiolas.",
+     "goal": "Perform complex French metric variations and cadential hemiolas.",
      "drills": [
-      "Stepping through metric shifts without losing tempo",
-      "Stylistic transition between French grave and Italian lively feels"
+      "Execute step sequences shifting accents between 3/2 and 6/4 meters.",
+      "Perform complete binary suite reconstructions with ornamentation."
      ]
     }
    ],
    "visual_motifs": [
-    "Ornate sheet music manuscript pages",
-    "Historical dance shoes resting on a polished wood floor",
-    "Dancers in 17th-century velvet costume executing a turn",
-    "Close-up of harpsichord keys striking an upbeat"
+    "Close-up footwork showing sprung landings on wooden floors.",
+    "Architectural views of French and Italian court ballrooms.",
+    "Historical score manuscripts demonstrating hemiola notation."
    ],
-   "instructor_persona": "A meticulous historical dance specialist who treats every step as a coded document of courtly psychology.",
-   "music_cue": "An upbeat harpsichord chord in 3/2 time opening into a flowing Baroque suite movement."
+   "instructor_persona": "An authoritative historical dance reconstruction expert with precise courtly posture and deep knowledge of Renaissance and Baroque notation.",
+   "music_cue": "A bright harpsichord or lute courante in triple meter featuring an upbeat entry and clear binary structural sections."
   },
   "connections": [
    {
-    "name": "allemande",
-    "relation": "sibling",
-    "note": "Typically precedes the courante as the first or second movement in a Baroque dance suite."
+    "name": "Allemande",
+    "relation": "parent",
+    "note": "Precedes the courante as the first or second movement of a standard Baroque suite."
    },
    {
-    "name": "sarabande",
+    "name": "Sarabande",
     "relation": "sibling",
-    "note": "Typically follows the courante in the standard sequence of a Baroque suite."
+    "note": "Follows the courante as the slow triple-meter movement in a Baroque suite."
+   },
+   {
+    "name": "Galliard",
+    "relation": "influence",
+    "note": "Early courantes emerged in popular court fashion as galliards became slower and more complex."
    }
   ],
+  "tradition_status": "revived",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting.",
+    "standing_version": "Execute simple step-close patterns side-to-side at a moderate tempo while keeping full feet on the floor without jumping.",
+    "tempo_and_range": "Slower tempo, smaller step width, eliminating all hops and jumps.",
+    "counts": "1, 2, 3 per measure with clear accent on count 1.",
+    "avoid": [
+     "Jumps",
+     "Rapid directional changes",
+     "Unsupported single-leg hops"
+    ]
+   },
+   "children": {
+    "game_version": "'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats.",
+    "duration_minutes": "15",
+    "counts": "Counted in simple 1-2-3 triple steps.",
+    "avoid": [
+     "Overly complex metrical analysis",
+     "Excessive repetitive jumping on hard surfaces"
+    ]
+   },
+   "derived": true
+  },
   "confidence": 0.95,
   "gaps": [
    "Precise modern Labanotation scores for physical reconstruction beyond historical manuals.",
    "Exact regional folk variants outside of French and Italian court documentation."
-  ],
-  "tradition_status": "historical"
+  ]
  },
- "schema": 4,
+ "readiness_question_revision": 1,
+ "footage": [
+  {
+   "title": "Pornographie des Ames par Dave Saint pierre (compilation)",
+   "url": "https://archive.org/details/dave_saint_pierre_pornographie_des_ames_scenes_compilation",
+   "year": null,
+   "license": "unknown (Internet Archive)",
+   "license_url": null,
+   "attribution": "Internet Archive",
+   "description": "Le sexe n’est pas fait pour les scrupules. La scène non plus. Espoir de la nouvelle danse au Québec, Dave St-Pierre frappe un grand coup avec cette oeuvre où il décline, de A à Z, l’alphabet des interdits, des non dits, des agressions et des transgressions. Dans notre monde où un sein dévoilé est co",
+   "source": "archive"
+  },
+  {
+   "title": "La Naissance de Vénus",
+   "url": "https://archive.org/details/Naissance_de_Venus",
+   "year": 2008,
+   "license": "unknown (Internet Archive)",
+   "license_url": null,
+   "attribution": "Internet Archive",
+   "description": "La Naissance de Vénus Zinzendorfhaus 12te April 18h Barbara Leitherer, Tanz François Joubert-Caillet, Orchester Ballet Royal de la Naissance de Vénus (1665) Jean-Baptiste Lully (1632-1687) Ouverture Premier Entrée Madame representans Vénus sortant de la mer 3e Entrée Æole & les 4 Vents Bourée pour l",
+   "source": "archive"
+  }
+ ],
+ "schema": 5,
  "movie_ready": true,
  "class_checklist": {
-  "have": 15,
-  "of": 17,
+  "have": 14,
+  "of": 18,
   "missing": [
-   "tempo_or_meter",
+   "footwork_with_counts",
+   "arms_and_hands",
+   "recordings",
    "images"
   ]
  },
@@ -300,6 +400,12 @@
    "url": "https://archive.org/details/danceman160"
   },
   {
+   "identifier": "danceman023",
+   "title": "Traitté contre les danses.",
+   "year": 1606,
+   "url": "https://archive.org/details/danceman023"
+  },
+  {
    "identifier": "danceman219",
    "title": "Orchesographie. Et traicte en forme de dialogue, par lequel tovtes personnes peuvent facilement apprendre & practiquer l'honneste exercice des dances.",
    "year": 1589,
@@ -308,77 +414,80 @@
  ],
  "country_code": "FR",
  "region": "Europe",
- "family": "classical-court",
+ "family": "ballroom-partner",
  "claims": [
   {
-   "text": "The courante is a family of triple-meter dances from the late Renaissance and Baroque eras.",
+   "text": "The courante is a family of triple meter dances from the late Renaissance and Baroque era.",
    "source": "https://en.wikipedia.org/wiki/Courante",
    "quote": "The courante, corrente, coranto and corant are some of the names given to a family of triple metre dances from the late Renaissance and the Baroque era.",
    "supported": true
   },
   {
-   "text": "In the later Renaissance, the courante was danced with fast running and jumping steps as described by Thoinot Arbeau.",
+   "text": "Mattheson described the courante as characterized by sweet expectation.",
    "source": "https://en.wikipedia.org/wiki/Courante",
-   "quote": "Courante literally means \"running\", and in the later Renaissance the courante was danced with fast running and jumping steps, as described by Thoinot Arbeau.",
+   "quote": "described by Johann Mattheson in Der vollkommene Capellmeister (Hamburg, 1739) as \"chiefly characterized by the passion or mood of sweet expectation.\"",
    "supported": true
   },
   {
-   "text": "Johann Mattheson described the Baroque courante as characterized by sweet expectation and longing.",
+   "text": "Johann Gottfried Walther noted that the rhythm of the courante is the most serious.",
    "source": "https://en.wikipedia.org/wiki/Courante",
-   "quote": "chiefly characterized by the passion or mood of sweet expectation. For there is something heartfelt, something longing and also gratifying",
+   "quote": "Johann Gottfried Walther in the Musicalisches Lexicon (Leipzig, 1732), wrote that the rhythm of the courante is \"absolutely the most serious one can find.\"",
    "supported": true
   },
   {
-   "text": "Johann Gottfried Walther wrote that the rhythm of the courante is absolutely the most serious one can find.",
-   "source": "https://en.wikipedia.org/wiki/Courante",
-   "quote": "wrote that the rhythm of the courante is \"absolutely the most serious one can find.\"",
-   "supported": true
-  },
-  {
-   "text": "During the Baroque era there were two types of courante: the French and the Italian.",
-   "source": "https://en.wikipedia.org/wiki/Courante",
-   "quote": "During the Baroque era there were two types of courante; the French and the Italian.",
-   "supported": true
-  },
-  {
-   "text": "The French courante had the slowest tempo of all French court dances and featured hemiolas.",
-   "source": "https://en.wikipedia.org/wiki/Courante",
-   "quote": "employing rhythmic and metrical ambiguities (especially hemiola), and had the slowest tempo of all French court dances",
-   "supported": true
-  },
-  {
-   "text": "La corrente es una familia de danzas ternarias de finales del Renacimiento y principios del período Barroco.",
-   "source": "https://es.wikipedia.org/wiki/Courante",
-   "quote": "La corrente, también llamada courante, coranto o corant es el nombre dado a una familia de danzas ternarias de finales del Renacimiento y principios del período Barroco.",
-   "supported": true
-  },
-  {
-   "text": "La courante est une danse à 3 temps, précédés d'une levée, et de tempo assez vif.",
+   "text": "Thoinot Arbeau documented the basic simple and double step sequences of the courante in 1589.",
    "source": "https://fr.wikipedia.org/wiki/Courante",
-   "quote": "est une danse, morceau de coupe binaire avec reprises, à 3 temps, précédés d'une levée, et de tempo assez vif",
+   "quote": "En 1589, Thoinot Arbeau décrit ainsi la courante : simple à gauche : (1) pied gauche à gauche, (2) pied droit joint",
    "supported": true
   },
   {
-   "text": "Na sua origem, a corrente era uma dança popular de casal que previa uma pantomima de galanteio ou namoro.",
-   "source": "https://pt.wikipedia.org/wiki/Courante",
-   "quote": "Na sua origem, a corrente era uma dança popular de casal que previa uma pantomima de galanteio ou namoro.",
+   "text": "Cesare Negri described the steps of the courante as combinations of step-hops.",
+   "source": "https://fr.wikipedia.org/wiki/Courante",
+   "quote": "les pas de la courante ont été décrits par Cesare Negri (nouveinventioni diballi 1604) comme étant principalement des combinaisons de « pas sauté »",
+   "supported": true
+  },
+  {
+   "text": "In a Baroque suite, the courante is typically preceded by an allemande and followed by a sarabande.",
+   "source": "https://fr.wikipedia.org/wiki/Courante",
+   "quote": "Dans la suite de danses baroque, la courante est ordinairement précédée par l'allemande et suivie par l'sarabande.",
    "supported": true
   }
  ],
  "citation": {
-  "claims": 9,
-  "supported": 9,
+  "claims": 6,
+  "supported": 6,
   "rate": 1.0
  },
  "albums": [],
- "album_candidates": [],
+ "album_candidates": [
+  {
+   "title": "Terpsichore Musarum (1612)",
+   "artist": "Michael Praetorius",
+   "source": "https://de.wikipedia.org/wiki/Courante",
+   "verified": false
+  },
+  {
+   "title": "Banchetto musicale (1617)",
+   "artist": "Johann Hermann Schein",
+   "source": "https://de.wikipedia.org/wiki/Courante",
+   "verified": false
+  },
+  {
+   "title": "Clavier-Übung Partitas",
+   "artist": "Johann Sebastian Bach",
+   "source": "https://en.wikipedia.org/wiki/Courante",
+   "verified": false
+  }
+ ],
  "sources": [
   "https://en.wikipedia.org/wiki/Courante",
   "https://www.wikidata.org/wiki/Q664056",
-  "https://es.wikipedia.org/wiki/Courante",
   "https://fr.wikipedia.org/wiki/Courante",
+  "https://es.wikipedia.org/wiki/Courante",
   "https://pt.wikipedia.org/wiki/Courante",
+  "https://de.wikipedia.org/wiki/Courante",
   "https://archive.org/details/danceman160",
+  "https://archive.org/details/danceman023",
   "https://archive.org/details/danceman219"
  ],
  "sacred_cues": [],
@@ -388,14 +497,5 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 12,
- "tradition_status_read": {
-  "at": "2026-11-30T23:39:23Z",
-  "by": [
-   "gemini-3.1-flash-lite",
-   "gemini-3.5-flash-lite"
-  ],
-  "quote": "Whether realized as a stately French meditation in binary form with repeats or a brisk Italian corrente, the dance relied on an upbeat (levée) and alternating simple and double steps that challenged dancers to master sophisticated temporal shifts before the form faded from general use in the late 18th century.",
-  "human_verified": false
- }
+ "llm_calls": 54
 }

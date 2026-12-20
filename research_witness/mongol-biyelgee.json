@@ -1,0 +1,162 @@
+{
+ "slug": "mongol-biyelgee",
+ "version": 4,
+ "fingerprint": "7769ae707214b4b7",
+ "asked_at": "2026-12-20T17:50:23Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Biyelgee",
+   "kind": "encyclopedia",
+   "chars": 2410
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Biyelgee",
+   "kind": "encyclopedia",
+   "chars": 1777
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Bijelgee",
+   "kind": "encyclopedia",
+   "chars": 2549
+  },
+  {
+   "url": "https://ich.unesco.org/en/USL/00311",
+   "kind": "register",
+   "chars": 1638
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Biyelgee is traditionally performed in the limited space of a ger.",
+   "stands_on": "https://ich.unesco.org/en/USL/00311",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance focuses on the upper body because of the limited space.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Movements represent daily nomadic labor.",
+   "stands_on": "https://de.wikipedia.org/wiki/Bijelgee",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "UNESCO inscribed the dance due to the risk of losing traditional knowledge.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Biyelgee",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Zakhchin style involves squatting.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Biyelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les danseurs zakhchin s'accroupissent pendant qu'ils dansent, avec leur corps incliné en avant ;"
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Bijelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Zakhchin hocken beim Tanzen, der Körper ist nach vorne geneigt;"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Buryat dance involves circular movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Biyelgee",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Biyelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les Bouriates dansent en dans un cercle, en se déplaçant toujours dans la direction du soleil."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Bijelgee",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Burjaten tanzen im Kreis und bewegen sich dabei stets in Richtung der Sonne;"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 11,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 11,
+  "same": 4,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Biyelgee",
+   "quote": "La danse est souvent exécutée demi-assis ou jambes croisées dans l’espace restreint de l’intérieur des ger (ou yourte), les habitations nomades.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Bijelgee",
+   "quote": "Biyelgee wird traditionell auf dem begrenzten Raum vor der Feuerstelle aufgeführt, weshalb die Tänzer ihre Füße praktisch nicht benutzen.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Bijelgee",
+   "quote": "Biyelgee wird traditionell auf dem begrenzten Raum vor der Feuerstelle aufgeführt, weshalb die Tänzer ihre Füße praktisch nicht benutzen. Stattdessen setzen sie hauptsächlich ihren Oberkörper ein",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Biyelgee",
+   "quote": "Hand, shoulder and leg movements express aspects of Mongol herders' everyday lifestyle such as milking cows, cooking, hunting, household labor, customs and traditions, etc.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://ich.unesco.org/en/USL/00311",
+   "quote": "Hand, shoulder and leg movements express aspects of Mongol lifestyle including household labour, customs and traditions, as well as spiritual characteristics tied to different ethnic groups.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/USL/00311",
+   "quote": "Today, the majority of transmitters of Biyelgee dance are elderly, and their numbers are decreasing.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

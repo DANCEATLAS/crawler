@@ -1,8 +1,8 @@
 # Chilena — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An elder Costa Chica musician or community archivist who explains the Pacific maritime history and poetry of the chilenas with deep regional pride.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When Chilean Sails Reached the Costa Chica
 NARRATION: This is Chilena. 19th century.
-ON SCREEN: Hero video, first 10 seconds (iWgtCfwGhAQ)
+ON SCREEN: Hero video, first 10 seconds (cwjYD3rtdeQ)
 ON SCREEN: Title card: Chilena · Mexico · 19th century
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (iWgtCfwGhAQ)
+ON SCREEN: Hero video full screen, 30–45 s (cwjYD3rtdeQ)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -292,7 +292,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'iWgtCfwGhAQ', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'cwjYD3rtdeQ', 'checked_by_vision_model': True, 'title': 'Pinotepa Nacional y sus juegos , sones y chilenas ✅ Guelaguetza 2024'}
 Images: 3 licensed — AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Daycy Joanna / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); L8stbefore / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Pacific coastal breakers along the rocky ports of Huatulco and Acapulco, Hands strumming the five double courses of an aged bajoquinto, Archival field equipment and wooden harps being drummed upon during performance, A village brass wind band playing together under the mountain sun of Oaxaca
@@ -302,9 +302,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
 
 Sources (4): https://en.wikipedia.org/wiki/Chilena_(musical_genre); https://www.wikidata.org/wiki/Q961146; https://es.wikipedia.org/wiki/Chilena_(género_musical); https://archive.org/details/mitosysuperstici00vicu

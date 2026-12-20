@@ -1,6 +1,6 @@
 # Bon Odori — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Line up in a circle or line facing the central yagura scaffolding
 NARRATION: Step rhythmically in unison with the group moving around the perimeter
-NARRATION: Count it: .
+NARRATION: Count it: rhythm.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -115,15 +115,17 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Line up in a circle or line facing the central yagura scaffolding
 NARRATION: Step 2: Step rhythmically in unison with the group moving around the perimeter
 NARRATION: Drill: Find your place in the circle around the imaginary yagura
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: rhythm · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute regional hand and arm gestures, such as mining or harvesting motions
 NARRATION: Drill: Practice rhythmic stepping in time with the group
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: rhythm · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,7 +142,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: rhythm.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -169,7 +171,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -179,9 +181,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Line up in a circle or line facing the central yagura scaffolding
 NARRATION: Step 2: Step rhythmically in unison with the group moving around the perimeter
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: rhythm · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute regional hand and arm gestures, such as mining or harvesting motions
@@ -189,6 +192,7 @@ NARRATION: Tankō Bushi mining gestures: mimics the movements of coal miners suc
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: rhythm · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -204,7 +208,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: rhythm.
 NARRATION: Full tempo, the whole sequence, twice. Formation: people lining up in a circle around a high wooden scaffold called a yagura; some proceed clockwise, some counter-clockwise, some in a straight line
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -233,7 +237,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -243,15 +247,17 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step rhythmically in unison with the group moving around the perimeter
 NARRATION: Step 2: Execute regional hand and arm gestures, such as mining or harvesting motions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: rhythm · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tankō Bushi mining gestures: mimics the movements of coal miners such as digging, cart pushing, and lantern hanging
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: rhythm · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -267,7 +273,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: rhythm.
 NARRATION: Full tempo, the whole sequence, twice. Formation: people lining up in a circle around a high wooden scaffold called a yagura; some proceed clockwise, some counter-clockwise, some in a straight line
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -306,9 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: rhythm
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: clap in rhythm three times; dig to your right twice; push forward twice
 
 Sources (4): https://en.wikipedia.org/wiki/Obon; https://www.wikidata.org/wiki/Q1152364; https://es.wikipedia.org/wiki/Bon_Odori; https://pt.wikipedia.org/wiki/Bon_Odori

@@ -1,0 +1,141 @@
+{
+ "slug": "cocolo",
+ "version": 4,
+ "fingerprint": "50756496d318b8c4",
+ "asked_at": "2026-12-20T17:53:10Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cocolo_(dance)",
+   "kind": "encyclopedia",
+   "chars": 663
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00104",
+   "kind": "register",
+   "chars": 1889
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Cocolo is a dance drama tradition practiced in the Dominican Republic.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cocolo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2008.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cocolo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition developed among descendants of British Caribbean sugar-plantation slaves.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cocolo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances blend African-origin music and dance with biblical and medieval European literature.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cocolo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Troupes used to perform at Christmas, on St Peter's day, and at carnival activities.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cocolo_(dance)",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00104",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Various Cocolo drama troupes used to perform at Christmas, on St Peter’s day and at carnival festivities.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Only one aging troupe currently remains.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cocolo_(dance)",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00104",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Only one ageing troupe now remains."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "British Caribbean slaves arrived in the Dominican Republic in the mid-nineteenth century to work in sugar fields.",
+   "stands_on": "https://ich.unesco.org/en/RL/00104",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances include string and scratch bands, Niega business masquerades, and scenes like David and Goliath.",
+   "stands_on": "https://ich.unesco.org/en/RL/00104",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 1
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://ich.unesco.org/en/RL/00104",
+   "quote": "2008 Representative List",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://ich.unesco.org/en/RL/00104",
+   "quote": "Cocolo dance drama tradition Dominican Republic",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://ich.unesco.org/en/RL/00104",
+   "quote": "The Cocolo dancing drama tradition developed among descendants of British Caribbean slaves who had come to the Dominican Republic in the mid-nineteenth century to work in the sugar fields.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/RL/00104",
+   "quote": "Music and dance genres of African origin blend with dramatic plots, legends and figures derived from biblical and medieval European literature.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

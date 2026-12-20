@@ -1,0 +1,141 @@
+{
+ "slug": "scottish-country-dance",
+ "version": 4,
+ "fingerprint": "180c74ce481344d1",
+ "asked_at": "2026-12-20T17:51:12Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Scottish_country_dance",
+   "kind": "encyclopedia",
+   "chars": 15008
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_écossaise",
+   "kind": "encyclopedia",
+   "chars": 6773
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Scottish_Country_Dance",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Ballo_tradizionale_scozzese",
+   "kind": "encyclopedia",
+   "chars": 1046
+  },
+  {
+   "url": "https://archive.org/details/scottishcountryd00mill",
+   "kind": "book",
+   "chars": 4467
+  },
+  {
+   "url": "https://archive.org/details/scottishcountryd28unse",
+   "kind": "book",
+   "chars": 1410
+  },
+  {
+   "url": "https://archive.org/details/scottishcountryd02unse",
+   "kind": "book",
+   "chars": 2181
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1510954",
+   "kind": "study",
+   "chars": 3000,
+   "index": "eric",
+   "title": "Developing Computational Thinking Skills through Embodied Dance Activities"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Scottish Country Dance Society was founded in Glasgow in November 1923.",
+   "stands_on": "https://archive.org/details/scottishcountryd02unse",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Scottish country dances are categorized as reels, jigs, and strathspeys according to the music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Scottish_country_dance",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Scottish_Country_Dance",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die einzelnen Tänze werden nach der verwendeten Musik als Reels, Jigs und Strathspeys bezeichnet."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The usual set shape is longwise with women in one line facing a line of men.",
+   "stands_on": "https://en.wikipedia.org/wiki/Scottish_country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Travelling steps include the skip-change of step in quick-time dances and the strathspey travelling step.",
+   "stands_on": "https://en.wikipedia.org/wiki/Scottish_country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The RSCDS achieved Royal patronage in 1947 and became known as the RSCDS.",
+   "stands_on": "https://en.wikipedia.org/wiki/Scottish_country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "As early as 1724 there was a published collection of Scottish dance tunes by John and William Neal.",
+   "stands_on": "https://en.wikipedia.org/wiki/Scottish_country_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Scottish_Country_Dance",
+   "quote": "Die übliche Aufstellung ist die Gasse, das so genannte Longwise Set.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Danse_écossaise",
+   "quote": "Les pas de bases sont le skip change of step (en 4 temps : hop-2-3-4), le pas de basque, le pas chassé, le pas de valse et occasionnellement le pas marché.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

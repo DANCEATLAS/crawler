@@ -1,0 +1,385 @@
+{
+ "slug": "diablos-danzantes-de-yare",
+ "name": "Diablos Danzantes de Yare",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:28Z",
+ "researched_at": "2026-12-20T16:34:37Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder promesero who explains the balance of physical discipline and profound religious devotion.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Diablos Danzantes de Yare",
+   "Diablos de Yare",
+   "Dancing Devils of Yare",
+   "Diablos Danzantes de Corpus Christi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Diablos Danzantes de Yare",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When Devils Kneel in Miranda",
+     "This is Diablos Danzantes de Yare. 17th century-present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (QcjOrpsmgAY)",
+     "Title card: Diablos Danzantes de Yare · Venezuela · 17th century-present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The origins of the Dancing Devils date back to the mid-17th century on agricultural estates across Aragua and La Guaira (Vargas), with recorded evidence of men, women, and children performing in devil attire for Corpus Christi by 1749."
+    ],
+    "on_screen": [
+     "Map: Venezuela · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The performance occurs exclusively during the annual Catholic feast of Corpus Christi, held nine Thursdays after Maundy Thursday (60 days after Easter).",
+     "The participants, known as promeseros, dance to fulfill lifelong religious vows (promesas) made to the Blessed Sacrament and Saint Francis of Paola.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers move in open street formations and processional lines surrounding the main town square before concentrating at the entrance of the church.",
+     "The steps involve rhythmic forward-and-backward stepping patterns executed to drum rhythms, with dancers shaking a devil-shaped maraca in one hand and brandishing a whip in the other.",
+     "Dancers move vigorously around the town square during the street parade to the rhythm of corríos.",
+     "Watch for Eucharistic Surrender."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (QcjOrpsmgAY)",
+     "Captions name each signature move as it appears",
+     "Formation: Processional parade through town streets and square, coalescing into a dense group at the church entrance."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment relies on percussion and string instruments, blending native styles across the multi-day event.",
+     "The celebration opens on Wednesday night with fulías—a native Venezuelan musical style—accompanied by recitations of décimas.",
+     "Listen for the percussion instruments, string instruments, maraca, bells.",
+     "The pulse is octosyllabic poetic meter (corríos).",
+     "Continuous drum-driven percussion punctuated by rhythmic maraca shakes, clanking body-worn bells, and vocal poetic chants, shifting to a solemn, slower instrumental bamba during the Eucharistic surrender."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Percussive rhythmic drive transitioning from energetic corríos to reverential bamba"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dancers of Yare wear bright red shirts, red trousers, red stockings, and canvas sandals (alpargatas).",
+     "Stripped fabric layers and capes are attached to the costume.",
+     "The most striking element is the handmade devil mask, vividly painted in bright colors to depict grotesque demons or horned wild animals."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The tradition is maintained by the Sociedades del Santísimo (Societies of the Holiest), an independent non-profit civil fraternity based in San Francisco de Yare.",
+     "Individual leaders hold specific ranks within the brotherhood's hierarchy, which are expressed visually through the design and horn count of their masks.",
+     "The Yare brotherhood is the most internationally famous of 11 recognized devil fraternities in Venezuela.",
+     "Rooted in 17th-century Spanish colonial Corpus Christi theatricals (which used devil imagery in medieval Andalusia), the tradition was reshaped by enslaved Africans and Indigenous Americans on Venezuelan estates."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Diablos Danzantes de Yare is sibling of Diablos Danzantes de Naiguatá: Sister Venezuelan Corpus Christi devil fraternity recognized under the same 2012 UNESCO inscription.",
+     "Diablos Danzantes de Yare is sibling of Diablos Danzantes de Chuao: Sister Venezuelan Corpus Christi devil fraternity recognized under the same 2012 UNESCO inscription."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "This dance is a solemn religious vow (promesa) performed for the Blessed Sacrament. Outsiders should observe respectfully without interrupting processional lines or interfering with penitents during their surrender at the church entrance."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In San Francisco de Yare, hundreds of masked penitents in bright red fill the streets to confront the divine and bow before the Blessed Sacrament.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "octosyllabic poetic meter (corríos)",
+  "rhythm_pattern": "Percussive rhythmic drive transitioning from energetic corríos to reverential bamba",
+  "instruments": [
+   "percussion instruments",
+   "string instruments",
+   "maraca",
+   "bells"
+  ],
+  "vocal_style": "Poetic recitation of décimas and singing of fulías during Wednesday wake",
+  "musical_form": "Multi-part ritual structure: Fulías and décimas at vigil, corríos during street procession, bamba at sacred submission",
+  "mood": [
+   "reverent",
+   "devotional",
+   "percussive",
+   "solemn",
+   "triumphant"
+  ],
+  "sound_description": "Continuous drum-driven percussion punctuated by rhythmic maraca shakes, clanking body-worn bells, and vocal poetic chants, shifting to a solemn, slower instrumental bamba during the Eucharistic surrender.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Diablos Danzantes de Yare (Venezuela). Meter octosyllabic poetic meter (corríos). Rhythm pattern: Percussive rhythmic drive transitioning from energetic corríos to reverential bamba. Instruments: percussion instruments, string instruments, maraca, bells. Vocal style: Poetic recitation of décimas and singing of fulías during Wednesday wake. Form: Multi-part ritual structure: Fulías and décimas at vigil, corríos during street procession, bamba at sacred submission. Mood: reverent, devotional, percussive, solemn, triumphant. It should sound like this: Continuous drum-driven percussion punctuated by rhythmic maraca shakes, clanking body-worn bells, and vocal poetic chants, shifting to a solemn, slower instrumental bamba during the Eucharistic surrender. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "QcjOrpsmgAY",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dancers of Yare wear bright red shirts, red trousers, red stockings, and canvas sandals (alpargatas). Stripped fabric layers and capes are attached to the costume. The most striking element is the handmade devil mask, vividly painted in bright colors to depict grotesque demons or horned wild animals. Dancers wear and carry Christian symbols for spiritual protection against evil spirits, including blessed palm crosses, scapulars, rosaries, metal medallions with images of Christ, hand-held whips, and small bells attached to their attire.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADancing_Devils_of_Yare_Mask_from_Venezuela.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMonumento_Diablo_danzante_de_Yare.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Dancing_Devils_of_Yare_Mask_from_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dancing_Devils_of_Yare_Mask_from_Venezuela.jpg/1280px-Dancing_Devils_of_Yare_Mask_from_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancing_Devils_of_Yare_Mask_from_Venezuela.jpg",
+    "description": "Mask of the Dancing Devils of Yare: a red devil face with horns, fangs and multicoloured ornaments, Venezuela."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Monumento_Diablo_danzante_de_Yare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Monumento_Diablo_danzante_de_Yare.jpg/1280px-Monumento_Diablo_danzante_de_Yare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rjcastillo / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMonumento_Diablo_danzante_de_Yare.jpg",
+    "description": "Monumento Diablo danzante de Yare en el parque temático de La Venezuela de Antier. La construcción fue realizada en 16 meses, entre el 15 de febrero de 1924 y el 15 de junio de 1925, tiene 25 metros de altura. Mérida. Venezuela."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Vibrant all-red costumes contrasting with multi-horned papier-mâché devil masks.",
+   "Hands brandishing devil maracas and wooden whips.",
+   "Penitents falling to their knees in unison before the church portal."
+  ],
+  "costume_notes": "The dancers of Yare wear bright red shirts, red trousers, red stockings, and canvas sandals (alpargatas). Stripped fabric layers and capes are attached to the costume. The most striking element is the handmade devil mask, vividly painted in bright colors to depict grotesque demons or horned wild animals. Dancers wear and carry Christian symbols for spiritual protection against evil spirits, including blessed palm crosses, scapulars, rosaries, metal medallions with images of Christ, hand-held whips, and small bells attached to their attire.",
+  "setting_notes": "The performance occurs exclusively during the annual Catholic feast of Corpus Christi, held nine Thursdays after Maundy Thursday (60 days after Easter). The participants, known as promeseros, dance to fulfill lifelong religious vows (promesas) made to the Blessed Sacrament and Saint Francis of Paola. The core narrative represents the defeat of demonic forces by the divine power of the Eucharist, serving as an allegory for the triumph of good over evil while reinforcing community identity, cultural resistance, and intergenerational spiritual transmission.",
+  "map": {
+   "country": "Venezuela",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "110 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 110,
+  "counting": "count the octosyllabic poetic meter (corríos) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dancing_devils_of_Corpus_Christi",
+  "https://www.wikidata.org/wiki/Q16556554",
+  "https://es.wikipedia.org/wiki/Diablos_danzantes_de_Corpus_Christi",
+  "https://fr.wikipedia.org/wiki/Diables_danseurs_du_Corpus_Christi"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "8e386288bae0fb2506dbad8c773c4db144d3aa3b2eed23c6b1c7b4d1c0b297ab",
+ "hero_checked": "pass"
+}

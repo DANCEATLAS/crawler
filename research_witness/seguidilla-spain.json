@@ -1,0 +1,137 @@
+{
+ "slug": "seguidilla-spain",
+ "version": 4,
+ "fingerprint": "936306ed76389d60",
+ "asked_at": "2026-12-20T17:46:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Seguidilla",
+   "kind": "encyclopedia",
+   "chars": 2929
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Seguidilla_(poesía)",
+   "kind": "encyclopedia",
+   "chars": 4587
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Seguidilla",
+   "kind": "encyclopedia",
+   "chars": 2835
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Seguidilla",
+   "kind": "encyclopedia",
+   "chars": 2338
+  },
+  {
+   "url": "https://archive.org/details/sietecancionespo00fall",
+   "kind": "book",
+   "chars": 2058
+  },
+  {
+   "url": "https://archive.org/details/31761064507676",
+   "kind": "book",
+   "chars": 1637
+  },
+  {
+   "url": "https://doi.org/10.21608/jfma.2022.172908.1608",
+   "kind": "study",
+   "chars": 1650,
+   "index": "doaj",
+   "title": "أسلوب أداء ألة التشيللو في موسيقى رقصة النار(Fire Dance) لـ مانويل دى فايا (Manuel De Falla)"
+  },
+  {
+   "url": "https://hal.science/hal-00793782v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Seguidillas, boleras y boleros decimonónicos entre Europa y Cuba"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The seguidilla is an old Castilian folksong and dance form in quick triple time for two people with many regional variations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seguidilla",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Seguidilla",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dieser altandalusische Platztausch-Reigen wird von vier Paaren getanzt"
+    }
+   ]
+  },
+  {
+   "text": "One technique characteristic of the dance is known as bien parado, wherein the dancers stop motion at the end of a section of the music or stanza while instruments continue.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seguidilla",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest written example of a Castilian seguidilla belongs to Juan Álvarez Gato, born around 1440-1450.",
+   "stands_on": "https://es.wikipedia.org/wiki/Seguidilla_(poesía)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cervantes referred to seguidillas as seguidas in El celoso extremeño.",
+   "stands_on": "https://es.wikipedia.org/wiki/Seguidilla_(poesía)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The seguidilla is a traditional Spanish dance song in moderately fast 3/4 time performed by four pairs with castanets and guitar.",
+   "stands_on": "https://de.wikipedia.org/wiki/Seguidilla",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Seguidilla",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The seguidilla (; Spanish: [seɣiˈðiʎa]; plural in both English and Spanish seguidillas; diminutive of seguida, which means \"sequence\" and is the name of a dance) is an old Castilian folksong and dance form in quick triple time for two people with many regional variations."
+    }
+   ]
+  },
+  {
+   "text": "The faster Sevillana developed in Seville from the 16th-century Castilian seguidilla through Andalusian dancers.",
+   "stands_on": "https://de.wikipedia.org/wiki/Seguidilla",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 2,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 1,
+  "eric": 0
+ }
+}

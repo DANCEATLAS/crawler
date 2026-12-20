@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "A ritual setting where a fete-man leads the community in a night-to-dawn ceremony.",
+          "source": "https://en.wikipedia.org/wiki/Kromanti_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Centered around a possessed medium; typically performed from nightfall to daybreak",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; focused on the fete-man and the community",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A rhythmic dance performed by the fete-man while in a state of spirit possession to heal patients.",
+          "name": "Possession Dance"
+        }
+      ],
+      "tempo_feel": "Starts recreational and builds to a possession-inducing intensity",
+      "what_to_avoid": "Avoid treating the dance as a recreational or party movement; it is a sacred ritual."
+    },
+    "music_profile": {
+      "instruments": [
+        "Dondo",
+        "Drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "intense",
+        "ritualistic",
+        "healing"
+      ],
+      "musical_form": "Country style",
+      "reference_recordings": [],
+      "rhythm_pattern": "Drum language used to play songs and proverbs",
+      "sound_description": "The sound is defined by the 'Country' music style, which uses drums to mimic speech patterns (drum language). It transitions from recreational rhythms to intense, possession-inducing patterns as the night progresses.",
+      "tempo_bpm": "",
+      "vocal_style": "Songs in Kromanti language used for healing and invocation"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "The dance is performed by a ritual specialist (fete-man) and is not intended for general instruction.",
+      "rhythm": "Rhythmic healing dance driven by drum language"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "de1982581bd8cc197747e67d0a7f0ec3b0d8a361d192219f2d903d5744cac25c",
+  "fingerprint": "d84e408634800a814f7734a9776b2499c48862d2ba9d6f9a2ad3d27997063714",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +70,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: Which specific ancestral spirits are invoked and do they have unique corresponding rhythms? Evidence needed: https://en.wikipedia.org/wiki/Kromanti_dance"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +89,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific physical movements and footwork patterns used by the fete-man during possession? Evidence needed: https://en.wikipedia.org/wiki/Kromanti_dance"
     ]
   },
   "id": "atlas:kromanti-dance",
@@ -45,8 +101,27 @@
   ],
   "music_options": [],
   "name": "Kromanti dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5b0b5940d6ea0792",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kromanti_dance",
+      "question": "What are the specific physical movements and footwork patterns used by the fete-man during possession?",
+      "source": "https://en.wikipedia.org/wiki/Kromanti_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the dance as 'rhythmic' but lack technical details for choreography or teaching."
+    },
+    {
+      "domain": "research",
+      "id": "3ec30ff5e36a0ae8",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kromanti_dance",
+      "question": "Which specific ancestral spirits are invoked and do they have unique corresponding rhythms?",
+      "source": "https://en.wikipedia.org/wiki/Kromanti_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately profile the music and movement, the relationship between specific spirits and their 'drum language' signatures must be understood."
+    }
+  ],
+  "research_file": "research_results/kromanti-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +133,8 @@
   "slug": "kromanti-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Kromanti_dance",
-    "http://www.caribbeanlanguages.org.jm/node/52"
+    "https://www.wikidata.org/wiki/Q65063366"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-19T18:46:31Z_
+_Generated 2026-12-20T17:56:28Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ _Generated 2026-12-19T18:46:31Z_
 | punjabi-dance | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | abhinavabharati | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | folk-dance-forms-of-odisha | reject | 10.0 | judge_score=10.0, not_a_dance |  |
+| ligo | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -51,8 +52,10 @@ _Generated 2026-12-19T18:46:31Z_
 | dance-in-nicaragua | reject | 9.85 | not_duplicate, judge_score=9.85, not_a_dance | palo-de-mayo-nicaragua |
 | dance-music | reject | 9.85 | country, judge_score=9.85, not_a_dance |  |
 | figure-skating | reject | 9.85 | country, judge_score=9.85, not_a_dance |  |
+| steel-pan-dance | reject | 9.85 | sources, judge_score=9.85, not_a_dance |  |
 | dance-move | reject | 9.75 | country, insight_concrete, judge_score=9.75, not_a_dance |  |
 | partido-alto | reject | 9.7 | banned_phrasing, judge_score=9.7, not_a_dance, sacred |  |
+| tanztheater | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | vranjanka | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | tandava | reject | 9.7 | citations, country, region, sacred_handled, judge_score=9.7, not_a_dance, sacred |  |
 | kathivanoor-veeran | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
@@ -84,6 +87,7 @@ _Generated 2026-12-19T18:46:31Z_
 | royal-ballet-of-cambodia | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
 | taarab-tanzania | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | egungun-nigeria | reject | 9.7 | insight_concrete, judge_score=9.7, not_a_dance, sacred |  |
+| tonada-chilena | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -115,6 +119,7 @@ _Generated 2026-12-19T18:46:31Z_
 | guru-gopinath | reject | 9.55 | judge_score=9.55, not_a_dance |  |
 | music-of-finland | reject | 9.55 | banned_phrasing, judge_score=9.55, not_a_dance |  |
 | marimba-music-traditional-chants-and-dances-from-the-colombi | reject | 9.55 | not_duplicate, judge_score=9.55, not_a_dance, sacred | currulao |
+| payada-argentina | reject | 9.55 | judge_score=9.55, not_a_dance |  |
 | cheerleading | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | cheerleading-in-australia | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | anchor-step | reject | 9.45 | country, insight_concrete, sections_filled, judge_score=9.45, not_a_dance |  |
@@ -298,11 +303,6 @@ _Generated 2026-12-19T18:46:31Z_
 | karnataka | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 | levant | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance |  |
 | malaysia | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
-| martinique | reject | 8.65 | judge_score=8.65, not_a_dance |  |
-| nicaragua | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance |  |
-| peru | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
-| poland | reject | 8.65 | not_duplicate, judge_score=8.65, not_a_dance | polska |
-| rusyns | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

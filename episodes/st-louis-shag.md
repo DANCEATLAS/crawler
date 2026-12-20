@@ -1,6 +1,6 @@
 # St. Louis shag — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
@@ -310,9 +310,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1067 tutorials across the atlas studied · videos studied: 1067
+Source: 1089 tutorials across the atlas studied · videos studied: 1089
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 5-6-7-8; 1 2 3 4; one two three four; bend your knees; one two; let's go; rock step; 1 2 3; one two three
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 5-6-7-8; 1 2 3 4; one two three four; bend your knees; one two; let's go; rock step; un dos tres; 1 2 3
 
 Sources (2): https://en.wikipedia.org/wiki/St._Louis_shag; https://www.wikidata.org/wiki/Q2276336

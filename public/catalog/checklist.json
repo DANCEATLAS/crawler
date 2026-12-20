@@ -35,8 +35,8 @@
     "state": "partial",
     "rests_on": 263,
     "work": 8,
-    "partly": 190,
-    "do_not": 65,
+    "partly": 194,
+    "do_not": 61,
     "by_hand": 44,
     "by_hand_that_do_not_work": 29,
     "questions": 63,
@@ -61,13 +61,13 @@
     "id": "L0.2",
     "says": "The widest knowledge",
     "state": "partial",
-    "rests_on": 260,
+    "rests_on": 264,
     "work": 21,
     "partly": 88,
-    "do_not": 151,
-    "by_hand": 134,
-    "by_hand_that_do_not_work": 81,
-    "questions": 197,
+    "do_not": 155,
+    "by_hand": 137,
+    "by_hand_that_do_not_work": 84,
+    "questions": 198,
     "weakest": [
      "V3",
      "X1.12",
@@ -76,13 +76,13 @@
      "X1.9",
      "X1.9.2",
      "X1.6.2",
+     "X1.6.2.m2",
+     "X1.6.2.m1",
      "X1.6.1",
+     "X1.6.1.m1",
      "X1.5.1",
      "X1.3",
-     "X1.1",
-     "A8",
-     "A11.19",
-     "A11.18"
+     "X1.1"
     ]
    },
    {
@@ -366,13 +366,13 @@
     "id": "L1.11",
     "says": "The library is locked in: enough dances stand ready on every line",
     "state": "partial",
-    "rests_on": 53,
+    "rests_on": 57,
     "work": 5,
     "partly": 26,
-    "do_not": 22,
-    "by_hand": 39,
-    "by_hand_that_do_not_work": 13,
-    "questions": 80,
+    "do_not": 26,
+    "by_hand": 42,
+    "by_hand_that_do_not_work": 16,
+    "questions": 81,
     "weakest": [
      "X1.12",
      "X1.11",
@@ -380,7 +380,10 @@
      "X1.9",
      "X1.9.2",
      "X1.6.2",
+     "X1.6.2.m2",
+     "X1.6.2.m1",
      "X1.6.1",
+     "X1.6.1.m1",
      "X1.5.1",
      "X1.3",
      "X1.1",
@@ -441,28 +444,28 @@
   ]
  },
  "picture": {
-  "lines": 1270,
+  "lines": 1274,
   "written_by_hand": 570,
-  "counted_by_the_machine": 696,
-  "proposed_by_the_machine_and_confirmed_by_a_second_model": 4,
+  "counted_by_the_machine": 697,
+  "proposed_by_the_machine_and_confirmed_by_a_second_model": 7,
   "by_state": {
    "nightly": 72,
    "proven": 0,
    "kept": 31,
-   "partial": 436,
-   "unknown": 100,
-   "nothing": 370,
+   "partial": 442,
+   "unknown": 103,
+   "nothing": 364,
    "paper": 95,
-   "gap": 166
+   "gap": 167
   },
   "work": 103,
-  "partly": 436,
-  "do_not_work": 731,
-  "questions_nobody_has_answered": 685,
-  "questions_asked_by_the_machine": 59,
-  "never_gone_over_by_a_session": 764,
+  "partly": 442,
+  "do_not_work": 729,
+  "questions_nobody_has_answered": 688,
+  "questions_asked_by_the_machine": 67,
+  "never_gone_over_by_a_session": 765,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 376,
+  "still_one_line": 374,
   "say_nothing_of_what_is_not_understood": 98,
   "ties": {
    "declared": 1093,
@@ -490,29 +493,29 @@
   },
   "not_on_the_list": {},
   "bound_to_something_that_is_gone": 0,
-  "red_team_candidates_waiting_for_a_judgement": 5,
+  "red_team_candidates_waiting_for_a_judgement": 9,
   "the_list_works_on_itself": {
-   "nights_it_worked": 11,
-   "last_worked_on": "2026-12-19",
-   "lines_it_has_gone_over": 36,
-   "documents_it_has_read": 8,
-   "red_team_candidates_it_judged": 19,
+   "nights_it_worked": 12,
+   "last_worked_on": "2026-12-20",
+   "lines_it_has_gone_over": 40,
+   "documents_it_has_read": 9,
+   "red_team_candidates_it_judged": 21,
    "times_its_checker_failed_the_control": 1
   },
   "read_outside": {
    "subjects_of_the_watch": 14,
    "answered_by_a_search": 0,
-   "read_in_studies": 7,
+   "read_in_studies": 8,
    "no_open_index_answers": 6,
-   "readings_kept": 19,
+   "readings_kept": 22,
    "against_a_line": 1,
    "about_something_the_list_lacks": 0,
    "lines_a_reading_bears_on": 14
   },
   "moved_in_the_last_7_days": {
-   "better": 84,
+   "better": 90,
    "worse": 15,
-   "new": 326,
+   "new": 330,
    "gone": 14
   },
   "shield": {
@@ -529,11 +532,11 @@
    "launch_lines_with_no_measure_of_good_enough": 16,
    "dances_that_answer_the_whole_scene": 0,
    "least_ready_part_of_the_world": "Africa",
-   "its_share_ready": 0.058,
+   "its_share_ready": 0.062,
    "long_lead_items_not_begun": 6,
    "ties_that_can_be_judged_today": 144
   },
-  "grew_by": 21,
+  "grew_by": 25,
   "since": "2026-12-19",
   "last_grew_on": "2026-12-20",
   "days_since_it_grew": 0
@@ -711,7 +714,7 @@
       "L1.12"
      ],
      "lines_that_need_it": 1,
-     "lines_under_it": 0,
+     "lines_under_it": 1,
      "questions_on_it": 2
     },
     {
@@ -745,7 +748,7 @@
       "L1.12"
      ],
      "lines_that_need_it": 0,
-     "lines_under_it": 0,
+     "lines_under_it": 2,
      "questions_on_it": 2
     },
     {
@@ -1447,8 +1450,8 @@
    ]
   },
   "where_the_night_goes": {
-   "lines_the_night_feeds": 354,
-   "of_them_in_the_weakest_domains": 31,
+   "lines_the_night_feeds": 360,
+   "of_them_in_the_weakest_domains": 32,
    "the_weakest_domains": [
     "B",
     "E",
@@ -1532,10 +1535,10 @@
      "id": "F",
      "name": "Foresight",
      "lines": 53,
-     "do_not_work": 40,
-     "fed_by_the_night": 8,
-     "rose_in_30_days": 12,
-     "share_that_does_not_work": 0.75
+     "do_not_work": 39,
+     "fed_by_the_night": 9,
+     "rose_in_30_days": 13,
+     "share_that_does_not_work": 0.74
     },
     {
      "id": "W",
@@ -1565,21 +1568,21 @@
      "share_that_does_not_work": 0.65
     },
     {
+     "id": "X",
+     "name": "Truth",
+     "lines": 146,
+     "do_not_work": 93,
+     "fed_by_the_night": 15,
+     "rose_in_30_days": 16,
+     "share_that_does_not_work": 0.64
+    },
+    {
      "id": "N",
      "name": "The machine",
      "lines": 174,
      "do_not_work": 110,
      "fed_by_the_night": 51,
      "rose_in_30_days": 9,
-     "share_that_does_not_work": 0.63
-    },
-    {
-     "id": "X",
-     "name": "Truth",
-     "lines": 142,
-     "do_not_work": 90,
-     "fed_by_the_night": 14,
-     "rose_in_30_days": 15,
      "share_that_does_not_work": 0.63
     },
     {
@@ -1613,10 +1616,10 @@
      "id": "T",
      "name": "The mentor: how dancing is taught",
      "lines": 258,
-     "do_not_work": 61,
-     "fed_by_the_night": 183,
-     "rose_in_30_days": 38,
-     "share_that_does_not_work": 0.24
+     "do_not_work": 57,
+     "fed_by_the_night": 187,
+     "rose_in_30_days": 42,
+     "share_that_does_not_work": 0.22
     }
    ]
   },
@@ -1746,7 +1749,7 @@
    ]
   },
   "the_scene": {
-   "dances_on_the_starting_line_in_the_drill": 215,
+   "dances_on_the_starting_line_in_the_drill": 221,
    "answer_every_line_the_drill_counts": 0,
    "lines_the_drill_counts": 23,
    "lines_nothing_makes_yet": 17,
@@ -1754,10 +1757,10 @@
    "the_middle_dance_lacks": 12
   },
   "the_library": {
-   "listed": 1806,
-   "may_be_taught": 1468,
-   "ready": 215,
-   "share_ready": 0.146,
+   "listed": 1841,
+   "may_be_taught": 1493,
+   "ready": 221,
+   "share_ready": 0.148,
    "by_part_of_the_world": [
     {
      "part": "no country written",
@@ -1769,51 +1772,51 @@
     },
     {
      "part": "Africa",
-     "listed": 207,
-     "ready": 10,
+     "listed": 212,
+     "ready": 11,
      "teaching_withheld": 36,
-     "may_be_taught": 171,
-     "share_ready": 0.058
+     "may_be_taught": 176,
+     "share_ready": 0.062
     },
     {
      "part": "Oceania",
-     "listed": 54,
+     "listed": 55,
      "ready": 4,
      "teaching_withheld": 8,
-     "may_be_taught": 46,
-     "share_ready": 0.087
+     "may_be_taught": 47,
+     "share_ready": 0.085
     },
     {
      "part": "Asia",
-     "listed": 625,
-     "ready": 43,
-     "teaching_withheld": 216,
+     "listed": 629,
+     "ready": 44,
+     "teaching_withheld": 220,
      "may_be_taught": 409,
-     "share_ready": 0.105
+     "share_ready": 0.108
     },
     {
      "part": "Europe",
-     "listed": 426,
+     "listed": 435,
      "ready": 61,
      "teaching_withheld": 12,
-     "may_be_taught": 414,
-     "share_ready": 0.147
+     "may_be_taught": 423,
+     "share_ready": 0.144
     },
     {
      "part": "North America (the United States and Canada)",
-     "listed": 200,
+     "listed": 202,
      "ready": 41,
      "teaching_withheld": 22,
-     "may_be_taught": 178,
-     "share_ready": 0.23
+     "may_be_taught": 180,
+     "share_ready": 0.228
     },
     {
      "part": "Latin America and the Caribbean",
-     "listed": 264,
-     "ready": 56,
-     "teaching_withheld": 44,
-     "may_be_taught": 220,
-     "share_ready": 0.255
+     "listed": 278,
+     "ready": 60,
+     "teaching_withheld": 50,
+     "may_be_taught": 228,
+     "share_ready": 0.263
     }
    ]
   },
@@ -2025,7 +2028,7 @@
    "work": 1,
    "partly": 13,
    "do_not": 88,
-   "questions": 101,
+   "questions": 102,
    "share_that_does_not_work": 0.86,
    "not_reached_from_the_launch": 0
   },
@@ -2079,10 +2082,10 @@
    "lines": 53,
    "by_hand": 34,
    "work": 0,
-   "partly": 13,
-   "do_not": 40,
+   "partly": 14,
+   "do_not": 39,
    "questions": 30,
-   "share_that_does_not_work": 0.75,
+   "share_that_does_not_work": 0.74,
    "not_reached_from_the_launch": 0
   },
   {
@@ -2128,6 +2131,20 @@
    "not_reached_from_the_launch": 0
   },
   {
+   "id": "X",
+   "name": "Truth",
+   "he": "אמת",
+   "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
+   "lines": 146,
+   "by_hand": 85,
+   "work": 5,
+   "partly": 48,
+   "do_not": 93,
+   "questions": 189,
+   "share_that_does_not_work": 0.64,
+   "not_reached_from_the_launch": 0
+  },
+  {
    "id": "N",
    "name": "The machine",
    "he": "המכונה",
@@ -2138,20 +2155,6 @@
    "partly": 30,
    "do_not": 110,
    "questions": 30,
-   "share_that_does_not_work": 0.63,
-   "not_reached_from_the_launch": 0
-  },
-  {
-   "id": "X",
-   "name": "Truth",
-   "he": "אמת",
-   "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 142,
-   "by_hand": 82,
-   "work": 5,
-   "partly": 47,
-   "do_not": 90,
-   "questions": 187,
    "share_that_does_not_work": 0.63,
    "not_reached_from_the_launch": 0
   },
@@ -2205,10 +2208,10 @@
    "lines": 258,
    "by_hand": 39,
    "work": 8,
-   "partly": 189,
-   "do_not": 61,
+   "partly": 193,
+   "do_not": 57,
    "questions": 61,
-   "share_that_does_not_work": 0.24,
+   "share_that_does_not_work": 0.22,
    "not_reached_from_the_launch": 0
   }
  ],
@@ -9485,6 +9488,76 @@
  "what_moved": [
   {
    "day": "2026-12-20",
+   "id": "X1.6.2.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "X1.6.2.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "X1.6.1.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "N.hole.J39",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "X.chair.musician_of_the_style",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "T.topic.adaptive_tutors",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "T.topic.human_tutoring",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "T.topic.self_compassion",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "T.topic.teacher_enthusiasm",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "F.watch.what_dancing_does",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
    "id": "X1.9.2",
    "how": "new",
    "to": "nothing",
@@ -10805,76 +10878,6 @@
    "how": "new",
    "to": "partial",
    "by": "a session"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "R5.2",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "L1.2.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "C3.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "T6.m2",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "T6.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "X.chair.older_beginner",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "F.watch.makers_of_music",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "T.topic.one_habit_opens_the_door_to_others",
-   "how": "new",
-   "to": "nothing",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "T.topic.speaking_without_pressure",
-   "how": "new",
-   "to": "nothing",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "T.topic.moving_in_a_heavy_body",
-   "how": "new",
-   "to": "nothing",
-   "by": "what the machine counts"
   }
  ],
  "forecasts": [
@@ -10992,7 +10995,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 764,
+  "never_gone_over_by_a_session": 765,
   "still_one_line": [
    "L1.1.1",
    "L1.1.2",
@@ -11353,8 +11356,6 @@
    "O5.3",
    "X15.23",
    "X1.5.1",
-   "X1.6.1",
-   "X1.6.2",
    "X1.9.1",
    "X1.10",
    "X1.11",
@@ -11565,7 +11566,11 @@
    "R35",
    "R36",
    "R37",
-   "R38"
+   "R38",
+   "R39",
+   "R40",
+   "R41",
+   "R42"
   ]
  },
  "documents": {
@@ -17271,8 +17276,8 @@
    "parent": "F8",
    "domain": "F",
    "text": "The watch: what dancing does",
-   "state": "nothing",
-   "figure": "no free model has answered it with a search yet; its open index of papers has not been read yet",
+   "state": "partial",
+   "figure": "no free model searches the web; 5 new studies read from an open index of papers and 3 readings kept, the last on 2026-12-20; studies only, each reading made by one model and checked against the abstract by a second, read by no session",
    "added": "2026-12-16",
    "bound": {
     "kind": "watch",
@@ -19855,7 +19860,7 @@
    "domain": "M",
    "text": "The mentor names a real recording of this dance's music",
    "state": "partial",
-   "figure": "88 of 215 dances on the starting line; 253 of 1053 that may be taught",
+   "figure": "88 of 221 dances on the starting line; 254 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19868,7 +19873,7 @@
    "domain": "M",
    "text": "The mentor has three recordings to choose from",
    "state": "partial",
-   "figure": "24 of 215 dances on the starting line; 47 of 1053 that may be taught",
+   "figure": "24 of 221 dances on the starting line; 47 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19881,7 +19886,7 @@
    "domain": "M",
    "text": "The mentor has five recordings, enough for a first playlist",
    "state": "partial",
-   "figure": "17 of 215 dances on the starting line; 27 of 1053 that may be taught",
+   "figure": "17 of 221 dances on the starting line; 26 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19894,7 +19899,7 @@
    "domain": "M",
    "text": "The mentor has ten songs of the style to explore",
    "state": "partial",
-   "figure": "15 of 215 dances on the starting line; 23 of 1053 that may be taught",
+   "figure": "15 of 221 dances on the starting line; 23 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19907,7 +19912,7 @@
    "domain": "M",
    "text": "The mentor names the performers who made the style",
    "state": "partial",
-   "figure": "25 of 215 dances on the starting line; 41 of 1053 that may be taught",
+   "figure": "25 of 221 dances on the starting line; 42 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19920,7 +19925,7 @@
    "domain": "M",
    "text": "The mentor opens that very recording on the person's own service",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for the recording's own address on each service; today the library holds a search address",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for the recording's own address on each service; today the library holds a search address",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19933,7 +19938,7 @@
    "domain": "M",
    "text": "The mentor plays a recording by itself, with no service in between",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19946,7 +19951,7 @@
    "domain": "M",
    "text": "The mentor knows how fast the dance's music is from two witnesses: its research and a measure of a real recording",
    "state": "partial",
-   "figure": "10 of 215 dances on the starting line; 24 of 1053 that may be taught",
+   "figure": "10 of 221 dances on the starting line; 25 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19959,7 +19964,7 @@
    "domain": "M",
    "text": "The mentor dances and counts on the beat of that recording",
    "state": "partial",
-   "figure": "36 of 215 dances on the starting line; 84 of 1053 that may be taught",
+   "figure": "36 of 221 dances on the starting line; 85 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19972,7 +19977,7 @@
    "domain": "M",
    "text": "The mentor knows which songs not to play to a child",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for the explicit mark of each recording",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for the explicit mark of each recording",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19985,7 +19990,7 @@
    "domain": "M",
    "text": "The mentor sends a playlist of the style",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for a playlist of the style on each service, made from recordings that were found",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for a playlist of the style on each service, made from recordings that were found",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -19998,7 +20003,7 @@
    "domain": "M",
    "text": "The mentor hands a maker of teaching music the style as data: which music it is, how fast and how it is counted, each held by two witnesses",
    "state": "partial",
-   "figure": "4 of 215 dances on the starting line; 7 of 1053 that may be taught",
+   "figure": "4 of 221 dances on the starting line; 7 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20011,7 +20016,7 @@
    "domain": "M",
    "text": "The mentor plays music made for the lesson, in the style's own way",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for music of our own, when a tool can make it faithfully from the style's own description",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for music of our own, when a tool can make it faithfully from the style's own description",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20024,7 +20029,7 @@
    "domain": "V",
    "text": "The mentor teaches the basic step with its counts",
    "state": "partial",
-   "figure": "213 of 215 dances on the starting line; 522 of 1053 that may be taught",
+   "figure": "219 of 221 dances on the starting line; 536 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20037,7 +20042,7 @@
    "domain": "T",
    "text": "The mentor shows a moment of a real lesson, to the second",
    "state": "partial",
-   "figure": "206 of 215 dances on the starting line; 499 of 1053 that may be taught",
+   "figure": "212 of 221 dances on the starting line; 512 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20050,7 +20055,7 @@
    "domain": "T",
    "text": "The mentor finds a named step inside a lesson",
    "state": "partial",
-   "figure": "42 of 215 dances on the starting line; 81 of 1053 that may be taught",
+   "figure": "43 of 221 dances on the starting line; 82 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20063,7 +20068,7 @@
    "domain": "V",
    "text": "The mentor knows the step count by count: which foot, where, the weight",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for the step written as a score, count by count",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for the step written as a score, count by count",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20076,7 +20081,7 @@
    "domain": "V",
    "text": "The mentor counts the dance aloud the way two teachers who do not depend on each other count it",
    "state": "partial",
-   "figure": "66 of 215 dances on the starting line; 128 of 1053 that may be taught",
+   "figure": "68 of 221 dances on the starting line; 131 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20089,7 +20094,7 @@
    "domain": "V",
    "text": "The mentor finds how teachers of other dances teach a turn, a kick, a heel: by the words its own teachers use",
    "state": "partial",
-   "figure": "90 of 215 dances on the starting line; 184 of 1053 that may be taught",
+   "figure": "95 of 221 dances on the starting line; 189 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20102,7 +20107,7 @@
    "domain": "V",
    "text": "The mentor knows which movements this dance shares with the others",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for every step written in one shared vocabulary of movement, the same for all dances, by two readers; today only words are shared",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for every step written in one shared vocabulary of movement, the same for all dances, by two readers; today only words are shared",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20115,7 +20120,7 @@
    "domain": "B",
    "text": "The mentor dances the step with a body of its own",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for movement as data, or footage that may be used as a reference",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for movement as data, or footage that may be used as a reference",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20128,7 +20133,7 @@
    "domain": "E",
    "text": "The mentor sees what the learner does and says what to change",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for checkpoints a camera can see, tied to the counts",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for checkpoints a camera can see, tied to the counts",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20141,7 +20146,7 @@
    "domain": "T",
    "text": "The mentor says what teachers say",
    "state": "partial",
-   "figure": "209 of 215 dances on the starting line; 512 of 1053 that may be taught",
+   "figure": "215 of 221 dances on the starting line; 529 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20154,7 +20159,7 @@
    "domain": "T",
    "text": "The mentor knows what goes wrong",
    "state": "partial",
-   "figure": "154 of 215 dances on the starting line; 317 of 1053 that may be taught",
+   "figure": "158 of 221 dances on the starting line; 325 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20167,7 +20172,7 @@
    "domain": "R",
    "text": "The mentor knows where learners of a lesson say they are stuck",
    "state": "partial",
-   "figure": "188 of 215 dances on the starting line; 467 of 1053 that may be taught",
+   "figure": "197 of 221 dances on the starting line; 482 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20180,7 +20185,7 @@
    "domain": "T",
    "text": "The mentor speaks over the music, a word on each count",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for what to say on each count of the step",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for what to say on each count of the step",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20193,7 +20198,7 @@
    "domain": "X",
    "text": "The mentor says only what sources that do not depend on each other agree on",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for the cross-reference machine (the package)",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for the cross-reference machine (the package)",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20399,7 +20404,7 @@
    "domain": "W",
    "text": "The mentor tells where and when the dance is danced",
    "state": "nightly",
-   "figure": "215 of 215 dances on the starting line; 1041 of 1053 that may be taught",
+   "figure": "221 of 221 dances on the starting line; 1074 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20412,7 +20417,7 @@
    "domain": "W",
    "text": "The mentor puts the dance on the map",
    "state": "partial",
-   "figure": "40 of 215 dances on the starting line; 138 of 1053 that may be taught",
+   "figure": "42 of 221 dances on the starting line; 139 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20425,7 +20430,7 @@
    "domain": "W",
    "text": "The mentor shows three pictures it may show",
    "state": "partial",
-   "figure": "93 of 215 dances on the starting line; 321 of 1053 that may be taught",
+   "figure": "95 of 221 dances on the starting line; 330 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20438,7 +20443,7 @@
    "domain": "W",
    "text": "The mentor is tied to its people, place and instruments as things of their own",
    "state": "nightly",
-   "figure": "215 of 215 dances on the starting line; 1053 of 1053 that may be taught",
+   "figure": "221 of 221 dances on the starting line; 1086 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20451,7 +20456,7 @@
    "domain": "W",
    "text": "The mentor teaches a few of the dance's own words and how they sound",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for a short glossary per dance, with the sound of each word",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for a short glossary per dance, with the sound of each word",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20464,7 +20469,7 @@
    "domain": "W",
    "text": "The mentor changes dress and place to the dance's own",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for dress and setting as data, not as a paragraph",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for dress and setting as data, not as a paragraph",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20477,7 +20482,7 @@
    "domain": "W",
    "text": "The mentor knows what must not be done or said about this dance",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for notes of care from sources, per dance",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for notes of care from sources, per dance",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20490,7 +20495,7 @@
    "domain": "P",
    "text": "The mentor offers a way to dance it seated that a teacher or a published source stands behind",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for lessons that teachers made for seated dancers (the lesson search never asked for one: none is held) or published guidance; what the profiles carry today is their writer's own proposal, checked against nothing",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for lessons that teachers made for seated dancers (the lesson search never asked for one: none is held) or published guidance; what the profiles carry today is their writer's own proposal, checked against nothing",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20503,7 +20508,7 @@
    "domain": "R",
    "text": "The mentor leads to a next dance that is ready",
    "state": "partial",
-   "figure": "173 of 215 dances on the starting line; 745 of 1053 that may be taught",
+   "figure": "175 of 221 dances on the starting line; 775 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20516,7 +20521,7 @@
    "domain": "R",
    "text": "The mentor has ten small things to put before a person without being asked",
    "state": "partial",
-   "figure": "207 of 215 dances on the starting line; 745 of 1053 that may be taught",
+   "figure": "213 of 221 dances on the starting line; 773 of 1086 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20546,7 +20551,7 @@
    "domain": "T",
    "text": "The mentor offers, waits, and does not repeat itself when nobody answers",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for the rules of an open microphone, written down and tried on a simulated learner",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for the rules of an open microphone, written down and tried on a simulated learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20592,7 +20597,7 @@
    "domain": "K",
    "text": "The mentor says where this dance is danced near the person",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for places to dance, by style, from open map data",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for places to dance, by style, from open map data",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20605,7 +20610,7 @@
    "domain": "P",
    "text": "The mentor remembers the person from one talk to the next",
    "state": "nothing",
-   "figure": "0 of 215 dances on the starting line; 0 of 1053 that may be taught; waits for a learner's record, and a place to keep it",
+   "figure": "0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for a learner's record, and a place to keep it",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -20618,7 +20623,7 @@
    "domain": "M",
    "text": "The music card: danced to",
    "state": "partial",
-   "figure": "held for 89 dances, one witness for 123, missing for 832",
+   "figure": "held for 90 dances, one witness for 128, missing for 859",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20631,7 +20636,7 @@
    "domain": "M",
    "text": "The music card: tradition",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 1040, missing for 4",
+   "figure": "held for 0 dances, one witness for 1073, missing for 4",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20644,7 +20649,7 @@
    "domain": "M",
    "text": "The music card: belongs to",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 1044, missing for 0",
+   "figure": "held for 0 dances, one witness for 1077, missing for 0",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20657,7 +20662,7 @@
    "domain": "M",
    "text": "The music card: described",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 918, missing for 126",
+   "figure": "held for 0 dances, one witness for 949, missing for 128",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20670,7 +20675,7 @@
    "domain": "M",
    "text": "The music card: tempo",
    "state": "partial",
-   "figure": "held for 24 dances, one witness for 252, missing for 768",
+   "figure": "held for 25 dances, one witness for 257, missing for 795",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20683,7 +20688,7 @@
    "domain": "M",
    "text": "The music card: meter",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 524, missing for 520",
+   "figure": "held for 0 dances, one witness for 541, missing for 536",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20696,7 +20701,7 @@
    "domain": "M",
    "text": "The music card: counted",
    "state": "partial",
-   "figure": "held for 128 dances, one witness for 278, missing for 638",
+   "figure": "held for 131 dances, one witness for 286, missing for 660",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20709,7 +20714,7 @@
    "domain": "M",
    "text": "The music card: rhythm cell",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 680, missing for 364",
+   "figure": "held for 0 dances, one witness for 708, missing for 369",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20722,7 +20727,7 @@
    "domain": "M",
    "text": "The music card: rhythm as a grid",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 0, missing for 1044",
+   "figure": "held for 0 dances, one witness for 0, missing for 1077",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20735,7 +20740,7 @@
    "domain": "M",
    "text": "The music card: where the steps land",
    "state": "partial",
-   "figure": "held for 187 dances, one witness for 246, missing for 611",
+   "figure": "held for 192 dances, one witness for 254, missing for 631",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20748,7 +20753,7 @@
    "domain": "M",
    "text": "The music card: beat grids",
    "state": "partial",
-   "figure": "held for 24 dances, one witness for 60, missing for 960",
+   "figure": "held for 24 dances, one witness for 61, missing for 992",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20761,7 +20766,7 @@
    "domain": "M",
    "text": "The music card: instruments",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 814, missing for 230",
+   "figure": "held for 0 dances, one witness for 845, missing for 232",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20774,7 +20779,7 @@
    "domain": "M",
    "text": "The music card: voice",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 635, missing for 409",
+   "figure": "held for 0 dances, one witness for 660, missing for 417",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20787,7 +20792,7 @@
    "domain": "M",
    "text": "The music card: key and mode",
    "state": "partial",
-   "figure": "held for 24 dances, one witness for 59, missing for 961",
+   "figure": "held for 24 dances, one witness for 60, missing for 993",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20800,7 +20805,7 @@
    "domain": "M",
    "text": "The music card: harmony",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 0, missing for 1044",
+   "figure": "held for 0 dances, one witness for 0, missing for 1077",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20813,7 +20818,7 @@
    "domain": "M",
    "text": "The music card: feel",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 0, missing for 1044",
+   "figure": "held for 0 dances, one witness for 0, missing for 1077",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20826,7 +20831,7 @@
    "domain": "M",
    "text": "The music card: form",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 724, missing for 320",
+   "figure": "held for 0 dances, one witness for 754, missing for 323",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20839,7 +20844,7 @@
    "domain": "M",
    "text": "The music card: length",
    "state": "partial",
-   "figure": "held for 24 dances, one witness for 60, missing for 960",
+   "figure": "held for 24 dances, one witness for 61, missing for 992",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20852,7 +20857,7 @@
    "domain": "M",
    "text": "The music card: songs",
    "state": "partial",
-   "figure": "held for 71 dances, one witness for 0, missing for 973",
+   "figure": "held for 72 dances, one witness for 0, missing for 1005",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20865,7 +20870,7 @@
    "domain": "M",
    "text": "The music card: performers",
    "state": "partial",
-   "figure": "held for 54 dances, one witness for 0, missing for 990",
+   "figure": "held for 55 dances, one witness for 0, missing for 1022",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20878,7 +20883,7 @@
    "domain": "M",
    "text": "The music card: albums",
    "state": "partial",
-   "figure": "held for 55 dances, one witness for 0, missing for 989",
+   "figure": "held for 55 dances, one witness for 0, missing for 1022",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20891,7 +20896,7 @@
    "domain": "M",
    "text": "The music card: recordings",
    "state": "partial",
-   "figure": "held for 123 dances, one witness for 128, missing for 793",
+   "figure": "held for 123 dances, one witness for 129, missing for 825",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20904,7 +20909,7 @@
    "domain": "M",
    "text": "The music card: free recordings",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 0, missing for 1044",
+   "figure": "held for 0 dances, one witness for 0, missing for 1077",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20917,7 +20922,7 @@
    "domain": "T",
    "text": "The music card: calls",
    "state": "partial",
-   "figure": "held for 14 dances, one witness for 404, missing for 626",
+   "figure": "held for 14 dances, one witness for 414, missing for 649",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20930,7 +20935,7 @@
    "domain": "T",
    "text": "The music card: own called instruction",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 0, missing for 1044",
+   "figure": "held for 0 dances, one witness for 0, missing for 1077",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20943,7 +20948,7 @@
    "domain": "T",
    "text": "The music card: what goes wrong with the music",
    "state": "partial",
-   "figure": "held for 2 dances, one witness for 37, missing for 1005",
+   "figure": "held for 2 dances, one witness for 37, missing for 1038",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20956,7 +20961,7 @@
    "domain": "M",
    "text": "The music card: by measure",
    "state": "partial",
-   "figure": "held for 27 dances, one witness for 124, missing for 893",
+   "figure": "held for 27 dances, one witness for 128, missing for 922",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20969,7 +20974,7 @@
    "domain": "M",
    "text": "The music card: by those who know",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 0, missing for 1044",
+   "figure": "held for 0 dances, one witness for 0, missing for 1077",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -20982,7 +20987,7 @@
    "domain": "M",
    "text": "The music card: by listeners",
    "state": "nothing",
-   "figure": "held for 0 dances, one witness for 0, missing for 1044",
+   "figure": "held for 0 dances, one witness for 0, missing for 1077",
    "added": "2026-12-13",
    "bound": {
     "kind": "card",
@@ -21034,7 +21039,7 @@
    "domain": "P",
    "text": "A person asks for: alone (it is danced alone)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 559",
+   "figure": "held for 0 dances; one witness for 575",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21047,7 +21052,7 @@
    "domain": "P",
    "text": "A person asks for: with a partner (it is danced by two)",
    "state": "partial",
-   "figure": "held for 13 dances; one witness for 282",
+   "figure": "held for 14 dances; one witness for 294",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21060,7 +21065,7 @@
    "domain": "P",
    "text": "A person asks for: in a group (it is danced in a circle, a line or a set)",
    "state": "partial",
-   "figure": "held for 7 dances; one witness for 640",
+   "figure": "held for 7 dances; one witness for 661",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21073,7 +21078,7 @@
    "domain": "P",
    "text": "A person asks for: on the spot (it needs little room: it is danced on the spot)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 50; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 53; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21086,7 +21091,7 @@
    "domain": "P",
    "text": "A person asks for: travels across the floor (it travels: it needs a floor to cross)",
    "state": "partial",
-   "figure": "held for 14 dances; one witness for 179",
+   "figure": "held for 14 dances; one witness for 181",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21099,7 +21104,7 @@
    "domain": "P",
    "text": "A person asks for: feet stay on the ground (the feet stay on the ground)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 80; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 83; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21112,7 +21117,7 @@
    "domain": "P",
    "text": "A person asks for: jumps and leaps (it jumps, hops or leaps)",
    "state": "partial",
-   "figure": "held for 16 dances; one witness for 252",
+   "figure": "held for 16 dances; one witness for 263",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21125,7 +21130,7 @@
    "domain": "P",
    "text": "A person asks for: bounces (it bounces)",
    "state": "partial",
-   "figure": "held for 1 dances; one witness for 67",
+   "figure": "held for 1 dances; one witness for 70",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21138,7 +21143,7 @@
    "domain": "P",
    "text": "A person asks for: turns and spins (it turns and spins)",
    "state": "partial",
-   "figure": "held for 21 dances; one witness for 148",
+   "figure": "held for 21 dances; one witness for 152",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21151,7 +21156,7 @@
    "domain": "P",
    "text": "A person asks for: hips (the hips lead)",
    "state": "partial",
-   "figure": "held for 7 dances; one witness for 70",
+   "figure": "held for 7 dances; one witness for 77",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21164,7 +21169,7 @@
    "domain": "P",
    "text": "A person asks for: shoulders and chest (the shoulders and the chest lead)",
    "state": "partial",
-   "figure": "held for 8 dances; one witness for 87",
+   "figure": "held for 8 dances; one witness for 91",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21177,7 +21182,7 @@
    "domain": "P",
    "text": "A person asks for: arms and hands (the arms and the hands lead)",
    "state": "partial",
-   "figure": "held for 48 dances; one witness for 230",
+   "figure": "held for 49 dances; one witness for 236",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21190,7 +21195,7 @@
    "domain": "P",
    "text": "A person asks for: fast feet (the feet do the work: heels, toes, stamps)",
    "state": "partial",
-   "figure": "held for 28 dances; one witness for 171",
+   "figure": "held for 28 dances; one witness for 184",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21203,7 +21208,7 @@
    "domain": "P",
    "text": "A person asks for: gentle (it is slow or gentle)",
    "state": "partial",
-   "figure": "held for 1 dances; one witness for 144",
+   "figure": "held for 1 dances; one witness for 145",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21216,7 +21221,7 @@
    "domain": "P",
    "text": "A person asks for: vigorous (it is fast or vigorous)",
    "state": "partial",
-   "figure": "held for 4 dances; one witness for 291",
+   "figure": "held for 4 dances; one witness for 307",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21229,7 +21234,7 @@
    "domain": "P",
    "text": "A person asks for: easy to begin (a beginner can start it)",
    "state": "partial",
-   "figure": "held for 150 dances; one witness for 522",
+   "figure": "held for 150 dances; one witness for 538",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21242,7 +21247,7 @@
    "domain": "P",
    "text": "A person asks for: for the experienced (it asks for experience)",
    "state": "partial",
-   "figure": "held for 3 dances; one witness for 192",
+   "figure": "held for 3 dances; one witness for 198",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21255,7 +21260,7 @@
    "domain": "P",
    "text": "A person asks for: competitive (it is danced in competition)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 187",
+   "figure": "held for 0 dances; one witness for 196",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21268,7 +21273,7 @@
    "domain": "P",
    "text": "A person asks for: weddings (it is danced at weddings)",
    "state": "partial",
-   "figure": "held for 4 dances; one witness for 176",
+   "figure": "held for 4 dances; one witness for 181",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21281,7 +21286,7 @@
    "domain": "P",
    "text": "A person asks for: festivals and carnival (it is danced at festivals or carnival)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 358; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 374; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21294,7 +21299,7 @@
    "domain": "P",
    "text": "A person asks for: social evenings (it is danced socially: parties, clubs, dance halls)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 235; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 243; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21307,7 +21312,7 @@
    "domain": "P",
    "text": "A person asks for: ceremony that may be taught (it comes from a ceremony, and it may be taught)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 223; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 234; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21320,7 +21325,7 @@
    "domain": "P",
    "text": "A person asks for: a national symbol (it is called a national dance)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 47; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 48; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21333,7 +21338,7 @@
    "domain": "P",
    "text": "A person asks for: inscribed by unesco (UNESCO inscribed it as living heritage)",
    "state": "partial",
-   "figure": "held for 36 dances; one witness for 58",
+   "figure": "held for 37 dances; one witness for 61",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21346,7 +21351,7 @@
    "domain": "P",
    "text": "A person asks for: a workout (it is danced as exercise)",
    "state": "partial",
-   "figure": "held for 1 dances; one witness for 27",
+   "figure": "held for 1 dances; one witness for 28",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21359,7 +21364,7 @@
    "domain": "P",
    "text": "A person asks for: joyful (its music is joyful)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 501; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 520; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21372,7 +21377,7 @@
    "domain": "P",
    "text": "A person asks for: calm and meditative (its music is calm)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 49; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 51; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21385,7 +21390,7 @@
    "domain": "P",
    "text": "A person asks for: sensual and romantic (its music is sensual or romantic)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 70; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 74; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21398,7 +21403,7 @@
    "domain": "P",
    "text": "A person asks for: powerful (its music is powerful)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 121; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 127; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21411,7 +21416,7 @@
    "domain": "P",
    "text": "A person asks for: melancholic (its music is melancholic)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 36; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 40; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21424,7 +21429,7 @@
    "domain": "P",
    "text": "A person asks for: playful and humorous (it is playful)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 109; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 113; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21437,7 +21442,7 @@
    "domain": "P",
    "text": "A person asks for: made famous by film tv or viral (films, television or the internet made it famous)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 77; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 80; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21450,7 +21455,7 @@
    "domain": "P",
    "text": "A person asks for: danced by women (it is a dance of women)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 68; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 73; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21463,7 +21468,7 @@
    "domain": "P",
    "text": "A person asks for: danced by men (it is a dance of men)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 111; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 113; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -21476,7 +21481,7 @@
    "domain": "P",
    "text": "A person asks for: modern (it was born after 1950)",
    "state": "nothing",
-   "figure": "held for 0 dances; one witness for 145; no second witness can exist yet",
+   "figure": "held for 0 dances; one witness for 147; no second witness can exist yet",
    "added": "2026-12-13",
    "bound": {
     "kind": "need",
@@ -22569,7 +22574,7 @@
    "domain": "N",
    "text": "The night's stage: health",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error; the night asked 790 questions of all kinds; about 1000 cheap ones are free each day; 115 lessons found wait to be watched",
+   "figure": "last ran 2026-12-20; no error; the night asked 517 questions of all kinds; about 1000 cheap ones are free each day; 126 lessons found wait to be watched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22582,7 +22587,7 @@
    "domain": "N",
    "text": "The night's stage: audit",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22595,7 +22600,7 @@
    "domain": "N",
    "text": "The night's stage: discover",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22608,7 +22613,7 @@
    "domain": "N",
    "text": "The night's stage: research",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: of 99 new candidates the writer researched in 7 days, 32 were published; 38 were not dances and 25 were second pages of listed dances; 0 candidates are queued; 121 listed dances were never researched",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: of 99 new candidates the writer researched in 7 days, 32 were published; 38 were not dances and 25 were second pages of listed dances; 0 candidates are queued; 113 listed dances were never researched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22621,7 +22626,7 @@
    "domain": "N",
    "text": "The night's stage: qc",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22634,7 +22639,7 @@
    "domain": "N",
    "text": "The night's stage: hero_qc",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: 222 listed dances have no film; 210 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 5878, a music video, a song or a film 701, fewer than 5 likes 240, few likes or no comments, and its title does not name the dance 192",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: 218 listed dances have no film; 218 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 6134, a music video, a song or a film 727, fewer than 5 likes 246, few likes or no comments, and its title does not name the dance 195",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22647,7 +22652,7 @@
    "domain": "N",
    "text": "The night's stage: build",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22660,7 +22665,7 @@
    "domain": "N",
    "text": "The night's stage: teaching",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error; of 144 subjects of study, 120 stand on findings found in their sources; of the 32 about the person, 25; 20 have a record on which nothing stood; last night 5 were read and stood and 1 did not stand",
+   "figure": "last ran 2026-12-20; no error; of 144 subjects of study, 124 stand on findings found in their sources; of the 32 about the person, 25; 16 have a record on which nothing stood; last night 4 were read and stood and 2 did not stand",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22673,7 +22678,7 @@
    "domain": "N",
    "text": "The night's stage: pedagogy",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: 115 lessons found wait to be watched; last night 100 were watched and 29 of them were not lessons; the steps question gave counted steps for 5 of 29 dances asked (11 teachers do not count aloud, 13 times the two readers differed); of 1046 lessons watched whose reader named the language, 617 are taught in English; 53 languages are named in all (after English: spanish 125, indonesian 62, portuguese 24)",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: 126 lessons found wait to be watched; last night 35 were watched and 13 of them were not lessons; of 1068 lessons watched whose reader named the language, 625 are taught in English; 54 languages are named in all (after English: spanish 128, indonesian 64, portuguese 24)",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22686,7 +22691,7 @@
    "domain": "N",
    "text": "The night's stage: footage",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22699,7 +22704,7 @@
    "domain": "N",
    "text": "The night's stage: pictures",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22712,7 +22717,7 @@
    "domain": "N",
    "text": "The night's stage: canon",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: a song is held for 71 of 998 dances asked; for 788 the music has another name or none in the catalogue",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: a song is held for 72 of 1044 dances asked; for 826 the music has another name or none in the catalogue",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22725,7 +22730,7 @@
    "domain": "N",
    "text": "The night's stage: music",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22738,7 +22743,7 @@
    "domain": "N",
    "text": "The night's stage: free_music",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: 696 free recordings gathered for 190 dances; 0 read; 0 offered to a learner",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: 706 free recordings gathered for 194 dances; 0 read; 0 offered to a learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22751,7 +22756,7 @@
    "domain": "N",
    "text": "The night's stage: tempo",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: a tempo is measured for 156 of 687 recordings found",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: a tempo is measured for 157 of 689 recordings found",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22764,7 +22769,7 @@
    "domain": "N",
    "text": "The night's stage: episodes",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: 10 of 1399 episode packs are complete",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: 11 of 1442 episode packs are complete",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22777,7 +22782,7 @@
    "domain": "N",
    "text": "The night's stage: translate",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22829,7 +22834,7 @@
    "domain": "N",
    "text": "The night's stage: near",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22842,7 +22847,7 @@
    "domain": "N",
    "text": "The night's stage: survival",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22855,7 +22860,7 @@
    "domain": "N",
    "text": "The night's stage: films",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22868,7 +22873,7 @@
    "domain": "N",
    "text": "The night's stage: moves",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: of 2834 steps teachers named, 2344 carry a name no other lesson uses; 106 words are shared by five dances",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: of 2883 steps teachers named, 2392 carry a name no other lesson uses; 108 words are shared by five dances",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22881,7 +22886,7 @@
    "domain": "N",
    "text": "The night's stage: crossref",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: the count is held by two teachers for 132 dances; for 285 one teacher counts and no second was found; of 9287 statements the profiles make in words, 25 are held by a second source of another kind in its own words, 2 more are said by another kind of source in the same words (one copied the other), 164 by the same encyclopedia in another language, a source says otherwise for 31; 493 dances were researched from one text",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: the count is held by two teachers for 135 dances; for 291 one teacher counts and no second was found; of 9589 statements the profiles make in words, 40 are held by a second source of another kind in its own words, 5 more are said by another kind of source in the same words (one copied the other), 201 by the same encyclopedia in another language, a source says otherwise for 41; 502 dances were researched from one text",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22894,7 +22899,7 @@
    "domain": "N",
    "text": "The night's stage: teaching_music",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22907,7 +22912,7 @@
    "domain": "N",
    "text": "The night's stage: music_orders",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22920,7 +22925,7 @@
    "domain": "N",
    "text": "The night's stage: person",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22946,7 +22951,7 @@
    "domain": "N",
    "text": "The night's stage: experience",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error; 215 dances are ready and 838 are on the way; they lack most: footwork_counts 648, mistakes 368, picture 280; 272 lack one item only (footwork_counts 144, picture 47, mistakes 38)",
+   "figure": "last ran 2026-12-20; no error; 221 dances are ready and 865 are on the way; they lack most: footwork_counts 671, mistakes 378, picture 285; 273 lack one item only (footwork_counts 144, picture 47, mistakes 39)",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22959,7 +22964,7 @@
    "domain": "N",
    "text": "The night's stage: redteam",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22985,7 +22990,7 @@
    "domain": "N",
    "text": "The night's stage: watch",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22998,7 +23003,7 @@
    "domain": "N",
    "text": "The night's stage: checklist_work",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error",
+   "figure": "last ran 2026-12-20; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -23790,8 +23795,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: teacher enthusiasm",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "4 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "topic",
@@ -23829,8 +23834,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: self compassion",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "3 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "topic",
@@ -23894,8 +23899,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: human tutoring",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "4 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "topic",
@@ -23907,8 +23912,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: adaptive tutors",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "3 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "topic",
@@ -24584,7 +24589,7 @@
    "domain": "T",
    "text": "The teachers' practice: small pieces, each practised before the next one is added",
    "state": "partial",
-   "figure": "258 lessons, 249 teachers; a machine's reading, tested on no learner",
+   "figure": "261 lessons, 252 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24597,7 +24602,7 @@
    "domain": "T",
    "text": "The teachers' practice: telling learners they can do it and celebrating small wins",
    "state": "partial",
-   "figure": "156 lessons, 164 teachers; a machine's reading, tested on no learner",
+   "figure": "162 lessons, 171 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24610,7 +24615,7 @@
    "domain": "T",
    "text": "The teachers' practice: a reason to come back: the next lesson, a series, a challenge, a daily routine",
    "state": "partial",
-   "figure": "146 lessons, 155 teachers; a machine's reading, tested on no learner",
+   "figure": "148 lessons, 157 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24623,7 +24628,7 @@
    "domain": "T",
    "text": "The teachers' practice: many repetitions, loops and follow-along rounds",
    "state": "partial",
-   "figure": "168 lessons, 162 teachers; a machine's reading, tested on no learner",
+   "figure": "173 lessons, 167 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24636,7 +24641,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is dancing something real within the first minutes",
    "state": "partial",
-   "figure": "142 lessons, 140 teachers; a machine's reading, tested on no learner",
+   "figure": "146 lessons, 144 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24662,7 +24667,7 @@
    "domain": "T",
    "text": "The teachers' practice: feet first, then arms, styling, turns or a partner on top",
    "state": "partial",
-   "figure": "126 lessons, 122 teachers; a machine's reading, tested on no learner",
+   "figure": "128 lessons, 125 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24675,7 +24680,7 @@
    "domain": "T",
    "text": "The teachers' practice: practice with the music early and often",
    "state": "partial",
-   "figure": "79 lessons, 82 teachers; a machine's reading, tested on no learner",
+   "figure": "81 lessons, 84 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24688,7 +24693,7 @@
    "domain": "T",
    "text": "The teachers' practice: the common mistake is named and its fix is shown",
    "state": "partial",
-   "figure": "82 lessons, 81 teachers; a machine's reading, tested on no learner",
+   "figure": "83 lessons, 82 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24701,7 +24706,7 @@
    "domain": "T",
    "text": "The teachers' practice: a harder version, styling or speed for those who are ready",
    "state": "partial",
-   "figure": "77 lessons, 79 teachers; a machine's reading, tested on no learner",
+   "figure": "80 lessons, 82 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24714,7 +24719,7 @@
    "domain": "T",
    "text": "The teachers' practice: slow first, then faster, then full speed",
    "state": "partial",
-   "figure": "57 lessons, 56 teachers; a machine's reading, tested on no learner",
+   "figure": "58 lessons, 56 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24740,7 +24745,7 @@
    "domain": "T",
    "text": "The teachers' practice: the feeling, bounce, weight and musicality before precision",
    "state": "partial",
-   "figure": "41 lessons, 45 teachers; a machine's reading, tested on no learner",
+   "figure": "48 lessons, 52 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24753,7 +24758,7 @@
    "domain": "T",
    "text": "The teachers' practice: humour, play and the teacher's own visible joy",
    "state": "partial",
-   "figure": "44 lessons, 44 teachers; a machine's reading, tested on no learner",
+   "figure": "46 lessons, 46 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24779,7 +24784,7 @@
    "domain": "T",
    "text": "The teachers' practice: options for knees, balance, age, a small room or no partner",
    "state": "partial",
-   "figure": "37 lessons, 37 teachers; a machine's reading, tested on no learner",
+   "figure": "38 lessons, 38 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24818,7 +24823,7 @@
    "domain": "T",
    "text": "The teachers' practice: an image or comparison instead of anatomy (\"paint the floor with your toe\")",
    "state": "partial",
-   "figure": "19 lessons, 21 teachers; a machine's reading, tested on no learner",
+   "figure": "19 lessons, 22 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24831,7 +24836,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner chooses: pause, pick a tempo, pick a variation, own style",
    "state": "partial",
-   "figure": "31 lessons, 31 teachers; a machine's reading, tested on no learner",
+   "figure": "32 lessons, 32 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24870,7 +24875,7 @@
    "domain": "T",
    "text": "The teachers' practice: why this movement: the intention, the story or the history that makes a dancer move this way, given with its shape",
    "state": "partial",
-   "figure": "9 lessons, 22 teachers; a machine's reading, tested on no learner",
+   "figure": "9 lessons, 23 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24883,7 +24888,7 @@
    "domain": "T",
    "text": "The teachers' practice: the teacher says out loud what the learner may be feeling (awkward, lost, frustrated) and answers it",
    "state": "partial",
-   "figure": "146 lessons, 156 teachers; a machine's reading, tested on no learner",
+   "figure": "150 lessons, 160 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24896,7 +24901,7 @@
    "domain": "T",
    "text": "The teachers' practice: anyone can dance: any body, any age, no talent needed",
    "state": "partial",
-   "figure": "71 lessons, 79 teachers; a machine's reading, tested on no learner",
+   "figure": "72 lessons, 80 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24909,7 +24914,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is asked to notice: how did that feel, where is your weight, what changed",
    "state": "partial",
-   "figure": "40 lessons, 48 teachers; a machine's reading, tested on no learner",
+   "figure": "45 lessons, 53 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24922,7 +24927,7 @@
    "domain": "T",
    "text": "The teachers' practice: permission to pause, breathe or stop for today; kindness to oneself",
    "state": "partial",
-   "figure": "42 lessons, 40 teachers; a machine's reading, tested on no learner",
+   "figure": "44 lessons, 42 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24935,7 +24940,7 @@
    "domain": "T",
    "text": "The teachers' practice: an easier version is offered when the step is hard",
    "state": "partial",
-   "figure": "30 lessons, 32 teachers; a machine's reading, tested on no learner",
+   "figure": "31 lessons, 33 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24948,7 +24953,7 @@
    "domain": "T",
    "text": "The teachers' practice: the movement is built from something the learner already does: walking, an everyday action, a sport, an instrument, another dance",
    "state": "partial",
-   "figure": "21 lessons, 28 teachers; a machine's reading, tested on no learner",
+   "figure": "22 lessons, 29 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -24987,7 +24992,7 @@
    "domain": "T",
    "text": "The teachers' practice: improvise, vary, make it yours",
    "state": "partial",
-   "figure": "12 lessons, 16 teachers; a machine's reading, tested on no learner",
+   "figure": "13 lessons, 17 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25000,7 +25005,7 @@
    "domain": "T",
    "text": "The teachers' practice: the teacher shares their own beginnings, struggles or mistakes",
    "state": "partial",
-   "figure": "10 lessons, 13 teachers; a machine's reading, tested on no learner",
+   "figure": "11 lessons, 14 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25013,7 +25018,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is asked to take on the character, the energy or the attitude of the dance or of one of its dancers, not only its shapes",
    "state": "partial",
-   "figure": "3 lessons, 9 teachers; a machine's reading, tested on no learner",
+   "figure": "3 lessons, 10 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25026,7 +25031,7 @@
    "domain": "T",
    "text": "The teachers' practice: a moment to arrive before or after dancing: breath, stillness, listening to the music, giving thanks",
    "state": "partial",
-   "figure": "11 lessons, 11 teachers; a machine's reading, tested on no learner",
+   "figure": "14 lessons, 13 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25052,7 +25057,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner does what was just learned in a changed situation: other music, another direction, from the middle, after a pause or a missed beat",
    "state": "partial",
-   "figure": "10 lessons, 11 teachers; a machine's reading, tested on no learner",
+   "figure": "11 lessons, 12 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -27431,8 +27436,8 @@
    "parent": "X8.1",
    "domain": "X",
    "text": "The red team's chair: musician of the style",
-   "state": "nothing",
-   "figure": "sat 0 times; named 0 candidates",
+   "state": "partial",
+   "figure": "sat 1 times; named 4 candidates",
    "added": "2026-12-13",
    "bound": {
     "kind": "chair",
@@ -28354,7 +28359,8 @@
    "state": "nothing",
    "not_understood": [
     "The night asks about 950 of the 1,000 free questions of the cheap readers. Seventeen lines of the scene are made by nothing yet; each is a reading over some 1,300 dances.",
-    "Which reading goes first is decided by which stage a session happened to build first, not by what the launch rests on."
+    "Which reading goes first is decided by which stage a session happened to build first, not by what the launch rests on.",
+    "20 December: seen in a run. Twenty-two hours after a day's free questions began, one of the two cheap readers had used all 500 of its own. The reader of pairs needs both, so it stands at the start of the night and its sixty questions come before the others'. Which stage has fewer at the end of a night because of it is not measured."
    ],
    "with": [
     "O4",
@@ -28362,7 +28368,7 @@
     "X10.5"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-14"
+   "examined": "2026-12-20"
   },
   {
    "id": "L7.1",
@@ -28929,7 +28935,7 @@
    "domain": "N",
    "text": "The night's stage: craft",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error; of 30 talks of movement directors found, 21 are read to the end (360 of 465 minutes); 173 things said about how movement is taught are kept; of the 10 talks of the person the owner named, 10 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
+   "figure": "last ran 2026-12-20; no error; of 33 talks of movement directors found, 27 are read to the end (403 of 481 minutes); 193 things said about how movement is taught are kept; of the 11 talks of the person the owner named, 11 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
    "added": "2026-12-14",
    "bound": {
     "kind": "stage",
@@ -29106,7 +29112,7 @@
    "domain": "N",
    "text": "The night's stage: fit",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error; of 22 kinds of person, 18 have a lesson made for them and 18 have one read for what is done for them (107 lessons, 37 read, 90 things confirmed by a second model); 19 kinds are spoken to by two kinds of witness, 1 by nothing",
+   "figure": "last ran 2026-12-20; no error; of 22 kinds of person, 19 have a lesson made for them and 19 have one read for what is done for them (119 lessons, 42 read, 105 things confirmed by a second model); 19 kinds are spoken to by two kinds of witness, 1 by nothing",
    "added": "2026-12-15",
    "bound": {
     "kind": "stage",
@@ -29228,7 +29234,7 @@
    "domain": "N",
    "text": "The night's stage: for_whom",
    "state": "nightly",
-   "figure": "last ran 2026-12-19; no error; of 107 lessons made for a kind of person, 453 of 1787 minutes are read; 90 things done for such learners are kept; tonight: 23 questions, 22 statements reached the second model, 0 of them said to any class; before it 1 gave no fact about the learners as their reason and 0 only repeated the title; 0 readings thrown out by a control",
+   "figure": "last ran 2026-12-20; no error; of 119 lessons made for a kind of person, 562 of 2040 minutes are read; 105 things done for such learners are kept; tonight: 24 questions, 17 statements reached the second model, 1 of them said to any class; before it 0 gave no fact about the learners as their reason and 0 only repeated the title; 2 readings thrown out by a control",
    "added": "2026-12-15",
    "bound": {
     "kind": "stage",
@@ -29241,7 +29247,7 @@
    "domain": "N",
    "text": "The night's stage: choices",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: of 64 choices a mentor can put before a person, 55 have a ready dance with a moment of a lesson to show, 54 one in which the dance is danced, and 9 have nothing to show; 58 of 163 places have a ready dance; of 215 ready dances 85 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (3 of 5 subjects of study read)",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: of 64 choices a mentor can put before a person, 55 have a ready dance with a moment of a lesson to show, 55 one in which the dance is danced, and 9 have nothing to show; 59 of 163 places have a ready dance; of 221 ready dances 89 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (3 of 5 subjects of study read)",
    "added": "2026-12-16",
    "bound": {
     "kind": "stage",
@@ -29813,7 +29819,8 @@
     "16 December: the second form of the reading of lessons made for a kind of person reported 'named no learner: 0'. Read by eye, in 14 of 25 statements the reason was the teacher's own words or a fact about the lesson. The counter counted an empty field, and the field was never empty. It was found by reading the statements, not by the count.",
     "The third form asks for a sentence that begins 'These learners' and counts what does not begin so. Whether such a sentence is a fact about the learners can still only be seen by reading; the third control measures the second model, not the first.",
     "The same day the cut counted 52 lessons where there were 49: a lesson under two kinds of person was counted once for each. How many other counts of the nightly measure are sums of this kind is not known.",
-    "17 December: the third form's counter 'without the learner named' read 0, and about 6 of its 27 reasons said the action again in the learners' person. A sentence that begins 'These learners' is not a fact about them."
+    "17 December: the third form's counter 'without the learner named' read 0, and about 6 of its 27 reasons said the action again in the learners' person. A sentence that begins 'These learners' is not a fact about them.",
+    "20 December: again. The reader's first record kept the pairs 'got wrong' by the standing verdict; a pair only one model had read stood as a right doubt, so the one reader's false yes were counted and could not be read."
    ],
    "with": [
     "P14.6",
@@ -29821,7 +29828,7 @@
     "X6"
    ],
    "added": "2026-12-16",
-   "examined": "2026-12-17"
+   "examined": "2026-12-20"
   },
   {
    "id": "X15.21",
@@ -30375,7 +30382,7 @@
    "domain": "N",
    "text": "The night's stage: witness",
    "state": "partial",
-   "figure": "last ran 2026-12-19; no error; it gave little for what it spent: 133 dances are read against the other sources gathered for them and 765 wait; of 879 statements read, a source of another kind states 25 too in its own words and 2 in the same words, only the same encyclopedia in another language 164, and a source states 31 otherwise; 1 readings were thrown away by a control; 110 dances were read against a work of scholarship; tonight: 97 questions, 120 works of scholarship (doaj 75, eric 17, hal 28, openalex 0), no index of scholarship answered for 0 dances",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: 180 dances are read against the other sources gathered for them and 752 wait; of 1187 statements read, a source of another kind states 40 too in its own words and 5 in the same words, only the same encyclopedia in another language 201, and a source states 41 otherwise; 1 readings were thrown away by a control; 141 dances were read against a work of scholarship; tonight: 93 questions, 100 works of scholarship (doaj 55, eric 22, hal 23, openalex 0), no index of scholarship answered for 0 dances",
    "added": "2026-12-17",
    "bound": {
     "kind": "stage",
@@ -30388,7 +30395,7 @@
    "domain": "N",
    "text": "The night's stage: dossier",
    "state": "partial",
-   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: of 3332 subjects of a dance that two kinds of source or more speak of, nothing compares 3284; witnesses are set side by side on 202 subjects and hold on 152; of 1391 published dances 644 are known by words alone, 549 of them from texts of one family; for 325 dances the only film was read by a reader that had been told what the profile says",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: of 3353 subjects of a dance that two kinds of source or more speak of, nothing compares 3304; witnesses are set side by side on 207 subjects and hold on 156; of 1434 published dances 673 are known by words alone, 571 of them from texts of one family; for 328 dances the only film was read by a reader that had been told what the profile says",
    "added": "2026-12-17",
    "bound": {
     "kind": "stage",
@@ -30969,6 +30976,10 @@
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
     "Today a source is one witness or another kind by its address. Two books that both took a sentence from one traveller's account are one witness, and nothing here can know it."
    ],
+   "asked_by_the_machine": [
+    "How does the system automatically verify whether a newly entered source is truly the earliest one?",
+    "What happens when two independent primary sources give conflicting accounts of the same event?"
+   ],
    "with": [
     "X1.4"
    ],
@@ -30985,6 +30996,10 @@
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
     "A profile is one page for one name. A statement true of the dance in one valley in 1900 and one true of a city's dance school today stand in it side by side as if they were about one thing."
    ],
+   "asked_by_the_machine": [
+    "How are conflicting geographic or temporal origins for the same dance variant resolved?",
+    "Where is the provenance metadata stored so that every single ingested fact retains it permanently?"
+   ],
    "with": [
     "A15"
    ],
@@ -31000,6 +31015,10 @@
    "not_understood": [
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
     "'Danced in a closed circle' (seen), 'it expresses the harvest' (a reading), 'it rose in the nineteenth century' (the past) and 'counted in eight' (a teacher's convention) are held by different witnesses."
+   ],
+   "asked_by_the_machine": [
+    "How does the system distinguish a reading from a primary observation?",
+    "Where is the boundary drawn between a past claim and a current teaching convention?"
    ],
    "added": "2026-12-19",
    "examined": "2026-12-19"
@@ -31018,7 +31037,8 @@
     "20 December: built. pipeline_state/pairs_examination.json holds a hundred pairs from twenty dances (five well documented, five thin, five with a disputed origin, five with variants), each with the answer a session gave by eye: 44 same, 30 apart, 15 cannot, 11 otherwise. Eighty drawn by a fixed rule and all kept; ten with a neighbouring dance's film; ten twins whose B was rewritten by hand with its decisive detail changed.",
     "What the judging showed: among the eighty drawn pairs none is a clear 'otherwise'. A film mostly shows another setting than the text describes (a class, a party, a stage), not another dance. Without the ten twins the examination could not test a conflict at all, and the twins are blunt: a subtle conflict is tested by nothing.",
     "For 31 of the hundred the session held a second verdict defensible and wrote it ('or'): the eye was not sure. A 'same' counts as a false yes only on the 52 pairs where 'same' is neither.",
-    "The marks, chosen by a session and written in pipeline/pairs.py: at most 5 in 100 false yes, at most 10 in 100 false no, at least half of the 'same' found. Nobody but the session set them (X10.7)."
+    "The marks, chosen by a session and written in pipeline/pairs.py: at most 5 in 100 false yes, at most 10 in 100 false no, at least half of the 'same' found. Nobody but the session set them (X10.7).",
+    "20 December, the first run (atlas_daily 141): not answered in full. One of the two models had no free questions left; the other read the hundred pairs alone: 4 false yes in 52, 2 false no in 87, 30 of 44 'same' found, all 11 conflicts found. One small model alone is past the mark for false yes. What two together make is not known: the night takes the examination again, at its start."
    ],
    "with": [
     "X1.2",
@@ -31037,6 +31057,10 @@
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
     "The night counts 'a source says otherwise' as one figure (21 on 19 December). Two communities may dance the dance of one name differently, and both are right.",
     "20 December: where the reader of pairs says 'otherwise' the dossier lists the subject under the dance (`a_second_kind_says_otherwise`) for a session to look at. Nothing tells the three apart yet."
+   ],
+   "asked_by_the_machine": [
+    "How does the system automatically detect when two different community dance styles share a common ancestor?",
+    "What specific criteria distinguish a corrupted dance record from a legitimate local adaptation?"
    ],
    "with": [
     "X1.6.1",
@@ -31276,7 +31300,7 @@
    "domain": "N",
    "text": "The night's stage: pairs",
    "state": "partial",
-   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: the reader of pairs has not passed its examination and reads nothing; 3677 pairs lie side by side in the library",
+   "figure": "last ran 2026-12-20; no error; it gave little for what it spent: the examination of the reader of pairs was not answered in full (a second model had no free questions left): nothing is known of the reader yet and it reads nothing; 3677 pairs lie side by side in the library",
    "added": "2026-12-20",
    "bound": {
     "kind": "stage",
@@ -31313,6 +31337,19 @@
    ],
    "added": "2026-12-20",
    "examined": "2026-12-20"
+  },
+  {
+   "id": "N.hole.J39",
+   "parent": "X1",
+   "domain": "X",
+   "text": "The reader of pairs stood late in the night, where one of its two models has no questions left; and its record could not be read.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J39)",
+   "added": "2026-12-20",
+   "bound": {
+    "kind": "hole",
+    "ref": "J39"
+   }
   },
   {
    "id": "P5.m1",
@@ -31366,6 +31403,45 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "why": "The teacher needs to change the activity before the person leaves the room entirely."
+  },
+  {
+   "id": "X1.6.1.m1",
+   "parent": "X1.6.1",
+   "domain": "X",
+   "text": "Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.",
+   "state": "unknown",
+   "added": "2026-12-20",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "Without complete provenance metadata attached directly to the fact, the rule requiring verifiable context cannot be met."
+  },
+  {
+   "id": "X1.6.2.m1",
+   "parent": "X1.6.2",
+   "domain": "X",
+   "text": "A clear boundary between what is observed, what is interpreted, and what is conventional rule.",
+   "state": "unknown",
+   "added": "2026-12-20",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "Without distinct categories for facts, mixed claims cannot be verified against the rule."
+  },
+  {
+   "id": "X1.6.2.m2",
+   "parent": "X1.6.2",
+   "domain": "X",
+   "text": "A standard tag for every piece of knowledge indicating its source type.",
+   "state": "unknown",
+   "added": "2026-12-20",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "The system must know which category a witness belongs to before presenting it."
   }
  ],
  "updated": "2026-12-20"

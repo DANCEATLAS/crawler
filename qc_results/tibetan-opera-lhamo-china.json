@@ -1,0 +1,119 @@
+{
+ "slug": "tibetan-opera-lhamo-china",
+ "qc_at": "2026-12-20T16:55:57Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 9.3,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Tibetan Opera (Ache Lhamo)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "53"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "154"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1361, the Tibetan mystic Thang Tong Gyalpo recruited seven sisters to dance a"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "549"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3882"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "7/7 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "China"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "East Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'god', 'goddess', 'spirit', 'purification', 'monastery'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "notes": "Comprehensive, well-sourced profile of Tibetan Opera (Ache Lhamo). Highly accurate and respectful treatment of its history, cultural context, and performance traditions.",
+  "verdict": "publish"
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "judge_score=9.3"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 7,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-20T16:00:18Z"
+}

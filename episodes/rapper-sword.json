@@ -1,0 +1,831 @@
+{
+ "slug": "rapper-sword",
+ "name": "Rapper Sword",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:29Z",
+ "researched_at": "2026-12-20T16:51:35Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Experienced Rapper dancer from a North East side.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Rapper Sword",
+   "short sword dance",
+   "Northumbrian sword dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Rapper Sword",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Miner's Steel Chain",
+     "This is Rapper Sword. 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (nTDhfy8Frgs)",
+     "Title card: Rapper Sword · United Kingdom · 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated in the pit villages of Tyneside and Wearside.",
+     "It likely evolved from earlier rigid sword dances, with flexible rappers introduced in the 19th century, possibly facilitated by the Bessemer process making steel more affordable after 1855."
+    ],
+    "on_screen": [
+     "Map: United Kingdom · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically used to earn money during strikes or winter lay-offs, the dance now serves as a competitive and community-building tradition.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Newcastle Kingsmen performing a rapper sword dance in a pub in Sidmouth, 2011.webm (https://upload.wikimedia.org/wikipedia/commons/5/57/Newcastle_Kingsmen_performing_a_rapper_sword_dance_in_a_pub_in_Sidmouth%2C_2011.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Five dancers form an unbroken chain using flexible swords.",
+     "The movement involves intricate weaving and percussive footwork, with dancers maintaining high mental alertness to navigate the chain without injury.",
+     "Watch for The Star, Somersaults."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (nTDhfy8Frgs)",
+     "Captions name each signature move as it appears",
+     "Formation: Five-person unbroken chain."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Typically performed to jigs, the music is usually provided by a solo musician or duet playing fiddle, tin whistle, or accordion.",
+     "Listen for the fiddle, tin whistle, accordion, melodeon.",
+     "The tempo sits around 140 beats a minute.",
+     "Fast-paced jigs typically played by a solo musician or duet, providing a rhythmic foundation for percussive stepping."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The kit is a stylized version of 19th-century miner's clothing, including shirts, sashes, and breeches or hoggers.",
+     "Performances occur in pubs, festivals, and competitive tournaments."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "High Spen Blue Diamonds, Newcastle Kingsmen, Monkseaton Morris Men, Sallyport Sword Dancers, Star and Shadow.",
+     "Related to the Long Sword dance of Yorkshire and other European chain sword dances.",
+     "19th-century pit dance, 20th-century revival via Cecil Sharp and Kings College students, 21st-century competitive circuit."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Rapper Sword is related of Long Sword dance: A Yorkshire-based sword dance that shares historical parallels."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Percussive shuffle stepping",
+     "Chain weaving",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the high-speed, intricate world of Rapper Sword, a dance born in the coal pits of North East England.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Understand the chain connection",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Understand the chain connection.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: Experienced Rapper dancer from a North East side."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Holding two-handled flexible swords in a chain."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Percussive shuffle stepping",
+      "Step 2: Chain weaving",
+      "Footwork from the sources: Percussive shuffle derived from local clogging.",
+      "Drill: Holding the sword handles"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Formation of the star",
+      "Drill: Maintaining the chain distance"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic shuffle step"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Causing harm to self or others due to lack of mental alertness."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Understand the chain connection.",
+      "Historically used to earn money during strikes or winter lay-offs, the dance now serves as a competitive and community-building tradition.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Rapper Sword",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Rapper Sword.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: Experienced Rapper dancer from a North East side."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Holding two-handled flexible swords in a chain."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Percussive shuffle stepping",
+      "Step 2: Chain weaving"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Formation of the star",
+      "The Star: A final figure formed by the dancers.",
+      "Somersaults: Forward and backward acrobatic figures over the swords."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Causing harm to self or others due to lack of mental alertness."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Five-person unbroken chain."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Rapper Sword.",
+      "High Spen Blue Diamonds, Newcastle Kingsmen, Monkseaton Morris Men, Sallyport Sword Dancers, Star and Shadow.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Rapper Sword",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Rapper Sword.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: Experienced Rapper dancer from a North East side."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Holding two-handled flexible swords in a chain."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Chain weaving",
+      "Step 2: Formation of the star"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Star: A final figure formed by the dancers.",
+      "Somersaults: Forward and backward acrobatic figures over the swords."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Causing harm to self or others due to lack of mental alertness."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Five-person unbroken chain."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Rapper Sword.",
+      "19th-century pit dance, 20th-century revival via Cecil Sharp and Kings College students, 21st-century competitive circuit.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "fiddle",
+   "tin whistle",
+   "accordion",
+   "melodeon"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "fast",
+   "energetic"
+  ],
+  "sound_description": "Fast-paced jigs typically played by a solo musician or duet, providing a rhythmic foundation for percussive stepping.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Rapper Sword (United Kingdom). Tempo about 140 bpm. Instruments: fiddle, tin whistle, accordion, melodeon. Mood: fast, energetic. It should sound like this: Fast-paced jigs typically played by a solo musician or duet, providing a rhythmic foundation for percussive stepping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "nTDhfy8Frgs",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The kit is a stylized version of 19th-century miner's clothing, including shirts, sashes, and breeches or hoggers. Performances occur in pubs, festivals, and competitive tournaments.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASallyport_morpeth.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sallyport_morpeth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sallyport_morpeth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "John Asher / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASallyport_morpeth.jpg",
+    "description": "Die Sallyport Schwerttänzer beim Aufführen des Rapper-Kettenschwerttanzes (siehe Rapper Sword) in Juni 1999. Dieser Verein kommt aus Newcastle upon Tyne, mitten in der Heimat des Rapper-Tanzes. Inmitten des Bildes gibt es zwei »Tommies«, komische Charakter die zum Rapper-Tanz wesentlich sind."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Newcastle Kingsmen performing a rapper sword dance in a pub in Sidmouth, 2011.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Newcastle_Kingsmen_performing_a_rapper_sword_dance_in_a_pub_in_Sidmouth%2C_2011.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Lisbk / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Sligo Creek Sword rapper sword dance performance at Hashdance 2025.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Sligo_Creek_Sword_rapper_sword_dance_performance_at_Hashdance_2025.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "John Savill's Morris and Sword Dances of England Video 2",
+    "url": "https://archive.org/details/vts-01-2_20240912",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "John Savill's Morris & Sword Dances of England Videos 1 & 2",
+    "url": "https://archive.org/details/vts-01-1-2_20240912",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Flexible steel swords",
+   "Miner's kit",
+   "Fast-moving chain"
+  ],
+  "costume_notes": "The kit is a stylized version of 19th-century miner's clothing, including shirts, sashes, and breeches or hoggers. Performances occur in pubs, festivals, and competitive tournaments.",
+  "setting_notes": "Historically used to earn money during strikes or winter lay-offs, the dance now serves as a competitive and community-building tradition.",
+  "map": {
+   "country": "United Kingdom",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "110 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 110,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rapper_sword",
+  "https://www.wikidata.org/wiki/Q2131655",
+  "https://fr.wikipedia.org/wiki/Rapper_sword",
+  "https://de.wikipedia.org/wiki/Rapper_Sword",
+  "https://archive.org/details/the_morris_and_sword_dances_of_england"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "f1f167af2bfae9b5353faee774dc00f864567a29df52aeca818f3c3b6d7a3a01",
+ "hero_checked": "pass"
+}

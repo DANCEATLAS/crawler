@@ -1,0 +1,186 @@
+{
+ "slug": "java",
+ "version": 4,
+ "fingerprint": "54ed2e9e31b34d91",
+ "asked_at": "2026-12-20T17:49:28Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Java_(dance)",
+   "kind": "encyclopedia",
+   "chars": 1621
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Java_(danse)",
+   "kind": "encyclopedia",
+   "chars": 4662
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Java_(baile)",
+   "kind": "encyclopedia",
+   "chars": 793
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Java_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 608
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Giava_(ballo)",
+   "kind": "encyclopedia",
+   "chars": 2383
+  },
+  {
+   "url": "https://archive.org/details/ERIC_ED228446",
+   "kind": "book",
+   "chars": 3876
+  },
+  {
+   "url": "https://archive.org/details/GAT_2013041001",
+   "kind": "book",
+   "chars": 4379
+  },
+  {
+   "url": "https://archive.org/details/orientaltheatric00chic",
+   "kind": "book",
+   "chars": 3844
+  },
+  {
+   "url": "https://periodicos.udesc.br/index.php/moin/article/view/12100",
+   "kind": "study",
+   "chars": 560,
+   "index": "doaj",
+   "title": "Cross cultural research: experiences in sundanese wayang golek of West Java"
+  },
+  {
+   "url": "https://hal.science/hal-05356293v1",
+   "kind": "study",
+   "chars": 2142,
+   "index": "hal",
+   "title": "Javanese Cosmology in Folk Dance: The Significance of the Kiblat Papat Lima Pancer in the Jaranan Dance of Gandon Hamlet, Gandu Village, Tembarak District, Temanggung Regency"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1343344",
+   "kind": "study",
+   "chars": 1599,
+   "index": "eric",
+   "title": "Raising Independent-Learning Awareness: An Action Research in Dance Practice Course in Indonesia"
+  },
+  {
+   "url": "https://doi.org/10.31091/mudra.v40i1.2859",
+   "kind": "study",
+   "chars": 1816,
+   "index": "doaj",
+   "title": "Transmission of Hadroh Kuntulan Banyuwangi Art through Community-Based Art Education"
+  },
+  {
+   "url": "https://hal.science/hal-04456375v1",
+   "kind": "study",
+   "chars": 1827,
+   "index": "hal",
+   "title": "Un pas de danse en chanson"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Java is a dance which was developed in France in the early part of the 20th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Java_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La java est une danse de bal musette apparue dans les années 1900 à Paris.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Java_(danse)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Giava_(ballo)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Di origine popolare francese, comparve negli anni trenta a Parigi, suonata dai fisarmonicisti di rue de Lappe."
+    }
+   ]
+  },
+  {
+   "text": "The dance was conceived due to popular demand for a waltz that was easier, faster, and more sensual.",
+   "stands_on": "https://en.wikipedia.org/wiki/Java_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Men often place both hands on their partner's buttocks, leading some respectable halls to ban it.",
+   "stands_on": "https://en.wikipedia.org/wiki/Java_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La java comporte une figure tout à fait originale: le déroulé.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Java_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Tanz wurde durch Stücke für das Akkordeon von Jo Privat, Augusto Baldi und Émile Vacher bekannt.",
+   "stands_on": "https://de.wikipedia.org/wiki/Java_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A java is danced during a key scene at a working class café in Jean Vigo's film L'Atalante (1934).",
+   "stands_on": "https://en.wikipedia.org/wiki/Java_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 2,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Java_(danse)",
+   "quote": "La java est une danse de bal musette apparue dans les années 1900 à Paris.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Giava_(ballo)",
+   "quote": "Di origine popolare francese, comparve negli anni trenta a Parigi, suonata dai fisarmonicisti di rue de Lappe.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Java_(dance)",
+   "quote": "Java (French: [ʒa.va]) is a dance which was developed in France in the early part of the 20th century.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 3,
+  "eric": 3
+ }
+}

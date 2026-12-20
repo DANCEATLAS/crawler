@@ -1,0 +1,875 @@
+{
+ "slug": "jota-spain",
+ "name": "Jota",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:29Z",
+ "researched_at": "2026-12-20T16:16:55Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Aragonese jotero who teaches with clarity, emphasizing postural discipline, crisp castanet rhythm, and energetic lift.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Jota",
+   "Jota aragonesa",
+   "Jota valenciana",
+   "Jota castellana",
+   "Jota navarra"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Jota",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Leap of the Ebro",
+     "This is Jota. 18th to 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (oWsr5CWK94o)",
+     "Title card: Jota · Spain · 18th to 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "While popular tradition frequently attributes the jota's birth to Aragon, historical accounts also place its earliest documented manifestations in the Kingdom of Valencia, where references date back to the fifteenth century or earlier.",
+     "Legend recalls the twelfth-century Moorish poet Aben Jot, who was purportedly exiled from Valencia to Calatayud, where he popularized the dance."
+    ],
+    "on_screen": [
+     "Map: Spain · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The song lyrics of the jota are commonly composed in eight-syllable quartets with assonance in the first and third lines.",
+     "Verses encompass topics including regional identity, patronal devotion, romantic courtship, agricultural tasks like the grape harvest, and satirical humor.",
+     "In Castile, lyrics frequently offer advice or teasing commentary to newlywed couples.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: JOTAS ARAGONESAS 1972 Agrupacion De Coros Y Danza De Educacion Y Descanso De Zaragoza (https://archive.org/details/JOTASARAGONESAS1972AgrupacionDeCorosYDanzaDeEducacionYDescansoDeZaragoza)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The jota is performed by couples dancing in varied group figures, moving with small jumping steps and keeping their arms raised high atop their heads while clicking castanets.",
+     "Footwork bears a resemblance to the basic mechanics of the waltz, but with substantially greater variation, brisk hops, and sharp directional turns.",
+     "Watch for Pajariteu, Rusquiu, Triscar."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (oWsr5CWK94o)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples dancing opposite one another in localized floor spaces, transitioning through group figures, circular rounds, or facing lines."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is performed in triple time, usually noted in 3/4 meter, though 6/8 is frequently cited by analysts as better fitting its choreographic and strophic cycles.",
+     "Melodically, most regional forms favor the major mode based around primary harmonies (I, IV, V7), though minor, Mixolydian, and Phrygian modes appear in northern Spain.",
+     "Listen for the Guitar, Bandurria, Lute, Dulzaina.",
+     "The pulse is 3/4 or 6/8.",
+     "A brisk triple-meter rhythm established by bright, tremolo-laden bandurrias and strumming Spanish guitars, layered over sharp wooden castanet strikes and punctuated by soaring, impassioned vocal lines delivering eight-syllable coplas."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: La Jota Aragonesa — Mikhail Glinka; 7 Canciones populares españolas (No. 4, Jota) — Manuel de Falla; Rhapsodie espagnole (Folies d'Espagne et Jota aragonesa) — Franz Liszt",
+     "Waveform or rhythm-pattern graphic: Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "When presented on stage or during festive celebrations, dancers wear regional dress representative of their locality.",
+     "In Navarre and La Rioja, performers typically wear white trousers or skirts, white shirts, white espadrilles with red ribbons, a red sash, and a red neckerchief.",
+     "In the Philippine Jota Paragua, women wear ruffled Sevillana-style dresses with decorative shawls (mantones)."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Celebrated Aragonese singers include historical masters such as Pedro Nadal ('el Royo del Rabal'), Mariano Malandía ('el Tuerto de las Tenerías'), Juanito Pardo, Cecilio Navarro, Jesús Gracia, José Iranzo ('el Pastor de Andorra'), and José Oto.",
+     "Prominent female interpreters include Asunción Delmás, Pilar Gascón, Jacinta Bartolomé, Pascuala Perié, Felisa Galé, and Pilar de las Heras.",
+     "Regional styles include the Jotas del Ebro shared between Aragon, Navarre, and La Rioja, celebrated for their vocal competitions and specialized academies.",
+     "The jota is closely related to the Spanish fandango and influenced eighteenth-century boleros, such as the regional boleros of Alcañiz, Caspe, and Sallent de Gállego."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Jota is sibling of Fandango: Shares closely related triple rhythms and regional partner dance aesthetics across Spain.",
+     "Jota is influence of Bolero: Eighteenth-century regional boleros in Alcañiz and Caspe were closely intertwined with evolving jota traditions.",
+     "Jota is child of Isa: Traditional Canary Islands musical and dance genre derived directly from the peninsular jota."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Raise both arms high above the head in an open, curved carriage holding castanets.",
+     "Execute triple-time waltz-like travelling steps moving forward and backward with a partner.",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From village harvest rings to grand theatrical stages, discover Spain's high-jumping couple dance driven by castanets and Spanish strings.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 3/4 waltzing progression and posture without hand percussion.",
+   "level": "Level 1: The Triple Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 3/4 waltzing progression and posture without hand percussion..",
+      "Level: Level 1: The Triple Foundation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Aragonese jotero who teaches with clarity, emphasizing postural discipline, crisp castanet rhythm, and energetic lift."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect torso with an elevated chest, carrying the arms extended overhead in curved positions above the crown of the head.",
+      "Arms held curved and elevated above the head, with hands continuously manipulating castanets, wooden tarrañuelas, or snapping fingers.",
+      "Controlled, upright spine; in the Cantabrian montañesa style, women execute an almost imperceptible, gentle hip motion called pajariteu."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.",
+      "Rhythm pattern: Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Raise both arms high above the head in an open, curved carriage holding castanets.",
+      "Step 2: Execute triple-time waltz-like travelling steps moving forward and backward with a partner.",
+      "Footwork from the sources: Waltzing steps embellished with light spring-like hops on the balls of the feet, rapid foot shifts, and regional variations in sharpness.",
+      "Drill: Practice the 1-2-3 travelling step forward and backward across the floor."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate small spring-like hops on the balls of the feet between changes of weight.",
+      "Step 4: Click castanets or snap fingers (triscar) rhythmically on the main accents of the triple meter.",
+      "Drill: Hold both arms in a curved position above the head for two consecutive minutes while stepping."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate step changes with a partner facing three feet away."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive or exaggerated torso bending; maintain upright posture with arms held elevated rather than dropping elbows below shoulder line."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3.",
+      "For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 3/4 waltzing progression and posture without hand percussion..",
+      "The song lyrics of the jota are commonly composed in eight-syllable quartets with assonance in the first and third lines.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate light hops and rhythmic castanet patterns into the basic footwork.",
+   "level": "Level 2: The Spring and Castanets",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate light hops and rhythmic castanet patterns into the basic footwork..",
+      "Level: Level 2: The Spring and Castanets. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Aragonese jotero who teaches with clarity, emphasizing postural discipline, crisp castanet rhythm, and energetic lift."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect torso with an elevated chest, carrying the arms extended overhead in curved positions above the crown of the head.",
+      "Arms held curved and elevated above the head, with hands continuously manipulating castanets, wooden tarrañuelas, or snapping fingers.",
+      "Controlled, upright spine; in the Cantabrian montañesa style, women execute an almost imperceptible, gentle hip motion called pajariteu."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.",
+      "Rhythm pattern: Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Raise both arms high above the head in an open, curved carriage holding castanets.",
+      "Step 2: Execute triple-time waltz-like travelling steps moving forward and backward with a partner.",
+      "Drill: Execute low springs on beat one of each triple-meter measure."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate small spring-like hops on the balls of the feet between changes of weight.",
+      "Step 4: Click castanets or snap fingers (triscar) rhythmically on the main accents of the triple meter.",
+      "Pajariteu: An imperceptible, subtle movement of the hips performed by women in the Cantabrian jota montañesa.",
+      "Rusquiu: A sharp, energetic motion executed by the male dancer in Cantabrian tradition.",
+      "Drill: Isolate castanet rhythms using finger rolls and sharp strikes while standing in place."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine footwork springs with steady castanet clicking in sync with an accompanying guitar."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive or exaggerated torso bending; maintain upright posture with arms held elevated rather than dropping elbows below shoulder line."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3.",
+      "For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Couples dancing opposite one another in localized floor spaces, transitioning through group figures, circular rounds, or facing lines."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate light hops and rhythmic castanet patterns into the basic footwork..",
+      "Celebrated Aragonese singers include historical masters such as Pedro Nadal ('el Royo del Rabal'), Mariano Malandía ('el Tuerto de las Tenerías'), Juanito Pardo, Cecilio Navarro, Jesús Gracia, José Iranzo ('el Pastor de Andorra'), and José Oto.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute directional changes, turns, and signature footwork at brisk festival tempos.",
+   "level": "Level 3: Partner Figures and Speed",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute directional changes, turns, and signature footwork at brisk festival tempos..",
+      "Level: Level 3: Partner Figures and Speed. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Aragonese jotero who teaches with clarity, emphasizing postural discipline, crisp castanet rhythm, and energetic lift."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect torso with an elevated chest, carrying the arms extended overhead in curved positions above the crown of the head.",
+      "Arms held curved and elevated above the head, with hands continuously manipulating castanets, wooden tarrañuelas, or snapping fingers.",
+      "Controlled, upright spine; in the Cantabrian montañesa style, women execute an almost imperceptible, gentle hip motion called pajariteu."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.",
+      "Rhythm pattern: Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate small spring-like hops on the balls of the feet between changes of weight.",
+      "Step 2: Click castanets or snap fingers (triscar) rhythmically on the main accents of the triple meter.",
+      "Drill: Practice circular couple rotations around a central axis while maintaining eye contact."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Triscar: The rhythmic clicking of fingers used in place of or alongside castanet accompaniment.",
+      "Tijireta: Intricate, rapid footwork patterns executed during Cantabrian regional jotas.",
+      "Drill: Execute sharp direction changes and tijireta footwork without lowering the arms."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Complete a three-copla sequence alternating between traveling steps and rapid stationary variations."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive or exaggerated torso bending; maintain upright posture with arms held elevated rather than dropping elbows below shoulder line."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3.",
+      "For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Couples dancing opposite one another in localized floor spaces, transitioning through group figures, circular rounds, or facing lines."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute directional changes, turns, and signature footwork at brisk festival tempos..",
+      "The jota is closely related to the Spanish fandango and influenced eighteenth-century boleros, such as the regional boleros of Alcañiz, Caspe, and Sallent de Gállego.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4 or 6/8",
+  "rhythm_pattern": "Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures.",
+  "instruments": [
+   "Guitar",
+   "Bandurria",
+   "Lute",
+   "Dulzaina",
+   "Drum",
+   "Castanets",
+   "Accordion",
+   "Gaita (bagpipe)"
+  ],
+  "vocal_style": "Soloist or duo singing in high-energy, projection-heavy folk styles, often structured in eight-syllable quartets with vocal ornamentation.",
+  "musical_form": "Instrumental introduction followed by alternating strophes (coplas) and choral refrains (estribillos).",
+  "mood": [
+   "spirited",
+   "buoyant",
+   "festive",
+   "vibrant",
+   "rhythmic"
+  ],
+  "sound_description": "A brisk triple-meter rhythm established by bright, tremolo-laden bandurrias and strumming Spanish guitars, layered over sharp wooden castanet strikes and punctuated by soaring, impassioned vocal lines delivering eight-syllable coplas.",
+  "listen_before_composing": [
+   "La Jota Aragonesa — Mikhail Glinka",
+   "7 Canciones populares españolas (No. 4, Jota) — Manuel de Falla",
+   "Rhapsodie espagnole (Folies d'Espagne et Jota aragonesa) — Franz Liszt"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Jota (Spain). Meter 3/4 or 6/8. Rhythm pattern: Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures.. Instruments: Guitar, Bandurria, Lute, Dulzaina, Drum, Castanets, Accordion, Gaita (bagpipe). Vocal style: Soloist or duo singing in high-energy, projection-heavy folk styles, often structured in eight-syllable quartets with vocal ornamentation.. Form: Instrumental introduction followed by alternating strophes (coplas) and choral refrains (estribillos).. Mood: spirited, buoyant, festive, vibrant, rhythmic. It should sound like this: A brisk triple-meter rhythm established by bright, tremolo-laden bandurrias and strumming Spanish guitars, layered over sharp wooden castanet strikes and punctuated by soaring, impassioned vocal lines delivering eight-syllable coplas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "oWsr5CWK94o",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "When presented on stage or during festive celebrations, dancers wear regional dress representative of their locality. In Navarre and La Rioja, performers typically wear white trousers or skirts, white shirts, white espadrilles with red ribbons, a red sash, and a red neckerchief. In the Philippine Jota Paragua, women wear ruffled Sevillana-style dresses with decorative shawls (mantones). Beyond theatrical stages and town plazas, historical performance contexts included interment ceremonies in Valencia, the midsummer Feast of Saint John in Catalonia, wedding celebrations in Castile, and accompanying bullfighters during the banderilla phase in the bullring.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AJota_aragonesa.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%22La_jota_aragonesa%22_%2819749119248%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Jota_aragonesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Jota_aragonesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "LordFerguson / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJota_aragonesa.jpg",
+    "description": "Jota aragonesa"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%22La_jota_aragonesa%22_%2819749119248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%22La_jota_aragonesa%22_%2819749119248%29.jpg/1280px-%22La_jota_aragonesa%22_%2819749119248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gustave Doré / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22La_jota_aragonesa%22_%2819749119248%29.jpg",
+    "description": "Autor: Davillier, Jean Charles, barón, 1823-1883\n\nDescripción bibliográfica: L'Espagne / par Le Baron CH. Davillier ; ilustrée de 309 gravures dessinées su bois par Gustave Doré. - Paris : Librairie Hachette, 1874. - 799 p. : il.\n\nMateria: España- Geografía\nMateria: España- Usos y costumbres\nIlustrador: Doré, Gustave, 1832-1883\n\nEditor: Libreria Hachette\n\nLugar de impresión: Francia, París\n\nLocali"
+   }
+  ],
+  "footage": [
+   {
+    "title": "JOTAS ARAGONESAS 1972 Agrupacion De Coros Y Danza De Educacion Y Descanso De Zaragoza",
+    "url": "https://archive.org/details/JOTASARAGONESAS1972AgrupacionDeCorosYDanzaDeEducacionYDescansoDeZaragoza",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "JOTAS de Camarillas 2024 ALL",
+    "url": "https://archive.org/details/borrador-camarillas-utube-jotas-2024-all",
+    "year": 2024,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Hands raised overhead clicking wooden castanets against the open sky",
+   "White espadrilles with bright red ribbons crossing the ankles",
+   "Strummed strings of bandurrias and lutes arranged in a half-circle rondalla",
+   "Embroidered regional vests, flounced skirts, and flying red sashes"
+  ],
+  "costume_notes": "When presented on stage or during festive celebrations, dancers wear regional dress representative of their locality. In Navarre and La Rioja, performers typically wear white trousers or skirts, white shirts, white espadrilles with red ribbons, a red sash, and a red neckerchief. In the Philippine Jota Paragua, women wear ruffled Sevillana-style dresses with decorative shawls (mantones). Beyond theatrical stages and town plazas, historical performance contexts included interment ceremonies in Valencia, the midsummer Feast of Saint John in Catalonia, wedding celebrations in Castile, and accompanying bullfighters during the banderilla phase in the bullring.",
+  "setting_notes": "The song lyrics of the jota are commonly composed in eight-syllable quartets with assonance in the first and third lines. Verses encompass topics including regional identity, patronal devotion, romantic courtship, agricultural tasks like the grape harvest, and satirical humor. In Castile, lyrics frequently offer advice or teasing commentary to newlywed couples. The shared performance of songs and dancing plays an important role in reinforcing local social cohesion, whether at village festivals, family celebrations, or regional competitions.",
+  "map": {
+   "country": "Spain",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "436 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 436,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jota_(music)",
+  "https://www.wikidata.org/wiki/Q252626",
+  "https://es.wikipedia.org/wiki/Jota_(música)",
+  "https://fr.wikipedia.org/wiki/Jota",
+  "https://pt.wikipedia.org/wiki/Jota_(música)",
+  "https://de.wikipedia.org/wiki/Jota_(Tanz)",
+  "https://archive.org/details/sietecancionespo00fall",
+  "https://archive.org/details/birch_122up"
+ ],
+ "claims_verified": 10,
+ "claims": 10,
+ "polished": false,
+ "input_fingerprint": "a8b8cedd99f6b469d1778bcd279c1c0139a886ca2eed8e7d51c05eb792f20b6c",
+ "hero_checked": "pass"
+}

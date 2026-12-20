@@ -569,9 +569,69 @@
      "on": "2026-12-19"
     }
    ]
+  },
+  {
+   "id": "R39",
+   "what": "Tuning systems and micro-intervals for non-Western scales",
+   "why": "The mentor will play false pitches for traditional musics that use non-equal temperament, insulting the culture and confusing the player's ear.",
+   "fill": "Hz frequency profiles for regional instruments from ethnomusicology archives",
+   "count": "1,086 tuning maps",
+   "named_by": [
+    {
+     "chair": "musician_of_the_style",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "R40",
+   "what": "The sensory data defining the physical acoustics of the dance's original environment.",
+   "why": "A dance in an echo-heavy stone hall differs from an open field; the mentor failing to adjust audio feedback destroys the authenticity for a musician.",
+   "fill": "Impulse response measurements from diverse architectural dance spaces.",
+   "count": "1086 environments with defined acoustic signatures.",
+   "named_by": [
+    {
+     "chair": "musician_of_the_style",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "R41",
+   "what": "Metadata correlating specific rhythmic ornamentation with regional musical dialects.",
+   "why": "Without regional stylistic nuances, the mentor teaches a generic, 'false' version of the rhythm that insults the tradition's musical experts.",
+   "fill": "A taxonomy of ornamentation styles linked to geographic and ethnic musical sources.",
+   "count": "500 musical dialects mapped to rhythmic ornament sets.",
+   "named_by": [
+    {
+     "chair": "musician_of_the_style",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "R42",
+   "what": "The latency tolerance of the dance's rhythmic structure.",
+   "why": "If the mentor ignores how much a dancer can 'pull' the beat, the interaction feels robotic and musically illiterate to any experienced player.",
+   "fill": "A threshold measure for micro-rhythmic deviation allowed before the dance loses its character.",
+   "count": "1086 dances with defined rhythmic elasticity ranges.",
+   "named_by": [
+    {
+     "chair": "musician_of_the_style",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-20"
+    }
+   ]
   }
  ],
- "last_id": 38,
+ "last_id": 42,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -650,6 +710,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-19",
    "who": "A village musician who plays for the dancers."
+  },
+  {
+   "by": "musician_of_the_style",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-20",
+   "who": "An instrument maker who understands how humidity and wood change the living tone of an ensemble."
+  },
+  {
+   "by": "musician_of_the_style",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-20",
+   "who": "An ethnomusicologist who specializes in the conservation of oral musical traditions."
   }
  ],
  "said_to_be_wrong": [
@@ -660,7 +732,7 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "turn": 8,
+ "turn": 9,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -669,6 +741,7 @@
   "wheelchair_dancer": 1,
   "deaf_learner": 1,
   "blind_learner": 1,
-  "keeper_of_a_tradition": 1
+  "keeper_of_a_tradition": 1,
+  "musician_of_the_style": 1
  }
 }

@@ -1,0 +1,123 @@
+{
+ "slug": "gigue",
+ "version": 4,
+ "fingerprint": "89e33a952b9d1c28",
+ "asked_at": "2026-12-20T17:48:30Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gigue",
+   "kind": "encyclopedia",
+   "chars": 2231
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+   "kind": "encyclopedia",
+   "chars": 4988
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Giga_(danza)",
+   "kind": "encyclopedia",
+   "chars": 7890
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Giga_(dança)",
+   "kind": "encyclopedia",
+   "chars": 969
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gigue",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://archive.org/details/ausderjugendzeit00rege",
+   "kind": "book",
+   "chars": 938
+  },
+  {
+   "url": "https://doi.org/10.26650/CONS2025_1789706",
+   "kind": "study",
+   "chars": 2231,
+   "index": "doaj",
+   "title": "Comparison of Schoenberg’s Suite in the Old Style for String Orchestra with the Baroque Period Structure in Terms of Form"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Gigue originated from the English jig and was imported to France in the mid-17th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gigue",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is a percussive dance involving rapid striking and rubbing of the feet.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Gigue was recognized as intangible cultural heritage in Quebec in 2023.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "By 1768, the Gigue was considered completely out of fashion in Italy and France.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gigue",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The theatrical Gigue included virtuosic pirouettes to demonstrate professional technique.",
+   "stands_on": "https://es.wikipedia.org/wiki/Giga_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Giga_(dança)",
+   "quote": "Giga (em francês:  gigue) é uma dança barroca popular originada a partir da jig britânica. Foi importada para a França em meados do século VII e geralmente aparece no fim duma suíte.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+   "quote": "Au Québec (Canada), la gigue est fort populaire au XIXe siècle et au début du XXe siècle.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

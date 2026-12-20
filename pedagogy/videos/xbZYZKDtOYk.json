@@ -1,0 +1,104 @@
+{
+ "youtube_id": "xbZYZKDtOYk",
+ "slug": "gwoka",
+ "dance": "Gwoka",
+ "title": "Cours de Gwoka débutant - Alexa Gonfier",
+ "channel": "Tèt Kolé",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-20T17:18:40Z",
+ "url": "https://www.youtube.com/watch?v=xbZYZKDtOYk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads the students through verbal explanation and demonstration while observing their practice. She breaks down the counts and provides feedback on body posture and movement quality.",
+  "language": "French",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Students practice steps in the studio while the teacher talks"
+   },
+   {
+    "t": "0:19",
+    "segment": "breakdown",
+    "note": "Teacher explains previous exercises and introduces new steps"
+   },
+   {
+    "t": "1:22",
+    "segment": "follow_along",
+    "note": "Teacher counts and students practice steps together with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Ecoutez bien",
+   "On fait ça"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Lâcher le corps trop pour le coup"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Pas de début",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Opening step with arm movements"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting by the teacher",
+    "Repetition of steps with students"
+   ],
+   "what_hinders": [
+    "Fast transitions between explanations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:05",
+    "text": "Ecoutez bien"
+   },
+   {
+    "t": "0:19",
+    "text": "Donc on va faire comme les exercices qu'on a déjà fait"
+   },
+   {
+    "t": "0:59",
+    "text": "C'est juste qu'il faut vraiment lâcher le corps"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "Students practicing steps in a studio setting",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact footwork details due to wide shot",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining verbal reminders of prior exercises with immediate student practice"
+ },
+ "attempts": 1
+}

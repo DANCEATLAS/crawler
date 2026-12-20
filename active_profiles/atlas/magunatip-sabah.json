@@ -1,0 +1,145 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy bamboo poles",
+          "High-speed striking"
+        ],
+        "counts": "1-2-3 (In-In-Out)",
+        "duration_minutes": "3",
+        "game_version": "Use foam pool noodles instead of bamboo to practice the timing without fear of injury."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Rapid tempo changes",
+          "Blindfolded movement"
+        ],
+        "counts": "1-2-3-4 (Step-In, Step-In, Step-Out, Step-Out)",
+        "seated_version": "Seated participants can play the bamboo poles (atipan) to participate in the rhythm without the impact of jumping.",
+        "standing_version": "Step over stationary poles on the ground to practice the lateral movement without the risk of the 'pinch'.",
+        "tempo_and_range": "Maintain a slow, steady 4/4 beat; reduce movement to small side-steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Often held out for balance or placed on hips; in warrior versions, may hold traditional props",
+      "difficulty": "advanced",
+      "footwork": "Hopping, stepping, and sliding precisely between moving boundaries",
+      "formation_and_space": "Dancers move through the 'atipan' (the pinching area of the poles)",
+      "hips_and_torso": "Stable and centered to facilitate quick leg movements",
+      "levels_and_jumps": "Low to medium height hops",
+      "partnering": "Dancers interact with the bamboo players who control the rhythm and safety",
+      "posture": "Upright and alert, ready for rapid vertical and lateral movement",
+      "signature_moves": [
+        {
+          "description": "Executing the hopping sequence without visual cues, relying on the sound of the bamboo.",
+          "name": "Blindfolded Jump"
+        }
+      ],
+      "tempo_feel": "Highly agile and reactive",
+      "what_to_avoid": "Avoid getting ankles caught between the poles; avoid losing the rhythm as the tempo increases."
+    },
+    "music_profile": {
+      "instruments": [
+        "Bamboo poles (Atipan)"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "energetic",
+        "percussive",
+        "intense",
+        "rhythmic"
+      ],
+      "musical_form": "Accelerando percussive cycle",
+      "reference_recordings": [],
+      "rhythm_pattern": "Continuous striking (open-open-close)",
+      "sound_description": "The sound is purely percussive, created by the sharp 'clack' of bamboo poles hitting each other and the duller 'thud' of them hitting the floor. There is no melodic accompaniment.",
+      "tempo_bpm": "Variable, increasing from moderate to very fast",
+      "vocal_style": "None"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand beside the parallel bamboo poles",
+        "Wait for the poles to open",
+        "Hop into the center space with one or both feet",
+        "Hop out before the poles strike together",
+        "Slide or step laterally to repeat the sequence at a faster tempo"
+      ],
+      "formation": "Linear or grid-based, with dancers moving between poles held by seated participants",
+      "level_notes": "Beginners start with slow, steady pole strikes; advanced dancers increase speed and may use blindfolds.",
+      "rhythm": "Percussive, dictated by the striking of bamboo poles"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "808de062f32fefd79817afe66b6129ad10806a01f7d484448ede5cf859ca57f3",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns (counts and sequences) used in the different ritual ceremonies versus the modern welcome dance? Evidence needed: https://en.wikipedia.org/wiki/Magunatip"
+    ]
+  },
+  "id": "atlas:magunatip-sabah",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Magunatip",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "ebf4cc7d6829ef2c",
+      "next_evidence": "https://en.wikipedia.org/wiki/Magunatip",
+      "question": "What are the specific footwork patterns (counts and sequences) used in the different ritual ceremonies versus the modern welcome dance?",
+      "source": "https://en.wikipedia.org/wiki/Magunatip",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material, the specific 'steps' mentioned in the profile need to be broken down into counts."
+    }
+  ],
+  "research_file": "research_results/magunatip-sabah.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "magunatip-sabah",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Magunatip",
+    "https://www.wikidata.org/wiki/Q7447200"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

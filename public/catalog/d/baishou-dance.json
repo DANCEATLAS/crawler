@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "baishou-dance",
  "name": "Baishou Dance",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -12,16 +12,20 @@
   "name": "Baishou Dance",
   "country": "China",
   "country_code": "CN",
+  "flag_emoji": "🇨🇳",
   "region": "East Asia",
+  "family": "ritual-sacred",
   "era": "Song dynasty / ~1000 years ago",
-  "tagline": "Tujia hand-waving dance honoring ancestors",
-  "profile": "The Baishou Dance (摆手舞, baishouwu, 'hand-waving dance') is a group ritual dance of the Tujia people of Xiangxi, Hunan. Per English Wikipedia, 'It originates from an ancestor worship ceremony and dates back nearly 1,000 years ago, according to the broken stele in the Temple of Eight Clan Leaders (Qing Dynasty) and the county annals.' It uses 70 ritual gestures to represent war, farming, hunting, courtship and other aspects of traditional life, accompanied by gongs and drums. Per the Department of Culture and Tourism of Hunan Province, 'Grand Baishou is performed by over 1,000 dancers when offering sacrifices to the ancestors of the whole group.'",
-  "insight": "It is one of China's oldest continuous folk dances and a key carrier of Tujia history, recognized as national intangible cultural heritage (Hunan provincial government).",
+  "tagline": "Tujia ritual group dance of seventy hand-waving gestures",
+  "profile": "The Baishou Dance (baishouwu) is an ancient ritual group dance of the Tujia ethnic minority in central China, particularly across Xiangxi in Hunan province and Youyang. Traceable nearly 1,000 years according to a Qing dynasty broken stele in the Temple of Eight Clan Leaders, the dance grew out of communal ancestor worship ceremonies. Dancers use seventy distinct ritual gestures accompanied by gongs, drums, and responsive singing to reenact warfare, slash-and-burn farming, hunting, fishing, and courtship. Performances take place on open level ground, ranging from clan-level rites to grand assemblies gathering upwards of a thousand dancers.",
+  "insight": "On October 3, 2010, exactly 100,180 dancers gathered across 42 locations in Youyang to perform the Tujia hand-waving ritual simultaneously for thirteen minutes.",
   "aliases": [
    "Baishouwu",
    "摆手舞",
    "Hand-waving Dance",
-   "Youyang Baishou Dance"
+   "Youyang Baishou Dance",
+   "Danse Baishou",
+   "Tujia Baishou Dance"
   ],
   "related": [
    "Maogusi Dance",
@@ -30,7 +34,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Baishou_Dance",
-   "http://whhlyt.hunan.gov.cn/whhlyt/english/Culture/IntangibleCulturalHeritage/202206/t20220609_25442116.html"
+   "http://whhlyt.hunan.gov.cn/whhlyt/english/Culture/IntangibleCulturalHeritage/202206/t20220609_25442116.html",
+   "https://www.wikidata.org/wiki/Q4848686",
+   "https://fr.wikipedia.org/wiki/Danse_Baishou"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Baishou_Dance",
   "wikidata_qid": "Q4848686",
@@ -47,10 +53,20 @@
   ],
   "lat": 28.9,
   "lng": 109.7,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-20T16:08:55Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Baishou Dance, known natively as baishouwu, is a historic communal tradition cultivated by the Tujia people of central China. Embedded deeply in the valleys of Xiangxi Tujia-Miao Autonomous Prefecture—notably within Longshan, Baojing, and Yongshun counties—as well as the neighboring Youyang autonomous county, the tradition serves as a living repository of collective ethnic memory. According to local county annals and the broken stele preserved in the Qing dynasty Temple of Eight Clan Leaders, its foundational ancestral worship ceremonies date back nearly one thousand years. Over centuries, these rituals evolved into an expansive expressive system that synthesizes movement, vocal invocation, percussion, and theatrical storytelling.\n\nAt the structural core of the Baishou Dance are seventy codified ritual gestures that methodically recount the historical trajectory and survival of the Tujia people. The choreography represents the creation of the world, human reproduction, and lineage migration alongside critical subsistence activities such as slash-and-burn cultivation, sericulture, weaving, hunting, and fishing. Dancers form expansive spatial patterns on open level ground, moving with postures that balance physical force with aesthetic freedom. Physical technique emphasizes grounded dynamics: dancers bend their knees deeply, execute sharp turns, shake, and lower their centers of gravity while synchronizing their strides with flowing upper-body waves. Basic motifs vary between waving a single hand, coordinating both hands together, waving while traversing in circles, or locking upper-body swings directly into stepped footwork patterns.\n\nThe dance exists in two distinct ritual magnitudes. Small-scale baishou is enacted within localized kin groups, offering sacrifices to ancestors sharing a single family name. By contrast, the grand baishou expands into a massive inter-community ceremony honoring the collective progenitors of the entire Tujia people. In these grand assemblies, more than a thousand participants dance in precise synchrony while watched by over ten thousand spectators. The sheer communal scale of the tradition was demonstrated internationally on October 3, 2010, when 100,180 participants across 42 distinct locations in Youyang danced concurrently for thirteen minutes to secure an official Guinness World Record.\n\nMusically, the dance is powered by an acoustic dialogue between percussion and the human voice. A metallic gong and a skin drum set the metrical pulse, providing an unyielding rhythmic anchor across open ceremonial courtyards. Vocal music is arranged around a starting song answered by communal baishou songs, shifting flexibly to mirror the shifting themes and physical demands of the choreography. As participants chant narratives of warfare, legend, and courtship, the performance operates simultaneously as sacred offering, kinetic archive, and civic celebration.",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Originates from Tujia ancestor worship ceremonies and involves sacred ancestral offerings. It is traditionally performed between the third and fifteenth days of the first lunar month.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
@@ -64,6 +80,130 @@
    "dragon-dance"
   ]
  },
- "fingerprint": "147f5caf57a21aab",
- "updated": "2026-12-14"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Baishou Dance originates from Tujia ancestor worship ceremonies. According to county annals and a broken stele standing in the Qing Dynasty Temple of Eight Clan Leaders, the tradition dates back nearly 1,000 years, with historical roots spanning at least five centuries of continuous documentation.",
+   "how_it_is_danced": "The dance is performed on level ground using 70 ritual gestures that depict creation, reproduction, migration, warfare, hunting, fishing, sericulture, weaving, slash-and-burn cultivation, courtship, and daily life. Dancers move with power and freedom, featuring bent knees, turning, shaking, and lowering the body. Movements include waving one hand, waving two hands, waving hands while circling around, or coordinating hand waves with foot movements.",
+   "music_and_instruments": "Accompaniment incorporates vocal singing and percussion instruments, specifically drum and gong. The vocal framework includes a starting song followed by baishou songs, which adapt flexibly in response to the specific narrative content and movements of the dancers.",
+   "costume_and_setting": "Performances take place outdoors on level ground, particularly in open fields or ceremonial courtyards. The ritual is traditionally staged from the third to the fifteenth day of the first lunar month.",
+   "occasions_and_meaning": "Baishou serves as a collective sacrifice to ancestors. It is classified into two formats: small-scale baishou, performed for ancestors sharing the same family name, and grand baishou, performed by over 1,000 dancers for the shared ancestors of the entire Tujia nationality before audiences exceeding 10,000 spectators.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "The dance is prominent across Hunan province within Longshan county, Baojing county, and Yongshun county in the Xiangxi Tujia-Miao Autonomous Prefecture, as well as in Youyang Tujia and Miao Autonomous County.",
+   "lineage": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "The Baishou Dance is a traditional group dance of the Tujia ethnic minority dating back hundreds of years.",
+    "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+   },
+   {
+    "text": "The dance contains 70 ritual gestures representing warfare, agriculture, hunting, and courtship.",
+    "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+   },
+   {
+    "text": "County annals and an ancient stone stele indicate the ancestral worship rites date back nearly one thousand years.",
+    "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+   },
+   {
+    "text": "The tradition is popularly staged during the first month of the lunar calendar in western Hunan.",
+    "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+   },
+   {
+    "text": "Grand baishou events involve over one thousand performers and more than ten thousand onlookers.",
+    "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+   },
+   {
+    "text": "Movement technique emphasizes bent knees, turns, body lowering, shaking, and hand waving.",
+    "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+   },
+   {
+    "text": "Musical accompaniment consists of vocal songs together with drums and gongs.",
+    "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+   },
+   {
+    "text": "A Guinness World Record was set in Youyang in 2010 when over one hundred thousand participants danced simultaneously.",
+    "source": "https://fr.wikipedia.org/wiki/Danse_Baishou"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 8,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific metrical signature, rhythmic time values, and musical BPM are not documented in the sources.",
+   "Specific named masters or historical choreographers are not detailed in the sources.",
+   "Comprehensive step-by-step breakdown of each of the 70 distinct individual gestures is absent from the sources."
+  ],
+  "confidence": 0.85,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "drum",
+    "gong"
+   ],
+   "vocal_style": "Vocal accompaniment including a starting song and flexible baishou songs.",
+   "musical_form": "Flexible call-and-response vocal structure alternating with or supported by drum and gong rhythms.",
+   "mood_keywords": [
+    "powerful",
+    "ceremonial",
+    "communal",
+    "sacred"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The sonic texture is driven by the resonant strike of gongs and drums, creating a rhythmic pulse on open ground. Voices lead with an introductory starting song that develops into responsive baishou singing, shifting dynamically to match dramatic shifts between war, farming, and ancestral reverence."
+  },
+  "episode_brief": {
+   "title_hook": "Seventy Gestures for a Thousand Ancestors",
+   "logline": "On the mountain terraces of Xiangxi, an entire community bends their knees to the boom of bronze gongs, retelling a thousand years of Tujia survival through rhythmic hand-waving.",
+   "beats": [
+    "Open on the broken stele in the Qing Dynasty Temple of Eight Clan Leaders in Xiangxi, where stone engravings trace a millennium of ritual lineage.",
+    "The resonance of a single bronze gong breaks the morning silence on a dirt courtyard as villagers gather between the third and fifteenth day of the first lunar month.",
+    "An elder strikes up the starting song, answered in chorus by the village as lines form on level ground.",
+    "Dancers bend their knees and initiate the single and double hand-waving steps, reenacting slash-and-burn farming, fishing, and sericulture.",
+    "Contrast small-scale domestic lineage dances with archival records of the 100,180-person gathering in Youyang, illustrating the grand baishou scale.",
+    "Conclude with over a thousand dancers circling together, their bodies lowering and shaking in unison as drums echo against the valley."
+   ],
+   "visual_motifs": [
+    "Carved characters on weathered Qing dynasty stone steles.",
+    "Concentric circles of hundreds of dancers moving on flat earth courtyards.",
+    "Hands swinging rhythmically against drumheads and gong plates."
+   ],
+   "music_cue": "An unadorned pulse of a skin drum and bronze gong leading into a solo vocal call, swiftly answered by a full chorus."
+  },
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-20T16:08:55Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 4,
+  "of": 6,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ]
+ },
+ "teaching_withheld": "Originates from Tujia ancestor worship ceremonies and involves sacred ancestral offerings. It is traditionally performed between the third and fifteenth days of the first lunar month.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 9,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/baishou-dance.json"
+ },
+ "fingerprint": "7a2b746b3d62625c",
+ "updated": "2026-12-20"
 }

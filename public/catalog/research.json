@@ -3,31 +3,31 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 144,
-  "read": 120,
+  "read": 124,
   "next": 6,
   "waiting": 4,
-  "thin": 14,
+  "thin": 10,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
   "owner_read": 61,
   "papers": 75,
   "papers_shown": 75,
-  "findings_checked": 557,
+  "findings_checked": 571,
   "searches": 58,
-  "searches_asked": 39
+  "searches_asked": 40
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "online_dance_learning",
-  "teacher_enthusiasm",
-  "self_compassion",
-  "human_tutoring",
-  "adaptive_tutors",
-  "virtual_coaches"
+  "mentoring",
+  "peer_tutoring_of_movement",
+  "life_skills_that_transfer",
+  "movement_direction",
+  "laban_movement_analysis",
+  "emotion_in_the_body"
  ],
  "groups": [
   {
@@ -560,7 +560,7 @@
     {
      "key": "peer_tutoring_of_movement",
      "name": "peer tutoring of movement",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "teach_back",
       "error_correction"
@@ -624,7 +624,7 @@
     {
      "key": "life_skills_that_transfer",
      "name": "life skills that transfer",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "method_made_visible",
       "long_road"
@@ -694,7 +694,7 @@
     {
      "key": "movement_direction",
      "name": "movement direction",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "character_and_attitude",
       "reason_for_the_movement"
@@ -704,7 +704,7 @@
     {
      "key": "laban_movement_analysis",
      "name": "laban movement analysis",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "reason_for_the_movement",
       "imagery"
@@ -908,7 +908,7 @@
     {
      "key": "emotion_in_the_body",
      "name": "emotion in the body",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "character_and_attitude",
       "feel_and_groove"
@@ -3461,13 +3461,13 @@
     {
      "key": "online_dance_learning",
      "name": "online dance learning",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "split_screen",
       "mirror_view",
       "social_connection"
      ],
-     "on": "2026-11-24"
+     "on": "2026-12-20"
     }
    ]
   },
@@ -5242,11 +5242,60 @@
     {
      "key": "teacher_enthusiasm",
      "name": "teacher enthusiasm",
-     "state": "next",
+     "state": "read",
      "tags": [
       "fun_and_energy"
      ],
-     "on": "2026-11-26"
+     "on": "2026-12-20",
+     "principle": "Teacher enthusiasm and motivation directly boost student engagement, motivation, and achievement.",
+     "for_the_teacher": [
+      "Project high energy, visible passion, and genuine excitement during your video lessons to keep learners motivated."
+     ],
+     "findings": [
+      {
+       "finding": "Individual teacher willingness and teaching skills are mainly responsible for pupils' interest in the course and the quality of teaching.",
+       "quote": "Overall, individual teacher willingness and teaching skills were mainly responsible for the quality of teaching, the variety of educational methods used in classrooms and pupils' interest in the course.",
+       "source": "https://europepmc.org/article/MED/15482627"
+      },
+      {
+       "finding": "Changes in pupils' knowledge and recall are related to teacher enthusiasm.",
+       "quote": "Changes in pupils' knowledge and recall of the course were related to teacher enthusiasm but also to researcher intervention.",
+       "source": "https://europepmc.org/article/MED/15482627"
+      },
+      {
+       "finding": "Aggregated teacher enthusiasm is positively related to intrinsic motivation and negatively related to amotivation and cheating.",
+       "quote": "Aggregated teacher enthusiasm was positively related to intrinsic motivation, negatively related to amotivation, and not related to extrinsic motivation.",
+       "source": "https://europepmc.org/article/MED/25873903"
+      },
+      {
+       "finding": "Teacher enthusiasm shows additive effects on student motivation and achievement.",
+       "quote": "A MANOVA revealed additive effects due to enthusiasm and text type on motivation and achievement, but no interaction.",
+       "source": "https://europepmc.org/article/MED/35707667"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/15482627",
+       "title": "Nutrition education and Mediterranean diet: exploring the teaching process of a school-based nutrition and media education project in Cretan primary schools",
+       "authors": "Kafatos I, Peponaras A, Linardakis M, Kafatos A.",
+       "year": "2004",
+       "journal": "Public health nutrition"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/25873903",
+       "title": "Teacher enthusiasm: a potential cure of academic cheating",
+       "authors": "Orosz G, Tóth-Király I, Bőthe B, Kusztor A, Kovács ZÜ, Jánvári M.",
+       "year": "2015",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/35707667",
+       "title": "Effects of Teacher Enthusiasm and Type of Text on the Motivation and Achievement of Schoolchildren",
+       "authors": "Valentín A, Mateos PM, González-Tablas MM, López E.",
+       "year": "2022",
+       "journal": "Frontiers in psychology"
+      }
+     ]
     },
     {
      "key": "need_supportive_teaching",
@@ -6154,12 +6203,41 @@
     {
      "key": "self_compassion",
      "name": "self compassion",
-     "state": "next",
+     "state": "read",
      "tags": [
       "rest_and_kindness",
       "normalise_mistakes"
      ],
-     "on": "2026-11-26"
+     "on": "2026-12-20",
+     "principle": "Self-compassion involves treating oneself with warmth, recognizing shared human struggles, and observing negative emotions with mindful awareness rather than harsh self-criticism.",
+     "for_the_teacher": [
+      "Remind learners that making mistakes is a normal part of the shared human experience when they struggle with a difficult step."
+     ],
+     "findings": [
+      {
+       "finding": "Self-compassion comprises self-kindness, common humanity, and mindfulness.",
+       "quote": "American psychologist Kristin Neff has defined self-compassion as being composed of three main elements – self-kindness, common humanity, and mindfulness.",
+       "source": "https://en.wikipedia.org/wiki/Self-compassion"
+      },
+      {
+       "finding": "Self-kindness means being warm toward oneself during personal shortcomings instead of resorting to self-criticism.",
+       "quote": "Self-kindness: Self-compassion entails being warm towards oneself when encountering pain and personal shortcomings, rather than ignoring them or hurting oneself with self-criticism.",
+       "source": "https://en.wikipedia.org/wiki/Self-compassion"
+      },
+      {
+       "finding": "Common humanity involves recognizing that personal failure is a shared human experience rather than isolating.",
+       "quote": "Common humanity: Self-compassion also involves recognizing that suffering and personal failure is part of the shared human experience rather than isolating.",
+       "source": "https://en.wikipedia.org/wiki/Self-compassion"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Self-compassion",
+       "title": "Self-compassion",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
     },
     {
      "key": "embarrassment_and_body_image",
@@ -6389,39 +6467,131 @@
     {
      "key": "human_tutoring",
      "name": "human tutoring",
-     "state": "next",
+     "state": "read",
      "tags": [
       "checks_in",
       "regression",
       "progression"
      ],
-     "on": "2026-11-27"
+     "on": "2026-12-20",
+     "principle": "One-to-one tutoring using mastery learning achieves exceptional student performance, and modeling expert human tutoring practices in digital systems yields significant learning gains.",
+     "for_the_teacher": [
+      "Ensure learners achieve mastery on current steps before allowing them to move on to harder material.",
+      "Engage directly with the learner's specific thoughts, questions, and misconceptions in real time."
+     ],
+     "findings": [
+      {
+       "finding": "Students receiving one-to-one tutoring combined with mastery learning techniques performed significantly better than students in traditional classrooms.",
+       "quote": "the average student tutored one-to-one using mastery learning techniques performed two standard deviations better than students educated in a classroom environment",
+       "source": "https://en.wikipedia.org/wiki/Bloom%27s_2_sigma_problem"
+      },
+      {
+       "finding": "Intelligent tutoring systems explicitly modeled on expert human tutors produce positive effects on immediate and delayed tests.",
+       "quote": "Analysis using logistic mixed-effects modeling indicates significant positive effects on the immediate post-test for the ITS (d =.71) and human tutors (d =.66)",
+       "source": "https://arxiv.org/abs/2504.16132"
+      },
+      {
+       "finding": "Mastery learning requires learners to attain a set level of prerequisite understanding before progressing to subsequent topics.",
+       "quote": "students must achieve a level of mastery (e.g., 90% on a knowledge test) in prerequisite knowledge before moving forward to learn subsequent information on a topic",
+       "source": "https://en.wikipedia.org/wiki/Bloom%27s_2_sigma_problem"
+      },
+      {
+       "finding": "Conversational tutoring systems can simulate effective human tutoring by actively engaging with students' thoughts and misconceptions in real time.",
+       "quote": "conversational tutors hold the potential to simulate high-quality human tutoring by engaging with students' thoughts, questions, and misconceptions in real time.",
+       "source": "https://arxiv.org/abs/2602.19303"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Bloom%27s_2_sigma_problem",
+       "title": "Bloom's 2 sigma problem",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://arxiv.org/abs/2504.16132",
+       "title": "Efficacy of a Computer Tutor that Models Expert Human Tutors",
+       "authors": "Andrew M. Olney, Sidney K. D'Mello, Natalie Person, Whitney Cade, Patrick Hays, Claire W. Dempsey, Blair Lehman, Betsy Williams, Art Graesser",
+       "year": "2025",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2602.19303",
+       "title": "The Path to Conversational AI Tutors: Integrating Tutoring Best Practices and Targeted Technologies to Produce Scalable AI Agents",
+       "authors": "Kirk Vanacore, Ryan S. Baker, Avery H. Closser, Jeremy Roschelle",
+       "year": "2026",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
+     ]
     },
     {
      "key": "adaptive_tutors",
      "name": "adaptive tutors",
-     "state": "next",
+     "state": "read",
      "tags": [
       "checks_in",
       "regression",
       "progression"
      ],
-     "on": "2026-11-27"
+     "on": "2026-12-20",
+     "principle": "Intelligent tutoring systems replicate the benefits of personalized instruction by adapting dynamically to learners' responses, knowledge structures, and needs.",
+     "for_the_teacher": [
+      "Adapt your feedback and instruction dynamically based on whether the learner's response is correct and the specific type of mistake they make."
+     ],
+     "findings": [
+      {
+       "finding": "Intelligent tutoring systems provide immediate and customized instruction or feedback to learners without requiring intervention from a human teacher.",
+       "quote": "An intelligent tutoring system (ITS) is a computer system that imitates human tutors and aims to provide immediate and customized instruction or feedback to learners, usually without requiring intervention from a human teacher.",
+       "source": "https://en.wikipedia.org/wiki/Intelligent_tutoring_system"
+      },
+      {
+       "finding": "Advanced tutoring frameworks adapt the granularity of their scaffolding based on hierarchical knowledge organizations that align with skill composition.",
+       "quote": "This organization also aligns well with the compositional nature of skills. We leverage the latter to create tutors that can adapt the granularity of their scaffolding.",
+       "source": "https://arxiv.org/abs/2405.14716"
+      },
+      {
+       "finding": "Students using adaptive tutorials achieve significantly higher assessment scores and report better engagement compared to standard resources.",
+       "quote": "In both arms of the trial, the group using adaptive tutorials obtained significantly higher assessment scores than controls. Furthermore, students indicated significantly better engagement with adaptive tutorials than the Web resource",
+       "source": "https://europepmc.org/article/MED/26292916"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Intelligent_tutoring_system",
+       "title": "Intelligent tutoring system",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://arxiv.org/abs/2405.14716",
+       "title": "HTN-Based Tutors: A New Intelligent Tutoring Framework Based on Hierarchical Task Networks",
+       "authors": "Momin N. Siddiqui, Adit Gupta, Jennifer M. Reddig, Christopher J. MacLellan",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/26292916",
+       "title": "Adaptive Tutorials Versus Web-Based Resources in Radiology: A Mixed Methods Comparison of Efficacy and Student Engagement",
+       "authors": "Wong V, Smith AJ, Hawkins NJ, Kumar RK, Young N, Kyaw M, Velan GM.",
+       "year": "2015",
+       "journal": "Academic radiology"
+      }
+     ]
     },
     {
      "key": "virtual_coaches",
      "name": "virtual coaches",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "checks_in",
       "reason_to_return"
      ],
-     "on": "2026-11-28"
+     "on": "2026-12-20"
     },
     {
      "key": "mentoring",
      "name": "mentoring",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "own_story",
       "long_road"
@@ -9755,6 +9925,6 @@
    ]
   }
  ],
- "fingerprint": "13b1e915eccd52f7",
- "updated": "2026-12-19"
+ "fingerprint": "5992d9d9f3e2d100",
+ "updated": "2026-12-20"
 }

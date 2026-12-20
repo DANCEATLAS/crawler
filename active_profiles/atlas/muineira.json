@@ -1,13 +1,140 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Uncontrolled high jumping on slippery floors",
+          "Complex rapid footwork sequences"
+        ],
+        "counts": "Count '1-2-3, 4-5-6' or step on '1' and '4'.",
+        "duration_minutes": "20",
+        "game_version": "Mill-stone Freeze: Children circle during the paseo promenade, and when the piper plays a flourish or an aturuxo sounds, everyone must leap and freeze in a balanced punto pose."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps (saltos)",
+          "Rapid pivoting",
+          "High leg kicks"
+        ],
+        "counts": "Counts 1 and 4 in 6/8 meter (one step per compound beat).",
+        "seated_version": "Perform the rhythmic punto taps with alternating feet from a sturdy chair, marking the 6/8 accents while clapping or playing rhythm sticks.",
+        "standing_version": "Execute gentle walking paseos along a flat line or circle, stepping on counts 1 and 4 of the 6/8 bar with hand support nearby.",
+        "tempo_and_range": "Reduce the tempo to a moderate walking pace; minimize step reach to within hip-width."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure jumps land precisely on percussion strikes of the tamboril and bombo rather than drifting across subdivisions.",
+          "source": "https://en.wikipedia.org/wiki/Mui%C3%B1eira"
+        },
+        {
+          "description": "Distinguish choreographic paseos (promenades) from stationary puntos (step variations), maintaining clear transition boundaries between coplas and vueltas.",
+          "source": "https://es.wikipedia.org/wiki/Muñeira"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Execute the punto: perform stationary rhythmic footwork matching the 6/8 cadence before transitioning on musical cues.",
+          "source": "https://es.wikipedia.org/wiki/Muñeira"
+        },
+        {
+          "description": "Execute the paseo: move through circular or parallel space using walking promenade steps.",
+          "source": "https://es.wikipedia.org/wiki/Muñeira"
+        },
+        {
+          "description": "Synchronize vertical jumps (saltos) directly with the snare tamboril and bass bombo drum beats.",
+          "source": "https://en.wikipedia.org/wiki/Mui%C3%B1eira"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Lower-body agility and cardiovascular endurance for sustained fast-tempo jumping in 6/8 meter.",
+          "source": "https://en.wikipedia.org/wiki/Mui%C3%B1eira"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Performers dance in circle formations or in sets of parallel threes during fiestas and exhibitions.",
+          "source": "https://en.wikipedia.org/wiki/Mui%C3%B1eira"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic stepping sequences called puntos executed in place with accents on the beat, interspersed with synchronized jumps and smooth travelling steps during paseos",
+      "formation_and_space": "Dancers arrange themselves in a circle or in parallel lines of three, shifting between stationary footwork and spatial progression along circular or linear paths",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Jumps (saltos) performed from upright stance, landing synchronized with the percussion accompaniment",
+      "partnering": "Social interaction expressing gallantry and playful competition, executed either within circular groups or opposite partners in parallel threes",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Stationary rhythmic footwork combination displaying timing and foot agility",
+          "name": "Punto"
+        },
+        {
+          "description": "Travelling promenading step linking complex footwork phrases",
+          "name": "Paseo"
+        },
+        {
+          "description": "Synchronized jump executed in coordination with percussive drum accents",
+          "name": "Salto"
+        }
+      ],
+      "tempo_feel": "Fast, bouncy, and driving",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Gaita gallega (tumbal, grileira, redonda)",
+        "Tamboril",
+        "Bombo",
+        "Pandeireta",
+        "Pandeiro",
+        "Ferriños",
+        "Charrasco",
+        "Cunchas"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "lively",
+        "playful",
+        "expressive",
+        "syncopated",
+        "jubilant"
+      ],
+      "musical_form": "Alternation of coplas (verses) and vueltas (choruses/returns)",
+      "reference_recordings": [
+        {
+          "artist": "Carlos Núñez with The Chieftains",
+          "title": "Muiñeira de Chantada"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Muiñeira de Lugo"
+        }
+      ],
+      "rhythm_pattern": "Lively compound duple pulse with syncopation, dotted motifs, and shifted regional accents",
+      "sound_description": "A driving 6/8 rhythm propelled by gut-snared tamboril rolls and heavy bass bombo strikes, accompanied by shaken pandeiretas and clicking scallop shells (cunchas). Over this rhythmic engine, the gaita bagpipe leads rapid, ornament-rich melodic phrases that alternate with sung couplets and piercing aturuxo cries.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Coplas alternating with instrumental bagpipe melodies, punctuated by the aturuxo (a high-pitched, sustained, high-intensity vocal cry)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Punto: execute in-place rhythmic stepping patterns accented to the 6/8 meter",
+        "Salto: perform synchronized vertical jumps timed to the percussion strikes of the bombo and tamboril",
+        "Paseo: transition into continuous travelling walking steps along circular or linear floor pathways"
+      ],
+      "formation": "Circles or parallel sets of three dancers",
+      "level_notes": "Beginners master the alternation between travelling paseos and stationary puntos before adding jumps and improvisational flourishes.",
+      "rhythm": "Lively 6/8 meter, with syncopated and dotted variations and displaced accents in local varieties"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6dd4b74f51123e9630ab9f5a3d607bfabc3e0395088efa99ce74ac3e7ab01cb1",
+  "fingerprint": "0115353ca476b0c78a1589d67edaab5e3627e15db29515f9a4a2ce1ee23556c1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +142,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "Investigate: What specific step variations differentiate regional muiñeiras across Galicia, western Asturias, and border zones of León and Zamora? Evidence needed: Consult regional Galician and Asturian ethnographic dance manuals detailing local footwork lexicons."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +159,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact arm positions, hand postures, and torso alignments used during Galician muiñeira puntos? Evidence needed: Review archival video footage of traditional dancers, such as 'Muiñeira de Chantada' or 'Muiñeira de Fraga' cited in the sources."
     ]
   },
   "id": "atlas:muineira",
@@ -45,7 +171,26 @@
   ],
   "music_options": [],
   "name": "Muiñeira",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7774883c69cbd5bb",
+      "next_evidence": "Review archival video footage of traditional dancers, such as 'Muiñeira de Chantada' or 'Muiñeira de Fraga' cited in the sources.",
+      "question": "What are the exact arm positions, hand postures, and torso alignments used during Galician muiñeira puntos?",
+      "source": "https://en.wikipedia.org/wiki/Mui%C3%B1eira",
+      "status": "candidate_unreviewed",
+      "why_needed": "The written encyclopedic sources specify footwork phases (puntos, paseos, saltos) but do not describe arm carriage or upper body mechanics required for complete instructional modeling."
+    },
+    {
+      "domain": "research",
+      "id": "ac42f85800f59bb5",
+      "next_evidence": "Consult regional Galician and Asturian ethnographic dance manuals detailing local footwork lexicons.",
+      "question": "What specific step variations differentiate regional muiñeiras across Galicia, western Asturias, and border zones of León and Zamora?",
+      "source": "https://es.wikipedia.org/wiki/Muñeira",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note that the dance is subject to highly varied local interpretation and time signature shifts, but do not provide detailed technical breakdowns of local styles."
+    }
+  ],
   "research_file": "research_results/muineira.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +202,11 @@
   },
   "slug": "muineira",
   "sources": [
-    "https://en.wikipedia.org/wiki/Muiñeira"
+    "https://en.wikipedia.org/wiki/Mui%C3%B1eira",
+    "https://www.wikidata.org/wiki/Q1550501",
+    "https://es.wikipedia.org/wiki/Muñeira",
+    "https://fr.wikipedia.org/wiki/Muiñeira",
+    "https://de.wikipedia.org/wiki/Muiñeira"
   ],
   "state": "researching",
   "video_evidence": []

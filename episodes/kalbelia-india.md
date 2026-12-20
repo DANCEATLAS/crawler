@@ -1,6 +1,6 @@
 # Kalbelia — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Serpentine undulation of the torso and arms
 NARRATION: Step 2: Slow circular walking to establish the rhythm
 NARRATION: Footwork from the sources: Fast, rhythmic stepping that transitions into rapid pivots on the balls of the feet.
 NARRATION: Drill: Isolated wrist circles
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -144,6 +144,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires extreme spinal flexibility and balance during high-speed rotation.
+NARRATION: Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer.
 MUSIC: silence
@@ -191,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Acrobatic floor work or backbends (advanced)
 NARRATION: Drill: Basic rhythmic stomping
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -216,6 +217,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires extreme spinal flexibility and balance during high-speed rotation.
+NARRATION: Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer.
 MUSIC: silence
@@ -264,7 +266,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Rapid stationary spinning (chakkars) to flare the skirt
 NARRATION: Step 2: Acrobatic floor work or backbends (advanced)
 NARRATION: Drill: Spotting technique for rotation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -289,6 +291,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires extreme spinal flexibility and balance during high-speed rotation.
+NARRATION: Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer.
 MUSIC: silence
@@ -334,9 +337,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: catch the downbeat on a song; mantn el tiempo; make strong arms; energa en todos tus deditos
+Common mistakes the studied teachers name: jumping up and down instead of keeping weight on the earth
 
 Sources (5): https://en.wikipedia.org/wiki/Kalbelia; https://www.wikidata.org/wiki/Q6351763; https://fr.wikipedia.org/wiki/Kalbelia; https://ich.unesco.org/en/RL/00340; https://archive.org/details/celebrationoflif0000pani

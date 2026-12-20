@@ -35,13 +35,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Limbo_(dance)",
   "wikidata_qid": "Q1756379",
   "unesco": false,
-  "hero_video_youtube_id": "UK7yzgVpnDA",
+  "hero_video_youtube_id": "UU0UDTAIFAA",
   "video_stack": [
    {
-    "youtube_id": "UK7yzgVpnDA",
+    "youtube_id": "UU0UDTAIFAA",
     "role": "hero",
-    "title": "NATURE(네이처) \"LIMBO! (넘어와)\" M/V (Performance Ver.)",
-    "channel": "NATURE OFFICIAL",
+    "title": "Swing Inc: Third Place at The National Dance Association of TT Limbo Competition",
+    "channel": "CehTV",
+    "hd": true
+   },
+   {
+    "youtube_id": "xwMskit5ttI",
+    "role": "rendition",
+    "title": "limber limbo dancers using bodies as stick in Trinidad",
+    "channel": "Carole Terwilliger Meyers",
     "hd": true
    }
   ],
@@ -124,10 +131,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-19T17:05:16Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-20T17:02:20Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -405,7 +412,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -417,10 +424,6 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -428,14 +431,17 @@
   "ritual_context": true
  },
  "episodes": {
-  "status": "draft",
+  "status": "complete",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 1,
+  "gaps": 0,
   "runtime_min": 50,
   "polished": false,
+  "languages": [
+   "es"
+  ],
   "file": "episodes/limbo-dance.json"
  },
- "fingerprint": "974c77cc5430a851",
- "updated": "2026-12-19"
+ "fingerprint": "67d472d1bd224ac1",
+ "updated": "2026-12-20"
 }

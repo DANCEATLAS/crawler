@@ -1,0 +1,142 @@
+{
+ "slug": "ukrainian-dance",
+ "version": 4,
+ "fingerprint": "516a831df8bba34e",
+ "asked_at": "2026-12-20T17:51:58Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ukrainian_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danza_ucraniana",
+   "kind": "encyclopedia",
+   "chars": 5365
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_en_Ukraine",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://archive.org/details/GAT_2012022901",
+   "kind": "book",
+   "chars": 3313
+  },
+  {
+   "url": "https://archive.org/details/SGE_1977060101",
+   "kind": "book",
+   "chars": 1101
+  },
+  {
+   "url": "https://archive.org/details/SGE_1977051801",
+   "kind": "book",
+   "chars": 1093
+  },
+  {
+   "url": "https://doi.org/10.31866/2616-7646.2.2018.154367",
+   "kind": "study",
+   "chars": 2219,
+   "index": "doaj",
+   "title": "Pages of the Creative Biography of Eduard Butynets"
+  },
+  {
+   "url": "https://doi.org/10.31866/2616-7646.2.2.2019.188815",
+   "kind": "study",
+   "chars": 1797,
+   "index": "doaj",
+   "title": "Ukrainian Ballets as Ethnomarkers"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Ukrainian dance primarily refers to traditional folk dances of Ukrainians as an ethnic group as well as dances of other ethnic groups within Ukraine.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ukrainian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dance has been performed in present-day Ukraine since at least the third millennium BC based on Trypillian clay vessel depictions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ukrainian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Vasyl Verkhovynets published Theory of Ukrainian Folk Dance in 1919, establishing standardized steps and stage methodologies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ukrainian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pavlo Virsky and Mykola Bolotov founded the State Folk Dance Ensemble of the Ukrainian SSR in 1937.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ukrainian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Hopak is the most representative Ukrainian dance, originating as an improvised solo male dance of competition.",
+   "stands_on": "https://es.wikipedia.org/wiki/Danza_ucraniana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Edmonton-based company Shumka reflects Ukrainian-Canadian identity through the art of Ukrainian dance.",
+   "stands_on": "https://archive.org/details/GAT_2012022901",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Chaban Ukrainian Dance Ensemble of Regina brought its varied repertoire of traditional and folk dance to Edmonton.",
+   "stands_on": "https://archive.org/details/SGE_1977051801",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Ukrainian_dance",
+   "quote": "The early Hopak and Kozachok developed as social dances in the areas surrounding the River Dnieper",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Danse_en_Ukraine",
+   "quote": "Les premiers gopaks et kazatchoks se sont développés en tant que danses sociales dans les zones entourant le fleuve Dniepr",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

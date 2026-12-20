@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ura",
  "name": "Ura",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CK"
@@ -77,6 +77,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "review",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-20T16:41:08Z",
+  "pipeline_version": "v3.3",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "The 'ura is described as a Polynesian sacred ritual.",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -85,23 +92,6 @@
     "camera_ok"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "3FX0PqatzDk",
-    "title": "ADULT BEGINNERS | 'URA VIVIKI / FA'ARAPU TUTORIAL + TRAINING | COOK ISLAND/TAHITIAN FITNESS | 25MINS",
-    "channel": "Lady L Fitness",
-    "level": "beginner",
-    "pos": 6,
-    "neg": 0,
-    "ratio": 6.0,
-    "evidence": [
-     "Thanks your a great teacher!",
-     "Thank you so much for the joy that you provide! This was such a fun experience and having you as a teacher was a major part of it. Much love 💓",
-     "Could you please create a playlist of belly dance routines focused on hip movements? I would really appreciate your help with this. Thank you so much!"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "otea",
    "hula",
@@ -109,192 +99,26 @@
    "haka"
   ]
  },
- "lessons": [
-  {
-   "youtube_id": "3FX0PqatzDk",
-   "url": "https://www.youtube.com/watch?v=3FX0PqatzDk",
-   "title": "ADULT BEGINNERS | 'URA VIVIKI / FA'ARAPU TUTORIAL + TRAINING | COOK ISLAND/TAHITIAN FITNESS | 25MINS",
-   "channel": "Lady L Fitness",
-   "analysed_on": "2026-11-24",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "the teacher does not use a formal counting scheme, instead u",
-   "parts": [
-    {
-     "t": "0:01",
-     "seconds": 1,
-     "segment": "intro",
-     "note": "Welcome and disclaimer"
-    },
-    {
-     "t": "0:28",
-     "seconds": 28,
-     "segment": "context",
-     "note": "Introduction to the dance steps"
-    },
-    {
-     "t": "2:30",
-     "seconds": 150,
-     "segment": "breakdown",
-     "note": "Step-by-step breakdown of hip circles"
-    },
-    {
-     "t": "6:50",
-     "seconds": 410,
-     "segment": "breakdown",
-     "note": "Transition to faster hip movements"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Takapini",
-     "description": "Slow hip circles with feet hip-width apart"
-    },
-    {
-     "name": "Ura Viviki",
-     "description": "Fast hip circles with feet together"
-    }
-   ],
-   "cues": [
-    "scoop in the front",
-    "arch your back",
-    "shoulders up back and down",
-    "grip your toes onto the floor"
-   ],
-   "images": [
-    "circle on the ground with your hips",
-    "it's a bowl",
-    "small sips of water"
-   ],
-   "common_mistakes": [
-    "not having the back mobility yet",
-    "doing the movement with the back instead of the hips"
-   ],
-   "safety": [
-    "consult a medical professional before trying",
-    "take breaks as needed",
-    "take small sips of water to avoid stitches"
-   ],
-   "teacher_style": "The teacher is encouraging and emphasizes that the dance is about fun and personal expression rather than perfection. She uses a supportive tone, frequently reminding viewers to listen to their bodies and take breaks.",
-   "distinctive_method": "The teacher emphasizes the 'bowl' metaphor to describe the hip movement, focusing on the shape rather than just a circular motion.",
-   "what_works": [
-    "clear verbal instructions",
-    "demonstrating from multiple angles",
-    "encouraging tone"
-   ],
-   "what_hinders": [
-    "lack of formal counting"
-   ],
-   "evidence": [
-    {
-     "start_s": 2,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in front of the camera and introduces herself.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 245,
-     "end_s": 255,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the starting position with feet hip-width apart and knees bent.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 301,
-     "end_s": 307,
-     "topic": "movement",
-     "observation": "The teacher turns to the side to show the hip movement.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 311,
-     "end_s": 321,
-     "topic": "movement",
-     "observation": "The teacher performs the hip circle movement.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 424,
-     "end_s": 435,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the hip movement with feet together.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "ND9GjWE3zV4",
-   "url": "https://www.youtube.com/watch?v=ND9GjWE3zV4",
-   "analysed_on": "2026-12-06",
-   "observation": {
-    "setting": "indoor stage performance with a lit backdrop and seated drummers at the rear",
-    "dancers": "large mixed group of men and women, appearing in various formations across the stage",
-    "formation_and_space": "wide horizontal lines and rows facing forward, turning in place and traveling in unison across the stage",
-    "posture": "upright torso with flexible knees, often crouching or maintaining a wide low stance",
-    "footwork": "rapid stepping and weight shifts on the balls of the feet matching the fast drum beats; individual foot placements obscured by skirts and speed",
-    "arms_and_hands": "arms extended, sweeping and gesturing outward with hands active in rhythmic motion",
-    "hips_and_torso": "rapid, sharp hip shaking and isolations in time with the percussion",
-    "partnering": "none",
-    "levels_jumps_turns": "frequent shifts between upright standing and deep crouching levels, with rapid turns in place",
-    "costume_and_props": "matching blue and white costumes with fringe skirts, elaborate feathered headdresses, and garlands",
-    "cannot_infer": "exact foot placement details and precise weight distribution are obscured by rapid movement and costume skirts",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 25,
-      "end_s": 35,
-      "what": "dancers in a low crouch executing rapid hip shakes while holding arms out to the sides"
-     },
-     {
-      "start_s": 52,
-      "end_s": 62,
-      "what": "group performing synchronized rapid foot-stepping and hip shimmies in a wide formation"
-     },
-     {
-      "start_s": 140,
-      "end_s": 150,
-      "what": "dancers dropping into a lower knee-bent level while maintaining rapid hip isolations"
-     },
-     {
-      "start_s": 224,
-      "end_s": 234,
-      "what": "formation rotating in a circle with continuous hip movement and outstretched arms"
-     }
-    ]
+ "readiness": {
+  "standard": "AR-1",
+  "have": 4,
+  "of": 6,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
    }
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
- ],
- "fingerprint": "bb50cb292cae1055",
- "updated": "2026-12-13"
+ },
+ "teaching_withheld": "The 'ura is described as a Polynesian sacred ritual.",
+ "fingerprint": "b9d710baf8c886c6",
+ "updated": "2026-12-20"
 }

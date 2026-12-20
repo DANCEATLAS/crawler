@@ -206,14 +206,62 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC",
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "last_read": "2026-12-20",
+    "current": true,
+    "read": 5,
+    "kept": 3
    }
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-20",
+   "subject": "what_dancing_does",
+   "title": "A Bayesian network meta-analysis of specific exercise modalities for depressive symptoms in mild cognitive impairment",
+   "published": "2026-09-08",
+   "journal": "Journal of Alzheimer's disease : JAD",
+   "address": "https://europepmc.org/article/MED/42709503",
+   "says": "Dance exercise significantly improved depressive symptoms in mild cognitive impairment patients with a moderate effect size (SMD = -0.51) and high ranking (SUCRA 80.71%).",
+   "touches": "L12.4",
+   "how": "supports",
+   "why": "Measures the impact of dance on mood and cognitive impairment in older individuals.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-20",
+   "subject": "what_dancing_does",
+   "title": "Feasibility and acceptability of Ballet for All Kids: A pilot study of a recreational ballet program for children with autism",
+   "published": "2026-10-24",
+   "journal": "Complementary therapies in clinical practice",
+   "address": "https://europepmc.org/article/MED/42933194",
+   "says": "A 12-week recreational ballet program for children with autism showed high feasibility, modest improvements in balance (r=0.397), and fewer repetitive behaviors (r=0.756).",
+   "touches": "L12.4",
+   "how": "supports",
+   "why": "Reports specific motor and behavioral outcomes of dance for children with autism.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-20",
+   "subject": "what_dancing_does",
+   "title": "What exercise regimen is most effective for improving sleep quality in older adults? a systematic review and network meta-analysis",
+   "published": "2026-11-02",
+   "journal": "European geriatric medicine",
+   "address": "https://europepmc.org/article/MED/42970245",
+   "says": "Combined exercise ranked first for improving sleep quality in older adults (SUCRA 74.8%), while dance ranked fifth (SUCRA 46.1%), with efficacy varying by parameters and characteristics.",
+   "touches": "L12.4",
+   "how": "supports",
+   "why": "Measures sleep quality outcomes from dance compared to other exercise types in older adults.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-19",
    "subject": "machines_that_befriend",
@@ -519,8 +567,8 @@
    }
   }
  ],
- "studies_read": 35,
- "readings_kept": 19,
+ "studies_read": 40,
+ "readings_kept": 22,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -549,5 +597,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

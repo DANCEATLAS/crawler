@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 2,
   "one_witness": 8,
-  "missing": 21
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Cumbia",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -120,7 +124,40 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Cumbia sobre el mar",
+     "by": "Rafael Mejia Romaní",
+     "year": "1962",
+     "wikidata": "Q113835039",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "La cumbia del coronavirus",
+     "by": "Mister Cumbia",
+     "year": "2020",
+     "wikidata": "Q90265761",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Cumbia sampuesana",
+     "by": "Los Gaiteros de San Jacinto",
+     "year": "1952",
+     "wikidata": "Q139763368",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
@@ -162,5 +199,5 @@
   "the_tradition_is_named": "Panama, Central America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

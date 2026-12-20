@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "samba-de-roda-brazil",
  "name": "Samba de Roda",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -122,6 +122,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "KmAZuEgGOks",
+    "title": "LEARN HOW TO DANCE SAMBA DE RODA",
+    "channel": "Mestrona Renata EFI",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "6CPxhDgtsV0",
     "title": "Samba de Roda - Passo a Passo",
     "channel": "Circuito Dandô",
@@ -136,6 +147,7 @@
   "related_slugs": [
    "samba",
    "capoeira",
+   "lundu-brazil",
    "coco"
   ]
  },
@@ -408,15 +420,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -532,6 +539,115 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "EtuOr5QfeH0",
+   "url": "https://www.youtube.com/watch?v=EtuOr5QfeH0",
+   "title": "Beginning Samba Fusion: Lesson #2  - Samba de Roda",
+   "channel": "Ezra Bristow",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / um-dois-três-quatro",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "intro",
+     "note": "Instructor introduces the lesson on Samba de Roda"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "context",
+     "note": "Explanation of the history, culture, and Portuguese counting terms"
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "Breaking down body weight shifting and hip movement"
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "slow_practice",
+     "note": "Practicing the steps slowly with Portuguese counts (um, dois, três, quatro)"
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "layering",
+     "note": "Adding caminhadas and picking up the tempo to match music speed"
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "follow_along",
+     "note": "Following along through slow to fast repetitions"
+    },
+    {
+     "t": "4:11",
+     "seconds": 251,
+     "segment": "recap",
+     "note": "Closing remarks and sign-off"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Samba weight shift",
+     "counts": "1-2-3-4",
+     "description": "Shifting body weight from hip to hip and pressing down through the foot"
+    },
+    {
+     "name": "Caminhadas",
+     "counts": "1-2-3-4",
+     "description": "Walking steps incorporating forward, out and cross, and pas du bourrée movements"
+    }
+   ],
+   "cues": [
+    "Press down into the floor",
+    "Try it with me",
+    "Pick it up",
+    "Start slow for 8 counts"
+   ],
+   "images": [
+    "Roda is similar to the cipher in hip hop"
+   ],
+   "teacher_style": "The instructor provides cultural context and explains terminology in Portuguese while breaking down footwork step-by-step. He uses clear verbal counts and encourages learners to progress from slow practice to full tempo.",
+   "distinctive_method": "Integrating Portuguese vocabulary and translation directly into the rhythm counts during physical breakdown.",
+   "what_works": [
+    "Counting in Portuguese provides cultural immersion",
+    "Clear progression from slow breakdown to faster tempo"
+   ],
+   "what_hinders": [
+    "Demonstrations from the back make subtle footwork harder to see from certain angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 102,
+     "end_s": 126,
+     "topic": "teaching",
+     "observation": "Instructor stands facing the camera and explains hip shifting and weight transfer",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot pressure details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 131,
+     "end_s": 154,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork facing away from the camera while counting in Portuguese",
+     "viewpoint": "back",
+     "cannot_infer": "subtle ankle articulation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -584,6 +700,6 @@
   "polished": false,
   "file": "episodes/samba-de-roda-brazil.json"
  },
- "fingerprint": "1b45fe51ca1ff740",
- "updated": "2026-12-19"
+ "fingerprint": "706290a72461ff92",
+ "updated": "2026-12-20"
 }

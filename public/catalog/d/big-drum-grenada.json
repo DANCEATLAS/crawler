@@ -38,7 +38,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Big_Drum",
   "wikidata_qid": "Q4905606",
   "unesco": false,
-  "hero_video_youtube_id": "efatPPQT8rg",
+  "hero_video_youtube_id": "1l-teEC0Vw0",
+  "video_stack": [
+   {
+    "youtube_id": "1l-teEC0Vw0",
+    "role": "hero",
+    "title": "G.B.T.V. CultureShare ARCHIVES 1991: BIG DRUM DANCERS OF CARRIACOU  #2 (HD)",
+    "channel": "CultureShare Studios",
+    "hd": true
+   },
+   {
+    "youtube_id": "o-7Fk45yPmw",
+    "role": "rendition",
+    "title": "G.B.T.V. CultureShare ARCHIVES 1991: BIG DRUM DANCERS OF CARRIACOU  #3  (HD)",
+    "channel": "CultureShare Studios",
+    "hd": true
+   },
+   {
+    "youtube_id": "V5tkZA3mhuw",
+    "role": "rendition",
+    "title": "G.B.T.V. CultureShare ARCHIVES 1999: CARRIACOU BIG DRUM DANCERS  #3 of 6 (HD)",
+    "channel": "CultureShare Studios",
+    "hd": true
+   },
+   {
+    "youtube_id": "M8seJCI0lXk",
+    "role": "rendition",
+    "title": "G.B.T.V. CultureShare ARCHIVES 1991: BIG DRUM DANCERS OF CARRIACOU  #1  (HD)",
+    "channel": "CultureShare Studios",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -54,13 +84,11 @@
   "sacred_note": "The Big Drum is an ancestor-veneration religious tradition. During sacred nation songs such as 'Free Ring' (Bakongo Nation), outsiders and participants must refrain from dancing in the ring, as it is believed the Bakongo ancestors and Nksisi dance alone.",
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-06T18:54:15Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-20T17:00:10Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "gwoka",
@@ -193,13 +221,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -211,11 +235,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/big-drum-grenada.json"
  },
- "fingerprint": "9ade8941356bd765",
- "updated": "2026-12-19"
+ "fingerprint": "6951a769d1a76ca1",
+ "updated": "2026-12-20"
 }

@@ -1,0 +1,126 @@
+{
+ "slug": "polska",
+ "version": 4,
+ "fingerprint": "9d7cd7b9cf155275",
+ "asked_at": "2026-12-20T17:50:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "kind": "encyclopedia",
+   "chars": 10992
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Polska_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1867
+  },
+  {
+   "url": "https://archive.org/details/sztukaludowawpo00mokgoog",
+   "kind": "book",
+   "chars": 3907
+  },
+  {
+   "url": "https://archive.org/details/cs.2718",
+   "kind": "book",
+   "chars": 4384
+  },
+  {
+   "url": "https://doi.org/10.12775/LL.4.2021.006",
+   "kind": "study",
+   "chars": 1141,
+   "index": "doaj",
+   "title": "Etnofon. Jak udostępniać dokumentalne nagrania muzyki ludowej? Z Jackiem Jackowskim rozmawia Piotr Grochowski"
+  },
+  {
+   "url": "https://doi.org/10.18261/issn.1504-2960-2017-01-05",
+   "kind": "study",
+   "chars": 1679,
+   "index": "doaj",
+   "title": "Empirical Research on Asymmetrical Rhythms in Scandinavian Folk Music: A Critical Review"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The polska is a family of music and dance forms shared by the Nordic countries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The roots of the polska are often traced back to the influence of the Polish court in the 17th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Norwegian pols dances involve a section where the couple performs a clockwise turn at the rate of one turn per measure.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Swedish polska dance traditions were largely reconstructed from research conducted in the mid-20th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The springar is a Norwegian dance tradition where music is played on the Hardanger fiddle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The polska is a living tradition in Norway, with unique local dances still performed socially.",
+   "stands_on": "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Polska_(danse)",
+   "quote": "La polska est une danse de couple à trois temps, originaire de Scandinavie.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Polska_(danse)",
+   "quote": "Ses racines pourraient se situer en Pologne et elle serait arrivée en Suède en 1587.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

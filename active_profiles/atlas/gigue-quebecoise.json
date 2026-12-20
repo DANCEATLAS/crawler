@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex trebling",
+          "Long periods of standing still"
+        ],
+        "counts": "1, 2, 3, 4",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' column dance where children mimic the percussive sounds of the lead couple."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid weight shifts",
+          "Unsupported turns"
+        ],
+        "counts": "1, 2, 3, 4 (standard reel time)",
+        "seated_version": "Perform percussive footwork patterns while seated to maintain rhythmic engagement without balance risk.",
+        "standing_version": "Perform steps while holding a chair for stability, focusing on the 'gigue' sounds rather than travel.",
+        "tempo_and_range": "Reduce tempo of the reel; keep foot movements very close to the floor."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Percussive steps known as 'la gigue', involving 'stepdancing' and 'trebling' techniques.",
+      "formation_and_space": "Columns (men facing women) or square sets; 'whole set' progression where couples move from top to bottom.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples within a group formation; lead couples execute figures.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A 'funny move' created within the Quebecois tradition.",
+          "name": "jigly jigle"
+        }
+      ],
+      "tempo_feel": "Rapid and rhythmic.",
+      "what_to_avoid": "Avoid confusing the Quebecois gigue with the purely Irish form, as the Quebecois version is often danced to reels."
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle"
+      ],
+      "meter": "2/4, 3/2, or 6/8",
+      "mood_keywords": [
+        "energetic",
+        "social",
+        "percussive",
+        "rhythmic"
+      ],
+      "musical_form": "Reels and jigs",
+      "reference_recordings": [],
+      "rhythm_pattern": "Percussive footwork acting as a rhythmic layer over melodic reels.",
+      "sound_description": "A driving melodic fiddle line supported by the rapid, sharp percussive sounds of leather-soled shoes striking a wooden floor.",
+      "tempo_bpm": "",
+      "vocal_style": "Often accompanied by 'câlleurs' (callers) in square dance contexts."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step-dancing (la gigue) percussive footwork",
+        "Whole set progression in columns",
+        "Figures within a square (set carré)",
+        "Jigly jigle move"
+      ],
+      "formation": "Columns (lines facing) or Squares (sets)",
+      "level_notes": "The dance involves intricate footwork that must be synchronized with the 'caller' in square dance formats.",
+      "rhythm": "2/4 (reels) or 6/8 (jigs)"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "e41e37017373706018ae035491d00cd0917ebaca3100358af8e5c5b3db99d6c0",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific figures performed by the lead couple in a 'whole set' contredanse before they move to the bottom? Evidence needed: https://fr.wikipedia.org/wiki/Danse_québécoise"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific foot-to-floor contact points (toe, heel, flat) used in the 'gigue simple' versus 'trebling'? Evidence needed: https://fr.wikipedia.org/wiki/Danse_québécoise"
+    ]
+  },
+  "id": "atlas:gigue-quebecoise",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Gigue québécoise",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f4c750bf50d3cead",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Danse_québécoise",
+      "question": "What are the specific foot-to-floor contact points (toe, heel, flat) used in the 'gigue simple' versus 'trebling'?",
+      "source": "https://fr.wikipedia.org/wiki/Danse_québécoise",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the percussive technique accurately, the specific mechanics of the sound production are required."
+    },
+    {
+      "domain": "research",
+      "id": "70beb2710582e2c0",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Danse_québécoise",
+      "question": "What are the specific figures performed by the lead couple in a 'whole set' contredanse before they move to the bottom?",
+      "source": "https://fr.wikipedia.org/wiki/Danse_québécoise",
+      "status": "candidate_unreviewed",
+      "why_needed": "The 'whole set' progression is mentioned but the actual choreography of the figures is not described."
+    }
+  ],
+  "research_file": "research_results/gigue-quebecoise.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "gigue-quebecoise",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dance_in_Quebec",
+    "https://www.wikidata.org/wiki/Q3015656",
+    "https://fr.wikipedia.org/wiki/Danse_québécoise"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

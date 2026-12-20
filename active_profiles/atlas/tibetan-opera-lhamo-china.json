@@ -1,0 +1,139 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Performers dance around a center stage anchored by a statue of Thang Tong Gyalpo",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Omitting the opening ritual reverence to the founder statue prior to performance."
+    },
+    "music_profile": {
+      "instruments": [
+        "drum",
+        "cymbals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dramatic",
+        "devotional",
+        "festive",
+        "rhythmic"
+      ],
+      "musical_form": "Narrative dialogue and comedic scenes interspersed with singing arias and percussive interludes",
+      "reference_recordings": [],
+      "rhythm_pattern": "unpitched percussive punctuation accompanying aria vocals",
+      "sound_description": "Resonant drum beats and crashing cymbals punctuate high vocal arias sung in the Tibetan language.",
+      "tempo_bpm": "",
+      "vocal_style": "Operatic Tibetan arias known as namthars"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Opening homage procession surrounding central altar",
+        "Character-specific dramatic entrance gait",
+        "Rhythmic gesture sequence synced to cymbal strikes"
+      ],
+      "formation": "Open stage surrounding a central statue or altar of Thang Tong Gyalpo",
+      "level_notes": "technique not described in sources",
+      "rhythm": "Percussive drum and cymbal rhythms driving dramatic dialogue and song"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "69e8f6e20a85829f085b6f3a0ef16b3c729aa320df0584f9711fa65b70460ffb",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and gesture sequences characterize the dance performances in Ache Lhamo? Evidence needed: Video documentation and notation of traditional Ache Lhamo performances from the Tibetan Institute of Performing Arts."
+    ]
+  },
+  "id": "atlas:tibetan-opera-lhamo-china",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Tibetan Opera (Ache Lhamo)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0501ab65f20d099f",
+      "next_evidence": "Video documentation and notation of traditional Ache Lhamo performances from the Tibetan Institute of Performing Arts.",
+      "question": "What specific step patterns and gesture sequences characterize the dance performances in Ache Lhamo?",
+      "source": "https://en.wikipedia.org/wiki/Lhamo",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technical details are absent from available text sources, preventing interactive dance instruction modeling."
+    }
+  ],
+  "research_file": "research_results/tibetan-opera-lhamo-china.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "tibetan-opera-lhamo-china",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lhamo",
+    "https://www.wikidata.org/wiki/Q615455",
+    "https://fr.wikipedia.org/wiki/Ache_Lhamo"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

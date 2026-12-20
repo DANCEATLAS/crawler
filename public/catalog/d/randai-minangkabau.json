@@ -452,12 +452,24 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Manadin's Gambit (Indonesian Randai)",
+    "url": "https://archive.org/details/Manadin-Gamble-Indonesia-Randai",
+    "year": 2006,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Manoa’s Kennedy Theatre hosted Luck and Loss: Manadin’s Gamble, a traditional Indonesian Randai in English in January and February 2006. ' This West Sumatran folk play featured martial arts, dance, singing, music and pants-slapping percussion. Luck and Loss: Manadin's Gamble is a coming-of-age story",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-19T16:43:27Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -465,19 +477,140 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "kZSVsTFBqko",
+   "url": "https://www.youtube.com/watch?v=kZSVsTFBqko",
+   "title": "Tutorial Gerak Dasar Randai",
+   "channel": "MAK MANGGUANG",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Introduction addressing university students for the Randai lecture course."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "context",
+     "note": "Explanation of Randai as traditional Minangkabau art combining movement, music, silat, and theater."
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "breakdown",
+     "note": "Breakdown of the first basic movement, Gerak Tegak Alif."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "breakdown",
+     "note": "Breakdown of Gerak Kudo-kudo / Balabeh."
+    },
+    {
+     "t": "4:11",
+     "seconds": 251,
+     "segment": "breakdown",
+     "note": "Breakdown of Gerak Gelek (changing body direction without moving feet)."
+    },
+    {
+     "t": "5:49",
+     "seconds": 349,
+     "segment": "breakdown",
+     "note": "Breakdown of Gerak Gantuang."
+    },
+    {
+     "t": "6:47",
+     "seconds": 407,
+     "segment": "breakdown",
+     "note": "Breakdown of Gerak Simpi."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gerak Tegak Alif",
+     "description": "Standing straight up in a neutral position as the first basic movement."
+    },
+    {
+     "name": "Gerak Kudo-kudo",
+     "description": "Horse stance posture derived from silat, with variations for middle, front, and back."
+    },
+    {
+     "name": "Gerak Gelek",
+     "description": "Shifting body orientation and facing direction without moving or lifting the feet."
+    },
+    {
+     "name": "Gerak Gantuang",
+     "description": "Suspended movement lifting one leg while keeping the opposite arm across the torso."
+    },
+    {
+     "name": "Gerak Simpi",
+     "description": "Stepping forward with an open stance, one hand across the chest and the other extended with fingers pointing downward."
+    }
+   ],
+   "cues": [
+    "ikuti saya",
+    "posisinya adalah",
+    "gerak gelek"
+   ],
+   "teacher_style": "The instructor provides a structured academic tutorial, systematically explaining the cultural context, structure, and physical execution of basic Randai movements. He breaks down each traditional Minangkabau silat-derived step clearly from multiple angles.",
+   "distinctive_method": "Structuring the traditional folk martial art movements into an academic lecture format with formal definitions and categorized motifs.",
+   "what_works": [
+    "Clear verbal explanations paired with demonstrations from different angles (front and side)",
+    "Logical progression from basic posture to dynamic movement transitions"
+   ],
+   "what_hinders": [
+    "Lack of rhythmic counting or musical accompaniment during instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Title card displaying tutorial title and instructor name.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 5,
+     "end_s": 33,
+     "topic": "teaching",
+     "observation": "Instructor standing outdoors in traditional attire, speaking directly to the camera.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 298,
+     "end_s": 320,
+     "topic": "movement",
+     "observation": "Demonstrating Kudo-kudo stance in profile with arms positioned.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "weight transfer detail on grass",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -487,6 +620,6 @@
   "polished": false,
   "file": "episodes/randai-minangkabau.json"
  },
- "fingerprint": "5f5328b5503e64e6",
- "updated": "2026-12-19"
+ "fingerprint": "1362150640b2bf8c",
+ "updated": "2026-12-20"
 }

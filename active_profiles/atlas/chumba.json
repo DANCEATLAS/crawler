@@ -1,47 +1,66 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Not described in sources.",
+      "arms_and_hands": "not described in sources",
       "difficulty": "beginner",
-      "footwork": "Not described in sources.",
-      "formation_and_space": "Solo performance.",
-      "hips_and_torso": "Not described in sources.",
-      "levels_and_jumps": "Not described in sources.",
-      "partnering": "None.",
-      "posture": "Not described in sources.",
+      "footwork": "not described in sources",
+      "formation_and_space": "solo performance",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "none (solo dance performed by a woman)",
+      "posture": "not described in sources",
       "signature_moves": [],
-      "tempo_feel": "Slower than punta.",
-      "what_to_avoid": "Not described in sources."
+      "tempo_feel": "slower tempo",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
-      "instruments": [
-        "Drums"
-      ],
-      "meter": "Not described in sources.",
-      "mood_keywords": [
-        "rhythmic",
-        "deliberate"
-      ],
-      "musical_form": "Traditional Garifuna song form.",
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
       "reference_recordings": [],
-      "rhythm_pattern": "Highly polyrhythmic.",
-      "sound_description": "A polyrhythmic musical structure characterized by a slower tempo compared to the related punta genre.",
-      "tempo_bpm": "Not described in sources.",
-      "vocal_style": "Not described in sources."
+      "rhythm_pattern": "polyrhythmic",
+      "sound_description": "Chumba is a polyrhythmic Garifuna musical form marked by a slower tempo than Punta.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Not described in sources."
+        "technique not described in sources"
       ],
-      "formation": "Solo.",
-      "level_notes": "Not described in sources.",
-      "rhythm": "Polyrhythmic; slower tempo than punta."
+      "formation": "solo woman dancer",
+      "level_notes": "technique not described in sources",
+      "rhythm": "polyrhythmic, slower tempo than punta"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "82ff14c4ccc9603d4862209ef26deb8f5a7e9ca34a6472f07d29c345f3f312e5",
+  "fingerprint": "a57bc3addeae01a656ef37b26c61320d57f78c4479badd970e9afb2474bcfd77",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -51,7 +70,8 @@
     "research": [
       "movement: footwork, posture, what_to_avoid",
       "music_structure: meter",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Which instruments compose the traditional Chumba ensemble alongside drums? Evidence needed: Ethnomusicological field studies of Garifuna musical traditions."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -67,7 +87,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific movement vocabulary, footwork patterns, and torso actions define the solo woman's dance in Chumba? Evidence needed: Video analysis of traditional Garifuna Chumba performances."
     ]
   },
   "id": "atlas:chumba",
@@ -78,7 +99,26 @@
   ],
   "music_options": [],
   "name": "Chumba",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4272725c39cac2f1",
+      "next_evidence": "Video analysis of traditional Garifuna Chumba performances.",
+      "question": "What specific movement vocabulary, footwork patterns, and torso actions define the solo woman's dance in Chumba?",
+      "source": "https://en.wikipedia.org/wiki/Chumba",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles require detailed postural and footwork descriptions to build interactive teaching modules."
+    },
+    {
+      "domain": "research",
+      "id": "f8f5727eb6d91f45",
+      "next_evidence": "Ethnomusicological field studies of Garifuna musical traditions.",
+      "question": "Which instruments compose the traditional Chumba ensemble alongside drums?",
+      "source": "https://en.wikipedia.org/wiki/Chumba",
+      "status": "candidate_unreviewed",
+      "why_needed": "A complete music profile requires instrument inventory and meter specification for accurate sound synthesis."
+    }
+  ],
   "research_file": "research_results/chumba.json",
   "runtime_active": false,
   "scope": {

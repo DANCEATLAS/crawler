@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-exertion during vocal shouting"
+        ],
+        "counts": "1-2-3-4 march count.",
+        "duration_minutes": "3",
+        "game_version": "Call-and-response follow-the-leader marching game."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High-impact stomping",
+          "Rapid knee lifts",
+          "Long marching distances"
+        ],
+        "counts": "Simple 1-2-1-2 marching count.",
+        "seated_version": "Seated alternating knee lifts with foot taps while performing call-and-response chants.",
+        "standing_version": "Gentle marching in place with reduced knee height while chanting.",
+        "tempo_and_range": "Slower cadence with low-impact footfalls."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Foot stomping marching step synchronized with call-and-response chanting",
+          "source": "https://en.wikipedia.org/wiki/Toyi-toyi"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Mass street demonstration group march",
+          "source": "https://en.wikipedia.org/wiki/Toyi-toyi"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Heavy foot stomping with high-knee lifts",
+      "formation_and_space": "Dense crowd or line marching formation moving through streets",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Ground-level stomping with high-knee lifting",
+      "partnering": "None; executed as a collective group",
+      "posture": "Upright, energetic marching posture",
+      "signature_moves": [
+        {
+          "description": "Lifting knees high and bringing feet down heavily in a marching cadence.",
+          "name": "High-knee foot stomp"
+        }
+      ],
+      "tempo_feel": "Energetic, sustained marching cadence",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "militant",
+        "defiant",
+        "solidarity",
+        "energetic"
+      ],
+      "musical_form": "Call-and-response chant and stomp pattern",
+      "reference_recordings": [
+        {
+          "artist": "UB40",
+          "title": "Sing Our Own Song"
+        }
+      ],
+      "rhythm_pattern": "Heavy rhythmic foot stomping combined with call-and-response vocal chants",
+      "sound_description": "A powerful acoustic texture driven entirely by unison foot stomping and loud call-and-response vocal slogans such as 'Amandla! Awethu!' without instrumental accompaniment.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Spontaneous call-and-response chanting of political slogans and movement songs"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stomping of feet in a rhythmic, high-kneed marching motion",
+        "Vocal call-and-response chanting of slogans or political songs"
+      ],
+      "formation": "Mass group march or crowd formation moving through street locations",
+      "level_notes": "Accessible to all protest participants; emphasizes physical stamina and vocal unity.",
+      "rhythm": "Heavy rhythmic marching pulse driven by footfalls and vocal chants"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "2671fafef99734fa2723a51264822789385170a10162dfc0a7f68d5cdc8118a1",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact arm gestures and upper body postures accompany the high-kneed march during contemporary protests? Evidence needed: Video documentation of trade union and service delivery protests in South Africa."
+    ]
+  },
+  "id": "atlas:toyi-toyi-south-africa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Toyi-toyi",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "29f708ac78231b00",
+      "next_evidence": "Video documentation of trade union and service delivery protests in South Africa.",
+      "question": "What exact arm gestures and upper body postures accompany the high-kneed march during contemporary protests?",
+      "source": "https://en.wikipedia.org/wiki/Toyi-toyi",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile lacks arm and torso descriptions necessary for accurate physical instruction."
+    }
+  ],
+  "research_file": "research_results/toyi-toyi-south-africa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "toyi-toyi-south-africa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyi-toyi",
+    "https://www.wikidata.org/wiki/Q4355464"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -1,0 +1,178 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex syncopation claps while moving",
+          "Long periods of static posture"
+        ],
+        "counts": "1 and 2",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the sailor' game where children mimic the swaying of a ship to the habanera beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "Large steps that challenge balance"
+        ],
+        "counts": "1, 2, 1, 2",
+        "seated_version": "Focus on the 'boom...ba-bop-bop' rhythm using hand taps on knees and gentle torso swaying.",
+        "standing_version": "Slow weight shifts from side to side without lifting feet fully, maintaining the 60 BPM tempo.",
+        "tempo_and_range": "Maintain the original slow tempo; reduce the range of hip motion to ensure balance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Slow steps coinciding with the binary meter; technique not fully described in sources.",
+      "formation_and_space": "Couple dance, moving through salons or dance halls.",
+      "hips_and_torso": "Gentle swaying hip motion.",
+      "levels_and_jumps": "None; grounded and slow.",
+      "partnering": "Couples dancing in proximity.",
+      "posture": "Upright and graceful, typical of 19th-century salon dances.",
+      "signature_moves": [
+        {
+          "description": "A gentle lateral motion of the hips following the habanera rhythm.",
+          "name": "Sway"
+        }
+      ],
+      "tempo_feel": "Slow and deliberate, emphasizing the syncopated upbeat.",
+      "what_to_avoid": "Avoid rushing the tempo; the grace depends on the slow 60 BPM pulse."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Clarinet",
+        "Contrabass",
+        "Paila",
+        "Güiro",
+        "Guitar",
+        "Lute"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "nostalgic",
+        "graceful",
+        "romantic",
+        "slow",
+        "yearning"
+      ],
+      "musical_form": "Binary (two parts of 8 to 16 bars each)",
+      "reference_recordings": [
+        {
+          "artist": "Sebastián Iradier",
+          "title": "La Paloma"
+        },
+        {
+          "artist": "Georges Bizet",
+          "title": "L'amour est un oiseau rebelle"
+        },
+        {
+          "artist": "Eduardo Sánchez de Fuentes",
+          "title": "Tú"
+        }
+      ],
+      "rhythm_pattern": "Dotted eighth + sixteenth + two eighths",
+      "sound_description": "A slow, swaying 2/4 pulse defined by a syncopated bass line. It combines melodic elegance with a persistent, grounded rhythmic cell.",
+      "tempo_bpm": "60",
+      "vocal_style": "Lyric and romantic, often performed by choral groups or soloists."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward or side on the first beat with a slight knee bend",
+        "Execute a gentle swaying motion of the hips",
+        "Maintain a slow, graceful posture throughout the 2/4 measure",
+        "Follow the binary A-B structure of the music"
+      ],
+      "formation": "Couples",
+      "level_notes": "The focus is on grace and rhythmic precision rather than athletic footwork.",
+      "rhythm": "Slow 2/4 time with a dotted eighth, sixteenth, and two eighths pattern."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "e790a2a8fe715039eb65a60f4f9d24b22bcbd070a8c546a74791e479b7c028a8",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How did the 'big four' drum pattern specifically incorporate the habanera rhythm in early jazz? Evidence needed: https://en.wikipedia.org/wiki/Contradanza"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns for the 19th-century Cuban danza versus the modern Spanish choral habanera? Evidence needed: https://en.wikipedia.org/wiki/Contradanza"
+    ]
+  },
+  "id": "atlas:habanera",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Habanera",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "bec31e12ce6103fe",
+      "next_evidence": "https://en.wikipedia.org/wiki/Contradanza",
+      "question": "What are the specific footwork patterns for the 19th-century Cuban danza versus the modern Spanish choral habanera?",
+      "source": "https://en.wikipedia.org/wiki/Contradanza",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe the dance as 'graceful' and 'swaying' but lack step-by-step technical breakdown for instruction."
+    },
+    {
+      "domain": "research",
+      "id": "705b9144d4194c74",
+      "next_evidence": "https://en.wikipedia.org/wiki/Contradanza",
+      "question": "How did the 'big four' drum pattern specifically incorporate the habanera rhythm in early jazz?",
+      "source": "https://en.wikipedia.org/wiki/Contradanza",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide concrete drills for the jazz-habanera connection in the lesson ladder."
+    }
+  ],
+  "research_file": "research_results/habanera.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "habanera",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Contradanza",
+    "https://www.wikidata.org/wiki/Q835562",
+    "https://es.wikipedia.org/wiki/Habanera",
+    "https://fr.wikipedia.org/wiki/Habanera",
+    "https://pt.wikipedia.org/wiki/Habanera",
+    "https://de.wikipedia.org/wiki/Habanera_(Tanz)",
+    "https://archive.org/details/modernpianocompo02unse"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

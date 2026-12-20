@@ -76,6 +76,34 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-19"
+  },
+  {
+   "start": 2400,
+   "end": 3000,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses spatial frameworks and computer animation data in theory, without showing any physical exercises or live instruction.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-20"
+  },
+  {
+   "start": 3000,
+   "end": 3060,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 0,
+   "outside_the_stretch": 0,
+   "limits": "The speaker talks about user experience research and observation methods rather than movement or dance instruction.",
+   "on": "2026-12-20"
   }
  ],
  "moves": [
@@ -298,10 +326,43 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 1800
+  },
+  {
+   "t": "40:06",
+   "who": "",
+   "kind": "other",
+   "says": "Geometric shapes like the octahedron provide a spatial framework to observe movement, giving coaches a language to see and describe what dancers do.",
+   "cue": "",
+   "case": "octahedron",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 2400
+  },
+  {
+   "t": "42:06",
+   "who": "",
+   "kind": "image_or_cue",
+   "says": "Shaping is taught as how a performer's body relates to the surrounding space, distinguishing between passive flow and active constraint.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 2400
+  },
+  {
+   "t": "45:34",
+   "who": "",
+   "kind": "studying_the_mover",
+   "says": "Shape change involves physical shifts driven by cellular and respiratory activity, which computer animation models need sensor data to capture accurately.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 2400
   }
  ],
  "tries": {},
- "read_to": 2400,
+ "read_to": 3060,
  "speakers": [],
  "people_of_the_craft": [
   "Rudolf Laban",

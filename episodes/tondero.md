@@ -1,6 +1,6 @@
 # Tondero — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Barefoot stance with weight slightly forward
 NARRATION: Handkerchief held high in the right hand to mimic a bird's wing
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 1-2-3 / 1-2 1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -112,7 +112,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 1-2 1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: The 'tundete' bass line: Ton-Ton-Tun..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,10 +125,10 @@ NARRATION: Step 1: Barefoot stance with weight slightly forward
 NARRATION: Step 2: Handkerchief held high in the right hand to mimic a bird's wing
 NARRATION: Footwork from the sources: Stumps and zapateos inspired by Romani bulerías; steps mimic the scratching of a rooster or the trot of a mule.
 NARRATION: Drill: Clap the 'Ton-Ton-Tun' pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lateral 'zapateo' (stamping) following the 'tundete' rhythm
@@ -136,7 +136,7 @@ NARRATION: Step 4: Circular pursuit of the partner mimicking a cockfight
 NARRATION: Drill: Step in place to the bass line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -155,7 +155,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 1-2 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -186,7 +186,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 1-2 1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: The 'tundete' bass line: Ton-Ton-Tun..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,10 +197,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The 'fuga'—rapid, small steps with increased intensity
 NARRATION: Drill: Circular walking patterns
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Handkerchief Flight: Waving the handkerchief to represent the wings of an errant bird.
@@ -209,7 +209,7 @@ NARRATION: Drill: The 'retreat and flirt' movement for women
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -228,7 +228,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 1-2 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move in circular paths, approaching and retreating in a courtship display.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 1-2 1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: The 'tundete' bass line: Ton-Ton-Tun..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,10 +271,10 @@ NEEDS: tempo
 NARRATION: Step 1: Circular pursuit of the partner mimicking a cockfight
 NARRATION: Step 2: The 'fuga'—rapid, small steps with increased intensity
 NARRATION: Drill: Rapid zapateo footwork
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Handkerchief Flight: Waving the handkerchief to represent the wings of an errant bird.
@@ -283,7 +283,7 @@ NARRATION: Drill: Increasing tempo while maintaining handkerchief control
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -302,7 +302,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 1-2 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move in circular paths, approaching and retreating in a courtship display.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -341,9 +341,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / 1-2 1-2
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: cabecezzamente; suavemente; en tres tiempos
 
 Sources (5): https://en.wikipedia.org/wiki/Tondero; https://www.wikidata.org/wiki/Q3531526; https://es.wikipedia.org/wiki/Tondero; https://fr.wikipedia.org/wiki/Tondero; https://it.wikipedia.org/wiki/Tondero

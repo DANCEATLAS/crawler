@@ -343,24 +343,167 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "zUOtdTZbgzQ",
+   "url": "https://www.youtube.com/watch?v=zUOtdTZbgzQ",
+   "title": "\"Cómo bailar Chamamé\", por Lourdes Montenegro y Jonathan Roth",
+   "channel": "Cultura",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3 / tac-tac-ta-tac",
+   "parts": [
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "intro",
+     "note": "Lourdes Montenegro and Jonathan Roth introduce themselves as national champions of chamamé."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "Initial position and embrace explanation."
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Basic lateral step (paso hamacado)."
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Women's role breakdown of paso hamacado."
+    },
+    {
+     "t": "2:29",
+     "seconds": 149,
+     "segment": "breakdown",
+     "note": "Men's role breakdown of paso hamacado in mirror mode."
+    },
+    {
+     "t": "3:26",
+     "seconds": 206,
+     "segment": "breakdown",
+     "note": "Overview of styles and introduction to zapateo."
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "breakdown",
+     "note": "Phonetic breakdown of men's zapateo."
+    },
+    {
+     "t": "5:14",
+     "seconds": 314,
+     "segment": "breakdown",
+     "note": "Women's escobilleo step."
+    },
+    {
+     "t": "6:18",
+     "seconds": 378,
+     "segment": "recap",
+     "note": "Review of all taught steps together."
+    },
+    {
+     "t": "7:06",
+     "seconds": 426,
+     "segment": "breakdown",
+     "note": "Complex figure combining turn, zapateo, and escobilleo."
+    },
+    {
+     "t": "7:53",
+     "seconds": 473,
+     "segment": "other",
+     "note": "Closing remarks and goodbye."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico (paso hamacado)",
+     "counts": "1-2-3",
+     "description": "Basic rocking step moving side to side with semi-flexed knees."
+    },
+    {
+     "name": "Zapateo del varón",
+     "counts": "1-2-3 / 1-2-3-4-5",
+     "description": "Stamping footwork pattern performed by the man."
+    },
+    {
+     "name": "Escobilleo de la mujer",
+     "counts": "1-2-3",
+     "description": "Brushing and tapping footwork pattern performed by the woman."
+    }
+   ],
+   "cues": [
+    "Un, dos, tres",
+    "Taca ta taca"
+   ],
+   "images": [
+    "toma alta o timón"
+   ],
+   "teacher_style": "The teachers explain the steps clearly while demonstrating individually and together in a couple. They break down the rhythm and roles for both leader and follower systematically.",
+   "distinctive_method": "The instructors teach parts separately for each role using mirror practice before combining them into a couple dance.",
+   "what_works": [
+    "Clear separation of men's and women's roles",
+    "Demonstration from different perspectives including mirror mode"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 46,
+     "end_s": 75,
+     "topic": "movement",
+     "observation": "Couple demonstrates the initial embrace and hold facing front.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "exact weight distribution subtleties in close embrace",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 201,
+     "end_s": 227,
+     "topic": "teaching",
+     "observation": "Female instructor demonstrates the basic step alone facing the camera.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "subtle foot articulation hidden by skirt",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 241,
+     "end_s": 247,
+     "topic": "teaching",
+     "observation": "Male instructor demonstrates the basic step in mirror mode facing the camera.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "weight transfer details during rapid foot changes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -370,6 +513,6 @@
   "polished": false,
   "file": "episodes/chamame.json"
  },
- "fingerprint": "853bb31c5e9c9f99",
- "updated": "2026-12-19"
+ "fingerprint": "2c630788bf40195d",
+ "updated": "2026-12-20"
 }

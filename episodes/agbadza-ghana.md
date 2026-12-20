@@ -1,6 +1,6 @@
 # Agbadza — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Assume the dooplé position with knees flexed and torso slightly forward.
 NARRATION: Position arms partially folded near the chest to prepare for wing-like movements.
-NARRATION: Count it: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars.
+NARRATION: Count it: de-ka-e-ve / ka-e-ve.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars. The meter is 12/8 (compound quadruple).
+NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8 (compound quadruple).
 NARRATION: Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -127,7 +127,7 @@ NARRATION: Drill: Bounce in place with flexed knees to the Gankogui beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: de-ka-e-ve / ka-e-ve · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Initiate a rhythmic contraction of the shoulder blades and shoulders.
@@ -135,7 +135,7 @@ NARRATION: Step 4: Alternate foot strikes against the ground in time with the be
 NARRATION: Drill: Clap the bell timeline while maintaining the bounce.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: de-ka-e-ve / ka-e-ve · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -154,7 +154,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm. · For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars.
+NARRATION: Count-in: de-ka-e-ve / ka-e-ve.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -185,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars. The meter is 12/8 (compound quadruple).
+NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8 (compound quadruple).
 NARRATION: Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -199,7 +199,7 @@ NARRATION: Drill: Isolate shoulder blade movements while keeping arms relaxed.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: de-ka-e-ve / ka-e-ve · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chicken Motion: Rhythmic contraction of the shoulder blades mimicking bird wings.
@@ -207,7 +207,7 @@ NARRATION: Drill: Fold arms partially and sync shoulder 'flaps' with the foot st
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: de-ka-e-ve / ka-e-ve · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm. · For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars.
+NARRATION: Count-in: de-ka-e-ve / ka-e-ve.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open participation; dancers often face the drum ensemble.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars. The meter is 12/8 (compound quadruple).
+NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8 (compound quadruple).
 NARRATION: Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -272,7 +272,7 @@ NARRATION: Drill: Listen for the Sogo's signal to start the Vutsortsor.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: de-ka-e-ve / ka-e-ve · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chicken Motion: Rhythmic contraction of the shoulder blades mimicking bird wings.
@@ -280,7 +280,7 @@ NARRATION: Drill: Increase energy and range of motion when the drum intensity ri
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: de-ka-e-ve / ka-e-ve · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform shoulder contractions and arm movements while seated; tap feet on the floor to the bell rhythm. · For children: The 'Chicken Game': children mimic different birds using the Agbadza shoulder rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars.
+NARRATION: Count-in: de-ka-e-ve / ka-e-ve.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open participation; dancers often face the drum ensemble.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: count the 12/8 (compound quadruple) bar out loud, then in pairs of bars
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: de-ka-e-ve / ka-e-ve
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: right left right left; contract and release the torso; keep going; right left and center
+Cues: de-ka-e-ve; right left right left; contract and release the torso; keep going; right left and center
 
 Sources (3): https://en.wikipedia.org/wiki/Agbadza; https://www.wikidata.org/wiki/Q30632442; https://fr.wikipedia.org/wiki/Agbadja

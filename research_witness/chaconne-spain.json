@@ -1,0 +1,167 @@
+{
+ "slug": "chaconne-spain",
+ "version": 4,
+ "fingerprint": "de9bffa2dd3f03d9",
+ "asked_at": "2026-12-20T17:47:57Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Chaconne",
+   "kind": "encyclopedia",
+   "chars": 13975
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Chacona",
+   "kind": "encyclopedia",
+   "chars": 6390
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Chaconne",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Chacona",
+   "kind": "encyclopedia",
+   "chars": 3878
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Chaconne",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://archive.org/details/danceman068",
+   "kind": "book",
+   "chars": 1096
+  },
+  {
+   "url": "https://archive.org/details/idyllesurlapaixa00lull",
+   "kind": "book",
+   "chars": 644
+  },
+  {
+   "url": "https://doi.org/10.5070/D83139679",
+   "kind": "study",
+   "chars": 1449,
+   "index": "doaj",
+   "title": "Melodías para versos silenciosos: Bailes, danzas y canciones para violín en el Manuscrito de Salamanca (ca. 1659)"
+  },
+  {
+   "url": "https://sciencespo.hal.science/hal-05559193v1",
+   "kind": "study",
+   "chars": 973,
+   "index": "hal",
+   "title": "Une chaconne pour le nouveau régime climatique"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The chaconne originated in the late 16th century as a fast dance-song with suggestive movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chaconne",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The French theatrical chaconne was typically a slow triple-meter form.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chaconne",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'Contretemps de Chaconne' is a specific step used in the dance.",
+   "stands_on": "https://de.wikipedia.org/wiki/Chaconne",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bach's Chaconne for solo violin is one of the most famous examples of the form.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Chacona",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Chacona",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En Alemania, Johann Sebastian Bach compondría la célebre Chacona en re menor para acabar la Partita para violín solo n.º 2.​ En este ejemplo, la chacona se basa en la sucesión de temas armónicos y melódicos en el bajo. Esta ha sido la chacona más famosa de la historia"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Chaconne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La Chaconne qui termine la Partita pour violon seul no 2 de Bach est la plus célèbre"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The chaconne and passacaglia were often considered indistinguishable by composers.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Chaconne",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Chacona",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Na história da música, na prática, considerando a maneira em que uma peça musical é construída, a razão para a escolha dos compositores entre os termos \"chaconne\" e \"passacaglia\" não é tão claramente distinguível."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Chacona",
+   "quote": "Es en su origen una danza festiva, viva y de gran erotismo.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Chaconne",
+   "quote": "Initialement, vers la fin du XVIe siècle, la chaconne est une chanson populaire à danser, à trois temps de caractère vif, originaire d'Amérique",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Chaconne",
+   "quote": "C'est alors une pièce de grandes proportions, en mesure ternaire, lente et solennelle",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Chaconne",
+   "quote": "ihre Blütezeit als Theatertanz erlebte die Chaconne im Frankreich des späten 17. und frühen 18. Jahrhunderts, bevor sie gegen Ende des Jahrhunderts aus der Mode kam.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 1,
+  "eric": 0
+ }
+}

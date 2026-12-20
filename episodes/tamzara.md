@@ -1,6 +1,6 @@
 # Tamzara — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Interlock pinkie fingers with adjacent dancers to form a continuous line or circle.
 NARRATION: Step laterally to the 9/8 meter, accentuating the final two beats of each measure.
-NARRATION: Count it: step-stamp-step-step-step-step-step.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step-stamp-step-step-step-step-step. The meter is 9/8.
+NARRATION: Count: 1-2-3-4. The meter is 9/8.
 NARRATION: Rhythm pattern: 9/8 meter with two accented beats at the end of each measure.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,14 +121,14 @@ NARRATION: Drill: Practice linking pinkies securely without tension.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step-stamp-step-step-step-step-step · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: In partner variant: stand shoulder-to-shoulder, wrap arms around partner waists, and step in unison facing forward.
 NARRATION: Drill: Maintain side-by-side line alignment while walking to a basic pulse.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: step-stamp-step-step-step-step-step · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step-stamp-step-step-step-step-step.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +173,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step-stamp-step-step-step-step-step. The meter is 9/8.
+NARRATION: Count: 1-2-3-4. The meter is 9/8.
 NARRATION: Rhythm pattern: 9/8 meter with two accented beats at the end of each measure.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,7 +188,7 @@ NARRATION: Drill: Clap the 9/8 meter, accentuating the final two beats of the me
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step-stamp-step-step-step-step-step · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: In partner variant: stand shoulder-to-shoulder, wrap arms around partner waists, and step in unison facing forward.
@@ -198,7 +198,7 @@ NARRATION: Drill: Step in place, emphasizing the two accented end beats with foo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: step-stamp-step-step-step-step-step · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,7 +214,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step-stamp-step-step-step-step-step.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line dance or circle dance; shoulder-to-shoulder trio/duo formation facing forward
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +243,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step-stamp-step-step-step-step-step. The meter is 9/8.
+NARRATION: Count: 1-2-3-4. The meter is 9/8.
 NARRATION: Rhythm pattern: 9/8 meter with two accented beats at the end of each measure.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,7 +258,7 @@ NARRATION: Drill: Combine pinkie hold line movement with full 9/8 step timing.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step-stamp-step-step-step-step-step · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pinkie Interlock Hold: Dancers join in line or circle with pinkie fingers interlocked.
@@ -267,7 +267,7 @@ NARRATION: Drill: Execute the shoulder-to-shoulder waist hold variant in trios.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: step-stamp-step-step-step-step-step · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,7 +283,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step-stamp-step-step-step-step-step.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line dance or circle dance; shoulder-to-shoulder trio/duo formation facing forward
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -322,9 +322,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: step-stamp-step-step-step-step-step
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: step forward with a right foot; stamp two times; step behind with your left foot
+Cues: 1-2-3-4; step forward with a right foot; stamp two times; step behind with your left foot
 
 Sources (4): https://en.wikipedia.org/wiki/Tamzara; https://www.wikidata.org/wiki/Q106729545; https://fr.wikipedia.org/wiki/Tamzara; https://pt.wikipedia.org/wiki/Tamzara

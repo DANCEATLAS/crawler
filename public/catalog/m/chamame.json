@@ -6,14 +6,17 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "one witness",
+   "value": "Chamamé",
+   "witnesses": [
+    "one catalogue"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -49,7 +52,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Cultura, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +71,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Paso básico (paso hamacado)",
+     "counts": "1-2-3",
+     "teacher": "Cultura",
+     "lesson": "zUOtdTZbgzQ"
+    },
+    {
+     "step": "Zapateo del varón",
+     "counts": "1-2-3 / 1-2-3-4-5",
+     "teacher": "Cultura",
+     "lesson": "zUOtdTZbgzQ"
+    },
+    {
+     "step": "Escobilleo de la mujer",
+     "counts": "1-2-3",
+     "teacher": "Cultura",
+     "lesson": "zUOtdTZbgzQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher Cultura, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -134,7 +166,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Taca ta taca",
+     "teachers": 1
+    },
+    {
+     "call": "Un, dos, tres",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -158,5 +203,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

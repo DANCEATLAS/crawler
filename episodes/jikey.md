@@ -1,6 +1,6 @@
 # Jikey — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: From Devotion to Comedy: The Story of Jikey
 NARRATION: This is Jikey. late 19th century.
-ON SCREEN: Hero video, first 10 seconds (aRvY5NzuYqA)
+ON SCREEN: Hero video, first 10 seconds (1HUChrXZYes)
 ON SCREEN: Title card: Jikey · Malaysia · late 19th century
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (aRvY5NzuYqA)
+ON SCREEN: Hero video full screen, 30–45 s (1HUChrXZYes)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -280,7 +280,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'aRvY5NzuYqA', 'checked_by_vision_model': False, 'title': '(PUBG) - Pro player chuyên nghiệp một thời Liquid Jikey'}
+Hero video: {'youtube_id': '1HUChrXZYes', 'checked_by_vision_model': False, 'title': 'Talkshow ca múa nhạc đón năm mới 2021 cùng Jikey'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Bamboo cerek stampers striking in rhythm, Rebana frame drums of varying sizes, Character entrances tied to distinct musical leitmotifs
@@ -290,9 +290,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
 
 Sources (2): https://en.wikipedia.org/wiki/Jikey; https://www.wikidata.org/wiki/Q6192596

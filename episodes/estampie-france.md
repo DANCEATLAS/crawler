@@ -1,6 +1,6 @@
 # Estampie — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The First Written Dance
 NARRATION: This is Estampie. 13th-14th century.
-ON SCREEN: Hero video, first 10 seconds (-YLWUmX_46Q)
+ON SCREEN: Hero video, first 10 seconds (6c7RXj4R1mE)
 ON SCREEN: Title card: Estampie · France · 13th-14th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: No choreography manuals survive, but etymology suggests a dance invol
 NARRATION: Scholars theorize it was a 'couples dance' and may have involved vigorous leaps.
 NARRATION: The Latin name 'stantipes' (standing feet) has led some to suggest a style where one foot remains stationary or moves in a delayed fashion.
 NARRATION: Watch for Stamping.
-ON SCREEN: Hero video full screen, 30–45 s (-YLWUmX_46Q)
+ON SCREEN: Hero video full screen, 30–45 s (6c7RXj4R1mE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Likely a couples dance performed in courtly halls.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -314,7 +314,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: As a courtly dance, it was performed before the wealthy in celebrations and refined social gatherings. It is mentioned in the Decameron of Boccaccio as a form of entertainment for the upper classes. Performers were often professional minstrels or 'joglars'.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '-YLWUmX_46Q', 'checked_by_vision_model': False, 'title': "Estampie Winners, Antaragni'13"}
+Hero video: {'youtube_id': '6c7RXj4R1mE', 'checked_by_vision_model': False, 'title': 'Antaragni 14, Estampie Performance 6'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Illuminated manuscripts (Douce 308, Chansonnier du Roi), The vielle (bowed string instrument), Stone floors of a medieval great hall, The contrast between 'open' and 'closed' musical notation
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1067 tutorials across the atlas studied · videos studied: 1067
+Source: 1089 tutorials across the atlas studied · videos studied: 1089
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 5-6-7-8; 1 2 3 4; one two three four; bend your knees; one two; let's go; rock step; 1 2 3; one two three
+Cues: 1-2-3-4; 1-2-3; 1-2-3-4-5-6-7-8; 5-6-7-8; 1 2 3 4; one two three four; bend your knees; one two; let's go; rock step; un dos tres; 1 2 3
 
 Sources (6): https://en.wikipedia.org/wiki/Estampie; https://www.wikidata.org/wiki/Q1369726; https://fr.wikipedia.org/wiki/Estampie; https://es.wikipedia.org/wiki/Estampie; https://pt.wikipedia.org/wiki/Estampida; https://de.wikipedia.org/wiki/Estampie

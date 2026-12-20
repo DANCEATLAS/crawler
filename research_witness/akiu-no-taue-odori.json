@@ -1,0 +1,147 @@
+{
+ "slug": "akiu-no-taue-odori",
+ "version": 4,
+ "fingerprint": "00574606a17e1f75",
+ "asked_at": "2026-12-20T17:47:30Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+   "kind": "encyclopedia",
+   "chars": 818
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+   "kind": "encyclopedia",
+   "chars": 1159
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00273",
+   "kind": "register",
+   "chars": 1256
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance has been performed since the late seventeenth century in Akiu.",
+   "stands_on": "https://ich.unesco.org/en/RL/00273",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance involves ten female dancers and two to four male dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "dix danseuses accompagnées par deux ou quatre danseurs présentent un répertoire de six à dix danses"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance simulates the act of transplanting rice seedlings.",
+   "stands_on": "https://ich.unesco.org/en/RL/00273",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Instruments used include the flute, drums, and bells.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "to the sound of flute, drums and bells."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was designated an Important Intangible Folk Cultural Property in 1976.",
+   "stands_on": "https://en.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "en 1976 elle est désignée « bien culturel immatériel populaire important »."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "It was inscribed on the UNESCO Representative List in 2009.",
+   "stands_on": "https://ich.unesco.org/en/RL/00273",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "In 2009 Akiu no taue odori was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "En 2009, l’Akiu no taue odori est inscrit sur la liste représentative du patrimoine culturel immatériel de l’humanité de l'UNESCO."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dancers wear colorful kimonos and floral headdresses.",
+   "stands_on": "https://ich.unesco.org/en/RL/00273",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 5,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://en.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+   "quote": "Performed since the seventeenth century",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Akiu_no_Taue_Odori",
+   "quote": "Depuis le XVIIe siècle, dix danseuses accompagnées par deux ou quatre danseurs présentent un répertoire de six à dix danses aux sons de yokobue (flûte), de tambours et de cloches.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

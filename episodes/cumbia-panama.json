@@ -2,7 +2,7 @@
  "slug": "cumbia-panama",
  "name": "Cumbia (Panama)",
  "pack_version": "e2",
- "built_at": "2026-12-19T18:28:23Z",
+ "built_at": "2026-12-20T17:43:28Z",
  "researched_at": "2026-12-19T15:47:39Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Cumbia (Panama). Early 19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (BwiVASBO86E)",
      "Title card: Cumbia (Panama) · Panama · Early 19th century to present"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for El paseo, La seguidilla, El cambio."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (BwiVASBO86E)",
      "Captions name each signature move as it appears",
      "Formation: Double concentric ring with men on the inside perimeter and women on the outside perimeter, traveling counter-clockwise"
     ],
@@ -732,7 +732,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "BwiVASBO86E",
+   "checked_by_vision_model": true,
+   "title": "Cumbia Panameña - Proyección Folclórica Dancemos"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -805,8 +809,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "419 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 419,
+  "source": "436 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 436,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -820,13 +824,13 @@
    "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
+   "un dos tres",
    "hop back",
    "un dos",
    "remate",
    "let's go",
    "putar",
-   "adelante atrs",
-   "mundur"
+   "adelante atrs"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -844,7 +848,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage"
  ],
  "sources": [
@@ -856,6 +859,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "68dc30204ba8051872ce3ff4dfd3ab7a876d8a4ed16ca0b03e4003e6821792be",
- "hero_checked": null
+ "input_fingerprint": "0c3ef358aa392daef5fac85135e50a0f9e8162437dba206ff9a5c624c2283b9f",
+ "hero_checked": "pass"
 }

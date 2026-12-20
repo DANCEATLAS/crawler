@@ -1,6 +1,6 @@
 # One-Step — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -329,7 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 54 tutorial(s) of the ballroom-partner family studied · videos studied: 54
+Source: 57 tutorial(s) of the ballroom-partner family studied · videos studied: 57
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
 Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; back it up; walk walk

@@ -1,0 +1,136 @@
+{
+ "slug": "chutney",
+ "version": 4,
+ "fingerprint": "592ad7d1eaad8a23",
+ "asked_at": "2026-12-20T17:53:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Chutney_music",
+   "kind": "encyclopedia",
+   "chars": 6181
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Chutney_(genre_musical)",
+   "kind": "encyclopedia",
+   "chars": 1168
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Música_chutney",
+   "kind": "encyclopedia",
+   "chars": 1398
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Chutney_(Musik)",
+   "kind": "encyclopedia",
+   "chars": 2857
+  },
+  {
+   "url": "https://archive.org/details/NPDP19251022",
+   "kind": "book",
+   "chars": 2194
+  },
+  {
+   "url": "https://archive.org/details/WWU_1950053101",
+   "kind": "book",
+   "chars": 1100
+  },
+  {
+   "url": "http://www.kitlv-journals.nl/index.php/nwig/article/view/3469",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Book Reviews"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Chutney music is a fusion genre that blends Indian classical and folk music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chutney_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "There were no recordings of chutney until 1968 when Ramdew Chaitoe recorded an early rendition.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chutney_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dropati released her album Let's Sing & Dance made up of traditional wedding songs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chutney_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "1969 was a turning point for chutney music when Moean Mohammed recorded Sundar Popo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chutney_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Singer Drupatee Ramgoonai coined the term chutney soca with the release of her album in 1987.",
+   "stands_on": "https://en.wikipedia.org/wiki/Chutney_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le genre se développe à Trinité et en Guyane dans les années 1970.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Chutney_(genre_musical)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Chutney_music",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Chutney music emerged mid-20th century and reached a peak of popularity during the 1980s-90s."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Chutney_(Musik)",
+   "quote": "Der Trinidadier Sundar Popo brachte Chutney mit der Veröffentlichung seines Hits Nana and Nani 1969 in den Mainstream.",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Chutney_(Musik)",
+   "quote": "Der Trinidadier Sundar Popo brachte Chutney mit der Veröffentlichung seines Hits Nana and Nani 1969 in den Mainstream.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

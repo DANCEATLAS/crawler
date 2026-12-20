@@ -1,8 +1,8 @@
 # Gwoka — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced practitioner from a Guadeloupean drumming and dance collective who explains the historical significance of the rhythms with authority and clarity.
@@ -144,11 +144,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: lâcher le corps trop pour le coup
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
@@ -218,11 +218,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: lâcher le corps trop pour le coup
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
@@ -289,11 +289,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: lâcher le corps trop pour le coup
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
@@ -335,9 +335,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-and-2 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 1 et 2; demi-pointe; le pied bien  plat
+Cues: 1 et 2; demi-pointe; le pied bien  plat; ecoutez bien; on fait a
+Common mistakes the studied teachers name: lâcher le corps trop pour le coup
 
 Sources (5): https://en.wikipedia.org/wiki/Gwo_ka; https://www.wikidata.org/wiki/Q2915789; https://fr.wikipedia.org/wiki/Gwoka; https://es.wikipedia.org/wiki/Gwoka; https://ich.unesco.org/en/RL/00991

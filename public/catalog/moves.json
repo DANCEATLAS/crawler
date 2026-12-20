@@ -2,15 +2,15 @@
  "contract": "da_moves_v1",
  "what_this_is": "The words that teachers of at least five dances use when they name a step, found by rule in the studied lessons. For each word: steps named with it across dances, what teachers say with it, what goes wrong, the pictures teachers use, what to take care of. For each dance: its words, and the dances whose teachers use at least three of the same words (same_words_as). A word is not a movement: \"turned out\" is found under turn. This is a way in and a measure, not yet the map.",
  "counts": {
-  "lessons": 994,
-  "dances_with_a_studied_lesson": 547,
-  "steps_named": 2834,
-  "different_names": 2344,
-  "words_shared_by_five_dances": 106,
-  "words_with_what_teachers_say": 96,
-  "words_with_what_goes_wrong": 84,
-  "dances_with_a_shared_word": 366,
-  "dances_with_three_shared_words": 198,
+  "lessons": 1015,
+  "dances_with_a_studied_lesson": 559,
+  "steps_named": 2883,
+  "different_names": 2392,
+  "words_shared_by_five_dances": 108,
+  "words_with_what_teachers_say": 97,
+  "words_with_what_goes_wrong": 86,
+  "dances_with_a_shared_word": 375,
+  "dances_with_three_shared_words": 202,
   "dances_whose_teachers_share_three_words_with_another": 130
  },
  "left_out": [
@@ -22,6 +22,7 @@
   "count",
   "dan",
   "dance",
+  "del",
   "double",
   "figure",
   "first",
@@ -1068,16 +1069,16 @@
      "lesson": "3gBbvQ_mgjw"
     },
     {
+     "text": "step back",
+     "dances": 3,
+     "from": "breaking-usa",
+     "lesson": "TDwSu2nfSXw"
+    },
+    {
      "text": "hop back",
      "dances": 2,
      "from": "jig",
      "lesson": "3N2RsCuzFPg"
-    },
-    {
-     "text": "step back",
-     "dances": 2,
-     "from": "breaking-usa",
-     "lesson": "TDwSu2nfSXw"
     },
     {
      "text": "Keep your back straight",
@@ -1791,16 +1792,16 @@
      "lesson": "0BmoHso6eq0"
     },
     {
+     "text": "Walk like a cat",
+     "dances": 1,
+     "from": "corridinho-portugal",
+     "lesson": "ktK3WLo8A0A"
+    },
+    {
      "text": "walk forward for four steps",
      "dances": 1,
      "from": "russian-folk-dance",
      "lesson": "0f6n1NEfMzE"
-    },
-    {
-     "text": "Walk four times",
-     "dances": 1,
-     "from": "armenian-dance",
-     "lesson": "jvzpnqYsLpw"
     }
    ],
    "goes_wrong": [
@@ -1888,7 +1889,7 @@
    "care": []
   },
   "footwork": {
-   "dances": 31,
+   "dances": 32,
    "steps": [
     {
      "dance": "zapateado-spain",
@@ -1954,6 +1955,13 @@
      "lesson": "4nI935oX7oo"
     },
     {
+     "dance": "zaouli-cote-divoire",
+     "name": "Zaouli",
+     "step": "Zaouli footwork",
+     "counts": "1-2-3-4",
+     "lesson": "CNu11hCBMFo"
+    },
+    {
      "dance": "pachanga",
      "name": "pachanga",
      "step": "Bounce & Basic Footwork",
@@ -1966,13 +1974,6 @@
      "step": "Soldier Boy Footwork",
      "counts": "5-6-7-8",
      "lesson": "xIz_gN8-Jv0"
-    },
-    {
-     "dance": "carolina-shag",
-     "name": "Carolina shag",
-     "step": "basic footwork",
-     "counts": "1-and-2, 3-and-4, 5-6",
-     "lesson": "uPyKsRyV3F0"
     }
    ],
    "teachers_say": [],
@@ -2270,13 +2271,6 @@
      "lesson": "iTe5Uu13dBw"
     },
     {
-     "dance": "dab",
-     "name": "Dab",
-     "step": "Loose legs",
-     "counts": null,
-     "lesson": "gLBJwpGVJFs"
-    },
-    {
      "dance": "acro-dance",
      "name": "Acro dance",
      "step": "Split your legs",
@@ -2303,6 +2297,13 @@
      "step": "Leg Cross Step",
      "counts": "5-6-7-8",
      "lesson": "Ja_TLZrI-GU"
+    },
+    {
+     "dance": "mbalax",
+     "name": "Mbalax",
+     "step": "Arm and Leg coordination step",
+     "counts": "1-2-3",
+     "lesson": "HJK_3982XsY"
     }
    ],
    "teachers_say": [
@@ -2590,6 +2591,12 @@
      "lesson": "fbPJIHvtkvE"
     },
     {
+     "text": "Trace the circle",
+     "dances": 1,
+     "from": "corridinho-portugal",
+     "lesson": "ktK3WLo8A0A"
+    },
+    {
      "text": "out, in, out, half circle back, close",
      "dances": 1,
      "from": "tarraxinha",
@@ -2600,12 +2607,6 @@
      "dances": 1,
      "from": "greek-dance",
      "lesson": "sufzux6dIyQ"
-    },
-    {
-     "text": "Draw a circle with our arms",
-     "dances": 1,
-     "from": "cabbage-patch",
-     "lesson": "d8OdqTcpuj8"
     }
    ],
    "goes_wrong": [
@@ -3151,7 +3152,7 @@
    ]
   },
   "touch": {
-   "dances": 19,
+   "dances": 20,
    "steps": [
     {
      "dance": "line-dance",
@@ -3241,7 +3242,7 @@
    "teachers_say": [
     {
      "text": "step touch",
-     "dances": 3,
+     "dances": 4,
      "from": "electric-slide",
      "lesson": "dv2qKpna3lM"
     },
@@ -3306,7 +3307,7 @@
    "care": []
   },
   "open": {
-   "dances": 18,
+   "dances": 19,
    "steps": [
     {
      "dance": "bollywood",
@@ -3487,10 +3488,10 @@
      "lesson": "ooriYYT2aAQ"
     },
     {
-     "text": "Opening fingers wide instead of closed with thumb tucked",
+     "text": "Closing and opening hands instead of crossing them",
      "dances": 1,
-     "from": "buyo",
-     "lesson": "lgSQeK1BRBo"
+     "from": "alkayida",
+     "lesson": "OB-PBm0H_1Y"
     }
    ],
    "pictures": [
@@ -4541,7 +4542,14 @@
      "lesson": "lf7ShnUZv0Q"
     }
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "text": "Roda is similar to the cipher in hip hop",
+     "dances": 1,
+     "from": "samba-de-roda-brazil",
+     "lesson": "EtuOr5QfeH0"
+    }
+   ],
    "care": []
   },
   "jump": {
@@ -4720,16 +4728,16 @@
      "lesson": "5sVyvKVZ1ZA"
     },
     {
-     "text": "not jumping into the step",
+     "text": "Jumping up and down instead of isolating hip movement",
      "dances": 1,
-     "from": "alkayida",
-     "lesson": "ZdodzFESQIs"
+     "from": "xibelani",
+     "lesson": "Rg5ikmylkrM"
     },
     {
-     "text": "The teacher notes that the jumping can be physically demanding and suggests skipping it if necessary.",
+     "text": "Jumping up and down instead of keeping weight on the earth",
      "dances": 1,
-     "from": "kuichaa",
-     "lesson": "zdjWwDRTYjk"
+     "from": "kalbelia-india",
+     "lesson": "taDnjYl5b38"
     }
    ],
    "pictures": [
@@ -5831,16 +5839,16 @@
      "lesson": "44SQSjciofc"
     },
     {
+     "text": "clap in rhythm three times",
+     "dances": 1,
+     "from": "bon-odori-japan",
+     "lesson": "FcmwzdqfB9E"
+    },
+    {
      "text": "left right left clap",
      "dances": 1,
      "from": "cotton-eyed-joe",
      "lesson": "yL5yo5tk9Vo"
-    },
-    {
-     "text": "Open, close, open, clap.",
-     "dances": 1,
-     "from": "poco-poco",
-     "lesson": "TFcO2JVApcc"
     }
    ],
    "goes_wrong": [
@@ -6069,16 +6077,16 @@
      "lesson": "KGYQK-8WUPI"
     },
     {
-     "text": "knees are waving with the music",
-     "dances": 1,
-     "from": "jacking",
-     "lesson": "_6ksBUSzQLE"
-    },
-    {
      "text": "keep your knees low",
      "dances": 1,
      "from": "roda",
      "lesson": "KmAZuEgGOks"
+    },
+    {
+     "text": "knees are waving with the music",
+     "dances": 1,
+     "from": "jacking",
+     "lesson": "_6ksBUSzQLE"
     },
     {
      "text": "here is my lord on his knee",
@@ -6180,13 +6188,6 @@
      "lesson": "leQNxY_Vyj4"
     },
     {
-     "dance": "buyo",
-     "name": "Buyo (Nihon Buyo)",
-     "step": "Toe closing",
-     "counts": null,
-     "lesson": "lgSQeK1BRBo"
-    },
-    {
      "dance": "clog-dance",
      "name": "clog dance",
      "step": "Off the toe",
@@ -6206,6 +6207,13 @@
      "step": "Heel-toe-chasse",
      "counts": "8x",
      "lesson": "78ZRR0pBZSE"
+    },
+    {
+     "dance": "buyo",
+     "name": "Buyo (Nihon Buyo)",
+     "step": "Toe closing",
+     "counts": null,
+     "lesson": "lgSQeK1BRBo"
     }
    ],
    "teachers_say": [
@@ -6343,6 +6351,259 @@
     }
    ]
   },
+  "body": {
+   "dances": 12,
+   "steps": [
+    {
+     "dance": "tribal-fusion-belly-dance",
+     "name": "Tribal Fusion Belly Dance",
+     "step": "Body waves",
+     "counts": "6 parts",
+     "lesson": "kmmW6cThRdo"
+    },
+    {
+     "dance": "salsa",
+     "name": "Salsa",
+     "step": "Cross Body Lead",
+     "counts": "1-2-3, 5-6-7",
+     "lesson": "aVtWSZOttC0"
+    },
+    {
+     "dance": "tarraxinha",
+     "name": "Tarraxinha",
+     "step": "Body Wave and Sit",
+     "counts": "1-2-3",
+     "lesson": "qtqs3Oni5yM"
+    },
+    {
+     "dance": "improv-tribal-style-belly-dance",
+     "name": "Improv Tribal Style Belly Dance",
+     "step": "Body Wave",
+     "counts": null,
+     "lesson": "ZUSvzz7ZhPA"
+    },
+    {
+     "dance": "afro-fusion",
+     "name": "Afro fusion",
+     "step": "Gweta Upper Body",
+     "counts": "6-7-8",
+     "lesson": "SpTFND6uH9E"
+    },
+    {
+     "dance": "biyelgee",
+     "name": "Biyelgee",
+     "step": "Bayad Biyelgee upper body and arm movement",
+     "counts": "1-8",
+     "lesson": "JgK_DFYyEBo"
+    },
+    {
+     "dance": "saman-aceh-indonesia",
+     "name": "Saman Dance",
+     "step": "Singing and upper body posture",
+     "counts": "1-2-3",
+     "lesson": "3TzcjV8rGjY"
+    },
+    {
+     "dance": "khorezm-lazgi",
+     "name": "Khorezm Lazgi",
+     "step": "Body posture",
+     "counts": "1-2-3",
+     "lesson": "JWTB5qspcUI"
+    },
+    {
+     "dance": "likok-pulo",
+     "name": "Likok Pulo",
+     "step": "Seated arm and body movement",
+     "counts": "1-8",
+     "lesson": "WwuB1UvWEF0"
+    },
+    {
+     "dance": "sundanese-dance",
+     "name": "Sundanese dance",
+     "step": "Arm and Body Movements",
+     "counts": "1-4",
+     "lesson": "pcmXR3rhQ1Q"
+    },
+    {
+     "dance": "chhau-dance-india",
+     "name": "Chhau",
+     "step": "Body Balance",
+     "counts": null,
+     "lesson": "-x3Qqn3eEBo"
+    },
+    {
+     "dance": "hit-dem-folks",
+     "name": "Hit Dem Folks",
+     "step": "Chest/body hit",
+     "counts": null,
+     "lesson": "t3fUNVIUotQ"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Keep your upper body still",
+     "dances": 2,
+     "from": "otea-french-polynesia",
+     "lesson": "Kn540JcIYo0"
+    },
+    {
+     "text": "Change body weight",
+     "dances": 1,
+     "from": "ballroom-dance",
+     "lesson": "u0oggGCS28g"
+    },
+    {
+     "text": "Full Body - Rising throw",
+     "dances": 1,
+     "from": "bollywood",
+     "lesson": "eM1E6FFnuZ8"
+    },
+    {
+     "text": "Upper Body - Water flow",
+     "dances": 1,
+     "from": "bollywood",
+     "lesson": "eM1E6FFnuZ8"
+    },
+    {
+     "text": "Relax your body",
+     "dances": 1,
+     "from": "latin-dance",
+     "lesson": "e5rW7qjd3BY"
+    },
+    {
+     "text": "Keep your upper body still at all times",
+     "dances": 1,
+     "from": "otea",
+     "lesson": "O7xbn7LwkfY"
+    },
+    {
+     "text": "Body straight",
+     "dances": 1,
+     "from": "kathak-india",
+     "lesson": "UxqM-izkrzE"
+    },
+    {
+     "text": "Keep your body weight on top of the feet",
+     "dances": 1,
+     "from": "tap-dance",
+     "lesson": "LH_EyxsupRE"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Not changing body weight on the together steps",
+     "dances": 1,
+     "from": "ballroom-dance",
+     "lesson": "u0oggGCS28g"
+    },
+    {
+     "text": "Letting the outside arm get behind the body",
+     "dances": 1,
+     "from": "fouette",
+     "lesson": "Rq0ovsiB4MQ"
+    },
+    {
+     "text": "Not relaxing the upper body or back foot during Cumbia and Merengue",
+     "dances": 1,
+     "from": "latin-dance",
+     "lesson": "e5rW7qjd3BY"
+    },
+    {
+     "text": "moving the upper body while dancing",
+     "dances": 1,
+     "from": "rhumba",
+     "lesson": "x1tDen1HScw"
+    },
+    {
+     "text": "Not staying close enough for body connection",
+     "dances": 1,
+     "from": "reggaeton",
+     "lesson": "D4_0HZ0UnGg"
+    },
+    {
+     "text": "Moving upper body",
+     "dances": 1,
+     "from": "otea",
+     "lesson": "O7xbn7LwkfY"
+    },
+    {
+     "text": "Moving upper body while doing hip movements",
+     "dances": 1,
+     "from": "otea-french-polynesia",
+     "lesson": "Kn540JcIYo0"
+    },
+    {
+     "text": "Leaning upper body backward instead of keeping continuous body position to the front",
+     "dances": 1,
+     "from": "charleston",
+     "lesson": "Q26yEnuqAj4"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "snake which is traveling in your body",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "wMxEO5_262E"
+    },
+    {
+     "text": "body is an ash pillar",
+     "dances": 1,
+     "from": "butoh-japan",
+     "lesson": "OAXoDIIH4no"
+    },
+    {
+     "text": "The rhythm of the music that travel on our body",
+     "dances": 1,
+     "from": "boogie-woogie",
+     "lesson": "hCYSITp-qhg"
+    },
+    {
+     "text": "Imagine there's a pole running straight through your body",
+     "dances": 1,
+     "from": "improv-tribal-style-belly-dance",
+     "lesson": "PX11c4MR5ds"
+    },
+    {
+     "text": "Body surface like a T or an X",
+     "dances": 1,
+     "from": "contact-improvisation",
+     "lesson": "xa0U7CUOKGo"
+    },
+    {
+     "text": "Electricity running through your arm and body",
+     "dances": 1,
+     "from": "street-dance",
+     "lesson": "BwW86DjobrA"
+    }
+   ],
+   "care": [
+    {
+     "text": "Relax your body and let loose",
+     "dances": 1,
+     "from": "latin-dance",
+     "lesson": "e5rW7qjd3BY"
+    },
+    {
+     "text": "Keep your knees slightly bent and upper body still",
+     "dances": 1,
+     "from": "otea-french-polynesia",
+     "lesson": "Kn540JcIYo0"
+    },
+    {
+     "text": "Keep your body straight",
+     "dances": 1,
+     "from": "kathak-india",
+     "lesson": "UxqM-izkrzE"
+    },
+    {
+     "text": "If your body starts to hurt, especially your lower back, stop and work on stretching your back and engaging your abs.",
+     "dances": 1,
+     "from": "solea",
+     "lesson": "LQcX7FgRvyM"
+    }
+   ]
+  },
   "close": {
    "dances": 12,
    "steps": [
@@ -6410,18 +6671,18 @@
      "lesson": "qtsbVWl6SWY"
     },
     {
-     "dance": "buyo",
-     "name": "Buyo (Nihon Buyo)",
-     "step": "Finger closing",
-     "counts": null,
-     "lesson": "lgSQeK1BRBo"
-    },
-    {
      "dance": "argentine-tango",
      "name": "Argentine Tango",
      "step": "close",
      "counts": "8",
      "lesson": "OZJyRAJSLYQ"
+    },
+    {
+     "dance": "buyo",
+     "name": "Buyo (Nihon Buyo)",
+     "step": "Finger closing",
+     "counts": null,
+     "lesson": "lgSQeK1BRBo"
     },
     {
      "dance": "manang-biday",
@@ -6501,12 +6762,6 @@
      "lesson": "Z5ZKDmc6sNE"
     },
     {
-     "text": "Opening fingers wide instead of closed with thumb tucked",
-     "dances": 1,
-     "from": "buyo",
-     "lesson": "lgSQeK1BRBo"
-    },
-    {
      "text": "Closing and opening hands instead of crossing them",
      "dances": 1,
      "from": "alkayida",
@@ -6529,6 +6784,12 @@
      "dances": 1,
      "from": "hit-dem-folks",
      "lesson": "YG_xpHGuWE4"
+    },
+    {
+     "text": "knees should not be closed, they should be open",
+     "dances": 1,
+     "from": "kochari",
+     "lesson": "rnTq01ke21Y"
     }
    ],
    "pictures": [
@@ -6990,252 +7251,6 @@
      "dances": 1,
      "from": "maculele",
      "lesson": "3zfQ6lOeXOI"
-    }
-   ]
-  },
-  "body": {
-   "dances": 11,
-   "steps": [
-    {
-     "dance": "tribal-fusion-belly-dance",
-     "name": "Tribal Fusion Belly Dance",
-     "step": "Body waves",
-     "counts": "6 parts",
-     "lesson": "kmmW6cThRdo"
-    },
-    {
-     "dance": "salsa",
-     "name": "Salsa",
-     "step": "Cross Body Lead",
-     "counts": "1-2-3, 5-6-7",
-     "lesson": "aVtWSZOttC0"
-    },
-    {
-     "dance": "tarraxinha",
-     "name": "Tarraxinha",
-     "step": "Body Wave and Sit",
-     "counts": "1-2-3",
-     "lesson": "qtqs3Oni5yM"
-    },
-    {
-     "dance": "improv-tribal-style-belly-dance",
-     "name": "Improv Tribal Style Belly Dance",
-     "step": "Body Wave",
-     "counts": null,
-     "lesson": "ZUSvzz7ZhPA"
-    },
-    {
-     "dance": "afro-fusion",
-     "name": "Afro fusion",
-     "step": "Gweta Upper Body",
-     "counts": "6-7-8",
-     "lesson": "SpTFND6uH9E"
-    },
-    {
-     "dance": "biyelgee",
-     "name": "Biyelgee",
-     "step": "Bayad Biyelgee upper body and arm movement",
-     "counts": "1-8",
-     "lesson": "JgK_DFYyEBo"
-    },
-    {
-     "dance": "saman-aceh-indonesia",
-     "name": "Saman Dance",
-     "step": "Singing and upper body posture",
-     "counts": "1-2-3",
-     "lesson": "3TzcjV8rGjY"
-    },
-    {
-     "dance": "khorezm-lazgi",
-     "name": "Khorezm Lazgi",
-     "step": "Body posture",
-     "counts": "1-2-3",
-     "lesson": "JWTB5qspcUI"
-    },
-    {
-     "dance": "likok-pulo",
-     "name": "Likok Pulo",
-     "step": "Seated arm and body movement",
-     "counts": "1-8",
-     "lesson": "WwuB1UvWEF0"
-    },
-    {
-     "dance": "sundanese-dance",
-     "name": "Sundanese dance",
-     "step": "Arm and Body Movements",
-     "counts": "1-4",
-     "lesson": "pcmXR3rhQ1Q"
-    },
-    {
-     "dance": "hit-dem-folks",
-     "name": "Hit Dem Folks",
-     "step": "Chest/body hit",
-     "counts": null,
-     "lesson": "t3fUNVIUotQ"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "Keep your upper body still",
-     "dances": 2,
-     "from": "otea-french-polynesia",
-     "lesson": "Kn540JcIYo0"
-    },
-    {
-     "text": "Change body weight",
-     "dances": 1,
-     "from": "ballroom-dance",
-     "lesson": "u0oggGCS28g"
-    },
-    {
-     "text": "Full Body - Rising throw",
-     "dances": 1,
-     "from": "bollywood",
-     "lesson": "eM1E6FFnuZ8"
-    },
-    {
-     "text": "Upper Body - Water flow",
-     "dances": 1,
-     "from": "bollywood",
-     "lesson": "eM1E6FFnuZ8"
-    },
-    {
-     "text": "Relax your body",
-     "dances": 1,
-     "from": "latin-dance",
-     "lesson": "e5rW7qjd3BY"
-    },
-    {
-     "text": "Keep your upper body still at all times",
-     "dances": 1,
-     "from": "otea",
-     "lesson": "O7xbn7LwkfY"
-    },
-    {
-     "text": "Body straight",
-     "dances": 1,
-     "from": "kathak-india",
-     "lesson": "UxqM-izkrzE"
-    },
-    {
-     "text": "Keep your body weight on top of the feet",
-     "dances": 1,
-     "from": "tap-dance",
-     "lesson": "LH_EyxsupRE"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "Not changing body weight on the together steps",
-     "dances": 1,
-     "from": "ballroom-dance",
-     "lesson": "u0oggGCS28g"
-    },
-    {
-     "text": "Letting the outside arm get behind the body",
-     "dances": 1,
-     "from": "fouette",
-     "lesson": "Rq0ovsiB4MQ"
-    },
-    {
-     "text": "Not relaxing the upper body or back foot during Cumbia and Merengue",
-     "dances": 1,
-     "from": "latin-dance",
-     "lesson": "e5rW7qjd3BY"
-    },
-    {
-     "text": "moving the upper body while dancing",
-     "dances": 1,
-     "from": "rhumba",
-     "lesson": "x1tDen1HScw"
-    },
-    {
-     "text": "Not staying close enough for body connection",
-     "dances": 1,
-     "from": "reggaeton",
-     "lesson": "D4_0HZ0UnGg"
-    },
-    {
-     "text": "Moving upper body",
-     "dances": 1,
-     "from": "otea",
-     "lesson": "O7xbn7LwkfY"
-    },
-    {
-     "text": "Moving upper body while doing hip movements",
-     "dances": 1,
-     "from": "otea-french-polynesia",
-     "lesson": "Kn540JcIYo0"
-    },
-    {
-     "text": "Leaning upper body backward instead of keeping continuous body position to the front",
-     "dances": 1,
-     "from": "charleston",
-     "lesson": "Q26yEnuqAj4"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "snake which is traveling in your body",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "wMxEO5_262E"
-    },
-    {
-     "text": "body is an ash pillar",
-     "dances": 1,
-     "from": "butoh-japan",
-     "lesson": "OAXoDIIH4no"
-    },
-    {
-     "text": "The rhythm of the music that travel on our body",
-     "dances": 1,
-     "from": "boogie-woogie",
-     "lesson": "hCYSITp-qhg"
-    },
-    {
-     "text": "Imagine there's a pole running straight through your body",
-     "dances": 1,
-     "from": "improv-tribal-style-belly-dance",
-     "lesson": "PX11c4MR5ds"
-    },
-    {
-     "text": "Body surface like a T or an X",
-     "dances": 1,
-     "from": "contact-improvisation",
-     "lesson": "xa0U7CUOKGo"
-    },
-    {
-     "text": "Electricity running through your arm and body",
-     "dances": 1,
-     "from": "street-dance",
-     "lesson": "BwW86DjobrA"
-    }
-   ],
-   "care": [
-    {
-     "text": "Relax your body and let loose",
-     "dances": 1,
-     "from": "latin-dance",
-     "lesson": "e5rW7qjd3BY"
-    },
-    {
-     "text": "Keep your knees slightly bent and upper body still",
-     "dances": 1,
-     "from": "otea-french-polynesia",
-     "lesson": "Kn540JcIYo0"
-    },
-    {
-     "text": "Keep your body straight",
-     "dances": 1,
-     "from": "kathak-india",
-     "lesson": "UxqM-izkrzE"
-    },
-    {
-     "text": "If your body starts to hurt, especially your lower back, stop and work on stretching your back and engaging your abs.",
-     "dances": 1,
-     "from": "solea",
-     "lesson": "LQcX7FgRvyM"
     }
    ]
   },
@@ -8327,7 +8342,14 @@
      "lesson": "Z1kVxUIUYRc"
     }
    ],
-   "pictures": [],
+   "pictures": [
+    {
+     "text": "As if you're lifting something up",
+     "dances": 1,
+     "from": "xibelani",
+     "lesson": "Rg5ikmylkrM"
+    }
+   ],
    "care": [
     {
      "text": "Don't use these muscles to lift your knee up; let the upper part of the leg swing freely",
@@ -8987,18 +9009,18 @@
      "lesson": "Ju1YfemWj4s"
     },
     {
-     "dance": "buyo",
-     "name": "Buyo (Nihon Buyo)",
-     "step": "Chest open and chin tuck",
-     "counts": null,
-     "lesson": "lgSQeK1BRBo"
-    },
-    {
      "dance": "saman-aceh-indonesia",
      "name": "Saman Dance",
      "step": "Chest and floor percussions",
      "counts": "left-right",
      "lesson": "3TzcjV8rGjY"
+    },
+    {
+     "dance": "buyo",
+     "name": "Buyo (Nihon Buyo)",
+     "step": "Chest open and chin tuck",
+     "counts": null,
+     "lesson": "lgSQeK1BRBo"
     },
     {
      "dance": "hit-dem-folks",
@@ -10046,6 +10068,116 @@
    "pictures": [],
    "care": []
   },
+  "movimiento": {
+   "dances": 8,
+   "steps": [
+    {
+     "dance": "bachata-dance",
+     "name": "Bachata (dance)",
+     "step": "Movimiento de cadera",
+     "counts": "1-2-3-4, 5-6-7-8",
+     "lesson": "wVWLsoBN0YA"
+    },
+    {
+     "dance": "cumbia-colombia",
+     "name": "Cumbia (Colombia)",
+     "step": "Movimiento de rodillas y cintura",
+     "counts": "1-and-2-and",
+     "lesson": "d5wvG8NdQ60"
+    },
+    {
+     "dance": "candombe",
+     "name": "Candombe",
+     "step": "Movimiento base / Estribillo",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "Hw3vGjJHGSc"
+    },
+    {
+     "dance": "cueca",
+     "name": "Cueca",
+     "step": "Movimiento de pañuelo",
+     "counts": "1-2-3",
+     "lesson": "uwOtOHK1jOw"
+    },
+    {
+     "dance": "tondero",
+     "name": "Tondero",
+     "step": "Movimiento de caderas",
+     "counts": "1-2",
+     "lesson": "Wk8gppGHBwg"
+    },
+    {
+     "dance": "bullerengue",
+     "name": "Bullerengue",
+     "step": "Movimiento de cintura",
+     "counts": null,
+     "lesson": "cxDgzw2nBLw"
+    },
+    {
+     "dance": "flamenco",
+     "name": "Flamenco",
+     "step": "Movimiento de manos",
+     "counts": null,
+     "lesson": "C5VlzU07Pis"
+    },
+    {
+     "dance": "garrotin",
+     "name": "Garrotín",
+     "step": "Movimiento del sombrero",
+     "counts": "1-2",
+     "lesson": "ZyLn7x4Le1M"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "movimiento de cadera",
+     "dances": 1,
+     "from": "punta",
+     "lesson": "TWbZn1_frlg"
+    },
+    {
+     "text": "movimientos circulares",
+     "dances": 1,
+     "from": "bullerengue",
+     "lesson": "Qo0mRc-Z8m8"
+    },
+    {
+     "text": "Recuerden el movimiento de las rodillas",
+     "dances": 1,
+     "from": "porro",
+     "lesson": "1BAZij83Fwg"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "exagerar el movimiento de cadera",
+     "dances": 1,
+     "from": "punta",
+     "lesson": "TWbZn1_frlg"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "el movimiento más clásico es el que dibuja un ocho en el aire",
+     "dances": 1,
+     "from": "zamba-music",
+     "lesson": "9wEt_yAqLq0"
+    },
+    {
+     "text": "imita el movimiento de una escobilla",
+     "dances": 1,
+     "from": "cueca",
+     "lesson": "YMJTrK-s-Hg"
+    },
+    {
+     "text": "La dama luce toda su gracia con movimientos armoniosos",
+     "dances": 1,
+     "from": "gato-artform",
+     "lesson": "rPWb_49dOPU"
+    }
+   ],
+   "care": []
+  },
   "passo": {
    "dances": 8,
    "steps": [
@@ -10532,6 +10664,85 @@
    "pictures": [],
    "care": []
   },
+  "zapateo": {
+   "dances": 8,
+   "steps": [
+    {
+     "dance": "chacarera",
+     "name": "Chacarera",
+     "step": "Zapateo y zarandeo",
+     "counts": "8 compases",
+     "lesson": "nitnxuMFu-I"
+    },
+    {
+     "dance": "gato-artform",
+     "name": "Gato (artform)",
+     "step": "Zapateo",
+     "counts": "1-2-3",
+     "lesson": "2i37-yC1d3s"
+    },
+    {
+     "dance": "huayno",
+     "name": "Huayno",
+     "step": "Zapateo básico",
+     "counts": "1-2",
+     "lesson": "VoK47l1UUzM"
+    },
+    {
+     "dance": "joropo",
+     "name": "Joropo",
+     "step": "Zapateo 1",
+     "counts": "ta-tan-tan-tan-tan-tan",
+     "lesson": "BVAArUc_DdU"
+    },
+    {
+     "dance": "cueca",
+     "name": "Cueca",
+     "step": "Zapateo",
+     "counts": null,
+     "lesson": "YMJTrK-s-Hg"
+    },
+    {
+     "dance": "chamame",
+     "name": "Chamamé",
+     "step": "Zapateo del varón",
+     "counts": "1-2-3 / 1-2-3-4-5",
+     "lesson": "zUOtdTZbgzQ"
+    },
+    {
+     "dance": "jota",
+     "name": "Jota",
+     "step": "Zapateo",
+     "counts": "1-2-3-4-5",
+     "lesson": "6_r5lI9VwF0"
+    },
+    {
+     "dance": "punto-music",
+     "name": "Punto music",
+     "step": "zapateo",
+     "counts": null,
+     "lesson": "bLXgz8tbmKc"
+    }
+   ],
+   "teachers_say": [],
+   "goes_wrong": [
+    {
+     "text": "Improper foot placement during the zapateo",
+     "dances": 1,
+     "from": "gato-artform",
+     "lesson": "rPWb_49dOPU"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "El zapateo significa acompañamiento y respeto del hombre a su compañera",
+     "dances": 1,
+     "from": "gato-artform",
+     "lesson": "rPWb_49dOPU"
+    }
+   ],
+   "care": []
+  },
   "down": {
    "dances": 7,
    "steps": [
@@ -10601,8 +10812,8 @@
     {
      "text": "go down",
      "dances": 2,
-     "from": "baladi",
-     "lesson": "RjtdYTHWDlo"
+     "from": "roda",
+     "lesson": "KmAZuEgGOks"
     },
     {
      "text": "down and up",
@@ -10782,18 +10993,18 @@
      "lesson": "Sv1pYDb2sUM"
     },
     {
-     "dance": "janger",
-     "name": "Janger",
-     "step": "fan gesture and step",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "4kx7CMfmKn0"
-    },
-    {
      "dance": "buchaechum-korea",
      "name": "Buchaechum",
      "step": "Fan Opening and Tiptoe Step",
      "counts": "1 to 5",
      "lesson": "0ZfmZY-_ros"
+    },
+    {
+     "dance": "janger",
+     "name": "Janger",
+     "step": "fan gesture and step",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "4kx7CMfmKn0"
     },
     {
      "dance": "baton-twirling",
@@ -10823,8 +11034,28 @@
      "lesson": "uzg42APfN0M"
     }
    ],
-   "goes_wrong": [],
-   "pictures": [],
+   "goes_wrong": [
+    {
+     "text": "Not keeping the face of the fan to the front",
+     "dances": 1,
+     "from": "buchaechum-korea",
+     "lesson": "pG-Ehiala80"
+    },
+    {
+     "text": "Opening the fan from top to bottom instead of bottom to top",
+     "dances": 1,
+     "from": "buchaechum-korea",
+     "lesson": "pG-Ehiala80"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "The fan is like a flower",
+     "dances": 1,
+     "from": "buchaechum-korea",
+     "lesson": "pG-Ehiala80"
+    }
+   ],
    "care": []
   },
   "foot": {
@@ -11045,6 +11276,107 @@
     }
    ]
   },
+  "gerak": {
+   "dances": 7,
+   "steps": [
+    {
+     "dance": "cendrawasih",
+     "name": "Cendrawasih",
+     "step": "Gerak Agem",
+     "counts": "1-8",
+     "lesson": "C4HebhbZ0l4"
+    },
+    {
+     "dance": "zapin",
+     "name": "Zapin",
+     "step": "Gerak Asas",
+     "counts": "1-8",
+     "lesson": "OB3OZ2fFJEo"
+    },
+    {
+     "dance": "boria",
+     "name": "Boria",
+     "step": "Gerak Masuk",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "tmweGV8-NaU"
+    },
+    {
+     "dance": "mak-inang",
+     "name": "Mak Inang",
+     "step": "Gerak Pembuka",
+     "counts": "1x8",
+     "lesson": "XuEIKaJvs-I"
+    },
+    {
+     "dance": "merak-dance",
+     "name": "Merak dance",
+     "step": "Gerak Peralihan Trisik",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "lesson": "04VzicPUsxE"
+    },
+    {
+     "dance": "gending-sriwijaya",
+     "name": "Gending Sriwijaya",
+     "step": "Gerak Sembah",
+     "counts": null,
+     "lesson": "Q3Ob3o4-nJ4"
+    },
+    {
+     "dance": "randai-minangkabau",
+     "name": "Randai",
+     "step": "Gerak Gantuang",
+     "counts": null,
+     "lesson": "kZSVsTFBqko"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Gabungkan dengan gerak-gerak sebelumnya",
+     "dances": 1,
+     "from": "jaipongan",
+     "lesson": "GSe-m4L7hvQ"
+    },
+    {
+     "text": "Gerak Asas 1 x 8",
+     "dances": 1,
+     "from": "zapin",
+     "lesson": "OB3OZ2fFJEo"
+    },
+    {
+     "text": "gerak gelek",
+     "dances": 1,
+     "from": "randai-minangkabau",
+     "lesson": "kZSVsTFBqko"
+    },
+    {
+     "text": "Gerak kecubung bawah",
+     "dances": 1,
+     "from": "gending-sriwijaya",
+     "lesson": "Q3Ob3o4-nJ4"
+    },
+    {
+     "text": "Gerak Pembuka",
+     "dances": 1,
+     "from": "gending-sriwijaya",
+     "lesson": "Q3Ob3o4-nJ4"
+    },
+    {
+     "text": "Gerak Sembah",
+     "dances": 1,
+     "from": "gending-sriwijaya",
+     "lesson": "Q3Ob3o4-nJ4"
+    },
+    {
+     "text": "Gerak Tolak Balak",
+     "dances": 1,
+     "from": "gending-sriwijaya",
+     "lesson": "Q3Ob3o4-nJ4"
+    }
+   ],
+   "goes_wrong": [],
+   "pictures": [],
+   "care": []
+  },
   "gesture": {
    "dances": 7,
    "steps": [
@@ -11227,109 +11559,6 @@
    ],
    "care": []
   },
-  "movimiento": {
-   "dances": 7,
-   "steps": [
-    {
-     "dance": "bachata-dance",
-     "name": "Bachata (dance)",
-     "step": "Movimiento de cadera",
-     "counts": "1-2-3-4, 5-6-7-8",
-     "lesson": "wVWLsoBN0YA"
-    },
-    {
-     "dance": "cumbia-colombia",
-     "name": "Cumbia (Colombia)",
-     "step": "Movimiento de rodillas y cintura",
-     "counts": "1-and-2-and",
-     "lesson": "d5wvG8NdQ60"
-    },
-    {
-     "dance": "candombe",
-     "name": "Candombe",
-     "step": "Movimiento base / Estribillo",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "Hw3vGjJHGSc"
-    },
-    {
-     "dance": "cueca",
-     "name": "Cueca",
-     "step": "Movimiento de pañuelo",
-     "counts": "1-2-3",
-     "lesson": "uwOtOHK1jOw"
-    },
-    {
-     "dance": "bullerengue",
-     "name": "Bullerengue",
-     "step": "Movimiento de cintura",
-     "counts": null,
-     "lesson": "cxDgzw2nBLw"
-    },
-    {
-     "dance": "flamenco",
-     "name": "Flamenco",
-     "step": "Movimiento de manos",
-     "counts": null,
-     "lesson": "C5VlzU07Pis"
-    },
-    {
-     "dance": "garrotin",
-     "name": "Garrotín",
-     "step": "Movimiento del sombrero",
-     "counts": "1-2",
-     "lesson": "ZyLn7x4Le1M"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "movimiento de cadera",
-     "dances": 1,
-     "from": "punta",
-     "lesson": "TWbZn1_frlg"
-    },
-    {
-     "text": "movimientos circulares",
-     "dances": 1,
-     "from": "bullerengue",
-     "lesson": "Qo0mRc-Z8m8"
-    },
-    {
-     "text": "Recuerden el movimiento de las rodillas",
-     "dances": 1,
-     "from": "porro",
-     "lesson": "1BAZij83Fwg"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "exagerar el movimiento de cadera",
-     "dances": 1,
-     "from": "punta",
-     "lesson": "TWbZn1_frlg"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "el movimiento más clásico es el que dibuja un ocho en el aire",
-     "dances": 1,
-     "from": "zamba-music",
-     "lesson": "9wEt_yAqLq0"
-    },
-    {
-     "text": "imita el movimiento de una escobilla",
-     "dances": 1,
-     "from": "cueca",
-     "lesson": "YMJTrK-s-Hg"
-    },
-    {
-     "text": "La dama luce toda su gracia con movimientos armoniosos",
-     "dances": 1,
-     "from": "gato-artform",
-     "lesson": "rPWb_49dOPU"
-    }
-   ],
-   "care": []
-  },
   "pose": {
    "dances": 7,
    "steps": [
@@ -11400,6 +11629,144 @@
      "lesson": "FFSOT8LRy9k"
     }
    ],
+   "care": []
+  },
+  "shift": {
+   "dances": 7,
+   "steps": [
+    {
+     "dance": "bollywood",
+     "name": "Bollywood",
+     "step": "Shoulder shifts",
+     "counts": "5-6-7-8",
+     "lesson": "eM1E6FFnuZ8"
+    },
+    {
+     "dance": "tribal-fusion-belly-dance",
+     "name": "Tribal Fusion Belly Dance",
+     "step": "Hip shifts",
+     "counts": null,
+     "lesson": "wMxEO5_262E"
+    },
+    {
+     "dance": "belly-dance",
+     "name": "Belly dance",
+     "step": "Hip Shifts",
+     "counts": "4-3-2-1",
+     "lesson": "zZ-LJxf3reI"
+    },
+    {
+     "dance": "zydeco",
+     "name": "Zydeco",
+     "step": "Basic Weight Shift",
+     "counts": "1-2-3-4",
+     "lesson": "CDgbEOnaksE"
+    },
+    {
+     "dance": "samba-de-roda-brazil",
+     "name": "Samba de Roda",
+     "step": "Samba weight shift",
+     "counts": "1-2-3-4",
+     "lesson": "EtuOr5QfeH0"
+    },
+    {
+     "dance": "kalbelia-india",
+     "name": "Kalbelia",
+     "step": "Rhythm weight shift",
+     "counts": "downbeat",
+     "lesson": "taDnjYl5b38"
+    },
+    {
+     "dance": "pembe",
+     "name": "Pembe",
+     "step": "Weight shift with leg lifts",
+     "counts": "1-2-3",
+     "lesson": "3UR-cySv9bw"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Shift your weight",
+     "dances": 4,
+     "from": "salsa",
+     "lesson": "jpIJMKjxkQ0"
+    },
+    {
+     "text": "Shift your weight onto your right leg",
+     "dances": 1,
+     "from": "bhangra",
+     "lesson": "uZW5Sfk_MZE"
+    },
+    {
+     "text": "Try to make the shift",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "wMxEO5_262E"
+    },
+    {
+     "text": "shift it over to your whole body",
+     "dances": 1,
+     "from": "butoh",
+     "lesson": "-UIEO0rVrHc"
+    },
+    {
+     "text": "Shift your weight into the left hip",
+     "dances": 1,
+     "from": "dunhuang-dance",
+     "lesson": "o0PHvfs3Ybw"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "not shifting weight",
+     "dances": 1,
+     "from": "salsa",
+     "lesson": "jpIJMKjxkQ0"
+    },
+    {
+     "text": "rolling in (weight shifting forward)",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "text": "Shifting entire body instead of just passing the weight during weight transfer",
+     "dances": 1,
+     "from": "cumbia-colombia",
+     "lesson": "d5wvG8NdQ60"
+    },
+    {
+     "text": "Shifting during the dance",
+     "dances": 1,
+     "from": "viennese-waltz",
+     "lesson": "DZn1ogwbAQA"
+    },
+    {
+     "text": "Hopping instead of shifting weight",
+     "dances": 1,
+     "from": "zydeco",
+     "lesson": "CDgbEOnaksE"
+    },
+    {
+     "text": "Followers shifting weight to one leg before the dance begins.",
+     "dances": 1,
+     "from": "milonga-dance",
+     "lesson": "XmkYAIP2scI"
+    },
+    {
+     "text": "Shifting shoulders back and forth or up and down",
+     "dances": 1,
+     "from": "sokkie",
+     "lesson": "Gq0rq4URf4Q"
+    },
+    {
+     "text": "Shifting weight incorrectly on strike sequences",
+     "dances": 1,
+     "from": "zapateado-spain",
+     "lesson": "FlphNPEp1Nk"
+    }
+   ],
+   "pictures": [],
    "care": []
   },
   "squat": {
@@ -11991,78 +12358,6 @@
     }
    ]
   },
-  "zapateo": {
-   "dances": 7,
-   "steps": [
-    {
-     "dance": "chacarera",
-     "name": "Chacarera",
-     "step": "Zapateo y zarandeo",
-     "counts": "8 compases",
-     "lesson": "nitnxuMFu-I"
-    },
-    {
-     "dance": "gato-artform",
-     "name": "Gato (artform)",
-     "step": "Zapateo",
-     "counts": "1-2-3",
-     "lesson": "2i37-yC1d3s"
-    },
-    {
-     "dance": "huayno",
-     "name": "Huayno",
-     "step": "Zapateo básico",
-     "counts": "1-2",
-     "lesson": "VoK47l1UUzM"
-    },
-    {
-     "dance": "joropo",
-     "name": "Joropo",
-     "step": "Zapateo 1",
-     "counts": "ta-tan-tan-tan-tan-tan",
-     "lesson": "BVAArUc_DdU"
-    },
-    {
-     "dance": "cueca",
-     "name": "Cueca",
-     "step": "Zapateo",
-     "counts": null,
-     "lesson": "YMJTrK-s-Hg"
-    },
-    {
-     "dance": "jota",
-     "name": "Jota",
-     "step": "Zapateo",
-     "counts": "1-2-3-4-5",
-     "lesson": "6_r5lI9VwF0"
-    },
-    {
-     "dance": "punto-music",
-     "name": "Punto music",
-     "step": "zapateo",
-     "counts": null,
-     "lesson": "bLXgz8tbmKc"
-    }
-   ],
-   "teachers_say": [],
-   "goes_wrong": [
-    {
-     "text": "Improper foot placement during the zapateo",
-     "dances": 1,
-     "from": "gato-artform",
-     "lesson": "rPWb_49dOPU"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "El zapateo significa acompañamiento y respeto del hombre a su compañera",
-     "dances": 1,
-     "from": "gato-artform",
-     "lesson": "rPWb_49dOPU"
-    }
-   ],
-   "care": []
-  },
   "around": {
    "dances": 6,
    "steps": [
@@ -12318,6 +12613,18 @@
      "lesson": "QqBmBoKoyGk"
     },
     {
+     "text": "putting the kain backward",
+     "dances": 1,
+     "from": "topeng-cirebon-java",
+     "lesson": "kBV6sDDPQfE"
+    },
+    {
+     "text": "putting the kroong backward",
+     "dances": 1,
+     "from": "topeng-cirebon-java",
+     "lesson": "kBV6sDDPQfE"
+    },
+    {
      "text": "Walking backward instead of taking half-steps",
      "dances": 1,
      "from": "samba-ballroom-dance",
@@ -12339,6 +12646,108 @@
     }
    ],
    "care": []
+  },
+  "cadera": {
+   "dances": 6,
+   "steps": [
+    {
+     "dance": "punta",
+     "name": "Punta",
+     "step": "Paso básico con círculo de cadera",
+     "counts": "1-2",
+     "lesson": "TWbZn1_frlg"
+    },
+    {
+     "dance": "bachata-dance",
+     "name": "Bachata (dance)",
+     "step": "Movimiento de cadera",
+     "counts": "1-2-3-4, 5-6-7-8",
+     "lesson": "wVWLsoBN0YA"
+    },
+    {
+     "dance": "bullerengue",
+     "name": "Bullerengue",
+     "step": "círculos con la cadera",
+     "counts": "8 counts",
+     "lesson": "Qo0mRc-Z8m8"
+    },
+    {
+     "dance": "marinera",
+     "name": "Marinera",
+     "step": "La Cadera",
+     "counts": "1-2",
+     "lesson": "6yjw_JOXcHc"
+    },
+    {
+     "dance": "tondero",
+     "name": "Tondero",
+     "step": "Movimiento de caderas",
+     "counts": "1-2",
+     "lesson": "Wk8gppGHBwg"
+    },
+    {
+     "dance": "saya",
+     "name": "Saya",
+     "step": "Laterales con caderas",
+     "counts": null,
+     "lesson": "xCjtk9ggEWI"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "movimiento de cadera",
+     "dances": 1,
+     "from": "punta",
+     "lesson": "TWbZn1_frlg"
+    },
+    {
+     "text": "Empujar la cadera",
+     "dances": 1,
+     "from": "saya",
+     "lesson": "d_in8LAK_bk"
+    },
+    {
+     "text": "Mueve la cadera",
+     "dances": 1,
+     "from": "macarena-dance",
+     "lesson": "wBroZqTxhd8"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "exagerar el movimiento de cadera",
+     "dances": 1,
+     "from": "punta",
+     "lesson": "TWbZn1_frlg"
+    },
+    {
+     "text": "Mover el torso en vez de solo la cadera",
+     "dances": 1,
+     "from": "bachata-dance",
+     "lesson": "wVWLsoBN0YA"
+    },
+    {
+     "text": "No pongáis la cadera dura porque se os va a ir para atrás",
+     "dances": 1,
+     "from": "argentine-tango",
+     "lesson": "OZJyRAJSLYQ"
+    }
+   ],
+   "pictures": [],
+   "care": [
+    {
+     "text": "relajar las rodillas para liberar la cadera",
+     "dances": 1,
+     "from": "bachata-dance",
+     "lesson": "DcgSb1aYUO0"
+    },
+    {
+     "text": "Tratad de soltar la cadera, no la pongáis dura",
+     "dances": 1,
+     "from": "argentine-tango",
+     "lesson": "OZJyRAJSLYQ"
+    }
+   ]
   },
   "chasse": {
    "dances": 6,
@@ -12474,13 +12883,6 @@
      "lesson": "2gxZfHRvJ5w"
     },
     {
-     "dance": "buyo",
-     "name": "Buyo (Nihon Buyo)",
-     "step": "Finger closing",
-     "counts": null,
-     "lesson": "lgSQeK1BRBo"
-    },
-    {
      "dance": "hand-jive",
      "name": "Hand Jive",
      "step": "Shocking fingers",
@@ -12493,6 +12895,13 @@
      "step": "Downward Finger Roll",
      "counts": null,
      "lesson": "SG-w8ubvJNU"
+    },
+    {
+     "dance": "buyo",
+     "name": "Buyo (Nihon Buyo)",
+     "step": "Finger closing",
+     "counts": null,
+     "lesson": "lgSQeK1BRBo"
     }
    ],
    "teachers_say": [
@@ -12615,94 +13024,6 @@
      "lesson": "uIyZ0yxy5XY"
     }
    ],
-   "care": []
-  },
-  "gerak": {
-   "dances": 6,
-   "steps": [
-    {
-     "dance": "cendrawasih",
-     "name": "Cendrawasih",
-     "step": "Gerak Agem",
-     "counts": "1-8",
-     "lesson": "C4HebhbZ0l4"
-    },
-    {
-     "dance": "zapin",
-     "name": "Zapin",
-     "step": "Gerak Asas",
-     "counts": "1-8",
-     "lesson": "OB3OZ2fFJEo"
-    },
-    {
-     "dance": "boria",
-     "name": "Boria",
-     "step": "Gerak Masuk",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "tmweGV8-NaU"
-    },
-    {
-     "dance": "mak-inang",
-     "name": "Mak Inang",
-     "step": "Gerak Pembuka",
-     "counts": "1x8",
-     "lesson": "XuEIKaJvs-I"
-    },
-    {
-     "dance": "merak-dance",
-     "name": "Merak dance",
-     "step": "Gerak Peralihan Trisik",
-     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
-     "lesson": "04VzicPUsxE"
-    },
-    {
-     "dance": "gending-sriwijaya",
-     "name": "Gending Sriwijaya",
-     "step": "Gerak Sembah",
-     "counts": null,
-     "lesson": "Q3Ob3o4-nJ4"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "Gabungkan dengan gerak-gerak sebelumnya",
-     "dances": 1,
-     "from": "jaipongan",
-     "lesson": "GSe-m4L7hvQ"
-    },
-    {
-     "text": "Gerak Asas 1 x 8",
-     "dances": 1,
-     "from": "zapin",
-     "lesson": "OB3OZ2fFJEo"
-    },
-    {
-     "text": "Gerak kecubung bawah",
-     "dances": 1,
-     "from": "gending-sriwijaya",
-     "lesson": "Q3Ob3o4-nJ4"
-    },
-    {
-     "text": "Gerak Pembuka",
-     "dances": 1,
-     "from": "gending-sriwijaya",
-     "lesson": "Q3Ob3o4-nJ4"
-    },
-    {
-     "text": "Gerak Sembah",
-     "dances": 1,
-     "from": "gending-sriwijaya",
-     "lesson": "Q3Ob3o4-nJ4"
-    },
-    {
-     "text": "Gerak Tolak Balak",
-     "dances": 1,
-     "from": "gending-sriwijaya",
-     "lesson": "Q3Ob3o4-nJ4"
-    }
-   ],
-   "goes_wrong": [],
-   "pictures": [],
    "care": []
   },
   "kanan": {
@@ -13063,6 +13384,212 @@
    "pictures": [],
    "care": []
   },
+  "weight": {
+   "dances": 6,
+   "steps": [
+    {
+     "dance": "zydeco",
+     "name": "Zydeco",
+     "step": "Basic Weight Shift",
+     "counts": "1-2-3-4",
+     "lesson": "CDgbEOnaksE"
+    },
+    {
+     "dance": "contact-improvisation",
+     "name": "Contact Improvisation",
+     "step": "sharing weight",
+     "counts": null,
+     "lesson": "hlIRjfto7o0"
+    },
+    {
+     "dance": "samba-ballroom-dance",
+     "name": "Samba (ballroom dance)",
+     "step": "Samba no pé basic weight transfer",
+     "counts": "1",
+     "lesson": "ZkC_EjZl9z0"
+    },
+    {
+     "dance": "samba-de-roda-brazil",
+     "name": "Samba de Roda",
+     "step": "Samba weight shift",
+     "counts": "1-2-3-4",
+     "lesson": "EtuOr5QfeH0"
+    },
+    {
+     "dance": "kalbelia-india",
+     "name": "Kalbelia",
+     "step": "Rhythm weight shift",
+     "counts": "downbeat",
+     "lesson": "taDnjYl5b38"
+    },
+    {
+     "dance": "pembe",
+     "name": "Pembe",
+     "step": "Weight shift with leg lifts",
+     "counts": "1-2-3",
+     "lesson": "3UR-cySv9bw"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Shift your weight",
+     "dances": 4,
+     "from": "salsa",
+     "lesson": "jpIJMKjxkQ0"
+    },
+    {
+     "text": "Change body weight",
+     "dances": 1,
+     "from": "ballroom-dance",
+     "lesson": "u0oggGCS28g"
+    },
+    {
+     "text": "Replace our weight",
+     "dances": 1,
+     "from": "mambo-dance",
+     "lesson": "--jqOdifXrw"
+    },
+    {
+     "text": "Weight on the left foot",
+     "dances": 1,
+     "from": "cha-cha-cha-dance",
+     "lesson": "O5_s1OUizfQ"
+    },
+    {
+     "text": "Keep your body weight on top of the feet",
+     "dances": 1,
+     "from": "tap-dance",
+     "lesson": "LH_EyxsupRE"
+    },
+    {
+     "text": "Weight pushes forward onto the ball-dig",
+     "dances": 1,
+     "from": "tap-dance-usa",
+     "lesson": "N5c5buh5YJk"
+    },
+    {
+     "text": "Weight stays on the supporting leg",
+     "dances": 1,
+     "from": "tap-dance-usa",
+     "lesson": "N5c5buh5YJk"
+    },
+    {
+     "text": "weight on the ball of your foot",
+     "dances": 1,
+     "from": "kizomba",
+     "lesson": "MCaKDMMf-Cw"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Not changing body weight on the together steps",
+     "dances": 1,
+     "from": "ballroom-dance",
+     "lesson": "u0oggGCS28g"
+    },
+    {
+     "text": "tapping instead of stepping and changing weight",
+     "dances": 1,
+     "from": "swing",
+     "lesson": "RUCbV8C9CVE"
+    },
+    {
+     "text": "weight not centered during plié",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FYSHg3SajIY"
+    },
+    {
+     "text": "Just tapping instead of putting weight into the foot",
+     "dances": 1,
+     "from": "salsa",
+     "lesson": "C4MAFLeWY7c"
+    },
+    {
+     "text": "Putting all weight on the rock step",
+     "dances": 1,
+     "from": "hustle",
+     "lesson": "JsqmmlhZpj8"
+    },
+    {
+     "text": "not shifting weight",
+     "dances": 1,
+     "from": "salsa",
+     "lesson": "jpIJMKjxkQ0"
+    },
+    {
+     "text": "rolling in (weight shifting forward)",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "text": "Lifting up feet on counts instead of transferring weight on the ball of the foot",
+     "dances": 1,
+     "from": "salsa",
+     "lesson": "aVtWSZOttC0"
+    }
+   ],
+   "pictures": [],
+   "care": [
+    {
+     "text": "keep weight evenly distributed on the foot",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "text": "Careful of giving weight so you're not forcing their wrist",
+     "dances": 1,
+     "from": "allemande",
+     "lesson": "ydBLBAxe4gY"
+    }
+   ]
+  },
+  "avance": {
+   "dances": 5,
+   "steps": [
+    {
+     "dance": "chacarera",
+     "name": "Chacarera",
+     "step": "Avance y retroceso",
+     "counts": "4 compases",
+     "lesson": "nitnxuMFu-I"
+    },
+    {
+     "dance": "huayno",
+     "name": "Huayno",
+     "step": "Avance y retroceso",
+     "counts": "1-2-3-4",
+     "lesson": "wf_u2LSZBoY"
+    },
+    {
+     "dance": "tondero",
+     "name": "Tondero",
+     "step": "Picadito con avance",
+     "counts": "1-2-3",
+     "lesson": "Wk8gppGHBwg"
+    },
+    {
+     "dance": "milonga-dance",
+     "name": "Milonga (dance)",
+     "step": "Salida con avance",
+     "counts": "1-2-3-4",
+     "lesson": "XmkYAIP2scI"
+    },
+    {
+     "dance": "saya",
+     "name": "Saya",
+     "step": "Avance Lateral",
+     "counts": null,
+     "lesson": "xCjtk9ggEWI"
+    }
+   ],
+   "teachers_say": [],
+   "goes_wrong": [],
+   "pictures": [],
+   "care": []
+  },
   "bow": {
    "dances": 5,
    "steps": [
@@ -13242,101 +13769,6 @@
      "dances": 1,
      "from": "classical-persian-dance",
      "lesson": "eTv6rdfh3ng"
-    }
-   ]
-  },
-  "cadera": {
-   "dances": 5,
-   "steps": [
-    {
-     "dance": "punta",
-     "name": "Punta",
-     "step": "Paso básico con círculo de cadera",
-     "counts": "1-2",
-     "lesson": "TWbZn1_frlg"
-    },
-    {
-     "dance": "bachata-dance",
-     "name": "Bachata (dance)",
-     "step": "Movimiento de cadera",
-     "counts": "1-2-3-4, 5-6-7-8",
-     "lesson": "wVWLsoBN0YA"
-    },
-    {
-     "dance": "bullerengue",
-     "name": "Bullerengue",
-     "step": "círculos con la cadera",
-     "counts": "8 counts",
-     "lesson": "Qo0mRc-Z8m8"
-    },
-    {
-     "dance": "marinera",
-     "name": "Marinera",
-     "step": "La Cadera",
-     "counts": "1-2",
-     "lesson": "6yjw_JOXcHc"
-    },
-    {
-     "dance": "saya",
-     "name": "Saya",
-     "step": "Laterales con caderas",
-     "counts": null,
-     "lesson": "xCjtk9ggEWI"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "movimiento de cadera",
-     "dances": 1,
-     "from": "punta",
-     "lesson": "TWbZn1_frlg"
-    },
-    {
-     "text": "Empujar la cadera",
-     "dances": 1,
-     "from": "saya",
-     "lesson": "d_in8LAK_bk"
-    },
-    {
-     "text": "Mueve la cadera",
-     "dances": 1,
-     "from": "macarena-dance",
-     "lesson": "wBroZqTxhd8"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "exagerar el movimiento de cadera",
-     "dances": 1,
-     "from": "punta",
-     "lesson": "TWbZn1_frlg"
-    },
-    {
-     "text": "Mover el torso en vez de solo la cadera",
-     "dances": 1,
-     "from": "bachata-dance",
-     "lesson": "wVWLsoBN0YA"
-    },
-    {
-     "text": "No pongáis la cadera dura porque se os va a ir para atrás",
-     "dances": 1,
-     "from": "argentine-tango",
-     "lesson": "OZJyRAJSLYQ"
-    }
-   ],
-   "pictures": [],
-   "care": [
-    {
-     "text": "relajar las rodillas para liberar la cadera",
-     "dances": 1,
-     "from": "bachata-dance",
-     "lesson": "DcgSb1aYUO0"
-    },
-    {
-     "text": "Tratad de soltar la cadera, no la pongáis dura",
-     "dances": 1,
-     "from": "argentine-tango",
-     "lesson": "OZJyRAJSLYQ"
     }
    ]
   },
@@ -13797,16 +14229,16 @@
      "lesson": "xldJEOsmUCg"
     },
     {
-     "text": "straining or injuring hamstrings from high kicks",
-     "dances": 1,
-     "from": "french-cancan",
-     "lesson": "HL2g1WuuqKU"
-    },
-    {
      "text": "lifting your hands too high",
      "dances": 1,
      "from": "roda",
      "lesson": "KmAZuEgGOks"
+    },
+    {
+     "text": "straining or injuring hamstrings from high kicks",
+     "dances": 1,
+     "from": "french-cancan",
+     "lesson": "HL2g1WuuqKU"
     },
     {
      "text": "Executing high boleos without checking for nearby dancers.",
@@ -14868,130 +15300,6 @@
      "lesson": "yepuyZCijKY"
     }
    ]
-  },
-  "shift": {
-   "dances": 5,
-   "steps": [
-    {
-     "dance": "bollywood",
-     "name": "Bollywood",
-     "step": "Shoulder shifts",
-     "counts": "5-6-7-8",
-     "lesson": "eM1E6FFnuZ8"
-    },
-    {
-     "dance": "tribal-fusion-belly-dance",
-     "name": "Tribal Fusion Belly Dance",
-     "step": "Hip shifts",
-     "counts": null,
-     "lesson": "wMxEO5_262E"
-    },
-    {
-     "dance": "belly-dance",
-     "name": "Belly dance",
-     "step": "Hip Shifts",
-     "counts": "4-3-2-1",
-     "lesson": "zZ-LJxf3reI"
-    },
-    {
-     "dance": "zydeco",
-     "name": "Zydeco",
-     "step": "Basic Weight Shift",
-     "counts": "1-2-3-4",
-     "lesson": "CDgbEOnaksE"
-    },
-    {
-     "dance": "pembe",
-     "name": "Pembe",
-     "step": "Weight shift with leg lifts",
-     "counts": "1-2-3",
-     "lesson": "3UR-cySv9bw"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "Shift your weight",
-     "dances": 4,
-     "from": "salsa",
-     "lesson": "jpIJMKjxkQ0"
-    },
-    {
-     "text": "Shift your weight onto your right leg",
-     "dances": 1,
-     "from": "bhangra",
-     "lesson": "uZW5Sfk_MZE"
-    },
-    {
-     "text": "Try to make the shift",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "wMxEO5_262E"
-    },
-    {
-     "text": "shift it over to your whole body",
-     "dances": 1,
-     "from": "butoh",
-     "lesson": "-UIEO0rVrHc"
-    },
-    {
-     "text": "Shift your weight into the left hip",
-     "dances": 1,
-     "from": "dunhuang-dance",
-     "lesson": "o0PHvfs3Ybw"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "not shifting weight",
-     "dances": 1,
-     "from": "salsa",
-     "lesson": "jpIJMKjxkQ0"
-    },
-    {
-     "text": "rolling in (weight shifting forward)",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "FD6bB3Mz7q0"
-    },
-    {
-     "text": "Shifting entire body instead of just passing the weight during weight transfer",
-     "dances": 1,
-     "from": "cumbia-colombia",
-     "lesson": "d5wvG8NdQ60"
-    },
-    {
-     "text": "Shifting during the dance",
-     "dances": 1,
-     "from": "viennese-waltz",
-     "lesson": "DZn1ogwbAQA"
-    },
-    {
-     "text": "Hopping instead of shifting weight",
-     "dances": 1,
-     "from": "zydeco",
-     "lesson": "CDgbEOnaksE"
-    },
-    {
-     "text": "Followers shifting weight to one leg before the dance begins.",
-     "dances": 1,
-     "from": "milonga-dance",
-     "lesson": "XmkYAIP2scI"
-    },
-    {
-     "text": "Shifting shoulders back and forth or up and down",
-     "dances": 1,
-     "from": "sokkie",
-     "lesson": "Gq0rq4URf4Q"
-    },
-    {
-     "text": "Shifting weight incorrectly on strike sequences",
-     "dances": 1,
-     "from": "zapateado-spain",
-     "lesson": "FlphNPEp1Nk"
-    }
-   ],
-   "pictures": [],
-   "care": []
   },
   "sit": {
    "dances": 5,
@@ -16942,6 +17250,14 @@
    ],
    "same_words_as": []
   },
+  "cachucha-spain": {
+   "name": "Cachucha",
+   "words": [
+    "open",
+    "touch"
+   ],
+   "same_words_as": []
+  },
   "cakewalk": {
    "name": "Cakewalk",
    "words": [
@@ -17373,8 +17689,16 @@
   "chacarera": {
    "name": "Chacarera",
    "words": [
+    "avance",
     "giro",
     "vuelta",
+    "zapateo"
+   ],
+   "same_words_as": []
+  },
+  "chamame": {
+   "name": "Chamamé",
+   "words": [
     "zapateo"
    ],
    "same_words_as": []
@@ -17510,6 +17834,13 @@
    "name": "Charme",
    "words": [
     "passo"
+   ],
+   "same_words_as": []
+  },
+  "chhau-dance-india": {
+   "name": "Chhau",
+   "words": [
+    "body"
    ],
    "same_words_as": []
   },
@@ -17658,7 +17989,8 @@
     "back",
     "point",
     "roll",
-    "slide"
+    "slide",
+    "weight"
    ],
    "same_words_as": []
   },
@@ -19278,6 +19610,7 @@
   "huayno": {
    "name": "Huayno",
    "words": [
+    "avance",
     "triple",
     "zapateo"
    ],
@@ -19756,6 +20089,14 @@
      ]
     }
    ]
+  },
+  "kalbelia-india": {
+   "name": "Kalbelia",
+   "words": [
+    "shift",
+    "weight"
+   ],
+   "same_words_as": []
   },
   "kathak-india": {
    "name": "Kathak",
@@ -20679,6 +21020,13 @@
     }
    ]
   },
+  "milonga-dance": {
+   "name": "Milonga (dance)",
+   "words": [
+    "avance"
+   ],
+   "same_words_as": []
+  },
   "minuet-france": {
    "name": "Minuet",
    "words": [
@@ -21130,7 +21478,8 @@
     "leg",
     "lift",
     "shift",
-    "turn"
+    "turn",
+    "weight"
    ],
    "same_words_as": []
   },
@@ -21364,6 +21713,13 @@
     "right",
     "spin",
     "turn"
+   ],
+   "same_words_as": []
+  },
+  "randai-minangkabau": {
+   "name": "Randai",
+   "words": [
+    "gerak"
    ],
    "same_words_as": []
   },
@@ -21846,7 +22202,8 @@
    "name": "Samba (ballroom dance)",
    "words": [
     "arm",
-    "frente"
+    "frente",
+    "weight"
    ],
    "same_words_as": []
   },
@@ -21855,6 +22212,14 @@
    "words": [
     "lateral",
     "passo"
+   ],
+   "same_words_as": []
+  },
+  "samba-de-roda-brazil": {
+   "name": "Samba de Roda",
+   "words": [
+    "shift",
+    "weight"
    ],
    "same_words_as": []
   },
@@ -21921,6 +22286,7 @@
   "saya": {
    "name": "Saya",
    "words": [
+    "avance",
     "cadera",
     "cruzado",
     "lateral",
@@ -22992,6 +23358,15 @@
    ],
    "same_words_as": []
   },
+  "tondero": {
+   "name": "Tondero",
+   "words": [
+    "avance",
+    "cadera",
+    "movimiento"
+   ],
+   "same_words_as": []
+  },
   "toprock": {
    "name": "Toprock",
    "words": [
@@ -23970,6 +24345,13 @@
    ],
    "same_words_as": []
   },
+  "zaouli-cote-divoire": {
+   "name": "Zaouli",
+   "words": [
+    "footwork"
+   ],
+   "same_words_as": []
+  },
   "zapateado-spain": {
    "name": "Zapateado (Spain)",
    "words": [
@@ -24077,10 +24459,11 @@
    "name": "Zydeco",
    "words": [
     "rock",
-    "shift"
+    "shift",
+    "weight"
    ],
    "same_words_as": []
   }
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

@@ -1,6 +1,6 @@
 # Chhau — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -123,7 +123,7 @@ NARRATION: Step 1: Khel (mock combat martial stances)
 NARRATION: Step 2: Chalis (stylized animal walking gaits)
 NARRATION: Footwork from the sources: Extensive ground gaits, wide martial stances, leaps, and animal-like walking steps.
 NARRATION: Drill: Wide combat stance holding posture.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
@@ -195,7 +195,7 @@ NEEDS: tempo
 NARRATION: Step 1: Khel (mock combat martial stances)
 NARRATION: Step 2: Chalis (stylized animal walking gaits)
 NARRATION: Drill: Topka leap transitions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
@@ -270,7 +270,7 @@ NEEDS: tempo
 NARRATION: Step 1: Topkas (bird-inspired leaps and steps)
 NARRATION: Step 2: Uflis (gestural steps based on domestic village chores)
 NARRATION: Drill: Masked spatial orientation drills.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 109 tutorial(s) of the ritual-sacred family studied · videos studied: 109
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the rhythmic folk meter bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (8): https://en.wikipedia.org/wiki/Chhau; https://www.wikidata.org/wiki/Q1071518; https://es.wikipedia.org/wiki/Danza_Chhau; https://fr.wikipedia.org/wiki/Chhau_(danse); https://pt.wikipedia.org/wiki/Dança-a-Chhau; https://de.wikipedia.org/wiki/Chhau; https://ich.unesco.org/en/RL/00337; https://archive.org/details/celebrationoflif0000pani

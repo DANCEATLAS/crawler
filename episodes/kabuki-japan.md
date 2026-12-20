@@ -1,6 +1,6 @@
 # Kabuki — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -320,6 +320,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 82 tutorial(s) of the classical-court family studied · videos studied: 82
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui; thng; 1 2 3 start
+Cues: shoulders down; sindhet; 1 2 3 4; one two; 2; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (8): https://en.wikipedia.org/wiki/Kabuki; https://www.wikidata.org/wiki/Q199701; https://es.wikipedia.org/wiki/Kabuki; https://fr.wikipedia.org/wiki/Kabuki; https://pt.wikipedia.org/wiki/Kabuki; https://de.wikipedia.org/wiki/Kabuki; https://ich.unesco.org/en/RL/00163; https://archive.org/details/ERIC_ED236712

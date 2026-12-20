@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "barachum",
  "name": "Barachum (Talchum)",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KR"
@@ -12,11 +12,13 @@
   "name": "Barachum (Talchum)",
   "country": "South Korea",
   "country_code": "KR",
+  "flag_emoji": "🇰🇷",
   "region": "Korea",
+  "family": "ritual-sacred",
   "era": "Traditional Korean Buddhist ritual dance",
-  "tagline": "Korean Buddhist cymbal dance of the Yeongsanjae rite",
-  "profile": "Barachum is a representative Korean Buddhist ritual dance (jakbeop) performed by Buddhist monks with bara, cymbal-like brass instruments (Wikipedia). Composed of splendid and complex movements, performers step back and forth or revolve in agile action; its purpose is to expel evil spirits and purify the mind and the sacred space. It is performed as part of the Yeongsanjae Buddhist ceremony alongside the butterfly dance (Nabichum) and drum dance (Beopgochum), invoking mantras to ward off impurities.",
-  "insight": "Barachum is one of the principal dances of Yeongsanjae, the Korean Buddhist Lotus Sutra re-enactment inscribed on UNESCO's Representative List in 2009; it sets a solemn, disciplined tone early in the rite (Wikipedia: Yeongsanjae; UNESCO).",
+  "tagline": "Korean Buddhist ritual cymbal dance performed by monks to expel evil and purify minds",
+  "profile": "Barachum is a representative Korean Buddhist ritual dance, categorized under the sacred movement tradition known as jakbeop. Executed by Buddhist monks, the dance centers on playing the bara, a brass cymbal-like instrument. Performers step back and forth and execute agile revolutions through intricate patterns. Its primary function is ritualistic, aimed at driving away evil spirits and purifying the surrounding space and minds of participants.",
+  "insight": "In the sacred rituals of Korean Buddhism, monks wield brass bara cymbals in Barachum, executing swift turns and repeated steps to expel evil spirits and purify the human mind.",
   "aliases": [
    "Bara-chum",
    "Bara dance",
@@ -33,7 +35,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Barachum",
-   "https://ich.unesco.org/en/RL/yeongsanjae-00186"
+   "https://ich.unesco.org/en/RL/yeongsanjae-00186",
+   "https://www.wikidata.org/wiki/Q4858103"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Barachum",
   "wikidata_qid": "Q4858103",
@@ -57,10 +60,20 @@
   ],
   "lat": 37.5665,
   "lng": 126.978,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 8.95,
+  "last_researched_at": "2026-12-20T16:28:07Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Barachum is an established form within jakbeop, the traditional repertoire of sacred Buddhist ritual dances in South Korea. Performed primarily by monks, this ritual practice integrates percussive instrumentation directly into physical movement through the handling of the bara—a traditional Korean cymbal fashioned from brass. The performance functions as a solemn, spiritual exercise designed to clear evil spirits and purify the mind within the context of Buddhist ceremonies.\n\nThe choreography of Barachum stands out among the jakbeop repertoire for its intricate and energetic physical execution. Monks holding heavy brass cymbals repeatedly step back and forth, turning agilely and revolving within their sacred performance area. The metallic crashes of the bara punctuate the spatial transitions, creating a percussive atmosphere that mirrors the spiritual intent of the ritual space.\n\nWithin the traditional classification of Korean Buddhist ritual performance, Barachum is categorized into six distinct types. These variants include Cheonsu barachum, Myeong barachum, Sadarani barachum, Gwanyokge barachum, Meok barachum, and Naerim barachum. Each variation serves specific ceremonial moments or intentions within the complex framework of monastic ritual rites, maintaining a lineage connected to traditional sacred dance practices alongside Nabichum (the butterfly dance) and Beopgochum (the drum dance).",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Barachum is a sacred Korean Buddhist ritual dance (jakbeop) intended to purify the mind and expel evil spirits. Observers should show religious respect during its execution.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -68,67 +81,134 @@
    "soft_fail": []
   }
  },
- "performances": [
-  {
-   "youtube_id": "61DjzISd7e8",
-   "url": "https://www.youtube.com/watch?v=61DjzISd7e8",
-   "analysed_on": "2026-12-15",
-   "observation": {
-    "setting": "Outdoor courtyard of a Buddhist temple, during a ritual ceremony.",
-    "dancers": "A large group of male Buddhist monks.",
-    "formation_and_space": "The dancers move in a large circle, rotating around the center of the courtyard.",
-    "posture": "Upright torso, knees slightly bent, weight is shifted from one foot to the other as they step.",
-    "footwork": "Slow, deliberate steps, often involving a slight lift of the foot before placing it down on the beat.",
-    "arms_and_hands": "The arms are held out to the sides or raised above the head, holding large brass cymbals (bara) in each hand.",
-    "hips_and_torso": "The torso remains relatively still, with minimal hip movement.",
-    "partnering": "None; the dancers perform in unison as a group.",
-    "levels_jumps_turns": "The dancers maintain a consistent level, with no jumps or floor work; they perform slow, controlled turns while moving in the circle.",
-    "costume_and_props": "Monks wear traditional red and white robes with yellow hats; each holds a pair of large brass cymbals.",
-    "cannot_infer": "The exact footwork is partially obscured by the long robes, and the speed of the movements is moderate, making it difficult to discern subtle weight shifts.",
-    "music_heard": {
-     "instruments": [
-      "Cymbals (bara)",
-      "Percussion"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 1,
-      "end_s": 15,
-      "what": "The dancers raise the cymbals high above their heads and bring them together with a resonant strike."
-     },
-     {
-      "start_s": 115,
-      "end_s": 125,
-      "what": "The group performs a coordinated rotation while striking the cymbals in a rhythmic pattern."
-     },
-     {
-      "start_s": 135,
-      "end_s": 145,
-      "what": "The dancers perform a series of arm movements, swinging the cymbals in wide arcs."
-     },
-     {
-      "start_s": 200,
-      "end_s": 210,
-      "what": "A close-up shows the precise way the cymbals are held and struck, with the monk's hands wrapped in white cloth."
-     },
-     {
-      "start_s": 225,
-      "end_s": 235,
-      "what": "An overhead view shows the dancers moving in a circular formation, maintaining their spacing and rhythm."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Barachum developed in South Korea as an integral component of jakbeop, the ceremonial ritual dance tradition of Korean Buddhism. Historically performed by Buddhist monks, it serves a ritualistic function centered on spiritual cleansing and the expelling of evil spirits. It operates alongside other recognized ritual dances such as Nabichum and Beopgochum.",
+   "how_it_is_danced": "Performers continuously handle and strike the brass bara cymbals while moving. Footwork involves stepping back and forth in repeated patterns, complemented by swift revolving movements and agile body turns. Technique for specific stance, posture, or arm detail beyond cymbal striking is not described in sources.",
+   "music_and_instruments": "The central sound and rhythmic foundation of Barachum is produced directly by the dancers using the bara, a traditional Korean cymbal made of brass. Additional vocal styles, musical form, or external instrumental backing are not described in sources.",
+   "costume_and_setting": "Barachum is performed by Buddhist monks within Korean temple environments and ceremonial grounds, such as Bongwonsa temple in Seoul during sacred rites. Specific details regarding costume layers or fabrics are not described in sources.",
+   "occasions_and_meaning": "The dance is performed during formal Korean Buddhist rituals. Its spiritual purpose is to purify the mind of participants and expel evil spirits from the ritual space.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "The tradition consists of six distinct structural forms or variants: Cheonsu barachum, Myeong barachum, Sadarani barachum, Gwanyokge barachum, Meok barachum, and Naerim barachum.",
+   "lineage": "Barachum is classified as a subclass of both Korean dance and Buddhist dance, forming a core pillar of the jakbeop ritual performance system alongside Nabichum and Beopgochum."
+  },
+  "claims": [
+   {
+    "text": "Barachum is a representative of Korean Buddhist ritual dance (jakbeop) performed by monks with a brass cymbal-like instrument called a bara.",
+    "source": "https://en.wikipedia.org/wiki/Barachum"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "Performers repeatedly step back and forth or turn agilely while playing the bara.",
+    "source": "https://en.wikipedia.org/wiki/Barachum"
+   },
+   {
+    "text": "The main ritual purpose of Barachum is expelling evil spirits and purifying the mind.",
+    "source": "https://en.wikipedia.org/wiki/Barachum"
+   },
+   {
+    "text": "Barachum consists of six structural types including Cheonsu, Myeong, Sadarani, Gwanyokge, Meok, and Naerim barachum.",
+    "source": "https://en.wikipedia.org/wiki/Barachum"
+   },
+   {
+    "text": "Barachum is classified as a subclass of Korean dance and Buddhist dance.",
+    "source": "https://www.wikidata.org/wiki/Q4858103"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "gaps": [
+   "Specific musical tempo (BPM) and meter are not detailed in the sources.",
+   "Exact posture, footwork counts, and arm position rules are not described in sources.",
+   "Vocal chants or accompanying melodic instruments are not described in sources."
+  ],
+  "confidence": 0.85,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Percussive cymbal strikes synchronized with forward, backward, and revolving footwork",
+   "instruments": [
+    "Bara (brass cymbals)"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "sacred",
+    "purifying",
+    "solemn",
+    "agile"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The soundscape is defined by metallic brass percussive strikes produced directly by the dancers operating bara cymbals while moving in ritual space."
+  },
+  "episode_brief": {
+   "title_hook": "Cymbals of the Sacred Realm: Monastic Movement of Barachum",
+   "logline": "Step inside a Korean temple to explore Barachum, where Buddhist monks use brass cymbals and agile turning steps to drive away evil spirits and clear the mind.",
+   "beats": [
+    "Introduction at Seoul Bongwonsa temple presenting the sacred context of jakbeop ritual dance.",
+    "Close-up examination of the heavy brass bara cymbals used by monastic dancers.",
+    "Demonstration of the core stepping technique: moving back and forth while sounding the cymbals.",
+    "Overview of agile turns and spatial revolutions performed by the monks.",
+    "Survey of the six traditional structural types of Barachum."
+   ],
+   "visual_motifs": [
+    "Gleaming brass bara cymbals catching light against traditional monastic robes",
+    "Monks stepping in rhythmic coordination within temple courtyards",
+    "Dynamic circular turns recorded against sacred temple architecture"
+   ],
+   "music_cue": "Resonant percussive strikes of brass bara cymbals echoing rhythmically."
+  },
+  "connections": [
+   {
+    "name": "Jakbeop",
+    "relation": "parent",
+    "note": "Barachum is a representative form of Korean Buddhist ritual dance within the jakbeop system."
+   },
+   {
+    "name": "Nabichum",
+    "relation": "sibling",
+    "note": "Nabichum (butterfly dance) is another prominent form of jakbeop ritual dance."
+   },
+   {
+    "name": "Beopgochum",
+    "relation": "sibling",
+    "note": "Beopgochum (drum dance) belongs to the same family of Korean Buddhist ritual dances."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-20T16:28:07Z",
+  "qc_score": 8.95
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "afae36b2c1f5b0c7",
- "updated": "2026-12-15"
+ },
+ "teaching_withheld": "Barachum is a sacred Korean Buddhist ritual dance (jakbeop) intended to purify the mind and expel evil spirits. Observers should show religious respect during its execution.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 9,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/barachum.json"
+ },
+ "fingerprint": "1dffd83672fb69ac",
+ "updated": "2026-12-20"
 }

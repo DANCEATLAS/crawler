@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gwoka",
  "name": "Gwoka",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GP"
@@ -77,6 +77,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "VcUR76prNVk",
+    "title": "Erasmus+: traditional gwoka dance tutorial",
+    "channel": "viviane gustave",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "lewoz",
    "toumblak",
@@ -315,18 +328,13 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -424,6 +432,75 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "xbZYZKDtOYk",
+   "url": "https://www.youtube.com/watch?v=xbZYZKDtOYk",
+   "title": "Cours de Gwoka débutant - Alexa Gonfier",
+   "channel": "Tèt Kolé",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Students practice steps in the studio while the teacher talks"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "breakdown",
+     "note": "Teacher explains previous exercises and introduces new steps"
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "follow_along",
+     "note": "Teacher counts and students practice steps together with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pas de début",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Opening step with arm movements"
+    }
+   ],
+   "cues": [
+    "Ecoutez bien",
+    "On fait ça"
+   ],
+   "common_mistakes": [
+    "Lâcher le corps trop pour le coup"
+   ],
+   "teacher_style": "The teacher leads the students through verbal explanation and demonstration while observing their practice. She breaks down the counts and provides feedback on body posture and movement quality.",
+   "distinctive_method": "Combining verbal reminders of prior exercises with immediate student practice",
+   "what_works": [
+    "Clear counting by the teacher",
+    "Repetition of steps with students"
+   ],
+   "what_hinders": [
+    "Fast transitions between explanations"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "movement",
+     "observation": "Students practicing steps in a studio setting",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details due to wide shot",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -476,11 +553,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/gwoka.json"
  },
- "fingerprint": "04ea9909172f76c6",
- "updated": "2026-12-19"
+ "fingerprint": "5aaea23595f4ace7",
+ "updated": "2026-12-20"
 }

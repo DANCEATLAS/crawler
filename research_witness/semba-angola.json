@@ -1,0 +1,166 @@
+{
+ "slug": "semba-angola",
+ "version": 4,
+ "fingerprint": "8076982c5067b018",
+ "asked_at": "2026-12-20T17:51:19Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Semba",
+   "kind": "encyclopedia",
+   "chars": 1499
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Semba",
+   "kind": "encyclopedia",
+   "chars": 1224
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Semba",
+   "kind": "encyclopedia",
+   "chars": 1332
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Semba_(musique)",
+   "kind": "encyclopedia",
+   "chars": 1944
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Semba_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 680
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/02420",
+   "kind": "register",
+   "chars": 812
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Semba is a traditional type of music and dance from Angola.",
+   "stands_on": "https://en.wikipedia.org/wiki/Semba",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Semba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O semba é um estilo musical e de dança típico de Angola"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Semba_(musique)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le semba est un genre musical et une danse d'Angola."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term 'semba' comes from a dance named 'masemba', a syncopated rhythm and traditional partner dance.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Semba_(musique)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word semba means umbigada in the Kimbundu language.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Semba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Popularized in the 1950s by the group N'gola Ritmos in the Luanda region.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Semba_(musique)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The subject matter of semba is often a cautionary tale or story regarding day-to-day life and social events.",
+   "stands_on": "https://en.wikipedia.org/wiki/Semba",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Semba is the predecessor to a variety of music styles originated from Angola like kizomba and kuduro.",
+   "stands_on": "https://en.wikipedia.org/wiki/Semba",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Semba",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O semba é um antecessor direto da kizomba e do kuduro."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 3,
+  "otherwise": 0,
+  "part": 5,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://ich.unesco.org/en/RL/02420",
+   "quote": "Semba is an urban musical genre and dance that evolved from masemba, a syncopated rhythm and traditional partner dance.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Semba",
+   "quote": "Semba has its roots in Massemba and means \"a touch of belly buttons\"",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Semba",
+   "quote": "O semba é um estilo musical e de dança típico de Angola, considerado um dos pilares da Música de Angola, que se tornou muito popular a partir da década de 1950.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Semba_(Tanz)",
+   "quote": "In die Popularmusik hielt er in den 1950er Jahren Einzug.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Semba",
+   "quote": "mismo que lleva la poesía dentro las coplas que tratan de reflejar momentos, de vital importancia, en situaciones ancestrales, sociales, románticas, religiosas u otras.",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Semba_(Tanz)",
+   "quote": "In Angola ging aus Semba der Tanz- und Musikstil Kizomba hervor.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

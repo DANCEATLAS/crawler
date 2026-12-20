@@ -1,0 +1,137 @@
+{
+ "slug": "grizzly-bear",
+ "version": 4,
+ "fingerprint": "5979643e9618bddc",
+ "asked_at": "2026-12-20T17:48:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pas_de_l'ours",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://archive.org/details/cu31924030998680",
+   "kind": "book",
+   "chars": 4402
+  },
+  {
+   "url": "https://archive.org/details/rockymountainwo02millgoog",
+   "kind": "book",
+   "chars": 4386
+  },
+  {
+   "url": "https://archive.org/details/rockymountainwo00unkngoog",
+   "kind": "book",
+   "chars": 4382
+  },
+  {
+   "url": "https://doi.org/10.51678/2226-0072-2023-4-366-389",
+   "kind": "study",
+   "chars": 1581,
+   "index": "doaj",
+   "title": "Reception of the Ragtime and the Grizzly Bear Dance in the Art of the Early 20th Century"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482847",
+   "kind": "study",
+   "chars": 929,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume II: Dances of the Ragtime Era, 1910-1920. [Videotape]."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Grizzly Bear is a couple dance that emerged in the United States around 1910.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance mimics the swaying gait and embrace of a grizzly bear.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It was performed to ragtime music, which is characterized by syncopation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Critics associated the dance with moral laxity and regression.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features lateral hip oscillations and forward rocking of the torso.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Irving Berlin's song 'The Dance of the Grizzly Bear' sold about one million copies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was popular in France by 1912, known as the pas de l'ours.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pas_de_l'ours",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In 1912, the pas de l'ours also gained visibility in France as part of a broader enthusiasm for new dances, supported by performers such as Gaby Deslys and Mistinguett."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is currently considered a historical style.",
+   "stands_on": "https://en.wikipedia.org/wiki/Grizzly_Bear_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 1
+ }
+}

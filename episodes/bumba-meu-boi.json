@@ -1,0 +1,911 @@
+{
+ "slug": "bumba-meu-boi",
+ "name": "Bumba-meu-boi",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:28Z",
+ "researched_at": "2026-12-20T16:14:18Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Maranhense brincante who balances theatrical comedic timing with strict adherence to sotaque musical tradition.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bumba-meu-boi",
+   "Boi-Bumbá",
+   "Bumba meu Boi do Maranhão",
+   "Boi-Calemba",
+   "Boi de Reis"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bumba-meu-boi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Resurrecting the Ox in Maranhão",
+     "This is Bumba-meu-boi. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (W-TqC1IIV38)",
+     "Title card: Bumba-meu-boi · Brazil · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bumba-meu-boi originated in the mid-18th century in Brazil among enslaved peoples and rural laborers.",
+     "As cattle ranching spread from Bahia along the São Francisco River into Piauí and Maranhão, agricultural workers incorporated Iberian folk plays, African percussive sensibilities, and Indigenous mythologies into a satirical dramatic form."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performances occur primarily during the June Festas Juninas honoring Saint John (São João), Saint Peter (São Pedro, June 29), and Saint Marçal (June 30), as well as between Christmas and Epiphany (December 25 to January 6).",
+     "Beyond religious devotion, the central narrative of killing and reviving the master's ox serves as social criticism, mocking colonial landowners, church figures, and police officers while celebrating rural solidarity and the cycle of renewal.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:MARAJÓ - A vitória do Gallo- Boi-Bumbá em Cachoeira do Arari.webm (https://upload.wikimedia.org/wikipedia/commons/c/c0/MARAJ%C3%93_-_A_vit%C3%B3ria_do_Gallo-_Boi-Bumb%C3%A1_em_Cachoeira_do_Arari.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance operates as an interactive street and courtyard dance-drama where the audience surrounds the performers.",
+     "The farm owner (Amo or Cavalo Marinho) begins with rhythmic stepping, followed by energetic comic dances from the vaqueiros Mateus and Pai Francisco.",
+     "Catirina performs an exaggerated, frantic samba, while secondary figures execute fast tap-like footwork (such as the Burrinha or Zabelinha) or acrobatic routines (such as the Gigante).",
+     "Watch for Evolução do Boi, Dança de Catirina, Toque de Matraca."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (W-TqC1IIV38)",
+     "Captions name each signature move as it appears",
+     "Formation: Courtyard or open street ring (arraial) with a central performance clearing and fluid movement into the surrounding spectator space."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is driven by call-and-response singing led by the cantador and violeiros, accompanied by an instrumental ensemble placed at the side.",
+     "In Maranhão, music is categorized into distinct sotaques: sotaque de matraca relies on pairs of hardwood sticks (matracas) struck together; sotaque de zabumba features heavy bass drums; sotaque de orquestra integrates brass, wind, and string instruments.",
+     "Listen for the matraca, zabumba, maracá, pandeirão.",
+     "A dense wall of clapping hardwood matracas or booming zabumba bass drums punctuated by piercing whistle commands, sharp maracá rattles, and passionate call-and-response vocal toadas."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Presentations take place in outdoor festival grounds known as arraiais, village squares, and urban courtyards, as well as specialized stadiums like the Bumbódromo in Parintins.",
+     "The ox frame is built of bamboo, covered in velvet or embroidered cloth, and topped with an ox skull or mask adorned with mirrors, flowers, and ribbons.",
+     "Cavalo Marinho wears naval attire with golden ornaments, red striped trousers, and a mirrored paper crown while mounted on a hobbyhorse frame."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Mestre Damasceno initiated the Búfalo-Bumbá tradition on Marajó Island in Salvaterra, Pará, founding his first troupe Estrela de Ouro in 1973.",
+     "Influential historical groups in Maranhão include Boi de Maracanã, Boi da Maioba, and Boi da Pindoba (sotaque de matraca); Boi de São Simão, Boi de Nina Rodrigues, and Boi de Axixá (sotaque de orquestra); Boi de Leonardo and Boi de Vila Passos (sotaque de zabumba); and Boi União da Baixada.",
+     "The dance takes regional names and stylistic variants across Brazil: Boi-Bumbá or Pavulagem in Pará and Amazonas; Boi-Calemba in Pernambuco; Boi de Reis, Boi-Surubim, and Boi-Zumbi in Ceará; Boi-Janeiro and Boi-Estrela-do-Mar in Bahia; Boi-de-Mamão or Boi-de-Mourão in Santa Catarina and Paraná; Boi de Jacá in São Paulo; and Búfalo-Bumbá on Marajó Island.",
+     "Bumba-meu-boi traces back to 18th-century colonial Brazil, emerging along the São Francisco River cattle routes from Bahia and Piauí into Maranhão."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bumba-meu-boi is same region of Tambor de Crioula: A traditional Afro-Brazilian drum and dance form closely associated with the popular culture of Maranhão.",
+     "Bumba-meu-boi is same region of Cacuriá: A typical festive dance from Maranhão performed alongside Bumba-meu-boi during the June festival season.",
+     "Bumba-meu-boi is variant of Cavalo-Marinho: A dramatic folk tradition in Pernambuco sharing character archetypes and theatrical structures with Bumba-meu-boi."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Marching entrance: syncopated forward walking step keeping time with percussion rhythm",
+     "Vaqueiro bounce: low-to-the-ground springing step on alternating feet with torso tilted slightly forward",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step inside the vibrant June arraiais of northeastern Brazil where dancers, comedians, and musicians rebel against colonial history by reviving a fallen ox.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the rhythmic syncopation and basic matraca pulse.",
+   "level": "Level 1: The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the rhythmic syncopation and basic matraca pulse..",
+      "Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Maranhense brincante who balances theatrical comedic timing with strict adherence to sotaque musical tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect posture for authority figures like Amo/Cavalo Marinho; low, bent-knee agile posture for cowboys (vaqueiros) and the Miolo carrying the ox frame.",
+      "Amo holds a whistle and maracá; cowboys brandish whips and shake bells; Caboclos gesture with bows, arrows, or ribbons; chorus claps or strikes matracas.",
+      "Rhythmic torso bobbing and hip rotations during the Catirina comedy dances, with forward-tilted lunges executed by the ox performer."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Marching entrance: syncopated forward walking step keeping time with percussion rhythm",
+      "Step 2: Vaqueiro bounce: low-to-the-ground springing step on alternating feet with torso tilted slightly forward",
+      "Footwork from the sources: Syncopated marching, foot-stamping lundu tap steps, rapid sideways weight shifts, and bounding jumps.",
+      "Drill: Matraca clap cadence drill"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Ox charge (Miolo): bent-knee wide stance shifting weight rapidly from side to side while bobbing the frame",
+      "Step 4: Circular celebration step: alternating side-steps moving counterclockwise around the resurrected ox",
+      "Drill: Basic traveling march in tempo"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Call-and-response vocal chant timing"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not treat character costumes or the ox figure as simple carnival props; respect community leadership and specific regional sotaque conventions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair.",
+      "For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the rhythmic syncopation and basic matraca pulse..",
+      "Performances occur primarily during the June Festas Juninas honoring Saint John (São João), Saint Peter (São Pedro, June 29), and Saint Marçal (June 30), as well as between Christmas and Epiphany (December 25 to January 6).",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate comedic theatrical physical comedy and bounding steps.",
+   "level": "Level 2: The Vaqueiro Character",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate comedic theatrical physical comedy and bounding steps..",
+      "Level: Level 2: The Vaqueiro Character. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Maranhense brincante who balances theatrical comedic timing with strict adherence to sotaque musical tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect posture for authority figures like Amo/Cavalo Marinho; low, bent-knee agile posture for cowboys (vaqueiros) and the Miolo carrying the ox frame.",
+      "Amo holds a whistle and maracá; cowboys brandish whips and shake bells; Caboclos gesture with bows, arrows, or ribbons; chorus claps or strikes matracas.",
+      "Rhythmic torso bobbing and hip rotations during the Catirina comedy dances, with forward-tilted lunges executed by the ox performer."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Marching entrance: syncopated forward walking step keeping time with percussion rhythm",
+      "Step 2: Vaqueiro bounce: low-to-the-ground springing step on alternating feet with torso tilted slightly forward",
+      "Drill: Low bouncing vaqueiro footwork"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Ox charge (Miolo): bent-knee wide stance shifting weight rapidly from side to side while bobbing the frame",
+      "Step 4: Circular celebration step: alternating side-steps moving counterclockwise around the resurrected ox",
+      "Evolução do Boi: Spiraling charges, side-to-side swings, and low dips executed by the Miolo dancer inside the ox frame.",
+      "Dança de Catirina: Comedic, frantic exaggerated samba footwork and hip movements designed to provoke audience laughter.",
+      "Drill: Whip-cracking gestural timing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Comic partner reaction steps"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not treat character costumes or the ox figure as simple carnival props; respect community leadership and specific regional sotaque conventions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair.",
+      "For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Courtyard or open street ring (arraial) with a central performance clearing and fluid movement into the surrounding spectator space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate comedic theatrical physical comedy and bounding steps..",
+      "Mestre Damasceno initiated the Búfalo-Bumbá tradition on Marajó Island in Salvaterra, Pará, founding his first troupe Estrela de Ouro in 1973.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute the footwork and weight shifts required to manipulate the ox frame.",
+   "level": "Level 3: Evoluções do Boi",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute the footwork and weight shifts required to manipulate the ox frame..",
+      "Level: Level 3: Evoluções do Boi. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Maranhense brincante who balances theatrical comedic timing with strict adherence to sotaque musical tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect posture for authority figures like Amo/Cavalo Marinho; low, bent-knee agile posture for cowboys (vaqueiros) and the Miolo carrying the ox frame.",
+      "Amo holds a whistle and maracá; cowboys brandish whips and shake bells; Caboclos gesture with bows, arrows, or ribbons; chorus claps or strikes matracas.",
+      "Rhythmic torso bobbing and hip rotations during the Catirina comedy dances, with forward-tilted lunges executed by the ox performer."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Ox charge (Miolo): bent-knee wide stance shifting weight rapidly from side to side while bobbing the frame",
+      "Step 2: Circular celebration step: alternating side-steps moving counterclockwise around the resurrected ox",
+      "Drill: Wide-stance lateral weight transfer"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Toque de Matraca: Synchronized striking of two hardwood blocks above waist height while stepping in time with the ensemble.",
+      "Drill: Spin and charge foot sequencing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Floor-level resurrection rise"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not treat character costumes or the ox figure as simple carnival props; respect community leadership and specific regional sotaque conventions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair.",
+      "For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Courtyard or open street ring (arraial) with a central performance clearing and fluid movement into the surrounding spectator space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the footwork and weight shifts required to manipulate the ox frame..",
+      "Bumba-meu-boi traces back to 18th-century colonial Brazil, emerging along the São Francisco River cattle routes from Bahia and Piauí into Maranhão.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás.",
+  "instruments": [
+   "matraca",
+   "zabumba",
+   "maracá",
+   "pandeirão",
+   "pandeiro",
+   "tambor onça",
+   "viola",
+   "guitar"
+  ],
+  "vocal_style": "Call-and-response singing with lead improvised verses (toadas) by the cantador and choral refrains.",
+  "musical_form": "Dramatic cyclical suite consisting of instrumental overture, entrance toadas, mourning laments, and lively celebratory choruses.",
+  "mood": [
+   "satirical",
+   "festive",
+   "energetic",
+   "boisterous",
+   "triumphant"
+  ],
+  "sound_description": "A dense wall of clapping hardwood matracas or booming zabumba bass drums punctuated by piercing whistle commands, sharp maracá rattles, and passionate call-and-response vocal toadas.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bumba-meu-boi (Brazil). Rhythm pattern: Syncopated polyrhythmic accents driven by wood matracas, zabumba drums, and hand-shaken maracás.. Instruments: matraca, zabumba, maracá, pandeirão, pandeiro, tambor onça, viola, guitar. Vocal style: Call-and-response singing with lead improvised verses (toadas) by the cantador and choral refrains.. Form: Dramatic cyclical suite consisting of instrumental overture, entrance toadas, mourning laments, and lively celebratory choruses.. Mood: satirical, festive, energetic, boisterous, triumphant. It should sound like this: A dense wall of clapping hardwood matracas or booming zabumba bass drums punctuated by piercing whistle commands, sharp maracá rattles, and passionate call-and-response vocal toadas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "W-TqC1IIV38",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Presentations take place in outdoor festival grounds known as arraiais, village squares, and urban courtyards, as well as specialized stadiums like the Bumbódromo in Parintins. The ox frame is built of bamboo, covered in velvet or embroidered cloth, and topped with an ox skull or mask adorned with mirrors, flowers, and ribbons. Cavalo Marinho wears naval attire with golden ornaments, red striped trousers, and a mirrored paper crown while mounted on a hobbyhorse frame. Caboclos de pena wear massive feather headdresses, Caboclos de fita wear ribboned hats, Mateus wears clothes sewn with noisy bells, and the Cazumbá is covered in green leaves with a grotesque mask.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABumba-meu-boi.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AFestival_Folcl%C3%B3rico_de_Parintins.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Bumba-meu-boi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bumba-meu-boi.jpg/1280px-Bumba-meu-boi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Henrique Vicente from Recife, PE Brazil / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABumba-meu-boi.jpg",
+    "description": "Bumba-meu-boi in the Paço Alfândega (cultural center and mall)Bumba-meu-boi"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Festival_Folcl%C3%B3rico_de_Parintins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Festival_Folcl%C3%B3rico_de_Parintins.jpg/1280px-Festival_Folcl%C3%B3rico_de_Parintins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ricardo Stuckert/PR / Wikimedia Commons / CC BY 3.0 br",
+    "license": "CC BY 3.0 br",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFestival_Folcl%C3%B3rico_de_Parintins.jpg",
+    "description": "Festival Folclórico de Parintins."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Boi_de_matraca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Boi_de_matraca.jpg/1280px-Boi_de_matraca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Weber ferreira santana / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABoi_de_matraca.jpg",
+    "description": "fotografando  o bumba meu boi, tive a sorte de pegar esse miolo bem feliz e fazendo seu trabalho com fervor..."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Bumba-meu-boi_em_Santo_Amaro_-_Bahia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bumba-meu-boi_em_Santo_Amaro_-_Bahia.jpg/1280px-Bumba-meu-boi_em_Santo_Amaro_-_Bahia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Secretaria de Cultura e Turismo de Santo Amaro-Ba / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABumba-meu-boi_em_Santo_Amaro_-_Bahia.jpg",
+    "description": "Bumba-meu-boi na praça da cidade"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mestre_do_bumba-meu-boi_e_da_cultura_popular_%C3%A9_reverenciado_na_UnB_%288119271287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mestre_do_bumba-meu-boi_e_da_cultura_popular_%C3%A9_reverenciado_na_UnB_%288119271287%29.jpg/1280px-Mestre_do_bumba-meu-boi_e_da_cultura_popular_%C3%A9_reverenciado_na_UnB_%288119271287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Universidade de Brasília from Brasília, Brasil / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMestre_do_bumba-meu-boi_e_da_cultura_popular_%C3%A9_reverenciado_na_UnB_%288119271287%29.jpg",
+    "description": "Foto: Emília Silberstein"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Teodoro_Freire_bumba_meu_boi_honoris_causa_-_22out12_-_Em%C3%ADlia_Silberstein-26_%288119284786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Teodoro_Freire_bumba_meu_boi_honoris_causa_-_22out12_-_Em%C3%ADlia_Silberstein-26_%288119284786%29.jpg/1280px-Teodoro_Freire_bumba_meu_boi_honoris_causa_-_22out12_-_Em%C3%ADlia_Silberstein-26_%288119284786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Universidade de Brasília from Brasília, Brasil / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATeodoro_Freire_bumba_meu_boi_honoris_causa_-_22out12_-_Em%C3%ADlia_Silberstein-26_%288119284786%29.jpg",
+    "description": "Foto: Emília Silberstein"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Stamp_of_Brazil_-_1972_-_Colnect_263885_-_Brazilian_folklore.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Stamp_of_Brazil_-_1972_-_Colnect_263885_-_Brazilian_folklore.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Post of Brazil / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStamp_of_Brazil_-_1972_-_Colnect_263885_-_Brazilian_folklore.jpeg",
+    "description": "Promotion of National Folklore - Bumba-Meu-Boi."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:MARAJÓ - A vitória do Gallo- Boi-Bumbá em Cachoeira do Arari.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/MARAJ%C3%93_-_A_vit%C3%B3ria_do_Gallo-_Boi-Bumb%C3%A1_em_Cachoeira_do_Arari.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Paulo DeCarvalho / Wikimedia Commons / CC BY 3.0"
+   }
+  ],
+  "motifs": [
+   "Intricately embroidered velvet ox caparisons studded with sequins and stars",
+   "Caboclo feather headdresses rustling in the night air",
+   "Rows of wooden matracas clashing above crowd heads",
+   "Mirrored crowns and ribbons shimmering under festival lights"
+  ],
+  "costume_notes": "Presentations take place in outdoor festival grounds known as arraiais, village squares, and urban courtyards, as well as specialized stadiums like the Bumbódromo in Parintins. The ox frame is built of bamboo, covered in velvet or embroidered cloth, and topped with an ox skull or mask adorned with mirrors, flowers, and ribbons. Cavalo Marinho wears naval attire with golden ornaments, red striped trousers, and a mirrored paper crown while mounted on a hobbyhorse frame. Caboclos de pena wear massive feather headdresses, Caboclos de fita wear ribboned hats, Mateus wears clothes sewn with noisy bells, and the Cazumbá is covered in green leaves with a grotesque mask.",
+  "setting_notes": "Performances occur primarily during the June Festas Juninas honoring Saint John (São João), Saint Peter (São Pedro, June 29), and Saint Marçal (June 30), as well as between Christmas and Epiphany (December 25 to January 6). Beyond religious devotion, the central narrative of killing and reviving the master's ox serves as social criticism, mocking colonial landowners, church figures, and police officers while celebrating rural solidarity and the cycle of renewal.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "436 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 436,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bumba_Meu_Boi",
+  "https://www.wikidata.org/wiki/Q2301861",
+  "https://pt.wikipedia.org/wiki/Bumba_meu_boi",
+  "https://es.wikipedia.org/wiki/Bumba-meu-boi",
+  "https://fr.wikipedia.org/wiki/Bumba-meu-boi",
+  "https://de.wikipedia.org/wiki/Bumba-meu-boi",
+  "https://ich.unesco.org/en/RL/01510"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "4eddf8a9f242ae06ef1289481be6dd3d07adf1ee126d5f336fc373c020b1f424",
+ "hero_checked": "pass"
+}

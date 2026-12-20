@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "forro",
  "name": "Forro",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -12,7 +12,9 @@
   "name": "Forro",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "South America",
+  "family": "ballroom-partner",
   "era": "19th-century roots; popularized 1950s",
   "tagline": "Northeastern Brazilian couples dance and music super-genre.",
   "profile": "Forro is a Northeastern Brazilian couples dance and musical super-genre. Traditional 'pe-de-serra' forro is marked by zabumba, triangle and accordion (sanfona); couples dance face-to-face, dragging their feet (hence 'arrasta-pe'). Created in Pernambuco and popularized nationwide from the 1950s by Luiz Gonzaga, the 'Rei do Baiao.' It encompasses xote, xaxado, baiao and others (English Wikipedia; Agencia Brasil).",
@@ -20,7 +22,9 @@
   "aliases": [
    "arrasta-pe",
    "forrobodo",
-   "pe-de-serra"
+   "pe-de-serra",
+   "forrobodança",
+   "forrobodão"
   ],
   "related": [
    "baiao",
@@ -29,7 +33,9 @@
   ],
   "sources": [
    "https://agenciabrasil.ebc.com.br/",
-   "https://en.wikipedia.org/wiki/Forr%C3%B3"
+   "https://en.wikipedia.org/wiki/Forr%C3%B3",
+   "https://www.wikidata.org/wiki/Q56351526",
+   "https://pt.wikipedia.org/wiki/Forró_(gênero_musical)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Forr%C3%B3",
   "wikidata_qid": "Q56351526",
@@ -122,6 +128,82 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-20T15:29:06Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Originating across the countryside and outskirts of northeastern Brazilian state capitals like Bahia, Pernambuco, Paraíba, Rio Grande do Norte, and Alagoas, forró grew out of popular community dances documented in the Pernambucan press under names like forrobodó or forrobodança by the end of the nineteenth century. Folklorist Luís da Câmara Cascudo traced the term back as a clipping of forrobodó, signifying a grand party or limitless commotion. As a festive gathering and dance culture, it bound together multiple rural traditions, drawing upon regional forms such as baião, xote, arrasta-pé, and xaxado. The consolidation of forró as a nationally recognized musical and dance style accelerated through the work of Luiz Gonzaga, who from the late 1940s and 1950s popularized the iconic acoustic trio across Brazil, recording milestone tracks such as 'Forró de Mané Vitor' in 1950 and 'Forró no Escuro' in 1958.\n\nAt the center of forró is the interplay between dancers and a tight, percussive musical trio. The accordion, often called the soul of the sertão and tuned with a dry tuning, carries the melody, frequently tracing the modal escala nordestina. Beneath it, the rhythm section relies on the metallic pulse of the triangle and the dual-sided resonance of the zabumba. The metal triangle drives continuous sixteenth notes in four-four time, strongly accentuating the third sixteenth beat while damping the others with high-pitched crispness. The zabumba counters by pairing a low bass tone on one side with a sharp, whip-like crack on the other, creating the driving syncopation that animates the dance floor.\n\nAs a couple dance, forró is negotiated through two main roles: leader and follower. Traditionally, dancers maintain a close embrace with the leader's left hand holding the follower's right, the right arm wrapped around the follower's back, and the follower's left arm draped over the leader's neck. In the traditional Nordestino style, partners remain closely linked, often with their legs intertwined, executing a characteristic sideways shuffle that requires minimal floor space in packed venues. In the urban universitário style that blossomed in southeastern universities, partners introduce distance, using forward-and-backward linear patterns akin to bolero to perform expansive variations like the dobradiça, caminhada, comemoração, and turns.\n\nWhile traditional pé-de-serra forró celebrated rural life, migration, drought, and homesickness (saudade)—immortalized in Gonzaga's 'Asa Branca'—the dance and music expanded dramatically across late-twentieth-century urban spaces. The 1990s witnessed the emergence of electronic forró, bringing keyboards and electric guitars into mainstream arenas, while modern urban lyrics gravitated toward youth culture and romance. On the international stage, festivals proliferated across Europe, North America, and Asia after the 2008 launch of the 'Forró de Domingo' festival in Stuttgart. In modern and international scenes, dancers increasingly experiment with role-switching and same-sex partnerships, celebrating the tradition while continually adapting its expressive and social boundaries.",
+  "albums": [
+   {
+    "title": "Brazil: Forró - Music for Maids and Taxi Drivers",
+    "artist": "Various Artists",
+    "year": "1989",
+    "mbid": "31ccd88a-a71c-3987-a111-b14edd123e19",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/31ccd88a-a71c-3987-a111-b14edd123e19",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Forr%C3%B3",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg/1280px-Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Patrick - Patrick / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACaruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg",
+    "description": "Caruaru (Pernambuco), Brasil. Típico trio de forró pé-de-serra: zabumba, sanfona e triângulo. Caruaru (Pernambuco), Brazil. Forró musicians."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Valdir_Santos_and_band_in_Cologne_%282317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Valdir_Santos_and_band_in_Cologne_%282317%29.jpg/1280px-Valdir_Santos_and_band_in_Cologne_%282317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3800,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Raimond Spekking / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AValdir_Santos_and_band_in_Cologne_%282317%29.jpg",
+    "description": "Valdir Santos and three members of his band performs in Cologne, Domforum"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/M%C3%BAsicos%2C_Embu_das_Artes_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/M%C3%BAsicos%2C_Embu_das_Artes_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Dornicke / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AM%C3%BAsicos%2C_Embu_das_Artes_01.JPG",
+    "description": "Músicos na Rua Padre Belchior Pontes, centro de Embu das Artes, SP, Brasil."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Banda_bichodepe_flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Banda_bichodepe_flickr.jpg/1280px-Banda_bichodepe_flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Turismo Bahia / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABanda_bichodepe_flickr.jpg",
+    "description": "Bicho de Pé é um grupo que compõe e toca música regional brasileira, com ênfase nos ritmos dançantes do norte e nordeste, como xote, baião, samba, forró, xaxado, maracatu, carimbó e arrastapé"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Apresenta%C3%A7%C3%A3o_de_Forr%C3%B3_%282457928096%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Apresenta%C3%A7%C3%A3o_de_Forr%C3%B3_%282457928096%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 768,
+    "height": 1024,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "As fotos da Virada! / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AApresenta%C3%A7%C3%A3o_de_Forr%C3%B3_%282457928096%29.jpg",
+    "description": "Foto: Natalia Bezerra."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -148,6 +230,337 @@
    "schottische-bohemia",
    "xaxado"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Forró emerged as popular community dances across the outskirts of capitals and countryside in northeastern Brazilian states including Bahia, Pernambuco, Paraíba, Rio Grande do Norte, and Alagoas. Known in the late 19th-century Pernambucan press as 'forrobodó', 'forrobodança', or 'forrobodão', it served as a lively gathering setting rural rhythms like baião, xote, and arrasta-pé to dance. Brazilian folklorist Luís da Câmara Cascudo identified 'forró' as a clipping of 'forrobodó'. Its consolidation into a national phenomenon took shape through Luiz Gonzaga starting in the late 1940s and 1950s.",
+   "how_it_is_danced": "Danced in pairs between a leader and a follower, forró typically uses a very close embrace where the leader's left hand holds the follower's right hand, the leader's right arm wraps around the follower's back, and the follower's left arm rests around the leader's neck. In the older Nordestino style, partners dance with intertwined legs using a sideways shuffle. In slower xote rhythms, partners execute a left-left-right-right step without spins. In the universitário style, partners move forward and backward in linear patterns, unlocking dynamic moves like the dobradiça (opening to the side), caminhada (walking forward or back), comemoração (balancing with the leader's leg between the follower's), giros (spins), and the oito (side-by-side circular progression).",
+   "music_and_instruments": "Traditional forró pé-de-serra is powered by a core trio consisting of an accordion (sanfona) with dry tuning, a zabumba bass drum, and a metal triangle. The triangle maintains continuous sixteenth-note pulses in 4/4 meter, damped except for a sharp accent on the third sixteenth. The two-sided zabumba provides syncopation with a grave bass sound on one head and a whip-like slap on the other. Melodies frequently employ the escala nordestina (a mix of Lydian and Mixolydian modes). While modern ensembles may add bass, guitars, brass, drums, or rabeca (fiddle), the accordion, zabumba, and triangle define the classic core.",
+   "costume_and_setting": "Historically held at neighborhood and rural dances called forrobodós, forró is widely celebrated across Brazil during the annual June Festivals (Festas Juninas) as well as year-round in crowded dance halls, student gatherings, and international dance festivals across Europe, Asia, and the Americas. Specific performance attire is not described in sources, as it primarily functions as everyday social and festive dress.",
+   "occasions_and_meaning": "Forró represents both a cultural cornerstone of the Brazilian Northeast and an expression of regional identity, homesickness (saudade), drought, migration, and romantic love. Emblematic anthems like 'Asa Branca' reflect the rural sertão and hope for rain, while contemporary universitário and electronic subgenres explore modern romantic life. Beyond rural heritage, forró denotes the social act of partying ('going to the forró') and community gathering.",
+   "notable_figures": "Luiz Gonzaga ('Rei do Baião') brought forró to nationwide prominence from the late 1940s and established the canonical trio instrumentation. Other foundational musical figures cited include Dominguinhos, Jackson do Pandeiro, Marinês, and composer Zé Dantas. Folklorist Luís da Câmara Cascudo provided the key linguistic history of the genre.",
+   "regional_variants": "Variants reflect rhythm, space, and geography: Nordestino style stays close with tight footwork; universitário introduces distance, turns, and linear forward-backward travel; miudinho features left-side tilt and intense hip motion; cacau (from Paraíba) and amassa-cacau (from Ceará) feature fast leg movements mimicking cacao pressing; forrófieira integrates samba de gafieira turns; and arrasta-pé accelerates into rapid alternate stomping marking every beat.",
+   "lineage": "Derived musically and choreographically from rural northeastern traditions including baião, xote (originating from the schottische), xaxado, and arrasta-pé, forró also absorbed modern influences from Cuban salsa, samba de gafieira, zouk, and rock as it migrated into urban universities and international social dance hubs."
+  },
+  "teaching": {
+   "basic_steps": [
+    "In close embrace, leader holds follower's right hand in left, right arm around follower's back, follower's left arm around leader's neck.",
+    "Execute the basic xote step: step left-left, followed by step right-right in a sideways shuffle.",
+    "For universitário style, step linearly forward and backward, shifting weight on beats 1 and 2.",
+    "Execute the dobradiça by opening outward side-by-side while maintaining upper body contact or hand connection.",
+    "Execute the caminhada by walking together forward or backward in line.",
+    "Execute the comemoração balance step by placing the leader's leg between the follower's legs."
+   ],
+   "rhythm": "Quaternary (4/4) meter driven by a triangle pulse accentuating sixteenth notes and a syncopated double-headed zabumba.",
+   "formation": "Couples in closed partner embrace (or separated hand-hold) moving across a shared social floor.",
+   "level_notes": "Beginners start with the basic sideways xote step (left-left-right-right) before attempting universitário front-back linear paths, spins (giros), and the side-by-side oito."
+  },
+  "claims": [
+   {
+    "text": "Forró encompasses a musical genre, rhythm, dance, and event that is central to the culture of Brazil's Northeastern Region.",
+    "source": "https://en.wikipedia.org/wiki/Forr%C3%B3"
+   },
+   {
+    "text": "Forró dances were already documented in Pernambuco under names like forrobodó by the late 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Forr%C3%B3"
+   },
+   {
+    "text": "Luiz Gonzaga defined the base instrumentation of forró consisting of accordion, triangle, and zabumba.",
+    "source": "https://en.wikipedia.org/wiki/Forr%C3%B3"
+   },
+   {
+    "text": "The musical meter of forró is quaternary (4/4).",
+    "source": "https://pt.wikipedia.org/wiki/Forró_(gênero_musical)"
+   },
+   {
+    "text": "Forró no Escuro, released in 1958 by Luiz Gonzaga, is considered the first recorded song explicitly identified as forró.",
+    "source": "https://pt.wikipedia.org/wiki/Forró_(gênero_musical)"
+   },
+   {
+    "text": "The basic xote style is danced close together using a left-left-right-right pattern with no spinning.",
+    "source": "https://en.wikipedia.org/wiki/Forr%C3%B3"
+   },
+   {
+    "text": "Forró received formal recognition as cultural heritage in Brazil in 2021.",
+    "source": "https://en.wikipedia.org/wiki/Forr%C3%B3"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Brazil: Forró - Music for Maids and Taxi Drivers",
+    "artist": "Various Artists",
+    "year": "1989",
+    "mbid": "31ccd88a-a71c-3987-a111-b14edd123e19",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/31ccd88a-a71c-3987-a111-b14edd123e19",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Forr%C3%B3",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Caruaru-São-João-2005-Trio-forró.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg/1280px-Caruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Patrick - Patrick",
+    "description": "Caruaru (Pernambuco), Brasil. Típico trio de forró pé-de-serra: zabumba, sanfona e triângulo. Caruaru (Pernambuco), Brazil. Forró musicians.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACaruaru-S%C3%A3o-Jo%C3%A3o-2005-Trio-forr%C3%B3.jpg",
+    "attribution": "Patrick - Patrick / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Valdir Santos and band in Cologne (2317).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Valdir_Santos_and_band_in_Cologne_%282317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Valdir_Santos_and_band_in_Cologne_%282317%29.jpg/1280px-Valdir_Santos_and_band_in_Cologne_%282317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3800,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "description": "Valdir Santos and three members of his band performs in Cologne, Domforum",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AValdir_Santos_and_band_in_Cologne_%282317%29.jpg",
+    "attribution": "Raimond Spekking / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Músicos, Embu das Artes 01.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/M%C3%BAsicos%2C_Embu_das_Artes_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/M%C3%BAsicos%2C_Embu_das_Artes_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Dornicke",
+    "description": "Músicos na Rua Padre Belchior Pontes, centro de Embu das Artes, SP, Brasil.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AM%C3%BAsicos%2C_Embu_das_Artes_01.JPG",
+    "attribution": "Dornicke / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Banda bichodepe flickr.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Banda_bichodepe_flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Banda_bichodepe_flickr.jpg/1280px-Banda_bichodepe_flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Turismo Bahia",
+    "description": "Bicho de Pé é um grupo que compõe e toca música regional brasileira, com ênfase nos ritmos dançantes do norte e nordeste, como xote, baião, samba, forró, xaxado, maracatu, carimbó e arrastapé",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABanda_bichodepe_flickr.jpg",
+    "attribution": "Turismo Bahia / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Apresentação de Forró (2457928096).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Apresenta%C3%A7%C3%A3o_de_Forr%C3%B3_%282457928096%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Apresenta%C3%A7%C3%A3o_de_Forr%C3%B3_%282457928096%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 768,
+    "height": 1024,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "As fotos da Virada!",
+    "description": "Foto: Natalia Bezerra.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AApresenta%C3%A7%C3%A3o_de_Forr%C3%B3_%282457928096%29.jpg",
+    "attribution": "As fotos da Virada! / Wikimedia Commons / CC BY-SA 2.0"
+   }
+  ],
+  "gaps": [
+   "Precise tempo ranges in BPM are not specified in the sources.",
+   "Traditional costuming details are not described in sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4",
+   "rhythm_pattern": "Continuous sixteenth-note pulse on triangle with the 3rd sixteenth accented; syncopated low and whip-like beats on zabumba.",
+   "instruments": [
+    "Accordion",
+    "Zabumba drum",
+    "Triangle",
+    "Acoustic guitar",
+    "Bass guitar",
+    "Rabeca",
+    "Fiddle",
+    "Pandeiro",
+    "Pífano",
+    "Drum kit"
+   ],
+   "vocal_style": "Regional narrative, emotive lyrical phrasing addressing sertão life, longing, and romantic relationships.",
+   "musical_form": "Strophic song forms featuring melodic accordion hooks, lyrical verses, and syncopated rhythmic ostinatos.",
+   "mood_keywords": [
+    "syncopated",
+    "festive",
+    "intimate",
+    "nostalgic",
+    "driving"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Asa Branca",
+     "artist": "Luiz Gonzaga"
+    },
+    {
+     "title": "Forró de Mané Vitor",
+     "artist": "Luiz Gonzaga and Zé Dantas"
+    },
+    {
+     "title": "Forró no Escuro",
+     "artist": "Luiz Gonzaga"
+    },
+    {
+     "title": "Vem Morena",
+     "artist": "Luiz Gonzaga"
+    }
+   ],
+   "sound_description": "A crisp, metallic triangle maintains a high-frequency sixteenth-note drive punctuated by an accented third sixteenth, while the zabumba strikes an alternating conversation between booming low tones and sharp slaps. Over this rhythmic engine, a dry-tuned accordion spins fluid melodies along northeastern modal scales."
+  },
+  "movement_profile": {
+   "posture": "Upright, torso aligned face-to-face in close embrace, or slightly tilted to the left in variations such as miudinho.",
+   "footwork": "Shuffling steps either sideways (left-left-right-right in basic xote) or forward and backward in universitário; rapid foot marking in arrasta-pé; legs inter-twined in traditional Nordestino style.",
+   "arms_and_hands": "Leader's left hand holds follower's right hand; leader's right arm wraps around follower's back; follower's left arm rests around leader's neck; alternately open holding hands at shoulder height.",
+   "hips_and_torso": "Subtle to pronounced lateral hip action, particularly prominent in styles like miudinho and amassa-cacau.",
+   "formation_and_space": "Couples navigating compact, crowded social dance floors either in place, traveling along linear slots, or in rotational paths.",
+   "partnering": "Leader and follower in close embrace or open position, negotiating weight shifts, directional changes, and turns.",
+   "tempo_feel": "Varies by rhythm: moderate and grounded in xote, energetic and brisk in baião, fast and driving in arrasta-pé.",
+   "signature_moves": [
+    {
+     "name": "Dobradiça",
+     "description": "The couple opens out laterally to the side while maintaining partner contact."
+    },
+    {
+     "name": "Caminhada",
+     "description": "A walking step where the couple moves smoothly together to the front or back."
+    },
+    {
+     "name": "Comemoração",
+     "description": "A rhythmic balancing step where the leader places one leg between the follower's legs."
+    },
+    {
+     "name": "Oito",
+     "description": "A side-by-side progression where partners trace a figure-eight path around each other."
+    },
+    {
+     "name": "Giros",
+     "description": "Single or reciprocal turns performed by the follower or both partners."
+    }
+   ],
+   "levels_and_jumps": "Grounded footwork close to the floor without jumps or aerial lifts.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid executing sprawling or complex turns in crowded dance halls where space is restricted."
+  },
+  "episode_brief": {
+   "title_hook": "The Heartbeat of the Sertão",
+   "logline": "From the dusty outskirts of Brazil's Northeast to festival halls across the globe, discover how three simple instruments ignite the close embrace of forró.",
+   "beats": [
+    "Open inside a buzzing June Festival (Festa Junina) in Pernambuco as the acoustic trio strikes up the accordion and zabumba.",
+    "Explore the 19th-century origins of 'forrobodó' and how Luiz Gonzaga transformed rural rhythms into a nationwide phenomenon.",
+    "Deconstruct the core trio: the dry-tuned accordion melody, the ticking triangle, and the two-toned zabumba drum.",
+    "Demonstrate the tight Nordestino close embrace and compare it to the expansive universitário style that took over southern campuses.",
+    "Travel to modern European festivals like Stuttgart's Forró de Domingo to witness global dancers breaking traditional gender roles.",
+    "Close with a packed social dance floor moving together to the enduring strains of Gonzaga's 'Asa Branca'."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1: The Embrace and the Pulse",
+     "goal": "Master the close embrace and the basic left-left-right-right xote shuffle.",
+     "drills": [
+      "Establish upper-body connection: hand-to-hand, arm on back, and arm on neck.",
+      "Weight shift practice: pulse sideways on beats 1 and 2.",
+      "Drill the continuous sideways xote step: two steps left, two steps right."
+     ]
+    },
+    {
+     "level": "Level 2: Linear Travel and Direction",
+     "goal": "Transition into universitário linear stepping and walking patterns.",
+     "drills": [
+      "Execute the forward-and-backward basic step in tandem.",
+      "Practice the caminhada walking forward and backward across four measures.",
+      "Introduce the dobradiça side-opening while sustaining connection."
+     ]
+    },
+    {
+     "level": "Level 3: Turns and Spatial Mastery",
+     "goal": "Incorporate partner turns (giros) and the comemoração balance.",
+     "drills": [
+      "Drill simple follower outside turns under the leader's raised left arm.",
+      "Perform the comemoração balancing step with intertwined leg placement.",
+      "Combine caminhada, dobradiça, and giro into a smooth social sequence."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-up of fingers dancing across an accordion keyboard",
+    "The metallic triangle glinting under festival lights as the striker hits",
+    "Feet dragging and shuffling in sync on a polished wooden dance floor",
+    "Couples dancing chest-to-chest in warm, dimly lit party halls"
+   ],
+   "instructor_persona": "An inviting, rhythm-focused teacher from Recife or São Paulo who balances social floor etiquette with relaxed partner connection.",
+   "music_cue": "Luiz Gonzaga's original recording of 'Forró no Escuro' starting on the zabumba pickup."
+  },
+  "connections": [
+   {
+    "name": "Baião",
+    "relation": "parent",
+    "note": "A primary rural northeastern rhythm consolidated by Luiz Gonzaga that forms the backbone of forró."
+   },
+   {
+    "name": "Xote",
+    "relation": "variant",
+    "note": "A slower-paced rhythm derived from the schottische, representing the primary basic dance style of forró."
+   },
+   {
+    "name": "Arrasta-pé",
+    "relation": "variant",
+    "note": "A fast, brisk subgenre of forró characterized by rapid alternating foot stamping on the floor."
+   },
+   {
+    "name": "Samba de Gafieira",
+    "relation": "influence",
+    "note": "Urban Brazilian partner dance whose turns and body mechanics influenced the modern forrófieira style."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the rhythmic footwork seated in a sturdy chair by tapping feet in left-left-right-right sequence matching the triangle's 4/4 meter, keeping upper body relaxed.",
+    "standing_version": "Hold a stable barre or partner's hands at waist height; perform a gentle, reduced-range sideways weight shift on counts 1-2 without turning or twisting.",
+    "tempo_and_range": "Dance to slower xote music; keep steps narrow and avoid rapid directional shifts.",
+    "counts": "Counts 1-2 (left-left) and counts 3-4 (right-right).",
+    "avoid": [
+     "Rapid turns (giros)",
+     "Intertwining legs (as in comemoração)",
+     "Fast arrasta-pé tempo"
+    ]
+   },
+   "children": {
+    "game_version": "Play 'Follow the Horse' (cavalguinho), where partners hold hands and alternate marching footsteps to the beat like trotting horses.",
+    "duration_minutes": "15",
+    "counts": "Simple 1-2-3-4 marching counts.",
+    "avoid": [
+     "Tight chest-to-chest embrace",
+     "Complex rotational spins",
+     "Tripping hazards from intertwined legs"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-20T15:29:06Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -293,6 +706,15 @@
    }
   }
  ],
- "fingerprint": "60bac950da2a487c",
- "updated": "2026-12-19"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/forro.json"
+ },
+ "fingerprint": "e58d32ae8fe76b34",
+ "updated": "2026-12-20"
 }

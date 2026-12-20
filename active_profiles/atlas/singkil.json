@@ -1,55 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Female dancers manipulate fans; male dancers carry a sword and shield.",
-      "difficulty": "intermediate",
-      "footwork": "Agile stepping in and out of bamboo poles.",
-      "formation_and_space": "Dancers move between crisscrossed bamboo poles.",
-      "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "not described in sources",
-      "partnering": "The prince and princess interact within the bamboo grid.",
-      "posture": "Graceful and upright.",
+      "arms_and_hands": "Fluid wrist rotations manipulating apir fans or holding sword and shield",
+      "difficulty": "advanced",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Performers navigate inside and around a grid of crisscrossed or parallel bamboo poles",
+      "hips_and_torso": "Stable, erect torso with controlled shifts during quick stepping",
+      "levels_and_jumps": "Low stepping and controlled weight transfers between bamboo gaps",
+      "partnering": "Solos and group passages weaving around central princess and prince figures",
+      "posture": "Upright, noble torso posture with smooth head movements",
       "signature_moves": [
         {
-          "description": "Graceful twirling of fans by the princess.",
-          "name": "Fan manipulation"
+          "description": "Elaborate manipulation of fan pairs with fluid wrist turns while stepping between poles.",
+          "name": "Apir Fan Twirling"
+        },
+        {
+          "description": "Rapid stepping into and out of closing bamboo poles in syncopated rhythm.",
+          "name": "Bamboo Weaving"
         }
       ],
-      "tempo_feel": "Varies from slow to a climactic crescendo.",
-      "what_to_avoid": "Avoid performances that ignore the cultural context or violate traditional modesty norms."
+      "tempo_feel": "Accelerating from steady rhythmic clacking to a high-tempo climax",
+      "what_to_avoid": "Avoid mistiming steps into closing bamboo poles to prevent foot entrapment."
     },
     "music_profile": {
       "instruments": [
         "kulintang",
-        "agung"
+        "agung",
+        "bamboo poles",
+        "singkil (brass anklets)"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
+        "regal",
         "dramatic",
-        "rhythmic"
+        "rhythmic",
+        "syncopated"
       ],
-      "musical_form": "not described in sources",
+      "musical_form": "Four-part theatrical structure: Asik, Entrance, Patay (slow section), and Climax",
       "reference_recordings": [],
-      "rhythm_pattern": "Syncopated clashing of bamboo poles.",
-      "sound_description": "The sound is defined by the metallic, percussive clashing of bamboo poles and the resonance of the kulintang and agung gongs.",
+      "rhythm_pattern": "Syncopated clacking of bamboo poles paired with gong patterns",
+      "sound_description": "A layered acoustic environment combining the sharp, syncopated clacking of struck bamboo poles with the resonant tone of kulintang gongs, deep agung strikes, and metallic clinking from brass anklets.",
       "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Step into the space between the bamboo poles when they are apart.",
-        "Step out of the space before the poles clap together.",
-        "Maintain a rhythmic pattern synchronized with the clashing poles."
+        "Step between parallel or crisscrossed bamboo poles in rhythm with the clacking beats",
+        "Execute wrist rotations fan manipulation using apir fans",
+        "Maintain upright regal posture while stepping quickly in and out of opening and closing poles"
       ],
-      "formation": "Two parallel rows of bamboo poles held by clappers, with dancers moving between them.",
-      "level_notes": "Requires high agility and timing to avoid the moving bamboo poles.",
-      "rhythm": "Syncopated rhythm created by the clashing bamboo."
+      "formation": "Grid formation created by parallel or crisscrossed bamboo poles on the floor",
+      "level_notes": "Requires high spatial awareness, agile footwork, and precise timing to avoid moving bamboo poles.",
+      "rhythm": "Syncopated bamboo clacking meter accompanied by melodic gong cycles"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bceb081e6ac3826800da92dc62da002cf736c04fe1885845468cf39e23635545",
+  "fingerprint": "b63b0cc20cbe53d362542e85810ef4dd358f7349b424f51e56fc5691662b174c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -57,8 +85,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
+      "movement: footwork",
       "music_structure: meter",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact technical footwork step patterns and numerical counts used by dancers navigating the bamboo poles? Evidence needed: Ethnochoreological manuals or instructional dance notation from Maranao practitioners or Philippine dance companies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -74,7 +104,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific tempo (BPM) ranges and meter signatures govern the traditional kulintang and agung rhythmic cycles during each movement? Evidence needed: Audio-visual recordings and musical transcriptions of authentic Singkil field performances."
     ]
   },
   "id": "atlas:singkil",
@@ -85,7 +116,26 @@
   ],
   "music_options": [],
   "name": "Singkil",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "bbe88d4bc9f51db0",
+      "next_evidence": "Ethnochoreological manuals or instructional dance notation from Maranao practitioners or Philippine dance companies.",
+      "question": "What are the exact technical footwork step patterns and numerical counts used by dancers navigating the bamboo poles?",
+      "source": "https://en.wikipedia.org/wiki/Singkil",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise interactive choreography profiles and interactive step-by-step lesson ladders."
+    },
+    {
+      "domain": "video",
+      "id": "cf7b53e7ab71cba0",
+      "next_evidence": "Audio-visual recordings and musical transcriptions of authentic Singkil field performances.",
+      "question": "What specific tempo (BPM) ranges and meter signatures govern the traditional kulintang and agung rhythmic cycles during each movement?",
+      "source": "https://en.wikipedia.org/wiki/Singkil",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for musical synchronization and precise timing calibration in interactive dance modules."
+    }
+  ],
   "research_file": "research_results/singkil.json",
   "runtime_active": false,
   "scope": {

@@ -1,6 +1,6 @@
 # Nihon Buyo — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.85 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -322,10 +322,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: none used
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow; repetitions per step: about 3
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
 Cues: right foot half step back; right knee down; align both knees; fix the hem; left hand holds obi; right hand pulls fan; place in front; form a triangle with hands
-Common mistakes the studied teachers name: 足がばらつく (feet are scattered); 内股になる (becoming pigeon-toed); ハイヒールになる (becoming like a high heel); none mentioned; 背中が猫背にならないように; このようなお辞儀にならないように
+Common mistakes the studied teachers name: 足がばらつく (feet are scattered); 内股になる (becoming pigeon-toed); ハイヒールになる (becoming like a high heel); none mentioned; 足先を大きく開いたり内側に入れ込んだりすること; 足を全部上げてしまうこと; 足の間に隙間が空いているように見えること; 背中が猫背にならないように; このようなお辞儀にならないように
 
 Sources (4): https://en.wikipedia.org/wiki/Nihon-buy%C5%8D; https://www.wikidata.org/wiki/Q1303389; https://fr.wikipedia.org/wiki/Nihon-buyō; https://de.wikipedia.org/wiki/Nihon_Buyō

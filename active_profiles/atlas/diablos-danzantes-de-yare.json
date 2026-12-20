@@ -1,0 +1,131 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Right hand shakes a devil-shaped maraca continuously; left hand holds a whip and religious amulets.",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic stepping patterns around town square to corríos, turning backward and forward before dropping to knees.",
+      "formation_and_space": "Processional parade through town streets and square, coalescing into a dense group at the church entrance.",
+      "hips_and_torso": "Dynamic torso rotation during street processional, flattening during prostration.",
+      "levels_and_jumps": "Low ground levels (kneeling/prostration) contrasting with high-energy standing street movement.",
+      "partnering": "None (group processional and collective ritual submission).",
+      "posture": "Upright energetic street dancing leaning into aggressive postures, collapsing into complete prostration and kneeling at the church threshold.",
+      "signature_moves": [
+        {
+          "description": "Dropping to knees and bowing head to the ground in front of the Blessed Sacrament.",
+          "name": "Eucharistic Surrender"
+        }
+      ],
+      "tempo_feel": "Energetic and driving in streets, slowing to reverential calm at church doors.",
+      "what_to_avoid": "Avoid treating the performance as theatrical entertainment; it is an active sacred vow."
+    },
+    "music_profile": {
+      "instruments": [
+        "percussion instruments",
+        "string instruments",
+        "maraca",
+        "bells"
+      ],
+      "meter": "octosyllabic poetic meter (corríos)",
+      "mood_keywords": [
+        "reverent",
+        "devotional",
+        "percussive",
+        "solemn",
+        "triumphant"
+      ],
+      "musical_form": "Multi-part ritual structure: Fulías and décimas at vigil, corríos during street procession, bamba at sacred submission",
+      "reference_recordings": [],
+      "rhythm_pattern": "Percussive rhythmic drive transitioning from energetic corríos to reverential bamba",
+      "sound_description": "Continuous drum-driven percussion punctuated by rhythmic maraca shakes, clanking body-worn bells, and vocal poetic chants, shifting to a solemn, slower instrumental bamba during the Eucharistic surrender.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Poetic recitation of décimas and singing of fulías during Wednesday wake"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional step-shake: Step forward on rhythm while shaking the devil maraca with the right hand.",
+        "Street sweep: Backwards and forwards directional movement to corríos drum beat.",
+        "Confrontation jump: Energetic posture leaning towards church entrance.",
+        "Submission prostration: Drop to both knees and lower torso to the ground before the Blessed Sacrament."
+      ],
+      "formation": "Open street processional parade leading into a concentrated semicircle before the church doors.",
+      "level_notes": "Requires physical endurance to perform outdoors in heat while masked.",
+      "rhythm": "Perpetual percussive rhythm driven by octosyllabic corríos, transitioning to slow bamba rhythm."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "711aafc55bdbc68aa4682abf04fb6f8b32d688407639aa4c82f5990cb0995ae2",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact rhythmic patterns and tempo (BPM) of the corríos and bamba musical forms used during the Yare procession? Evidence needed: Ethnomusicological field recordings or musical notation studies of the San Francisco de Yare Corpus Christi festival."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:diablos-danzantes-de-yare",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Diablos Danzantes de Yare",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "34e235f428129c6d",
+      "next_evidence": "Ethnomusicological field recordings or musical notation studies of the San Francisco de Yare Corpus Christi festival.",
+      "question": "What are the exact rhythmic patterns and tempo (BPM) of the corríos and bamba musical forms used during the Yare procession?",
+      "source": "https://en.wikipedia.org/wiki/Dancing_devils_of_Corpus_Christi",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to complete the precise music_profile.tempo_bpm and rhythm_pattern fields for pedagogical reconstruction."
+    }
+  ],
+  "research_file": "research_results/diablos-danzantes-de-yare.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "diablos-danzantes-de-yare",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dancing_devils_of_Corpus_Christi",
+    "https://www.wikidata.org/wiki/Q16556554",
+    "https://es.wikipedia.org/wiki/Diablos_danzantes_de_Corpus_Christi",
+    "https://fr.wikipedia.org/wiki/Diables_danseurs_du_Corpus_Christi"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

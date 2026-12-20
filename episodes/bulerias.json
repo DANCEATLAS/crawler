@@ -1,0 +1,869 @@
+{
+ "slug": "bulerias",
+ "name": "Bulerias",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:28Z",
+ "researched_at": "2026-12-20T16:13:19Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bulerias",
+   "buleria",
+   "bulerías",
+   "flamenco bulería",
+   "chuflas"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bulerias",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Midnight Circle of Jerez",
+     "This is Bulerias. Late 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (QUXRbrBqVYM)",
+     "Title card: Bulerias · Spain · Late 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bulerías emerged in the late nineteenth century, rooted in the Calé Romani community of Jerez de la Frontera, specifically associated with the Santiago neighborhood.",
+     "Flamencologists point to the singer El Loco Mateo, who around 1870 began ending his soleares with faster, doubled-time stanzas.",
+     "Initially referred to as chuflas or cantes por fiesta and viewed as the lighter portion of the repertoire, bulerías gradually gained status as an autonomous form."
+    ],
+    "on_screen": [
+     "Map: Spain · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally, bulerías serves as the climactic finale to flamenco gatherings, tablao shows, and longer suites.",
+     "Rooted etymologically in 'burlería' (mockery or joke) or 'bullería' (uproar and din), it carries a festive, spontaneous, and teasing character where performers showcase humor, virtuosity, and bravado.",
+     "While primarily upbeat and celebratory, regional styles and modern artists also use it for deep emotional expression and listening (bulerías pa' escuchar).",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Anzonini del Puerto (S 131— S 133) (https://archive.org/details/uwethno-delpuerto1979)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed at high speed, requiring strict control over the twelve-beat compás, which dancers frequently group into cycles of six counts (medio-compás).",
+     "Movements require agility and strength in the feet, executing intricate rhythmic patterns using the toe, heel, and ball of the foot.",
+     "Unlike rigidly choreographed long forms, bulerías emphasizes spontaneous improvisation, dynamic rhythmic closures (remates) resolved on beat ten or beat four of the half-cycle, and personal flair.",
+     "Watch for Remate on beat 10, Medio-compas footwork."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (QUXRbrBqVYM)",
+     "Captions name each signature move as it appears",
+     "Formation: Performers form a semicircle; individual dancers take turns stepping into the center to dance a segment."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for bulerías is driven by the flamenco guitar, palmas (handclapping), and jaleo (vocal shouts).",
+     "Played typically between 180 and 240 beats per minute, it frequently utilizes the A-Phrygian mode (por medio) with an altered major tonic, alternating with B-flat in standard rasgueado accompaniment alongside the Andalusian cadence.",
+     "Listen for the Flamenco guitar, Palmas (handclapping), Voice (cante), Jaleo (spoken calls).",
+     "The pulse is 12/8 or alternating 6/8 and 3/4 hemiola at about 210 beats a minute.",
+     "Rapid rasgueado guitar strumming primarily in A-Phrygian mode punctuated by sharp dry handclaps (palmas) and percussive foot strikes. Spontaneous vocal shouts and high-tempo octosyllabic song lines weave through heavy syncopation and counter-time rhythms, resolving sharply on beat ten."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Gitana te quiero — Camarón de la Isla; Viejo Mundo — Camarón de la Isla; Samara — Camarón de la Isla",
+     "Waveform or rhythm-pattern graphic: Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Bulerías thrives in intimate flamenco juergas, communal parties, and professional tablaos.",
+     "The classic spatial setting is a semicircle of artists and participants who generate the continuous palmas and jaleo backing the dancer.",
+     "Stage and festive attire follows general flamenco traditions, though the improvisational social context often involves street clothes or standard performance dress suited for rapid footwork."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Singers central to bulerías include El Loco Mateo, La Niña de los Peines, Manuel Vallejo, La Paquera de Jerez, Bernarda de Utrera, Camarón de la Isla, Carmen Linares, and José Mercé.",
+     "Influential guitarists who defined its rhythmic and harmonic vocabulary include Sabicas, Paco de Lucía, Paco Cepero, Paco Peña, Moraíto Chico II, Tomatito, and Vicente Amigo.",
+     "Prominent regional variants include Bulería de Jerez, known for its medio-compás drive and Phrygian harmony; Bulería de Cádiz, influenced by local alegrías with prominent major keys; and Bulerías from Utrera and Lebrija.",
+     "Bulerías descends musically and structurally from the soleá, sharing its twelve-beat compás while accelerating the tempo and introducing lighter, festive phrasing."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bulerias is parent of Solea: Bulerías derived historically from accelerating the 12-beat compás of soleá.",
+     "Bulerias is sibling of Alegrias: Shares the 12-beat metric structure; bulerías de Cádiz shares major-mode harmonic traits.",
+     "Bulerias is variant of Bulerias por Solea: A slower variant also known as bulerías al golpe that bridges soleá and bulería."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Marking count 12 with an accented downbeat or foot strike to begin the compas cycle",
+     "Stepping or shifting weight through counts 1 and 2",
+     "Count it: count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step inside an Andalusian juerga where dancers leap into the circle to duel with high-speed 12-beat rhythms that start on count twelve.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 12-beat counting structure starting on 12 and accenting key beats",
+   "level": "Novice",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 12-beat counting structure starting on 12 and accenting key beats.",
+      "Level: Novice. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.",
+      "Rhythm pattern: Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 147 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Marking count 12 with an accented downbeat or foot strike to begin the compas cycle",
+      "Step 2: Stepping or shifting weight through counts 1 and 2",
+      "Footwork from the sources: Intricate tapping with the toe, heel, and ball of the foot executed at high tempo with rhythmic strength and agility.",
+      "Drill: Count aloud from 12 through 11, clapping louder on 12, 3, 6, 8, and 10"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Stamping or accenting count 3",
+      "Step 4: Holding or stepping through counts 4 and 5",
+      "Drill: Practice the six-beat medio-compas emphasizing 6 and 3"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Mark count 10 as an abrupt stop on both feet"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Rushing ahead of the singer or guitarist, losing compas, or failing to close phrases on beat 10."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas.",
+      "For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 210 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 12-beat counting structure starting on 12 and accenting key beats.",
+      "Traditionally, bulerías serves as the climactic finale to flamenco gatherings, tablao shows, and longer suites.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute toe, ball, and heel strikes within the compas",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute toe, ball, and heel strikes within the compas.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.",
+      "Rhythm pattern: Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 147 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stamping or striking on count 6 (or shifting accent to count 7)",
+      "Step 2: Striking on count 8",
+      "Drill: Alternate heel and toe strikes on counts 12, 3, 6, 8, and 10 at 180 bpm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Executing a closing remate or decisive foot strike resolving on count 10",
+      "Remate on beat 10: Rhythmic closure terminating footwork phrases decisively on the tenth count of the 12-beat cycle.",
+      "Medio-compas footwork: Subdividing foot patterns into a six-beat cycle accenting beats 6 and 3, characteristic of the Jerez style.",
+      "Drill: Drill basic stepping patterns entering and exiting a simulated semicircle"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice synchronizing footwork stops directly to guitar chord resolutions on beat 10"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Rushing ahead of the singer or guitarist, losing compas, or failing to close phrases on beat 10."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas.",
+      "For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Performers form a semicircle; individual dancers take turns stepping into the center to dance a segment."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 210 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute toe, ball, and heel strikes within the compas.",
+      "Singers central to bulerías include El Loco Mateo, La Niña de los Peines, Manuel Vallejo, La Paquera de Jerez, Bernarda de Utrera, Camarón de la Isla, Carmen Linares, and José Mercé.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Improvise fast contratiempo footwork up to 240 bpm and resolve cleanly",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Improvise fast contratiempo footwork up to 240 bpm and resolve cleanly.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars. The meter is 12/8 or alternating 6/8 and 3/4 hemiola.",
+      "Rhythm pattern: Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 147 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Striking on count 8",
+      "Step 2: Executing a closing remate or decisive foot strike resolving on count 10",
+      "Drill: Execute rapid syncopated footwork patterns over continuous palmas at 220 bpm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Remate on beat 10: Rhythmic closure terminating footwork phrases decisively on the tenth count of the 12-beat cycle.",
+      "Medio-compas footwork: Subdividing foot patterns into a six-beat cycle accenting beats 6 and 3, characteristic of the Jerez style.",
+      "Drill: Transition fluidly between 12-count phrasing and 6-count medio-compas cycles"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform spontaneous solos concluding with an improvisation-ending remate"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Rushing ahead of the singer or guitarist, losing compas, or failing to close phrases on beat 10."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas.",
+      "For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Performers form a semicircle; individual dancers take turns stepping into the center to dance a segment."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 210 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Improvise fast contratiempo footwork up to 240 bpm and resolve cleanly.",
+      "Bulerías descends musically and structurally from the soleá, sharing its twelve-beat compás while accelerating the tempo and introducing lighter, festive phrasing.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 210,
+  "meter": "12/8 or alternating 6/8 and 3/4 hemiola",
+  "rhythm_pattern": "Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11",
+  "instruments": [
+   "Flamenco guitar",
+   "Palmas (handclapping)",
+   "Voice (cante)",
+   "Jaleo (spoken calls)"
+  ],
+  "vocal_style": "Cante flamenco ranging from festive, spontaneous bursts to deep, serious delivery; octosyllabic stanzas",
+  "musical_form": "Cyclic 12-beat form with verses (coplas), guitar interludes (falsetas), and closing calls (remates)",
+  "mood": [
+   "festive",
+   "rapid",
+   "spontaneous",
+   "witty",
+   "rhythmic"
+  ],
+  "sound_description": "Rapid rasgueado guitar strumming primarily in A-Phrygian mode punctuated by sharp dry handclaps (palmas) and percussive foot strikes. Spontaneous vocal shouts and high-tempo octosyllabic song lines weave through heavy syncopation and counter-time rhythms, resolving sharply on beat ten.",
+  "listen_before_composing": [
+   "Gitana te quiero — Camarón de la Isla",
+   "Viejo Mundo — Camarón de la Isla",
+   "Samara — Camarón de la Isla",
+   "Luna Llena — Camarón de la Isla",
+   "Al Alba — José Mercé"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bulerias (Spain). Meter 12/8 or alternating 6/8 and 3/4 hemiola. Tempo about 210 bpm. Rhythm pattern: Accented cycle starting on 12: [12] 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11. Instruments: Flamenco guitar, Palmas (handclapping), Voice (cante), Jaleo (spoken calls). Vocal style: Cante flamenco ranging from festive, spontaneous bursts to deep, serious delivery; octosyllabic stanzas. Form: Cyclic 12-beat form with verses (coplas), guitar interludes (falsetas), and closing calls (remates). Mood: festive, rapid, spontaneous, witty, rhythmic. It should sound like this: Rapid rasgueado guitar strumming primarily in A-Phrygian mode punctuated by sharp dry handclaps (palmas) and percussive foot strikes. Spontaneous vocal shouts and high-tempo octosyllabic song lines weave through heavy syncopation and counter-time rhythms, resolving sharply on beat ten. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 147
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 210
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "QUXRbrBqVYM",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Bulerías thrives in intimate flamenco juergas, communal parties, and professional tablaos. The classic spatial setting is a semicircle of artists and participants who generate the continuous palmas and jaleo backing the dancer. Stage and festive attire follows general flamenco traditions, though the improvisational social context often involves street clothes or standard performance dress suited for rapid footwork.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABaile_por_Bulerias.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Baile_por_Bulerias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Baile_por_Bulerias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "José García y Ramos / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABaile_por_Bulerias.jpg",
+    "description": ""
+   }
+  ],
+  "footage": [
+   {
+    "title": "Anzonini del Puerto (S 131— S 133)",
+    "url": "https://archive.org/details/uwethno-delpuerto1979",
+    "year": 1979,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "EXPOSICION- ANGELITA GÓMEZ- BAILE Y MAGISTERIO",
+    "url": "https://archive.org/details/EXPOSICION_ANGELITA_GOMEZ-BAILE_Y_MAGISTERIO",
+    "year": 2017,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Montalvo Cuadro Flamenco - Bulerías homenaje a Tomatito guitarra (extrait)",
+    "url": "https://archive.org/details/tcftv1qc-Montalvo_Cuadro_Flamenco_Bulerias_homenaje_a_Tomatito_guitarra_extrait",
+    "year": 2021,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Pepe Torres - Baile por Bulerías",
+    "url": "https://archive.org/details/secuencia-01_20231110",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "File:La Argentinita - Bulerias ca. 1930 (guitarra Manolo de Huelva).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/La_Argentinita_-_Bulerias_ca._1930_%28guitarra_Manolo_de_Huelva%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain"
+   }
+  ],
+  "motifs": [
+   "The semicircle of clapping hands in soft lamplight",
+   "Close-up of boots striking wooden floorboards with heel and toe",
+   "Guitarist's fingers executing rapid rasgueados in A-Phrygian position"
+  ],
+  "costume_notes": "Bulerías thrives in intimate flamenco juergas, communal parties, and professional tablaos. The classic spatial setting is a semicircle of artists and participants who generate the continuous palmas and jaleo backing the dancer. Stage and festive attire follows general flamenco traditions, though the improvisational social context often involves street clothes or standard performance dress suited for rapid footwork.",
+  "setting_notes": "Traditionally, bulerías serves as the climactic finale to flamenco gatherings, tablao shows, and longer suites. Rooted etymologically in 'burlería' (mockery or joke) or 'bullería' (uproar and din), it carries a festive, spontaneous, and teasing character where performers showcase humor, virtuosity, and bravado. While primarily upbeat and celebratory, regional styles and modern artists also use it for deep emotional expression and listening (bulerías pa' escuchar).",
+  "map": {
+   "country": "Spain",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "436 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 436,
+  "counting": "count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "posture, arms and hands"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Buler%C3%ADas",
+  "https://www.wikidata.org/wiki/Q1003594",
+  "https://es.wikipedia.org/wiki/Bulería",
+  "https://fr.wikipedia.org/wiki/Bulería",
+  "https://pt.wikipedia.org/wiki/Bulería",
+  "https://de.wikipedia.org/wiki/Bulería"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "34184845768de0a4693c13ec740060ea62be90acf6c96b5529aa0f1dac3de276",
+ "hero_checked": "fail"
+}

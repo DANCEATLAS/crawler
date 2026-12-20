@@ -6,7 +6,8 @@
   "regression",
   "progression"
  ],
- "written_at": "2026-11-27T20:19:45Z",
+ "written_at": "2026-12-20T17:07:52Z",
+ "question": 2,
  "sources": [
   {
    "url": "https://en.wikipedia.org/wiki/Bloom%27s_2_sigma_problem",
@@ -15,6 +16,33 @@
    "authors": "Wikipedia contributors",
    "year": "",
    "journal": "Wikipedia",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2506.08702",
+   "kind": "preprint",
+   "title": "Educators' Perceptions of Large Language Models as Tutors: Comparing Human and AI Tutors in a Blind Text-only Setting",
+   "authors": "Sankalan Pal Chowdhury, Terry Jingchen Zhang, Donya Rooein, Dirk Hovy, Tanja Käser, Mrinmaya Sachan",
+   "year": "2025",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2504.16132",
+   "kind": "preprint",
+   "title": "Efficacy of a Computer Tutor that Models Expert Human Tutors",
+   "authors": "Andrew M. Olney, Sidney K. D'Mello, Natalie Person, Whitney Cade, Patrick Hays, Claire W. Dempsey, Blair Lehman, Betsy Williams, Art Graesser",
+   "year": "2025",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2602.19303",
+   "kind": "preprint",
+   "title": "The Path to Conversational AI Tutors: Integrating Tutoring Best Practices and Targeted Technologies to Produce Scalable AI Agents",
+   "authors": "Kirk Vanacore, Ryan S. Baker, Avery H. Closser, Jeremy Roschelle",
+   "year": "2026",
+   "journal": "arXiv (a preprint: not reviewed)",
    "cited_by": 0
   },
   {
@@ -27,10 +55,34 @@
    "cited_by": 2
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "",
- "for_the_teacher": [],
+ "quotes_offered": 4,
+ "findings": [
+  {
+   "finding": "Students receiving one-to-one tutoring combined with mastery learning techniques performed significantly better than students in traditional classrooms.",
+   "quote": "the average student tutored one-to-one using mastery learning techniques performed two standard deviations better than students educated in a classroom environment",
+   "source": "https://en.wikipedia.org/wiki/Bloom%27s_2_sigma_problem"
+  },
+  {
+   "finding": "Intelligent tutoring systems explicitly modeled on expert human tutors produce positive effects on immediate and delayed tests.",
+   "quote": "Analysis using logistic mixed-effects modeling indicates significant positive effects on the immediate post-test for the ITS (d =.71) and human tutors (d =.66)",
+   "source": "https://arxiv.org/abs/2504.16132"
+  },
+  {
+   "finding": "Mastery learning requires learners to attain a set level of prerequisite understanding before progressing to subsequent topics.",
+   "quote": "students must achieve a level of mastery (e.g., 90% on a knowledge test) in prerequisite knowledge before moving forward to learn subsequent information on a topic",
+   "source": "https://en.wikipedia.org/wiki/Bloom%27s_2_sigma_problem"
+  },
+  {
+   "finding": "Conversational tutoring systems can simulate effective human tutoring by actively engaging with students' thoughts and misconceptions in real time.",
+   "quote": "conversational tutors hold the potential to simulate high-quality human tutoring by engaging with students' thoughts, questions, and misconceptions in real time.",
+   "source": "https://arxiv.org/abs/2602.19303"
+  }
+ ],
+ "principle": "One-to-one tutoring using mastery learning achieves exceptional student performance, and modeling expert human tutoring practices in digital systems yields significant learning gains.",
+ "for_the_teacher": [
+  "Ensure learners achieve mastery on current steps before allowing them to move on to harder material.",
+  "Engage directly with the learner's specific thoughts, questions, and misconceptions in real time."
+ ],
  "when_it_does_not_apply": "",
- "status": "thin"
+ "status": "ok"
 }

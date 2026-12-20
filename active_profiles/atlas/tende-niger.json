@@ -1,0 +1,168 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex vocal lyrics",
+          "Heavy lifting of the mortar"
+        ],
+        "counts": "Simple rhythmic imitation",
+        "duration_minutes": "10",
+        "game_version": "A 'follow the leader' clapping game mimicking the call-and-response."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Extended standing",
+          "Strenuous movements"
+        ],
+        "counts": "Simple 1-2 or 1-2-3-4 clapping patterns.",
+        "seated_version": "Participants can remain seated in the circle, focusing on the hand-clapping and call-and-response singing.",
+        "standing_version": "Gentle swaying in place while clapping.",
+        "tempo_and_range": "Maintain original tempo; range limited to upper body clapping."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Communal circle involving singing, dancing, and clapping.",
+          "source": "https://en.wikipedia.org/wiki/Tende_(drum)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rhythmic hand-clapping",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular gathering around the musicians; camels circling the perimeter",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Trained camels move in a rhythmic gait around the musicians in time with the drum.",
+          "name": "Camel circling"
+        }
+      ],
+      "tempo_feel": "Steady and communal",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Tende (mortar-drum)",
+        "Pestles (used for tuning/tension)",
+        "Hand-clapping"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "communal",
+        "festive",
+        "rhythmic",
+        "accessible"
+      ],
+      "musical_form": "Communal singing with female soloist",
+      "reference_recordings": [
+        {
+          "artist": "Laura Boulton",
+          "title": "Timbuktu recordings (1934)"
+        }
+      ],
+      "rhythm_pattern": "Steady percussive beats on a goatskin drumhead",
+      "sound_description": "A deep, resonant drum sound produced by a goatskin stretched over a wooden mortar, accompanied by high-pitched female vocal choruses and rhythmic hand-clapping.",
+      "tempo_bpm": "",
+      "vocal_style": "Call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Gather in a communal circle around the female tende players",
+        "Engage in rhythmic hand-clapping to match the mortar-drum beat",
+        "Participate in call-and-response singing led by the lead woman",
+        "For camel riders, guide the animal in a slow, rhythmic circle around the musicians"
+      ],
+      "formation": "Communal circle or gathering",
+      "level_notes": "Accessible to all; no specialized skill or professional training required.",
+      "rhythm": "Steady, percussive pulse driven by the mortar-drum"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f66c42777ddc1d19f9d32eaf3eeadbecd79835c3b5ff707c477e26b4ae23215c",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What is the specific rhythmic meter of the tende drum patterns? Evidence needed: https://en.wikipedia.org/wiki/Tende_(drum)"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used by women during the tende dance? Evidence needed: https://en.wikipedia.org/wiki/Tende_(drum)"
+    ]
+  },
+  "id": "atlas:tende-niger",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Tende",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d82543c4bc9ce296",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tende_(drum)",
+      "question": "What are the specific footwork patterns used by women during the tende dance?",
+      "source": "https://en.wikipedia.org/wiki/Tende_(drum)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe the dance as communal but do not provide technical details on steps, which is necessary for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "ea7be3449cafbe8a",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tende_(drum)",
+      "question": "What is the specific rhythmic meter of the tende drum patterns?",
+      "source": "https://en.wikipedia.org/wiki/Tende_(drum)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To recreate the music accurately for an interactive platform, the exact time signature and beat emphasis are required."
+    }
+  ],
+  "research_file": "research_results/tende-niger.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "tende-niger",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tende_(drum)",
+    "https://www.wikidata.org/wiki/Q85805574",
+    "https://es.wikipedia.org/wiki/Tende_(tambor)"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

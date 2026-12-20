@@ -278,40 +278,113 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
-    "key": "picture",
-    "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "ktK3WLo8A0A",
+   "url": "https://www.youtube.com/watch?v=ktK3WLo8A0A",
+   "title": "KIZOMBA & SEMBA BASICS DAY 4: Corridinho / Walk Like a Cat",
+   "channel": "Messina Dance",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "8 steps in a circle",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the lesson on Corridinho"
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "Explanation of the circle walk and foot placement"
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "other",
+     "note": "Cat walk tip demonstration segment"
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "music_practice",
+     "note": "Dancing Corridinho to music with a partner"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Corridinho",
+     "counts": "8 steps",
+     "description": "A couple walking in a circle where the center is towards the lead's left shoulder"
+    }
+   ],
+   "cues": [
+    "Walk like a cat",
+    "Active and responsive",
+    "Trace the circle"
+   ],
+   "images": [
+    "Walk like a cat"
+   ],
+   "common_mistakes": [
+    "Anticipating and backleading",
+    "Crushing anybody's tutties"
+   ],
+   "safety": [
+    "Do not crush anybody's tutties or get your tutties crushed"
+   ],
+   "teacher_style": "The instructor explains the dance concepts verbally while demonstrating with a partner in a studio setting. He breaks down the footwork and body mechanics with close-up camera angles.",
+   "distinctive_method": "Uses a cat walking analogy to explain deliberateness and precision in foot placement.",
+   "what_works": [
+    "Clear verbal explanations paired with close-up footwork demonstrations"
+   ],
+   "what_hinders": [
+    "Rapid transitions to cat video montages"
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 17,
+     "topic": "movement",
+     "observation": "Couple dancing together holding each other in a closed position while moving around the room",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/corridinho-portugal.json"
  },
- "fingerprint": "0dca2c096cb6d55d",
- "updated": "2026-12-19"
+ "fingerprint": "778bfe2cc2fd40ac",
+ "updated": "2026-12-20"
 }

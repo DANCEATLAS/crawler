@@ -1,13 +1,107 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Maintain knee flexion throughout stepping sequences; avoid rigid upright legs when lowering the body.",
+          "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Learn the primary hand-waving actions: waving one hand, waving two hands, and waving while circling on level ground.",
+          "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+        },
+        {
+          "description": "Execute fundamental torso and lower-body dynamics including knee bending, lowering the body, turning, and rhythmic shaking.",
+          "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to sustain knee flexion and balance while executing repetitive upper-body arm swings and turns on level ground.",
+          "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Small-scale baishou performed within a single family clan sharing the same surname.",
+          "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+        },
+        {
+          "description": "Grand baishou performed on open ground by over 1,000 dancers in front of over 10,000 spectators to honor all Tujia ancestors.",
+          "source": "https://en.wikipedia.org/wiki/Baishou_Dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Waving one hand, waving two hands, and executing 70 codified ritual gestures portraying hunting, fishing, cultivation, weaving, and war.",
+      "difficulty": "intermediate",
+      "footwork": "Stepping and circling movements coordinated directly with hand waving, turning, and knee flexion on level ground.",
+      "formation_and_space": "Circling on level open ground, progressing from single circular pathways to grand multi-tiered community formations.",
+      "hips_and_torso": "Shaking and lowering of the torso integrated with turning actions.",
+      "levels_and_jumps": "Ground-level movement emphasizing knee bends and lowering of the body; jumps not described in sources.",
+      "partnering": "Non-partnered group coordination; dancers perform in collective unison or circling lines.",
+      "posture": "Grounded and upright with bent knees, shaking, and periodic lowering of the body, expressing power and freedom.",
+      "signature_moves": [
+        {
+          "description": "Waving one hand rhythmically while stepping forward.",
+          "name": "Single hand wave"
+        },
+        {
+          "description": "Coordinated swinging of both hands in front of the torso.",
+          "name": "Double hand wave"
+        },
+        {
+          "description": "Traversing along a circular floor path while executing continuous hand waves.",
+          "name": "Circling hand wave"
+        },
+        {
+          "description": "Deepening knee flexion to lower the torso followed by rhythmic shaking.",
+          "name": "Body lowering and shaking"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid stiff knees, upright static postures without body lowering, and treating ritual gesture sequences as unstructured freestyle movement."
+    },
+    "music_profile": {
+      "instruments": [
+        "drum",
+        "gong"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "powerful",
+        "ceremonial",
+        "communal",
+        "sacred"
+      ],
+      "musical_form": "Flexible call-and-response vocal structure alternating with or supported by drum and gong rhythms.",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The sonic texture is driven by the resonant strike of gongs and drums, creating a rhythmic pulse on open ground. Voices lead with an introductory starting song that develops into responsive baishou singing, shifting dynamically to match dramatic shifts between war, farming, and ancestral reverence.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Vocal accompaniment including a starting song and flexible baishou songs."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand on level ground and bend the knees to ground the posture.",
+        "Wave one hand outward and inward while stepping forward.",
+        "Wave both hands symmetrically in front of the torso while maintaining knee flexion.",
+        "Execute turning steps while continuing rhythmic hand waves.",
+        "Lower the body and shake the torso, integrating foot movements in a circling formation."
+      ],
+      "formation": "Circling patterns on level ground, scaling from family groups to mass assemblies of over 1,000 dancers.",
+      "level_notes": "Beginners focus on grounded knee bends and simple alternating hand waves before coordinating complex 70-gesture narratives and turns.",
+      "rhythm": "Metrical drum and gong accompaniment supporting vocal call-and-response songs that adapt to movement themes."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ecedc1c8bd67546b2b4683a8c79b4f15cd58e670db37fe02cb184e4e5acee1eb",
+  "fingerprint": "a346140951ca28a83ab9b647df9e81b9c0c57d22db8ceaf375f3b266cc3803ac",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +109,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "Investigate: What specific meter and percussion rhythm patterns do the drum and gong play to signal transitions between the starting song and subsequent baishou songs? Evidence needed: Ethnomusicological field recordings and percussion transcriptions from Longshan, Baojing, or Yongshun counties."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +126,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact hand, arm, and foot trajectories for each of the 70 codified ritual gestures representing hunting, war, and farming? Evidence needed: Archival instructional video documentation or Tujia cultural heritage monographs breaking down the 70 ritual movements."
     ]
   },
   "id": "atlas:baishou-dance",
@@ -45,8 +138,27 @@
   ],
   "music_options": [],
   "name": "Baishou Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d63ac7d298073161",
+      "next_evidence": "Archival instructional video documentation or Tujia cultural heritage monographs breaking down the 70 ritual movements.",
+      "question": "What are the exact hand, arm, and foot trajectories for each of the 70 codified ritual gestures representing hunting, war, and farming?",
+      "source": "https://en.wikipedia.org/wiki/Baishou_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided literature lists the themes of the 70 gestures but does not provide step-by-step visual choreography required for precise interactive tracking."
+    },
+    {
+      "domain": "research",
+      "id": "fa27bfd0b8e55406",
+      "next_evidence": "Ethnomusicological field recordings and percussion transcriptions from Longshan, Baojing, or Yongshun counties.",
+      "question": "What specific meter and percussion rhythm patterns do the drum and gong play to signal transitions between the starting song and subsequent baishou songs?",
+      "source": "https://en.wikipedia.org/wiki/Baishou_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate sound reconstruction requires knowing the rhythmic notation and transition cues between vocal sections."
+    }
+  ],
+  "research_file": "research_results/baishou-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +170,9 @@
   "slug": "baishou-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Baishou_Dance",
-    "http://whhlyt.hunan.gov.cn/whhlyt/english/Culture/IntangibleCulturalHeritage/202206/t20220609_25442116.html"
+    "https://www.wikidata.org/wiki/Q4848686",
+    "https://fr.wikipedia.org/wiki/Danse_Baishou"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

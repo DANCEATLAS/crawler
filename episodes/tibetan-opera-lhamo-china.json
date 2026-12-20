@@ -1,0 +1,843 @@
+{
+ "slug": "tibetan-opera-lhamo-china",
+ "name": "Tibetan Opera (Ache Lhamo)",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:30Z",
+ "researched_at": "2026-12-20T16:00:18Z",
+ "qc_score": 9.3,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable cultural historian and Tibetan theater performer.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tibetan Opera (Ache Lhamo)",
+   "Ache Lhamo",
+   "Lhamo",
+   "Namthar",
+   "Akyi Lhamu"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tibetan Opera (Ache Lhamo)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Bridges of Iron and Song",
+     "This is Tibetan Opera (Ache Lhamo). 14th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (cQA71TjOo8E)",
+     "Title card: Tibetan Opera (Ache Lhamo) · China · 14th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Oral tradition attributes the origins of Ache Lhamo to the 14th-century mystic Thang Tong Gyalpo, born in Shigatse county in 1361.",
+     "While seeking to build iron chain bridges across Tibet to help villagers cross hazardous rivers, he assembled a performance troupe comprising seven sisters from Lhoka county.",
+     "Gyalpo played drums and cymbals while the sisters sang and performed coordinated dances to raise funds from audiences who hailed them as Lhamo, or goddesses."
+    ],
+    "on_screen": [
+     "Map: China · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Though root traditions incorporate spiritual purification rituals, Ache Lhamo functions primarily as a secular classical theater.",
+     "Performances take place at formal annual occasions, including the Linka festival and the Shoton festival, as well as regular official festivals at Norbu Lhingkha, Drepung Monastery, and Sera Monastery.",
+     "The core narratives are drawn from ancient Indian Buddhist folk tales, biographies of prominent figures, and major events in Tibetan history.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (cQA71TjOo8E)",
+     "Signature moves — MISSING",
+     "Formation: Performers dance around a center stage anchored by a statue of Thang Tong Gyalpo"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced",
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music in Ache Lhamo relies fundamentally on percussive accompaniment provided by drums and cymbals.",
+     "The rhythmic pattern drives both the dramatic momentum and the physical movement of the actors and dancers.",
+     "Listen for the drum, cymbals.",
+     "Resonant drum beats and crashing cymbals punctuate high vocal arias sung in the Tibetan language."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: unpitched percussive punctuation accompanying aria vocals"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Characters in Ache Lhamo wear bright, authentic costumes and distinctively colored masks that denote specific character archetypes.",
+     "Historical accounts suggest that the traditional costume and mask of the Ngonpa (fisherman or hunter character) were designed by the fifth Dalai Lama based on a personal dream.",
+     "Performances traditionally take place in open outdoor spaces, monastery courtyards, or during major public gatherings, with a statue of Thang Tong Gyalpo occupying the central stage position."
+    ],
+    "on_screen": [
+     "Image gallery: 5 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Thang Tong Gyalpo (1361–1485) is revered as the founding visionary of the tradition.",
+     "In modern times, vocalist and performer Namgyal Lhamo is recognized as a key practitioner of the art form, while institutional preservation is led by entities such as the Tibetan Institute of Performing Arts in Dharamshala.",
+     "The tradition encompasses several distinct regional schools and performance styles, including Kyimulunga (or Kyormulung), Gyangara (or Gyalkhara), Chungba (or Chungpa), Tashi Sholpa, Chongye Phundun, and Shangpa.",
+     "Ache Lhamo has maintained its procedural structure, costume styles, and opening ritual customs since its inception in the 14th and 15th centuries."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Opening homage procession surrounding central altar",
+     "Character-specific dramatic entrance gait",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a 14th-century Tibetan mystic built scores of bridges by creating an enduring tradition of masked dance-drama.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Tibetan Opera (Ache Lhamo)",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Tibetan Opera (Ache Lhamo).",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A knowledgeable cultural historian and Tibetan theater performer."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: unpitched percussive punctuation accompanying aria vocals.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Opening homage procession surrounding central altar",
+      "Step 2: Character-specific dramatic entrance gait"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Rhythmic gesture sequence synced to cymbal strikes"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Omitting the opening ritual reverence to the founder statue prior to performance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Tibetan Opera (Ache Lhamo).",
+      "Though root traditions incorporate spiritual purification rituals, Ache Lhamo functions primarily as a secular classical theater.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Tibetan Opera (Ache Lhamo)",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Tibetan Opera (Ache Lhamo).",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A knowledgeable cultural historian and Tibetan theater performer."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: unpitched percussive punctuation accompanying aria vocals.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Opening homage procession surrounding central altar",
+      "Step 2: Character-specific dramatic entrance gait"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Rhythmic gesture sequence synced to cymbal strikes"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Omitting the opening ritual reverence to the founder statue prior to performance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Performers dance around a center stage anchored by a statue of Thang Tong Gyalpo"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Tibetan Opera (Ache Lhamo).",
+      "Thang Tong Gyalpo (1361–1485) is revered as the founding visionary of the tradition.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Tibetan Opera (Ache Lhamo)",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tibetan Opera (Ache Lhamo).",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A knowledgeable cultural historian and Tibetan theater performer."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: unpitched percussive punctuation accompanying aria vocals.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Character-specific dramatic entrance gait",
+      "Step 2: Rhythmic gesture sequence synced to cymbal strikes"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Omitting the opening ritual reverence to the founder statue prior to performance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Performers dance around a center stage anchored by a statue of Thang Tong Gyalpo"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Tibetan Opera (Ache Lhamo).",
+      "Ache Lhamo has maintained its procedural structure, costume styles, and opening ritual customs since its inception in the 14th and 15th centuries.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "unpitched percussive punctuation accompanying aria vocals",
+  "instruments": [
+   "drum",
+   "cymbals"
+  ],
+  "vocal_style": "Operatic Tibetan arias known as namthars",
+  "musical_form": "Narrative dialogue and comedic scenes interspersed with singing arias and percussive interludes",
+  "mood": [
+   "dramatic",
+   "devotional",
+   "festive",
+   "rhythmic"
+  ],
+  "sound_description": "Resonant drum beats and crashing cymbals punctuate high vocal arias sung in the Tibetan language.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Tibetan Opera (Ache Lhamo) (China). Rhythm pattern: unpitched percussive punctuation accompanying aria vocals. Instruments: drum, cymbals. Vocal style: Operatic Tibetan arias known as namthars. Form: Narrative dialogue and comedic scenes interspersed with singing arias and percussive interludes. Mood: dramatic, devotional, festive, rhythmic. It should sound like this: Resonant drum beats and crashing cymbals punctuate high vocal arias sung in the Tibetan language. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "cQA71TjOo8E",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Characters in Ache Lhamo wear bright, authentic costumes and distinctively colored masks that denote specific character archetypes. Historical accounts suggest that the traditional costume and mask of the Ngonpa (fisherman or hunter character) were designed by the fifth Dalai Lama based on a personal dream. Performances traditionally take place in open outdoor spaces, monastery courtyards, or during major public gatherings, with a statue of Thang Tong Gyalpo occupying the central stage position.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADance_of_the_Lord_of_Death_and_his_Consort_-_Paro_Tsechu_3.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_135-S-15-25-20%2C_Tibetexpedition%2C_Tibetische_Tanzgruppe.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Dance_of_the_Lord_of_Death_and_his_Consort_-_Paro_Tsechu_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dance_of_the_Lord_of_Death_and_his_Consort_-_Paro_Tsechu_3.jpg/1280px-Dance_of_the_Lord_of_Death_and_his_Consort_-_Paro_Tsechu_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Stephen Shephard / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADance_of_the_Lord_of_Death_and_his_Consort_-_Paro_Tsechu_3.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Bundesarchiv_Bild_135-S-15-25-20%2C_Tibetexpedition%2C_Tibetische_Tanzgruppe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/47/Bundesarchiv_Bild_135-S-15-25-20%2C_Tibetexpedition%2C_Tibetische_Tanzgruppe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ernst Schäfer / Wikimedia Commons / CC BY-SA 3.0 de",
+    "license": "CC BY-SA 3.0 de",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_135-S-15-25-20%2C_Tibetexpedition%2C_Tibetische_Tanzgruppe.jpg",
+    "description": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Tschitischio, Tänze"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tsechu_cham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tsechu_cham.jpg/1280px-Tsechu_cham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "The original uploader was Pradiptaray at English Wikipedia. / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATsechu_cham.jpg",
+    "description": "Flickr: Link to image page. Name on flickr: \"masked dancers, wangdue phodrang tsechu\"\nAuthor: sparkig\n\nLicense: CC-BY-SA 2.0"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Finding_a_Dalai_Lama.6.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Finding_a_Dalai_Lama.6.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFinding_a_Dalai_Lama.6.jpeg",
+    "description": "Finding a Dalai Lama (6/8), Qing Dynasty"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Vivid character masks",
+   "Iron chain bridge links",
+   "Central statue of Thang Tong Gyalpo on stage",
+   "Percussionists playing large drums and cymbals"
+  ],
+  "costume_notes": "Characters in Ache Lhamo wear bright, authentic costumes and distinctively colored masks that denote specific character archetypes. Historical accounts suggest that the traditional costume and mask of the Ngonpa (fisherman or hunter character) were designed by the fifth Dalai Lama based on a personal dream. Performances traditionally take place in open outdoor spaces, monastery courtyards, or during major public gatherings, with a statue of Thang Tong Gyalpo occupying the central stage position.",
+  "setting_notes": "Though root traditions incorporate spiritual purification rituals, Ache Lhamo functions primarily as a secular classical theater. Performances take place at formal annual occasions, including the Linka festival and the Shoton festival, as well as regular official festivals at Norbu Lhingkha, Drepung Monastery, and Sera Monastery. The core narratives are drawn from ancient Indian Buddhist folk tales, biographies of prominent figures, and major events in Tibetan history.",
+  "map": {
+   "country": "China",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "110 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 110,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "the how-it-is-danced section",
+  "signature moves",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lhamo",
+  "https://www.wikidata.org/wiki/Q615455",
+  "https://fr.wikipedia.org/wiki/Ache_Lhamo"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "a0dbfacb5f4fcc2aa870bb8db77ff7de29e7a9b0683f531116a01ee84931e761",
+ "hero_checked": "pass"
+}

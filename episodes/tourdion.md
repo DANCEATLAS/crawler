@@ -1,6 +1,6 @@
 # Tourdion — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -337,6 +337,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 82 tutorial(s) of the classical-court family studied · videos studied: 82
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui; thng; 1 2 3 start
+Cues: shoulders down; sindhet; 1 2 3 4; one two; 2; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (6): https://en.wikipedia.org/wiki/Tourdion; https://www.wikidata.org/wiki/Q2141850; https://fr.wikipedia.org/wiki/Tourdion; https://es.wikipedia.org/wiki/Turdión; https://pt.wikipedia.org/wiki/Tourdion; https://de.wikipedia.org/wiki/Tourdion

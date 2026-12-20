@@ -7,24 +7,24 @@
  "is": {
   "country": "France and Italy",
   "region": "Europe",
-  "family": "classical-court",
-  "era": "16th to 18th century (Late Renaissance and Baroque)",
-  "tradition": "historical"
+  "family": "ballroom-partner",
+  "era": "16th to 18th century",
+  "tradition": "revived"
  },
  "open_with": [
-  "A triple-meter Renaissance running dance transformed into a majestic Baroque suite movement.",
-  "Despite its name meaning running, the Baroque French courante was described by Mattheson as the embodiment of sweet expectation and the most serious rhythm.",
-  "Discover how a high-speed Renaissance leaping step transformed into the most emotionally ambiguous slow movement of the Baroque court."
+  "A triple-meter Renaissance running dance transformed into a majestic Baroque suite step.",
+  "In 1739, Johann Mattheson wrote that the Baroque courante was chiefly characterized by the passion of sweet expectation, carrying a rhythm that Johann Gottfried Walther called the most serious to be found.",
+  "Explore how a sixteenth-century running dance transformed into the ultimate expression of Baroque courtly metric complexity."
  ],
  "core": {
   "basic_steps": [
-   "Simple à gauche: left foot steps to the left, right foot joins.",
-   "Simple à droite: right foot steps to the right, left foot joins.",
-   "Double à gauche: left foot steps left, right closes, left steps left, right joins with a slight spring or greve.",
-   "Double à droite: repeated on the opposite side with reversed footwork."
+   "Simple to the left: Step left to the left side, close right foot to left foot.",
+   "Simple to the right: Step right to the right side, close left foot to right foot.",
+   "Double to the left: Step left to the left side, close right foot, step left to the left side, close right foot to left foot.",
+   "Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways."
   ],
-  "rhythm": "Triple meter with an upbeat (levée) and frequent hemiola shifts.",
-  "meter": "Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian)",
+  "rhythm": "Triple meter with an upbeat entry, featuring 3/2 or 6/4 in French style and 3/4 or 3/8 in Italian style.",
+  "meter": "Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry",
   "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
@@ -48,7 +48,7 @@
     "from_lesson": "yzMREFY9XNQ"
    }
   ],
-  "avoid": "Avoid conflating the brisk, jumping Renaissance courante with the slow, majestic French Baroque courante or ignoring national stylistic differences."
+  "avoid": "Avoid heavy, flat-footed landings or uncontrolled torso twisting."
  },
  "teach": {
   "what_goes_wrong": [
@@ -133,9 +133,9 @@
  },
  "next": {
   "entry": {
-   "score": 40,
+   "score": 52,
    "because": [
-    "its profile says of its difficulty: advanced",
+    "its profile says of its difficulty: intermediate",
     "a lesson was found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
@@ -150,7 +150,7 @@
     "why": [
      "siblings: they grew from one root",
      "same region",
-     "shared instruments: harpsichord, lute, violin"
+     "same family of dances"
     ]
    },
    {
@@ -159,18 +159,8 @@
     "ready": false,
     "why": [
      "they share music",
-     "siblings: they grew from one root",
-     "same family of dances"
-    ]
-   },
-   {
-    "slug": "gigue",
-    "name": "Gigue",
-    "ready": false,
-    "why": [
-     "listed as related on its page",
-     "same region",
-     "same family of dances"
+     "Courante grew out of it",
+     "shared instruments: harpsichord, lute, theorbo"
     ]
    },
    {
@@ -180,15 +170,25 @@
     "why": [
      "siblings: they grew from one root",
      "same region",
-     "shared instruments: harpsichord, lute"
+     "same family of dances"
     ]
    },
    {
-    "slug": "minuet-france",
-    "name": "Minuet",
+    "slug": "galliard",
+    "name": "Galliard",
+    "ready": false,
+    "why": [
+     "one influenced the other",
+     "same region",
+     "both danced in a pair"
+    ]
+   },
+   {
+    "slug": "basse-danse-france",
+    "name": "Basse danse",
     "ready": true,
     "why": [
-     "listed as related on Courante's page",
+     "listed as related on its page",
      "same region",
      "same family of dances"
     ]
@@ -197,8 +197,8 @@
  },
  "care": {
   "taught": true,
-  "where_it_belongs": "Performed during opulent court balls and theatrical ballets as an aristocratic social exercise. In the Baroque suite, it bridged the measured Germanic allemande and the meditative Spanish sarabande, embodying a psychological landscape of sweet expectation, lon",
-  "seated_version": null,
+  "where_it_belongs": "Originally a flirtatious court pairing characterized by galantry, the courante served as a demonstration of physical agility and aristocratic grace. In 1739, Johann Mattheson described the Baroque courante as embodying sweet expectation, hope, and longing, whi",
+  "seated_version": "Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting.",
   "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"
  },
  "held": {
@@ -268,9 +268,8 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "one",
     "kinds": [
-     "words",
      "film"
     ]
    },
@@ -332,8 +331,8 @@
    "held": 1,
    "otherwise": 0,
    "read": 0,
-   "not_compared": 9,
-   "one": 3
+   "not_compared": 8,
+   "one": 4
   }
  },
  "more": "d/courante.json",

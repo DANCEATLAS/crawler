@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "buchaechum-korea",
  "name": "Buchaechum",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KR"
@@ -69,7 +69,20 @@
    "soft_fail": [
     "named"
    ]
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "0ZfmZY-_ros",
+    "title": "My Husband Learns Korean Fan Dance For The First Time",
+    "channel": "SLICE n RICE",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -272,15 +285,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -383,6 +391,126 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "pG-Ehiala80",
+   "url": "https://www.youtube.com/watch?v=pG-Ehiala80",
+   "title": "[2022 K-Community Challenge] Buchaechum(Korean Fan Dance) Tutorial",
+   "channel": "K-Community Festival",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "Korean, English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance."
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "breakdown",
+     "note": "The teacher explains how to use the folding fan."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "breakdown",
+     "note": "The teacher explains the general characteristics of the dance moves."
+    },
+    {
+     "t": "4:02",
+     "seconds": 242,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the dance moves with the Gutgeori rhythm."
+    },
+    {
+     "t": "7:42",
+     "seconds": 462,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the dance moves with the Jajinmori rhythm."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Opening the fan",
+     "counts": "1-2-3-4",
+     "description": "Opening the fan from bottom to top."
+    },
+    {
+     "name": "Flower formation",
+     "counts": "1-2-3-4",
+     "description": "Dancers form a flower shape with their fans."
+    },
+    {
+     "name": "Peekaboo",
+     "counts": "1-2-3-4",
+     "description": "Dancers peek out from behind their fans."
+    },
+    {
+     "name": "Folding the fan",
+     "counts": "1-2-3-4",
+     "description": "Folding the fan upwards and tapping the knee."
+    }
+   ],
+   "cues": [
+    "One-two-three-four",
+    "Stop"
+   ],
+   "images": [
+    "The fan is like a flower",
+    "Peekaboo",
+    "Taegeuk line"
+   ],
+   "common_mistakes": [
+    "Opening the fan from top to bottom instead of bottom to top",
+    "Not keeping the face of the fan to the front"
+   ],
+   "teacher_style": "The teacher is formal and polite, using a mix of Korean and English to explain the dance. She provides clear, step-by-step instructions and demonstrates the movements with grace and precision.",
+   "distinctive_method": "The teacher uses a group of dancers to demonstrate the formations, which helps the viewer understand how the dance looks in a group setting.",
+   "what_works": [
+    "The teacher breaks down the movements into small, manageable steps.",
+    "The teacher uses clear, simple language."
+   ],
+   "what_hinders": [
+    "The video is in Korean, which may be difficult for non-Korean speakers to understand."
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 38,
+     "topic": "movement",
+     "observation": "The teacher opens the fans in both hands simultaneously.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 238,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The teacher demonstrates opening the fans from bottom to top.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 417,
+     "end_s": 435,
+     "topic": "movement",
+     "observation": "The group of dancers forms a flower shape with their fans.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -461,6 +589,6 @@
   "polished": false,
   "file": "episodes/buchaechum-korea.json"
  },
- "fingerprint": "17ed280e16dec364",
- "updated": "2026-12-19"
+ "fingerprint": "c08f0e0ad51acb26",
+ "updated": "2026-12-20"
 }

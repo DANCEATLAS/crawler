@@ -1,0 +1,128 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid treating sacred religious ritual performances or spirit possession contexts as casual secular entertainment."
+    },
+    "music_profile": {
+      "instruments": [
+        "cumaco",
+        "campanas"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "energetic",
+        "possessive",
+        "sacred"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Kongo-derived percussion patterns played on cumaco and campana drums",
+      "sound_description": "Driven by the low resonance of the long cylindrical cumaco drum struck by a seated cumaquero alongside hand-struck campana drums.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "Polyrhythmic drum patterns led by cumaco and campana drums"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "ab383f9cbce470e3092106bedae0732e75a38427d221245e96a7bfe200ec1e9c",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact rhythmic meters, tempos (BPM), and song structures used by groups like Tambor Urbano and Grupo Madera? Evidence needed: Ethnomusicological transcripts or musicological studies of Afro-Venezuelan cumaco patterns."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific basic steps, posture, torso isolations, and footwork patterns characterize secular coastal Tambor dancing? Evidence needed: Video documentation and movement analysis of coastal Venezuelan Tambor performance."
+    ]
+  },
+  "id": "atlas:tambor-venezolano",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Tambor (Venezuela)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2aca0e1045765324",
+      "next_evidence": "Video documentation and movement analysis of coastal Venezuelan Tambor performance.",
+      "question": "What specific basic steps, posture, torso isolations, and footwork patterns characterize secular coastal Tambor dancing?",
+      "source": "https://en.wikipedia.org/wiki/Tambor_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles cannot be established for interactive instruction without step-level evidence."
+    },
+    {
+      "domain": "research",
+      "id": "27a29337e1459cdf",
+      "next_evidence": "Ethnomusicological transcripts or musicological studies of Afro-Venezuelan cumaco patterns.",
+      "question": "What are the exact rhythmic meters, tempos (BPM), and song structures used by groups like Tambor Urbano and Grupo Madera?",
+      "source": "https://en.wikipedia.org/wiki/Tambor_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile fields require structured rhythmic parameters to assist automated audio synthesis."
+    }
+  ],
+  "research_file": "research_results/tambor-venezolano.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "tambor-venezolano",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tambor_(dance)",
+    "https://www.wikidata.org/wiki/Q7681054"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

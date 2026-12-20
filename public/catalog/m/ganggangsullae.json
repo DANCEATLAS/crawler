@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -31,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "The sound is defined by the absence of melodic instruments, relying on the rhythmic pulse of the janggu and the layered voices of women. It begins with a low, steady chant and builds into a high-energy, percussive vocal finale.",
+   "value": "Unaccompanied or drum-anchored female voices trading solo verses with a surging unison refrain of 'ganggangsullae'. The percussion relies on the rhythmic breathing of the janggu drum, steadily quickening from a low, measured step into an ecstatic, running cadence.",
    "witnesses": [
     "the dance's research"
    ]
@@ -39,21 +39,11 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at 40-160 (variable acceleration)",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    40,
-    160
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
-   "value": "12/8 or 6/8 (typical of jangdan patterns)",
+   "value": "Compound triple or cyclic jangdan metric structures",
    "witnesses": [
     "the dance's research"
    ]
@@ -69,7 +59,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Jangdan (jinyangjo, jungmori, jajinmori)",
+   "value": "Jangdan rhythmic cycles shifting across jinyangjo, jungmori, and jajinmori",
    "witnesses": [
     "the dance's research"
    ]
@@ -131,7 +121,7 @@
    "value": [
     "Janggu (hourglass drum)",
     "Buk (barrel drum)",
-    "Vocals"
+    "A cappella female vocals"
    ],
    "witnesses": [
     "the dance's research"
@@ -140,7 +130,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Call and response (maegineun-sori and banneun-sori)",
+   "value": "Responsorial folk singing (maegineun-sori lead call and banneun-sori group response)",
    "witnesses": [
     "the dance's research"
    ]
@@ -158,7 +148,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Strophic with accelerating tempo",
+   "value": "Call-and-response minyo stanzas followed by the continuous choral refrain 'ganggangsullae'",
    "witnesses": [
     "the dance's research"
    ]
@@ -233,5 +223,5 @@
   "the_tradition_is_named": "South Korea, Korea",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-20"
 }

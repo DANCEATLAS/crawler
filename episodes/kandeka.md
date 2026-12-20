@@ -1,6 +1,6 @@
 # Kandeka — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Circle of Slaps and Sticks
 NARRATION: This is Kandeka. Pre-colonial; documented 1840s–1850s.
-ON SCREEN: Hero video, first 10 seconds (5pvZGmGpPFY)
+ON SCREEN: Hero video, first 10 seconds (0BcSjHJMywc)
 ON SCREEN: Title card: Kandeka · Angola · Pre-colonial; documented 1840s–1850s
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Kandeka slap boxing is performed within a large circle composed of co
 NARRATION: Musicians and onlookers form the outer ring, maintaining a steady hand-clapped rhythm while individual fighters initiate call-and-response singing that the entire crowd returns in chorus.
 NARRATION: To begin a duel, a challenger enters the open space of the circle and raises both open hands above his head to issue a challenge.
 NARRATION: Watch for Challenge entry, Guard entry, Slap-and-parry exchange.
-ON SCREEN: Hero video full screen, 30–45 s (5pvZGmGpPFY)
+ON SCREEN: Hero video full screen, 30–45 s (0BcSjHJMywc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Large outer ring of community members around a central open combat space.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -324,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '5pvZGmGpPFY', 'checked_by_vision_model': False, 'title': 'Afro Bros - Kandeka'}
+Hero video: {'youtube_id': '0BcSjHJMywc', 'checked_by_vision_model': False, 'title': 'MAKILLA FT CHAULIZO KANDEKA (OLD SONG)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Carved wooden fighting sticks with angled butt ends., Open hands raised high against an open-air background., A tight circular ring of community members clapping in unison.
@@ -334,7 +334,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 109 tutorial(s) of the ritual-sacred family studied · videos studied: 109
+Source: 110 tutorial(s) of the ritual-sacred family studied · videos studied: 110
 Counting: count the steady pulse bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3; 1-2-3-4; uno dos; deong-ttakki-deongtta-eolssu; one two three; satu dua tiga empat; patia; lua pati; le manu; turn to your right side; you have to smile; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2

@@ -1,6 +1,6 @@
 # Cirebonese Mask Dance — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
@@ -119,7 +119,7 @@ NARRATION: Step 1: Panji: Execute slow, soft gliding steps with minimal torso ve
 NARRATION: Step 2: Samba: Transition to swift, light-footed movements with frequent changes in direction.
 NARRATION: Footwork from the sources: Gliding and soft for Panji; swift and agile for Samba; heavy and stomping for Klana.
 NARRATION: Drill: Slow-motion arm extensions (16 counts)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -143,6 +143,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid generic movements; each mask must have a distinct physical 'personality' and weight.
+NARRATION: Teachers of this dance warn against: putting the kain backward
+NARRATION: Teachers of this dance warn against: putting the kroong backward
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes.
 MUSIC: silence
@@ -190,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn.
 NARRATION: Drill: Quick directional pivots
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -215,6 +217,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid generic movements; each mask must have a distinct physical 'personality' and weight.
+NARRATION: Teachers of this dance warn against: putting the kain backward
+NARRATION: Teachers of this dance warn against: putting the kroong backward
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes.
 MUSIC: silence
@@ -263,7 +267,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Klana: Use heavy, stomping steps and abrupt, impatient head turns.
 NARRATION: Step 2: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn.
 NARRATION: Drill: Heavy heel strikes
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -288,6 +292,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid generic movements; each mask must have a distinct physical 'personality' and weight.
+NARRATION: Teachers of this dance warn against: putting the kain backward
+NARRATION: Teachers of this dance warn against: putting the kroong backward
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes.
 MUSIC: silence
@@ -333,9 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Demonstration: views used by most teachers: front, back; tempo progression: slow
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Common mistakes the studied teachers name: putting the kain backward; putting the kroong backward
 
 Sources (2): https://en.wikipedia.org/wiki/Cirebonese_mask_dance; https://www.wikidata.org/wiki/Q5121857

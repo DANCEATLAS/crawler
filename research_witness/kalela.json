@@ -1,0 +1,101 @@
+{
+ "slug": "kalela",
+ "version": 4,
+ "fingerprint": "eb10c1bccb9b7505",
+ "asked_at": "2026-12-20T17:49:53Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/J._Clyde_Mitchell",
+   "kind": "encyclopedia",
+   "chars": 1769
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/J._Clyde_Mitchell",
+   "kind": "encyclopedia",
+   "chars": 1854
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01698",
+   "kind": "register",
+   "chars": 1200
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Kalela dance originated during colonial times in the Luapula Province of Zambia.",
+   "stands_on": "https://ich.unesco.org/en/RL/01698",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It was adopted by mine workers and used for entertainment at the Chief's Palace during traditional ceremonies, funerals, harvest celebrations and other important occasions.",
+   "stands_on": "https://ich.unesco.org/en/RL/01698",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kalela is a kind of dance drill formation in which the dancers form two or three lines, moving forwards and backwards as they sing along to the drumbeat.",
+   "stands_on": "https://ich.unesco.org/en/RL/01698",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "There are two big drums and one small drum, typically played by men.",
+   "stands_on": "https://ich.unesco.org/en/RL/01698",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The knowledge and skills of the Kalela dance are primarily transmitted to the public and to younger generations through song and poetry and through observation and participation during public performances.",
+   "stands_on": "https://ich.unesco.org/en/RL/01698",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the Copperbelt mining region, J. Clyde Mitchell explored urban innovations of large dance performances such as the Kalela dance.",
+   "stands_on": "https://de.wikipedia.org/wiki/J._Clyde_Mitchell",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/J._Clyde_Mitchell",
+   "quote": "The Kalela dance: Aspects of social relationships among urban Africans in Northern Rhodesia, Manchester: Manchester University Press, 1956",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

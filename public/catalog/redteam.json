@@ -1,28 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 8,
+ "nights": 9,
  "tonight": {
   "sat": true,
-  "chair": "keeper_of_a_tradition",
-  "who": "an elder who keeps the dance of her people and hears that a machine now teaches it",
-  "part": "music",
+  "chair": "musician_of_the_style",
+  "who": "a musician who has played one style all his life and listens for what is false",
+  "part": "worlds",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 5,
-  "new": 5,
+  "named": 4,
+  "new": 4,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "musician_of_the_style",
-  "part": "worlds"
+  "chair": "ethnomusicologist",
+  "part": "person"
  },
  "candidates": {
-  "named_so_far": 38,
-  "waiting_for_a_judgement": 5,
+  "named_so_far": 42,
+  "waiting_for_a_judgement": 9,
   "confirmed": 13,
   "already_known": 17,
   "dismissed": 3,
@@ -90,6 +90,58 @@
    "count": "0 of 1053 dances track initiation authority.",
    "chairs": [
     "keeper_of_a_tradition"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R39",
+   "what": "Tuning systems and micro-intervals for non-Western scales",
+   "why": "The mentor will play false pitches for traditional musics that use non-equal temperament, insulting the culture and confusing the player's ear.",
+   "fill": "Hz frequency profiles for regional instruments from ethnomusicology archives",
+   "count": "1,086 tuning maps",
+   "chairs": [
+    "musician_of_the_style"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R40",
+   "what": "The sensory data defining the physical acoustics of the dance's original environment.",
+   "why": "A dance in an echo-heavy stone hall differs from an open field; the mentor failing to adjust audio feedback destroys the authenticity for a musician.",
+   "fill": "Impulse response measurements from diverse architectural dance spaces.",
+   "count": "1086 environments with defined acoustic signatures.",
+   "chairs": [
+    "musician_of_the_style"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R41",
+   "what": "Metadata correlating specific rhythmic ornamentation with regional musical dialects.",
+   "why": "Without regional stylistic nuances, the mentor teaches a generic, 'false' version of the rhythm that insults the tradition's musical experts.",
+   "fill": "A taxonomy of ornamentation styles linked to geographic and ethnic musical sources.",
+   "count": "500 musical dialects mapped to rhythmic ornament sets.",
+   "chairs": [
+    "musician_of_the_style"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R42",
+   "what": "The latency tolerance of the dance's rhythmic structure.",
+   "why": "If the mentor ignores how much a dancer can 'pull' the beat, the interaction feels robotic and musically illiterate to any experienced player.",
+   "fill": "A threshold measure for micro-rhythmic deviation allowed before the dance loses its character.",
+   "count": "1086 dances with defined rhythmic elasticity ranges.",
+   "chairs": [
+    "musician_of_the_style"
    ],
    "models": [
     "gemini-3.1-flash-lite"
@@ -169,39 +221,36 @@
     "waiting": 5,
     "sat": 1,
     "to_replace": false
+   },
+   "musician_of_the_style": {
+    "named": 4,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 4,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 14,
+    "named": 15,
     "confirmed": 4,
     "already_known": 6,
     "dismissed": 2,
-    "waiting": 2
+    "waiting": 3
    },
    "gemini-3.1-flash-lite": {
-    "named": 24,
+    "named": 27,
     "confirmed": 9,
     "already_known": 11,
     "dismissed": 1,
-    "waiting": 3
+    "waiting": 6
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "parent_of_a_small_child",
-   "model": "gemini-3.1-flash-lite",
-   "on": "2026-12-13",
-   "who": "A child development psychologist specializing in early childhood movement and attention spans."
-  },
-  {
-   "by": "kindergarten_teacher",
-   "model": "gemini-3.5-flash-lite",
-   "on": "2026-12-14",
-   "who": "A pediatric audiologist specializing in classroom noise exposure."
-  },
   {
    "by": "kindergarten_teacher",
    "model": "gemini-3.1-flash-lite",
@@ -261,6 +310,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-19",
    "who": "A village musician who plays for the dancers."
+  },
+  {
+   "by": "musician_of_the_style",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-20",
+   "who": "An instrument maker who understands how humidity and wood change the living tone of an ensemble."
+  },
+  {
+   "by": "musician_of_the_style",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-20",
+   "who": "An ethnomusicologist who specializes in the conservation of oral musical traditions."
   }
  ],
  "said_to_be_wrong": [
@@ -271,5 +332,5 @@
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

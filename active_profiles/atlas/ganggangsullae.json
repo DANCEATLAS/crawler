@@ -3,94 +3,142 @@
     "adaptations": {
       "children": {
         "avoid": [
-          "Stomping Roof Tile (safety risk)",
-          "Complex improvised lyrics"
+          "Unsupervised standing on backs during Giwa-bapgi",
+          "High-velocity pulling during rapid circular running"
         ],
-        "counts": "Simple 4-beat or 8-beat walking patterns.",
-        "duration_minutes": "10",
-        "game_version": "Focus on the 'Gatekeeper' and 'Catching the Mouse' games."
+        "counts": "Simplified 4-beat or 3-beat walking steps tied to chanting syllables.",
+        "duration_minutes": "15",
+        "game_version": "Focus primarily on the Gatekeeper Play archway game and gentle wonmu circle singing games."
       },
       "derived": true,
       "seniors": {
         "avoid": [
-          "Stomping Roof Tile game",
-          "High-knee running",
-          "Rapid spinning"
+          "Jumping or high-knee running",
+          "Giwa-bapgi back-walking",
+          "Sudden directional pivot turns"
         ],
-        "counts": "Focus on the 12/8 breath-based pulse.",
-        "seated_version": "Perform the call-and-response singing while swaying the upper body and mimicking hand-clapping rhythms.",
-        "standing_version": "Maintain the circle but replace the running phase with a steady, rhythmic walk.",
-        "tempo_and_range": "Keep the tempo at the jungmori (moderate) level; avoid the rapid jajinmori."
+        "counts": "Counted in repeating 3-beat or 6-beat jangdan breathing cycles.",
+        "seated_version": "Perform the circular handclasps from seated chairs in a ring, executing the upper-body torso swaying and heel-tap steps to the slow jinyangjo tempo without standing.",
+        "standing_version": "Gentle perimeter walking holding hands at slow-to-moderate tempo, eliminating the high-knee running and elevated roof-tile walking.",
+        "tempo_and_range": "Maintain a steady moderate tempo, avoiding rapid jajinmori acceleration and extreme spine bending."
       }
     },
     "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
+      "feedback_rules": [
+        {
+          "description": "Flag as error if the foot contacts toe-first during the slow walking wonmu phase instead of the heel touching down first.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        },
+        {
+          "description": "Flag as error if legs splay outward widely during the accelerated running phase.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        },
+        {
+          "description": "Flag as error if the handhold orientation is reversed, as the right hand back must be above and left palm above.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Wonmu Handclasp and Walking: Grasp neighboring hands with the back of the right hand facing upward and left palm facing upward, moving in a counterclockwise circle with the heel striking the ground first.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        },
+        {
+          "description": "High-Knee Running: Increase pace following the jangdan acceleration, lifting knees prominently while keeping legs narrowly spaced.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        },
+        {
+          "description": "Gatekeeper Play: Form an archway with the lead pair while succeeding participants pass through in succession before resetting the gate.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        },
+        {
+          "description": "Stomping Roof Tile (Giwa-bapgi): Maintain a stooped row with lowered heads to support a walking dancer stabilized by two hand-holders.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Sufficient hamstring flexibility and lower back stability to sustain stooped weight-bearing postures in Giwa-bapgi.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        },
+        {
+          "description": "Cardiovascular stamina to transition from slow walking to continuous high-knee running.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Large-group circular formation linking dozens of women in communal handclasps shifting between closed rings, spirals, and linear files.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        },
+        {
+          "description": "Call-and-response vocal leadership where a lead singer (maegineun-sori) trades verses against the collective choral refrain.",
+          "source": "https://en.wikipedia.org/wiki/Ganggangsullae"
+        }
+      ]
     },
     "movement_profile": {
-      "arms_and_hands": "Hands joined; right hand palm down (back of hand up), left hand palm up.",
-      "difficulty": "beginner",
-      "footwork": "Heel-to-toe walking in slow sections; high-kneed running in fast sections.",
-      "formation_and_space": "Circular rotation (counterclockwise), transitioning into spirals and straight lines.",
-      "hips_and_torso": "Rhythmic forward and backward swaying of the upper body.",
-      "levels_and_jumps": "Mostly ground-level; some games involve standing on others' waists.",
-      "partnering": "Group-based; hands are linked to form a continuous chain.",
-      "posture": "Upright but relaxed, slightly swaying with the rhythm of breathing.",
+      "arms_and_hands": "Handclasp with back of right hand facing upward and palm of left hand facing upward",
+      "difficulty": "intermediate",
+      "footwork": "Heel contacts the floor first during walking steps; knees lift high while legs remain gathered close together during running steps",
+      "formation_and_space": "Circle (wonmu) rotating in counterclockwise or clockwise directions, folding into spirals, nested rings, and parallel lines",
+      "hips_and_torso": "Rhythmic swaying forward and backward aligned with the breath-driven jangdan pulse",
+      "levels_and_jumps": "Level transitions between standing, stooped horizontal spine bases, and elevated walking atop dancers' waists; running steps with high knees",
+      "partnering": "Continuous hand-to-hand perimeter linkage across the entire circle; specialized three-person support in Stomping Roof Tile",
+      "posture": "Upright communal posture during walking and running; hinged bent back with lowered head when forming bases for tile walking",
       "signature_moves": [
         {
-          "description": "The primary counterclockwise circular spinning action.",
+          "description": "Counterclockwise rotating circular walking and running",
           "name": "Wonmu"
         },
         {
-          "description": "Dancers bend over in a line while one person walks across their backs.",
-          "name": "Stomping Roof Tile"
+          "description": "Stomping Roof Tile where dancers stoop in a line while one person walks across their lower backs",
+          "name": "Giwa-bapgi"
+        },
+        {
+          "description": "Paired dancers form hand arches for the remaining line to pass beneath sequentially",
+          "name": "Gatekeeper Play"
         }
       ],
-      "tempo_feel": "Progressive acceleration (accelerando) throughout the performance.",
-      "what_to_avoid": "Opening legs too wide during the running phase; breaking the hand-link during transitions."
+      "tempo_feel": "Continuous gradual escalation from stately and grounded to breathless and celebratory",
+      "what_to_avoid": "Do not widen legs excessively during the running phase; do not invert handhold positions; avoid unstable weight transfer during roof-tile walking"
     },
     "music_profile": {
       "instruments": [
         "Janggu (hourglass drum)",
         "Buk (barrel drum)",
-        "Vocals"
+        "A cappella female vocals"
       ],
-      "meter": "12/8 or 6/8 (typical of jangdan patterns)",
+      "meter": "Compound triple or cyclic jangdan metric structures",
       "mood_keywords": [
         "communal",
-        "celebratory",
-        "poignant",
-        "energetic"
+        "exhilarating",
+        "festive",
+        "lyrical",
+        "spirited"
       ],
-      "musical_form": "Strophic with accelerating tempo",
-      "reference_recordings": [
-        {
-          "artist": "National Gugak Center",
-          "title": "Ganggangsullae"
-        }
-      ],
-      "rhythm_pattern": "Jangdan (jinyangjo, jungmori, jajinmori)",
-      "sound_description": "The sound is defined by the absence of melodic instruments, relying on the rhythmic pulse of the janggu and the layered voices of women. It begins with a low, steady chant and builds into a high-energy, percussive vocal finale.",
-      "tempo_bpm": "40-160 (variable acceleration)",
-      "vocal_style": "Call and response (maegineun-sori and banneun-sori)"
+      "musical_form": "Call-and-response minyo stanzas followed by the continuous choral refrain 'ganggangsullae'",
+      "reference_recordings": [],
+      "rhythm_pattern": "Jangdan rhythmic cycles shifting across jinyangjo, jungmori, and jajinmori",
+      "sound_description": "Unaccompanied or drum-anchored female voices trading solo verses with a surging unison refrain of 'ganggangsullae'. The percussion relies on the rhythmic breathing of the janggu drum, steadily quickening from a low, measured step into an ecstatic, running cadence.",
+      "tempo_bpm": "Progressive acceleration from slow contemplative pulse to rapid allegro",
+      "vocal_style": "Responsorial folk singing (maegineun-sori lead call and banneun-sori group response)"
     },
     "teaching": {
       "basic_steps": [
-        "Wonmu: Form a circle and rotate counterclockwise.",
-        "Walking: Step forward placing the heel on the ground first.",
-        "Running: Increase speed, lifting knees high while keeping legs close together.",
-        "Call and Response: Lead singer chants a verse; group responds with 'Ganggangsullae'.",
-        "Game Interludes: Transition into mimetic shapes like 'tying herrings' or 'gatekeeper'."
+        "Wonmu handhold: Place back of right hand upward and left palm upward to clasp neighbors' hands in a continuous circle",
+        "Heel-lead walking: Step forward along the perimeter of the circle touching the heel to the ground first at jinyangjo tempo",
+        "Accelerated running: Transition into a running stride, raising knees high while keeping legs close together as tempo shifts to jajinmori",
+        "Gatekeeper formation: First two dancers form an overhead arch while following dancers pass under in a single file",
+        "Tile walking: Base dancers bend forward with lowered heads in a line while one dancer walks along their lower backs flanked by two hand-holders"
       ],
-      "formation": "Starts as a circle, transforms into spirals and lines, returns to a circle.",
-      "level_notes": "Beginners focus on the walking step and the refrain; advanced dancers lead the games and complex formations like the roof-tile walk.",
-      "rhythm": "Accelerating from slow (jinyangjo) to moderate (jungmori) to fast (jajinmori)."
+      "formation": "Counterclockwise and clockwise circular lines shifting into spirals, concentric circles, and linear rows",
+      "level_notes": "Accessible to beginners in basic walking and running circle formations; mimetic games like Giwa-bapgi require balance coordination and mutual weight support.",
+      "rhythm": "Progressive jangdan cycle accelerating from slow jinyangjo to moderate jungmori to fast jajinmori"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ba51827f3335ec988d0197e0dca3a71cf565bd10c067969cdfc6272341287562",
+  "fingerprint": "c30de4352dce09081d96baa089582172f5e809f278ea4f6b3cd19be3e83579ff",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -98,8 +146,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the specific safety protocols or physical requirements for the 'Stomping Roof Tile' (Giwa-bapgi) movement? Evidence needed: https://en.wikipedia.org/wiki/Ganggangsullae"
+      "Investigate: What is the standard pedagogical count structure for transitions between wonmu circles, spirals, and line formations in elementary school curricula? Evidence needed: Curriculum standards and lesson plans published by the Korean Ministry of Education for general music classes."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -115,7 +162,7 @@
     ],
     "video": [
       "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: How exactly is the transition from 'walking' to 'running' footwork handled in the transition between jungmori and jajinmori tempos? Evidence needed: https://en.wikipedia.org/wiki/Ganggangsullae"
+      "Investigate: What are the exact weight distribution techniques and foot placement protocols used during Giwa-bapgi to prevent spinal injury to the base dancers? Evidence needed: Instructional video or pedagogical manual from the National Intangible Heritage Center of Korea documenting Giwa-bapgi mechanics."
     ]
   },
   "id": "atlas:ganggangsullae",
@@ -129,21 +176,21 @@
   "open_questions": [
     {
       "domain": "video",
-      "id": "76d6507bf8c6ed57",
-      "next_evidence": "https://en.wikipedia.org/wiki/Ganggangsullae",
-      "question": "How exactly is the transition from 'walking' to 'running' footwork handled in the transition between jungmori and jajinmori tempos?",
+      "id": "8ff0e3b00d3ff7f3",
+      "next_evidence": "Instructional video or pedagogical manual from the National Intangible Heritage Center of Korea documenting Giwa-bapgi mechanics.",
+      "question": "What are the exact weight distribution techniques and foot placement protocols used during Giwa-bapgi to prevent spinal injury to the base dancers?",
       "source": "https://en.wikipedia.org/wiki/Ganggangsullae",
       "status": "candidate_unreviewed",
-      "why_needed": "The sources describe the footwork for each but not the mechanical transition, which is critical for interactive teaching."
+      "why_needed": "Interactive teaching platforms need precise biomechanical guidelines before instructing users on multi-person weight-bearing stunts."
     },
     {
       "domain": "research",
-      "id": "2b57f1671d2270b6",
-      "next_evidence": "https://en.wikipedia.org/wiki/Ganggangsullae",
-      "question": "What are the specific safety protocols or physical requirements for the 'Stomping Roof Tile' (Giwa-bapgi) movement?",
-      "source": "https://en.wikipedia.org/wiki/Ganggangsullae",
+      "id": "d3351f26d970b56c",
+      "next_evidence": "Curriculum standards and lesson plans published by the Korean Ministry of Education for general music classes.",
+      "question": "What is the standard pedagogical count structure for transitions between wonmu circles, spirals, and line formations in elementary school curricula?",
+      "source": "https://es.wikipedia.org/wiki/Ganggangsullae",
       "status": "candidate_unreviewed",
-      "why_needed": "This move involves a person walking on others' backs/waists; precise instructions are needed to prevent injury in a learning environment."
+      "why_needed": "Automated pose tracking and rhythm systems require metric counts to time spatial shifts accurately."
     }
   ],
   "research_file": "research_results/ganggangsullae.json",

@@ -1,0 +1,143 @@
+{
+ "slug": "isukuti",
+ "version": 4,
+ "fingerprint": "2a9842617d0ac2de",
+ "asked_at": "2026-12-20T17:54:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Idakho",
+   "kind": "encyclopedia",
+   "chars": 3021
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Isukuti",
+   "kind": "encyclopedia",
+   "chars": 2372
+  },
+  {
+   "url": "https://ich.unesco.org/en/USL/00981",
+   "kind": "register",
+   "chars": 1458
+  },
+  {
+   "url": "https://shs.hal.science/halshs-01206441v1",
+   "kind": "study",
+   "chars": 619,
+   "index": "hal",
+   "title": "Bomas of Kenya : local dances put to the test of the national stage"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "La danse traditionnelle Isukuti est une pratique kenyane des communautés Isukha et Idakho qui vivent dans l'ouest de ce pays.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Isukuti",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/USL/00981",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "The Isukuti dance is a traditional celebratory performance practised among the Isukha and Idakho communities of Western Kenya."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Isukuti dance is a traditional celebratory performance practised among the Isukha and Idakho communities of Western Kenya.",
+   "stands_on": "https://ich.unesco.org/en/USL/00981",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Isukuti",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "La danse traditionnelle Isukuti est une pratique kenyane des communautés Isukha et Idakho qui vivent dans l'ouest de ce pays."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Isukuti drums are played in sets of three—big, medium and small—accompanied by an antelope horn and metal rattles.",
+   "stands_on": "https://ich.unesco.org/en/USL/00981",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Isukuti",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Le nom de cette danse provient de celui des tambours qui se déclinent en trois tailles. D'autres instruments sont les hochets en métal et une corne d'antilope."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers are arranged in separate rows for men and women.",
+   "stands_on": "https://ich.unesco.org/en/USL/00981",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Isukuti",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Les hommes et les femmes dansent au sein de deux rangées distinctes, une par genre."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mwitakho and his brother Mwisukha are widely believed to have founded the Idakho and Isukha subtribes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Idakho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Many tradition bearers are elderly and lack successors to pass on their knowledge.",
+   "stands_on": "https://ich.unesco.org/en/USL/00981",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Isukuti",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Les connaissance relatives à cette danse sont principalement détenues par des personnes âgées, qui au sein des jeunes générations trouvent des successeurs avec peine."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 5,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Isukuti",
+   "quote": "La danse traditionnelle Isukuti est une pratique kenyane des communautés Isukha et Idakho qui vivent dans l'ouest de ce pays.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

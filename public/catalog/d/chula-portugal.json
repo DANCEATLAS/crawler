@@ -36,7 +36,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chula_(music)",
   "wikidata_qid": "Q5116077",
   "unesco": false,
-  "hero_video_youtube_id": "9dWsPl3VjGE",
+  "hero_video_youtube_id": "qqrKpRFnvLE",
+  "video_stack": [
+   {
+    "youtube_id": "qqrKpRFnvLE",
+    "role": "hero",
+    "title": "Passo do Bico - Leonardo Brizolla | CHULA GAÚCHA",
+    "channel": "Mestre Chula",
+    "hd": true
+   },
+   {
+    "youtube_id": "uQBfCZsn07E",
+    "role": "rendition",
+    "title": "Sirasa Dancing Stars Season 2 - 2008-09-13 Part 03 - Chula & Sahan",
+    "channel": "ElaKiriSDS",
+    "hd": false
+   },
+   {
+    "youtube_id": "VzqtBBuI4t8",
+    "role": "rendition",
+    "title": "Zin114 | CHULA Y ELEGANTE | REGGATONE Zumba Dance Fitness Choreography Zincommunity",
+    "channel": "Zumba With Pawan",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -50,13 +73,11 @@
   "profile_long": "The chula exists as a diverse set of cultural expressions connected by name and historical lineage, though the specific execution varies significantly by geography. In its Portuguese origin, the dance is native to the Upper Douro region. It is characterized by a specific rhythmic structure marked by a bass drum, a triangle, and cymbals, often accompanied by a musical ensemble featuring violins, violas, accordions, and percussion. This tradition is recognized for its influence on the emergence of samba rhythms and the Gaucho dance styles found in Brazil.\n\nIn Bahia, Brazil, specifically within Santo Amaro da Purificação and surrounding areas, the chula is an expression of African-Brazilian culture. It functions as a style of samba performed during dance festivals, emphasizing short steps and cyclical movements. The music in this region is defined by strong drum rhythms and a call-and-response vocal or instrumental structure, typically featuring guitars or violas.\n\nIn the state of Rio Grande do Sul, the chula takes on a competitive, masculine form. It is a challenge dance where a four-foot wooden stick, known as a spear, is placed on the floor. Dancers perform tapping steps back and forth across the spear to the sound of accordions. The challenge requires the second dancer to replicate the sequence performed by the first, often increasing the complexity of the movements. Failure to repeat the steps or touching the spear results in a loss. While historically significant, the dance is now primarily performed in folk music festivals and rodeos. Because the sources provide limited technical descriptions for the Portuguese and Bahian variants, the specific footwork and spatial patterns for those versions remain largely undocumented in this profile.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-07T17:39:57Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-20T17:00:27Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "samba"
@@ -210,12 +231,24 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Chula ENART 23.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Chula_ENART_23.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Saturnalia0 / Wikimedia Commons / CC0",
+    "description": "Gaúchos dançando chula na ENART 2023",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChula_ENART_23.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-19T16:49:11Z",
   "qc_score": 9.3
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -247,10 +280,6 @@
     "label": "ordered basic steps or a lesson ladder"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -260,11 +289,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/chula-portugal.json"
  },
- "fingerprint": "1b3aadb3396466f1",
- "updated": "2026-12-19"
+ "fingerprint": "306f5dde73912b74",
+ "updated": "2026-12-20"
 }

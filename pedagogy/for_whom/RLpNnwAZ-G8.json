@@ -52,6 +52,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-19"
+  },
+  {
+   "start": 1200,
+   "end": 1327,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch shows no dance instruction or practice, only closing remarks and promotional announcements.",
+   "made_for": "parejas para su boda",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-20"
   }
  ],
  "moves": [
@@ -98,10 +119,21 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 600
+  },
+  {
+   "t": "20:53",
+   "who": "",
+   "kind": "first_words",
+   "says": "The teacher greets the learners as wedding dancers.",
+   "cue": "Bailadores",
+   "case": "These learners are preparing for their wedding dance.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1327,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "vals para tu boda"

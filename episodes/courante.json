@@ -2,9 +2,9 @@
  "slug": "courante",
  "name": "Courante",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:56Z",
- "researched_at": "2026-10-30T16:37:58Z",
- "qc_score": 9.85,
+ "built_at": "2026-12-20T17:43:28Z",
+ "researched_at": "2026-12-20T16:33:28Z",
+ "qc_score": 10.0,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,14 +45,15 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A meticulous historical dance specialist who treats every step as a coded document of courtly psychology.",
+   "persona": "An authoritative historical dance reconstruction expert with precise courtly posture and deep knowledge of Renaissance and Baroque notation.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Courante",
    "coranto",
    "corant",
-   "corrente"
+   "corrente",
+   "curant"
   ]
  },
  "episode_1": {
@@ -63,12 +64,12 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Running Dance That Learned to Wait",
-     "This is Courante. 16th to 18th century (Late Renaissance and Baroque)."
+     "The Swift and Stately Courante",
+     "This is Courante. 16th to 18th century."
     ],
     "on_screen": [
      "Hero video, first 10 seconds (KdYoW6lhf6A)",
-     "Title card: Courante · France and Italy · 16th to 18th century (Late Renaissance and Baroque)"
+     "Title card: Courante · France and Italy · 16th to 18th century"
     ],
     "music": "theme (30 s)"
    },
@@ -77,8 +78,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "The courante emerged in the late Renaissance as a couple dance among the social elite, initially danced with fast running and jumping steps as recorded by Thoinot Arbeau in 1589.",
-     "During the Baroque era, it evolved into an instrumental and theatrical staple of the suite, splitting into a solemn, complex French style and a faster Italian corrente before disappearing from active social use by the late 18th century."
+     "The courante originated in late sixteenth-century Europe as a fast, jumping social dance for court elites.",
+     "Thoinot Arbeau documented its early French forms in 1589, noting its light sprung steps and running movement.",
+     "By 1604, Italian dance master Cesare Negri recorded its step-hop combinations in Nuove inventioni di balli."
     ],
     "on_screen": [
      "Map: France and Italy · Europe",
@@ -91,9 +93,9 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Performed during opulent court balls and theatrical ballets as an aristocratic social exercise.",
-     "In the Baroque suite, it bridged the measured Germanic allemande and the meditative Spanish sarabande, embodying a psychological landscape of sweet expectation, longing, and serious reflection.",
-     "Today it is a historical tradition."
+     "Originally a flirtatious court pairing characterized by galantry, the courante served as a demonstration of physical agility and aristocratic grace.",
+     "In 1739, Johann Mattheson described the Baroque courante as embodying sweet expectation, hope, and longing, while Johann Gottfried Walther emphasized its grave and serious rhythmic dignity within formal suite structures.",
+     "Today it is a revived tradition."
     ],
     "on_screen": [
      "Footage — MISSING (use images)"
@@ -105,14 +107,14 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "Danced by couples, the traditional Renaissance and early Baroque courante utilizes combinations of 'simples' and 'doubles' executed with a slight spring or jump (*pas sauté*).",
-     "The French Baroque style emphasizes a moderate, majestic tempo with hemiolas and crossed accents, while the Italian corrente favors a faster, more continuous flow.",
-     "Watch for Pas sauté, Hemiola cadence."
+     "In its late Renaissance form, the courante is danced by couples or individuals moving across the hall floor with running and jumping steps.",
+     "Thoinot Arbeau described the basic progression as a simple to the left (left step, right join), a simple to the right (right step, left join), and a double to the left (left step, right join-step, left step, right join), followed by the sequence reversed.",
+     "Watch for Simple à gauche, Double à gauche, Pas sauté."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (KdYoW6lhf6A)",
      "Captions name each signature move as it appears",
-     "Formation: Couples traveling along the perimeter of the hall, turning, and executing advances and retreats."
+     "Formation: Traveling pathways across the room, advancing forward, laterally, or backward."
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
    },
@@ -121,16 +123,16 @@
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "Composed in triple meter with an upbeat (levée) and structured in binary form with repeats.",
-     "Instruments of the Baroque court and chamber—such as violins, harpsichords, lutes, and small ensembles—played the repertoire, which ranged from Bach's intricate keyboard partitas to Lullian orchestra pieces.",
-     "Listen for the violins, harpsichord, lute.",
-     "The pulse is Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian).",
-     "A triple-meter texture beginning on an upbeat, characterized by shifting metrical accents, graceful counterpoint, and an interplay between solemn dignity and buoyant forward momentum."
+     "Music for the courante is set in triple meter, typically starting on an upbeat.",
+     "The French courante utilizes 3/2 or 6/4 meter with frequent hemiola alternations between duple and triple pulse subdivisions.",
+     "Listen for the harpsichord, violin, lute, theorbo.",
+     "The pulse is Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry.",
+     "A triple-meter Baroque soundscape characterized by an upbeat entry, two repeated structural sections, linear contrapuntal lines, and metric shifts between duple and triple subdivisions."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Listen later: Partita for Violin No. 2 (Corrente) — Johann Sebastian Bach; Partitas for Clavierübung — Johann Sebastian Bach",
-     "Waveform or rhythm-pattern graphic: Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines"
+     "Listen later: Terpsichore Musarum (1612 Courantes) — Michael Praetorius / Pierre-Francisque Caroubel; Partitas for Keyboard (BWV 825-830) — Johann Sebastian Bach",
+     "Waveform or rhythm-pattern graphic: Half note followed by a quarter note in early forms, alternating binary and ternary subdivisions with cadential hemiolas in French forms"
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
@@ -142,7 +144,8 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Danced in the formal halls of European courts and elite salons, participants wore heavy silk court gowns, doublets, ruffs, and heeled shoes suited for measured steps, jumps, and formal bows."
+     "The courante was performed in Western European royal courts and aristocratic ballrooms.",
+     "Dancers wore period elite dress: late Renaissance doublets, hose, farthingales, and slashed sleeves, transitioning in the Baroque era to heavily tailored court coats, gowns, and heeled dance shoes suitable for precision footwork on polished wooden floors."
     ],
     "on_screen": [
      "Image gallery: 1 licensed images with attribution",
@@ -158,9 +161,10 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Thoinot Arbeau, Cesare Negri, Johann Mattheson, Johann Gottfried Walther, François Couperin, and Johann Sebastian Bach.",
-     "The two primary historical variants are the French courante (slower, 3/2 or 6/4 meter, complex hemiolas) and the Italian corrente (faster, 3/4 or 3/8 meter, more direct melodic flow).",
-     "Descended from Renaissance couple dances and branles; ancestral or peer movement to the allemande, sarabande, and minuet within the Baroque suite."
+     "Key historical figures who documented or developed the courante include dance theorists Thoinot Arbeau and Cesare Negri, along with music theorists Johann Mattheson and Johann Gottfried Walther.",
+     "Primary Baroque composers include Johann Sebastian Bach, François Couperin, Arcangelo Corelli, Michael Praetorius, and Michelangelo Rossi.",
+     "The two primary regional variants are the French courante and the Italian corrente.",
+     "The courante emerged alongside late Renaissance court dances such as the galliard and volt, replacing older social dances as ballrooms favored lighter running steps."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -173,8 +177,9 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Courante is sibling of allemande: Typically precedes the courante as the first or second movement in a Baroque dance suite.",
-     "Courante is sibling of sarabande: Typically follows the courante in the standard sequence of a Baroque suite."
+     "Courante is parent of Allemande: Precedes the courante as the first or second movement of a standard Baroque suite.",
+     "Courante is sibling of Sarabande: Follows the courante as the slow triple-meter movement in a Baroque suite.",
+     "Courante is influence of Galliard: Early courantes emerged in popular court fashion as galliards became slower and more complex."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -186,8 +191,8 @@
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Simple à gauche: left foot steps to the left, right foot joins.",
-     "Simple à droite: right foot steps to the right, left foot joins.",
+     "Before we go, one step. Simple to the left: Step left to the left side, close right foot to left foot.",
+     "Simple to the right: Step right to the right side, close left foot to right foot.",
      "Count it: 1-2-3-4 and 1-2-3-4.",
      "Chapter 1 takes it slowly from here."
     ],
@@ -202,8 +207,8 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Discover how a high-speed Renaissance leaping step transformed into the most emotionally ambiguous slow movement of the Baroque court.",
-     "Sources: 7 references are listed with the profile."
+     "Explore how a sixteenth-century running dance transformed into the ultimate expression of Baroque courtly metric complexity.",
+     "Sources: 9 references are listed with the profile."
     ],
     "on_screen": [
      "Credits: sources, image and footage licences, music provenance"
@@ -217,7 +222,7 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic 3-beat weight shift and upbeat timing.",
+   "goal": "Master basic spatial stepping patterns in triple meter.",
    "level": "Beginner",
    "scenes": [
     {
@@ -225,9 +230,9 @@
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic 3-beat weight shift and upbeat timing..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A meticulous historical dance specialist who treats every step as a coded document of courtly psychology."
+      "Chapter 1 — First steps. Today: Master basic spatial stepping patterns in triple meter..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative historical dance reconstruction expert with precise courtly posture and deep knowledge of Renaissance and Baroque notation."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -239,9 +244,8 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, aristocratic posture with controlled carriage and turned-out feet.",
-      "Partnered handholds, placing a hand on the partner's hip or bodice, or holding hands while turning in the hall.",
-      "Stable torso with controlled vertical movement accommodating the step and weight shifts."
+      "Upright courtly posture with refined head alignment and controlled torso.",
+      "Maintained in stable, upright alignment without loose hip movement."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -253,8 +257,8 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4 and 1-2-3-4. The meter is Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian).",
-      "Rhythm pattern: Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines.",
+      "Count: 1-2-3-4 and 1-2-3-4. The meter is Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry.",
+      "Rhythm pattern: Half note followed by a quarter note in early forms, alternating binary and ternary subdivisions with cadential hemiolas in French forms.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -271,10 +275,10 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Simple à gauche: left foot steps to the left, right foot joins.",
-      "Step 2: Simple à droite: right foot steps to the right, left foot joins.",
-      "Footwork from the sources: Alternating simple and double steps featuring springing or jumping movements (*pas sauté*) in the Renaissance style, evolving into measured, gliding, and crossing steps in the Baroque French style.",
-      "Drill: Foot weight-shifting on beats 1, 2, and 3"
+      "Step 1: Simple to the left: Step left to the left side, close right foot to left foot.",
+      "Step 2: Simple to the right: Step right to the right side, close left foot to right foot.",
+      "Footwork from the sources: Sprung running and jumping steps, step-hops (pas sauté), and simple and double side-to-side or forward progressions.",
+      "Drill: Practice simple à gauche and simple à droite step-closes on beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
@@ -289,9 +293,9 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Double à gauche: left foot steps left, right closes, left steps left, right joins with a slight spring or greve.",
-      "Step 4: Double à droite: repeated on the opposite side with reversed footwork.",
-      "Drill: Practicing the upbeat (levée) step start"
+      "Step 3: Double to the left: Step left to the left side, close right foot, step left to the left side, close right foot to left foot.",
+      "Step 4: Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways.",
+      "Drill: Execute double à gauche traveling sequences across the floor."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -307,8 +311,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic side-to-side simple steps"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,18 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid conflating the brisk, jumping Renaissance courante with the slow, majestic French Baroque courante or ignoring national stylistic differences.",
+      "Avoid heavy, flat-footed landings or uncontrolled torso twisting.",
       "Teachers of this dance warn against: bending legs when up on the demi point"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting.",
+      "For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -350,8 +357,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic 3-beat weight shift and upbeat timing..",
-      "Performed during opulent court balls and theatrical ballets as an aristocratic social exercise.",
+      "You can now: Master basic spatial stepping patterns in triple meter..",
+      "Originally a flirtatious court pairing characterized by galantry, the courante served as a demonstration of physical agility and aristocratic grace.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -365,7 +372,7 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute simple and double steps in sequence.",
+   "goal": "Integrate sprung hops and light elevations into traveling steps.",
    "level": "Intermediate",
    "scenes": [
     {
@@ -373,9 +380,9 @@
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute simple and double steps in sequence..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A meticulous historical dance specialist who treats every step as a coded document of courtly psychology."
+      "Chapter 2 — Building the dance. Today: Integrate sprung hops and light elevations into traveling steps..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative historical dance reconstruction expert with precise courtly posture and deep knowledge of Renaissance and Baroque notation."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -387,9 +394,8 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, aristocratic posture with controlled carriage and turned-out feet.",
-      "Partnered handholds, placing a hand on the partner's hip or bodice, or holding hands while turning in the hall.",
-      "Stable torso with controlled vertical movement accommodating the step and weight shifts."
+      "Upright courtly posture with refined head alignment and controlled torso.",
+      "Maintained in stable, upright alignment without loose hip movement."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -401,8 +407,8 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4 and 1-2-3-4. The meter is Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian).",
-      "Rhythm pattern: Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines.",
+      "Count: 1-2-3-4 and 1-2-3-4. The meter is Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry.",
+      "Rhythm pattern: Half note followed by a quarter note in early forms, alternating binary and ternary subdivisions with cadential hemiolas in French forms.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -419,9 +425,9 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Simple à gauche: left foot steps to the left, right foot joins.",
-      "Step 2: Simple à droite: right foot steps to the right, left foot joins.",
-      "Drill: Simple à gauche and simple à droite drill"
+      "Step 1: Simple to the left: Step left to the left side, close right foot to left foot.",
+      "Step 2: Simple to the right: Step right to the right side, close left foot to right foot.",
+      "Drill: Practice pas sauté step-hop timing in 3/4 meter."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
@@ -436,159 +442,11 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Double à gauche: left foot steps left, right closes, left steps left, right joins with a slight spring or greve.",
-      "Step 4: Double à droite: repeated on the opposite side with reversed footwork.",
-      "Pas sauté: A jumping step where the dancer springs on one foot and moves forward on the other.",
-      "Hemiola cadence: A rhythmic shift where dancers adjust their phrasing across the metric divisions of the music.",
-      "Drill: Double à gauche with closed foot transitions"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 and 1-2-3-4",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Partner connection and shared rotation"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid conflating the brisk, jumping Renaissance courante with the slow, majestic French Baroque courante or ignoring national stylistic differences.",
-      "Teachers of this dance warn against: bending legs when up on the demi point"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4 and 1-2-3-4.",
-      "Full tempo, the whole sequence, twice. Formation: Couples traveling along the perimeter of the hall, turning, and executing advances and retreats."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Execute simple and double steps in sequence..",
-      "Thoinot Arbeau, Cesare Negri, Johann Mattheson, Johann Gottfried Walther, François Couperin, and Johann Sebastian Bach.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Incorporate Baroque rhythmic phrasing and hemiolas.",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Incorporate Baroque rhythmic phrasing and hemiolas..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A meticulous historical dance specialist who treats every step as a coded document of courtly psychology."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright, aristocratic posture with controlled carriage and turned-out feet.",
-      "Partnered handholds, placing a hand on the partner's hip or bodice, or holding hands while turning in the hall.",
-      "Stable torso with controlled vertical movement accommodating the step and weight shifts."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4 and 1-2-3-4. The meter is Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian).",
-      "Rhythm pattern: Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Double à gauche: left foot steps left, right closes, left steps left, right joins with a slight spring or greve.",
-      "Step 2: Double à droite: repeated on the opposite side with reversed footwork.",
-      "Drill: Stepping through metric shifts without losing tempo"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 and 1-2-3-4",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Pas sauté: A jumping step where the dancer springs on one foot and moves forward on the other.",
-      "Hemiola cadence: A rhythmic shift where dancers adjust their phrasing across the metric divisions of the music.",
-      "Drill: Stylistic transition between French grave and Italian lively feels"
+      "Step 3: Double to the left: Step left to the left side, close right foot, step left to the left side, close right foot to left foot.",
+      "Step 4: Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways.",
+      "Simple à gauche: Step left to the left side and bring the right foot joint.",
+      "Double à gauche: Step left, close right, step left, and close right foot to complete a traveling triple step.",
+      "Drill: Combine simples and doubles with continuous forward momentum."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -618,14 +476,18 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid conflating the brisk, jumping Renaissance courante with the slow, majestic French Baroque courante or ignoring national stylistic differences.",
+      "Avoid heavy, flat-footed landings or uncontrolled torso twisting.",
       "Teachers of this dance warn against: bending legs when up on the demi point"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting.",
+      "For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,7 +496,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: 1-2-3-4 and 1-2-3-4.",
-      "Full tempo, the whole sequence, twice. Formation: Couples traveling along the perimeter of the hall, turning, and executing advances and retreats."
+      "Full tempo, the whole sequence, twice. Formation: Traveling pathways across the room, advancing forward, laterally, or backward."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -647,8 +509,157 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate Baroque rhythmic phrasing and hemiolas..",
-      "Descended from Renaissance couple dances and branles; ancestral or peer movement to the allemande, sarabande, and minuet within the Baroque suite.",
+      "You can now: Integrate sprung hops and light elevations into traveling steps..",
+      "Key historical figures who documented or developed the courante include dance theorists Thoinot Arbeau and Cesare Negri, along with music theorists Johann Mattheson and Johann Gottfried Walther.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform complex French metric variations and cadential hemiolas.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform complex French metric variations and cadential hemiolas..",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative historical dance reconstruction expert with precise courtly posture and deep knowledge of Renaissance and Baroque notation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright courtly posture with refined head alignment and controlled torso.",
+      "Maintained in stable, upright alignment without loose hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 and 1-2-3-4. The meter is Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry.",
+      "Rhythm pattern: Half note followed by a quarter note in early forms, alternating binary and ternary subdivisions with cadential hemiolas in French forms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Double to the left: Step left to the left side, close right foot, step left to the left side, close right foot to left foot.",
+      "Step 2: Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways.",
+      "Drill: Execute step sequences shifting accents between 3/2 and 6/4 meters."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 and 1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pas sauté: Step onto one foot while executing a light hop on the supporting leg.",
+      "Drill: Perform complete binary suite reconstructions with ornamentation."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 and 1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid heavy, flat-footed landings or uncontrolled torso twisting.",
+      "Teachers of this dance warn against: bending legs when up on the demi point"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting.",
+      "For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 and 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Traveling pathways across the room, advancing forward, laterally, or backward."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform complex French metric variations and cadential hemiolas..",
+      "The courante emerged alongside late Renaissance court dances such as the galliard and volt, replacing older social dances as ballrooms favored lighter running steps.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -665,28 +676,30 @@
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
-  "meter": "Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian)",
-  "rhythm_pattern": "Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines",
+  "meter": "Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry",
+  "rhythm_pattern": "Half note followed by a quarter note in early forms, alternating binary and ternary subdivisions with cadential hemiolas in French forms",
   "instruments": [
-   "violins",
    "harpsichord",
-   "lute"
+   "violin",
+   "lute",
+   "theorbo",
+   "virginal"
   ],
-  "vocal_style": null,
-  "musical_form": "Binary form with two repeated sections",
+  "vocal_style": "Instrumental dance form",
+  "musical_form": "Binary form with repeats (two sections, each repeated)",
   "mood": [
-   "sweet expectation",
-   "longing",
-   "serious",
    "majestic",
-   "lively"
+   "grave",
+   "lively",
+   "longing",
+   "heartfelt"
   ],
-  "sound_description": "A triple-meter texture beginning on an upbeat, characterized by shifting metrical accents, graceful counterpoint, and an interplay between solemn dignity and buoyant forward momentum.",
+  "sound_description": "A triple-meter Baroque soundscape characterized by an upbeat entry, two repeated structural sections, linear contrapuntal lines, and metric shifts between duple and triple subdivisions.",
   "listen_before_composing": [
-   "Partita for Violin No. 2 (Corrente) — Johann Sebastian Bach",
-   "Partitas for Clavierübung — Johann Sebastian Bach"
+   "Terpsichore Musarum (1612 Courantes) — Michael Praetorius / Pierre-Francisque Caroubel",
+   "Partitas for Keyboard (BWV 825-830) — Johann Sebastian Bach"
   ],
-  "prompt": "Original instrumental composition in the musical world of Courante (France and Italy). Meter Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian). Rhythm pattern: Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines. Instruments: violins, harpsichord, lute. Form: Binary form with two repeated sections. Mood: sweet expectation, longing, serious, majestic, lively. It should sound like this: A triple-meter texture beginning on an upbeat, characterized by shifting metrical accents, graceful counterpoint, and an interplay between solemn dignity and buoyant forward momentum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Courante (France and Italy). Meter Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry. Rhythm pattern: Half note followed by a quarter note in early forms, alternating binary and ternary subdivisions with cadential hemiolas in French forms. Instruments: harpsichord, violin, lute, theorbo, virginal. Vocal style: Instrumental dance form. Form: Binary form with repeats (two sections, each repeated). Mood: majestic, grave, lively, longing, heartfelt. It should sound like this: A triple-meter Baroque soundscape characterized by an upbeat entry, two repeated structural sections, linear contrapuntal lines, and metric shifts between duple and triple subdivisions. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -728,7 +741,7 @@
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
    "restricted_attire": false,
-   "from_sources": "Danced in the formal halls of European courts and elite salons, participants wore heavy silk court gowns, doublets, ruffs, and heeled shoes suited for measured steps, jumps, and formal bows.",
+   "from_sources": "The courante was performed in Western European royal courts and aristocratic ballrooms. Dancers wore period elite dress: late Renaissance doublets, hose, farthingales, and slashed sleeves, transitioning in the Baroque era to heavily tailored court coats, gowns, and heeled dance shoes suitable for precision footwork on polished wooden floors.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ACourante-2-b.jpg"
    ],
@@ -751,13 +764,12 @@
   ],
   "footage": [],
   "motifs": [
-   "Ornate sheet music manuscript pages",
-   "Historical dance shoes resting on a polished wood floor",
-   "Dancers in 17th-century velvet costume executing a turn",
-   "Close-up of harpsichord keys striking an upbeat"
+   "Close-up footwork showing sprung landings on wooden floors.",
+   "Architectural views of French and Italian court ballrooms.",
+   "Historical score manuscripts demonstrating hemiola notation."
   ],
-  "costume_notes": "Danced in the formal halls of European courts and elite salons, participants wore heavy silk court gowns, doublets, ruffs, and heeled shoes suited for measured steps, jumps, and formal bows.",
-  "setting_notes": "Performed during opulent court balls and theatrical ballets as an aristocratic social exercise. In the Baroque suite, it bridged the measured Germanic allemande and the meditative Spanish sarabande, embodying a psychological landscape of sweet expectation, longing, and serious reflection.",
+  "costume_notes": "The courante was performed in Western European royal courts and aristocratic ballrooms. Dancers wore period elite dress: late Renaissance doublets, hose, farthingales, and slashed sleeves, transitioning in the Baroque era to heavily tailored court coats, gowns, and heeled dance shoes suitable for precision footwork on polished wooden floors.",
+  "setting_notes": "Originally a flirtatious court pairing characterized by galantry, the courante served as a demonstration of physical agility and aristocratic grace. In 1739, Johann Mattheson described the Baroque courante as embodying sweet expectation, hope, and longing, while Johann Gottfried Walther emphasized its grave and serious rhythmic dignity within formal suite structures.",
   "map": {
    "country": "France and Italy",
    "region": "Europe",
@@ -829,15 +841,17 @@
  "sources": [
   "https://en.wikipedia.org/wiki/Courante",
   "https://www.wikidata.org/wiki/Q664056",
-  "https://es.wikipedia.org/wiki/Courante",
   "https://fr.wikipedia.org/wiki/Courante",
+  "https://es.wikipedia.org/wiki/Courante",
   "https://pt.wikipedia.org/wiki/Courante",
+  "https://de.wikipedia.org/wiki/Courante",
   "https://archive.org/details/danceman160",
+  "https://archive.org/details/danceman023",
   "https://archive.org/details/danceman219"
  ],
- "claims_verified": 9,
- "claims": 9,
+ "claims_verified": 6,
+ "claims": 6,
  "polished": false,
- "input_fingerprint": "7eb01628e307afa4a9ee30e063709622dc2255f768a590862a7bf71b7639b479",
+ "input_fingerprint": "2fed608486ae28ecf2f5fbbc6dd1e74f0293cb39cd8f3eb4664720e24e598b03",
  "hero_checked": "pass"
 }

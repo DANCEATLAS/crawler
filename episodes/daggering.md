@@ -1,8 +1,8 @@
 # Daggering — episode pack
 
-*Status: draft · built 2026-12-19 · judge 7.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 7.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Was Banned: Daggering
 NARRATION: This is Daggering. 21st century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (XeiF9VBZi5E)
 ON SCREEN: Title card: Daggering · Jamaica · 21st century
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Crotch-to-buttocks contact.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (XeiF9VBZi5E)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
@@ -275,7 +275,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'XeiF9VBZi5E', 'checked_by_vision_model': False, 'title': 'Daggering twerking and wine girls plus dirty dancing at the nothing hill carnival 2023|amazing fire🔥'}
 Images: 0 licensed
 Footage: jamaican daggering shelly belly — https://archive.org/details/y-2mate.is-yaga-saga-raga-shelly-belly-dhq-aga-dancing-behind-the-scene-yp-svsco
 Motifs: Dancehall posters, Radio broadcast equipment, Archive footage of dancehall crowds
@@ -285,7 +285,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 78 tutorial(s) of the african-diaspora family studied · videos studied: 78
+Source: 80 tutorial(s) of the african-diaspora family studied · videos studied: 80
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: 1-2-3; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; bend your knees; flexin de rodillas; movimiento de cadera; lado lado

@@ -1,0 +1,118 @@
+{
+ "youtube_id": "CNu11hCBMFo",
+ "slug": "zaouli-cote-divoire",
+ "dance": "Zaouli",
+ "title": "Zaouli - Choreo Class with Akosua Akoto",
+ "channel": "Akosua Akoto",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-20T17:22:11Z",
+ "url": "https://www.youtube.com/watch?v=CNu11hCBMFo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates choreography with high energy and calls out repetitions to guide the class. She combines full-speed demonstrations with group follow-along practice.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher sets up and counts in the students"
+   },
+   {
+    "t": "0:04",
+    "segment": "follow_along",
+    "note": "Teacher leads students through fast footwork and arm movements"
+   },
+   {
+    "t": "0:45",
+    "segment": "recap",
+    "note": "Teacher pauses and demonstrates a variation from the back view"
+   },
+   {
+    "t": "1:01",
+    "segment": "follow_along",
+    "note": "Class repeats the sequence facing backwards"
+   },
+   {
+    "t": "1:29",
+    "segment": "music_practice",
+    "note": "Group dances through the routine together"
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "One more",
+   "Double it up"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Zaouli footwork",
+    "counts": "1-2-3-4",
+    "description": ""
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Repeating sections facing different directions",
+    "Counting aloud with the students"
+   ],
+   "what_hinders": [
+    "Fast initial tempo without a slow breakdown"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:46",
+    "text": "One more time."
+   },
+   {
+    "t": "1:16",
+    "text": "Double it up."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 4,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "Teacher leads group in rapid footwork while holding flywhisks",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "exact foot placement details due to fast motion",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 47,
+    "end_s": 55,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork facing away from the camera",
+    "viewpoint": "back, unmirrored",
+    "cannot_infer": "upper body tension details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Practicing the entire sequence facing both front and back to help students follow spatial transitions."
+ },
+ "attempts": 1
+}

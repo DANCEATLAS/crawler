@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -72,7 +72,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Rhythm weight shift",
+     "counts": "downbeat",
+     "teacher": "Elizabeth Medina Indian Fusion Dance",
+     "lesson": "taDnjYl5b38"
+    }
+   ],
+   "witnesses": [
+    "the teacher Elizabeth Medina Indian Fusion Dance, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -143,7 +154,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Make strong arms",
+     "teachers": 1
+    },
+    {
+     "call": "Mantén el tiempo",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -167,5 +191,5 @@
   "the_tradition_is_named": "India, South Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-20"
 }

@@ -1,6 +1,6 @@
 # Mugo — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Born from a log raft during a 13th-century exile, Mugo transforms a single large drum into a ritual compass where dancers embody the four cardinal directions.
 NARRATION: This is Mugo. 13th century (Goryeo period).
-ON SCREEN: Hero video, first 10 seconds (j7E8k8_4b6M)
+ON SCREEN: Hero video, first 10 seconds (fO5lW3ys53c)
 ON SCREEN: Title card: Mugo · South Korea · 13th century (Goryeo period)
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance is performed by eight dancers around a central large drum.
 NARRATION: Four main dancers (wonmu) strike the drum with sticks, while four assisting dancers (hyeopmu) circle them holding flower-shaped sticks.
 NARRATION: Dancers move in circular patterns, their positions dictated by the cardinal directions and their corresponding colors.
 NARRATION: Watch for Wonmu drum strike, Hyeopmu circling.
-ON SCREEN: Hero video full screen, 30–45 s (j7E8k8_4b6M)
+ON SCREEN: Hero video full screen, 30–45 s (fO5lW3ys53c)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Eight dancers; four inner (wonmu) and four outer (hyeopmu) surrounding a central drum
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -311,7 +311,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'j7E8k8_4b6M', 'checked_by_vision_model': False, 'title': '유우키 무고녀, 당신이 몰랐던 10가지 사실'}
+Hero video: {'youtube_id': 'fO5lW3ys53c', 'checked_by_vision_model': False, 'title': '성폭행 혐의 이진욱 "무고는 큰 죄"'}
 Images: 1 licensed — Unknown court painters / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: The large central drum, The four colors: Black, Red, Blue, White, Flower-shaped sticks, Circular floor patterns
@@ -324,6 +324,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 82 tutorial(s) of the classical-court family studied · videos studied: 82
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui; thng; 1 2 3 start
+Cues: shoulders down; sindhet; 1 2 3 4; one two; 2; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (3): https://en.wikipedia.org/wiki/Mugo; https://www.wikidata.org/wiki/Q6932216; https://archive.org/details/ERIC_EJ1137053

@@ -1,6 +1,6 @@
 # Buchaechum — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -145,6 +145,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound.
 NARRATION: Teachers of this dance warn against: moving faster than the requested tempo
 NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
+NARRATION: Teachers of this dance warn against: opening the fan from top to bottom instead of bottom to top
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
@@ -219,6 +220,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound.
 NARRATION: Teachers of this dance warn against: moving faster than the requested tempo
 NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
+NARRATION: Teachers of this dance warn against: opening the fan from top to bottom instead of bottom to top
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
@@ -293,6 +295,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid heavy heel contact that interrupts the floating skirt motion or weak wrist snaps that fail to produce the paper acoustic sound.
 NARRATION: Teachers of this dance warn against: moving faster than the requested tempo
 NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
+NARRATION: Teachers of this dance warn against: opening the fan from top to bottom instead of bottom to top
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
@@ -336,10 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 5
-Cues: five times; put your right leg out; open
-Common mistakes the studied teachers name: moving faster than the requested tempo; losing track of hand coordination and footwork sequence
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 5
+Cues: five times; put your right leg out; open; one-two-three-four; stop
+Common mistakes the studied teachers name: moving faster than the requested tempo; losing track of hand coordination and footwork sequence; opening the fan from top to bottom instead of bottom to top; not keeping the face of the fan to the front
 
 Sources (6): https://en.wikipedia.org/wiki/Buchaechum; https://www.wikidata.org/wiki/Q1049193; https://es.wikipedia.org/wiki/Buchaechum; https://fr.wikipedia.org/wiki/Buchaechum; https://de.wikipedia.org/wiki/Buchaechum; https://it.wikipedia.org/wiki/Buchaechum

@@ -1,13 +1,75 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands are used to give off different gestures to tell a tale, such as representing birds or flowers.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Performances are often centered around a drumming group of at least five players.",
+      "hips_and_torso": "Women move the hips and legs to narrate stories; men keep the upper body steady while flapping knees.",
+      "levels_and_jumps": "Semi-crouched levels for men; no jumps described in sources.",
+      "partnering": "Generally solo or group-based, except for the 'ura piani variant which involves both men and women.",
+      "posture": "Men maintain a semi-crouched position with a steady upper body; women maintain an upright but fluid posture.",
+      "signature_moves": [
+        {
+          "description": "A male-specific move involving vigorous outward and inward movement of the knees from a semi-crouched position.",
+          "name": "Knee flapping"
+        },
+        {
+          "description": "A female-specific technique where hip and leg movements translate natural elements into visual storytelling.",
+          "name": "Narrative hip movement"
+        }
+      ],
+      "tempo_feel": "Intense and driven by the drumming ensemble.",
+      "what_to_avoid": "Avoid moving the upper body during the male knee-flapping sequences; avoid generic movements that do not correspond to the narrative gestures."
+    },
+    "music_profile": {
+      "instruments": [
+        "pate taki (lead wooden gong)",
+        "pate takirua (support lead)",
+        "tokere (double wooden gong)",
+        "pate akaoro",
+        "pa'u (skin drum)",
+        "mango (skin drum)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "intense",
+        "narrative",
+        "sacred",
+        "energetic"
+      ],
+      "musical_form": "Three components: drum dances ('ura pa'u), legends (korero), and action songs (kaparima)",
+      "reference_recordings": [],
+      "rhythm_pattern": "Layered polyrhythms with a lead, support lead, and double-player gong structure",
+      "sound_description": "The sound is dominated by the sharp, percussive 'clack' of wooden gongs (pate) and the deep, resonant thud of skin drums (pa'u). It is a dense, fast-paced rhythmic texture led by a five-person ensemble where the lead drummer dictates the shifts in intensity.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Narrative storytelling through korero (legends) and kaparima (action songs)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Assume a semi-crouched position (for men) or a standing posture with knees slightly bent (for women)",
+        "Isolate the upper body to remain steady while the lower body initiates movement",
+        "For women: Begin rhythmic hip oscillations coordinated with hand gestures representing the ocean or birds",
+        "For men: Vigorously flap the knees outward and inward in time with the pate taki",
+        "Coordinate hand gestures to narrate specific elements of the natural landscape"
+      ],
+      "formation": "Often performed as a solo female dancer or in groups with a central drumming ensemble",
+      "level_notes": "Requires high lower-body endurance and the ability to isolate hip/knee movements from a steady torso.",
+      "rhythm": "Intense, polyrhythmic drumming driven by wooden gongs and skin drums"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d380f2a777f269205a796587d47fe100b433ed353c4b41ef08441693862a2dcc",
+  "fingerprint": "bb25df3a48b5a06c656da57d6951761c51a2ae8291d87ab7970c7629d445bf5a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +77,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the standard tempo (BPM) for the 'ura pa'u versus the kaparima? Evidence needed: https://en.wikipedia.org/wiki/Ura_(dance)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +95,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used by women during the 'ura pa'u? Evidence needed: https://en.wikipedia.org/wiki/Ura_(dance)"
     ]
   },
   "id": "atlas:ura",
@@ -44,8 +107,27 @@
   ],
   "music_options": [],
   "name": "Ura",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "8ede126e31e55f16",
+      "next_evidence": "https://en.wikipedia.org/wiki/Ura_(dance)",
+      "question": "What are the specific footwork patterns used by women during the 'ura pa'u?",
+      "source": "https://en.wikipedia.org/wiki/Ura_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe hip and hand movements but omit the specific steps or weight transfers required for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "7f0a9188a350f90e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Ura_(dance)",
+      "question": "What is the standard tempo (BPM) for the 'ura pa'u versus the kaparima?",
+      "source": "https://en.wikipedia.org/wiki/Ura_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical profile requires tempo to differentiate between the 'intense' drum dance and the 'action song'."
+    }
+  ],
+  "research_file": "research_results/ura.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +139,9 @@
   "slug": "ura",
   "sources": [
     "https://en.wikipedia.org/wiki/Ura_(dance)",
-    "https://blog.tepapa.govt.nz/2022/08/04/pacific-cultures-acquisitions-te-mana-o-te-ura-the-story-of-dance/"
+    "https://www.wikidata.org/wiki/Q17059176"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/3FX0PqatzDk.json",

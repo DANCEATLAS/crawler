@@ -298,28 +298,114 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "The Cachucha (from the 1836 Coralli/Gide ballet “Le Diable boiteux”), as danced by Fanny Elssler, Paris, 1836",
+    "url": "https://archive.org/details/the-cachucha-as-danced-by-fanny-elssler-paris-1836",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "“The Cachucha” (from the 1836 Coralli/Gide ballet Le Diable boiteux ), as danced by Fanny Elssler, Paris, 1836. Transcribed from the Zorn Notation by Ann Hutchinson Guest, Director of the Language of Dance Centre. Danced by Margaret Barbieri, Principal Dancer of the Sadler’s Wells Royal Ballet. Trad",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-19T16:47:22Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "YlBu0yE5XX4",
+   "url": "https://www.youtube.com/watch?v=YlBu0yE5XX4",
+   "title": "How to- dance a cachucha for couples",
+   "channel": "Sam Clark",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the tutorial for couples dancing the cachucha"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "breakdown",
+     "note": "Demonstrates the opening steps with counts and role distinctions for girls and men"
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "breakdown",
+     "note": "Explains the pattern and footwork for ladies and men"
+    },
+    {
+     "t": "3:56",
+     "seconds": 236,
+     "segment": "recap",
+     "note": "Walks through the routine from the top and details partner positioning"
+    }
+   ],
+   "steps": [
+    {
+     "name": "opening sequence",
+     "counts": "1 to 8",
+     "description": "Starting footwork with hand positioning on hips or behind back"
+    },
+    {
+     "name": "step touch",
+     "counts": "1-2-3",
+     "description": "Stepping and touching in rhythm"
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8",
+    "step touch"
+   ],
+   "teacher_style": "The teacher explains the couple choreography for the dance by describing separate roles for men and women while demonstrating the steps. She walks through sequences verbally, frequently clarifying positioning and transitions.",
+   "distinctive_method": "Explaining role-specific variations side-by-side without a physical partner present",
+   "what_works": [
+    "Clear breakdown of differences between men's and women's parts"
+   ],
+   "what_hinders": [
+    "Verbal explanations occasionally overlap or correct themselves mid-sentence"
+   ],
+   "evidence": [
+    {
+     "start_s": 19,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork counting from 1 to 8 while standing facing front",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "partner interaction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -329,6 +415,6 @@
   "polished": false,
   "file": "episodes/cachucha-spain.json"
  },
- "fingerprint": "fd115147229fc03c",
- "updated": "2026-12-19"
+ "fingerprint": "4263c9dd77a01a74",
+ "updated": "2026-12-20"
 }

@@ -1,0 +1,852 @@
+{
+ "slug": "lundu-brazil",
+ "name": "Lundu",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:29Z",
+ "researched_at": "2026-12-20T16:36:11Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A cultural historian with the energy of a street musician, emphasizing the dance's role as a tool of survival and joy.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Lundu",
+   "Landu",
+   "landum",
+   "lundum",
+   "londu"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Lundu",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Forbidden Beat of the Empire",
+     "This is Lundu. 18th and 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (JCPxHN-Ghwk)",
+     "Title card: Lundu · Brazil · 18th and 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Lundu originated from the African batuque brought to Brazil by enslaved people from Angola, with historical mentions dating back to 1780.",
+     "It traveled to Portugal in the 18th century via musicians like Manuel de Almeida Botelho, where it was initially banned for its perceived indecency before becoming a court favorite.",
+     "In 1859, journalist Charles Ribeyrolles described it as a 'frenzied dance' of 'inebriated convulsion' performed on Rio de Janeiro plantations."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a social release for enslaved people to avoid rebellion, the Lundu became a 'flirtatious ritual' and a symbol of Afro-Brazilian identity.",
+     "It was also associated with reversing witchcraft in the 18th century.",
+     "Its lyrics are often humorous (jocoso) and lascivious, serving as a form of social commentary and entertainment.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance typically occurs in a circle (roda).",
+     "A dancer enters the center and performs with a relaxed body, flexed knees, and arms at the sides, using a flat-footed sapateio (foot-tapping) to the rhythm.",
+     "To invite a replacement, the dancer uses an umbigada (belly-touch), a shoulder tap (left then right), or rhythmic clapping.",
+     "Watch for Umbigada, Sapateio."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (JCPxHN-Ghwk)",
+     "Captions name each signature move as it appears",
+     "Formation: Circle (roda) with a central space for soloists or couples"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is characterized by a syncopated 2/4 rhythm and the interplay of tonic and dominant harmonies.",
+     "Traditional instruments include the Congo drum, urucungo (viola), and thumb piano, while the 19th-century urban version adopted the guitar (violão) and mandolin.",
+     "Listen for the Guitar (violão), Congo drum, Urucungo (viola), Thumb piano.",
+     "The pulse is 2/4.",
+     "A blend of European melodic/harmonic structures with African syncopation, featuring strummed guitar chords over a steady, driving percussion base."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Isto é bom — Baiano",
+     "Waveform or rhythm-pattern graphic: Syncopated, derived from West African batuque"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed in the 'terreiro' (open yard) of plantations on Saturday nights and holidays, the dance later moved into urban circuses, beer houses, and imperial salons.",
+     "While specific costumes are not detailed in the sources, the setting transitioned from rural slave quarters to the high-society ballrooms of the Luso-Brazilian bourgeoisie."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include the poet-musician Domingos Caldas Barbosa, who popularized the genre in Lisbon; composers Francisco Manuel da Silva and Cândido Inácio da Silva; and the singer Baiano, who made the first lundu recording.",
+     "The Lundu Marajoara remains active in Pará and Marajó Island.",
+     "Lundu is a primary ancestor of the Maxixe, Choro, and Samba."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Lundu is child of Samba: Lundu is considered a primary rhythmic ancestor of Samba via the Maxixe.",
+     "Lundu is child of Maxixe: Lundu's syncopation combined with Polka and Habanera to create Maxixe.",
+     "Lundu is parent of Batuque: Lundu originated from the African Bantu batuque traditions.",
+     "Lundu is child of Baião: The Lundu Baiano is the direct precursor to the modern Baião rhythm."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a circle (roda) around the musicians",
+     "Enter the center with a relaxed, nonchalant posture and slightly flexed knees",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Trace the journey of Lundu from the 'witchcraft' of slave quarters to the royal ballrooms of Portugal and the birth of the first Brazilian record.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the flat-footed sapateio",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the flat-footed sapateio.",
+      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A cultural historian with the energy of a street musician, emphasizing the dance's role as a tool of survival and joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Entirely relaxed, arms hanging at the sides, legs half-flexed",
+      "Arms hanging loosely at the sides; in some variants, arms are held above the head",
+      "Provocative movements of the breasts and hips; 'inebriated convulsion'"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated, derived from West African batuque.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a circle (roda) around the musicians",
+      "Step 2: Enter the center with a relaxed, nonchalant posture and slightly flexed knees",
+      "Footwork from the sources: Sapateio: the entire sole of the foot strikes the floor in rhythm",
+      "Drill: Weight transfer with flexed knees"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform the sapateio: rhythmic tapping of the entire sole of the foot on the ground",
+      "Step 4: Execute the umbigada (belly-touch) or shoulder taps to invite a new dancer",
+      "Drill: Flat-sole rhythmic striking in 2/4 time"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining a relaxed upper body while feet are active"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid performing the umbigada with close relatives (parents/godparents) due to traditional social taboos."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada.",
+      "For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the flat-footed sapateio.",
+      "Originally a social release for enslaved people to avoid rebellion, the Lundu became a 'flirtatious ritual' and a symbol of Afro-Brazilian identity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the social transitions of the circle",
+   "level": "The Invitation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the social transitions of the circle.",
+      "Level: The Invitation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A cultural historian with the energy of a street musician, emphasizing the dance's role as a tool of survival and joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Entirely relaxed, arms hanging at the sides, legs half-flexed",
+      "Arms hanging loosely at the sides; in some variants, arms are held above the head",
+      "Provocative movements of the breasts and hips; 'inebriated convulsion'"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated, derived from West African batuque.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Exit the center as the new dancer takes over the space",
+      "Drill: Shoulder tap sequence (left then right)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Umbigada: A belly-to-belly touch used as an invitation or transition between dancers",
+      "Sapateio: Rhythmic footwork where the flat sole of the foot strikes the ground",
+      "Drill: Rhythmic clapping to signal a partner"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The umbigada approach and retreat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid performing the umbigada with close relatives (parents/godparents) due to traditional social taboos."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada.",
+      "For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circle (roda) with a central space for soloists or couples"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the social transitions of the circle.",
+      "Key figures include the poet-musician Domingos Caldas Barbosa, who popularized the genre in Lisbon; composers Francisco Manuel da Silva and Cândido Inácio da Silva; and the singer Baiano, who made the first lundu recording.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Combine hip movement with the syncopated beat",
+   "level": "The Convulsion",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Combine hip movement with the syncopated beat.",
+      "Level: The Convulsion. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A cultural historian with the energy of a street musician, emphasizing the dance's role as a tool of survival and joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Entirely relaxed, arms hanging at the sides, legs half-flexed",
+      "Arms hanging loosely at the sides; in some variants, arms are held above the head",
+      "Provocative movements of the breasts and hips; 'inebriated convulsion'"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated, derived from West African batuque.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute the umbigada (belly-touch) or shoulder taps to invite a new dancer",
+      "Step 2: Exit the center as the new dancer takes over the space",
+      "Drill: Isolated hip sways while maintaining the sapateio"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Umbigada: A belly-to-belly touch used as an invitation or transition between dancers",
+      "Sapateio: Rhythmic footwork where the flat sole of the foot strikes the ground",
+      "Drill: Coordinating the 'languid' torso with the driving footwork"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Full circle rotation while dancing solo"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid performing the umbigada with close relatives (parents/godparents) due to traditional social taboos."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada.",
+      "For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circle (roda) with a central space for soloists or couples"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine hip movement with the syncopated beat.",
+      "Lundu is a primary ancestor of the Maxixe, Choro, and Samba.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4",
+  "rhythm_pattern": "Syncopated, derived from West African batuque",
+  "instruments": [
+   "Guitar (violão)",
+   "Congo drum",
+   "Urucungo (viola)",
+   "Thumb piano",
+   "Mandolin"
+  ],
+  "vocal_style": "Humorous, biting, and lascivious lyrics; often described as 'languid' or 'broken' like a loss of breath",
+  "musical_form": "Interplay of tonic and dominant harmony with strummed chords",
+  "mood": [
+   "sensual",
+   "jocose",
+   "humorous",
+   "lascivious",
+   "syncopated"
+  ],
+  "sound_description": "A blend of European melodic/harmonic structures with African syncopation, featuring strummed guitar chords over a steady, driving percussion base.",
+  "listen_before_composing": [
+   "Isto é bom — Baiano"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Lundu (Brazil). Meter 2/4. Rhythm pattern: Syncopated, derived from West African batuque. Instruments: Guitar (violão), Congo drum, Urucungo (viola), Thumb piano, Mandolin. Vocal style: Humorous, biting, and lascivious lyrics; often described as 'languid' or 'broken' like a loss of breath. Form: Interplay of tonic and dominant harmony with strummed chords. Mood: sensual, jocose, humorous, lascivious, syncopated. It should sound like this: A blend of European melodic/harmonic structures with African syncopation, featuring strummed guitar chords over a steady, driving percussion base. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "JCPxHN-Ghwk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically performed in the 'terreiro' (open yard) of plantations on Saturday nights and holidays, the dance later moved into urban circuses, beer houses, and imperial salons. While specific costumes are not detailed in the sources, the setting transitioned from rural slave quarters to the high-society ballrooms of the Luso-Brazilian bourgeoisie.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ARugendas_lundu_1835.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ALundu_-_Von_Martius.jpeg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Rugendas_lundu_1835.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Rugendas_lundu_1835.jpg/1280px-Rugendas_lundu_1835.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Johann Moritz Rugendas / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARugendas_lundu_1835.jpg",
+    "description": "Brazilian dance lundu"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lundu_-_Von_Martius.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lundu_-_Von_Martius.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Motivo popular, Von_Martius. / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALundu_-_Von_Martius.jpeg",
+    "description": "Lundu recolhido por Von Martius em sua viagem ao Brasil entre 1817 e 1820. Publicado no anexo musical do livro \"Viagem pelo Brasil\", de Spix e Martius,  \"Brasilianische Volkslieder und indianische Melodien, \" (Cantigas Populares Brasileiras e indígenas), com o título \"Nº IX Landum, Brazilian. Volkstanz\" (Landum, Dança Popular Brasileira)."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The dust rising from the terreiro floor during the sapateio",
+   "The contrast between the stiff colonial guitar and the fluid African body",
+   "The close-up of the umbigada belly-touch",
+   "The spinning circle of the roda"
+  ],
+  "costume_notes": "Historically performed in the 'terreiro' (open yard) of plantations on Saturday nights and holidays, the dance later moved into urban circuses, beer houses, and imperial salons. While specific costumes are not detailed in the sources, the setting transitioned from rural slave quarters to the high-society ballrooms of the Luso-Brazilian bourgeoisie.",
+  "setting_notes": "Originally a social release for enslaved people to avoid rebellion, the Lundu became a 'flirtatious ritual' and a symbol of Afro-Brazilian identity. It was also associated with reversing witchcraft in the 18th century. Its lyrics are often humorous (jocoso) and lascivious, serving as a form of social commentary and entertainment.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "436 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 436,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lundu_(dance)",
+  "https://www.wikidata.org/wiki/Q1499839",
+  "https://pt.wikipedia.org/wiki/Lundu",
+  "https://es.wikipedia.org/wiki/Lundu",
+  "https://fr.wikipedia.org/wiki/Lundu",
+  "https://de.wikipedia.org/wiki/Lundu"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "9ec45bccaf36139269f6275bb7ba795d7134ed3c8062bd6c6850bce374909969",
+ "hero_checked": "pass"
+}

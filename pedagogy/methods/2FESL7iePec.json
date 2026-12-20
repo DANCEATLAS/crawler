@@ -5,8 +5,8 @@
  "title": "BASICS OF GUAGUANCO | Cuban Rumba",
  "teacher": "Messina Dance",
  "teacher_key": "messina-dance",
- "teacher_score": 40.2,
- "analysed_at": "2026-11-24T00:31:00Z",
+ "teacher_score": 37.1,
+ "analysed_at": "2026-12-20T17:10:54Z",
  "url": "https://www.youtube.com/watch?v=2FESL7iePec",
  "comments_read": 60,
  "schema": 3,
@@ -17,17 +17,19 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces the rhythm and instrumentation of Guaguanco using an app, then breaks down basic steps, posture, and weight transfer in place. Next, he layers upper body coordination and arm movements, moving from basic steps into traveling variations across directions.",
-  "signature": "Using a percussion app on screen to isolate and demonstrate individual drum layers before connecting them to footwork.",
+  "teacher_system": "The teacher introduces the rhythm using an app to isolate percussion instruments, demonstrates the basic press-and-step body mechanics in place, and then applies these principles to traveling steps and a 3-step sequence.",
+  "signature": "Breaking down individual percussion layers (clave, cata, shekere, tumba, quinto) using a mobile app to connect body coordination directly to the music.",
   "screen": {
    "views": [
     "front",
     "mirror",
+    "side",
     "feet_closeup"
    ],
    "on_screen": [
-    "captions",
-    "step_names"
+    "counts",
+    "step_names",
+    "captions"
    ],
    "editing": []
   },
@@ -35,45 +37,58 @@
    {
     "tag": "counts_and_rhythm",
     "t": "1:29",
-    "what": "Explains the rumba clave and compares it to the son clave with an onscreen diagram and sound demonstration."
+    "what": "The teacher compares the rumba clave and son clave rhythms using on-screen diagrams and audio samples to show the half-beat hesitation."
+   },
+   {
+    "tag": "chunking",
+    "t": "1:41",
+    "what": "The teacher breaks down the basic rumba step as a press followed by a step with no full weight change on the press."
    },
    {
     "tag": "layering",
-    "t": "1:41",
-    "what": "Introduces the basic press and step weight transfer for rumba in front of the mirror."
+    "t": "3:09",
+    "what": "The teacher demonstrates how the opposite arm drives the upper body movement relative to which foot is pressing."
    },
    {
-    "tag": "music_early",
-    "t": "2:09",
-    "what": "Demonstrates marking to the cata' and clave rhythm."
+    "tag": "from_what_you_already_do",
+    "t": "5:14",
+    "what": "The teacher explains and demonstrates the side step variation while maintaining the same press-and-step weight transfer principle."
    },
    {
-    "tag": "music_early",
-    "t": "3:26",
-    "what": "Demonstrates the step coordination alongside the full drum instrumentation."
-   },
-   {
-    "tag": "chunking",
-    "t": "5:13",
-    "what": "Breaks down the side step while maintaining the basic press and weight transfer."
-   },
-   {
-    "tag": "chunking",
+    "tag": "repetition",
     "t": "5:30",
-    "what": "Transitions the basic step into traveling forward and backward."
+    "what": "The teacher practises traveling forward and backward using the basic in-place press mechanics."
    },
    {
-    "tag": "chunking",
-    "t": "7:10",
-    "what": "Introduces the 3-step variation and connects it to casino rhythm."
+    "tag": "same_thing_new_situation",
+    "t": "5:58",
+    "what": "The teacher applies the basic weight transfer to traveling side-to-side steps."
    },
    {
-    "tag": "recap_and_practice_plan",
-    "t": "9:24",
-    "what": "Puts together a full practice sequence moving in place, forward, back, and side to side with music."
+    "tag": "progression",
+    "t": "7:11",
+    "what": "The teacher introduces a 3-step sequence that uses the same cadence as popular social dances like casino."
+   },
+   {
+    "tag": "music_early",
+    "t": "9:29",
+    "what": "The teacher runs through the entire sequence of steps accompanied by the full percussion instrumentation from the app."
    }
   ],
-  "adaptations": [],
+  "adaptations": [
+   {
+    "t": "5:14",
+    "difficulty": "Making the side step too massive messes up the weight transfer",
+    "adjustment": "Keep the side step small so it does not disrupt the core press and weight change",
+    "kind": "easier"
+   },
+   {
+    "t": "7:26",
+    "difficulty": "Disrupting center alignment during the first step of the 3-step sequence",
+    "adjustment": "Step underneath yourself first, keeping movements centered before moving forward or to the side",
+    "kind": "easier"
+   }
+  ],
   "entry_points": [
    "rhythm_first",
    "feet_first"
@@ -81,7 +96,7 @@
   "pace": {
    "talk_vs_move": "balanced",
    "seconds_before_first_movement": 41,
-   "pieces_taught": 4
+   "pieces_taught": 3
   },
   "mentor": {
    "voice": [
@@ -89,12 +104,13 @@
     "warm",
     "patient",
     "humorous",
-    "calm"
+    "calm",
+    "direct"
    ],
    "beliefs": [
     {
      "t": "1:07",
-     "belief": "You want to be able to find the rhythm no matter what musical instruments are prominent.",
+     "belief": "You want to be able to find the rhythm no matter what instrument you hear most prominently in live or recorded music.",
      "about": "how_people_learn"
     },
     {
@@ -147,53 +163,63 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "App purchase error on Android play store",
+     "theme": "Difficulty finding the app on the play store or getting it to work",
+     "tag": "other",
+     "count": 3
+    },
+    {
+     "theme": "Figuring out the exact weight transfer differences in the 3-step",
      "tag": "other",
      "count": 2
+    },
+    {
+     "theme": "Mastering the smooth wave and bounce movement",
+     "tag": "feel_and_groove",
+     "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Clear breakdown of the musicality and difference between son and rumba clave",
-     "tag": "music_early",
-     "count": 5
+     "theme": "The clear musical breakdown and difference between son and rumba clave",
+     "tag": "counts_and_rhythm",
+     "count": 6
     },
     {
-     "theme": "Simple, well-explained movements without too much talking",
-     "tag": "chunking",
+     "theme": "Detailed step and arm action explanations",
+     "tag": "layering",
      "count": 3
     }
    ],
    "requests": [
     {
-     "theme": "Longer tutorial on the 3-step forward and side",
-     "tag": "other",
+     "theme": "A longer video focusing on the 3-step forward and side",
+     "tag": "progression",
      "count": 1
     },
     {
-     "theme": "Guidance on dance mantra or counts for dancing on2 in Miami",
-     "tag": "counts_and_rhythm",
-     "count": 1
+     "theme": "Information on in-person classes or private lessons",
+     "tag": "other",
+     "count": 2
     }
    ],
    "meant": [
     {
-     "theme": "Appreciation for the instructor's humor, editing, and dancing",
-     "tag": "praise_and_expectancy",
-     "count": 4
+     "theme": "Exceeded expectations and made learning guaguanco feel possible and exciting",
+     "tag": "fun_and_energy",
+     "count": 8
     },
     {
-     "theme": "Excitement and motivation to travel to Cuba and use the steps",
-     "tag": "reason_to_return",
-     "count": 2
+     "theme": "Helped improve overall percussion and musicality understanding",
+     "tag": "music_early",
+     "count": 3
     }
    ]
   },
-  "limits": "The video is formatted as a recorded video essay and online tutorial rather than a live interactive class."
+  "limits": "The video is structured as a tutorial shot in a studio, but begins with a cinematic vlog introduction in a kitchen and city streets before transitioning to the instructional portion."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-24T22:19:31Z",
   "attempts": 1,

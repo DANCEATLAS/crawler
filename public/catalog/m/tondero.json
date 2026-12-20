@@ -2,18 +2,21 @@
  "contract": "da_music_card_v1",
  "slug": "tondero",
  "name": "Tondero",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "one witness",
+   "value": "Tondero",
+   "witnesses": [
+    "one catalogue"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -49,7 +52,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher baldini dance, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +71,42 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Postura del cuerpo",
+     "counts": "1-2",
+     "teacher": "baldini dance",
+     "lesson": "Wk8gppGHBwg"
+    },
+    {
+     "step": "Movimiento de caderas",
+     "counts": "1-2",
+     "teacher": "baldini dance",
+     "lesson": "Wk8gppGHBwg"
+    },
+    {
+     "step": "El picadito",
+     "counts": "1-2-3",
+     "teacher": "baldini dance",
+     "lesson": "Wk8gppGHBwg"
+    },
+    {
+     "step": "Picadito con avance",
+     "counts": "1-2-3",
+     "teacher": "baldini dance",
+     "lesson": "Wk8gppGHBwg"
+    },
+    {
+     "step": "Picadito con avance y cadereo",
+     "counts": "1-2-3",
+     "teacher": "baldini dance",
+     "lesson": "Wk8gppGHBwg"
+    }
+   ],
+   "witnesses": [
+    "the teacher baldini dance, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -133,7 +177,24 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "cabecezzamente",
+     "teachers": 1
+    },
+    {
+     "call": "en tres tiempos",
+     "teachers": 1
+    },
+    {
+     "call": "suavemente",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -157,5 +218,5 @@
   "the_tradition_is_named": "Peru, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

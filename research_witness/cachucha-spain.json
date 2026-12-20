@@ -1,0 +1,177 @@
+{
+ "slug": "cachucha-spain",
+ "version": 4,
+ "fingerprint": "2767a77a5a1ee545",
+ "asked_at": "2026-12-20T17:45:36Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cachucha",
+   "kind": "encyclopedia",
+   "chars": 991
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cachucha_(danza)",
+   "kind": "encyclopedia",
+   "chars": 1696
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cachucha",
+   "kind": "encyclopedia",
+   "chars": 871
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Cachucha",
+   "kind": "encyclopedia",
+   "chars": 1022
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cachucha",
+   "kind": "encyclopedia",
+   "chars": 1258
+  },
+  {
+   "url": "https://archive.org/details/danceman123",
+   "kind": "book",
+   "chars": 1803
+  },
+  {
+   "url": "https://archive.org/details/hartley00590996",
+   "kind": "book",
+   "chars": 3956
+  },
+  {
+   "url": "https://archive.org/details/b88357417",
+   "kind": "book",
+   "chars": 2139
+  },
+  {
+   "url": "https://hal.science/hal-00793782v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Seguidillas, boleras y boleros decimonónicos entre Europa y Cuba"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-03682599v1",
+   "kind": "study",
+   "chars": 1314,
+   "index": "hal",
+   "title": "La réception des ‘danseurs espagnols’ à l’Opéra, décembre 1833-janvier1834"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Cachucha is a Spanish solo dance in triple time similar to the bolero.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cachucha",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Cachucha",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Cachucha ist ein spanischer (andalusischer) Solotanz im 3/4- bzw. 3/8-Takt, der dem Bolero ähnelt."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is accompanied by a guitar and castanets as an Andalusian variant of the bolero.",
+   "stands_on": "https://es.wikipedia.org/wiki/Cachucha_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Fanny Elssler brought international fame to the dance in Le Diable boiteux.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Cachucha",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It originated in Cuba though it is now considered a Spanish dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cachucha",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Friedrich Albert Zorn provided a detailed description of the dance.",
+   "stands_on": "https://de.wikipedia.org/wiki/Cachucha",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was reconstructed in 1967 by Ann Hutchinson and Philippa Heale.",
+   "stands_on": "https://de.wikipedia.org/wiki/Cachucha",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 1,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Cachucha",
+   "quote": "La cachucha est une danse espagnole du XIXe siècle, exécutée en solo par un homme ou une femme, sur un rythme 3/8, accompagnée à la guitare et aux castagnettes, parfois chantée.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Cachucha",
+   "quote": "La cachucha est une danse espagnole du XIXe siècle, exécutée en solo par un homme ou une femme, sur un rythme 3/8, accompagnée à la guitare et aux castagnettes, parfois chantée.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Cachucha_(danza)",
+   "quote": "Fue dada a conocer internacionalmente por Fanny Elssler, en París, en el ballet de 1836 «Le Diable boiteux» (El diablo cojuelo), de Eugene Coralli (1779-1854).",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Cachucha",
+   "quote": "Vor allem die österreichische Tänzerin Fanny Elßler erlangte mit ihrer Aufführung der Cachucha in Casimir Gides Ballett Le Diable boiteux (Der hinkende Teufel, 1836) Berühmtheit und sorgte für eine Sensation.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Cachucha",
+   "quote": "Originária de Cuba mas relacionada com o fandango, era dançada principalmente na região da Andaluzia.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Cachucha",
+   "quote": "Friedrich Albert Zorn donna une description de la cachucha d'Elssler 50 ans plus tard, permettant à plusieurs chorégraphes, dont Pierre Lacotte, de la reconstituer au XXe siècle.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 2,
+  "eric": 0
+ }
+}

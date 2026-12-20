@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "prolonged standing on toes",
+          "complex competitive stepping"
+        ],
+        "counts": "1-2-3 shuffle pattern with a playful pause on the third count.",
+        "duration_minutes": "3",
+        "game_version": "A mirror-stepping game where two children face each other six feet apart and mimic alternating shuffles to a steady fiddle rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balancing on toes",
+          "rapid foot shifts",
+          "jumps or abrupt movements"
+        ],
+        "counts": "1-2 alternating shuffles, omitting the backward foot raise if balance is affected.",
+        "seated_version": "Perform foot shuffles and alternating toe taps while seated upright in a chair.",
+        "standing_version": "Stand with chair support, maintaining an upright posture while reducing range of motion during shuffles.",
+        "tempo_and_range": "Reduced tempo and smaller foot movements with no elevation onto toes."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Single shuffle by the right foot, followed by one shuffle with the left; every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music",
+      "formation_and_space": "Two dancers face one another six feet apart",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Facing partner in competitive or solo performance settings",
+      "posture": "Standing perfectly erect on toes",
+      "signature_moves": [
+        {
+          "description": "Every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music.",
+          "name": "Third Shuffle Tap Rest"
+        }
+      ],
+      "tempo_feel": "Beating perfect time to the music",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "fiddle"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "competitive",
+        "intense",
+        "lively"
+      ],
+      "musical_form": "reel",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A fiddle tune that functions as a reel rather than a traditional jig, designed to accompany intricate foot tapping and shuffling.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand perfectly erect on toes facing a partner six feet apart",
+        "Execute a single shuffle with the right foot",
+        "Follow with a single shuffle with the left foot",
+        "On every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music"
+      ],
+      "formation": "Two dancers face one another six feet apart",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "89f4d34fe04f6f8c129a7acda6063142965a73ee0f369299fbe381352d2fa762",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific regional variations of the Red River Jig across different communities in Manitoba, Saskatchewan, and Alberta? Evidence needed: Oral history collections from the Manitoba Metis Federation regarding regional footwork differences."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific archival recordings or master fiddler performances demonstrate the precise audio-visual synchronization of the third-beat foot raise? Evidence needed: Curated video archives of contemporary Métis jigging competitions."
+    ]
+  },
+  "id": "atlas:red-river-jig",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Red River Jig",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "bc49953c5a539208",
+      "next_evidence": "Curated video archives of contemporary Métis jigging competitions.",
+      "question": "What specific archival recordings or master fiddler performances demonstrate the precise audio-visual synchronization of the third-beat foot raise?",
+      "source": "https://en.wikipedia.org/wiki/Red_River_Jig",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe the foot raise missing a beat, but visual confirmation from master practitioners is needed for interactive coaching feedback."
+    },
+    {
+      "domain": "research",
+      "id": "e5d8479c930fa809",
+      "next_evidence": "Oral history collections from the Manitoba Metis Federation regarding regional footwork differences.",
+      "question": "What are the specific regional variations of the Red River Jig across different communities in Manitoba, Saskatchewan, and Alberta?",
+      "source": "https://en.wikipedia.org/wiki/Red_River_Jig",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current profile relies on a general 1929 instruction manual and Wikipedia summary, missing local stylistic nuances."
+    }
+  ],
+  "research_file": "research_results/red-river-jig.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "red-river-jig",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_River_Jig",
+    "https://www.wikidata.org/wiki/Q7304850",
+    "https://archive.org/details/P010353"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

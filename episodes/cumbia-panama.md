@@ -1,8 +1,8 @@
 # Cumbia (Panama) — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A warm, authoritative Panamanian folklorist who emphasizes posture, spatial awareness, and communal synchrony.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Candles, Drums, and the Colonial Circle
 NARRATION: This is Cumbia (Panama). Early 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (BwiVASBO86E)
 ON SCREEN: Title card: Cumbia (Panama) · Panama · Early 19th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers arrange themselves in a double circle moving counterclockwise
 NARRATION: Movements are dictated by structural musical shifts.
 NARRATION: In the standard cumbia santeña, couples begin with 'el paseo,' traveling forward side by side using a brisk two-step.
 NARRATION: Watch for El paseo, La seguidilla, El cambio.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (BwiVASBO86E)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Double concentric ring with men on the inside perimeter and women on the outside perimeter, traveling counter-clockwise
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -329,7 +329,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'BwiVASBO86E', 'checked_by_vision_model': True, 'title': 'Cumbia Panameña - Proyección Folclórica Dancemos'}
 Images: 4 licensed — Kiam-shim / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Luigi Crespo Photography / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); https://www.flickr.com/photos/ggunter/ / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Panama1519 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Flickering candlelight reflected on polleras, Hands striking the hide of the tambor cumbiero, Overhead wide shot of concentric circles turning counter-clockwise, Close-up of quick skimming feet in la seguidilla
@@ -339,9 +339,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
 
 Sources (4): https://en.wikipedia.org/wiki/Cumbia_(Panama); https://www.wikidata.org/wiki/Q97276030; https://es.wikipedia.org/wiki/Cumbia_(Panamá); https://fr.wikipedia.org/wiki/Cumbia_panaméenne

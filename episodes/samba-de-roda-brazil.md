@@ -1,6 +1,6 @@
 # Samba de Roda — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circle with other participants
 NARRATION: Clap hands in a syncopated 2/4 rhythm
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4 / um-dois-três-quatro.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4 / um-dois-três-quatro. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated with an 'absent beat' that the dancer fills with movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: Listen for the 'absent beat' in the 2/4 rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the miudinho: small, rapid steps with feet close to the floor
@@ -131,7 +131,7 @@ NARRATION: Step 4: Incorporate fluid hip swaying (requebrando)
 NARRATION: Drill: Practice the basic hand-clapping pattern used by the circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / um-dois-três-quatro.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4 / um-dois-três-quatro. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated with an 'absent beat' that the dancer fills with movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +194,7 @@ NARRATION: Drill: Keep feet flat and close together
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbigada: A 'belly bump' or navel-to-navel gesture used to invite the next dancer.
@@ -203,7 +203,7 @@ NARRATION: Drill: Shift weight rapidly to create a vibration in the hips
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,7 +222,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / um-dois-três-quatro.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A circular 'roda' where one or two dancers occupy the center while others form the perimeter.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4 / um-dois-três-quatro. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated with an 'absent beat' that the dancer fills with movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,7 +268,7 @@ NARRATION: Drill: Practice the umbigada gesture with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbigada: A 'belly bump' or navel-to-navel gesture used to invite the next dancer.
@@ -277,7 +277,7 @@ NARRATION: Drill: Enter and exit the circle in time with the responsorial singin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,7 +295,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 / um-dois-três-quatro.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A circular 'roda' where one or two dancers occupy the center while others form the perimeter.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: samba de roda; roda de samba; passo miudinho; umbigada
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4 / um-dois-três-quatro
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: press down into the floor; try it with me; pick it up; start slow for 8 counts; samba de roda; roda de samba; passo miudinho; umbigada
 
 Sources (7): https://en.wikipedia.org/wiki/Samba_(Brazilian_dance); https://www.wikidata.org/wiki/Q9300201; https://pt.wikipedia.org/wiki/Samba_de_roda; https://es.wikipedia.org/wiki/Samba_de_roda; https://fr.wikipedia.org/wiki/Samba_de_roda; https://it.wikipedia.org/wiki/Samba_de_roda; https://ich.unesco.org/en/RL/00101

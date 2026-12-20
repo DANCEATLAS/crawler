@@ -1,0 +1,465 @@
+{
+ "slug": "voladores",
+ "name": "Voladores",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:30Z",
+ "researched_at": "2026-12-20T16:04:31Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Documentary presentation focused on indigenous Totonac culture bearers and ceremonial elders.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Voladores",
+   "Danza de los Voladores",
+   "Palo Volador",
+   "Voladores de Papantla",
+   "Danza del Volador"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Voladores",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Descendants of the Sun: The Flying Men of Papantla",
+     "This is Voladores. Pre-Hispanic."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (bHwcVlb4O1g)",
+     "Title card: Voladores · Mexico · Pre-Hispanic"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Map: Mexico · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore",
+    "needs": [
+     "origins_and_history"
+    ]
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Danza de los Voladores acts as a cosmic bridge connecting the earthly world with the sky and underworld.",
+     "The central vertical pole represents the world tree and the fifth cardinal direction.",
+     "The four flying dancers embody the four cardinal winds and the primary elements: earth, air, fire, and water.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Danza de los Voladores (Pole flying) (https://archive.org/details/Flickr-32827984293)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The ritual unfolds through strict spatial mechanics and physical endurance.",
+     "Before ascending the pole, participants dance around its base in circles, invoking forgiveness from the earth and forest.",
+     "The five dancers climb a 20 to 40-meter pole via a wooden ladder or rope harness.",
+     "Watch for Vuelo de Cabeza, Danza del Caporal."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (bHwcVlb4O1g)",
+     "Captions name each signature move as it appears",
+     "Formation: Four flyers form an expanding spiral cone rotating outward from the central pole; caporal remains standing atop the peak platform."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is performed live throughout the aerial descent by the caporal alone, who plays simultaneously with one hand on a small wooden duct flute and the other beating a small leather-headed tabor drum with a wooden stick.",
+     "This dual-instrument technique combines indigenous melody with Spanish taboring traditions.",
+     "Listen for the Three-hole reed or wooden duct flute, Small leather-headed tabor drum.",
+     "A high-pitched, piercing woodwind melody played on a small flute, punctuated by steady, rhythmic pulses from a small hand-held tabor drum played simultaneously by the caporal atop the pole."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Single-handed tabor drum beat accompanying a high-pitched duct flute melody"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional Totonac volador attire features vibrant symbolism linked to nature and cosmic forces.",
+     "Dancers wear bright red trousers trimmed with fringe and a crisp white shirt.",
+     "Across the chest hangs a diagonal red sash or embroidered cloth representing sacrificial blood."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Jesús Arroyo Cerón stands as one of the most prominent figureheads in modern volador history.",
+     "In 1972, he broke long-standing Totonac taboos by training his daughter Isabel as one of the first female voladores, subsequently training three more of his daughters.",
+     "Regional variations exist across Mexico and Guatemala.",
+     "The ritual traces its lineage back to pre-Hispanic Mesoamerican fertility practices originating among Otomi, Huastec, and Nahua cultures before being adopted by the Totonac people of Veracruz."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Voladores is sibling of Danza Hua-hua: Related Totonac agricultural dance involving a revolving wooden cross structure and similar colorful attire."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Sacred Mesoamerican fertility ritual involving prayers to mountain and rain deities. Outsiders must not alter ritual elements, climb ceremonial poles, or disrupt sacred offerings."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "High above the Totonacapan canopy, five men perform an ancient Mesoamerican sky dance to bring rain and honor the 52-year cosmic cycle.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Single-handed tabor drum beat accompanying a high-pitched duct flute melody",
+  "instruments": [
+   "Three-hole reed or wooden duct flute",
+   "Small leather-headed tabor drum"
+  ],
+  "vocal_style": "Instrumental only; no vocal performance described",
+  "musical_form": "Sequential sones (Son of Forgiveness, Cardinal Directions Sones, Son of Farewell)",
+  "mood": [
+   "sacred",
+   "solemn",
+   "reverent",
+   "invocatory"
+  ],
+  "sound_description": "A high-pitched, piercing woodwind melody played on a small flute, punctuated by steady, rhythmic pulses from a small hand-held tabor drum played simultaneously by the caporal atop the pole.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Voladores (Mexico). Rhythm pattern: Single-handed tabor drum beat accompanying a high-pitched duct flute melody. Instruments: Three-hole reed or wooden duct flute, Small leather-headed tabor drum. Vocal style: Instrumental only; no vocal performance described. Form: Sequential sones (Son of Forgiveness, Cardinal Directions Sones, Son of Farewell). Mood: sacred, solemn, reverent, invocatory. It should sound like this: A high-pitched, piercing woodwind melody played on a small flute, punctuated by steady, rhythmic pulses from a small hand-held tabor drum played simultaneously by the caporal atop the pole. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "bHwcVlb4O1g",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditional Totonac volador attire features vibrant symbolism linked to nature and cosmic forces. Dancers wear bright red trousers trimmed with fringe and a crisp white shirt. Across the chest hangs a diagonal red sash or embroidered cloth representing sacrificial blood. On their heads, flyers wear a conical cap adorned with artificial flowers symbolizing floral fertility, small mirrors representing the sun's reflection, and long multicolored ribbons streaming down the back to mimic a rainbow. Traditionally, the pole was harvested from specific forest trees such as Zuelania ghidonia or Aspidosperma megalocarpon. Today, performance sites in Papantla, Chapultepec Park, and El Tajín frequently employ permanent steel poles donated by regional industrial sponsors.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AEl_Tajin_Los_Voladores_%28fcm%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APolancoVoladoresdePapantla.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ANebel_Voyage_21_Indios.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/El_Tajin_Los_Voladores_%28fcm%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/El_Tajin_Los_Voladores_%28fcm%29.jpg/1280px-El_Tajin_Los_Voladores_%28fcm%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Photograph:  Frank C. Müller, Baden-Baden / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEl_Tajin_Los_Voladores_%28fcm%29.jpg",
+    "description": "Bildinhalt: Fliegende Tänzer in El Tajín\nAufnahmeort: El Tajín bei Papantla, Mexiko"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/PolancoVoladoresdePapantla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/97/PolancoVoladoresdePapantla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Fernando González del Cueto / Wikimedia Commons / CC BY 2.5",
+    "license": "CC BY 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APolancoVoladoresdePapantla.jpg",
+    "description": "Performance of the Voladores in the central park of Chapultepec in Mexico City, next to the National Museum of Anthropology and History. The famous modern towers of Polanco can be seen in the background."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Nebel_Voyage_21_Indios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nebel_Voyage_21_Indios.jpg/1280px-Nebel_Voyage_21_Indios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Pierre Frédéric Lehnert / Carl Nebel / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANebel_Voyage_21_Indios.jpg",
+    "description": "Indios de la Cierra de Guauchinango. Hand-colored lithograph highlighted with gum arabic. Original size (neat lines): 39.6×30.6 cm."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Voladores_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Voladores_3.jpg/1280px-Voladores_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "B.navez / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVoladores_3.jpg",
+    "description": "Los Voladores Aztecas performing on Réunion island"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Dancing_on_a_pole_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Dancing_on_a_pole_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "SpyridoulaDellaPhotography / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancing_on_a_pole_Mexico.jpg",
+    "description": "The Flying Men dancing on a pole, part of an ancient Mexican tradition. Check out the whole dance here https://www.flickr.com/photos/spytodie4/4313216547/"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Folding_Screen_with_Indian_Wedding_and_Flying_Pole_%28Biombo_con_desposorio_ind%C3%ADgena_y_palo_volador%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Folding_Screen_with_Indian_Wedding_and_Flying_Pole_%28Biombo_con_desposorio_ind%C3%ADgena_y_palo_volador%29_-_Google_Art_Project.jpg/1280px-Folding_Screen_with_Indian_Wedding_and_Flying_Pole_%28Biombo_con_desposorio_ind%C3%ADgena_y_palo_volador%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolding_Screen_with_Indian_Wedding_and_Flying_Pole_%28Biombo_con_desposorio_ind%C3%ADgena_y_palo_volador%29_-_Google_Art_Project.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Voladores_from_Veracruz_performing_in_Puerto_Vallarta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Voladores_from_Veracruz_performing_in_Puerto_Vallarta.jpg/1280px-Voladores_from_Veracruz_performing_in_Puerto_Vallarta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Walkps1 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVoladores_from_Veracruz_performing_in_Puerto_Vallarta.jpg",
+    "description": "Voladores of Papantla performing in Puerto Vallarta, Jalisco, Mexico - February 2016"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rito_de_los_voladores_-_Teotihuacan%2C_Edomex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Rito_de_los_voladores_-_Teotihuacan%2C_Edomex.jpg/1280px-Rito_de_los_voladores_-_Teotihuacan%2C_Edomex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Juan Carlos Fonseca Mata / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARito_de_los_voladores_-_Teotihuacan%2C_Edomex.jpg",
+    "description": "Rito de los Voladores en Teotihuacan, México."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Danza de los Voladores (Pole flying)",
+    "url": "https://archive.org/details/Flickr-32827984293",
+    "year": 2017,
+    "license": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "La Danza De Los Voladores Y Otros Ritos Del Mexico Antiguo 2 K",
+    "url": "https://archive.org/details/la-danza-de-los-voladores-y-otros-ritos-del-mexico-antiguo-2-k",
+    "year": 2026,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "File:Spinning Men in Cozumel.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Spinning_Men_in_Cozumel.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Timothy J. Quill / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Danza de los Voladores (Dance of the Flyers).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Danza_de_los_Voladores_%28Dance_of_the_Flyers%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 4.0",
+    "attribution": "Emma Matthies / Wikimedia Commons / CC BY 4.0"
+   }
+  ],
+  "motifs": [
+   "Colorful streamers flying from conical caps against a bright blue sky",
+   "Close-up of the caporal balancing single-footed on the wooden peak platform",
+   "Wide downward shot showing the four flyers forming a spinning pyramid shape"
+  ],
+  "costume_notes": "Traditional Totonac volador attire features vibrant symbolism linked to nature and cosmic forces. Dancers wear bright red trousers trimmed with fringe and a crisp white shirt. Across the chest hangs a diagonal red sash or embroidered cloth representing sacrificial blood. On their heads, flyers wear a conical cap adorned with artificial flowers symbolizing floral fertility, small mirrors representing the sun's reflection, and long multicolored ribbons streaming down the back to mimic a rainbow. Traditionally, the pole was harvested from specific forest trees such as Zuelania ghidonia or Aspidosperma megalocarpon. Today, performance sites in Papantla, Chapultepec Park, and El Tajín frequently employ permanent steel poles donated by regional industrial sponsors.",
+  "setting_notes": "The Danza de los Voladores acts as a cosmic bridge connecting the earthly world with the sky and underworld. The central vertical pole represents the world tree and the fifth cardinal direction. The four flying dancers embody the four cardinal winds and the primary elements: earth, air, fire, and water. Their 13 rotational spirals multiplied by four dancers equal 52 total circuits, matching the 52-year cycle of the Mesoamerican Xiuhmolpilli calendar round. While traditionally performed to invoke rain and agricultural regeneration, contemporary performances occur during patron saint feast days, the Cumbre Tajín spring equinox festival, and daily cultural demonstrations.",
+  "map": {
+   "country": "Mexico",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "110 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 110,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the origins & history section",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Danza_de_los_Voladores",
+  "https://www.wikidata.org/wiki/Q1165268",
+  "https://es.wikipedia.org/wiki/Rito_de_los_voladores",
+  "https://fr.wikipedia.org/wiki/Danse_du_volador",
+  "https://de.wikipedia.org/wiki/Danza_del_Volador",
+  "https://ich.unesco.org/en/RL/00175"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "40a67dcd4d266c5085b051d125f39df114c86c55a03abfbbe5f1e77bdf0bfccf",
+ "hero_checked": "pass"
+}

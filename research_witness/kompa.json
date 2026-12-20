@@ -1,0 +1,165 @@
+{
+ "slug": "kompa",
+ "version": 4,
+ "fingerprint": "40b26cf9737b8961",
+ "asked_at": "2026-12-20T17:50:01Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Compas",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Compas_(genre_musical)",
+   "kind": "encyclopedia",
+   "chars": 5927
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Konpa_dirèk",
+   "kind": "encyclopedia",
+   "chars": 2515
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kompa_(Musikrichtung)",
+   "kind": "encyclopedia",
+   "chars": 5145
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/02273",
+   "kind": "register",
+   "chars": 1425
+  },
+  {
+   "url": "https://archive.org/details/lafleurdeschanso00munn",
+   "kind": "book",
+   "chars": 3630
+  },
+  {
+   "url": "https://doi.org/10.1590/1980-85852503880006607",
+   "kind": "study",
+   "chars": 1100,
+   "index": "doaj",
+   "title": "Conjuntos e comunidades autóctones andinas altiplânicas na cidade de São Paulo: panoramas temporais e espaciais"
+  },
+  {
+   "url": "https://doi.org/10.23754/telethusa.101202.2017",
+   "kind": "study",
+   "chars": 1291,
+   "index": "doaj",
+   "title": "Propuesta de adaptación de métodos didácticos para el aprendizaje de conceptos rítmicos básicos aplicados a la enseñanza en el zapateado flamenco. El encaje silábico y la improvisación"
+  },
+  {
+   "url": "https://doi.org/10.23754/telethusa.192100-2026",
+   "kind": "study",
+   "chars": 917,
+   "index": "doaj",
+   "title": "Cuerpo, compás y conciencia: la biomecánica como aliada del baile flamenco"
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es/ojs/index.php/mos/article/view/104",
+   "kind": "study",
+   "chars": 1340,
+   "index": "doaj",
+   "title": "Escritura musical de la guitarra flamenca: historia, evolución y problemas"
+  },
+  {
+   "url": "https://revistas.unal.edu.co/index.php/achsc/article/view/95675",
+   "kind": "study",
+   "chars": 873,
+   "index": "doaj",
+   "title": "Hernando Cepeda Sánchez y Sebastián Vargas Álvarez, eds. Recorridos de la historia cultural en Colombia."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The genre was created by Nemours Jean-Baptiste in 1955.",
+   "stands_on": "https://en.wikipedia.org/wiki/Compas",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Konpa_dirèk",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El konpa dirèk surgió en la década de 1950 y su aparición está vinculada a la creación del Conjunto International por los músicos haitianos Nemours Jean Baptiste y Webert Sicot en 1954."
+    }
+   ]
+  },
+  {
+   "text": "Compas was recognized as intangible cultural heritage by UNESCO in 2025.",
+   "stands_on": "https://en.wikipedia.org/wiki/Compas",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Compas_(genre_musical)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "« Le Compas d'Haïti » est finalement inscrit sur la liste représentative du patrimoine culturel immatériel de l'humanité par l'UNESCO en décembre 2025."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Kompa_(Musikrichtung)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Im Dezember 2025 wurde die Musikrichtung von der UNESCO in die Liste des Immateriellen Kulturerbes aufgenommen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tanbou drum gives the music its driving rhythm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Compas",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Kompa_(Musikrichtung)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Name passt gut, da eines der charakteristischsten Merkmale der Kompa-Musik das stetige, pulsierende Schlagen der „tanbou“, einer haitianischen Fasstrommel, ist."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Compas dance involves a physical connection, alternating steps, and pelvic movements.",
+   "stands_on": "https://ich.unesco.org/en/RL/02273",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Frequent tours by Haitian bands cemented compas across the Caribbean.",
+   "stands_on": "https://en.wikipedia.org/wiki/Compas",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 0,
+  "eric": 0
+ }
+}

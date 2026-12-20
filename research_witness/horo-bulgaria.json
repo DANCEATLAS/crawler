@@ -1,0 +1,146 @@
+{
+ "slug": "horo-bulgaria",
+ "version": 4,
+ "fingerprint": "6d75b15bf5f66170",
+ "asked_at": "2026-12-20T17:45:57Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "kind": "encyclopedia",
+   "chars": 12462
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+   "kind": "encyclopedia",
+   "chars": 3909
+  },
+  {
+   "url": "https://archive.org/details/NPDP19310624",
+   "kind": "book",
+   "chars": 4301
+  },
+  {
+   "url": "https://doi.org/10.56032/2523-4684.2025.3.15.22",
+   "kind": "study",
+   "chars": 1390,
+   "index": "doaj",
+   "title": "ONTOLOGY FOR DIGITAL TRANSFORMATION OF BULGARIAN DANCE FOLKLORE"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED198036",
+   "kind": "study",
+   "chars": 860,
+   "index": "eric",
+   "title": "Bulgarians: Dances."
+  },
+  {
+   "url": "http://aawmjournal.com/articles/2019b/Goldberg_AAWM_Vol_7_2.pdf",
+   "kind": "study",
+   "chars": 2214,
+   "index": "doaj",
+   "title": "What’s the Meter of Elenino Horo? Rhythm and Timing in Drumming for a Bulgarian Folk Dance"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Many Bulgarian dances are performed as line dances in straight or curved formations while holding hands.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Each ethnographic region in Bulgaria possesses a distinct dance style recognizable by knowledgeable observers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The proportional lengths of beats in Bulgarian dance music do not adhere to exact rational subdivisions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers frequently use a belt hold where each person grasps the sashes of adjacent dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Zora ensemble in Paris actively preserves and spreads Bulgarian folk dance and culture.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "New participants must join the dancing line at the rear rather than cutting in front of the leader.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 2,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+   "quote": "Trite pati (Трите пъти; Trite puti, Trite pâti) (2/4), danse linéaire avec des mouvements rapides des pieds, le rythme des pas est rapide-rapide-lent = 1+1+2.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+   "quote": "Dans le répertoire de l’ensemble, on peut trouver des danses de toutes les régions folkloriques ainsi que des chorégraphies créées par certains des plus grands noms de l’histoire du folklore bulgare, tels que Kiril Haralmpiev et Ivan Donev.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "http://aawmjournal.com/articles/2019b/Goldberg_AAWM_Vol_7_2.pdf",
+   "quote": "The meters of numerous Bulgarian folk songs and dance pieces are understood to include beats with two categorically different durations, short and long.",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+   "quote": "Opas (Опас) (2/4), une danse variée souvent effectuée avec les mains traversant le buste de la personne suivant le danseur dans la ligne des danseurs.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+   "quote": "Daychovo horo (Дайчово хopo; Daichovo horo, Dajčovo horo) (4+2+3 or 2+2+2+3; 9/16), une danse circulaire, dans lequel un danseur annonce les formations et variations que le cercle doit prendre par la suite.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 1
+ }
+}

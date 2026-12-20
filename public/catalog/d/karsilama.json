@@ -286,9 +286,122 @@
    "arms": "performance",
    "signature_moves": "performance",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "zAMgiOMMt5w",
+   "url": "https://www.youtube.com/watch?v=zAMgiOMMt5w",
+   "title": "Evde Halk Oyunları Dersi | Tekirdağ Karşılaması (Trakya Yöresi)",
+   "channel": "Avcılar Belediyesi",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "Turkish",
+   "counting_scheme": "1-2-3-4-5 / nokta-bas-bas-at-koy",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the dance style"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "breakdown",
+     "note": "Breaking down the basic footwork step-by-step with the right foot"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "Repeating the basic footwork with the left foot"
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "other",
+     "note": "Explaining the bouncing/springy style and women's arm positions"
+    },
+    {
+     "t": "1:44",
+     "seconds": 104,
+     "segment": "breakdown",
+     "note": "Adding alternating foot turns and counts"
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "other",
+     "note": "Detailing arm placement and posture for women"
+    },
+    {
+     "t": "3:29",
+     "seconds": 209,
+     "segment": "breakdown",
+     "note": "Demonstrating how to incorporate turns into the dance"
+    },
+    {
+     "t": "4:29",
+     "seconds": 269,
+     "segment": "music_practice",
+     "note": "Practicing the complete dance routine with music"
+    },
+    {
+     "t": "5:20",
+     "seconds": 320,
+     "segment": "recap",
+     "note": "Closing remarks and goodbye"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Tekirdağ Karşılaması Temel Adım",
+     "counts": "1-2-3-4-5",
+     "description": "Basic walking and hopping step pattern starting with the right foot."
+    }
+   ],
+   "cues": [
+    "nokta bas bas at koy",
+    "koş koş at koy"
+   ],
+   "teacher_style": "The teacher demonstrates the steps clearly from the back while counting out loud and explaining both women's and men's variations. He breaks down the rhythm step-by-step and practices it with music at the end.",
+   "distinctive_method": "Breaking down traditional regional dance movements by separating footwork practice from arm placement and body posture instructions before combining them with music.",
+   "what_works": [
+    "Counting clearly along with the steps",
+    "Demonstrating from the back for easy mirroring"
+   ],
+   "what_hinders": [
+    "Frequent talking without demonstration during complex parts"
+   ],
+   "evidence": [
+    {
+     "start_s": 14,
+     "end_s": 35,
+     "topic": "teaching",
+     "observation": "Teacher stands facing away from the camera, demonstrating footwork slowly while verbalizing counts.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact weight transfer nuances",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 104,
+     "end_s": 113,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm positioning with bent elbows and rhythmically bounces on the balls of his feet.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "precise muscle tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "paiV5dMEYWY",
@@ -349,6 +462,6 @@
   "polished": false,
   "file": "episodes/karsilama.json"
  },
- "fingerprint": "bb01c36690a6540f",
- "updated": "2026-12-19"
+ "fingerprint": "3ddb960914abd964",
+ "updated": "2026-12-20"
 }

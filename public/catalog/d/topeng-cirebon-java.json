@@ -480,20 +480,72 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "kBV6sDDPQfE",
+   "url": "https://www.youtube.com/watch?v=kBV6sDDPQfE",
+   "title": "Tutorial Tari Topeng Klana",
+   "channel": "Aerli Rasinah",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "intro",
+     "note": "Introduction to the Tari Topeng Klana costume tutorial."
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "Explaining and putting on the top/shirt and kain/tapis."
+    }
+   ],
+   "common_mistakes": [
+    "putting the kain backward",
+    "putting the kroong backward"
+   ],
+   "teacher_style": "The teacher explains and demonstrates the traditional costume and dressing steps for Cirebonese Mask Dance clearly with assistants. She guides each layer of attire step-by-step.",
+   "distinctive_method": "Focusing the initial tutorial entirely on the detailed traditional costuming and dressing process with live assistants.",
+   "what_works": [
+    "Live demonstration on a model makes costume steps easy to follow."
+   ],
+   "what_hinders": [
+    "Detailed dressing steps can feel repetitive for viewers wanting dance movement."
+   ],
+   "evidence": [
+    {
+     "start_s": 17,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "Instructor holding a microphone explaining costumes on stage while assistants stand by.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact costume parts",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -503,6 +555,6 @@
   "polished": false,
   "file": "episodes/topeng-cirebon-java.json"
  },
- "fingerprint": "460df98a2416fa8c",
- "updated": "2026-12-19"
+ "fingerprint": "e2ea92961f264fd1",
+ "updated": "2026-12-20"
 }

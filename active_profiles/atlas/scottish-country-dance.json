@@ -1,0 +1,178 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Intricate footwork terminology",
+          "Long sustained sets",
+          "Fast progressive rotations causing dizziness"
+        ],
+        "counts": "Simplified 4-count and 8-count phrases matched to lively music.",
+        "duration_minutes": "15",
+        "game_version": "A simplified follow-the-leader circle dance using natural walking steps and basic hand-holding."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "High-impact jumps",
+          "Complex balance-challenging turns",
+          "Sudden directional changes"
+        ],
+        "counts": "Counted in steady 4-bar or 8-bar phrases at a slow, comfortable walking pace.",
+        "seated_version": "Perform hand turns, arm gestures, and torso movements while seated in a stable chair.",
+        "standing_version": "Execute gentle walking steps in place or supported by a partner without jumping or rapid turns.",
+        "tempo_and_range": "Reduced tempo with smaller spatial range and extended rest intervals between figures."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Both hands generally given in turning with grace and finish, avoiding stiff or grabbing movements; arms are never linked.",
+      "difficulty": "intermediate",
+      "footwork": "Skip-change of step in quick-time dances, strathspey travelling step in strathspey time, pas de basque setting step, and slip step for quick sideways movement.",
+      "formation_and_space": "Dancers move in coordinated sets (longwise, square, triangular) maintaining covering and spatial awareness across multi-bar figures.",
+      "hips_and_torso": "Controlled torso alignment supporting rapid directional changes and precise formations.",
+      "levels_and_jumps": "Low to moderate elevation with emphasis on footwork precision rather than high theatrical jumps.",
+      "partnering": "Constant interaction with a partner and neighboring dancers through giving hands, verbal cues, smiling, and mutual encouragement.",
+      "posture": "Upright, graceful posture with balanced weight distribution and engagement with partners.",
+      "signature_moves": [
+        {
+          "description": "A travelling step used in quick-time dances involving a hop and progressive foot placement.",
+          "name": "Skip-change of step"
+        },
+        {
+          "description": "A setting step used in quick time executed on the spot.",
+          "name": "Pas de basque"
+        },
+        {
+          "description": "A gliding travelling step executed to slower strathspey music.",
+          "name": "Strathspey travelling step"
+        },
+        {
+          "description": "A progressive figure where partners give right and left hands alternately while moving around the set.",
+          "name": "Grand Chain"
+        }
+      ],
+      "tempo_feel": "Fast and exhilarating for quick-time reels and jigs; tempered and stately for strathspeys.",
+      "what_to_avoid": "Stiff or grabbing hand holds; mislocating position within the set; failing to coordinate phrasing with the music."
+    },
+    "music_profile": {
+      "instruments": [
+        "Bagpipes",
+        "Fiddle",
+        "Piano",
+        "Accordion"
+      ],
+      "meter": "2/2, 2/4, 6/8, or 4/4 depending on the dance type",
+      "mood_keywords": [
+        "lively",
+        "energetic",
+        "swinging",
+        "stately"
+      ],
+      "musical_form": "Reels, jigs, and strathspey reels structured around multi-bar phrases.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Fast-paced lively pulses for reels and jigs; slower, tempered tempos for strathspeys.",
+      "sound_description": "Music driven by fiddle and accordion featuring distinct lifts, risings, and fallings that match the physical phrasing of the dancers.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Skip-change of step",
+        "Pas de basque",
+        "Strathspey travelling step",
+        "Common schottische setting step",
+        "Slip step"
+      ],
+      "formation": "Longwise sets of three or four couples, square sets, or triangular sets.",
+      "level_notes": "Classes focus on mastering basic steps, spatial phrasing, and covering in unison with other dancers.",
+      "rhythm": "Duple time for reels, compound duple time for jigs, and slower stately meter for strathspeys."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "3c12c2cafb992d4f01fba2a5584b8ba6f6331576976f3dd264e9a07309586222",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: What sensor tolerances are required to automatically validate skip-change of step timing against 2/2 reel musical phrasing? Evidence needed: Footwork motion capture datasets synchronized with standard dance tempo metrics."
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do varying regional RSCDS branches interpret spatial 'covering' during complex multi-couple eightsome reels in digital instructional captures? Evidence needed: Comparative multi-camera video analysis of RSCDS demonstration teams."
+    ]
+  },
+  "id": "atlas:scottish-country-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Scottish country dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3ef19e0e08da971d",
+      "next_evidence": "Comparative multi-camera video analysis of RSCDS demonstration teams.",
+      "question": "How do varying regional RSCDS branches interpret spatial 'covering' during complex multi-couple eightsome reels in digital instructional captures?",
+      "source": "https://en.wikipedia.org/wiki/Scottish_country_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensures digital learners replicate precise group alignment without physical in-person corrections."
+    },
+    {
+      "domain": "platform",
+      "id": "35afecd515ed26f4",
+      "next_evidence": "Footwork motion capture datasets synchronized with standard dance tempo metrics.",
+      "question": "What sensor tolerances are required to automatically validate skip-change of step timing against 2/2 reel musical phrasing?",
+      "source": "https://de.wikipedia.org/wiki/Scottish_Country_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for reliable automated feedback in interactive learning applications."
+    }
+  ],
+  "research_file": "research_results/scottish-country-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "scottish-country-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Scottish_country_dance",
+    "https://www.wikidata.org/wiki/Q1430164",
+    "https://fr.wikipedia.org/wiki/Danse_écossaise",
+    "https://de.wikipedia.org/wiki/Scottish_Country_Dance",
+    "https://it.wikipedia.org/wiki/Ballo_tradizionale_scozzese",
+    "https://archive.org/details/scottishcountryd00mill",
+    "https://archive.org/details/scottishcountryd28unse",
+    "https://archive.org/details/scottishcountryd02unse"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

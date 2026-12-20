@@ -6,7 +6,8 @@
   "regression",
   "progression"
  ],
- "written_at": "2026-11-27T20:19:50Z",
+ "written_at": "2026-12-20T17:07:56Z",
+ "question": 2,
  "sources": [
   {
    "url": "https://en.wikipedia.org/wiki/Intelligent_tutoring_system",
@@ -15,6 +16,33 @@
    "authors": "Wikipedia contributors",
    "year": "",
    "journal": "Wikipedia",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2412.04477",
+   "kind": "preprint",
+   "title": "Intelligent Tutors for Adult Learners: An Analysis of Needs and Challenges",
+   "authors": "Adit Gupta, Momin Siddiqui, Glen Smith, Jenn Reddig, Christopher MacLellan",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2405.14716",
+   "kind": "preprint",
+   "title": "HTN-Based Tutors: A New Intelligent Tutoring Framework Based on Hierarchical Task Networks",
+   "authors": "Momin N. Siddiqui, Adit Gupta, Jennifer M. Reddig, Christopher J. MacLellan",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2406.17518",
+   "kind": "preprint",
+   "title": "Enhancing Explainability of Knowledge Learning Paths: Causal Knowledge Networks",
+   "authors": "Yuang Wei, Yizhou Zhou, Yuan-Hao Jiang, Bo Jiang",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
    "cited_by": 0
   },
   {
@@ -51,13 +79,31 @@
    "authors": "Izquierdo-Condoy JS, Arias-Intriago M, Montero Corrales L, Ortiz-Prado E.",
    "year": "2026",
    "journal": "JMIR medical education",
-   "cited_by": 13
+   "cited_by": 20
   }
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "Intelligent tutoring systems provide personalized instruction and adaptive feedback to support effective learning.",
- "for_the_teacher": [],
+ "quotes_offered": 3,
+ "findings": [
+  {
+   "finding": "Intelligent tutoring systems provide immediate and customized instruction or feedback to learners without requiring intervention from a human teacher.",
+   "quote": "An intelligent tutoring system (ITS) is a computer system that imitates human tutors and aims to provide immediate and customized instruction or feedback to learners, usually without requiring intervention from a human teacher.",
+   "source": "https://en.wikipedia.org/wiki/Intelligent_tutoring_system"
+  },
+  {
+   "finding": "Advanced tutoring frameworks adapt the granularity of their scaffolding based on hierarchical knowledge organizations that align with skill composition.",
+   "quote": "This organization also aligns well with the compositional nature of skills. We leverage the latter to create tutors that can adapt the granularity of their scaffolding.",
+   "source": "https://arxiv.org/abs/2405.14716"
+  },
+  {
+   "finding": "Students using adaptive tutorials achieve significantly higher assessment scores and report better engagement compared to standard resources.",
+   "quote": "In both arms of the trial, the group using adaptive tutorials obtained significantly higher assessment scores than controls. Furthermore, students indicated significantly better engagement with adaptive tutorials than the Web resource",
+   "source": "https://europepmc.org/article/MED/26292916"
+  }
+ ],
+ "principle": "Intelligent tutoring systems replicate the benefits of personalized instruction by adapting dynamically to learners' responses, knowledge structures, and needs.",
+ "for_the_teacher": [
+  "Adapt your feedback and instruction dynamically based on whether the learner's response is correct and the specific type of mistake they make."
+ ],
  "when_it_does_not_apply": "",
- "status": "thin"
+ "status": "ok"
 }

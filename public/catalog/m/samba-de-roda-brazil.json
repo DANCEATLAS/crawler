@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "samba-de-roda-brazil",
  "name": "Samba de Roda",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Ezra Bristow, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +68,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Samba weight shift",
+     "counts": "1-2-3-4",
+     "teacher": "Ezra Bristow",
+     "lesson": "EtuOr5QfeH0"
+    },
+    {
+     "step": "Caminhadas",
+     "counts": "1-2-3-4",
+     "teacher": "Ezra Bristow",
+     "lesson": "EtuOr5QfeH0"
+    }
+   ],
+   "witnesses": [
+    "the teacher Ezra Bristow, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -140,6 +163,10 @@
      "teachers": 1
     },
     {
+     "call": "Pick it up",
+     "teachers": 1
+    },
+    {
      "call": "Roda de samba",
      "teachers": 1
     },
@@ -178,5 +205,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

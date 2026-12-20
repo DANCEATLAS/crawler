@@ -472,6 +472,39 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-19"
+  },
+  {
+   "id": "X1.6.1.m1",
+   "parent": "X1.6.1",
+   "text": "Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.",
+   "why": "Without complete provenance metadata attached directly to the fact, the rule requiring verifiable context cannot be met.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "id": "X1.6.2.m1",
+   "parent": "X1.6.2",
+   "text": "A clear boundary between what is observed, what is interpreted, and what is conventional rule.",
+   "why": "Without distinct categories for facts, mixed claims cannot be verified against the rule.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "id": "X1.6.2.m2",
+   "parent": "X1.6.2",
+   "text": "A standard tag for every piece of knowledge indicating its source type.",
+   "why": "The system must know which category a witness belongs to before presenting it.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
   }
  ],
  "ties": [
@@ -1332,6 +1365,78 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-19"
+  },
+  {
+   "line": "X1.6.1",
+   "asks": "How are conflicting geographic or temporal origins for the same dance variant resolved?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "line": "X1.6.1",
+   "asks": "Where is the provenance metadata stored so that every single ingested fact retains it permanently?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "line": "X1.5.1",
+   "asks": "How does the system automatically verify whether a newly entered source is truly the earliest one?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "line": "X1.5.1",
+   "asks": "What happens when two independent primary sources give conflicting accounts of the same event?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "line": "X1.6.2",
+   "asks": "How does the system distinguish a reading from a primary observation?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "line": "X1.6.2",
+   "asks": "Where is the boundary drawn between a past claim and a current teaching convention?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "line": "X1.10",
+   "asks": "How does the system automatically detect when two different community dance styles share a common ancestor?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
+  },
+  {
+   "line": "X1.10",
+   "asks": "What specific criteria distinguish a corrupted dance record from a legitimate local adaptation?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-20"
   }
  ],
  "refused": [
@@ -1944,6 +2049,66 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-19"
+  },
+  {
+   "line": "X1.5.1",
+   "what": "A list of every historical source with the exact date and person who first recorded it.",
+   "said": "already on the list as A11. This is a task to build the library, not a part of the trace.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-20"
+  },
+  {
+   "line": "X1.10",
+   "what": "A strict way to tell a copy error from a valid regional dance variation.",
+   "said": "This is a solution or process, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-20"
+  },
+  {
+   "line": "O11",
+   "what": "The writing engine runs exclusively on Google Gemini's free tier.",
+   "said": "This is a solution/implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-20"
+  },
+  {
+   "line": "N15",
+   "what": "GitHub workflows manage capped daily and weekly automation runs.",
+   "said": "This is a task/workflow, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-20"
+  },
+  {
+   "line": "M1",
+   "what": "Music pilot candidates require cleared permissions and musician review.",
+   "said": "already on the list as M1. This is a task/process, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-20"
+  },
+  {
+   "line": "N10",
+   "what": "Database audit logs must be measured and optimized to prevent excessive growth.",
+   "said": "already on the list as N10. This is a task/advice, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-20"
   }
  ],
  "nights": [
@@ -3136,6 +3301,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-20",
+   "visited": [
+    {
+     "line": "X1.6.1",
+     "how": "gone over",
+     "needed": [
+      "A recorded location for each collected fact about a dance variant",
+      "A recorded date for when each dance statement was documented",
+      "A recorded community or group linked to each version of the dance",
+      "A clear record of which dance variant is described by a source",
+      "A schema linking provenance data directly to every harvested fact",
+      "A method to verify source metadata against the original archive record"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "X1.5.1",
+     "how": "gone over",
+     "needed": [
+      "A registry of how every claim relates to its original author",
+      "A ledger showing which historical records rely on others",
+      "A method to distinguish primary accounts from secondary repeats",
+      "A rule to verify if two quoted statements share one origin",
+      "A catalog of earliest sources for every historical assertion",
+      "A test that proves no statement rests on an unverified source"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "X1.6.2",
+     "how": "gone over",
+     "needed": [
+      "Definitions of evidence types for classifying each claim",
+      "Rules to check witness independence before combining",
+      "Format to hold metadata for each claim and witness",
+      "Method to link witnesses to the specific statement they support",
+      "System to detect contradictions between different witness kinds",
+      "Storage for provenance trails of each factual statement"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "X1.10",
+     "how": "gone over",
+     "needed": [
+      "A clear way to compare two source records for the same dance variant",
+      "Rules for resolving when two communities claim different versions of the same dance",
+      "A standard for deciding if a variation is a mistake or a distinct tradition",
+      "Methods to track which community practises each specific version of a dance",
+      "Clear criteria to separate copying errors from intentional regional dance changes",
+      "A record format for variant-specific dance facts linked to their original sources"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 3
+    }
+   ],
+   "documents": [
+    {
+     "document": "NEXT_RUN_PLAN.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Google Gemini free tier for writing engine",
+      "Supabase database backend for Dance Atlas",
+      "Lovable project UI and instruction mirror",
+      "GitHub repository as source of truth and content",
+      "Active Profile preparation and research queues",
+      "Music pilot strategy and rights evaluation",
+      "Database audit log growth measurement and prevention",
+      "Viral popularity chart schema repair and observation"
+     ],
+     "returned": 4,
+     "offered": 4
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R36",
+     "how": "known"
+    },
+    {
+     "candidate": "R37",
+     "how": "known"
+    }
+   ],
+   "proposed": 17,
+   "confirmed": 11,
+   "refused": 6,
+   "control_failed": 0,
+   "new_lines": 3,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -3174,7 +3455,11 @@
   "T12": "2026-12-19",
   "E5": "2026-12-19",
   "E8": "2026-12-19",
-  "R14": "2026-12-19"
+  "R14": "2026-12-19",
+  "X1.6.1": "2026-12-20",
+  "X1.5.1": "2026-12-20",
+  "X1.6.2": "2026-12-20",
+  "X1.10": "2026-12-20"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -3231,6 +3516,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-19",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "NEXT_RUN_PLAN.md": {
+   "mark": "6be2c068f7d1",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-20",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -3367,18 +3659,32 @@
    "on": "2026-12-19",
    "why": "",
    "as": "C7"
+  },
+  "R36": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-20",
+   "why": "T6 covers silence, speaking timing, and the open microphone.",
+   "as": "T6"
+  },
+  "R37": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-20",
+   "why": "M4 covers sound, instruments, voice, key, harmony, and feel.",
+   "as": "M4"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 182,
-   "refused": 59,
-   "confirmed": 121,
+   "proposed": 199,
+   "refused": 65,
+   "confirmed": 132,
    "thrown_out_by_a_session": 14,
    "checked": 4
   },
   "gemini-3.1-flash-lite": {
-   "checked": 180,
+   "checked": 197,
    "failed_the_control": 1,
    "proposed": 8,
    "refused": 2,

@@ -1,0 +1,822 @@
+{
+ "slug": "sasa-samoa",
+ "name": "Sasa",
+ "pack_version": "e2",
+ "built_at": "2026-12-20T17:43:30Z",
+ "researched_at": "2026-12-20T16:38:42Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative but encouraging village elder or cultural leader",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sasa",
+   "sāsā",
+   "Sasa dance",
+   "Samoan sasa",
+   "siva sasa"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sasa",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Strike of the Village",
+     "This is Sasa. Traditional Samoan."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (joAKDTan46o)",
+     "Title card: Sasa · Samoa · Traditional Samoan"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The origin and evolution of the sasa are not clearly documented by early researchers.",
+     "It appears in academic field notes from 1927–28, though early descriptions were sometimes confused with the siva lapalapa.",
+     "The word 'sasa' is cognate with other Polynesian dance terms like the Māori haka and Hawaiian ha'a."
+    ],
+    "on_screen": [
+     "Map: Samoa · Oceania",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The sasa is a communal dance used to depict Samoan history and daily life.",
+     "It is performed by all ages and genders.",
+     "It serves as a display of group unity and precision, often including a mimetic representation of the 'ava ceremony to show respect and cultural continuity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers usually sit in rows.",
+     "The dance is led by a fa'aluma who yells 'tulolo' (to bow) and 'nofo' (to sit up).",
+     "The movement consists of rhythmic claps and hand gestures that mimic daily tasks.",
+     "Watch for Tulolo, Canoe Mimicry, 'Ava Ceremony Mimicry."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (joAKDTan46o)",
+     "Captions name each signature move as it appears",
+     "Formation: Large group in rows; can transition into a canoe shape"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The sasa is primarily percussive, driven by the rhythmic striking of the body (claps and slaps) and the vocal commands of the fa'aluma.",
+     "The leader provides the tempo and transitions through shouted cues and chants, including greetings like 'Talofa' and farewells like 'Tofa' or 'fa'.",
+     "Listen for the Body percussion, Voice.",
+     "The soundscape is dominated by the sharp, collective crack of dozens of hands striking in unison, punctuated by the loud, authoritative vocal commands of the fa'aluma. There is no melodic accompaniment described; the rhythm is carried entirely by the performers' bodies and voices."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Precise, rhythmic claps and strikes"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed in village settings or at large gatherings.",
+     "Performers often wear traditional Samoan attire suitable for seated movement, though specific costume requirements are not detailed in the primary sources beyond the context of village-wide participation."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The fa'aluma is the central figure of any sasa, acting as the conductor and caller who directs the group's movements and sets the rhythm.",
+     "While the core structure remains consistent, every sasa is considered different.",
+     "The sasa is a subclass of Samoan dance and is linguistically linked to the broader family of Polynesian dances including the haka and ha'a."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sasa is variant of Siva lapalapa: Early researchers often confused the sasa with the siva lapalapa.",
+     "Sasa is sibling of Haka: The word sasa is linguistically cognate with the Māori haka."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Tulolo: Bow the head forward in response to the leader's call",
+     "Nofo: Sit up straight to begin the rhythmic sequence",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a whole Samoan community transforms into a single rhythmic machine through the art of the sasa.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the start and stop cues",
+   "level": "The Command",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the start and stop cues.",
+      "Level: The Command. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative but encouraging village elder or cultural leader"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated (traditionally), upright and alert",
+      "Intricate hand movements and rhythmic claps; arms used to mimic paddling on the outside of the formation",
+      "Torso remains mostly stable while seated, with occasional bowing (tulolo)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Precise, rhythmic claps and strikes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Tulolo: Bow the head forward in response to the leader's call",
+      "Step 2: Nofo: Sit up straight to begin the rhythmic sequence",
+      "Drill: Practice the 'tulolo' bow on command"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Rhythmic Clapping: Execute precise strikes of the palms in time with the group",
+      "Step 4: Mimetic Gestures: Perform hand movements representing tasks like cooking or paddling",
+      "Drill: Practice the 'nofo' upright transition"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Sync the 'Talofa' greeting with the first movement"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Individual improvisation; movements must be perfectly synchronized with the group"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
+      "For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the start and stop cues.",
+      "The sasa is a communal dance used to depict Samoan history and daily life.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Develop rhythmic hand precision",
+   "level": "The Strike",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Develop rhythmic hand precision.",
+      "Level: The Strike. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative but encouraging village elder or cultural leader"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated (traditionally), upright and alert",
+      "Intricate hand movements and rhythmic claps; arms used to mimic paddling on the outside of the formation",
+      "Torso remains mostly stable while seated, with occasional bowing (tulolo)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Precise, rhythmic claps and strikes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Tofa: Conclude the dance with a farewell gesture or chant",
+      "Drill: Basic 4-count synchronized clapping"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Tulolo: A collective bowing of the heads to signal the start",
+      "Canoe Mimicry: Arms on the outside of the group move in a paddling motion",
+      "Drill: Alternating palm and thigh strikes"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Increasing tempo while maintaining group unison"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Individual improvisation; movements must be perfectly synchronized with the group"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
+      "For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Large group in rows; can transition into a canoe shape"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Develop rhythmic hand precision.",
+      "The fa'aluma is the central figure of any sasa, acting as the conductor and caller who directs the group's movements and sets the rhythm.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute mimetic gestures",
+   "level": "The Story",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute mimetic gestures.",
+      "Level: The Story. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative but encouraging village elder or cultural leader"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Seated (traditionally), upright and alert",
+      "Intricate hand movements and rhythmic claps; arms used to mimic paddling on the outside of the formation",
+      "Torso remains mostly stable while seated, with occasional bowing (tulolo)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Precise, rhythmic claps and strikes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Mimetic Gestures: Perform hand movements representing tasks like cooking or paddling",
+      "Step 2: Tofa: Conclude the dance with a farewell gesture or chant",
+      "Drill: The 'paddling' arm motion"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "'Ava Ceremony Mimicry: Hand gestures depicting the preparation of the 'ava drink",
+      "Drill: The 'cooking' hand rotation"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'ava' ceremony hand sequence"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Individual improvisation; movements must be perfectly synchronized with the group"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
+      "For children: Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Large group in rows; can transition into a canoe shape"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute mimetic gestures.",
+      "The sasa is a subclass of Samoan dance and is linguistically linked to the broader family of Polynesian dances including the haka and ha'a.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Precise, rhythmic claps and strikes",
+  "instruments": [
+   "Body percussion",
+   "Voice"
+  ],
+  "vocal_style": "Shouted commands and chants (fa'aluma)",
+  "musical_form": "Call and response between leader and group",
+  "mood": [
+   "disciplined",
+   "communal",
+   "rhythmic",
+   "energetic"
+  ],
+  "sound_description": "The soundscape is dominated by the sharp, collective crack of dozens of hands striking in unison, punctuated by the loud, authoritative vocal commands of the fa'aluma. There is no melodic accompaniment described; the rhythm is carried entirely by the performers' bodies and voices.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Sasa (Samoa). Rhythm pattern: Precise, rhythmic claps and strikes. Instruments: Body percussion, Voice. Vocal style: Shouted commands and chants (fa'aluma). Form: Call and response between leader and group. Mood: disciplined, communal, rhythmic, energetic. It should sound like this: The soundscape is dominated by the sharp, collective crack of dozens of hands striking in unison, punctuated by the loud, authoritative vocal commands of the fa'aluma. There is no melodic accompaniment described; the rhythm is carried entirely by the performers' bodies and voices. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "joAKDTan46o",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditionally performed in village settings or at large gatherings. Performers often wear traditional Samoan attire suitable for seated movement, though specific costume requirements are not detailed in the primary sources beyond the context of village-wide participation.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "The 'canoe' formation seen from above",
+   "The blur of synchronized hands",
+   "The face of the fa'aluma calling commands"
+  ],
+  "costume_notes": "Traditionally performed in village settings or at large gatherings. Performers often wear traditional Samoan attire suitable for seated movement, though specific costume requirements are not detailed in the primary sources beyond the context of village-wide participation.",
+  "setting_notes": "The sasa is a communal dance used to depict Samoan history and daily life. It is performed by all ages and genders. It serves as a display of group unity and precision, often including a mimetic representation of the 'ava ceremony to show respect and cultural continuity.",
+  "map": {
+   "country": "Samoa",
+   "region": "Oceania",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "436 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 436,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sasa_(dance)",
+  "https://www.wikidata.org/wiki/Q7424953",
+  "https://archive.org/details/NPTG19360425"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a7d8a8fe38217516129267c54ef4e513c01555926f77fd85251de3cbb6cb53b5",
+ "hero_checked": "pass"
+}

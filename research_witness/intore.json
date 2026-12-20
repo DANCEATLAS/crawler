@@ -1,0 +1,149 @@
+{
+ "slug": "intore",
+ "version": 4,
+ "fingerprint": "8a13ea60c24568ea",
+ "asked_at": "2026-12-20T17:49:00Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Intore",
+   "kind": "encyclopedia",
+   "chars": 1361
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Intore",
+   "kind": "encyclopedia",
+   "chars": 7013
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Intore",
+   "kind": "encyclopedia",
+   "chars": 7087
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/02129",
+   "kind": "register",
+   "chars": 1327
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Intore is a traditional dance performed by men in Rwanda and Burundi.",
+   "stands_on": "https://en.wikipedia.org/wiki/Intore",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was historically a military training exercise for elite youth in the Itorero institution.",
+   "stands_on": "https://es.wikipedia.org/wiki/Intore",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name Intore derives from Kinyarwanda words meaning 'the chosen' or 'the best'.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Intore",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Intore",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Intore deriva de gutora («tomar») o gutorana («recoger, elegir») en lengua kiñaruanda. Por lo tanto, son «los mejores»."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers use replicas of weapons, including spears and shields.",
+   "stands_on": "https://en.wikipedia.org/wiki/Intore",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is accompanied by a drum ensemble of seven to nine drums.",
+   "stands_on": "https://en.wikipedia.org/wiki/Intore",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 1,
+  "otherwise": 0,
+  "part": 6,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Intore",
+   "quote": "El intore es una danza guerrera originaria de la región de los Grandes Lagos de África, principalmente de Ruanda y Burundi .",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Intore",
+   "quote": "L'Intore est un danseur-guerrier de l'Afrique des Grands Lacs, principalement du Rwanda et du Burundi.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Intore",
+   "quote": "L'Itorero est l'institution qui les prend en charge pendant plusieurs années. Les Intore y reçoivent une formation intensive et très complète : poésie, art de la louange, danse, autodéfense, maîtrise de soi, lutte, lancer du javelot, course",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://ich.unesco.org/en/RL/02129",
+   "quote": "Intore dancers were traditionally chosen by their leaders to undergo training in an institution known as Itorero, where they learned cultural values, governance principles, public speaking skills, traditional games and other performing arts",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Intore",
+   "quote": "En su mano derecha sostiene una lanza (icumu ) y, en la izquierda, un pequeño escudo de madera pintado con motivos geométricos( ingabo )",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Intore",
+   "quote": "Dans la main droite il tient une lance (icumu) et, dans la gauche, un petit bouclier de bois peint de motifs géométriques (ingabo)",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Intore",
+   "quote": "Los bailarines están acompañados por percusiones y, a veces, pequeños instrumentos de viento.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Intore",
+   "quote": "Les danseurs sont accompagnés par des tambourinaires et parfois de petits instruments à vent.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

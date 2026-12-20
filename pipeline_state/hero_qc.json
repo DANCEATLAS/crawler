@@ -737,9 +737,9 @@
   "history": []
  },
  "guapacha": {
-  "checked_at": "2026-12-19T17:07:41Z",
-  "hero": "9_rx9tkeQJs",
-  "verdict": "fail",
+  "checked_at": "2026-12-20T17:03:43Z",
+  "hero": "K0uGtpxuYic",
+  "verdict": "pass",
   "hard_fail": [
    "looks_like_dance"
   ],
@@ -759,12 +759,12 @@
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 7
+   "looks_like_dance": true,
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 6,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -772,9 +772,9 @@
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "Dance studio choreography to a pop song, not authentic Cuban Guapacha."
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "The video shows a couple performing a ballroom cha-cha-cha variation, consistent with the Guapacha style."
   },
   "history": [
    {
@@ -784,9 +784,17 @@
     "reason": [
      "looks_like_dance"
     ]
+   },
+   {
+    "replaced": "Zx0Yz3FTqNs",
+    "with": "K0uGtpxuYic",
+    "at": "2026-12-20T17:03:50Z",
+    "reason": [
+     "looks_like_dance"
+    ]
    }
   ],
-  "remove_from_db": false
+  "replaced_from": "Zx0Yz3FTqNs"
  },
  "beguine": {
   "checked_at": "2026-10-28T06:40:04Z",
@@ -1018,11 +1026,11 @@
   "history": []
  },
  "sambai": {
-  "checked_at": "2026-10-29T17:19:02Z",
-  "hero": "vr9AYPgOt6A",
-  "verdict": "fail",
+  "checked_at": "2026-12-20T17:03:55Z",
+  "hero": "XVNzEgmej3Y",
+  "verdict": "pass",
   "hard_fail": [
-   "not_poster"
+   "dance_visible"
   ],
   "soft_fail": [],
   "checks": {
@@ -1036,33 +1044,42 @@
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
-   "not_vertical": true,
-   "camera_ok": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": false,
    "safe": true,
    "looks_like_dance": true,
-   "vision_quality": 6
+   "vision_quality": 3
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 15,
+   "people_count": 10,
    "talking_head": false,
-   "text_poster_or_graphic": true,
-   "music_video_or_concert_crowd": true,
-   "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": true,
+   "camera_quality": "shaky_or_blurry",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 6,
-   "reason": "Shows people gathered around a fire in Belize with drums and dancing, overlaid with title text."
+   "quality": 3,
+   "reason": "Shows people gathered around a bonfire in Belize, matching the description of Sambai."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": [
+   {
+    "replaced": "prsP3jpUSFU",
+    "with": "XVNzEgmej3Y",
+    "at": "2026-12-20T17:04:36Z",
+    "reason": [
+     "dance_visible"
+    ]
+   }
+  ],
+  "replaced_from": "prsP3jpUSFU"
  },
  "sandungueo": {
-  "checked_at": "2026-12-02T04:27:29Z",
-  "hero": "8uy9mgemTgQ",
+  "checked_at": "2026-12-20T17:04:41Z",
+  "hero": "_Sv5gxAYZPI",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -1084,11 +1101,11 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 4,
+   "people_count": 9,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -1097,8 +1114,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Thumbnail shows a Zumba fitness class, not traditional Sandungueo dance."
+   "quality": 7,
+   "reason": "Zumba fitness class routine, not authentic Puerto Rican Sandungueo."
   },
   "history": [],
   "remove_from_db": false
@@ -2160,8 +2177,8 @@
   "history": []
  },
  "tambourin": {
-  "checked_at": "2026-12-19T17:00:56Z",
-  "hero": "-j4HkMYlNRQ",
+  "checked_at": "2026-12-20T16:59:42Z",
+  "hero": "ZeMBixTKYKA",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -2187,7 +2204,7 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 17,
+   "people_count": 5,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -2197,7 +2214,7 @@
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 5,
-   "reason": "Church worship dance performance with tambourines, not the French Provençal Tambourin dance."
+   "reason": "Shows modern worship dance with tambourines, not the traditional French Tambourin dance."
   },
   "history": [],
   "remove_from_db": false
@@ -4225,15 +4242,16 @@
   "history": []
  },
  "kandeka": {
-  "checked_at": "2026-12-19T17:01:09Z",
-  "hero": "5pvZGmGpPFY",
+  "checked_at": "2026-12-20T16:59:54Z",
+  "hero": "0BcSjHJMywc",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
-   "not_poster",
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -4245,26 +4263,26 @@
    "named": true,
    "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": false,
-   "not_vertical": true,
+   "not_poster": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 2
+   "vision_quality": 3
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 0,
+   "people_count": 1,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 2,
-   "reason": "Audio visualizer graphic with snow and landscape background, no dance."
+   "quality": 3,
+   "reason": "Shows a close-up portrait of a man, not stick fighting or Kandeka dancing."
   },
   "history": [],
   "remove_from_db": false
@@ -6634,10 +6652,11 @@
   "history": []
  },
  "bar": {
-  "checked_at": "2026-12-19T17:01:14Z",
-  "hero": "pW1d195WSbs",
+  "checked_at": "2026-12-20T16:59:58Z",
+  "hero": "bCSXOmcMGqk",
   "verdict": "fail",
   "hard_fail": [
+   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -6652,26 +6671,26 @@
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": true,
+   "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 4
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 6,
+   "people_count": 1,
    "talking_head": false,
-   "text_poster_or_graphic": false,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 4,
-   "reason": "Thumbnail shows a flairtending performance, not the Turkish Bar dance."
+   "quality": 5,
+   "reason": "Thumbnail shows a line dance tutorial for a pop song, not Turkish folk dance Bar."
   },
   "history": [],
   "remove_from_db": false
@@ -19991,14 +20010,16 @@
   "history": []
  },
  "zella": {
-  "checked_at": "2026-12-19T17:08:23Z",
-  "hero": "W8pG7RkE1uE",
+  "checked_at": "2026-12-20T17:04:59Z",
+  "hero": "v1ek-5bTqXg",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
+   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [
-   "named"
+   "camera_ok"
   ],
   "checks": {
    "exists": true,
@@ -20008,29 +20029,29 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": false,
-   "dance_visible": true,
+   "named": true,
+   "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": true,
+   "not_poster": false,
    "not_vertical": true,
-   "camera_ok": true,
+   "camera_ok": false,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 2
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 8,
+   "dance_visible": false,
+   "people_count": 0,
    "talking_head": false,
-   "text_poster_or_graphic": false,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": true,
+   "camera_quality": "unclear",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Thumbnail shows Bamboo Dance (Gerreh), which is different from Zella."
+   "quality": 2,
+   "reason": "Graphic logo with text and symbols, no dance visible."
   },
   "history": [],
   "remove_from_db": false
@@ -20214,15 +20235,13 @@
   "history": []
  },
  "kita": {
-  "checked_at": "2026-12-19T17:08:27Z",
-  "hero": "BouJaHSw7oc",
+  "checked_at": "2026-12-20T17:05:06Z",
+  "hero": "c0-f0Hd-EBU",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "not_vertical"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -20235,25 +20254,25 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": false,
+   "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 4
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 7,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
-   "camera_quality": "steady_amateur",
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 4,
-   "reason": "Title mismatch; video shows South Asian dance, not Haitian Kita."
+   "quality": 8,
+   "reason": "The dance is from India (Odisha), not the Haitian Kita dance."
   },
   "history": [],
   "remove_from_db": false
@@ -22071,13 +22090,16 @@
   "history": []
  },
  "purpuri": {
-  "checked_at": "2026-11-05T19:21:25Z",
-  "hero": "QFZepwoeEis",
-  "verdict": "fail",
+  "checked_at": "2026-12-20T17:05:08Z",
+  "hero": "JLQHudNhtY4",
+  "verdict": "pass",
   "hard_fail": [
-   "not_poster"
+   "dance_visible",
+   "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -22089,29 +22111,39 @@
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": true,
-   "vision_quality": 6
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 4,
+   "people_count": 11,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 6,
-   "reason": "Clear folk dance pose, event banner visible, amateur stage setting."
+   "quality": 8,
+   "reason": "Group of dancers in traditional Finnish folk costumes performing a circle dance on stage."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": [
+   {
+    "replaced": "tNMO8pPy4B0",
+    "with": "JLQHudNhtY4",
+    "at": "2026-12-20T17:05:24Z",
+    "reason": [
+     "dance_visible",
+     "looks_like_dance"
+    ]
+   }
+  ],
+  "replaced_from": "tNMO8pPy4B0"
  },
  "falak": {
   "checked_at": "2026-11-05T19:21:27Z",
@@ -22197,12 +22229,10 @@
   "history": []
  },
  "yokhor": {
-  "checked_at": "2026-12-01T00:00:27Z",
-  "hero": "WSJCx7B7HiU",
-  "verdict": "fail",
-  "hard_fail": [
-   "not_poster"
-  ],
+  "checked_at": "2026-12-20T17:05:33Z",
+  "hero": "qU9OCW0rwq0",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
    "exists": true,
@@ -22215,7 +22245,7 @@
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
@@ -22224,9 +22254,9 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 8,
+   "people_count": 3,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
@@ -22234,10 +22264,9 @@
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
    "quality": 8,
-   "reason": "Buryat dancers in traditional costumes performing Yokhor with lyric subtitles."
+   "reason": "Dancers in Buryat traditional attire holding hands, consistent with Yokhor dance."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "khanjluri": {
   "checked_at": "2026-11-05T19:21:36Z",
@@ -24808,17 +24837,11 @@
   "replaced_from": "f0unn34VB90"
  },
  "big-drum-grenada": {
-  "checked_at": "2026-11-06T18:54:15Z",
-  "hero": "efatPPQT8rg",
-  "verdict": "fail",
-  "hard_fail": [
-   "dance_visible",
-   "not_poster",
-   "looks_like_dance"
-  ],
-  "soft_fail": [
-   "named"
-  ],
+  "checked_at": "2026-12-20T17:00:10Z",
+  "hero": "1l-teEC0Vw0",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -24827,32 +24850,31 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": false,
-   "dance_visible": false,
+   "named": true,
+   "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 4
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 1,
+   "dance_visible": true,
+   "people_count": 6,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 4,
-   "reason": "The thumbnail shows a grave and a close-up of hands playing a drum, not actual dancing."
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Traditional Big Drum dance performance with musicians and dancers in traditional attire."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "biguine": {
   "checked_at": "2026-12-02T08:22:29Z",
@@ -26829,61 +26851,11 @@
   "history": []
  },
  "chilena-mexico": {
-  "checked_at": "2026-11-07T17:39:55Z",
-  "hero": "iWgtCfwGhAQ",
-  "verdict": "fail",
-  "hard_fail": [
-   "looks_like_dance"
-  ],
-  "soft_fail": [
-   "hd",
-   "named"
-  ],
-  "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": false,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": false,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 7
-  },
-  "vision": {
-   "dance_visible": true,
-   "people_count": 20,
-   "talking_head": false,
-   "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
-   "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": true,
-   "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "The video shows a traditional Chilean Cueca performance, not the Mexican Chilena dance requested."
-  },
-  "history": [],
-  "remove_from_db": false
- },
- "chula-portugal": {
-  "checked_at": "2026-11-07T17:39:57Z",
-  "hero": "9dWsPl3VjGE",
-  "verdict": "fail",
-  "hard_fail": [
-   "looks_like_dance"
-  ],
-  "soft_fail": [
-   "named"
-  ],
+  "checked_at": "2026-12-20T17:00:18Z",
+  "hero": "cwjYD3rtdeQ",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -26892,14 +26864,14 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": false,
+   "named": true,
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
+   "looks_like_dance": true,
    "vision_quality": 8
   },
   "vision": {
@@ -26912,12 +26884,51 @@
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
+   "looks_like_named_dance": "yes",
    "quality": 8,
-   "reason": "The dancers are performing Odissi, not Chula, despite the video title mismatch."
+   "reason": "Dancers performing the Chilena at Guelaguetza in traditional costumes with a large audience."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
+ },
+ "chula-portugal": {
+  "checked_at": "2026-12-20T17:00:27Z",
+  "hero": "qqrKpRFnvLE",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 5,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Dancers performing Chula Gaúcha over a wooden staff in traditional attire."
+  },
+  "history": []
  },
  "ciranda-brazil": {
   "checked_at": "2026-11-07T17:40:14Z",
@@ -28336,20 +28347,18 @@
   "history": []
  },
  "estampie-france": {
-  "checked_at": "2026-12-19T17:02:07Z",
-  "hero": "-YLWUmX_46Q",
+  "checked_at": "2026-12-20T17:00:33Z",
+  "hero": "6c7RXj4R1mE",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "hd"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
@@ -28361,21 +28370,21 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 4
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 50,
+   "people_count": 100,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 4,
-   "reason": "Modern street dance competition, not the medieval European Estampie."
+   "quality": 5,
+   "reason": "Performance at an Indian cultural festival, not medieval European Estampie."
   },
   "history": [],
   "remove_from_db": false
@@ -31816,14 +31825,15 @@
   "history": []
  },
  "klompendansen": {
-  "checked_at": "2026-11-09T21:43:44Z",
-  "hero": "qiPYDZqWCnA",
+  "checked_at": "2026-12-20T17:00:40Z",
+  "hero": "1gw7eDxKIgw",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
-   "looks_like_dance"
+   "dance_visible"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_talking_head"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -31834,27 +31844,27 @@
    "not_live": true,
    "named": true,
    "dance_visible": false,
-   "not_talking_head": true,
+   "not_talking_head": false,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 7
+   "looks_like_dance": true,
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 4,
-   "talking_head": false,
+   "people_count": 12,
+   "talking_head": true,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": true,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "The image shows people in historical costumes, but they are not dancing."
+   "looks_like_named_dance": "unsure",
+   "quality": 5,
+   "reason": "Dancers in traditional costumes are lined up, but not currently dancing."
   },
   "history": [],
   "remove_from_db": false
@@ -34823,49 +34833,44 @@
   "history": []
  },
  "moreska": {
-  "checked_at": "2026-11-10T19:15:18Z",
-  "hero": "1DZNFYwYpgg",
-  "verdict": "fail",
-  "hard_fail": [
-   "not_poster"
-  ],
-  "soft_fail": [
-   "hd"
-  ],
+  "checked_at": "2026-12-20T17:05:41Z",
+  "hero": "vVLp5KsmYj0",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": true,
-   "vision_quality": 6
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 12,
+   "people_count": 8,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 6,
-   "reason": "Clear group dance in traditional costumes, outdoor historic setting, visible text 'Croatia'."
+   "quality": 8,
+   "reason": "Authentic Moreška sword dance performance in Korčula, Croatia."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "moreska-croatia": {
   "checked_at": "2026-11-10T19:15:22Z",
@@ -37327,27 +37332,24 @@
   "history": []
  },
  "sanam-uyghur": {
-  "checked_at": "2026-12-19T17:03:23Z",
-  "hero": "OjlgiZyEONQ",
+  "checked_at": "2026-12-20T17:00:44Z",
+  "hero": "xc70X115Wwc",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "hd",
-   "not_talking_head"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
    "named": true,
    "dance_visible": true,
-   "not_talking_head": false,
+   "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
@@ -37357,8 +37359,8 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 3,
-   "talking_head": true,
+   "people_count": 2,
+   "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
@@ -37367,7 +37369,7 @@
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "The video shows a modern stage performance from a dance competition, not the traditional Uyghur Sanam dance."
+   "reason": "Name collision with a person (mentor Sanam) on a TV dance show, not the traditional Uyghur dance."
   },
   "history": [],
   "remove_from_db": false
@@ -43976,12 +43978,11 @@
   "history": []
  },
  "juego-de-man": {
-  "checked_at": "2026-12-01T00:02:26Z",
-  "hero": "iqOO1ojRZ5I",
+  "checked_at": "2026-12-20T17:05:45Z",
+  "hero": "PnTePX7rCK8",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
-   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [
@@ -43998,26 +43999,26 @@
    "named": true,
    "dance_visible": false,
    "not_talking_head": false,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 2
   },
   "vision": {
    "dance_visible": false,
    "people_count": 1,
    "talking_head": true,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Title and image show Bharatanatyam dance, not Afro-Cuban Juego de mani."
+   "quality": 2,
+   "reason": "The video is a web series episode, unrelated to the Afro-Cuban combat dance Juego de mani."
   },
   "history": [],
   "remove_from_db": false
@@ -45382,16 +45383,11 @@
   "history": []
  },
  "shexani": {
-  "checked_at": "2026-12-02T04:29:44Z",
-  "hero": "xMsEuKzQ9Mo",
-  "verdict": "fail",
-  "hard_fail": [
-   "dance_visible"
-  ],
-  "soft_fail": [
-   "not_talking_head",
-   "not_vertical"
-  ],
+  "checked_at": "2026-12-20T17:06:07Z",
+  "hero": "J7WpowV1sLE",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -45401,74 +45397,74 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
-   "not_talking_head": false,
+   "dance_visible": true,
+   "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": false,
+   "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 20,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Collage of wedding celebration showing bride, groom, singer, and guests dancing Shexani."
+  },
+  "history": []
+ },
+ "sofa-dance": {
+  "checked_at": "2026-12-20T17:06:11Z",
+  "hero": "nZ30Q4MG8Ig",
+  "verdict": "fail",
+  "hard_fail": [
+   "dance_visible",
+   "not_poster",
+   "looks_like_dance"
+  ],
+  "soft_fail": [
+   "hd"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": false,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": false,
+   "not_talking_head": true,
+   "not_poster": false,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
    "vision_quality": 3
   },
   "vision": {
    "dance_visible": false,
    "people_count": 1,
-   "talking_head": true,
-   "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
-   "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": false,
-   "unsafe_or_explicit": false,
-   "looks_like_named_dance": "unsure",
-   "quality": 3,
-   "reason": "Thumbnail shows a person talking indoors, likely a tutorial introduction, but no dance is visible."
-  },
-  "history": [],
-  "remove_from_db": false
- },
- "sofa-dance": {
-  "checked_at": "2026-12-19T17:08:40Z",
-  "hero": "zNghhA2cnOw",
-  "verdict": "fail",
-  "hard_fail": [
-   "dance_visible",
-   "looks_like_dance"
-  ],
-  "soft_fail": [
-   "not_talking_head"
-  ],
-  "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": false,
-   "not_talking_head": false,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 8
-  },
-  "vision": {
-   "dance_visible": false,
-   "people_count": 1,
-   "talking_head": true,
-   "text_poster_or_graphic": false,
+   "talking_head": false,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "The video is about furniture, specifically sofas, not the Mandinka warrior dance."
+   "quality": 3,
+   "reason": "Concert poster featuring a Ugandan pop singer, unrelated to the Mandinka dance."
   },
   "history": [],
   "remove_from_db": false
@@ -46748,8 +46744,8 @@
   "history": []
  },
  "pilou": {
-  "checked_at": "2026-12-19T17:08:56Z",
-  "hero": "r_8NTPqF_yY",
+  "checked_at": "2026-12-20T17:06:15Z",
+  "hero": "ulk1XHGjGos",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -46771,7 +46767,7 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 7
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
@@ -46780,12 +46776,12 @@
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "Shows Brazilian zouk instead of the Kanak Pilou round-dance."
+   "quality": 8,
+   "reason": "Stage performance, not traditional Kanak Pilou round-dance."
   },
   "history": [],
   "remove_from_db": false
@@ -47886,16 +47882,17 @@
   "history": []
  },
  "khutwa": {
-  "checked_at": "2026-11-15T18:00:21Z",
-  "hero": "caMWlVo8n_s",
+  "checked_at": "2026-12-20T17:06:19Z",
+  "hero": "QS71E8sN3xw",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
-   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [
-   "hd"
+   "hd",
+   "not_talking_head",
+   "camera_ok"
   ],
   "checks": {
    "exists": true,
@@ -47907,27 +47904,27 @@
    "not_live": true,
    "named": true,
    "dance_visible": false,
-   "not_talking_head": true,
-   "not_poster": false,
+   "not_talking_head": false,
+   "not_poster": true,
    "not_vertical": true,
-   "camera_ok": true,
+   "camera_ok": false,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 2
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 50,
-   "talking_head": false,
-   "text_poster_or_graphic": true,
+   "people_count": 1,
+   "talking_head": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": true,
+   "camera_quality": "shaky_or_blurry",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Indoor religious gathering, no dance poses, text overlays present."
+   "quality": 2,
+   "reason": "The thumbnail shows a blurry talking head, unrelated to the Khutwa dance."
   },
   "history": [],
   "remove_from_db": false
@@ -49920,15 +49917,17 @@
   "history": []
  },
  "siciliana": {
-  "checked_at": "2026-12-19T17:03:47Z",
-  "hero": "KRAf8MnZS0U",
+  "checked_at": "2026-12-20T17:01:01Z",
+  "hero": "0am2hg_kxdw",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
    "not_poster",
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_talking_head"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -49939,7 +49938,7 @@
    "not_live": true,
    "named": true,
    "dance_visible": false,
-   "not_talking_head": true,
+   "not_talking_head": false,
    "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
@@ -49949,8 +49948,8 @@
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 0,
-   "talking_head": false,
+   "people_count": 1,
+   "talking_head": true,
    "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
@@ -49959,7 +49958,7 @@
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "The thumbnail shows a chess board and refers to the Sicilian Defense in chess, not the dance."
+   "reason": "The thumbnail is about a chess opening (Sicilian Defense), not the dance."
   },
   "history": [],
   "remove_from_db": false
@@ -50116,14 +50115,14 @@
   "replaced_from": "2Ip3wl73Ld0"
  },
  "daggering": {
-  "checked_at": "2026-12-19T17:04:08Z",
-  "hero": "H5-26o9xGtw",
+  "checked_at": "2026-12-20T17:01:10Z",
+  "hero": "XeiF9VBZi5E",
   "verdict": "fail",
   "hard_fail": [
-   "safe"
+   "looks_like_dance"
   ],
   "soft_fail": [
-   "camera_ok"
+   "not_vertical"
   ],
   "checks": {
    "exists": true,
@@ -50137,28 +50136,28 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": false,
-   "safe": false,
-   "looks_like_dance": true,
-   "vision_quality": 3
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 2,
+   "people_count": 6,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "shaky_or_blurry",
+   "music_video_or_concert_crowd": true,
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
-   "unsafe_or_explicit": true,
-   "looks_like_named_dance": "yes",
-   "quality": 3,
-   "reason": "Blurry thumbnail showing people dancing in a dancehall style."
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "no",
+   "quality": 5,
+   "reason": "Shows a carnival crowd with people dancing, not specific daggering style."
   },
   "history": [],
-  "remove_from_db": true
+  "remove_from_db": false
  },
  "dangdut": {
   "checked_at": "2026-11-16T21:58:23Z",
@@ -59964,8 +59963,8 @@
   "history": []
  },
  "pony": {
-  "checked_at": "2026-12-19T17:04:35Z",
-  "hero": "pLrg__3E4CA",
+  "checked_at": "2026-12-20T17:01:14Z",
+  "hero": "4NaOiX2w6Y8",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -59987,21 +59986,21 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 9
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 3,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 9,
-   "reason": "This is a cosplay performance, not the 1960s Pony dance."
+   "quality": 7,
+   "reason": "Thumbnail shows modern choreography to Chappell Roan, not the 1960s Pony dance."
   },
   "history": [],
   "remove_from_db": false
@@ -62932,8 +62931,8 @@
   "history": []
  },
  "jikey": {
-  "checked_at": "2026-12-19T17:04:40Z",
-  "hero": "aRvY5NzuYqA",
+  "checked_at": "2026-12-20T17:01:18Z",
+  "hero": "1HUChrXZYes",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
@@ -62959,7 +62958,7 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": false,
@@ -62972,8 +62971,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "The thumbnail shows a video game player and gaming content, unrelated to the Jikey dance."
+   "quality": 5,
+   "reason": "Thumbnail shows a talk show host and New Year text, unrelated to the dance Jikey."
   },
   "history": [],
   "remove_from_db": false
@@ -63325,12 +63324,11 @@
   "replaced_from": "crgFPl2eaPE"
  },
  "mugo": {
-  "checked_at": "2026-12-19T17:04:52Z",
-  "hero": "j7E8k8_4b6M",
+  "checked_at": "2026-12-20T17:01:22Z",
+  "hero": "fO5lW3ys53c",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
-   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [
@@ -63347,26 +63345,26 @@
    "named": true,
    "dance_visible": false,
    "not_talking_head": false,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 1
   },
   "vision": {
    "dance_visible": false,
    "people_count": 2,
    "talking_head": true,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "The thumbnail shows social media content or a personal vlog, not the traditional Mugo drum dance."
+   "quality": 1,
+   "reason": "The video is a news report about a criminal case, completely unrelated to the dance."
   },
   "history": [],
   "remove_from_db": false
@@ -73504,8 +73502,8 @@
   "history": []
  },
  "saang": {
-  "checked_at": "2026-12-19T17:05:07Z",
-  "hero": "n2RP8InVUq0",
+  "checked_at": "2026-12-20T17:02:16Z",
+  "hero": "HM2CWuMdTdI",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -73527,11 +73525,11 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 2,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -73540,8 +73538,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "Stage performance of pop/folk-fusion dance on TV show, not traditional Saang."
+   "quality": 7,
+   "reason": "Title and dance refer to a Bollywood song choreography rather than traditional Saang folk theatre."
   },
   "history": [],
   "remove_from_db": false
@@ -75274,10 +75272,11 @@
   "history": []
  },
  "limbo-dance": {
-  "checked_at": "2026-12-19T17:05:16Z",
-  "hero": "UK7yzgVpnDA",
-  "verdict": "fail",
+  "checked_at": "2026-12-20T17:02:20Z",
+  "hero": "UU0UDTAIFAA",
+  "verdict": "pass",
   "hard_fail": [
+   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -75296,25 +75295,35 @@
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 8
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 8,
+   "people_count": 12,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "K-pop music video performance featuring choreography unrelated to traditional limbo dance."
+   "looks_like_named_dance": "unsure",
+   "quality": 7,
+   "reason": "Group performing on stage in colorful costumes, limbo bar not clearly visible."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": [
+   {
+    "replaced": "FRENkfhwTa0",
+    "with": "UU0UDTAIFAA",
+    "at": "2026-12-20T17:02:31Z",
+    "reason": [
+     "not_poster",
+     "looks_like_dance"
+    ]
+   }
+  ],
+  "replaced_from": "FRENkfhwTa0"
  },
  "shoulder-pole-dance": {
   "checked_at": "2026-12-16T06:03:41Z",
@@ -76532,48 +76541,49 @@
   "history": []
  },
  "troika-dance": {
-  "checked_at": "2026-12-19T17:05:23Z",
-  "hero": "WxAiMVJgBpY",
+  "checked_at": "2026-12-20T17:02:36Z",
+  "hero": "zcoNJHhUO2w",
   "verdict": "fail",
   "hard_fail": [
-   "not_another_dance"
+   "dance_visible",
+   "not_poster",
+   "looks_like_dance"
   ],
   "soft_fail": [
-   "hd"
+   "named",
+   "not_talking_head"
   ],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
+   "named": false,
+   "dance_visible": false,
+   "not_talking_head": false,
+   "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 7,
-   "not_another_dance": false,
-   "another_thing_of_the_name": "A German folk dance performed at a German festival in Borboleta."
+   "looks_like_dance": false,
+   "vision_quality": 8
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 6,
-   "talking_head": false,
-   "text_poster_or_graphic": false,
+   "dance_visible": false,
+   "people_count": 1,
+   "talking_head": true,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": true,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "yes",
-   "quality": 7,
-   "reason": "Performers in traditional Russian costumes dancing on stage."
+   "looks_like_named_dance": "no",
+   "quality": 8,
+   "reason": "The thumbnail shows a numerology or astrology video about the number three, not the Troika dance."
   },
   "history": [
    {
@@ -76934,16 +76944,16 @@
   "history": []
  },
  "sammi-dance": {
-  "checked_at": "2026-12-19T17:05:28Z",
-  "hero": "UQDhxwtIcHU",
+  "checked_at": "2026-12-20T17:02:53Z",
+  "hero": "0mC89rQY1Z0",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
+   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [
-   "named",
-   "not_talking_head"
+   "named"
   ],
   "checks": {
    "exists": true,
@@ -76955,27 +76965,27 @@
    "not_live": true,
    "named": false,
    "dance_visible": false,
-   "not_talking_head": false,
-   "not_poster": true,
+   "not_talking_head": true,
+   "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 3
+   "vision_quality": 2
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 2,
-   "talking_head": true,
-   "text_poster_or_graphic": false,
+   "people_count": 0,
+   "talking_head": false,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 3,
-   "reason": "Reaction video thumbnail with unrelated content, not showing Sammi dance."
+   "quality": 2,
+   "reason": "Thumbnail is about toxic people and snakes, unrelated to Sammi dance."
   },
   "history": [],
   "remove_from_db": false
@@ -77413,46 +77423,47 @@
   "replaced_from": "7yC9JAeFM8A"
  },
  "cadence-lypso": {
-  "checked_at": "2026-12-19T17:06:27Z",
-  "hero": "LYniAyg_lMU",
+  "checked_at": "2026-12-20T17:03:10Z",
+  "hero": "Sf8qJCUKxaU",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
-   "not_poster",
-   "looks_like_dance"
+   "not_poster"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "hd",
+   "camera_ok"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": true,
+   "hd": false,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": false,
    "not_vertical": true,
-   "camera_ok": true,
+   "camera_ok": false,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 3
+   "looks_like_dance": true,
+   "vision_quality": 5
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 0,
+   "dance_visible": true,
+   "people_count": 7,
    "talking_head": false,
    "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "camera_quality": "unclear",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 3,
-   "reason": "The image is a text graphic promoting Cadence-Lypso Month, with no dancers visible."
+   "looks_like_named_dance": "yes",
+   "quality": 5,
+   "reason": "Album cover showing band members dancing in a vintage style."
   },
   "history": [],
   "remove_from_db": false
@@ -77538,13 +77549,10 @@
   "history": []
  },
  "phulpati-dance": {
-  "checked_at": "2026-12-19T17:06:31Z",
-  "hero": "PCn1uFIZrSQ",
-  "verdict": "fail",
-  "hard_fail": [
-   "not_poster",
-   "looks_like_dance"
-  ],
+  "checked_at": "2026-12-20T17:03:18Z",
+  "hero": "uKN9JbEadDY",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
    "exists": true,
@@ -77557,29 +77565,28 @@
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
+   "looks_like_dance": true,
    "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 20,
+   "people_count": 100,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
+   "looks_like_named_dance": "unsure",
    "quality": 5,
-   "reason": "The title and content show Gurung dance, which does not match Phulpati Dance from Madhya Pradesh."
+   "reason": "Shows a folk performance outdoors in front of a crowd, but exact style is unclear."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "yangju-byeolsandae-nori": {
   "checked_at": "2026-12-19T17:06:39Z",
@@ -77890,6 +77897,48 @@
    "looks_like_named_dance": "yes",
    "quality": 6,
    "reason": "A single dancer performing a traditional Greek dance step in a home setting."
+  },
+  "history": []
+ },
+ "cumbia-panama": {
+  "checked_at": "2026-12-20T17:03:38Z",
+  "hero": "BwiVASBO86E",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 4
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 8,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 4,
+   "reason": "Dancers performing Panamanian cumbia on stage in traditional attire."
   },
   "history": []
  }

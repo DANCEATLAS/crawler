@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex 'ava ceremony gestures",
+          "Long periods of sitting perfectly still"
+        ],
+        "counts": "Simple 1-2-3-4 clapping rhythms.",
+        "duration_minutes": "3",
+        "game_version": "Follow-the-leader style where children mimic the fa'aluma's daily task gestures."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid overhead arm movements",
+          "Standing transitions if balance is an issue"
+        ],
+        "counts": "Use simple 4-beat patterns.",
+        "seated_version": "The dance is naturally performed seated, making it highly accessible.",
+        "standing_version": "Omit any standing transitions; remain seated throughout.",
+        "tempo_and_range": "Reduce the speed of the strikes; keep hand movements within a comfortable chest-level range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Intricate hand movements and rhythmic claps; arms used to mimic paddling on the outside of the formation",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Large group in rows; can transition into a canoe shape",
+      "hips_and_torso": "Torso remains mostly stable while seated, with occasional bowing (tulolo)",
+      "levels_and_jumps": "Primarily ground-level (seated); some standing transitions",
+      "partnering": "None; collective synchronization",
+      "posture": "Seated (traditionally), upright and alert",
+      "signature_moves": [
+        {
+          "description": "A collective bowing of the heads to signal the start",
+          "name": "Tulolo"
+        },
+        {
+          "description": "Arms on the outside of the group move in a paddling motion",
+          "name": "Canoe Mimicry"
+        },
+        {
+          "description": "Hand gestures depicting the preparation of the 'ava drink",
+          "name": "'Ava Ceremony Mimicry"
+        }
+      ],
+      "tempo_feel": "Precise and sharp",
+      "what_to_avoid": "Individual improvisation; movements must be perfectly synchronized with the group"
+    },
+    "music_profile": {
+      "instruments": [
+        "Body percussion",
+        "Voice"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "disciplined",
+        "communal",
+        "rhythmic",
+        "energetic"
+      ],
+      "musical_form": "Call and response between leader and group",
+      "reference_recordings": [],
+      "rhythm_pattern": "Precise, rhythmic claps and strikes",
+      "sound_description": "The soundscape is dominated by the sharp, collective crack of dozens of hands striking in unison, punctuated by the loud, authoritative vocal commands of the fa'aluma. There is no melodic accompaniment described; the rhythm is carried entirely by the performers' bodies and voices.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Shouted commands and chants (fa'aluma)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Tulolo: Bow the head forward in response to the leader's call",
+        "Nofo: Sit up straight to begin the rhythmic sequence",
+        "Rhythmic Clapping: Execute precise strikes of the palms in time with the group",
+        "Mimetic Gestures: Perform hand movements representing tasks like cooking or paddling",
+        "Tofa: Conclude the dance with a farewell gesture or chant"
+      ],
+      "formation": "Large group, usually seated in rows or forming a symbolic shape like a canoe.",
+      "level_notes": "Beginners focus on the timing of the 'tulolo' and 'nofo' commands and basic clapping synchronization.",
+      "rhythm": "Percussive and steady, dictated by the leader's vocal cues and the sound of synchronized clapping."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "d23dfc18ac895ae89f6e2c79d04d77fa5535e6aea75b9549b17172b89203794b",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts for the 'canoe' and 'umu' movements? Evidence needed: https://en.wikipedia.org/wiki/Sasa_(dance)"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:sasa-samoa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Sasa",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d95753c4b9819d6e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+      "question": "What are the specific rhythmic counts for the 'canoe' and 'umu' movements?",
+      "source": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional counts for the movement_profile."
+    }
+  ],
+  "research_file": "research_results/sasa-samoa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "sasa-samoa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sasa_(dance)",
+    "https://www.wikidata.org/wiki/Q7424953",
+    "https://archive.org/details/NPTG19360425"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

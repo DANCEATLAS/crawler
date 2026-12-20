@@ -1,6 +1,6 @@
 {
  "standard": "AR-1",
- "evaluated_on": "2026-12-19",
+ "evaluated_on": "2026-12-20",
  "items": [
   "published",
   "story",
@@ -19,15 +19,15 @@
   "picture"
  ],
  "counts": {
-  "listed": 1806,
-  "researched": 1568,
-  "published": 1391,
-  "active_ready": 215,
-  "one_short": 272,
-  "two_short": 160,
-  "three_to_five_short": 255,
-  "story_ready_teaching_withheld": 202,
-  "lessons_studied": 1067,
+  "listed": 1841,
+  "researched": 1612,
+  "published": 1434,
+  "active_ready": 221,
+  "one_short": 273,
+  "two_short": 170,
+  "three_to_five_short": 258,
+  "story_ready_teaching_withheld": 207,
+  "lessons_studied": 1089,
   "performances_observed": 1020
  },
  "profiles": {
@@ -1136,6 +1136,17 @@
    },
    "state": "building"
   },
+  "atilogwu-nigeria": {
+   "have": 12,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "rhythm",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
+  },
   "atsiagbekor": {
    "have": 10,
    "of": 15,
@@ -1214,6 +1225,18 @@
     "study_video": "performance"
    },
    "state": "building"
+  },
+  "ayyala-uae-oman": {
+   "have": 12,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "rhythm",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
   },
   "ayyalah": {
    "have": 13,
@@ -1398,6 +1421,16 @@
    "via": {},
    "state": "story_ready_teaching_withheld"
   },
+  "baishou-dance": {
+   "have": 4,
+   "of": 6,
+   "missing": [
+    "hero_video",
+    "picture"
+   ],
+   "via": {},
+   "state": "teaching_withheld"
+  },
   "bajidor-kahot": {
    "have": 12,
    "of": 15,
@@ -1424,6 +1457,21 @@
     "study_video": "lesson"
    },
    "state": "story_ready_teaching_withheld"
+  },
+  "bakisimba-uganda": {
+   "have": 9,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "posture",
+    "signature_moves",
+    "rhythm",
+    "mistakes",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
   },
   "baksa-kembang": {
    "have": 13,
@@ -1745,6 +1793,19 @@
    "via": {},
    "state": "building"
   },
+  "barachum": {
+   "have": 5,
+   "of": 6,
+   "missing": [
+    "picture"
+   ],
+   "via": {
+    "posture": "performance",
+    "rhythm": "performance",
+    "study_video": "performance"
+   },
+   "state": "teaching_withheld"
+  },
   "bardo-chham": {
    "have": 11,
    "of": 15,
@@ -1791,6 +1852,15 @@
     "study_video": "lesson"
    },
    "state": "building"
+  },
+  "barong-dance": {
+   "have": 5,
+   "of": 6,
+   "missing": [
+    "sound"
+   ],
+   "via": {},
+   "state": "teaching_withheld"
   },
   "baroque-dance": {
    "have": 14,
@@ -2256,10 +2326,9 @@
    "state": "active_ready"
   },
   "big-drum-grenada": {
-   "have": 4,
+   "have": 5,
    "of": 6,
    "missing": [
-    "hero_video",
     "picture"
    ],
    "via": {},
@@ -2620,17 +2689,18 @@
    "ritual_context": true
   },
   "bon-odori-japan": {
-   "have": 9,
+   "have": 11,
    "of": 15,
    "missing": [
     "footwork_counts",
     "posture",
     "signature_moves",
-    "rhythm",
-    "mistakes",
-    "study_video"
+    "mistakes"
    ],
-   "via": {},
+   "via": {
+    "rhythm": "lesson",
+    "study_video": "lesson"
+   },
    "state": "building",
    "ritual_context": true
   },
@@ -3009,15 +3079,14 @@
    "state": "building"
   },
   "buchaechum-korea": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "study_video": "lesson"
    },
-   "state": "building",
+   "state": "active_ready",
    "ritual_context": true
   },
   "buffalo-dance": {
@@ -3086,6 +3155,18 @@
    },
    "state": "building"
   },
+  "bulerias": {
+   "have": 11,
+   "of": 15,
+   "missing": [
+    "posture",
+    "arms",
+    "hero_video",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
+  },
   "bullerengue": {
    "have": 15,
    "of": 15,
@@ -3103,6 +3184,18 @@
    "of": 15,
    "missing": [
     "footwork_counts",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
+  },
+  "bumba-meu-boi": {
+   "have": 12,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "rhythm",
     "study_video"
    ],
    "via": {},
@@ -3456,14 +3549,15 @@
    "state": "building"
   },
   "cachucha-spain": {
-   "have": 12,
+   "have": 14,
    "of": 15,
    "missing": [
-    "footwork_counts",
-    "mistakes",
-    "study_video"
+    "mistakes"
    ],
-   "via": {},
+   "via": {
+    "footwork_counts": "lesson",
+    "study_video": "lesson"
+   },
    "state": "building"
   },
   "caci": {
@@ -3716,6 +3810,17 @@
     "study_video": "lesson"
    },
    "state": "building"
+  },
+  "carimbo-brazil": {
+   "have": 13,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
   },
   "carinosa": {
    "have": 14,
@@ -4039,14 +4144,15 @@
    "state": "story_ready_teaching_withheld"
   },
   "chamame": {
-   "have": 12,
+   "have": 14,
    "of": 15,
    "missing": [
-    "footwork_counts",
-    "mistakes",
-    "study_video"
+    "mistakes"
    ],
-   "via": {},
+   "via": {
+    "footwork_counts": "lesson",
+    "study_video": "lesson"
+   },
    "state": "building",
    "ritual_context": true
   },
@@ -4289,7 +4395,7 @@
     "footwork_counts"
    ],
    "via": {
-    "study_video": "performance"
+    "study_video": "lesson"
    },
    "state": "building",
    "ritual_context": true
@@ -4379,7 +4485,7 @@
    "state": "not_published"
   },
   "chilena-mexico": {
-   "have": 5,
+   "have": 6,
    "of": 15,
    "missing": [
     "story",
@@ -4390,7 +4496,6 @@
     "signature_moves",
     "lesson_plan",
     "mistakes",
-    "hero_video",
     "study_video"
    ],
    "via": {},
@@ -4496,7 +4601,7 @@
    "state": "building"
   },
   "chula-portugal": {
-   "have": 6,
+   "have": 7,
    "of": 15,
    "missing": [
     "story",
@@ -4506,7 +4611,6 @@
     "signature_moves",
     "rhythm",
     "lesson_plan",
-    "hero_video",
     "study_video"
    ],
    "via": {},
@@ -4547,12 +4651,11 @@
    "state": "building"
   },
   "chumba": {
-   "have": 7,
+   "have": 8,
    "of": 15,
    "missing": [
     "published",
     "story",
-    "status",
     "footwork_counts",
     "signature_moves",
     "lesson_plan",
@@ -4564,6 +4667,7 @@
     "arms": "performance",
     "formation": "performance",
     "rhythm": "performance",
+    "sound": "performance",
     "study_video": "performance"
    },
    "state": "not_published"
@@ -5000,16 +5104,16 @@
    "ritual_context": true
   },
   "corridinho-portugal": {
-   "have": 10,
+   "have": 14,
    "of": 15,
    "missing": [
-    "footwork_counts",
-    "rhythm",
-    "mistakes",
-    "study_video",
-    "picture"
+    "footwork_counts"
    ],
-   "via": {},
+   "via": {
+    "rhythm": "lesson",
+    "mistakes": "lesson",
+    "study_video": "lesson"
+   },
    "state": "building"
   },
   "cotillion-france": {
@@ -5097,6 +5201,7 @@
    "missing": [],
    "via": {
     "footwork_counts": "lesson",
+    "arms": "performance",
     "study_video": "lesson"
    },
    "state": "active_ready"
@@ -5152,6 +5257,22 @@
     "story",
     "footwork_counts",
     "hero_video",
+    "study_video",
+    "picture"
+   ],
+   "via": {},
+   "state": "building"
+  },
+  "crnogorsko-oro": {
+   "have": 7,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "posture",
+    "arms",
+    "rhythm",
+    "lesson_plan",
+    "mistakes",
     "study_video",
     "picture"
    ],
@@ -5252,11 +5373,10 @@
    "ritual_context": true
   },
   "cumbia-panama": {
-   "have": 12,
+   "have": 13,
    "of": 15,
    "missing": [
     "footwork_counts",
-    "hero_video",
     "study_video"
    ],
    "via": {},
@@ -5832,6 +5952,13 @@
    "state": "story_ready_teaching_withheld"
   },
   "diablada-punena": {
+   "have": 6,
+   "of": 6,
+   "missing": [],
+   "via": {},
+   "state": "story_ready_teaching_withheld"
+  },
+  "diablos-danzantes-de-yare": {
    "have": 6,
    "of": 6,
    "missing": [],
@@ -6958,6 +7085,15 @@
    },
    "state": "building"
   },
+  "forro": {
+   "have": 15,
+   "of": 15,
+   "missing": [],
+   "via": {
+    "study_video": "lesson"
+   },
+   "state": "active_ready"
+  },
   "fouette": {
    "have": 14,
    "of": 15,
@@ -7346,6 +7482,18 @@
    "state": "building",
    "ritual_context": true
   },
+  "gangsta-walking": {
+   "have": 11,
+   "of": 15,
+   "missing": [
+    "story",
+    "footwork_counts",
+    "hero_video",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
+  },
   "garadi": {
    "have": 12,
    "of": 15,
@@ -7653,6 +7801,20 @@
    },
    "state": "building"
   },
+  "gigue-quebecoise": {
+   "have": 9,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "posture",
+    "arms",
+    "signature_moves",
+    "study_video",
+    "picture"
+   ],
+   "via": {},
+   "state": "building"
+  },
   "gloving": {
    "have": 15,
    "of": 15,
@@ -7926,14 +8088,13 @@
    "state": "building"
   },
   "guapacha": {
-   "have": 9,
+   "have": 10,
    "of": 15,
    "missing": [
     "published",
     "footwork_counts",
     "rhythm",
     "sound",
-    "hero_video",
     "study_video"
    ],
    "via": {},
@@ -8145,19 +8306,30 @@
    "state": "building"
   },
   "gwoka": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "mistakes"
-   ],
+   "missing": [],
    "via": {
     "footwork_counts": "lesson",
     "posture": "performance",
     "arms": "performance",
+    "mistakes": "lesson",
     "study_video": "lesson"
    },
-   "state": "building",
+   "state": "active_ready",
    "ritual_context": true
+  },
+  "habanera": {
+   "have": 11,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "arms",
+    "signature_moves",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
   },
   "haitian-dance": {
    "have": 6,
@@ -8490,6 +8662,22 @@
    "state": "building",
    "ritual_context": true
   },
+  "hojagiri": {
+   "have": 12,
+   "of": 15,
+   "missing": [
+    "published",
+    "footwork_counts",
+    "mistakes"
+   ],
+   "via": {
+    "signature_moves": "performance",
+    "rhythm": "performance",
+    "sound": "performance",
+    "study_video": "performance"
+   },
+   "state": "not_published"
+  },
   "hokey-pokey": {
    "have": 9,
    "of": 15,
@@ -8644,13 +8832,14 @@
    "state": "active_ready"
   },
   "horo-bulgaria": {
-   "have": 13,
+   "have": 14,
    "of": 15,
    "missing": [
-    "footwork_counts",
-    "study_video"
+    "footwork_counts"
    ],
-   "via": {},
+   "via": {
+    "study_video": "lesson"
+   },
    "state": "building"
   },
   "horos": {
@@ -9509,6 +9698,16 @@
    },
    "state": "building"
   },
+  "jenkka": {
+   "have": 13,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
+  },
   "jerkin": {
    "have": 14,
    "of": 15,
@@ -9740,6 +9939,17 @@
    },
    "state": "active_ready"
   },
+  "jota-spain": {
+   "have": 13,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
+  },
   "juba-dance": {
    "have": 6,
    "of": 6,
@@ -9932,7 +10142,7 @@
     "footwork_counts"
    ],
    "via": {
-    "study_video": "performance"
+    "study_video": "lesson"
    },
    "state": "building",
    "ritual_context": true
@@ -10224,7 +10434,7 @@
     "arms": "performance",
     "signature_moves": "performance",
     "sound": "performance",
-    "study_video": "performance"
+    "study_video": "lesson"
    },
    "state": "building"
   },
@@ -10248,6 +10458,26 @@
     "signature_moves": "performance",
     "study_video": "performance"
    },
+   "state": "building"
+  },
+  "kaseko": {
+   "have": 3,
+   "of": 15,
+   "missing": [
+    "story",
+    "footwork_counts",
+    "posture",
+    "arms",
+    "formation",
+    "signature_moves",
+    "rhythm",
+    "lesson_plan",
+    "mistakes",
+    "hero_video",
+    "study_video",
+    "picture"
+   ],
+   "via": {},
    "state": "building"
   },
   "kathak": {
@@ -10291,6 +10521,16 @@
    "missing": [],
    "via": {},
    "state": "story_ready_teaching_withheld"
+  },
+  "kawina": {
+   "have": 4,
+   "of": 6,
+   "missing": [
+    "story",
+    "hero_video"
+   ],
+   "via": {},
+   "state": "teaching_withheld"
   },
   "kazbeguri": {
    "have": 14,
@@ -10454,7 +10694,7 @@
    "state": "teaching_withheld"
   },
   "khanchobany": {
-   "have": 9,
+   "have": 8,
    "of": 15,
    "missing": [
     "footwork_counts",
@@ -10462,6 +10702,7 @@
     "arms",
     "signature_moves",
     "sound",
+    "hero_video",
     "study_video"
    ],
    "via": {},
@@ -10572,7 +10813,7 @@
     "footwork_counts"
    ],
    "via": {
-    "rhythm": "performance",
+    "rhythm": "lesson",
     "study_video": "lesson"
    },
    "state": "building",
@@ -10937,6 +11178,18 @@
    "of": 6,
    "missing": [],
    "via": {},
+   "state": "story_ready_teaching_withheld"
+  },
+  "kromanti-dance": {
+   "have": 6,
+   "of": 6,
+   "missing": [],
+   "via": {
+    "posture": "performance",
+    "arms": "performance",
+    "rhythm": "performance",
+    "study_video": "performance"
+   },
    "state": "story_ready_teaching_withheld"
   },
   "krumping": {
@@ -11486,6 +11739,21 @@
    "via": {},
    "state": "story_ready_teaching_withheld"
   },
+  "les-lanciers": {
+   "have": 8,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "posture",
+    "arms",
+    "rhythm",
+    "sound",
+    "mistakes",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
+  },
   "lesnoto": {
    "have": 14,
    "of": 15,
@@ -11611,17 +11879,32 @@
    "ritual_context": true
   },
   "limbo-dance": {
-   "have": 11,
+   "have": 12,
    "of": 15,
    "missing": [
     "footwork_counts",
     "signature_moves",
-    "hero_video",
     "study_video"
    ],
    "via": {},
    "state": "building",
    "ritual_context": true
+  },
+  "lindjo": {
+   "have": 7,
+   "of": 15,
+   "missing": [
+    "story",
+    "footwork_counts",
+    "posture",
+    "arms",
+    "signature_moves",
+    "lesson_plan",
+    "mistakes",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
   },
   "lindy-hop": {
    "have": 14,
@@ -11938,6 +12221,17 @@
    },
    "state": "active_ready"
   },
+  "lundu-brazil": {
+   "have": 13,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
+  },
   "luoshan-dragon": {
    "have": 3,
    "of": 6,
@@ -12074,6 +12368,17 @@
    },
    "state": "active_ready"
   },
+  "maculele-brazil": {
+   "have": 13,
+   "of": 15,
+   "missing": [
+    "hero_video",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
+  },
   "madison": {
    "have": 15,
    "of": 15,
@@ -12097,6 +12402,18 @@
     "study_video": "lesson"
    },
    "state": "building"
+  },
+  "magunatip-sabah": {
+   "have": 12,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "signature_moves",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
   },
   "mahari-dance": {
    "have": 5,
@@ -12279,6 +12596,20 @@
     "lesson_plan": "lesson",
     "study_video": "lesson"
    },
+   "state": "building"
+  },
+  "malipenga-malawi": {
+   "have": 9,
+   "of": 15,
+   "missing": [
+    "story",
+    "footwork_counts",
+    "arms",
+    "signature_moves",
+    "rhythm",
+    "study_video"
+   ],
+   "via": {},
    "state": "building"
   },
   "maloya": {
@@ -12466,6 +12797,13 @@
     "signature_moves": "performance",
     "study_video": "lesson"
    },
+   "state": "story_ready_teaching_withheld"
+  },
+  "maracatu-brazil": {
+   "have": 6,
+   "of": 6,
+   "missing": [],
+   "via": {},
    "state": "story_ready_teaching_withheld"
   },
   "marathukali": {
@@ -13510,6 +13848,21 @@
    "via": {},
    "state": "building",
    "ritual_context": true
+  },
+  "muineira": {
+   "have": 8,
+   "of": 15,
+   "missing": [
+    "story",
+    "footwork_counts",
+    "posture",
+    "arms",
+    "mistakes",
+    "hero_video",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
   },
   "muixeranga": {
    "have": 6,
@@ -14846,7 +15199,7 @@
    "state": "building"
   },
   "phulpati-dance": {
-   "have": 4,
+   "have": 5,
    "of": 15,
    "missing": [
     "footwork_counts",
@@ -14858,7 +15211,6 @@
     "sound",
     "lesson_plan",
     "mistakes",
-    "hero_video",
     "study_video"
    ],
    "via": {},
@@ -15719,12 +16071,34 @@
    "state": "building"
   },
   "randai-minangkabau": {
-   "have": 11,
+   "have": 13,
    "of": 15,
    "missing": [
     "footwork_counts",
-    "signature_moves",
-    "rhythm",
+    "rhythm"
+   ],
+   "via": {
+    "signature_moves": "lesson",
+    "study_video": "lesson"
+   },
+   "state": "building"
+  },
+  "rapper-sword": {
+   "have": 12,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "posture",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
+  },
+  "raqs-baladi-egypt": {
+   "have": 13,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
     "study_video"
    ],
    "via": {},
@@ -15808,6 +16182,22 @@
     "study_video": "lesson"
    },
    "state": "active_ready"
+  },
+  "red-river-jig": {
+   "have": 7,
+   "of": 15,
+   "missing": [
+    "story",
+    "footwork_counts",
+    "arms",
+    "signature_moves",
+    "rhythm",
+    "mistakes",
+    "study_video",
+    "picture"
+   ],
+   "via": {},
+   "state": "building"
   },
   "redowa": {
    "have": 15,
@@ -16494,15 +16884,14 @@
    "state": "active_ready"
   },
   "samba-de-roda-brazil": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "study_video": "lesson"
    },
-   "state": "building",
+   "state": "active_ready",
    "ritual_context": true
   },
   "samba-funk": {
@@ -16706,6 +17095,19 @@
    },
    "state": "not_published"
   },
+  "sasa-samoa": {
+   "have": 11,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "rhythm",
+    "study_video",
+    "picture"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
+  },
   "sato-kagura": {
    "have": 4,
    "of": 6,
@@ -16780,6 +17182,16 @@
     "study_video": "lesson"
    },
    "state": "active_ready"
+  },
+  "scottish-country-dance": {
+   "have": 13,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
   },
   "scottish-sword-dances": {
    "have": 14,
@@ -16857,14 +17269,15 @@
    "state": "active_ready"
   },
   "seguidilla-spain": {
-   "have": 12,
+   "have": 14,
    "of": 15,
    "missing": [
-    "footwork_counts",
-    "signature_moves",
-    "study_video"
+    "footwork_counts"
    ],
-   "via": {},
+   "via": {
+    "signature_moves": "lesson",
+    "study_video": "lesson"
+   },
    "state": "building"
   },
   "seis": {
@@ -16878,6 +17291,22 @@
     "rhythm",
     "mistakes",
     "hero_video",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
+  },
+  "seis-puerto-rico": {
+   "have": 7,
+   "of": 15,
+   "missing": [
+    "story",
+    "footwork_counts",
+    "posture",
+    "arms",
+    "signature_moves",
+    "rhythm",
+    "mistakes",
     "study_video"
    ],
    "via": {},
@@ -17246,21 +17675,30 @@
    "via": {},
    "state": "building"
   },
-  "singkil": {
-   "have": 11,
-   "of": 15,
-   "missing": [
-    "published",
-    "status",
-    "footwork_counts",
-    "signature_moves"
-   ],
+  "singhi-chham": {
+   "have": 6,
+   "of": 6,
+   "missing": [],
    "via": {
     "posture": "performance",
+    "arms": "performance",
+    "signature_moves": "performance",
     "rhythm": "performance",
     "study_video": "performance"
    },
-   "state": "not_published",
+   "state": "story_ready_teaching_withheld"
+  },
+  "singkil": {
+   "have": 14,
+   "of": 15,
+   "missing": [
+    "footwork_counts"
+   ],
+   "via": {
+    "rhythm": "performance",
+    "study_video": "performance"
+   },
+   "state": "building",
    "ritual_context": true
   },
   "singkil-philippines": {
@@ -17718,6 +18156,16 @@
    },
    "state": "active_ready",
    "ritual_context": true
+  },
+  "son-jarocho": {
+   "have": 13,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
   },
   "sonderhoning": {
    "have": 0,
@@ -18406,6 +18854,15 @@
    "via": {},
    "state": "story_ready_teaching_withheld"
   },
+  "tambor-venezolano": {
+   "have": 5,
+   "of": 6,
+   "missing": [
+    "picture"
+   ],
+   "via": {},
+   "state": "teaching_withheld"
+  },
   "tamborito-panama": {
    "have": 14,
    "of": 15,
@@ -18456,14 +18913,14 @@
    "ritual_context": true
   },
   "tamzara": {
-   "have": 12,
+   "have": 13,
    "of": 15,
    "missing": [
-    "footwork_counts",
     "posture",
     "hero_video"
    ],
    "via": {
+    "footwork_counts": "lesson",
     "study_video": "lesson"
    },
    "state": "building",
@@ -18547,20 +19004,6 @@
     "study_video": "performance"
    },
    "state": "not_published"
-  },
-  "tanztheater": {
-   "have": 14,
-   "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
-   "via": {
-    "posture": "performance",
-    "arms": "performance",
-    "rhythm": "performance",
-    "study_video": "lesson"
-   },
-   "state": "building"
   },
   "tap-dance": {
    "have": 15,
@@ -18874,12 +19317,42 @@
    },
    "state": "building"
   },
+  "tende-niger": {
+   "have": 6,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "posture",
+    "arms",
+    "signature_moves",
+    "rhythm",
+    "mistakes",
+    "hero_video",
+    "study_video",
+    "picture"
+   ],
+   "via": {},
+   "state": "building"
+  },
   "tertali": {
    "have": 6,
    "of": 6,
    "missing": [],
    "via": {},
    "state": "story_ready_teaching_withheld"
+  },
+  "teskoto": {
+   "have": 10,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "arms",
+    "signature_moves",
+    "mistakes",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building"
   },
   "texas-tommy-dance": {
    "have": 15,
@@ -19063,6 +19536,21 @@
    "via": {},
    "state": "teaching_withheld"
   },
+  "tibetan-opera-lhamo-china": {
+   "have": 9,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "posture",
+    "arms",
+    "signature_moves",
+    "rhythm",
+    "study_video"
+   ],
+   "via": {},
+   "state": "building",
+   "ritual_context": true
+  },
   "tinikling": {
    "have": 14,
    "of": 15,
@@ -19174,15 +19662,14 @@
    "state": "building"
   },
   "tondero": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
-    "study_video": "performance"
+    "footwork_counts": "lesson",
+    "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "tondero-peru": {
    "have": 12,
@@ -19217,13 +19704,14 @@
    "state": "story_ready_teaching_withheld"
   },
   "topeng-cirebon-java": {
-   "have": 13,
+   "have": 14,
    "of": 15,
    "missing": [
-    "footwork_counts",
-    "study_video"
+    "footwork_counts"
    ],
-   "via": {},
+   "via": {
+    "study_video": "lesson"
+   },
    "state": "building",
    "ritual_context": true
   },
@@ -19292,6 +19780,23 @@
     "mistakes",
     "study_video",
     "picture"
+   ],
+   "via": {},
+   "state": "building"
+  },
+  "toyi-toyi-south-africa": {
+   "have": 6,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "arms",
+    "signature_moves",
+    "rhythm",
+    "sound",
+    "lesson_plan",
+    "mistakes",
+    "hero_video",
+    "study_video"
    ],
    "via": {},
    "state": "building"
@@ -19855,6 +20360,19 @@
    },
    "state": "building"
   },
+  "ura": {
+   "have": 4,
+   "of": 6,
+   "missing": [
+    "published",
+    "picture"
+   ],
+   "via": {
+    "rhythm": "lesson",
+    "study_video": "lesson"
+   },
+   "state": "not_published"
+  },
   "urban-champeta": {
    "have": 8,
    "of": 15,
@@ -20173,6 +20691,13 @@
    },
    "state": "building"
   },
+  "voladores": {
+   "have": 6,
+   "of": 6,
+   "missing": [],
+   "via": {},
+   "state": "story_ready_teaching_withheld"
+  },
   "volkspele": {
    "have": 12,
    "of": 15,
@@ -20382,6 +20907,21 @@
     "sound": "performance",
     "study_video": "performance"
    },
+   "state": "building"
+  },
+  "welsh-stepdance": {
+   "have": 8,
+   "of": 15,
+   "missing": [
+    "footwork_counts",
+    "posture",
+    "arms",
+    "rhythm",
+    "sound",
+    "mistakes",
+    "study_video"
+   ],
+   "via": {},
    "state": "building"
   },
   "west-coast-swing": {
@@ -20614,21 +21154,20 @@
    "state": "not_published"
   },
   "xibelani": {
-   "have": 14,
+   "have": 15,
    "of": 15,
-   "missing": [
-    "footwork_counts"
-   ],
+   "missing": [],
    "via": {
+    "footwork_counts": "lesson",
     "posture": "performance",
     "arms": "performance",
-    "signature_moves": "performance",
+    "signature_moves": "lesson",
     "rhythm": "lesson",
     "sound": "performance",
     "mistakes": "lesson",
     "study_video": "lesson"
    },
-   "state": "building"
+   "state": "active_ready"
   },
   "xuc": {
    "have": 14,
@@ -20967,14 +21506,15 @@
    "state": "not_published"
   },
   "zaouli-cote-divoire": {
-   "have": 12,
+   "have": 13,
    "of": 15,
    "missing": [
     "footwork_counts",
-    "signature_moves",
-    "study_video"
+    "signature_moves"
    ],
-   "via": {},
+   "via": {
+    "study_video": "lesson"
+   },
    "state": "building",
    "ritual_context": true
   },

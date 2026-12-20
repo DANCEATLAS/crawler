@@ -274,28 +274,129 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "JOTAS ARAGONESAS 1972 Agrupacion De Coros Y Danza De Educacion Y Descanso De Zaragoza",
+    "url": "https://archive.org/details/JOTASARAGONESAS1972AgrupacionDeCorosYDanzaDeEducacionYDescansoDeZaragoza",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "JOTAS ARAGONESAS 1972 Agrupacion de coros y danza de educacion y descanso de Zaragoza Cara A: 1 JOTA DE ALCAÑIZ (D.R.) 2 SEGUIDILLAS DE LECIÑENA (Popular) 3 LO QUE NUESTRA JOTA VALE (D.R.) 4 CUANDO LLORA UNA MUJER (D.R.) 5 EN TU BALCON O VENTANA (D.R.) 6 PORQUE VI UN CUADRO DE GOYA (D.R.) Cara B: 1 ",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-19T16:30:13Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "OAvSHM27QVU",
+   "url": "https://www.youtube.com/watch?v=OAvSHM27QVU",
+   "title": "LA SEGUIDILLA Y EL ESCOBILLADO PASOS BASICOS DE FOLKLORE PANAMEÑO",
+   "channel": "Danzas Prof Julia Olivella",
+   "analysed_on": "2026-12-20",
+   "level": "beginner",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and dancing introduction"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the tutorial"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of el escobillado"
+    },
+    {
+     "t": "1:58",
+     "seconds": 118,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of la seguidilla"
+    },
+    {
+     "t": "3:08",
+     "seconds": 188,
+     "segment": "recap",
+     "note": "Outro and group credits"
+    }
+   ],
+   "steps": [
+    {
+     "name": "El escobillado",
+     "description": "Movement simulating sweeping done towards the back with semi-pointed foot"
+    },
+    {
+     "name": "La seguidilla",
+     "description": "Movement in which one foot is followed by the other"
+    }
+   ],
+   "cues": [
+    "El escobillado",
+    "La seguidilla"
+   ],
+   "images": [
+    "es como cuando se barre"
+   ],
+   "teacher_style": "The instructor explains folk dance steps clearly to camera and demonstrates posture and footwork. She breaks down movements for both men and women using direct verbal instruction and visual examples.",
+   "distinctive_method": "Combining formal folk dance definitions with split-screen comparisons of men's and women's variations",
+   "what_works": [
+    "Clear verbal definitions paired with close-up footwork shots and full-body demonstrations"
+   ],
+   "what_hinders": [
+    "Lack of explicit counts or rhythm breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 44,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of camera explaining escobillado while holding skirt",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 123,
+     "topic": "movement",
+     "observation": "Close up of feet demonstrating escobillado step at half tempo",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "hidden foot mechanics inside shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -305,6 +406,6 @@
   "polished": false,
   "file": "episodes/seguidilla-spain.json"
  },
- "fingerprint": "6f298276be2262ea",
- "updated": "2026-12-19"
+ "fingerprint": "0095a69d3d0bc11b",
+ "updated": "2026-12-20"
 }

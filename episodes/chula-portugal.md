@@ -1,8 +1,8 @@
 # Chula — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; the costume & setting section; notable figures; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; the costume & setting section; notable figures; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Cultural historian or folk dance practitioner.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Spear and the Samba: The Many Faces of Chula
 NARRATION: This is Chula. 18th century to present.
-ON SCREEN: Hero video, first 10 seconds (9dWsPl3VjGE)
+ON SCREEN: Hero video, first 10 seconds (qqrKpRFnvLE)
 ON SCREEN: Title card: Chula · Portugal, Brazil · 18th century to present
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Spear challenge.
-ON SCREEN: Hero video full screen, 30–45 s (9dWsPl3VjGE)
+ON SCREEN: Hero video full screen, 30–45 s (qqrKpRFnvLE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: cyclical movements (Bahia); linear challenge over a spear (Rio Grande do Sul)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -282,7 +282,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '9dWsPl3VjGE', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'qqrKpRFnvLE', 'checked_by_vision_model': True, 'title': 'Passo do Bico - Leonardo Brizolla | CHULA GAÚCHA'}
 Images: 0 licensed
 Footage: File:Chula ENART 23.webm — https://upload.wikimedia.org/wikipedia/commons/f/fb/Chula_ENART_23.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Four-foot wooden spear, Accordion, Triangle and bass drum
@@ -292,9 +292,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
 
 Sources (2): https://en.wikipedia.org/wiki/Chula_(music); https://www.wikidata.org/wiki/Q5116077

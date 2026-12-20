@@ -1,0 +1,151 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "single-leg prolonged balancing",
+          "leaps",
+          "drum climbing"
+        ],
+        "counts": "Basic 4 steady beats",
+        "duration_minutes": "2",
+        "game_version": "Simplified slow-to-fast group walking game holding shoulders"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps"
+        ],
+        "counts": "Simplified 4-count slow walking pace",
+        "seated_version": "Seated shoulder-hold line simulation with upper body weight shifts",
+        "standing_version": "Supported bar-assisted steps without single-leg balancing strains",
+        "tempo_and_range": "Reduced tempo with minimized vertical lowering and lifting"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding by the shoulders",
+      "difficulty": "advanced",
+      "footwork": "Precise lifts, steps, and leaps; remaining on a single foot while mounting or descending the body",
+      "formation_and_space": "Line or circle, ending in a rapid round",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Lifts, leaps, and vertical body raising or lowering while balancing on one foot",
+      "partnering": "Collective line or circle formation",
+      "posture": "Participants stand in a line or circle holding each other by the shoulders",
+      "signature_moves": [
+        {
+          "description": "The oldest dancer mounts and dances for a few moments on the tapan when it is placed on the ground.",
+          "name": "Drum Climb"
+        }
+      ],
+      "tempo_feel": "Starts slow and non-metric, gradually increasing to a fast tempo",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tapan",
+        "zurna"
+      ],
+      "meter": "2/4 (ending section)",
+      "mood_keywords": [
+        "slow",
+        "solemn",
+        "infernal",
+        "repetitive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A slow and repetitive melody played by a zurna and a tapan that amplifies the intense character of the dance before building up to a fast 2/4 tempo.",
+      "tempo_bpm": "0",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a line or circle holding fellow participants by the shoulders",
+        "Execute slow, non-metric precise lifts, steps, and leaps led by the improvising leader",
+        "Maintain balance on a single foot while raising or lowering the body",
+        "Transition into a faster tempo following the musical cue",
+        "Conclude in a fast 2/4 circular movement"
+      ],
+      "formation": "Line or circle holding by the shoulders",
+      "level_notes": "Réputée pour ses contraintes physiques",
+      "rhythm": "Begins slow and non-metric, building in tempo to a fast 2/4 section"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "0a7b6de6a0f7acad734555feb42e6b23ef8d506d2c14ccbc3690195ba34d2835",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise visual embodied cues passed from the leader to the zurna and tapan musicians during the non-metric opening? Evidence needed: Field recordings or master class documentation from Tanec ensemble members."
+    ]
+  },
+  "id": "atlas:teskoto",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Teskoto",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "cee661a88c73d50e",
+      "next_evidence": "Field recordings or master class documentation from Tanec ensemble members.",
+      "question": "What are the precise visual embodied cues passed from the leader to the zurna and tapan musicians during the non-metric opening?",
+      "source": "https://en.wikipedia.org/wiki/Te%C5%A1koto",
+      "status": "candidate_unreviewed",
+      "why_needed": "To train interactive music-following mechanics without breaking timing."
+    }
+  ],
+  "research_file": "research_results/teskoto.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "teskoto",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Te%C5%A1koto",
+    "https://www.wikidata.org/wiki/Q24674",
+    "https://fr.wikipedia.org/wiki/Teškoto"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

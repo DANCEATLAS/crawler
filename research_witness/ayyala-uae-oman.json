@@ -1,0 +1,153 @@
+{
+ "slug": "ayyala-uae-oman",
+ "version": 4,
+ "fingerprint": "4eb97cbf52ae53b1",
+ "asked_at": "2026-12-20T17:52:21Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Yowlah",
+   "kind": "encyclopedia",
+   "chars": 3831
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Yowlah",
+   "kind": "encyclopedia",
+   "chars": 2482
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01012",
+   "kind": "register",
+   "chars": 1351
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Al-Ayyala is an expressive cultural performance practiced in north-western Oman and throughout the United Arab Emirates.",
+   "stands_on": "https://ich.unesco.org/en/RL/01012",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance routine simulates a battle scene using two facing rows of about twenty men holding thin bamboo sticks.",
+   "stands_on": "https://ich.unesco.org/en/RL/01012",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Musicians play between the rows on drums, tambourines, and brass cymbals while performers move sticks and heads synchronously.",
+   "stands_on": "https://ich.unesco.org/en/RL/01012",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Young women in the United Arab Emirates stand at the front tossing their hair from side to side.",
+   "stands_on": "https://ich.unesco.org/en/RL/01012",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music relies on a seven-tone melody arranged in an irregular repeated pattern.",
+   "stands_on": "https://ich.unesco.org/en/RL/01012",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Yowlah",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "The melody has seven tones in an irregular repeated pattern, and the chanted poetry varies according to the occasion.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The lead performer role is typically inherited and responsible for instructing other participants.",
+   "stands_on": "https://ich.unesco.org/en/RL/01012",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Yowlah",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "The lead performer is usually an inherited role and is responsible for training others performers.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wear white dishdashas and hop from one foot to the other while brandishing sticks.",
+   "stands_on": "https://it.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the United Arab Emirates dancers link their hands around each other's waists during the performance.",
+   "stands_on": "https://it.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Oman the dancers form two rows stepping forward while swaying to emulate the motion of a camel's head.",
+   "stands_on": "https://it.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A world-record yowlah dance was held in Fujairah on 26 November 2010 featuring 285 participants from three tribes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yowlah",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 5,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 2
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Yowlah",
+   "quote": "Two rows of about twenty men face each other, carrying thin sticks of bamboo to signify spears or swords.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Yowlah",
+   "quote": "Between the rows musicians play Emirati music on large and small drums and tambourines, brass cymbals, leather bagpipes, or flutes.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Yowlah",
+   "quote": "In the United Arab Emirates, girls wearing traditional dresses stand at the front, tossing their long hair from side to side.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

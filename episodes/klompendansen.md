@@ -1,6 +1,6 @@
 # Klompendansen — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; posture, arms and hands; the music & instruments section
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Crack of Ash Wood in The Hague
 NARRATION: This is Klompendansen. Traditional.
-ON SCREEN: Hero video, first 10 seconds (qiPYDZqWCnA)
+ON SCREEN: Hero video, first 10 seconds (1gw7eDxKIgw)
 ON SCREEN: Title card: Klompendansen · Netherlands · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: Dancers produce percussive rhythm by tapping their toes and heels directly on the floor.
 NARRATION: Performance relies on specially modified klompen, constructed lighter than utilitarian work clogs, featuring ash-wood soles and tops cut lower around the ankle to enable mobility.
 NARRATION: Watch for Toe tap, Heel strike.
-ON SCREEN: Hero video full screen, 30–45 s (qiPYDZqWCnA)
+ON SCREEN: Hero video full screen, 30–45 s (1gw7eDxKIgw)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -304,7 +304,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear wooden clogs (klompen) alongside traditional Dutch regional costume, termed klederdracht. Performances occur on flat floors suitable for tapping, ranging from folk spaces to urban event plazas like those in The Hague.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'qiPYDZqWCnA', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': '1gw7eDxKIgw', 'checked_by_vision_model': False, 'title': 'Klompendansen Dance in Holland Michigan.'}
 Images: 4 licensed — Harry Pot / Anefo / Wikimedia Commons / CC0 (CC0); Herbert Behrens / Anefo / Wikimedia Commons / CC0 (CC0); Hugo van Gelderen / Anefo / Wikimedia Commons / CC0 (CC0); Joop van Bilsen / Anefo / Wikimedia Commons / CC0 (CC0)
 Footage: Klompendansen in kleur! Clog dances in The Netherlands between 1923 and 1939 in color! [AI enhanced] — https://archive.org/details/de-oldify-vier-klompendansen-1080p-s-ai-193x
 Motifs: Carved ash-wood clogs showing the low ankle cut, Close-up of wooden heel striking floorboards, Traditional klederdracht regional clothing, Massed circle of teenage dancers in The Hague
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
 
 Sources (2): https://en.wikipedia.org/wiki/Klompendansen; https://www.wikidata.org/wiki/Q25497462

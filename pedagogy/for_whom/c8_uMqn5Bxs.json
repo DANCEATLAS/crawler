@@ -32,6 +32,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-18"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any verbal instructions or modifications specifically tailored for beginners beyond general motivational prompts.",
+   "made_for": "Principiantes",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-20"
   }
  ],
  "moves": [
@@ -45,10 +66,43 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "10:25",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher prompts the learners to maintain a steady breathing rhythm during the exercise.",
+   "cue": "MANTEN ESTABLE TU RESPIRACION",
+   "case": "These learners need reminders to control their breathing while exercising.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:39",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher reminds the learners to hydrate during a rest pause in the routine.",
+   "cue": "HIDRATATE",
+   "case": "These learners need to remember to drink water during workout breaks.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "18:54",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher again prompts the learners to hydrate during a pause in the dancing.",
+   "cue": "HIDRATATE",
+   "case": "These learners need to stay hydrated during longer dance workouts.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Principiantes"

@@ -1,0 +1,151 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "tap out the rhythm with their feet at prescribed intervals",
+      "formation_and_space": "Men and women form separate lines down the hall or in an open place of beaten earth, one group facing the other, approaching and crossing each other.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Facing lines approach and cross each other while dancers tap out the rhythm with their feet at prescribed intervals.",
+          "name": "Line crossing and foot tapping"
+        }
+      ],
+      "tempo_feel": "varies by style, with seis con décima noted as the slowest",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "cuatro",
+        "guitar",
+        "bongó",
+        "güiro",
+        "syncopated bass"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "happy",
+        "sad",
+        "nostalgic"
+      ],
+      "musical_form": "associated with the décima; varies by major or minor tonality depending on the regional style",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Seis Chorreao"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Seis de Andino"
+        }
+      ],
+      "rhythm_pattern": "Cuban rhythms and syncopated bass added in the 20th century",
+      "sound_description": "Simple melodies and Andalusian-derived Spanish harmonies performed on cuatro, guitar, bongó, and güiro, featuring solo vocals and optional Afro-Caribbean syncopated bass.",
+      "tempo_bpm": "",
+      "vocal_style": "solo voice, often accompanied by improvised text (décima)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form separate lines of men and women facing each other down a hall or open space",
+        "Approach and cross the opposing line",
+        "Tap out the rhythm with feet at prescribed intervals"
+      ],
+      "formation": "Men and women form separate lines facing each other, originating from six couples",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "797c93a5f5016dc0361bfc6d7d729bf53e57c67096fa28cedf2ebc2f03ac4cd2",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise footwork counts and directional steps for regional variants like the seis chorreao? Evidence needed: Fieldwork dance notation or instructional manuals from Puerto Rican folkloric archives."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:seis-puerto-rico",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Seis",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9e67eb94670bcf05",
+      "next_evidence": "Fieldwork dance notation or instructional manuals from Puerto Rican folkloric archives.",
+      "question": "What are the precise footwork counts and directional steps for regional variants like the seis chorreao?",
+      "source": "https://en.wikipedia.org/wiki/Seis",
+      "status": "candidate_unreviewed",
+      "why_needed": "Current sources describe general line crossing and foot tapping but lack granular movement notation for teaching."
+    }
+  ],
+  "research_file": "research_results/seis-puerto-rico.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "seis-puerto-rico",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Seis",
+    "https://www.wikidata.org/wiki/Q7446911",
+    "https://archive.org/details/acuerdo_034_2019_res_059_2019"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

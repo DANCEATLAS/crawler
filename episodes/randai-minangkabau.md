@@ -1,6 +1,6 @@
 # Randai — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Form a circle facing inward toward the center.
 NARRATION: Step 2: Execute the galombang: a rhythmic, low-center-of-gravity walk following the circle's perimeter.
 NARRATION: Footwork from the sources: Circular walking patterns derived from silat footwork.
 NARRATION: Drill: Stand in a wide squat with galembong trousers.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -190,7 +190,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition from movement to a stationary crouch for the dramatic storytelling segments.
 NARRATION: Drill: Maintain a low silat stance while walking in a circle.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -260,7 +260,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Slap the sides of the wide-legged trousers to create a percussive 'clap' sound on specific beats.
 NARRATION: Step 2: Transition from movement to a stationary crouch for the dramatic storytelling segments.
 NARRATION: Drill: Practice transitioning from the active galombang to a stationary acting pose.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Demonstration: views used by most teachers: front, side; tempo progression: slow
+Cues: ikuti saya; posisinya adalah; gerak gelek
 
 Sources (3): https://en.wikipedia.org/wiki/Randai; https://www.wikidata.org/wiki/Q2737124; https://fr.wikipedia.org/wiki/Randai

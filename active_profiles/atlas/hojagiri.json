@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Lower body motion with head prop balancing",
+          "source": "https://en.wikipedia.org/wiki/Dances_of_Tripura"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Team performance of 4 to 6 women singing together",
+          "source": "https://en.wikipedia.org/wiki/Dances_of_Tripura"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Steady positioning holding or balancing lamps on the hands.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Team of 4 to 6 women dancing in coordinated group space.",
+      "hips_and_torso": "Isolation of the lower half of the body while keeping the upper body motionless.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright torso and steady head positioning to maintain balance of overhead and hand props.",
+      "signature_moves": [
+        {
+          "description": "Balancing pitchers or bottles on the head and lamps on the hands while moving only the lower body.",
+          "name": "Prop balancing isolation"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Vocal singing provided directly by the performing team of dancers during the routine.",
+      "tempo_bpm": "",
+      "vocal_style": "Singing by the team of dancers"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Lower body movement while maintaining static upper body balance",
+        "Singing in unison as part of a four to six person team"
+      ],
+      "formation": "Group formation of 4 to 6 members",
+      "level_notes": "Requires significant core stability and balancing skills to isolate the lower body while carrying props.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0d7d286e4b5f1eb194fe2a8443718177e1b4de0988c93678a162045a1add29a1",
+  "fingerprint": "2c5748b2ce5beff64d8dc0b638d5b9aba0425cf752ece78f292a47d4a122103a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +80,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +98,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific rhythmic step sequences and footwork mechanics are used during lower-body movement in Hojagiri? Evidence needed: Video documentation of Reang clan dancers performing Hojagiri routines."
     ]
   },
   "id": "atlas:hojagiri",
@@ -45,8 +110,18 @@
   ],
   "music_options": [],
   "name": "Hojagiri",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4313384cd62f95bf",
+      "next_evidence": "Video documentation of Reang clan dancers performing Hojagiri routines.",
+      "question": "What specific rhythmic step sequences and footwork mechanics are used during lower-body movement in Hojagiri?",
+      "source": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+      "status": "candidate_unreviewed",
+      "why_needed": "Detailed footwork and movement counts are omitted from textual sources."
+    }
+  ],
+  "research_file": "research_results/hojagiri.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +132,7 @@
   },
   "slug": "hojagiri",
   "sources": [
-    "https://en.wikipedia.org/wiki/Hojagiri",
-    "https://thenortheasttoday.com/states/tripura/5-facts-you-should-know-about-the-attractive-hojagiri-dance/cid2538038.htm"
+    "https://en.wikipedia.org/wiki/Dances_of_Tripura"
   ],
   "state": "researching",
   "video_evidence": []

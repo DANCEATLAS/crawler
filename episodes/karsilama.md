@@ -1,6 +1,6 @@
 # Karşılama — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; notable figures; what to avoid / common mistakes
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step 1 (duration 2 beats)
 NARRATION: Step 2 (duration 2 beats)
-NARRATION: Count it: count the 9/8 bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4-5 / nokta-bas-bas-at-koy.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 9/8 bar out loud, then in pairs of bars. The meter is 9/8.
+NARRATION: Count: 1-2-3-4-5 / nokta-bas-bas-at-koy. The meter is 9/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -119,10 +119,10 @@ NARRATION: Step 1: Step 1 (duration 2 beats)
 NARRATION: Step 2: Step 2 (duration 2 beats)
 NARRATION: Footwork from the sources: Four small steps per cycle following a 2+2+2+3 or 2+3+2+2 rhythmic duration pattern
 NARRATION: Drill: Clap the 2+2+2+3 rhythm while counting aloud
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5 / nokta-bas-bas-at-koy · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step 3 (duration 2 beats)
@@ -130,7 +130,7 @@ NARRATION: Step 4: Step 4 (duration 3 beats)
 NARRATION: Drill: March in place taking four steps per 9-beat cycle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5 / nokta-bas-bas-at-koy · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ OPTIONS: Seated or supported option: Tap feet in place to the 2+2+2+3 count whil
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 9/8 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5 / nokta-bas-bas-at-koy.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +177,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 9/8 bar out loud, then in pairs of bars. The meter is 9/8.
+NARRATION: Count: 1-2-3-4-5 / nokta-bas-bas-at-koy. The meter is 9/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -188,10 +188,10 @@ NEEDS: tempo
 NARRATION: Step 1: Step 1 (duration 2 beats)
 NARRATION: Step 2: Step 2 (duration 2 beats)
 NARRATION: Drill: Step through the four small steps traveling forward and back while maintaining eye contact
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5 / nokta-bas-bas-at-koy · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step 3 (duration 2 beats)
@@ -201,7 +201,7 @@ NARRATION: Drill: Practice the alternate 2+3+2+2 step rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5 / nokta-bas-bas-at-koy · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,7 +219,7 @@ OPTIONS: Seated or supported option: Tap feet in place to the 2+2+2+3 count whil
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 9/8 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5 / nokta-bas-bas-at-koy.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two people facing each other (face-to-face couple dance)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -247,7 +247,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 9/8 bar out loud, then in pairs of bars. The meter is 9/8.
+NARRATION: Count: 1-2-3-4-5 / nokta-bas-bas-at-koy. The meter is 9/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -257,17 +257,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step 3 (duration 2 beats)
 NARRATION: Step 2: Step 4 (duration 3 beats)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5 / nokta-bas-bas-at-koy · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Basic Four-Step Move: Four small steps executed across a 9/8 meter with duration counts of 2+2+2+3.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5 / nokta-bas-bas-at-koy · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,7 +285,7 @@ OPTIONS: Seated or supported option: Tap feet in place to the 2+2+2+3 count whil
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 9/8 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5 / nokta-bas-bas-at-koy.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two people facing each other (face-to-face couple dance)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -322,9 +322,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
-Counting: count the 9/8 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5 / nokta-bas-bas-at-koy
+Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full
+Cues: nokta bas bas at koy; ko ko at koy
 
 Sources (2): https://en.wikipedia.org/wiki/Karsilamas; https://www.wikidata.org/wiki/Q3556333

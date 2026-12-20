@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex administrative hierarchies",
+          "Heavy instruments"
+        ],
+        "counts": "1-2-3-4 marching counts with vocalized horn sounds.",
+        "duration_minutes": "15",
+        "game_version": "A 'Follow the Leader' style marching game where children take turns being the 'Boma Officer.'"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "Long periods of standing without support",
+          "High-impact stomping"
+        ],
+        "counts": "Simple 1-2, 1-2 marching counts.",
+        "seated_version": "Perform the rhythmic arm swings and horn-playing gestures while seated; march with feet in place.",
+        "standing_version": "Slow-tempo marching with a focus on posture rather than high-impact steps.",
+        "tempo_and_range": "Reduce the marching pace to a comfortable walking speed; limit the size of the formation turns."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Organized ranks and files within a 'boma' (dance ground)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; group synchronization",
+      "posture": "Upright, military-style posture",
+      "signature_moves": [
+        {
+          "description": "Synchronized marching and formations based on British Army parades.",
+          "name": "Military Drill Mimicry"
+        }
+      ],
+      "tempo_feel": "Marching tempo",
+      "what_to_avoid": "Lack of synchronization; breaking the military-style formation."
+    },
+    "music_profile": {
+      "instruments": [
+        "Lipenga (singing horns/kazoos)",
+        "Drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "disciplined",
+        "triumphant",
+        "rhythmic",
+        "communal"
+      ],
+      "musical_form": "Call and response or ensemble marching music",
+      "reference_recordings": [],
+      "rhythm_pattern": "Military marching pulse",
+      "sound_description": "The sound is dominated by the buzzing, melodic timbre of the malipenga horns, which mimic the fanfare of brass trumpets. This is underpinned by a steady, percussive drum beat that facilitates synchronized marching.",
+      "tempo_bpm": "",
+      "vocal_style": "Vocalizations through horns (kazoo-style)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Formation of the boma (marching group)",
+        "Synchronized military-style marching",
+        "Rhythmic movement in response to the lipenga horns"
+      ],
+      "formation": "Military-style ranks and files",
+      "level_notes": "Requires high group synchronization and the ability to maintain rhythm while marching.",
+      "rhythm": "Marching meter (likely 2/4 or 4/4)"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "8d6f2d0f8720c4ce0368c0bf7b6800be07506074fdb0026909b2cd3d582346fe",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific ranks and roles within a Malipenga 'boma' government? Evidence needed: https://en.wikipedia.org/wiki/Malipenga"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific synchronized footwork patterns used during the 'boma' competitions? Evidence needed: https://en.wikipedia.org/wiki/Malipenga"
+    ]
+  },
+  "id": "atlas:malipenga-malawi",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Malipenga",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b3e112b15c74f20b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Malipenga",
+      "question": "What are the specific synchronized footwork patterns used during the 'boma' competitions?",
+      "source": "https://en.wikipedia.org/wiki/Malipenga",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for the movement profile."
+    },
+    {
+      "domain": "research",
+      "id": "32167dcd28dbb1df",
+      "next_evidence": "https://en.wikipedia.org/wiki/Malipenga",
+      "question": "What are the specific ranks and roles within a Malipenga 'boma' government?",
+      "source": "https://en.wikipedia.org/wiki/Malipenga",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately describe the social structure and 'instructor persona' for the episode brief."
+    }
+  ],
+  "research_file": "research_results/malipenga-malawi.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "malipenga-malawi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Malipenga",
+    "https://www.wikidata.org/wiki/Q105320881"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -1,6 +1,6 @@
 # Seguidilla — episode pack
 
-*Status: draft · built 2026-12-19 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Light springing step in 3/4 meter matching guitar accents
 NARRATION: Step 2: Restrained upper body alignment with subtle torso positioning
 NARRATION: Footwork from the sources: Animated footwork with light steps in triple time matching guitar and percussive rhythms.
 NARRATION: Drill: Count 1-2-3 triple stepping in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -191,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Light springing step in 3/4 meter matching guitar accents
 NARRATION: Step 2: Restrained upper body alignment with subtle torso positioning
 NARRATION: Drill: Dance 4 bars of triple steps and hold on bar 4 beat 3
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -263,7 +263,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic castanet striking on primary beats
 NARRATION: Step 2: Bien parado sudden complete movement freeze at stanza conclusion
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: el escobillado; la seguidilla
 
 Sources (7): https://en.wikipedia.org/wiki/Seguidilla; https://www.wikidata.org/wiki/Q7446359; https://es.wikipedia.org/wiki/Seguidilla_(poesía); https://de.wikipedia.org/wiki/Seguidilla; https://it.wikipedia.org/wiki/Seguidilla; https://archive.org/details/sietecancionespo00fall; https://archive.org/details/31761064507676

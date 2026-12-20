@@ -2,7 +2,7 @@
  "slug": "randai-minangkabau",
  "name": "Randai",
  "pack_version": "e2",
- "built_at": "2026-12-19T18:28:24Z",
+ "built_at": "2026-12-20T17:43:29Z",
  "researched_at": "2026-12-19T16:43:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -282,7 +282,7 @@
       "Drill: Stand in a wide squat with galembong trousers."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -432,7 +432,7 @@
       "Drill: Maintain a low silat stance while walking in a circle."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -582,7 +582,7 @@
       "Drill: Practice transitioning from the active galombang to a stationary acting pose."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -842,41 +842,52 @@
   ]
  },
  "teaching_formula": {
-  "source": "419 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 419,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front, side",
+   "tempo progression: slow"
   ],
   "cues": [
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1-2-3",
-   "1 2 3 4",
-   "5-6-7-8",
-   "hop back",
-   "un dos",
-   "remate",
-   "let's go",
-   "putar",
-   "adelante atrs",
-   "mundur"
+   "ikuti saya",
+   "posisinya adalah",
+   "gerak gelek"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "breakdown"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Gerak Tegak Alif",
+    "counts": "",
+    "description": "Standing straight up in a neutral position as the first basic movement."
+   },
+   {
+    "name": "Gerak Kudo-kudo",
+    "counts": "",
+    "description": "Horse stance posture derived from silat, with variations for middle, front, and back."
+   },
+   {
+    "name": "Gerak Gelek",
+    "counts": "",
+    "description": "Shifting body orientation and facing direction without moving or lifting the feet."
+   },
+   {
+    "name": "Gerak Gantuang",
+    "counts": "",
+    "description": "Suspended movement lifting one leg while keeping the opposite arm across the torso."
+   },
+   {
+    "name": "Gerak Simpi",
+    "counts": "",
+    "description": "Stepping forward with an open stance, one hand across the chest and the other extended with fingers pointing downward."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -892,6 +903,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "25b1f532f846e553e05659a374636e0cd9ba1202c471b1d9d6f9018353542a6a",
+ "input_fingerprint": "e7fe051feae6aeadd7901275b16b5c09a8598a0364d8d083583a8d3eaac2ef53",
  "hero_checked": "pass"
 }

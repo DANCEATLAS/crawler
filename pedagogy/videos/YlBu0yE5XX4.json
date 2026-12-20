@@ -1,11 +1,11 @@
 {
  "youtube_id": "YlBu0yE5XX4",
- "slug": "cachucha",
+ "slug": "cachucha-spain",
  "dance": "Cachucha",
  "title": "How to- dance a cachucha for couples",
  "channel": "Sam Clark",
  "viewer_ratio": 0.25,
- "analysed_at": "2026-12-18T18:20:48Z",
+ "analysed_at": "2026-12-20T17:23:32Z",
  "url": "https://www.youtube.com/watch?v=YlBu0yE5XX4",
  "evidence_version": 2,
  "identity_card": true,
@@ -16,6 +16,96 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 2
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher explains the couple choreography for the dance by describing separate roles for men and women while demonstrating the steps. She walks through sequences verbally, frequently clarifying positioning and transitions.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces the tutorial for couples dancing the cachucha"
+   },
+   {
+    "t": "0:19",
+    "segment": "breakdown",
+    "note": "Demonstrates the opening steps with counts and role distinctions for girls and men"
+   },
+   {
+    "t": "1:17",
+    "segment": "breakdown",
+    "note": "Explains the pattern and footwork for ladies and men"
+   },
+   {
+    "t": "3:56",
+    "segment": "recap",
+    "note": "Walks through the routine from the top and details partner positioning"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "1-2-3-4-5-6-7-8",
+   "step touch"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "opening sequence",
+    "counts": "1 to 8",
+    "description": "Starting footwork with hand positioning on hips or behind back"
+   },
+   {
+    "name": "step touch",
+    "counts": "1-2-3",
+    "description": "Stepping and touching in rhythm"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of differences between men's and women's parts"
+   ],
+   "what_hinders": [
+    "Verbal explanations occasionally overlap or correct themselves mid-sentence"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:02",
+    "text": "This is going to be the tutorial for the couples for dance the cachucha."
+   },
+   {
+    "t": "0:39",
+    "text": "eight for girls or eight for men."
+   },
+   {
+    "t": "3:02",
+    "text": "by the way, I don't know if I mentioned at the beginning, but on in the beginning ladies have their hands on their hips"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 19,
+    "end_s": 40,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork counting from 1 to 8 while standing facing front",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "partner interaction",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Explaining role-specific variations side-by-side without a physical partner present"
+ },
+ "attempts": 3
 }

@@ -5,7 +5,7 @@
  "title": "Kalbelia dance free mini tutorial danza kalbelia gratis - Elizabeth Medina",
  "channel": "Elizabeth Medina Indian Fusion Dance",
  "viewer_ratio": 0.5,
- "analysed_at": "2026-12-18T18:15:14Z",
+ "analysed_at": "2026-12-20T17:18:46Z",
  "url": "https://www.youtube.com/watch?v=taDnjYl5b38",
  "evidence_version": 2,
  "identity_card": true,
@@ -16,6 +16,145 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher combines a welcoming introductory context about the folk dance with step-by-step technical guidance in front of a studio mirror. She alternates between English and Spanish to explain posture, rhythm, and hand mudras.",
+  "language": "en",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:09",
+    "segment": "intro",
+    "note": "Greeting and introduction"
+   },
+   {
+    "t": "0:31",
+    "segment": "context",
+    "note": "Historical and cultural background of Kalbelia dance"
+   },
+   {
+    "t": "1:00",
+    "segment": "breakdown",
+    "note": "Rhythm and downbeat practice"
+   },
+   {
+    "t": "2:41",
+    "segment": "breakdown",
+    "note": "Hand mudras and arm patterns"
+   },
+   {
+    "t": "4:03",
+    "segment": "follow_along",
+    "note": "Full practice combining steps and arms to music"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "Catch the downbeat on a song",
+   "Mantén el tiempo",
+   "Make strong arms",
+   "Energía en todos tus deditos"
+  ],
+  "metaphors": [
+   "Grounded dance rooted in the earth"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Jumping up and down instead of keeping weight on the earth"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Rhythm weight shift",
+    "counts": "downbeat",
+    "description": "Feeling the earth on downbeats moving around with feet"
+   },
+   {
+    "name": "Pataka mudra",
+    "counts": "",
+    "description": "All fingers pressing together"
+   },
+   {
+    "name": "Alapadma mudra",
+    "counts": "",
+    "description": "Fingers are open"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration with mirror perspective",
+    "Bilingual instruction in English and Spanish"
+   ],
+   "what_hinders": [
+    "Lacks explicit count numbers for timing"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:16",
+    "text": "Namaste. I am Elizabeth Medina and I welcome you"
+   },
+   {
+    "t": "1:07",
+    "text": "The first thing you should do is to catch the beat"
+   },
+   {
+    "t": "2:50",
+    "text": "This is Pataka Mudra, all the fingers pressing together"
+   },
+   {
+    "t": "3:00",
+    "text": "This is Alapadma Mudra"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 10,
+    "end_s": 30,
+    "topic": "teaching",
+    "observation": "Teacher stands in dance studio facing mirror with hands in prayer position",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 100,
+    "end_s": 130,
+    "topic": "teaching",
+    "observation": "Teacher explains downbeats while holding skirt and speaking to camera",
+    "viewpoint": "front",
+    "cannot_infer": "internal weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 241,
+    "end_s": 270,
+    "topic": "teaching",
+    "observation": "Demonstrating hand mudras close up to the camera",
+    "viewpoint": "front",
+    "cannot_infer": "tension in fingers",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 403,
+    "end_s": 450,
+    "topic": "movement",
+    "observation": "Dancing with skirt and arm movements to music in front of mirror",
+    "viewpoint": "front",
+    "cannot_infer": "floor grip",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Explaining the contrast between Kalbelia and Bollywood dance styles regarding vertical jump versus groundedness."
+ },
+ "attempts": 2
 }

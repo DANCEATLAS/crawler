@@ -85,11 +85,11 @@
    "day": "2026-12-19"
   },
   {
-   "lines": 1270,
+   "lines": 1274,
    "by_hand": 570,
-   "by_the_machine": 4,
-   "questions": 685,
-   "questions_by_the_machine": 59,
+   "by_the_machine": 7,
+   "questions": 688,
+   "questions_by_the_machine": 67,
    "ties": 1093,
    "hold": 12,
    "do_not_fit": 38,
@@ -352,7 +352,7 @@
   "F.watch.children_and_devices": "partial",
   "F.watch.natural_behaviour_with_a_person": "partial",
   "F.watch.machines_that_befriend": "partial",
-  "F.watch.what_dancing_does": "nothing",
+  "F.watch.what_dancing_does": "partial",
   "A5": "partial",
   "A13": "partial",
   "A14": "partial",
@@ -834,16 +834,16 @@
   "T.topic.gamification": "partial",
   "T.topic.coach_and_learner_relationship": "partial",
   "T.topic.working_alliance": "partial",
-  "T.topic.teacher_enthusiasm": "nothing",
+  "T.topic.teacher_enthusiasm": "partial",
   "T.topic.need_supportive_teaching": "partial",
   "T.topic.teacher_expectations": "partial",
-  "T.topic.self_compassion": "nothing",
+  "T.topic.self_compassion": "partial",
   "T.topic.embarrassment_and_body_image": "partial",
   "T.topic.anxiety_and_confidence": "partial",
   "T.topic.emotion_and_learning": "partial",
   "T.topic.identity_and_staying": "partial",
-  "T.topic.human_tutoring": "nothing",
-  "T.topic.adaptive_tutors": "nothing",
+  "T.topic.human_tutoring": "partial",
+  "T.topic.adaptive_tutors": "partial",
   "T.topic.virtual_coaches": "nothing",
   "T.topic.mentoring": "nothing",
   "T.topic.deliberate_practice": "partial",
@@ -1118,7 +1118,7 @@
   "X.chair.deaf_learner": "partial",
   "X.chair.blind_learner": "partial",
   "X.chair.keeper_of_a_tradition": "partial",
-  "X.chair.musician_of_the_style": "nothing",
+  "X.chair.musician_of_the_style": "partial",
   "X.chair.ethnomusicologist": "nothing",
   "X.chair.competitive_dancer": "nothing",
   "X.chair.teacher_of_thirty_years": "nothing",
@@ -1364,10 +1364,14 @@
   "N.stage.pairs": "partial",
   "N.open.53": "gap",
   "X1.9.2": "nothing",
+  "N.hole.J39": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
-  "E5.m1": "unknown"
+  "E5.m1": "unknown",
+  "X1.6.1.m1": "unknown",
+  "X1.6.2.m1": "unknown",
+  "X1.6.2.m2": "unknown"
  },
  "moved": [
   {
@@ -4582,6 +4586,76 @@
    "how": "new",
    "to": "nothing",
    "by": "a session"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "F.watch.what_dancing_does",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "T.topic.teacher_enthusiasm",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "T.topic.self_compassion",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "T.topic.human_tutoring",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "T.topic.adaptive_tutors",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "X.chair.musician_of_the_style",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "N.hole.J39",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "X1.6.1.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "X1.6.2.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-20",
+   "id": "X1.6.2.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

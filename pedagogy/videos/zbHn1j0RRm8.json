@@ -1,0 +1,140 @@
+{
+ "youtube_id": "zbHn1j0RRm8",
+ "slug": "khon-thailand",
+ "dance": "Khon",
+ "title": "โขนรุ่งอรุณ EP.6 | ฝึกซ้อมท่าพื้นฐานตัวลิง",
+ "channel": "Prathom 6 Roong Aroon",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-20T17:20:29Z",
+ "url": "https://www.youtube.com/watch?v=zbHn1j0RRm8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains foundational Khon monkey dance postures step-by-step while a demonstrator performs them in front of a camera. The instruction is structured into clear parts with verbal counts and physical alignment details.",
+  "language": "Thai",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:14",
+    "segment": "intro",
+    "note": "Teacher introduces the lesson on basic monkey postures"
+   },
+   {
+    "t": "0:53",
+    "segment": "breakdown",
+    "note": "Detailed instruction and demonstration of monkey hand gesture"
+   },
+   {
+    "t": "3:24",
+    "segment": "breakdown",
+    "note": "Instruction on the four counts of monkey greeting (wai)"
+   },
+   {
+    "t": "5:13",
+    "segment": "breakdown",
+    "note": "Instruction and practice for angry posture"
+   },
+   {
+    "t": "7:27",
+    "segment": "breakdown",
+    "note": "Instruction for walking and footwork steps"
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "ตั้งมือทั้ง 2 ข้างขึ้นมา",
+   "ยกมือทั้งสองขึ้นมา",
+   "1 2 3 4"
+  ],
+  "metaphors": [
+   "ลักษณะแขนนั้น จะเป็นลักษณะคล้ายกับปีกกา"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "ท่ามือลิง",
+    "counts": "",
+    "description": "Monkey hand gesture with index finger extended and other fingers curled"
+   },
+   {
+    "name": "ท่าไหว้ของลิง",
+    "counts": "1-4",
+    "description": "Four-count monkey greeting gesture"
+   },
+   {
+    "name": "ท่าโกรธ",
+    "counts": "",
+    "description": "Angry posture with one hand rubbing behind the ear and other hand at chest"
+   },
+   {
+    "name": "ท่าเก็บ",
+    "counts": "",
+    "description": "Footwork and stepping posture for moving forward"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear step-by-step breakdown of finger and arm placements",
+    "Demonstrator showing movements clearly from the front"
+   ],
+   "what_hinders": [
+    "Camera angle is mostly static from the front without rear views"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:38",
+    "text": "ฝึกทำมือลิงก่อนนะครับ"
+   },
+   {
+    "t": "3:34",
+    "text": "วิธีไหว้รั้นจะ 4 จังหวะ"
+   },
+   {
+    "t": "5:14",
+    "text": "วิธีทำท่าโกรธนั้น จะมีอยู่ 2 ท่า"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 53,
+    "end_s": 120,
+    "topic": "teaching",
+    "observation": "Demonstrator sitting on the floor shows hand positions while teacher speaks off-camera",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact muscle tension",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 342,
+    "end_s": 410,
+    "topic": "movement",
+    "observation": "Demonstrator performs four counts of the greeting gesture while seated",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "subtle weight distribution on floor",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down classical Thai dramatic hand and finger mudras with explicit counting for student practice."
+ },
+ "attempts": 1
+}

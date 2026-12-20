@@ -277,12 +277,44 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Zaouli 2012.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Zaouli_2012.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Le Mange-Minutes compagnie / Wikimedia Commons / CC BY 3.0",
+    "description": "Yao, Julien and the griots of Faso.\nRecorded in December 2012 with limited resources in Bobo-Dioulasso, Burkina Faso.\n\nOriginally, the zaouli is a mask and a dance from the Ivory Coast.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AZaouli_2012.webm",
+    "source": "commons"
+   },
+   {
+    "title": "Zaouli dance natural trance",
+    "url": "https://archive.org/details/youtube-_94viw75ulc",
+    "year": 2017,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "",
+    "source": "archive"
+   },
+   {
+    "title": "Zaouli",
+    "url": "https://archive.org/details/Zaouli",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Zaouli dance",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-19T16:44:33Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -292,14 +324,101 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "CNu11hCBMFo",
+   "url": "https://www.youtube.com/watch?v=CNu11hCBMFo",
+   "title": "Zaouli - Choreo Class with Akosua Akoto",
+   "channel": "Akosua Akoto",
+   "analysed_on": "2026-12-20",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher sets up and counts in the students"
+    },
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "follow_along",
+     "note": "Teacher leads students through fast footwork and arm movements"
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "recap",
+     "note": "Teacher pauses and demonstrates a variation from the back view"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "follow_along",
+     "note": "Class repeats the sequence facing backwards"
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "music_practice",
+     "note": "Group dances through the routine together"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Zaouli footwork",
+     "counts": "1-2-3-4"
+    }
+   ],
+   "cues": [
+    "One more",
+    "Double it up"
+   ],
+   "teacher_style": "The instructor demonstrates choreography with high energy and calls out repetitions to guide the class. She combines full-speed demonstrations with group follow-along practice.",
+   "distinctive_method": "Practicing the entire sequence facing both front and back to help students follow spatial transitions.",
+   "what_works": [
+    "Repeating sections facing different directions",
+    "Counting aloud with the students"
+   ],
+   "what_hinders": [
+    "Fast initial tempo without a slow breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 15,
+     "topic": "movement",
+     "observation": "Teacher leads group in rapid footwork while holding flywhisks",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact foot placement details due to fast motion",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 47,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork facing away from the camera",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "upper body tension details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -309,6 +428,6 @@
   "polished": false,
   "file": "episodes/zaouli-cote-divoire.json"
  },
- "fingerprint": "d1d947316bd60b25",
- "updated": "2026-12-19"
+ "fingerprint": "363a4083e4de7f8e",
+ "updated": "2026-12-20"
 }

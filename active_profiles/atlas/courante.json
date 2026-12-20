@@ -1,73 +1,119 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {
-      "arms_and_hands": "Partnered handholds, placing a hand on the partner's hip or bodice, or holding hands while turning in the hall.",
-      "difficulty": "advanced",
-      "footwork": "Alternating simple and double steps featuring springing or jumping movements (*pas sauté*) in the Renaissance style, evolving into measured, gliding, and crossing steps in the Baroque French style.",
-      "formation_and_space": "Couples traveling along the perimeter of the hall, turning, and executing advances and retreats.",
-      "hips_and_torso": "Stable torso with controlled vertical movement accommodating the step and weight shifts.",
-      "levels_and_jumps": "Includes low springs and jumps in the Renaissance iteration; grounded, gliding elevation in the Baroque court style.",
-      "partnering": "Paired dance involving turning together without letting go of the partner, punctuated by brief moments of conversation when instruments pause.",
-      "posture": "Upright, aristocratic posture with controlled carriage and turned-out feet.",
-      "signature_moves": [
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly complex metrical analysis",
+          "Excessive repetitive jumping on hard surfaces"
+        ],
+        "counts": "Counted in simple 1-2-3 triple steps.",
+        "duration_minutes": "15",
+        "game_version": "'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid directional changes",
+          "Unsupported single-leg hops"
+        ],
+        "counts": "1, 2, 3 per measure with clear accent on count 1.",
+        "seated_version": "Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting.",
+        "standing_version": "Execute simple step-close patterns side-to-side at a moderate tempo while keeping full feet on the floor without jumping.",
+        "tempo_and_range": "Slower tempo, smaller step width, eliminating all hops and jumps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
         {
-          "description": "A jumping step where the dancer springs on one foot and moves forward on the other.",
-          "name": "Pas sauté"
+          "description": "Execute simple à gauche and simple à droite steps in triple meter.",
+          "source": "https://fr.wikipedia.org/wiki/Courante"
         },
         {
-          "description": "A rhythmic shift where dancers adjust their phrasing across the metric divisions of the music.",
-          "name": "Hemiola cadence"
+          "description": "Perform double à gauche traveling step sequences.",
+          "source": "https://fr.wikipedia.org/wiki/Courante"
+        },
+        {
+          "description": "Execute pas sauté step-hop variations on supporting leg while advancing.",
+          "source": "https://fr.wikipedia.org/wiki/Courante"
         }
       ],
-      "tempo_feel": "Moderate and grave for the French style; lively and flowing for the Italian style.",
-      "what_to_avoid": "Avoid conflating the brisk, jumping Renaissance courante with the slow, majestic French Baroque courante or ignoring national stylistic differences."
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Sprung running and jumping steps, step-hops (pas sauté), and simple and double side-to-side or forward progressions.",
+      "formation_and_space": "Traveling pathways across the room, advancing forward, laterally, or backward.",
+      "hips_and_torso": "Maintained in stable, upright alignment without loose hip movement.",
+      "levels_and_jumps": "Incorporates light sprung jumps (pas sauté) off the supporting foot.",
+      "partnering": "Couples dancing side-by-side or facing, holding hands or traveling independently.",
+      "posture": "Upright courtly posture with refined head alignment and controlled torso.",
+      "signature_moves": [
+        {
+          "description": "Step left to the left side and bring the right foot joint.",
+          "name": "Simple à gauche"
+        },
+        {
+          "description": "Step left, close right, step left, and close right foot to complete a traveling triple step.",
+          "name": "Double à gauche"
+        },
+        {
+          "description": "Step onto one foot while executing a light hop on the supporting leg.",
+          "name": "Pas sauté"
+        }
+      ],
+      "tempo_feel": "Varies from majestic and grave in French courantes to fast and lively in Italian correntes.",
+      "what_to_avoid": "Avoid heavy, flat-footed landings or uncontrolled torso twisting."
     },
     "music_profile": {
       "instruments": [
-        "violins",
         "harpsichord",
-        "lute"
+        "violin",
+        "lute",
+        "theorbo",
+        "virginal"
       ],
-      "meter": "Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian)",
+      "meter": "Triple meter (3/2, 6/4, 3/4, or 3/8) with an upbeat entry",
       "mood_keywords": [
-        "sweet expectation",
-        "longing",
-        "serious",
         "majestic",
-        "lively"
+        "grave",
+        "lively",
+        "longing",
+        "heartfelt"
       ],
-      "musical_form": "Binary form with two repeated sections",
+      "musical_form": "Binary form with repeats (two sections, each repeated)",
       "reference_recordings": [
         {
-          "artist": "Johann Sebastian Bach",
-          "title": "Partita for Violin No. 2 (Corrente)"
+          "artist": "Michael Praetorius / Pierre-Francisque Caroubel",
+          "title": "Terpsichore Musarum (1612 Courantes)"
         },
         {
           "artist": "Johann Sebastian Bach",
-          "title": "Partitas for Clavierübung"
+          "title": "Partitas for Keyboard (BWV 825-830)"
         }
       ],
-      "rhythm_pattern": "Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines",
-      "sound_description": "A triple-meter texture beginning on an upbeat, characterized by shifting metrical accents, graceful counterpoint, and an interplay between solemn dignity and buoyant forward momentum.",
+      "rhythm_pattern": "Half note followed by a quarter note in early forms, alternating binary and ternary subdivisions with cadential hemiolas in French forms",
+      "sound_description": "A triple-meter Baroque soundscape characterized by an upbeat entry, two repeated structural sections, linear contrapuntal lines, and metric shifts between duple and triple subdivisions.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Instrumental"
+      "vocal_style": "Instrumental dance form"
     },
     "teaching": {
       "basic_steps": [
-        "Simple à gauche: left foot steps to the left, right foot joins.",
-        "Simple à droite: right foot steps to the right, left foot joins.",
-        "Double à gauche: left foot steps left, right closes, left steps left, right joins with a slight spring or greve.",
-        "Double à droite: repeated on the opposite side with reversed footwork."
+        "Simple to the left: Step left to the left side, close right foot to left foot.",
+        "Simple to the right: Step right to the right side, close left foot to right foot.",
+        "Double to the left: Step left to the left side, close right foot, step left to the left side, close right foot to left foot.",
+        "Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways."
       ],
-      "formation": "Couple dance, moving forward, sideways, or backward around the hall.",
-      "level_notes": "Requires coordination of upper body dignity with precise foot placement and springy execution.",
-      "rhythm": "Triple meter with an upbeat (levée) and frequent hemiola shifts."
+      "formation": "Couples or solo dancers moving in linear pathways or traveling around a court ballroom.",
+      "level_notes": "Beginners focus on basic simple and double step pathways in triple time; advanced dancers integrate pas sauté hops, cadential hemiolas, and metric shifts.",
+      "rhythm": "Triple meter with an upbeat entry, featuring 3/2 or 6/4 in French style and 3/4 or 3/8 in Italian style."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6fbde7d020c76bd0f942158465d07dd1bbfebe5f01d6e900d995b9dea84862f0",
+  "fingerprint": "496e4e4422f2585f3893b9b1eb4d2a00db5e422784b20ccb9365840203099046",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -75,7 +121,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -89,7 +135,9 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Investigate: Are there high-definition reference video recordings of certified historical dance reconstructors executing authentic French courante versus Italian corrente footwork? Evidence needed: Review archived video recordings from historical dance societies or period performance ensembles."
+    ]
   },
   "id": "atlas:courante",
   "kind": "atlas",
@@ -99,7 +147,17 @@
   ],
   "music_options": [],
   "name": "Courante",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "893a3630e1fb0a9b",
+      "next_evidence": "Review archived video recordings from historical dance societies or period performance ensembles.",
+      "question": "Are there high-definition reference video recordings of certified historical dance reconstructors executing authentic French courante versus Italian corrente footwork?",
+      "source": "https://en.wikipedia.org/wiki/Courante",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate visual targets for machine-learning motion analysis and instruction."
+    }
+  ],
   "research_file": "research_results/courante.json",
   "runtime_active": false,
   "scope": {
@@ -113,10 +171,12 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Courante",
     "https://www.wikidata.org/wiki/Q664056",
-    "https://es.wikipedia.org/wiki/Courante",
     "https://fr.wikipedia.org/wiki/Courante",
+    "https://es.wikipedia.org/wiki/Courante",
     "https://pt.wikipedia.org/wiki/Courante",
+    "https://de.wikipedia.org/wiki/Courante",
     "https://archive.org/details/danceman160",
+    "https://archive.org/details/danceman023",
     "https://archive.org/details/danceman219"
   ],
   "state": "researching",

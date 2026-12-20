@@ -1,13 +1,57 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two to four snow lions perform simultaneously in the open space.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Two men operate together inside a single lion costume.",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "drum"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "reverent",
+        "ceremonial",
+        "rhythmic"
+      ],
+      "musical_form": "Drum-led rhythmic accompaniment.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic percussion patterns produced by a solo drum.",
+      "sound_description": "A focused percussive soundtrack consisting exclusively of steady or accelerating drumbeats from a single drummer guiding the masked dancers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Ensemble of 2 to 4 paired snow lions.",
+      "level_notes": "Requires intense pair synchronization inside a dual costume.",
+      "rhythm": "Drumbeat pulse provided by a single drummer."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e0ce3e751c58356b0f57c89cd1603f05e84d08049063fb9160883a9022cacc95",
+  "fingerprint": "01a802cf993e6fd3e9fa057eff22ae6b39ede11fbeeeb2822be665fe268fb2a2",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +59,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific drum meters and rhythmic patterns does the solo drummer play during the performance? Evidence needed: Audio-visual recordings and ethnomusicological notations of Pang Lhabsol drum accompaniment."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +78,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns and torso coordinations do the two dancers perform inside the dual lion suit? Evidence needed: High-resolution multi-angle performance video recorded at the Pang Lhabsol festival in Sikkim."
     ]
   },
   "id": "atlas:singhi-chham",
@@ -45,8 +90,27 @@
   ],
   "music_options": [],
   "name": "Singhi Chham",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "502f9d497c347da3",
+      "next_evidence": "High-resolution multi-angle performance video recorded at the Pang Lhabsol festival in Sikkim.",
+      "question": "What specific footwork patterns and torso coordinations do the two dancers perform inside the dual lion suit?",
+      "source": "https://en.wikipedia.org/wiki/Singhi_Chham",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile details like posture and footwork are not described in existing sources, requiring archival field video to document instruction."
+    },
+    {
+      "domain": "research",
+      "id": "52d4df3496990992",
+      "next_evidence": "Audio-visual recordings and ethnomusicological notations of Pang Lhabsol drum accompaniment.",
+      "question": "What specific drum meters and rhythmic patterns does the solo drummer play during the performance?",
+      "source": "https://en.wikipedia.org/wiki/Singhi_Chham",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile fields (tempo_bpm, meter, rhythm_pattern) lack specific parameters in current texts."
+    }
+  ],
+  "research_file": "research_results/singhi-chham.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +122,9 @@
   "slug": "singhi-chham",
   "sources": [
     "https://en.wikipedia.org/wiki/Singhi_Chham",
-    "https://www.ezcc-india.org/sikkim.php"
+    "https://www.wikidata.org/wiki/Q7523498",
+    "https://fr.wikipedia.org/wiki/Singhi_chham"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

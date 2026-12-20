@@ -1,6 +1,6 @@
 # Manipuri — episode pack
 
-*Status: withheld-chapters · built 2026-12-19 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-20 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -120,6 +120,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 82 tutorial(s) of the classical-court family studied · videos studied: 82
 Counting: count the Complex rhythmic cycles (Talas) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui; thng; 1 2 3 start
+Cues: shoulders down; sindhet; 1 2 3 4; one two; 2; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (5): https://en.wikipedia.org/wiki/Manipuri_dance; https://www.wikidata.org/wiki/Q511116; https://es.wikipedia.org/wiki/Manipuri; https://fr.wikipedia.org/wiki/Manipuri_(danse); https://de.wikipedia.org/wiki/Manipuri_(Tanz)

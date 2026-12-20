@@ -1,8 +1,8 @@
 # Corridinho — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-20 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic ethnographic dance leader grounded in Portuguese folk tradition.
@@ -22,7 +22,7 @@ NARRATION: The origin of the dance itself is unclear and believed older, althoug
 NARRATION: The name derives from correr, to run which partly describes this type of dance.
 NARRATION: In Portugal today, the dance is mainly found in the southern region of Faro in the Algarve and is often performed by the ranchos folcloricos as part of the municipality's tourist attraction.
 ON SCREEN: Map: Portugal · Europe
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -56,10 +56,9 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed originally in the open air in a round (dança de roda).
 NARRATION: Today in Portugal it is frequently performed by ranchos folcloricos as part of regional tourist attractions.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: In India (Goa, Daman and Diu, Dadra and Nagar Haveli, Mangalore) and Sri Lanka (Ceylon), a derivative form is called Baila.
@@ -80,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circle in pairs with partners holding each other
 NARRATION: Run or spin together side by side as the circle rotates
-NARRATION: Count it: .
+NARRATION: Count it: 8 steps in a circle.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 8 steps in a circle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -120,9 +119,10 @@ NARRATION: Step 1: Form a circle in pairs with partners holding each other
 NARRATION: Step 2: Run or spin together side by side as the circle rotates
 NARRATION: Footwork from the sources: Running steps, foot striking (batem no chão com mais vigor) when music repica, and spinning steps
 NARRATION: Drill: Partner pairing and circle alignment
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 8 steps in a circle · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Strike the ground vigorously with the feet when the music repica
@@ -130,6 +130,7 @@ NARRATION: Step 4: Execute the escovinha by spinning together in the same place
 NARRATION: Drill: Side-by-side walking in time with the accordion
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 8 steps in a circle · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,14 +142,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: anticipating and backleading
+NARRATION: Teachers of this dance warn against: crushing anybody's tutties
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 8 steps in a circle.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 8 steps in a circle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -189,9 +191,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a circle in pairs with partners holding each other
 NARRATION: Step 2: Run or spin together side by side as the circle rotates
 NARRATION: Drill: Executing o corrido running steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 8 steps in a circle · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Strike the ground vigorously with the feet when the music repica
@@ -202,6 +205,7 @@ NARRATION: Drill: Transitioning smoothly into the fast-paced waltz rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 8 steps in a circle · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,14 +217,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: anticipating and backleading
+NARRATION: Teachers of this dance warn against: crushing anybody's tutties
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 8 steps in a circle.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle (dança de roda) with pairs moving side-by-side; rotation typically to the right
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 8 steps in a circle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -260,9 +265,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Strike the ground vigorously with the feet when the music repica
 NARRATION: Step 2: Execute the escovinha by spinning together in the same place
 NARRATION: Drill: In-place spinning with partner (escovinha)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 8 steps in a circle · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: A escovinha (The cropped step): Pairs turning in the same place before the circle resumes its evolution.
@@ -270,6 +276,7 @@ NARRATION: Drill: Vorous foot striking without losing balance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 8 steps in a circle · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,14 +288,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: anticipating and backleading
+NARRATION: Teachers of this dance warn against: crushing anybody's tutties
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 8 steps in a circle.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle (dança de roda) with pairs moving side-by-side; rotation typically to the right
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -316,7 +324,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'a9klDOiiv4Q', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 3 licensed — "CORRIDINHO 'Ò MALHAO'" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/38943897461 (CC BY-SA 2.0); "CORRIDINHO 'Ò MALHAO'" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/38943901871 (CC BY-SA 2.0); "CORRIDINHO 'Ò MALHAO'" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/24078655287 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: Traditional folk groups (ranchos folcloricos) in outdoor settings, Accordion player leading the circle, Couples spinning side-by-side in a wheel formation
 Costume notes: Performed originally in the open air in a round (dança de roda). Today in Portugal it is frequently performed by ranchos folcloricos as part of regional tourist attractions.
@@ -325,9 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 419 tutorial(s) of the folk-circle family studied · videos studied: 419
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; hop back; un dos; remate; let's go; putar; adelante atrs; mundur
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 8 steps in a circle
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: walk like a cat; active and responsive; trace the circle
+Common mistakes the studied teachers name: anticipating and backleading; crushing anybody's tutties
 
 Sources (4): https://en.wikipedia.org/wiki/Corridinho; https://www.wikidata.org/wiki/Q2997953; https://pt.wikipedia.org/wiki/Corridinho; https://fr.wikipedia.org/wiki/Corridinho
