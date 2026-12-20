@@ -230,10 +230,12 @@ def measure(root=".", today=None):
     # a mind of another maker (19 December 2026): weak when nothing answered, and while what it named waits for a session
     c = _c(last, "outside")
     if c:
-        put_q, answered, named, wrong, waiting = (int(c.get(k) or 0) for k in ("questions_put_to_an_outside_mind", "questions_answered", "things_named_as_missing", "states_said_to_be_wrong", "answers_waiting_for_a_session"))
-        put("outside", "%d questions were put to a model of another maker and %d were answered; it named %d things as missing and said %d states of the map are wrong; %d of what outside minds named waits for a session to judge"
-                       % (put_q, answered, named, wrong, waiting),
-            not answered or waiting >= 30, questions_put=put_q, questions_answered=answered, named_as_missing=named, states_said_to_be_wrong=wrong, waiting_for_a_session=waiting)
+        put_q, answered, named, wrong, waiting, carried, carried_named = (int(c.get(k) or 0) for k in (
+            "questions_put_to_an_outside_mind", "questions_answered", "things_named_as_missing", "states_said_to_be_wrong", "answers_waiting_for_a_session", "answers_the_owner_carried", "things_named_in_them"))
+        put("outside", "the night put %d questions to a model of another maker and %d were answered; the owner carried the brief to another AI %d times, and %d things were named in what came back; "
+                       "%d of what outside minds named waits for a session to judge" % (put_q, answered, carried, carried_named, waiting),
+            not (answered or carried) or waiting >= 30, questions_put=put_q, questions_answered=answered, named_as_missing=named, states_said_to_be_wrong=wrong,
+            answers_the_owner_carried=carried, things_named_in_them=carried_named, waiting_for_a_session=waiting)
     c = _c(last, "moves")
     if c:
         n, d, w = int(c.get("steps_named") or 0), int(c.get("different_names") or 0), int(c.get("words_shared_by_five_dances") or 0)

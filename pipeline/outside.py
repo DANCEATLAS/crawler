@@ -34,6 +34,12 @@ entered the library. Step 1 works and is written every night. Step 2 is switched
 token is given to the run; the code and its tests stay for the day a service of another maker is named there (a free
 account and its key are the owner's step). Until then the brief is carried to other AI platforms by hand.
 
+THE SAME DAY, 14:13. The owner carried the brief to another AI and pasted its answer back: 49 things named. A session
+looked at each (the place's own page, the study's own page) and wrote its judgement in `pipeline_state/outside_carried.json`,
+kept by hand so that the night's writing and a session's never meet in one file. This stage counts what waits there
+too. An answer the owner carries comes from the largest models, which search the web themselves: it named places and
+studies the night could not have found.
+
 What this is not. A judge: tonight the outside mind names what may be missing; it does not yet check the night's own
 readings (that is the next use: the second reader of `witness` and the checker of `checklist_work` are still of the
 night's own maker). And an answer from outside is no more true than one from inside: on 17 December an abstract's
@@ -48,6 +54,7 @@ from .purpose import PURPOSE
 API = "https://models.github.ai/inference/chat/completions"         # retired on 30 July 2026: answers "OK" to anything. Kept as the shape of the question; not asked (the spending policy)
 CATALOGUE = "https://models.github.ai/catalog/models"
 STATE = os.path.join("pipeline_state", "outside.json")
+CARRIED = os.path.join("pipeline_state", "outside_carried.json")   # kept by hand: answers of other AIs that the owner carried, each thing named with a session's judgement (19 December 2026)
 BRIEF = "OUTSIDE_BRIEF.md"
 BRIEF_ADDRESS = "https://raw.githubusercontent.com/DANCEATLAS/crawler/main/OUTSIDE_BRIEF.md"
 OWN_MAKER = ("google", "gemini", "gemma")            # the night reads and writes with one maker's models: its second opinion is not a second mind
@@ -237,8 +244,19 @@ def clean(items, keys):
     return out
 
 
+def waiting_among_the_carried(root="."):
+    """(answers carried by the owner, things named in them, things no session has judged)."""
+    doc = jload(os.path.join(root, CARRIED), {}) or {}
+    answers = [a for a in doc.get("answers") or [] if isinstance(a, dict)]
+    named = [x for a in answers for x in a.get("named") or [] if isinstance(x, dict)]
+    return len(answers), len(named), sum(1 for x in named if not isinstance(x.get("judged"), dict))
+
+
 def run(root=".", asking=True):
     rep = Report("outside")
+    carried, carried_named, carried_waiting = waiting_among_the_carried(root)
+    rep.inc("answers_the_owner_carried", carried)
+    rep.inc("things_named_in_them", carried_named)
     text = brief(root)
     path = os.path.join(root, BRIEF)
     old = ""
@@ -258,7 +276,7 @@ def run(root=".", asking=True):
     if not asking or not tok or not may:
         rep.note("asking was switched off for this run" if not asking else "no outside mind was asked: the spending policy does not allow it" if not may
                  else "no outside mind was asked: the workflow's token was not given to this run")
-        rep.inc("answers_waiting_for_a_session", sum(1 for a in state["asked"] for x in (a.get("missing") or []) + (a.get("wrong") or []) if x.get("judged") is None))
+        rep.inc("answers_waiting_for_a_session", carried_waiting + sum(1 for a in state["asked"] for x in (a.get("missing") or []) + (a.get("wrong") or []) if x.get("judged") is None))
         jsave(os.path.join(root, STATE), state)
         return rep.finish()
     hand = jload(os.path.join(root, "pipeline_state", "places.json"), {}) or {}
@@ -293,6 +311,6 @@ def run(root=".", asking=True):
     state["turn"] = turn + 1
     state["asked"] = state["asked"][-KEEP:]
     state["what_this_is"] = "What minds of other makers named when asked what is missing. Each is a candidate, never the truth: 'judged' stays empty until a session has looked at the thing itself and written what it found."
-    rep.inc("answers_waiting_for_a_session", sum(1 for a in state["asked"] for x in (a.get("missing") or []) + (a.get("wrong") or []) if x.get("judged") is None))
+    rep.inc("answers_waiting_for_a_session", carried_waiting + sum(1 for a in state["asked"] for x in (a.get("missing") or []) + (a.get("wrong") or []) if x.get("judged") is None))
     jsave(os.path.join(root, STATE), state)
     return rep.finish()

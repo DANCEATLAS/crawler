@@ -62,6 +62,18 @@ class TheBrief(Project):
         os.remove("public/catalog/places.json")
         self.assertIn("(the road was not counted yet)", O.brief())
 
+    def test_what_the_owner_carried_from_another_ai_is_counted_and_what_no_session_judged_waits(self):
+        # 19 December 2026: he carried the brief to another AI and pasted its answer; a session judged each thing named in a file kept by hand
+        self.lay()
+        self.save(O.CARRIED, {"answers": [{"on": "2026-12-19", "from": "another AI, carried by the owner", "named": [
+            {"what": "an archive of films", "judged": {"verdict": "confirmed", "where": "F6"}}, {"what": "a study nobody could open", "judged": None}, {"what": "a second study"}, "not an object"]}]})
+        self.assertEqual(O.waiting_among_the_carried(), (1, 3, 2))
+        with patch.dict("os.environ", {"GITHUB_MODELS_TOKEN": ""}):
+            rec = O.run()
+        self.assertEqual((rec["counters"]["answers_the_owner_carried"], rec["counters"]["things_named_in_them"], rec["counters"]["answers_waiting_for_a_session"]), (1, 3, 2))
+        os.remove(O.CARRIED)
+        self.assertEqual(O.waiting_among_the_carried(), (0, 0, 0))                      # no file: nothing was carried, and the night goes on
+
     def test_the_page_is_written_once_and_not_again_for_the_day_alone(self):
         self.lay()
         with patch.dict("os.environ", {"GITHUB_MODELS_TOKEN": ""}):
