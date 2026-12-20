@@ -1,90 +1,5 @@
 [
  {
-  "stage": "canon",
-  "started": "2026-12-13T02:30:27Z",
-  "finished": "2026-12-13T02:41:10Z",
-  "counters": {
-   "asked": 60,
-   "the_second_catalogue_did_not_answer": 1,
-   "dances_that_may_be_taught": 825,
-   "asked_so_far": 520,
-   "waiting_for_another_night": 305,
-   "dances_with_a_song": 41,
-   "dances_with_five_songs": 23,
-   "dances_with_ten_songs": 16,
-   "dances_with_three_performers": 30,
-   "dances_whose_tag_is_not_shown_to_mean_their_music": 67,
-   "dances_whose_music_has_another_name_or_none": 400,
-   "songs_held_by_two_sources": 404,
-   "songs_one_catalogue_files_under_the_style_alone": 340,
-   "songs_kept_and_not_offered": 54,
-   "albums_held_by_two_witnesses": 223
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "music",
-  "started": "2026-12-13T02:41:10Z",
-  "finished": "2026-12-13T02:46:51Z",
-  "counters": {
-   "dances_that_name_recordings": 636,
-   "recordings_named": 1356,
-   "asked": 62,
-   "not_found": 22,
-   "performer_only": 18,
-   "found": 22,
-   "requests": 114,
-   "found_so_far": 691,
-   "dances_with_a_recording_to_hear_so_far": 332,
-   "withheld_dances_not_offered": 7
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "free_music",
-  "started": "2026-12-13T02:46:51Z",
-  "finished": "2026-12-13T02:47:09Z",
-  "counters": {
-   "asked": 40,
-   "with_a_candidate_tonight": 9,
-   "dances_that_may_be_taught": 825,
-   "asked_so_far": 550,
-   "waiting_for_another_night": 275,
-   "dances_with_a_candidate_so_far": 143,
-   "candidates_so_far": 510,
-   "candidates_read_so_far": 0,
-   "offered_to_learners": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "tempo",
-  "started": "2026-12-13T02:47:09Z",
-  "finished": "2026-12-13T02:47:50Z",
-  "counters": {
-   "not_measured_by_anyone": 17,
-   "taken": 5,
-   "fits_the_dance_as_measured": 32,
-   "fits_the_dance_at_half": 5,
-   "fits_the_dance_at_double": 5,
-   "fits_the_dance_outside": 24,
-   "measured_for_a_dance_with_no_tempo_in_its_research": 71,
-   "recordings_found_by_the_music_stage": 593,
-   "asked_so_far": 593,
-   "with_a_tempo_so_far": 128,
-   "waiting_for_another_night": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "episodes",
   "started": "2026-12-13T02:47:50Z",
   "finished": "2026-12-13T02:48:16Z",
@@ -11035,6 +10950,127 @@
    "review_items": 1016
   },
   "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "places",
+  "started": "2026-12-20T06:01:29Z",
+  "finished": "2026-12-20T06:02:07Z",
+  "counters": {
+   "open_places_asked": 14,
+   "open_places_that_answered": 10,
+   "open_places_that_did_not_answer": 4,
+   "places_on_the_map": 86,
+   "places_read": 19,
+   "places_open": 24,
+   "places_his": 8,
+   "places_closed": 19,
+   "places_unknown": 16,
+   "places_written_from_general_knowledge_and_not_checked": 51,
+   "places_read_whose_words_are_taken": 10,
+   "places_read_and_only_checked_looked_at_or_measured": 9,
+   "dances_with_a_small_ready_file": 215,
+   "small_files_with_a_grade": 0,
+   "agents_ever_given_the_door": 0,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-20T06:02:07Z",
+  "finished": "2026-12-20T06:02:07Z",
+  "counters": {
+   "page_read_in_full_characters": 78180,
+   "lines": 1267,
+   "written_by_hand": 569,
+   "proposed_by_the_machine": 4,
+   "moved_in_7_days_better": 82,
+   "moved_in_7_days_worse": 15,
+   "moved_in_7_days_new": 323,
+   "moved_in_7_days_gone": 14,
+   "do_not_work": 730,
+   "work_in_part": 435,
+   "work": 102,
+   "questions_nobody_has_answered": 670,
+   "ties_declared": 1091,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 38,
+   "ties_open": 1041,
+   "never_gone_over_by_a_session": 762,
+   "still_one_line": 375,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 191,
+   "shield_said_and_every_line_at_nothing": 51,
+   "shield_oldest_said_at_nothing_days": 39,
+   "shield_messages_of_the_chat": 75,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 143,
+   "grew_by": 18
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); E3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "outside",
+  "started": "2026-12-20T06:02:07Z",
+  "finished": "2026-12-20T06:02:07Z",
+  "counters": {
+   "answers_the_owner_carried": 1,
+   "things_named_in_them": 49,
+   "brief_rewritten": 1,
+   "brief_characters": 22524,
+   "answers_waiting_for_a_session": 3
+  },
+  "notes": [
+   "no outside mind was asked: the spending policy does not allow it"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "returns",
+  "started": "2026-12-20T06:02:07Z",
+  "finished": "2026-12-20T06:02:07Z",
+  "counters": {
+   "stages_read": 20,
+   "stages_that_gave_little": 13
+  },
+  "notes": [
+   "canon: a song is held for 71 of 998 dances asked; for 788 the music has another name or none in the catalogue",
+   "choices: of 64 choices a mentor can put before a person, 55 have a ready dance with a moment of a lesson to show, 54 one in which the dance is danced, and 9 have nothing to show; 58 of 163 places have a ready dance; of 215 ready dances 85 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (3 of 5 subjects of study read)",
+   "crossref: the count is held by two teachers for 132 dances; for 285 one teacher counts and no second was found; of 9287 statements the profiles make in words, 25 are held by a second source of another kind in its own words, 2 more are said by another kind of source in the same words (one copied the other), 164 by the same encyclopedia in another language, a source says otherwise for 31; 493 dances were researched from one text",
+   "dossier: of 3332 subjects of a dance that two kinds of source or more speak of, nothing compares 3284; witnesses are set side by side on 202 subjects and hold on 152; of 1391 published dances 644 are known by words alone, 549 of them from texts of one family; for 325 dances the only film was read by a reader that had been told what the profile says",
+   "episodes: 10 of 1399 episode packs are complete",
+   "free_music: 696 free recordings gathered for 190 dances; 0 read; 0 offered to a learner",
+   "hero_qc: 222 listed dances have no film; 210 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 5878, a music video, a song or a film 701, fewer than 5 likes 240, few likes or no comments, and its title does not name the dance 192",
+   "moves: of 2834 steps teachers named, 2344 carry a name no other lesson uses; 106 words are shared by five dances",
+   "pedagogy: 115 lessons found wait to be watched; last night 100 were watched and 29 of them were not lessons; the steps question gave counted steps for 5 of 29 dances asked (11 teachers do not count aloud, 13 times the two readers differed); of 1046 lessons watched whose reader named the language, 617 are taught in English; 53 languages are named in all (after English: spanish 125, indonesian 62, portuguese 24)",
+   "places: of 86 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 10; 9 are only checked, looked at or measured); 24 are free to read and not read, 8 wait for the owner, 19 are closed, 16 were never asked; 215 dances have a small file for an agent, 0 of those files carry a grade on what they state, and 0 agents were ever given the door",
+   "research: of 99 new candidates the writer researched in 7 days, 32 were published; 38 were not dances and 25 were second pages of listed dances; 0 candidates are queued; 121 listed dances were never researched",
+   "tempo: a tempo is measured for 156 of 687 recordings found",
+   "witness: 133 dances are read against the other sources gathered for them and 765 wait; of 879 statements read, a source of another kind states 25 too in its own words and 2 in the same words, only the same encyclopedia in another language 164, and a source states 31 otherwise; 1 readings were thrown away by a control; 110 dances were read against a work of scholarship; tonight: 97 questions, 120 works of scholarship (doaj 75, eric 17, hal 28, openalex 0), no index of scholarship answered for 0 dances"
+  ],
   "errors": [],
   "version": "v3.3"
  }

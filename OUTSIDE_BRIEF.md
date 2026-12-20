@@ -1,6 +1,6 @@
 # Dance Atlas: a brief for an outside mind
 
-_The machine wrote this page on 2026-12-19 from its own files. If you are an AI, or a person, reading it from outside the project: you are asked to say where this work is missing something. Your answer is taken as a candidate, never as the truth; a session of the project looks at each thing you name before anything changes. Nothing here is secret._
+_The machine wrote this page on 2026-12-20 from its own files. If you are an AI, or a person, reading it from outside the project: you are asked to say where this work is missing something. Your answer is taken as a candidate, never as the truth; a session of the project looks at each thing you name before anything changes. Nothing here is secret._
 
 _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the machine that runs by itself every night on the repository's free service. The assistant: the AI that works on the project with its owner when he opens a talk; such a talk is a session._
 
@@ -17,16 +17,16 @@ _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the 
 
 ## Where it stands: the road from crumbs to the agent
 
-1. The places: 75 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 16 are free to read and are not read; 7 wait for a step of the owner's; 20 are closed; 13 were never asked.
+1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
 3. The one body: of 1391 published dances, 644 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3332 times, and nothing compares them 3284 times. Of 9287 statements in words, 25 are held by a second kind of source.
 4. To the agent: 215 dances have a small ready file for an agent; 0 of those files carry a grade on what they state; 0 agents were ever given the door.
 
 The product in four parts, by the project's own list (lines that work / work in part / do not work):
 - The best teacher: partial (8 / 190 / 65)
-- The widest knowledge: partial (21 / 87 / 141)
-- Its behaviour fitted to each person: nothing (4 / 29 / 79)
-- People want to keep using it: nothing (2 / 8 / 51)
+- The widest knowledge: partial (21 / 87 / 151)
+- Its behaviour fitted to each person: nothing (4 / 29 / 80)
+- People want to keep using it: nothing (2 / 8 / 53)
 
 ## The walls: what holds the work back, and whose each is to move
 
@@ -67,6 +67,7 @@ Scholarship (what was studied: history, ethnography, teaching, health, the body)
 - S10 Catalogues of theses [never asked]
 - S11 The journals of dance research and of ethnochoreology kept behind payment [closed: money]
 - S12 The search engine for scholarship (Google Scholar) [closed: its terms: no door for a machine]
+- S13 The index of research data sets (DataCite) [free to read; not read]
 Books (long accounts; old manuals that describe steps in words)
 - B1 Digitised books found by the dance's name in their record (the Internet Archive) [the night reads it; takes: checks]
 - B2 Dance instruction manuals from 1490 to 1920 (the Library of Congress) [free to read; not read]
@@ -84,14 +85,18 @@ Museums, libraries and archives (dress, instruments, photographs, programmes, ob
 - M1 Pictures with an open licence (Wikimedia Commons, Openverse) [the night reads it; takes: looks]
 - M2 A museum's open catalogue of objects (the Metropolitan Museum) [free to read; not read]
 - M3 A museum of performance's open catalogue (the Victoria and Albert Museum) [free to read; not read]
-- M4 The joined catalogues of many archives (Europeana, the Digital Public Library of America, the Smithsonian) [waits for the owner: a free key for each]
+- M4 The joined catalogues of many archives (Europeana, the Digital Public Library of America) [waits for the owner: a free key for each]
 - M5 Archives of dance that show their holdings to readers [never asked]
+- M6 An archive of endangered languages and cultures of the Pacific region (PARADISEC) [never asked]
+- M7 Japan's joined catalogue of its museums, libraries and archives (Japan Search) [never asked]
+- M8 The Smithsonian's open-access records in bulk [free to read; not read]
 Films of the dance being danced (how the dance looks and sounds: formation, dress, who dances, instruments)
 - F1 The public films of the video service, through its own door and player (YouTube) [the night reads it; takes: facts]
 - F2 Films free to reuse (the Internet Archive, Wikimedia Commons) [the night reads it; takes: looks]
 - F3 Archives of ethnographic film [never asked]
 - F4 Where short films of dance are made now (TikTok, Instagram, Douyin, Bilibili, Facebook) [closed: their terms: no lawful free door for a machine]
 - F5 Archives of television and broadcasters [closed: rights]
+- F6 A dancer and anthropologist's own films at the Library of Congress (the Katherine Dunham Collection) [free to read; not read]
 Lessons (how the dance is taught: the count, the steps, the cues, the mistakes)
 - L1 Filmed lessons in every language (YouTube) [the night reads it; takes: facts]
 - L5 What learners write under a filmed lesson (its public comments) [the night reads it; takes: measures]
@@ -104,12 +109,14 @@ People who talk about a dance without teaching it (stories, history, opinions, w
 - T3 Creators on TikTok and Instagram [closed: their terms]
 - T4 Teachers' and schools' own sites and writings [closed: the night has no search of the open web; a session has]
 - T5 Forums where learners write what they struggle with [never asked]
+- T6 An open index of web addresses by pattern (Common Crawl) [free to read; not read]
 Steps written down (the steps with their counts, for dances no lesson was filmed of)
 - D1 Old manuals free of rights among the digitised books [free to read; not read]
 - D2 The written descriptions of folk dance federations and camps [free to read; not read]
 - D3 Open databases of set dances (Scottish country dances, contra dances, square dance calls) [never asked]
 - D4 The syllabi of the ballroom and competition bodies [closed: money and rights]
-- D5 Scores in dance notation [closed: catalogues only; reading the signs is a craft]
+- D5 Scores in the notations of the last century [closed: catalogues only; reading the signs is a craft]
+- D6 Old notated scores as pictures (the notation of the 1700s) [free to read; not read]
 Music (what is danced to: songs, recordings, tempo, instruments)
 - U1 The open catalogue of recordings (MusicBrainz) with the table of facts [the night reads it; takes: facts]
 - U2 Recordings free to reuse [the night reads it; takes: measures]
@@ -118,15 +125,19 @@ Music (what is danced to: songs, recordings, tempo, instruments)
 - U4 Songs of the world's peoples coded by one scheme (the Global Jukebox) [free to read; not read]
 - U5 The catalogues of the listening services and of record collectors [waits for the owner: an account and a key for each; terms to be read]
 - U6 The recordings on the listening services [closed: rights: heard only through their own players]
+- U8 Recordings of Brazilian rhythm instruments by rhythm (BRID) [free to read; not read]
 Movement as numbers (the body's path in time: what a mentor that sees needs)
 - V1 Open sets of recorded motion of dances [never asked]
 - V2 The body's positions computed from a film [closed: the video service's terms forbid taking a film; possible only for films free to reuse, and not built]
+- V3 Recorded motion of improvised dance (DeepDance) [free to read; not read]
+- V4 Marked film of breaking competitions (BRACE) [free to read; not read]
 Peoples, places and the living scene (who a dance belongs to, and where it is danced now)
 - G1 The table of facts for peoples and places (Wikidata) [the night reads it; takes: facts]
 - G2 Open data on the world's cultures and languages [free to read; not read]
 - G3 The open map of the world (OpenStreetMap) [free to read; not read]
 - G4 Calendars of festivals and events [closed: the platforms' terms, or no door]
-- G5 What people search for, by country [closed: no door for a machine]
+- G5 What people search for, by country [waits for the owner: an application to a closed trial of the search engine's own door for trends]
+- G6 An open list of social folk dance events (DanceList) [never asked]
 People (what no source holds: whether it is right, and whether it works)
 - P1 People who dance a dance, teach it, or belong to its culture [closed: the owner's rule for now: nobody is approached. 'In the future we will ask our community, people who represent cultures']
 - P2 Learners [closed: there are none yet]
@@ -143,10 +154,10 @@ Other minds (where this work misses something)
 - Safety between people: adults and minors, harassment, who watches over it
 - The rights in a choreography
 - The examination: a bank of conversations that any future BDF must pass before it meets a person
-- Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English
 - A second source is found for the dances researched from one text: 465 published dances have nothing to be read against
+- Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English
 - What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control
-- The feed: BDF shows and offers without being asked; moving between styles costs no effort
+- Every fact taken from a source keeps where, when, among whom and of which variant of the dance it is said
 
 ## What you are asked
 
