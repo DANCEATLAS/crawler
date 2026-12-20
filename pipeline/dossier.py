@@ -61,6 +61,11 @@ NOT_A_KIND = {"film_told": "a film whose reader had been told what the profile s
 FEEL = ("slow", "moderate", "fast", "accelerating", "varied")
 SHOWN = ("active_ready", "building", "teaching_withheld", "story_ready_teaching_withheld")      # a published profile; a dance only listed, or not published, has no profile to count
 COMPARED_BY = {"count": "crossref: teachers of different channels", "tempo": "crossref: the written tempo beside the measured one"}
+# 20 December 2026: the reader of pairs (`pipeline/pairs.py`). Two models read what two kinds of source say of one subject,
+# without the dance's name, after passing an examination of a hundred pairs with known answers. "Compared" for these
+# subjects means a pair of the dance on it was read; "held" that a second kind says the same and none says otherwise.
+READ_BY_PAIRS = ("occasion", "dress", "formation", "partnering", "posture", "arms", "steps", "instruments", "mistakes")
+COMPARED_BY.update({k: "pairs: two models read the two texts side by side, without the dance's name" for k in READ_BY_PAIRS if k not in COMPARED_BY})
 
 
 def _told(v):
@@ -106,9 +111,13 @@ def speaks(rec, lessons=(), shows=(), cross=None, canon=None):
     return out
 
 
-def compared(subject, cross):
-    """(is anything in the machine comparing the kinds on this subject, does what they say hold) for one dance."""
+def compared(subject, cross, read=None):
+    """(is anything in the machine comparing the kinds on this subject, does what they say hold) for one dance.
+    read: {subject: [the verdicts that stand for the dance's pairs on it]} from the reader of pairs."""
     cross = cross or {}
+    if subject in READ_BY_PAIRS:
+        v = (read or {}).get(subject) or []
+        return bool(v), "same" in v and "otherwise" not in v
     if subject == "tempo":
         t = cross.get("tempo") or {}
         return bool(t.get("measured")) and int(t.get("held_by") or 0) + int(t.get("against") or 0) >= 2, bool(t.get("held"))
@@ -118,7 +127,7 @@ def compared(subject, cross):
     return False, False
 
 
-def entry(rec, lessons=(), shows=(), cross=None, canon=None, texts=1):
+def entry(rec, lessons=(), shows=(), cross=None, canon=None, texts=1, read=None):
     """One dance: the kinds that speak of it, subject by subject; what is compared; its statements in words."""
     by = speaks(rec, lessons, shows, cross, canon)
     kinds = [k for k, _ in KINDS if any(k in v for v in by.values())]
@@ -130,9 +139,12 @@ def entry(rec, lessons=(), shows=(), cross=None, canon=None, texts=1):
            "subjects": {k: v for k, v in by.items() if v}, "compared": {}, "statements": int(said.get("statements") or 0), "statements_held": int(said.get("held") or 0),
            "statements_read": "read_on" in said}
     for k in COMPARED_BY:
-        is_compared, held = compared(k, cross)
+        is_compared, held = compared(k, cross, read)
         if is_compared:
             out["compared"][k] = held
+    other = sorted(k for k, v in (read or {}).items() if "otherwise" in v)
+    if other:
+        out["a_second_kind_says_otherwise"] = other      # a flag for a session: another community's way, a stage version, another dance, or a mistake (the list, X1.10)
     return out
 
 
@@ -165,6 +177,7 @@ def compute(dances):
               "dances_whose_only_film_was_read_by_a_reader_told_what_the_profile_says": sum(1 for _, _, e in dances.values() if e["film"] == "told"),
               "subjects_of_a_dance_two_kinds_or_more_speak_of": total("two_kinds_or_more"), "of_those_nothing_compares": total("two_kinds_and_nothing_compares_them"),
               "subjects_of_a_dance_whose_witnesses_are_compared": total("compared"), "of_those_held": total("held"),
+              "subjects_of_a_dance_on_which_a_second_kind_says_otherwise": sum(len(e.get("a_second_kind_says_otherwise") or ()) for _, _, e in dances.values()),
               "subjects_of_a_dance_one_kind_speaks_of": total("one_kind"), "subjects_of_a_dance_nothing_speaks_of": total("nothing_speaks_of_it"),
               "statements_in_words": sum(e["statements"] for _, _, e in dances.values()), "statements_in_words_held": sum(e["statements_held"] for _, _, e in dances.values())}
     return {"contract": CONTRACT,
@@ -175,8 +188,9 @@ def compute(dances):
 
 def run(root="."):
     from .common import Report, jload, today
-    from . import witness as W
+    from . import pairs as P, witness as W
     rep = Report("dossier")
+    read_pairs = jload(os.path.join(root, P.STATE), {}) or {}
     docs = load_docs(root)
     cross = (jload(os.path.join(root, "public", "catalog", "crossref.json"), {}) or {}).get("dances") or {}
     canon = jload(os.path.join(root, "music_canon.json"), {}) or {}
@@ -187,7 +201,7 @@ def run(root="."):
             continue
         rec = jload(os.path.join(root, RESULTS_DIR, slug + ".json"), {}) or {}
         texts = len({W.family(s["url"]) for s in W.listed(rec)}) or 1
-        dances[slug] = (d.get("name") or slug, d.get("state"), entry(rec, lessons.get(slug) or (), shows.get(slug) or (), cross.get(slug), canon.get(slug) if isinstance(canon, dict) else None, texts))
+        dances[slug] = (d.get("name") or slug, d.get("state"), entry(rec, lessons.get(slug) or (), shows.get(slug) or (), cross.get(slug), canon.get(slug) if isinstance(canon, dict) else None, texts, P.standing(read_pairs, slug)))
     obj = compute(dances)
     for k, v in obj["counts"].items():
         if isinstance(v, int):

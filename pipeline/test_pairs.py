@@ -1,0 +1,448 @@
+"""Offline checks for the reader of pairs (20 December 2026): what two kinds of source say of one subject of a dance, read
+side by side by two models without the dance's name; a rule on the words a reader copies; an examination of a hundred
+pairs with known answers as its gate; a known pair and a control in every batch."""
+import os
+import re
+import unittest
+
+from . import dossier as D
+from . import pairs as P
+from . import returns
+from .common import jload
+from .test_foundation import TemporaryProject
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DAY = "2026-12-20"
+
+
+def record(**movement):
+    return {"name": "Kolo", "profile": {"aliases": ["Kolo dance"],
+                                        "sections": {"costume_and_setting": "The Kolo is danced in embroidered vests and wide red sashes.", "occasions_and_meaning": "Not described in sources."},
+                                        "teaching": {"basic_steps": ["Step right, close left, step right: counted 1, 2, 3."]}, "music_profile": {"instruments": ["accordion", "tamburica"]},
+                                        "movement_profile": dict({"formation_and_space": "Danced in a closed circle that travels to the right, hands held low.", "partnering": "none"}, **movement)}}
+
+
+def film(told=False, n="1", **seen):
+    return {"status": "ok", "slug": "kolo", "youtube_id": "f" + n, "identity_card": told or None,
+            "observation": dict({"formation_and_space": "A circle of twelve dancers travelling to the right, hands joined.", "partnering": "none",
+                                 "costume_and_props": "White shirts, embroidered vests, red sashes.", "footwork": "Small quick steps to the side, closing the feet on the third count.",
+                                 "music_heard": {"instruments": ["accordion", "drum"]}}, **seen)}
+
+
+def lesson(channel="A teacher", n="1", **taught):
+    return {"status": "ok", "slug": "kolo", "youtube_id": "l" + n, "channel": channel,
+            "extraction": dict({"steps_taught": [{"name": "basic", "description": "step to the right, close the left foot, step again"}], "common_mistakes": ["Looking down at the feet while travelling."]}, **taught)}
+
+
+def parse(user):
+    """The pairs of one question, read back from its text: [{pair, subject, a, b}]."""
+    return [{"pair": int(n), "subject": s, "a": a, "b": b}
+            for n, s, a, b in re.findall(r"PAIR (\d+)\. SUBJECT: (.*)\nA \(from [^)]*\): (.*)\nB \(from [^)]*\): (.*)", user)]
+
+
+def two_words(text):
+    return " ".join(text.split()[:2])
+
+
+class Readers:
+    """Two models, each answering by a rule the test gives. A third name writes profiles and is never asked."""
+    enabled = True
+
+    def __init__(self, first, second=None, names=("lite-a", "lite-b")):
+        self.rules, self.names, self.last_model, self.asked = {names[0]: first, names[-1]: second or first}, names, None, []
+
+    def gemini_models(self, strong=False):
+        return ["flash-writer"] + list(self.names)
+
+    def askable(self, avoid=None, **_):
+        return [m for m in dict.fromkeys(self.names) if m not in (avoid or ())]
+
+    def json(self, system, user, avoid=None, **_):
+        free = self.askable(avoid=avoid)
+        self.last_model = free[0] if free else None
+        if not free:
+            return None
+        self.asked.append((self.last_model, avoid, user))
+        return {"pairs": self.rules[self.last_model](parse(user))}
+
+    def record(self, rep):
+        pass
+
+
+def by_the_book(exam, default="apart"):
+    """A reader that gives every pair of the examination its answer, and `default` to any other pair."""
+    known = {(x["a"], x["b"]): x["answer"] for x in exam["pairs"]}
+    def rule(pairs):
+        out = []
+        for p in pairs:
+            v = known.get((p["a"], p["b"]), default)
+            out.append({"pair": p["pair"], "verdict": v, "a_words": two_words(p["a"]) if v in ("same", "otherwise") else "", "b_words": two_words(p["b"]) if v in ("same", "otherwise") else ""})
+        return out
+    return rule
+
+
+def always(verdict):
+    return lambda pairs: [{"pair": p["pair"], "verdict": verdict, "a_words": two_words(p["a"]), "b_words": two_words(p["b"])} for p in pairs]
+
+
+class WhatEachKindSays(unittest.TestCase):
+    def test_the_profile_speaks_where_it_says_something_and_a_placeholder_is_not_a_statement(self):
+        by = P.texts(record())
+        self.assertEqual(sorted(by), ["dress", "formation", "instruments", "steps"])
+        self.assertEqual(by["instruments"], [("words", "profile", "accordion, tamburica")])
+        self.assertIn("Basic steps: Step right", by["steps"][0][2])
+        self.assertNotIn("occasion", by)                                   # "Not described in sources."
+        self.assertNotIn("partnering", by)                                 # "none" alone is too short to set beside anything
+
+    def test_a_film_read_by_the_name_alone_speaks_and_a_film_whose_reader_was_told_does_not(self):
+        blind, told = P.texts(record(), shows=[film()]), P.texts(record(), shows=[film(told=True)])
+        self.assertEqual([k for k, _, _ in blind["formation"]], ["words", "film"])
+        self.assertEqual(blind["instruments"][1], ("film", "film:f1", "accordion, drum"))
+        self.assertEqual([k for k, _, _ in told["formation"]], ["words"])
+        self.assertEqual(len(P.texts(record(), shows=[film(n="1"), film(n="2"), film(n="3")])["formation"]), 3)     # the profile and two films, never a third
+
+    def test_two_lessons_of_one_channel_are_one_teacher_and_a_long_text_is_cut_at_a_sentence(self):
+        by = P.texts(record(), lessons=[lesson(n="1"), lesson(n="2"), lesson("Another teacher", n="3"), lesson("A third", n="4")])
+        self.assertEqual([w for k, w, _ in by["steps"] if k == "lesson"], ["lesson:l1", "lesson:l3"])
+        self.assertEqual([k for k, _, _ in by["mistakes"]], ["lesson", "lesson"])
+        long = " ".join(["One sentence of the profile about the formation."] * 40)
+        cut = P.texts(record(formation_and_space=long))["formation"][0][2]
+        self.assertLessEqual(len(cut.split()), P.MAX_WORDS)
+        self.assertTrue(cut.endswith("."))
+
+    def test_the_names_of_the_dance_are_taken_out_of_both_texts(self):
+        self.assertEqual(P.mask("The Kolo is a circle dance; kolo dance steps; Kolobok is not it", ["Kolo", "Kolo dance"]), "the dance is a circle dance; the dance steps; Kolobok is not it")
+        self.assertEqual(P.mask("The jig of the isle", ["jig"]), "The jig of the isle")                       # three letters: left, it would take out ordinary words
+
+    def test_the_pairs_of_a_dance_are_the_profile_beside_each_other_kind_and_a_lesson_beside_a_film_for_the_steps(self):
+        by = P.texts(record(), lessons=[lesson()], shows=[film()])
+        ps = P.pairs_of(by, ["Kolo"])
+        self.assertEqual(sorted((p["subject"], p["a_kind"], p["b_kind"]) for p in ps),
+                         [("dress", "words", "film"), ("formation", "words", "film"), ("instruments", "words", "film"), ("steps", "lesson", "film"), ("steps", "words", "film"), ("steps", "words", "lesson")])
+        dress = next(p for p in ps if p["subject"] == "dress")
+        self.assertEqual((dress["key"], dress["a"]), ("dress|profile|film:f1", "the dance is danced in embroidered vests and wide red sashes."))
+        other = next(p for p in P.pairs_of(P.texts(record(), shows=[film(costume_and_props="Black suits and bow ties for every dancer.")]), ["Kolo"]) if p["subject"] == "dress")
+        self.assertNotEqual(dress["sha"], other["sha"])                    # another text is another pair to read
+
+
+class ARuleOnWhatAReaderCopies(unittest.TestCase):
+    PAIR = {"subject": "formation", "a_kind": "words", "b_kind": "film", "a": "Danced in a closed circle that travels to the right.", "b": "A circle of twelve dancers travelling to the right."}
+
+    def test_the_question_names_no_dance_and_tells_the_reader_what_each_text_is(self):
+        q = P.question([self.PAIR])
+        self.assertIn("PAIR 1. SUBJECT: the formation and the use of space", q)
+        self.assertIn("A (from written texts about the dance): Danced in a closed circle", q)
+        self.assertIn("B (from what a machine wrote down of one film of the dance being danced): A circle of twelve", q)
+        self.assertIn("Do not guess which dance it is", P.READ)
+        self.assertEqual(parse(q)[0]["b"], self.PAIR["b"])
+
+    def test_a_same_whose_words_do_not_stand_in_the_texts_is_no_reading(self):
+        said = lambda **kw: P.reading({"pairs": [dict({"pair": 1}, **kw)]}, [self.PAIR])[0]
+        self.assertEqual(said(verdict="same", a_words="a closed circle", b_words="A circle of twelve")["verdict"], "same")
+        self.assertEqual(said(verdict="Same", a_words="CLOSED CIRCLE,", b_words="circle of twelve dancers")["verdict"], "same")       # letter case and punctuation aside
+        self.assertIsNone(said(verdict="same", a_words="a closed circle", b_words="two straight lines")["verdict"])                  # not in B
+        self.assertIsNone(said(verdict="otherwise", a_words="", b_words="A circle")["verdict"])
+        self.assertEqual(said(verdict="apart"), {"verdict": "apart"})                                                                # no words are asked of a doubt
+        self.assertIsNone(said(verdict="identical", a_words="a closed circle", b_words="A circle"))                                   # not one of the four
+        self.assertEqual(P.reading(None, [self.PAIR]), [None])
+        self.assertEqual(P.reading({"pairs": [{"pair": 7, "verdict": "same"}, {"pair": "x"}, "junk"]}, [self.PAIR]), [None])
+
+    def test_a_verdict_stands_only_when_both_readers_gave_it(self):
+        v = lambda x: {"verdict": x}
+        self.assertEqual(P.settle(v("same"), v("same")), "same")
+        self.assertEqual(P.settle(v("same"), v("apart")), "differed")
+        self.assertEqual(P.settle(v("otherwise"), v("same")), "differed")
+        self.assertEqual(P.settle(v("apart"), v("cannot")), "cannot")                    # both say nothing is confirmed and nothing conflicts
+        self.assertEqual(P.settle(v("same"), None), "one_reading")
+        self.assertEqual(P.settle({"verdict": None, "why": "words"}, v("same")), "one_reading")
+        self.assertEqual(P.settle(None, None), "unread")
+
+    def test_the_second_reader_is_not_the_first_and_neither_writes_profiles(self):
+        llm = Readers(always("same"), always("apart"))
+        verdicts, readings, models = P.ask(llm, [dict(self.PAIR)])
+        self.assertEqual((verdicts, models), (["differed"], ("lite-a", "lite-b")))
+        self.assertEqual([(m, sorted(avoid)) for m, avoid, _ in llm.asked], [("lite-a", ["flash-writer"]), ("lite-b", ["flash-writer", "lite-a"])])
+        alone = Readers(always("same"), names=("lite-a",))
+        self.assertEqual(P.ask(alone, [dict(self.PAIR)])[0], ["one_reading"])           # no second model: nothing stands
+
+
+class TheExamination(unittest.TestCase):
+    def setUp(self):
+        self.exam = jload(os.path.join(ROOT, P.EXAM_FILE))
+        self.items = self.exam["pairs"]
+
+    def test_the_file_kept_by_hand_can_be_used(self):
+        self.assertEqual(P.problems(self.exam), [])
+        self.assertEqual(len(self.items), 100)
+        by = {v: sum(1 for x in self.items if x["answer"] == v) for v in P.VERDICTS}
+        self.assertEqual(sum(by.values()), 100)
+        self.assertTrue(all(n >= 10 for n in by.values()), by)
+        drawn = [x for x in self.items if x["id"].startswith("n")]
+        dances = {}
+        for x in drawn:
+            dances.setdefault(x["dance"], []).append(x["subject"])
+        self.assertEqual((len(drawn), len(dances), {len(v) for v in dances.values()}), (80, 20, {4}))
+        self.assertTrue(all(len(set(v)) == 4 for v in dances.values()))                  # a subject not twice in one dance
+        self.assertEqual({k: sum(1 for x in drawn if x["drawn_as"] == k) for k in {x["drawn_as"] for x in drawn}},
+                         {"well documented": 20, "thinly documented": 20, "a disputed origin": 20, "regional variants": 20})
+
+    def test_a_twin_is_its_pair_with_another_b_and_its_answer_is_otherwise(self):
+        by = {x["id"]: x for x in self.items}
+        twins = [x for x in self.items if x.get("twin_of")]
+        self.assertEqual(len(twins), 10)
+        for t in twins:
+            o = by[t["twin_of"]]
+            self.assertEqual((t["a"], t["subject"], o["answer"], t["answer"]), (o["a"], o["subject"], "same", "otherwise"))
+            self.assertNotEqual(t["b"], o["b"])
+        for b in P.batches(self.items):
+            ids = {x["id"] for x in b}
+            self.assertFalse([x["id"] for x in b if x.get("twin_of") in ids])            # a reader never sees a pair and its twin in one question
+        self.assertEqual(sorted(x["id"] for b in P.batches(self.items) for x in b), sorted(by))
+
+    def test_no_pair_names_its_dance(self):
+        for x in self.items:
+            word = x["dance"] if "-" not in x["dance"] else None
+            if word and len(word) >= 5:
+                self.assertNotIn(word, (x["a"] + " " + x["b"]).lower(), x["id"])
+
+    def test_the_file_says_what_cannot_be_said_of_it(self):
+        self.assertIn("one mind of one maker", self.exam["judged_by"])
+        self.assertIn("none was set aside after being read", " ".join(self.exam["how_the_pairs_were_drawn"]))
+
+    def test_problems_are_found_in_a_file_that_cannot_be_used(self):
+        short = dict(self.exam, pairs=self.items[:99])
+        self.assertTrue(any("fewer than a hundred" in p for p in P.problems(short)))
+        wrong = dict(self.exam, pairs=[dict(self.items[0], answer="yes")] + self.items[1:])
+        self.assertTrue(any("not one of the four" in p for p in P.problems(wrong)))
+        orphan = dict(self.exam, pairs=[dict(x, twin_of="n99x") if x.get("twin_of") else x for x in self.items])
+        self.assertTrue(any("its twin is not in the file" in p for p in P.problems(orphan)))
+        self.assertTrue(any("fewer than ten" in p for p in P.problems(dict(self.exam, pairs=[dict(x, answer="same", **({"or": None} if x.get("or") == "same" else {})) for x in self.items]))))
+
+    def test_a_false_yes_is_counted_only_where_no_careful_reader_may_say_same(self):
+        perfect = {x["id"]: x["answer"] for x in self.items}
+        s = P.score(self.items, perfect)
+        self.assertEqual((s["false_yes"], s["false_no"], s["yes_found"], s["of_pairs_that_are_same"], s["yes_missed"], s["conflicts_found"], s["passed"]), (0, 0, 44, 44, 0, 11, True))
+        self.assertEqual((s["of_pairs_that_are_not_same"], s["right_doubt"], s["of_pairs_where_doubt_is_right"]), (52, 45, 45))
+        # the second verdict the session held defensible is not a mistake: 'same' where the file says "or": "same"
+        lenient = dict(perfect, **{x["id"]: x["or"] for x in self.items if x.get("or")})
+        self.assertEqual((P.score(self.items, lenient)["false_yes"], P.score(self.items, lenient)["false_no"]), (0, 0))
+        yes_to_all = P.score(self.items, {x["id"]: "same" for x in self.items})
+        self.assertEqual((yes_to_all["false_yes"], yes_to_all["passed"]), (52, False))
+        # three false yes of 52 is past the mark of five in a hundred
+        three = dict(perfect, **{i: "same" for i in [x["id"] for x in self.items if "same" not in P.right(x)][:3]})
+        self.assertEqual((P.score(self.items, three)["false_yes"], P.score(self.items, three)["passed"]), (3, False))
+        two = dict(perfect, **{i: "same" for i in [x["id"] for x in self.items if "same" not in P.right(x)][:2]})
+        self.assertTrue(P.score(self.items, two)["passed"])
+        # a reader that doubts everything makes no false yes and finds nothing: it does not pass
+        doubt = P.score(self.items, {x["id"]: "cannot" for x in self.items})
+        self.assertEqual((doubt["false_yes"], doubt["yes_found"], doubt["passed"]), (0, 0, False))
+
+    def test_the_reader_takes_the_examination_and_its_misses_are_written(self):
+        good = P.examine(Readers(by_the_book(self.exam)), self.exam, DAY)
+        self.assertEqual((good["passed"], good["models"], good["together"]["false_yes"], good["got_wrong"], good["version"], good["on"]), (True, ["lite-a", "lite-b"], 0, [], P.VERSION, DAY))
+        bad = P.examine(Readers(always("same")), self.exam, DAY)
+        self.assertEqual((bad["passed"], bad["together"]["false_yes"]), (False, 52))
+        self.assertEqual(bad["got_wrong"][0]["said"], "same")
+        # one model says yes to everything and the other reads well: they differ, nothing false stands, and nothing is found either
+        mixed = P.examine(Readers(always("same"), by_the_book(self.exam)), self.exam, DAY)
+        self.assertEqual((mixed["together"]["false_yes"], mixed["first_reader_alone"]["false_yes"], mixed["second_reader_alone"]["false_yes"]), (0, 52, 0))
+        self.assertEqual(mixed["together"]["yes_found"], 44)                             # where both say 'same' it stands
+        # a single model cannot pass: nothing it says is confirmed by another
+        self.assertFalse(P.examine(Readers(by_the_book(self.exam), names=("lite-a",)), self.exam, DAY)["passed"])
+
+    def test_when_the_examination_is_due(self):
+        ok = {"version": P.VERSION, "on": "2026-12-01", "passed": True}
+        self.assertIsNone(P.due_for_examination(ok, DAY))
+        self.assertIn("has not taken", P.due_for_examination({}, DAY))
+        self.assertIn("has not taken", P.due_for_examination(dict(ok, version=P.VERSION + 1), DAY))
+        self.assertIn("days old", P.due_for_examination(dict(ok, on="2026-11-01"), DAY))
+        self.assertIn("had not taken the examination", P.due_for_examination(dict(ok, retake=DAY), DAY))
+        # a failed examination stands until the question changes; one that the models did not answer in full is taken again
+        self.assertIsNone(P.due_for_examination(dict(ok, passed=False, together={"read_by_one_reader_only": 3}), DAY))
+        self.assertIn("not answered in full", P.due_for_examination(dict(ok, passed=False, together={"read_by_one_reader_only": 40}), DAY))
+
+
+def pair(subject, n, a="Danced in a closed circle that travels to the right.", b="A circle of twelve dancers travelling to the right."):
+    return {"key": "%s|profile|film:f%d" % (subject, n), "subject": subject, "a_kind": "words", "a": a, "b_kind": "film", "b_witness": "film:f%d" % n, "b": b, "sha": P.sha(a, b)}
+
+
+class TheNight(unittest.TestCase):
+    def setUp(self):
+        self.exam = jload(os.path.join(ROOT, P.EXAM_FILE))
+        self.lib = {"kolo": {"ready": False, "pairs": [pair("formation", 1), pair("dress", 1, "Embroidered vests and red sashes.", "White shirts, embroidered vests, red sashes.")]},
+                    "hora": {"ready": True, "pairs": [pair("formation", 2, "A closed circle, arms on shoulders.", "Dancers in a ring with arms on each other's shoulders.")]},
+                    "polka": {"ready": False, "pairs": [pair("formation", 3, "Couples turning around the room.", "Pairs spin as they travel round the hall.")]}}
+        self.examined = {"version": P.VERSION, "on": DAY, "passed": True, "models": ["lite-a", "lite-b"]}
+
+    def test_the_ready_dances_come_first_and_what_was_read_does_not_wait(self):
+        self.assertEqual([s for s, _ in P.waiting(self.lib, {})], ["hora", "kolo", "kolo", "polka"])
+        p = self.lib["hora"]["pairs"][0]
+        read = {"dances": {"hora": {p["key"]: {"sha": p["sha"], "version": P.VERSION, "verdict": "same"}}}}
+        self.assertEqual([s for s, _ in P.waiting(self.lib, read)], ["kolo", "kolo", "polka"])
+        read["dances"]["hora"][p["key"]]["sha"] = "another text"                          # the text changed: it waits again
+        self.assertEqual(len(P.waiting(self.lib, read)), 4)
+        once = {"dances": {"hora": {p["key"]: {"sha": p["sha"], "version": P.VERSION, "verdict": "one_reading", "tries": 1}}}}
+        self.assertEqual(len(P.waiting(self.lib, once)), 4)                               # asked again once
+        once["dances"]["hora"][p["key"]]["tries"] = P.TRIES
+        self.assertEqual(len(P.waiting(self.lib, once)), 3)                               # and then left
+        self.assertEqual(len(P.waiting(self.lib, {"dances": {"hora": {p["key"]: {"sha": p["sha"], "version": P.VERSION - 1, "verdict": "same"}}}})), 4)   # an older question's reading is not this one's
+
+    def test_a_control_is_this_dance_beside_another_dance_on_the_same_subject(self):
+        batch = [("hora", self.lib["hora"]["pairs"][0])]
+        c = P.control(batch, self.lib, DAY)
+        self.assertEqual((c["subject"], c["a"], c["of"]), ("formation", "A closed circle, arms on shoulders.", "hora"))
+        self.assertIn(c["b_from"], ("kolo", "polka"))
+        self.assertNotEqual(c["b"], self.lib["hora"]["pairs"][0]["b"])
+        self.assertIsNone(P.control([("kolo", self.lib["kolo"]["pairs"][1])], self.lib, DAY))                 # no other dance speaks of dress
+
+    def test_a_night_writes_what_two_readers_agreed_and_tallies_the_control_apart(self):
+        state = {}
+        with unittest.mock.patch.object(P, "BATCH", 2):                                  # two batches: hora and kolo; kolo and polka
+            n = P.night(Readers(by_the_book(self.exam, default="same")), self.lib, state, self.exam, self.examined, DAY, budget=5)
+        self.assertEqual((n["batches"], n["read"], n["same"], n["known_asked"], n["known_right"], n["batches_thrown_away_for_a_known_pair"]), (2, 4, 4, 2, 2, 0))
+        e = state["dances"]["hora"]["formation|profile|film:f2"]
+        self.assertEqual((e["verdict"], e["readers"], e["on"], e["a_words"], e["b_words"]), ("same", ["lite-a", "lite-b"], DAY, "A closed", "Dancers in"))
+        self.assertEqual(sorted(state["dances"]), ["hora", "kolo", "polka"])             # the known pair and the control are written under no dance
+        # the first batch has a control (hora's text beside polka's film); the second begins with the dress, of which no other dance speaks
+        self.assertEqual((state["controls"], n["controls_read"], n["controls_same"]), ({"formation": {"read": 1, "same": 1, "otherwise": 0}}, 1, 1))
+        self.assertEqual(state["known"], {"asked": 2, "right": 2, "batches_thrown_away": 0})
+        self.assertEqual(P.standing(state, "kolo"), {"formation": ["same"], "dress": ["same"]})
+        self.assertEqual(P.waiting(self.lib, state), [])
+        t = P.tally(state, self.lib)
+        self.assertEqual((t["all"]["in_the_library"], t["all"]["read"], t["all"]["waiting"], t["by_subject"]["formation"]["same"]), (4, 4, 0, 3))
+
+    def test_a_batch_whose_known_pair_comes_out_as_a_false_yes_is_thrown_away(self):
+        import hashlib
+        known_of = lambda day: self.exam["pairs"][int(hashlib.sha1(day.encode("utf-8")).hexdigest()[:8], 16) % len(self.exam["pairs"])]
+        day = next(d for d in ("2026-12-%02d" % n for n in range(1, 29)) if "same" not in P.right(known_of(d)))     # a day whose known pair no careful reader calls 'same'
+        state = {}
+        n = P.night(Readers(always("same")), self.lib, state, self.exam, self.examined, day, budget=5)
+        self.assertEqual((n["batches_thrown_away_for_a_known_pair"], n["read"], state["dances"], state["known"]["batches_thrown_away"]), (1, 0, {}, 1))
+        self.assertEqual(len(P.waiting(self.lib, state)), 4)                              # everything still waits
+        # and a known 'same' that comes out 'otherwise' throws the batch away as well
+        day = next(d for d in ("2026-12-%02d" % n for n in range(1, 29)) if known_of(d)["answer"] == "same" and not known_of(d).get("or"))
+        n = P.night(Readers(always("otherwise")), self.lib, {}, self.exam, self.examined, day, budget=5)
+        self.assertEqual((n["batches_thrown_away_for_a_known_pair"], n["read"]), (1, 0))
+
+    def test_a_model_that_did_not_take_the_examination_stops_the_night(self):
+        state, examined = {}, dict(self.examined, models=["lite-a", "an-older-model"])
+        n = P.night(Readers(by_the_book(self.exam, default="same")), self.lib, state, self.exam, examined, DAY, budget=5)
+        self.assertEqual((n["batches_of_a_model_that_was_not_examined"], n["read"], state["dances"], examined.get("retake")), (1, 0, {}, None))      # its batch is not kept
+        with unittest.mock.patch.object(P, "BATCH", 1):                                  # four batches of one pair: after three the night stops and the examination is due again
+            n = P.night(Readers(by_the_book(self.exam, default="same")), self.lib, state, self.exam, examined, DAY, budget=5)
+        self.assertEqual((n["batches"], n["batches_of_a_model_that_was_not_examined"], n["read"], state["dances"], examined.get("retake")), (3, 3, 0, {}, DAY))
+        self.assertIn("had not taken the examination", P.due_for_examination(dict(examined, version=P.VERSION), DAY))
+
+    def test_where_the_readers_differ_nothing_stands_and_what_each_said_is_kept(self):
+        state = {}
+        P.night(Readers(by_the_book(self.exam, default="same"), by_the_book(self.exam, default="apart")), self.lib, state, self.exam, self.examined, DAY, budget=5)
+        e = state["dances"]["polka"]["formation|profile|film:f3"]
+        self.assertEqual((e["verdict"], e["said"]), ("differed", ["same", "apart"]))
+        self.assertEqual(P.standing(state, "polka"), {"formation": ["differed"]})
+        self.assertIsNone(P.held(["differed", "apart"]))
+        self.assertEqual((P.held(["same", "cannot"]), P.held(["same", "otherwise"])), ("held", "otherwise"))
+
+
+class TheStage(TemporaryProject):
+    def world(self):
+        self.save(P.EXAM_FILE, jload(os.path.join(ROOT, P.EXAM_FILE)))
+        self.save("pipeline_state/qc_index.json", {})
+        self.save("public/catalog/index.json", {"dances": [{"slug": "kolo", "name": "Kolo", "state": "active_ready"}]})
+
+    def test_a_file_that_cannot_be_used_is_an_error_and_nothing_is_read(self):
+        self.save(P.EXAM_FILE, {"pairs": []})
+        r = P.run(llm=Readers(always("same")))
+        self.assertTrue(r["errors"] and "fewer than a hundred" in r["errors"][0])
+
+    def test_the_reader_reads_nothing_of_the_library_until_it_has_passed(self):
+        self.world()
+        with unittest.mock.patch.object(P, "library", return_value={"kolo": {"ready": True, "pairs": [pair("formation", 1)]}}):
+            r = P.run(llm=Readers(always("same")))
+            self.assertEqual((r["counters"]["examinations_taken"], r["counters"]["examination_passed"], r["counters"]["pairs_read"], r["counters"]["pairs_waiting"]), (1, 0, 0, 1))
+            self.assertTrue(any("did not pass its examination" in n for n in r["notes"]))
+            self.assertFalse(jload(P.EXAMINED)["passed"])
+            # the same question the next night: the examination is not taken again while its record is fresh, and still nothing is read
+            r = P.run(llm=Readers(always("same")))
+            self.assertEqual((r["counters"].get("examinations_taken", 0), r["counters"]["pairs_read"]), (0, 0))
+
+    def test_a_reader_that_passed_reads_the_library_and_a_second_night_finds_nothing_waiting(self):
+        self.world()
+        exam = jload(P.EXAM_FILE)
+        lib = {"kolo": {"ready": True, "pairs": [pair("formation", 1), pair("dress", 1, "Embroidered vests and red sashes.", "White shirts, embroidered vests, red sashes.")]}}
+        with unittest.mock.patch.object(P, "library", return_value=lib):
+            r = P.run(llm=Readers(by_the_book(exam, default="same")), budget=30)
+            c = r["counters"]
+            self.assertEqual((r["errors"], c["examinations_taken"], c["examination_passed"], c["tonight_read"], c["pairs_read"], c["pairs_same"], c["pairs_waiting"], c["ready_dances_all_of_whose_pairs_are_read"]),
+                             ([], 1, 1, 2, 2, 2, 0, 1))
+            state = jload(P.STATE)
+            self.assertEqual((state["version"], state["updated"] is not None, len(state["nights"]), state["counts"]["all"]["read"]), (P.VERSION, True, 1, 2))
+            again = P.run(llm=Readers(by_the_book(exam, default="same")), budget=30)
+            self.assertEqual((again["counters"].get("examinations_taken", 0), again["counters"]["tonight_read"], again["counters"]["pairs_read"]), (0, 0, 2))
+            # a text of the profile changes: that pair is no longer read, and waits
+            lib["kolo"]["pairs"][0] = pair("formation", 1, a="Danced in two straight lines facing each other.")
+            third = P.run(llm=Readers(by_the_book(exam, default="apart")), budget=30)
+            self.assertEqual((third["counters"]["tonight_read"], third["counters"]["pairs_same"], third["counters"]["pairs_apart"]), (1, 1, 1))
+
+    def test_with_no_model_nothing_is_read_and_it_is_said(self):
+        self.world()
+        class Nobody(Readers):
+            enabled = False
+        with unittest.mock.patch.object(P, "library", return_value={}):
+            r = P.run(llm=Nobody(always("same")))
+        self.assertTrue(any("no model can be asked" in n for n in r["notes"]))
+        self.assertEqual(r["counters"]["examination_passed"], 0)
+
+
+class WhatTheDossierAndTheReturnsSay(unittest.TestCase):
+    def test_a_subject_read_by_the_reader_is_compared_and_held_only_when_a_second_kind_says_the_same(self):
+        self.assertEqual(D.compared("dress", {}), (False, False))
+        self.assertEqual(D.compared("dress", {}, {"dress": ["same", "cannot"]}), (True, True))
+        self.assertEqual(D.compared("dress", {}, {"dress": ["apart"]}), (True, False))
+        self.assertEqual(D.compared("dress", {}, {"dress": ["same", "otherwise"]}), (True, False))
+        rec = {"profile": {"sections": {"costume_and_setting": "Embroidered vests and wide red sashes are worn."}, "movement_profile": {"formation_and_space": "Danced in a closed circle that travels to the right."}}}
+        show = {"status": "ok", "youtube_id": "f1", "observation": {"costume_and_props": "White shirts, embroidered vests, red sashes.", "formation_and_space": "A circle of twelve dancers travelling to the right."}}
+        e = D.entry(rec, shows=[show], read={"dress": ["same"], "formation": ["otherwise"]})
+        self.assertEqual((e["compared"], e["a_second_kind_says_otherwise"]), ({"dress": True, "formation": False}, ["formation"]))
+        c = D.compute({"kolo": ("Kolo", "active_ready", e)})["counts"]
+        self.assertEqual((c["subjects_of_a_dance_two_kinds_or_more_speak_of"], c["of_those_nothing_compares"], c["of_those_held"], c["subjects_of_a_dance_on_which_a_second_kind_says_otherwise"]), (2, 0, 1, 1))
+        self.assertNotIn("a_second_kind_says_otherwise", D.entry(rec, shows=[show]))
+
+
+    def test_the_small_ready_file_says_subject_by_subject_what_stands_behind_it(self):
+        from . import bundle as B
+        e = {"subjects": {"where_and_when": ["words"], "formation": ["words", "film"], "dress": ["words", "film"], "steps": ["words", "lesson"], "posture": ["words", "film"], "arms": ["words", "film_told"], "tempo": ["words", "measure"]},
+             "compared": {"formation": True, "dress": False, "posture": False, "tempo": True}, "a_second_kind_says_otherwise": ["dress"]}
+        read = {"formation|profile|film:f1": {"verdict": "same", "a_words": "a closed circle", "b_words": "A circle of twelve"}, "dress|profile|film:f1": {"verdict": "otherwise", "a_words": "red sashes", "b_words": "black suits"},
+                "posture|profile|film:f1": {"verdict": "cannot"}}
+        g = B.grades_of(e, read)
+        self.assertEqual({k: v["grade"] for k, v in g["subjects"].items()},
+                         {"where_and_when": "one", "formation": "held", "dress": "otherwise", "steps": "not_compared", "posture": "read", "arms": "one", "tempo": "held"})
+        self.assertEqual(g["counts"], {"held": 2, "otherwise": 1, "read": 1, "not_compared": 1, "one": 2})
+        self.assertEqual(g["subjects"]["formation"]["in_their_words"], {"first": "a closed circle", "second": "A circle of twelve"})
+        self.assertEqual(g["subjects"]["dress"]["in_their_words"], {"first": "red sashes", "second": "black suits"})
+        self.assertEqual((g["subjects"]["arms"]["kinds"], g["subjects"]["steps"]["grades"]), (["words"], ["core.basic_steps"]))      # a film whose reader was told is no second kind
+        self.assertNotIn("in_their_words", g["subjects"]["tempo"])                       # held by a measure, not by a reading of words
+        self.assertIn("It does not say that a statement teaches well, may be taught, or is safe for a body", g["what_this_is"])
+        self.assertIsNone(B.grades_of(None))
+        doc = {"slug": "kolo", "name": "Kolo", "state": "active_ready", "card": {}, "profile": {}}
+        self.assertNotIn("grades", B.make(doc))
+        self.assertEqual(B.make(doc, grades=g)["grades"]["counts"]["held"], 2)
+
+
+class WhatTheReturnsSay(TemporaryProject):
+    def test_the_returns_say_it_and_call_it_weak_until_the_examination_is_passed_and_while_more_wait_than_are_read(self):
+        night = lambda **c: self.save("pipeline_state/runs.json", [{"stage": "pairs", "started": "2026-12-20T01:00:00Z", "finished": "2026-12-20T01:10:00Z", "counters": c, "errors": []}])
+        night(pairs_in_the_library=3677, examination_passed=0)
+        m = returns.measure(".", today=DAY)["stages"]["pairs"]
+        self.assertEqual((m["weak"], m["says"]), (True, "the reader of pairs has not passed its examination and reads nothing; 3677 pairs lie side by side in the library"))
+        night(pairs_in_the_library=3677, pairs_read=150, pairs_waiting=3527, pairs_same=60, pairs_otherwise=2, pairs_apart=50, pairs_cannot=30, pairs_differed=8, examination_passed=1, examination_false_yes=1,
+              tonight_read=150, tonight_batches_thrown_away_for_a_known_pair=1, ready_dances_with_pairs=206, ready_dances_all_of_whose_pairs_are_read=25, tonight_controls_read=30, tonight_controls_same=9)
+        m = returns.measure(".", today=DAY)["stages"]["pairs"]
+        self.assertTrue(m["weak"])                                                        # far more wait than are read
+        self.assertIn("of 3677 pairs that lie side by side in the library, 150 are read and 3527 wait; of those read, a second kind of source says the same in 60, says otherwise in 2", m["says"])
+        self.assertIn("of 30 pairs that were never about one dance the reader said 'same' of 9; all the pairs of 25 of 206 ready dances are read; in its examination the reader made 1 false yes", m["says"])
+        night(pairs_in_the_library=3677, pairs_read=3000, pairs_waiting=677, examination_passed=1)
+        self.assertFalse(returns.measure(".", today=DAY)["stages"]["pairs"]["weak"])
+
+
+import unittest.mock  # noqa: E402  (used by the classes above)

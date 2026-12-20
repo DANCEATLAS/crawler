@@ -1,0 +1,636 @@
+"""The reader of pairs: what two kinds of source say of one subject of a dance, set side by side (20 December 2026).
+
+The owner, 17 December: "it has to be certain that the information held is the right information, and that comes
+through cross-references"; "find every bit, cross ref, build from crumbs a big picture". 19 December: "I want to feel
+that there is absolute control of the concept of turning crumbs into one piece", "consolidated into one body of
+evidence, from which one can go quickly to the next stage: the agent".
+
+Where it stood. The dossier (`pipeline/dossier.py`) counted, on the night of 19 December, 3,332 subjects of a dance of
+which two kinds of source speak (the written formation and a film's; the written steps and a teacher's), and 3,284 of
+them compared by nothing. A comparison by fixed words had been measured on 17 December and is too loose to be one (the
+written formation and the film's named the same kind of formation for 82 of 100 dances, and for 55 of 100 when each
+profile was set beside ANOTHER dance's film). "The join has to be made by a reader, slot by slot, with another dance's
+film among the pairs as its control."
+
+A mind from outside (another AI the owner carried the brief to, 19 December; `pipeline_state/outside_carried.json`)
+said where to begin: with what already lies side by side, before any new source; and before that, "an examination of a
+hundred comparisons judged by hand, from twenty dances", among them "pairs that look alike but are not and pairs where
+'cannot be known' is the right answer", the reader "counted on false yes, missed yes, and right doubt"
+(`LEDGER.md`, open item 52; the list, X1.9.1 and X1.9). This stage is both.
+
+How a pair is read.
+  - The two texts are given WITHOUT the dance's name (its names are taken out of both), with the subject. A reader that
+    knows a famous dance must not answer from what it knows (`VULNERABILITIES.md`, J33).
+  - Two models read every pair, each without the other's answer. One verdict of four: `same` (B states, in its own
+    words, a specific thing A states), `otherwise` (on a specific point both speak of, they cannot both be right),
+    `apart` (each is specific, of different things: another setting, moment or detail), `cannot` (one is too general or
+    too uncertain to compare).
+  - A rule, not a model: for `same` and `otherwise` the reader copies the words of each text that carry its verdict,
+    and they have to stand in the texts. A verdict whose words do not stand is not a reading.
+  - A verdict stands for a pair only when both models gave it. Where they differ the pair is written `differed` and
+    holds nothing.
+  - In every batch sits one pair whose answer is known (from the examination): when the two models together say `same`
+    of a known pair that is not (or `otherwise` of one that is not), the whole batch is thrown away. A batch answered by
+    a model that did not take the examination is not kept; after three such batches the examination is taken again. And one control: this dance's text beside ANOTHER
+    dance's on the same subject. A control is not a trap (two dances can share a circle): what it gives is how often
+    the reader says `same` of two texts that were never about one dance, subject by subject. A `same` is worth what
+    it is above that.
+
+The gate. The reader runs on the library only after the examination (`pipeline_state/pairs_examination.json`, kept by
+hand: a hundred pairs with the answer a session gave by eye) was passed by this question and these models:
+  false yes   of the pairs whose answer is not `same`, at most FALSE_YES are read `same`;
+  false no    of the pairs whose answer is not `otherwise`, at most FALSE_NO are read `otherwise`;
+  missed yes  of the pairs whose answer is `same`, at least FOUND are read `same`.
+A false yes is the dear mistake: it writes "held by a second kind of source" under a statement that is not. A missed
+yes costs a night. The examination is taken again when the question changes, when a model that answered it is gone,
+and every EXAM_DAYS days.
+
+What this is not.
+  - Proof of the dance. `same` says two kinds of source say one thing; no person who dances has confirmed anything
+    (the list, X3). The answers of the examination were given by one session reading both texts: one mind of one
+    maker, and it measures the reader, not the dances.
+  - Two witnesses of two makers. Both models are small, free and of one maker (X6, X15.10). What is known of the
+    mistakes they share is what the examination and the known pair of every batch show.
+  - A reading of the film. B is what a machine wrote down of one film of the dance; `otherwise` may mean that the film
+    shows another community's way, a stage version, or another dance (X1.10). It is a flag for a session, not a
+    correction of the profile.
+"""
+import hashlib
+import os
+import re
+import unicodedata
+
+from .research import _said, _said_not, _vnorm
+
+VERSION = 1                       # of the question: a new question is a new reader, and takes the examination again
+VERDICTS = ("same", "otherwise", "apart", "cannot")
+SUBJECTS = {"occasion": "when and where it is danced", "dress": "what is worn and held", "formation": "the formation and the use of space",
+            "partnering": "who dances with whom, and the hold", "posture": "posture", "arms": "arms and hands", "steps": "what the feet do",
+            "instruments": "the instruments", "mistakes": "what goes wrong, and what to avoid"}
+# A subject both of whose sides are names or numbers is compared by rule elsewhere (the count: crossref; the tempo: crossref;
+# the songs: a catalogue's names). This reader takes the subjects on which both sides are prose.
+KIND_SAYS = {"words": "written texts about the dance", "film": "what a machine wrote down of one film of the dance being danced",
+             "lesson": "what one teacher says and shows in one filmed lesson"}
+FALSE_YES, FALSE_NO, FOUND = 0.05, 0.10, 0.50
+EXAM_DAYS = 30
+BATCH = 5                         # pairs of the library in one question; a known pair and a control are added to each
+EXAM_FILE = os.path.join("pipeline_state", "pairs_examination.json")
+EXAMINED = os.path.join("pipeline_state", "pairs_examined.json")
+STATE = os.path.join("pipeline_state", "pairs.json")
+MAX_WORDS = 90                    # of one side of a pair: a longer text is cut at a sentence
+_GENERIC = ("null", "unknown", "n/a", "not described", "not visible", "unclear", "none visible")
+
+
+def _clip(text, words=MAX_WORDS):
+    """One side of a pair: whitespace made single, cut at the last full stop inside the limit (at the limit when there is none)."""
+    w = re.sub(r"\s+", " ", str(text or "")).strip().split(" ")
+    if len(w) <= words:
+        return " ".join(w)
+    cut = " ".join(w[:words])
+    stop = max(cut.rfind(". "), cut.rfind("; "))
+    return cut[:stop + 1] if stop > len(cut) // 2 else cut + " …"
+
+
+def _short(v):
+    """A short field that says something ('none' is what a film shows of partnering; a model's stand-in for nothing is not)."""
+    s = str(v or "").strip().lower()
+    return len(s) >= 4 and s not in _GENERIC and "not described" not in s and "cannot be" not in s[:40]
+
+
+def _list(v):
+    return ", ".join(str(x).strip() for x in v if str(x).strip()) if isinstance(v, (list, tuple)) else ""
+
+
+def texts(rec, lessons=(), shows=()):
+    """{subject: [(kind, witness, text)]} for one dance: what each kind of source says of each subject, in the library's
+    own words. words: the profile; film: a film read with the dance's name alone (a reader that had been told what the
+    profile says cannot witness it: `dossier.NOT_A_KIND`); lesson: a lesson a machine studied. At most two films and two
+    lessons of different channels, in a fixed order."""
+    p = (rec or {}).get("profile") or {}
+    secs, teach, mp, mv = (p.get(k) or {} for k in ("sections", "teaching", "music_profile", "movement_profile"))
+    out = {k: [] for k in SUBJECTS}
+
+    def put(subject, kind, witness, text, ok=True):
+        text = _clip(text)
+        if ok and text:
+            out[subject].append((kind, witness, text))
+
+    put("occasion", "words", "profile", secs.get("occasions_and_meaning"), _said(secs.get("occasions_and_meaning")))
+    put("dress", "words", "profile", secs.get("costume_and_setting"), _said(secs.get("costume_and_setting")))
+    form = [str(x).strip() for x in (mv.get("formation_and_space"), teach.get("formation")) if _said(x)]
+    put("formation", "words", "profile", " ".join(dict.fromkeys(form)), bool(form))
+    put("partnering", "words", "profile", mv.get("partnering"), _short(mv.get("partnering")) and len(str(mv.get("partnering"))) >= 12)
+    put("posture", "words", "profile", mv.get("posture"), _said(mv.get("posture")))
+    put("arms", "words", "profile", mv.get("arms_and_hands"), _said(mv.get("arms_and_hands")))
+    steps = [str(s).strip() for s in (teach.get("basic_steps") or []) if len(str(s).strip()) >= 12 and not _said_not(str(s))]
+    foot = str(mv.get("footwork") or "").strip() if _said(mv.get("footwork")) else ""
+    put("steps", "words", "profile", " ".join(x for x in (foot, ("Basic steps: " + "; ".join(steps)) if steps else "") if x), bool(foot or steps))
+    put("instruments", "words", "profile", _list(mp.get("instruments")), len(mp.get("instruments") or []) >= 1 and isinstance(mp.get("instruments"), list))
+    put("mistakes", "words", "profile", mv.get("what_to_avoid"), _said(mv.get("what_to_avoid")))
+
+    blind = sorted((x for x in shows if not x.get("identity_card") and x.get("youtube_id")), key=lambda x: str(x.get("youtube_id")))[:2]
+    for x in blind:
+        o, w = x.get("observation") or {}, "film:" + str(x["youtube_id"])
+        put("occasion", "film", w, o.get("setting"), _said(o.get("setting")))
+        put("dress", "film", w, o.get("costume_and_props"), _said(o.get("costume_and_props")))
+        put("formation", "film", w, o.get("formation_and_space"), _said(o.get("formation_and_space")))
+        put("partnering", "film", w, o.get("partnering"), _short(o.get("partnering")) and len(str(o.get("partnering"))) >= 12)
+        put("posture", "film", w, o.get("posture"), _said(o.get("posture")))
+        put("arms", "film", w, o.get("arms_and_hands"), _said(o.get("arms_and_hands")))
+        put("steps", "film", w, o.get("footwork"), _said(o.get("footwork")))
+        heard = (o.get("music_heard") or {}).get("instruments") if isinstance(o.get("music_heard"), dict) else None
+        put("instruments", "film", w, _list(heard), isinstance(heard, list) and len(heard) >= 1)
+
+    seen, taken = set(), 0
+    for x in sorted((x for x in lessons if x.get("youtube_id")), key=lambda x: str(x.get("youtube_id"))):
+        channel = str(x.get("channel") or x["youtube_id"])
+        if channel in seen or taken >= 2:
+            continue
+        e, w = x.get("extraction") or {}, "lesson:" + str(x["youtube_id"])
+        taught = "; ".join((str(s.get("name") or "").strip() + ": " + str(s.get("description") or "").strip()).strip(": ")
+                           for s in (e.get("steps_taught") or []) if isinstance(s, dict) and (s.get("name") or s.get("description")))
+        wrong = "; ".join(str(s).strip() for s in list(e.get("common_mistakes") or []) + list(e.get("safety") or []) if isinstance(s, str) and s.strip())
+        if len(taught) >= 25 or len(wrong) >= 25:
+            seen.add(channel)
+            taken += 1
+        put("steps", "lesson", w, taught, len(taught) >= 25)
+        put("mistakes", "lesson", w, wrong, len(wrong) >= 25)
+    return {k: v for k, v in out.items() if v}
+
+
+def _fold(text):
+    """(folded, index): the text in small letters, without accents, a hyphen as a space; index[i] is where folded[i] stood."""
+    out, index = [], []
+    for i, ch in enumerate(text):
+        for c in unicodedata.normalize("NFKD", ch):
+            if unicodedata.category(c) == "Mn":
+                continue
+            for cc in (" " if c in "-\u2010\u2011\u2013" else c.casefold()):
+                out.append(cc)
+                index.append(i)
+    return "".join(out), index
+
+
+def names_to_take_out(rec):
+    """Every name the library holds for the dance: its name, the name without what stands in brackets after it, and every
+    other name the profile and the open data list. A name of fewer than four letters is left (it would take out ordinary words)."""
+    p, ev = (rec or {}).get("profile") or {}, (rec or {}).get("evidence") or {}
+    out = []
+    for n in [(rec or {}).get("name"), p.get("name")] + list(p.get("aliases") or []) + list((ev.get("wikidata") or {}).get("aliases") or []):
+        if isinstance(n, str) and n.strip():
+            out += [n.strip(), re.sub(r"\s*\([^)]*\)", "", n).strip()]
+    return [n for n in dict.fromkeys(out) if len(n) >= 4]
+
+
+def mask(text, names):
+    """The text without the dance's names: each is replaced by 'the dance'. Letter case, accents and hyphens aside
+    ('Tāmūrē', 'tamure'; 'Poco-poco', 'poco poco'); the longest name first; only where the name stands as a word."""
+    text = str(text or "")
+    folded, index = _fold(text)
+    taken = []
+    for n in sorted({_fold(str(n))[0].strip() for n in names}, key=len, reverse=True):
+        if len(n) < 4:
+            continue
+        for m in re.finditer(r"(?<![^\W\d_])" + r"\s+".join(re.escape(w) for w in n.split()) + r"(?![^\W\d_])", folded):
+            if not any(a < m.end() and m.start() < b for a, b in taken):
+                taken.append((m.start(), m.end()))
+    for a, b in sorted(taken, reverse=True):
+        text = text[:index[a]] + "the dance" + text[index[b - 1] + 1:]
+    return re.sub(r"\b(?:the|The) the dance\b", "the dance", text)
+
+
+def sha(a, b):
+    return hashlib.sha1((VERSION.__str__() + "\n" + a + "\n" + b).encode("utf-8")).hexdigest()[:12]
+
+
+def pairs_of(by, names=()):
+    """The pairs of one dance: for each subject, the profile's words beside each film and each lesson, and a lesson
+    beside a film where both speak of the steps. [{key, subject, a_kind, a, b_kind, b_witness, b, sha}], names taken out."""
+    out = []
+    for subject, said in by.items():
+        words = [x for x in said if x[0] == "words"]
+        others = [x for x in said if x[0] != "words"]
+        sides = [(w, o) for w in words for o in others]
+        if subject == "steps":
+            sides += [(l, f) for l in others if l[0] == "lesson" for f in others if f[0] == "film"]
+        for (ak, aw, at), (bk, bw, bt) in sides:
+            a, b = mask(at, names), mask(bt, names)
+            out.append({"key": "%s|%s|%s" % (subject, aw, bw), "subject": subject, "a_kind": ak, "a": a, "b_kind": bk, "b_witness": bw, "b": b, "sha": sha(a, b)})
+    return out
+
+
+# ----------------------------------------------------------------- the question, and the rule
+READ = """You compare two short texts about ONE subject of a dance. Text A and text B were written separately, from different sources, and neither writer saw the other's text. The dance's name was taken out of both ("the dance"). Do not guess which dance it is and do not use anything you know about any dance: judge only from the words of the two texts.
+
+For each pair give one verdict:
+"same": B states, in its own words, a specific thing that A states about this subject. Specific means it would not be true of most dances. That the dancers stand upright, move to the music, wear traditional dress, use their arms expressively, or that percussion or drums are heard, is NOT specific, and two texts that share only such things are "cannot".
+"otherwise": on a specific point that BOTH texts speak of, they cannot both be right (A: two lines facing each other, B: one closed circle; A: no contact between partners, B: a close embrace).
+"apart": each text says specific things, but of different things: another setting, another moment, another part of the body, another detail. Neither confirms the other, and they do not conflict.
+"cannot": one of the texts is too general, too short or too uncertain to compare, or says that the thing could not be seen.
+
+Rules for the hard cases:
+- A text that says "often", "typically", "traditionally", "usually", "may" or "primarily" leaves room. When B shows something different from what such a text says, the verdict is "apart", not "otherwise".
+- A small difference in a detail, beside a clear agreement on the main thing, is still "same". When the main thing each text says about the subject conflicts, the verdict is "otherwise", whatever else agrees.
+- When you hesitate between "same" and another verdict, do not answer "same".
+
+For "same" and "otherwise" copy the words that carry your verdict: a_words from text A and b_words from text B, each copied exactly as written, between 1 and 12 words. For "apart" and "cannot" leave both empty.
+Answer as JSON: {"pairs": [{"pair": 1, "verdict": "same", "a_words": "...", "b_words": "..."}, {"pair": 2, "verdict": "cannot", "a_words": "", "b_words": ""}]}"""
+
+
+def question(batch):
+    """The user's part of one question: the pairs, numbered, each with its subject and what kind of source each text is."""
+    out = []
+    for n, p in enumerate(batch, 1):
+        out.append("PAIR %d. SUBJECT: %s\nA (from %s): %s\nB (from %s): %s" % (n, SUBJECTS[p["subject"]], KIND_SAYS[p["a_kind"]], p["a"], KIND_SAYS[p["b_kind"]], p["b"]))
+    return "\n\n".join(out)
+
+
+def stands(words, text):
+    """By rule: are the copied words in the text? Letter case, accents and punctuation aside; one to fourteen words."""
+    w, t = _vnorm(words), " " + _vnorm(text) + " "
+    return 1 <= len(w.split()) <= 14 and (" " + w + " ") in t
+
+
+def reading(jd, batch):
+    """What one model said of a batch: [{verdict, a_words, b_words} or None], one for each pair, in order. A verdict that
+    is not one of the four is no reading; a `same` or an `otherwise` whose words do not stand in the two texts is no reading."""
+    out = [None] * len(batch)
+    for item in (jd.get("pairs") if isinstance(jd, dict) and isinstance(jd.get("pairs"), list) else []):
+        try:
+            n, v = int(item.get("pair")) - 1, str(item.get("verdict") or "").strip().lower()
+        except (AttributeError, TypeError, ValueError):
+            continue
+        if not (0 <= n < len(batch)) or v not in VERDICTS or out[n] is not None:
+            continue
+        if v in ("same", "otherwise"):
+            aw, bw = str(item.get("a_words") or "").strip(), str(item.get("b_words") or "").strip()
+            if not (stands(aw, batch[n]["a"]) and stands(bw, batch[n]["b"])):
+                out[n] = {"verdict": None, "why": "the words it copied do not stand in the texts", "said": v}
+                continue
+            out[n] = {"verdict": v, "a_words": aw[:160], "b_words": bw[:160]}
+        else:
+            out[n] = {"verdict": v}
+    return out
+
+
+def settle(first, second):
+    """One pair, two readings (each a dict from `reading`, or None). The verdict that stands, and why when none does."""
+    v1, v2 = ((r or {}).get("verdict") for r in (first, second))
+    if v1 is None and v2 is None:
+        return "unread"
+    if v1 is None or v2 is None:
+        return "one_reading"
+    if v1 == v2:
+        return v1
+    if {v1, v2} == {"apart", "cannot"}:
+        return "cannot"                       # both say nothing is confirmed and nothing conflicts
+    return "differed"
+
+
+def ask(llm, batch):
+    """Two models read one batch, neither seeing the other's answer. Returns (standing verdicts, readings, the two models).
+    The first reader is not a model that writes profiles, and the second is not the first (`witness.read` does the same)."""
+    writers = {m for m in llm.gemini_models(False) if "lite" not in m}
+    user = question(batch)
+    one = reading(llm.json(READ, user, avoid=writers or None, strong=False, temperature=0.0, max_tokens=1600), batch)
+    m1 = llm.last_model
+    two, m2 = [None] * len(batch), None
+    if m1 and llm.askable(avoid=writers | {m1}):
+        two = reading(llm.json(READ, user, avoid=writers | {m1}, strong=False, temperature=0.0, max_tokens=1600), batch)
+        m2 = llm.last_model
+    return [settle(a, b) for a, b in zip(one, two)], list(zip(one, two)), (m1, m2)
+
+
+# ----------------------------------------------------------------- the examination
+def right(item):
+    """The verdicts a careful reader may give for a pair of the examination: the answer given by eye, and a second one
+    where the session that judged it held two defensible."""
+    return {item["answer"]} | ({item["or"]} if item.get("or") else set())
+
+
+def problems(exam):
+    """What is wrong with the examination file itself. An empty list when it can be used."""
+    items = (exam or {}).get("pairs") or []
+    out, ids = [], [str(x.get("id")) for x in items]
+    if len(items) < 100:
+        out.append("fewer than a hundred pairs: %d" % len(items))
+    if len(set(ids)) != len(ids):
+        out.append("an id is used twice")
+    for x in items:
+        i = str(x.get("id"))
+        if x.get("subject") not in SUBJECTS or x.get("a_kind") not in KIND_SAYS or x.get("b_kind") not in KIND_SAYS:
+            out.append("%s: a subject or a kind that the reader does not know" % i)
+        if x.get("answer") not in VERDICTS or (x.get("or") is not None and (x.get("or") not in VERDICTS or x.get("or") == x.get("answer"))):
+            out.append("%s: its answer is not one of the four verdicts" % i)
+        if len(str(x.get("a") or "")) < 4 or len(str(x.get("b") or "")) < 4 or not str(x.get("why") or "").strip():
+            out.append("%s: a text or the reason for its answer is missing" % i)
+        if x.get("twin_of") is not None and str(x["twin_of"]) not in ids:
+            out.append("%s: its twin is not in the file" % i)
+    by = {v: sum(1 for x in items if x.get("answer") == v) for v in VERDICTS}
+    out += ["fewer than ten pairs whose answer is '%s': %d" % (v, n) for v, n in by.items() if n < 10]
+    return out
+
+
+def batches(items, size=BATCH):
+    """The pairs in a fixed order that is not the file's (by a hash of each id), in batches; a pair made by changing a
+    detail of another never sits in one batch with it: a reader that sees both is comparing the two B's."""
+    order = sorted(items, key=lambda x: hashlib.sha1(str(x["id"]).encode("utf-8")).hexdigest())
+    out = [order[i:i + size] for i in range(0, len(order), size)]
+    for n, b in enumerate(out):
+        ids = {str(x["id"]) for x in b}
+        for k, x in enumerate(b):
+            if x.get("twin_of") is not None and str(x["twin_of"]) in ids:
+                other = out[(n + 1) % len(out)]
+                for j, y in enumerate(other):
+                    if str(y.get("twin_of")) not in ids and str(y["id"]) != str(x["twin_of"]) and y.get("twin_of") is None:
+                        b[k], other[j] = y, x
+                        break
+    return out
+
+
+def score(items, said):
+    """The examination, counted. items: its pairs; said: {id: the verdict that was given, or a word for none}.
+    A `same` counts as a false yes only where no careful reader may say `same`; likewise `otherwise`."""
+    n = lambda test: sum(1 for x in items if test(x, said.get(str(x["id"]))))
+    not_same = n(lambda x, v: "same" not in right(x))
+    not_other = n(lambda x, v: "otherwise" not in right(x))
+    yes = n(lambda x, v: x["answer"] == "same")
+    conflict = n(lambda x, v: x["answer"] == "otherwise")
+    doubt = n(lambda x, v: x["answer"] in ("apart", "cannot"))
+    out = {"pairs": len(items), "given_a_verdict_by_both_readers": n(lambda x, v: v in VERDICTS),
+           "false_yes": n(lambda x, v: v == "same" and "same" not in right(x)), "of_pairs_that_are_not_same": not_same,
+           "false_no": n(lambda x, v: v == "otherwise" and "otherwise" not in right(x)), "of_pairs_that_are_not_otherwise": not_other,
+           "yes_found": n(lambda x, v: x["answer"] == "same" and v == "same"), "of_pairs_that_are_same": yes,
+           "yes_missed": n(lambda x, v: x["answer"] == "same" and v not in right(x)),
+           "conflicts_found": n(lambda x, v: x["answer"] == "otherwise" and v == "otherwise"), "of_pairs_that_conflict": conflict,
+           "right_doubt": n(lambda x, v: x["answer"] in ("apart", "cannot") and v not in ("same", "otherwise")), "of_pairs_where_doubt_is_right": doubt,
+           "the_two_readers_differed": n(lambda x, v: v == "differed"), "read_by_one_reader_only": n(lambda x, v: v in ("one_reading", "unread"))}
+    out["passed"] = bool(len(items) >= 100 and out["false_yes"] <= FALSE_YES * not_same and out["false_no"] <= FALSE_NO * not_other and out["yes_found"] >= FOUND * yes)
+    return out
+
+
+def examine(llm, exam, day):
+    """The reader takes the examination: every pair read by two models, in batches of BATCH. Returns the record that is
+    written: the score of the two together and of each alone, the models, and every pair the reader got wrong."""
+    items = exam["pairs"]
+    said, alone, models, wrong = {}, ({}, {}), set(), []
+    for b in batches(items):
+        verdicts, readings, (m1, m2) = ask(llm, [dict(x) for x in b])
+        models.update(m for m in (m1, m2) if m)
+        for x, v, (r1, r2) in zip(b, verdicts, readings):
+            i = str(x["id"])
+            said[i] = v
+            alone[0][i], alone[1][i] = (r1 or {}).get("verdict") or "unread", (r2 or {}).get("verdict") or "unread"
+            if v not in right(x) and not (x["answer"] in ("apart", "cannot") and v in ("apart", "cannot", "differed", "one_reading", "unread")):
+                wrong.append({"id": i, "subject": x["subject"], "answer": x["answer"], "said": v, "first": alone[0][i], "second": alone[1][i]})
+    together = score(items, said)
+    return {"version": VERSION, "on": day, "models": sorted(models), "together": together, "first_reader_alone": score(items, alone[0]), "second_reader_alone": score(items, alone[1]),
+            "the_marks": {"false_yes_at_most": FALSE_YES, "false_no_at_most": FALSE_NO, "yes_found_at_least": FOUND},
+            "passed": together["passed"] and len(models) >= 2, "got_wrong": wrong[:60]}
+
+
+def due_for_examination(examined, day):
+    """Has this question passed, with models that are known, within EXAM_DAYS days? (why not, or None when it may run)"""
+    from datetime import date
+    if not examined or examined.get("version") != VERSION:
+        return "this question has not taken the examination"
+    try:
+        age = (date.fromisoformat(day) - date.fromisoformat(str(examined.get("on")))).days
+    except ValueError:
+        return "the day of the last examination cannot be read"
+    if age > EXAM_DAYS or age < 0:
+        return "the last examination is %d days old" % age
+    if examined.get("retake"):
+        return "a model that had not taken the examination answered on %s" % examined["retake"]
+    if not examined.get("passed") and int((examined.get("together") or {}).get("read_by_one_reader_only") or 0) > 10:
+        return "the last examination was not answered in full"       # the models were away: that says nothing of the question
+    return None
+
+
+# ----------------------------------------------------------------- the library, and the night
+STANDING = VERDICTS + ("differed",)       # a pair that was read: a verdict of two readers, or their disagreement
+TRIES = 2                                 # a pair that only one model answered, or none, is asked again once
+
+
+def library(root="."):
+    """Every pair of the library as it lies tonight: {slug: {"ready": bool, "pairs": [...]}} for the dances shown at the door."""
+    from .common import jload
+    from .dossier import SHOWN
+    from .near import load_docs
+    from .readiness import _by_slug
+    from .research import RESULTS_DIR
+    docs = load_docs(root)
+    lessons, shows = _by_slug(os.path.join(root, "pedagogy", "videos")), _by_slug(os.path.join(root, "pedagogy", "performances"))
+    out = {}
+    for slug, d in sorted(docs.items()):
+        if d.get("state") not in SHOWN:
+            continue
+        rec = jload(os.path.join(root, RESULTS_DIR, slug + ".json"), {}) or {}
+        ps = pairs_of(texts(rec, lessons.get(slug) or (), shows.get(slug) or ()), names_to_take_out(rec) + [d.get("name") or ""])
+        if ps:
+            out[slug] = {"ready": d.get("state") == "active_ready", "pairs": ps}
+    return out
+
+
+def is_read(entry, pair=None):
+    """Was this pair read by this question, with the texts as they are now?"""
+    return bool(entry) and entry.get("version") == VERSION and entry.get("verdict") in STANDING and (pair is None or entry.get("sha") == pair["sha"])
+
+
+def waiting(lib, state):
+    """[(slug, pair)]: the pairs this question has not read, or whose texts changed since. The dances with a small ready
+    file first (they are the ones that go to an agent), then the rest; a dance's pairs together."""
+    read = (state or {}).get("dances") or {}
+    out = []
+    for ready in (True, False):
+        for slug in sorted(lib):
+            if lib[slug]["ready"] != ready:
+                continue
+            for p in lib[slug]["pairs"]:
+                e = (read.get(slug) or {}).get(p["key"])
+                if is_read(e, p) or (e and e.get("version") == VERSION and e.get("sha") == p["sha"] and int(e.get("tries") or 0) >= TRIES):
+                    continue
+                out.append((slug, p))
+    return out
+
+
+def control(batch, lib, day):
+    """One pair that was never about one dance: the A of the batch's first pair beside the B another dance has on the
+    same subject, from the same kind of source. None when no other dance has one."""
+    slug, p = batch[0]
+    here = {s for s, _ in batch}
+    donors = [(s, q) for s in sorted(lib) if s not in here for q in lib[s]["pairs"] if q["subject"] == p["subject"] and q["b_kind"] == p["b_kind"] and q["a_kind"] == p["a_kind"]]
+    if not donors:
+        return None
+    s, q = donors[int(hashlib.sha1((day + p["key"] + slug).encode("utf-8")).hexdigest()[:8], 16) % len(donors)]
+    return {"subject": p["subject"], "a_kind": p["a_kind"], "a": p["a"], "b_kind": q["b_kind"], "b": q["b"], "of": slug, "b_from": s}
+
+
+def standing(state, slug):
+    """{subject: [the verdicts that stand for this dance's pairs on it]} from the state file, this question's readings only."""
+    out = {}
+    for key, e in (((state or {}).get("dances") or {}).get(slug) or {}).items():
+        if is_read(e):
+            out.setdefault(key.split("|", 1)[0], []).append(e["verdict"])
+    return out
+
+
+def held(verdicts):
+    """A subject of a dance, from the verdicts of its pairs: 'held' when a second kind of source says the same and none
+    says otherwise; 'otherwise' when one says otherwise; else None (read, and nothing confirmed)."""
+    if "otherwise" in verdicts:
+        return "otherwise"
+    return "held" if "same" in verdicts else None
+
+
+def tally(state, lib=None):
+    """What stands, by subject: pairs read and each verdict; with lib, also how many pairs lie in the library and wait."""
+    by = {k: dict({v: 0 for v in STANDING}, read=0) for k in SUBJECTS}
+    for slug, entries in ((state or {}).get("dances") or {}).items():
+        for key, e in entries.items():
+            subject = key.split("|", 1)[0]
+            if subject in by and is_read(e) and (lib is None or any(p["key"] == key and p["sha"] == e.get("sha") for p in (lib.get(slug) or {}).get("pairs") or [])):
+                by[subject]["read"] += 1
+                by[subject][e["verdict"]] += 1
+    total = {k: sum(b[k] for b in by.values()) for k in ("read",) + STANDING}
+    if lib is not None:
+        total["in_the_library"] = sum(len(d["pairs"]) for d in lib.values())
+        total["waiting"] = total["in_the_library"] - total["read"]
+    return {"by_subject": by, "all": total}
+
+
+def night(llm, lib, state, exam, examined, day, budget, deadline=None):
+    """The library's pairs, read in batches until the budget or the clock runs out. Writes the readings into state and
+    returns the night's counts. A batch is kept only when both readers took the examination and the pair whose answer is
+    known did not come out as a false yes or a false no."""
+    import time
+    work = waiting(lib, state)
+    known_all = exam["pairs"]
+    dances, known_state, controls = state.setdefault("dances", {}), state.setdefault("known", {"asked": 0, "right": 0, "batches_thrown_away": 0}), state.setdefault("controls", {})
+    n = {k: 0 for k in ("batches", "batches_thrown_away_for_a_known_pair", "batches_of_a_model_that_was_not_examined", "batches_nobody_answered", "read", "controls_read", "controls_same",
+                        "known_asked", "known_right") + STANDING + ("one_reading", "unread")}
+    seed = int(hashlib.sha1(day.encode("utf-8")).hexdigest()[:8], 16)
+    for b in range(min(budget, (len(work) + BATCH - 1) // BATCH)):
+        if deadline and time.time() > deadline:
+            break
+        batch = work[b * BATCH:(b + 1) * BATCH]
+        known = known_all[(seed + b) % len(known_all)]
+        ctrl = control(batch, lib, day)
+        asked = [dict(p, _slug=slug) for slug, p in batch]
+        asked.insert((seed + b) % (len(asked) + 1), dict(known, _known=True))
+        if ctrl:
+            asked.insert((seed // 7 + b) % (len(asked) + 1), dict(ctrl, _control=True))
+        verdicts, readings, (m1, m2) = ask(llm, asked)
+        n["batches"] += 1
+        if not m1:
+            n["batches_nobody_answered"] += 1
+            if n["batches_nobody_answered"] >= 3:
+                break
+            continue
+        if any(m and m not in (examined.get("models") or []) for m in (m1, m2)):
+            n["batches_of_a_model_that_was_not_examined"] += 1       # its batch is not kept: nothing is known of how that model reads
+            if n["batches_of_a_model_that_was_not_examined"] >= 3:
+                examined["retake"] = day                  # the lane changed: the examination is taken again before anything more is read
+                break
+            continue
+        kv = next(v for x, v in zip(asked, verdicts) if x.get("_known"))
+        n["known_asked"] += 1
+        known_state["asked"] += 1
+        if (kv == "same" and "same" not in right(known)) or (kv == "otherwise" and "otherwise" not in right(known)):
+            n["batches_thrown_away_for_a_known_pair"] += 1
+            known_state["batches_thrown_away"] += 1
+            continue
+        ok = kv in right(known) or (known["answer"] in ("apart", "cannot") and kv not in ("same", "otherwise"))
+        n["known_right"] += 1 if ok else 0
+        known_state["right"] += 1 if ok else 0
+        for x, v, (r1, r2) in zip(asked, verdicts, readings):
+            if x.get("_known"):
+                continue
+            if x.get("_control"):
+                if v in STANDING:
+                    c = controls.setdefault(x["subject"], {"read": 0, "same": 0, "otherwise": 0})
+                    c["read"] += 1
+                    c["same"] += 1 if v == "same" else 0
+                    c["otherwise"] += 1 if v == "otherwise" else 0
+                    n["controls_read"] += 1
+                    n["controls_same"] += 1 if v == "same" else 0
+                continue
+            old = (dances.get(x["_slug"]) or {}).get(x["key"]) or {}
+            e = {"sha": x["sha"], "version": VERSION, "verdict": v, "on": day, "readers": [m for m in (m1, m2) if m]}
+            if v in ("same", "otherwise"):
+                e.update(a_words=r1["a_words"], b_words=r1["b_words"])
+            elif v == "differed":
+                e["said"] = [r1.get("verdict"), r2.get("verdict")]
+            if v not in STANDING:
+                e["tries"] = (int(old.get("tries") or 0) + 1) if old.get("sha") == x["sha"] and old.get("version") == VERSION else 1
+            dances.setdefault(x["_slug"], {})[x["key"]] = e
+            n[v] += 1
+            n["read"] += 1 if v in STANDING else 0
+    return n
+
+
+def run(root=".", llm=None, budget=None, minutes=None):
+    import time
+    from .common import LLM, Report, jload, jsave, today
+    from .near import save_if_changed
+    rep = Report("pairs")
+    day = today()
+    exam = jload(os.path.join(root, EXAM_FILE), {}) or {}
+    bad = problems(exam)
+    if bad:
+        for b in bad[:6]:
+            rep.error("the examination cannot be used: " + b)
+        return rep.finish()
+    lib = library(root)
+    state = jload(os.path.join(root, STATE), {}) or {}
+    state.pop("updated", None)                                                        # the day `save_if_changed` writes: not part of what the file says
+    if state.get("version") != VERSION:
+        state = {"version": VERSION, "dances": {}, "controls": {}, "known": {"asked": 0, "right": 0, "batches_thrown_away": 0}, "nights": []}
+    for slug in [s for s in state["dances"] if s not in lib]:                         # a dance no longer shown, or with nothing side by side
+        del state["dances"][slug]
+    for slug, entries in state["dances"].items():                                     # a pair whose texts changed is no longer a reading of them
+        now = {p["key"]: p["sha"] for p in lib[slug]["pairs"]}
+        for key in [k for k, e in entries.items() if now.get(k) != e.get("sha")]:
+            del entries[key]
+    examined = jload(os.path.join(root, EXAMINED), {}) or {}
+    llm = llm or LLM()
+    budget = int(budget or os.environ.get("PAIRS_BATCHES", "30") or 30)
+    deadline = time.time() + 60 * int(minutes or os.environ.get("PAIRS_MAX_MINUTES", "25") or 25)
+    why = due_for_examination(examined, day)
+    if not llm.enabled:
+        rep.note("no model can be asked: nothing was read")
+    else:
+        if why:
+            rep.note("the examination is taken: " + why)
+            examined = examine(llm, exam, day)
+            budget -= len(batches(exam["pairs"]))
+            jsave(os.path.join(root, EXAMINED), examined)
+            rep.inc("examinations_taken", 1)
+        if examined.get("passed"):
+            n = night(llm, lib, state, exam, examined, day, max(0, budget), deadline)
+            for k, v in n.items():
+                rep.inc("tonight_" + k, v)
+            if examined.get("retake"):
+                jsave(os.path.join(root, EXAMINED), examined)
+                rep.note("a model that had not taken the examination answered: nothing more is read until the examination is taken again")
+            state["nights"] = (state.get("nights") or [])[-29:] + [dict(n, on=day)]
+        else:
+            t = examined.get("together") or {}
+            rep.note("the reader did not pass its examination and reads nothing of the library: false yes %s of %s, false no %s of %s, yes found %s of %s, models %s" % (
+                t.get("false_yes"), t.get("of_pairs_that_are_not_same"), t.get("false_no"), t.get("of_pairs_that_are_not_otherwise"), t.get("yes_found"), t.get("of_pairs_that_are_same"),
+                ", ".join(examined.get("models") or []) or "none"))
+        llm.record(rep)
+    t = tally(state, lib)
+    state["counts"] = t
+    for k, v in t["all"].items():
+        rep.inc("pairs_" + k, v)
+    rep.inc("dances_with_pairs", len(lib))
+    rep.inc("ready_dances_with_pairs", sum(1 for d in lib.values() if d["ready"]))
+    rep.inc("ready_dances_all_of_whose_pairs_are_read", sum(1 for s, d in lib.items() if d["ready"] and all(is_read((state["dances"].get(s) or {}).get(p["key"]), p) for p in d["pairs"])))
+    rep.inc("examination_passed", 1 if examined.get("passed") else 0)
+    tg = examined.get("together") or {}
+    for k in ("false_yes", "false_no", "yes_found", "right_doubt", "conflicts_found"):
+        if k in tg:
+            rep.inc("examination_" + k, int(tg[k]))
+    rep.inc("file_rewritten", 1 if save_if_changed(os.path.join(root, STATE), state, day) else 0)
+    return rep.finish()

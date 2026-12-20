@@ -76,7 +76,8 @@ class TheRoad(TemporaryProject):
         self.save("public/catalog/dossier.json", {"counts": {"dances": 10, "dances_known_by_words_alone": 6, "subjects_of_a_dance_two_kinds_or_more_speak_of": 20, "of_those_nothing_compares": 19,
                                                              "statements_in_words": 90, "statements_in_words_held": 1}})
         self.save("public/catalog/b/kolo.json", {"slug": "kolo", "held": {}})
-        self.save("public/catalog/b/hora.json", {"slug": "hora", "grades": {"what_it_is": "held by two kinds of source"}})
+        self.save("public/catalog/b/hora.json", {"slug": "hora", "grades": {"subjects": {"formation": {"grade": "held"}}, "counts": {"held": 1, "one": 3}}})
+        self.save("public/catalog/b/polka.json", {"slug": "polka", "grades": {"subjects": {"formation": {"grade": "one"}}, "counts": {"held": 0, "one": 4}}})
 
     def test_the_road_is_counted_in_four_links_from_the_machines_own_files(self):
         self.lay()
@@ -88,7 +89,10 @@ class TheRoad(TemporaryProject):
         self.assertEqual((r["the_taking"]["what_they_say_is_taken"], r["the_taking"]["only_checked_against_a_profile"], r["the_taking"]["only_looked_at_or_measured"]), (1, 1, 1))
         self.assertEqual((r["the_one_body"]["published_dances"], r["the_one_body"]["known_in_one_way_only_by_words"], r["the_one_body"]["of_those_nothing_compares"], r["the_one_body"]["of_them_held_by_a_second_kind_of_source"]), (10, 6, 19, 1))
         # a small file for an agent is not a graded file, and a file is not an agent that tried it
-        self.assertEqual((r["to_the_agent"]["dances_with_a_small_ready_file"], r["to_the_agent"]["of_them_with_a_grade_on_what_they_state"], r["to_the_agent"]["agents_ever_given_the_door"]), (2, 1, 0))
+        self.assertEqual((r["to_the_agent"]["dances_with_a_small_ready_file"], r["to_the_agent"]["of_them_with_a_grade_on_what_they_state"], r["to_the_agent"]["agents_ever_given_the_door"]), (3, 2, 0))
+        # a file that says 'one kind of source' of everything carries grades, and nothing in it is held by a second kind
+        self.assertEqual(r["to_the_agent"]["of_them_in_which_a_second_kind_of_source_holds_something"], 1)
+        self.assertIn("3 dances have a small ready file for an agent; 2 of those files say, subject by subject, what stands behind what they state, and in 1 a second kind of source holds something", out["the_road_in_words"][3])
         words = out["the_road_in_words"]
         self.assertEqual([w.split(":")[0] for w in words], ["The places", "The taking", "The one body", "To the agent"])
         self.assertIn("The night reads 3. 3 are free to read and are not read; 1 wait for a step of the owner's; 1 are closed; 1 were never asked.", words[0])

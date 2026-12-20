@@ -112,7 +112,9 @@ def road(doc, asked, root="."):
     dossier = (jload(os.path.join(root, "public", "catalog", "dossier.json"), {}) or {}).get("counts") or {}
     small = os.path.join(root, "public", "catalog", "b")
     files = [f for f in (os.listdir(small) if os.path.isdir(small) else []) if f.endswith(".json")]
-    graded = sum(1 for f in files if (jload(os.path.join(small, f), {}) or {}).get("grades"))       # the key a small file will carry when every statement in it has its grade (the list, X7): none does today
+    grades = [(jload(os.path.join(small, f), {}) or {}).get("grades") for f in files]              # written by `bundle` from the dossier and the reader of pairs (the list, X7), since 20 December 2026
+    graded = sum(1 for g in grades if g)
+    holding = sum(1 for g in grades if isinstance(g, dict) and int((g.get("counts") or {}).get("held") or 0) > 0)
     return {
         "the_places": dict({"on_the_map": len(ps), "kinds": len((doc or {}).get("kinds") or [])}, **dict(by_state, **{
             "open_places_with_an_address_to_ask": len(open_asked), "of_them_answered_the_night_when_last_asked": sum(1 for p in open_asked if (asked.get(p["id"]) or {}).get("answers")),
@@ -125,6 +127,7 @@ def road(doc, asked, root="."):
                          "of_those_nothing_compares": int(dossier.get("of_those_nothing_compares") or 0),
                          "statements_in_words": int(dossier.get("statements_in_words") or 0), "of_them_held_by_a_second_kind_of_source": int(dossier.get("statements_in_words_held") or 0)},
         "to_the_agent": {"dances_with_a_small_ready_file": len(files), "of_them_with_a_grade_on_what_they_state": graded,
+                         "of_them_in_which_a_second_kind_of_source_holds_something": holding,
                          "agents_ever_given_the_door": len((doc or {}).get("agents_given_the_door") or [])}}
 
 
@@ -138,8 +141,8 @@ def sentences(r):
         % (t["places_read"], t["what_they_say_is_taken"], t["only_checked_against_a_profile"], t["only_looked_at_or_measured"]),
         "The one body: of %d published dances, %d are known in one way only, by words. Two kinds of source speak of the same subject of a dance %d times, and nothing compares them %d times. Of %d statements in words, %d are held by a second kind of source."
         % (b["published_dances"], b["known_in_one_way_only_by_words"], b["subjects_two_kinds_of_source_speak_of"], b["of_those_nothing_compares"], b["statements_in_words"], b["of_them_held_by_a_second_kind_of_source"]),
-        "To the agent: %d dances have a small ready file for an agent; %d of those files carry a grade on what they state; %d agents were ever given the door."
-        % (a["dances_with_a_small_ready_file"], a["of_them_with_a_grade_on_what_they_state"], a["agents_ever_given_the_door"])]
+        "To the agent: %d dances have a small ready file for an agent; %d of those files say, subject by subject, what stands behind what they state, and in %d a second kind of source holds something; %d agents were ever given the door."
+        % (a["dances_with_a_small_ready_file"], a["of_them_with_a_grade_on_what_they_state"], a.get("of_them_in_which_a_second_kind_of_source_holds_something", 0), a["agents_ever_given_the_door"])]
 
 
 def run(root=".", asking=True):
@@ -168,6 +171,7 @@ def run(root=".", asking=True):
     rep.inc("places_read_and_only_checked_looked_at_or_measured", r["the_taking"]["only_checked_against_a_profile"] + r["the_taking"]["only_looked_at_or_measured"])
     rep.inc("dances_with_a_small_ready_file", r["to_the_agent"]["dances_with_a_small_ready_file"])
     rep.inc("small_files_with_a_grade", r["to_the_agent"]["of_them_with_a_grade_on_what_they_state"])
+    rep.inc("small_files_in_which_a_second_kind_holds_something", r["to_the_agent"]["of_them_in_which_a_second_kind_of_source_holds_something"])
     rep.inc("agents_ever_given_the_door", r["to_the_agent"]["agents_ever_given_the_door"])
     out = {"contract": CONTRACT, "what_this_is": (doc.get("what_this_is") or ""), "states": doc.get("states") or {}, "takes": doc.get("takes") or {},
            "the_road": r, "the_road_in_words": sentences(r),

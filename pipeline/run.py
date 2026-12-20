@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "witness", "crossref", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "witness", "crossref", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
 
 def stages_of(stage):
@@ -123,6 +123,8 @@ def main(argv=None):
                 from . import witness; results[st] = witness.run(budget=budget("WITNESS_BUDGET", _env_int("WITNESS_BUDGET", 40)) if daily else _env_int("WITNESS_BACKLOG", 12), only=only)
             elif st == "crossref":   # 7 December 2026, rule 12: what witnesses that do not depend on each other agree on, by rule (how teachers count; how fast the music is)
                 from . import crossref; results[st] = crossref.run()
+            elif st == "pairs":      # 20 December 2026 (the ledger, open item 52): what two kinds of source say of one subject of a dance, read side by side by two models without the dance's name; an examination of a hundred pairs with known answers is its gate
+                from . import pairs; results[st] = pairs.run()
             elif st == "dossier":    # 17 December 2026 (the plan of 30 November, its first step): which kinds of source speak of each subject of a dance, and what compares them; counted by rule, no model
                 from . import dossier; results[st] = dossier.run()
             elif st == "teaching_music":   # 7 December 2026: the music card of each dance, what a maker of teaching music must know, point by point with its witnesses
