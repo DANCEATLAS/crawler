@@ -189,6 +189,56 @@ All three indexes that ask for no key answered the night's machines. For twelve 
 4. **Kinds of source never asked**: old encyclopedias and books already transcribed; digitised newspapers; the national inventories of heritage; museums' objects; films in which a person talks about a dance without teaching it; the words of whole lessons.
 5. **A source's record** (rule 12 above), and the grade of every statement in the dance's own file and in the mentor's small file (the list, X7).
 
+## Questions, or another way (21 December 2026)
+
+**The owner, that day, 12:01** (in full in `PRODUCT_VISION.md`). The goal is "the most comprehensive knowledge in the world about every dance style of which information exists on the internet". "Does the way to it pass through very specific questions", "a checklist of 1,000 questions, or 200, or 5: that has to be defined at the operative level"; "will your method develop if you have to answer questions, or is there another way"; learn "how the people who build a picture from chips of information on the internet do it", and find what is closest to Dance Atlas, where the chips are mostly videos people put up of themselves dancing.
+
+This section is what one session read that day. Each work is named so that it can be read again; none was read past its summary or the page found, and one could not be read at all (said where it stands).
+
+### What those who do it do
+
+1. **Collection is driven by questions, in layers.** Intelligence work calls the few questions that matter most priority requirements; each is broken into indicators and specific requirements, and each specific question is given to whoever can collect its answer (US Army, "Priority intelligence requirement management in divisions and corps", 2025; the United Nations' peacekeeping-intelligence lessons, 2026, which set no number for such questions). The plan of collection is kept current all the time. An old field manual: knowing where, when and what to look for is what tells what to look with.
+2. **A knowledge base is defined by the questions it has to answer.** Those who build ontologies call them competency questions: its requirements, written as questions in plain language, used to set its scope and to test it afterwards (Grüninger and Fox, 1995; a survey by Monfardini and others, 2023).
+3. **A fixed list is precise and loses what it did not ask; open reading finds it and is loose.** A survey of how language models build knowledge graphs (2025) sets the two ways side by side: with a schema, for structure and consistency; without one, for discovery; and a middle way that reads openly first, defines what it found and then makes it alike across the base. A study of schemas written by models (2026) found where the fixed way loses: the relations the schema had no place for.
+4. **A reader that never stops begins from a list, and a belief once in can keep the truth out.** The never-ending language learner (Carnegie Mellon) ran from 2010, reading the web every day and learning each day to read better than the day before. It began from an ontology given to it; of some fifty million candidate beliefs it promoted a few million. A study of it says it shut out what disagreed with what it already held, so a wrong belief could keep a right one out. *Here the profile is written first, and every witness is asked whether it says what the profile says.*
+5. **A living picture is a question, a search repeated on a clock, and a date on what is shown.** A living systematic review is updated as new evidence comes, by frequent searches, often monthly, with the methods of any review and a table of what is new (Elliott and others, 2017; Cochrane's guidance, 2019). It is kept living only while the question matters, the evidence is uncertain and new evidence is likely.
+6. **A writer of an encyclopedia page asks before it writes.** STORM (Stanford, 2024) takes the points of view on a subject from pages on like subjects, lets each put questions to sources, and only then outlines. Its makers name two dangers: the bias of the sources passes into the page, and facts that have nothing to do with each other get joined.
+7. **Completeness is measured against one's peers.** A tool of Wikidata shows how complete an item is beside items like it, and lists the properties most of them have and it lacks (Recoin, 2018).
+
+### What is closest to Dance Atlas
+
+- **In its subject and its method: Lomax's choreometrics.** Films of dance from peoples all over the world, each coded on one sheet of rating scales taken from Laban's analysis, dozens of qualities of movement for a film (the Library of Congress, 2014; "Alan Lomax and the temple of movement", 2016); 2,128 coded analyses (Moving Image Archive News). It does not write down steps so that a dance could be danced again, and it was never tested for agreement beyond its two own coders. **Its codings are still not public as data** (the question left open here on 17 December): the Global Jukebox said in 2022 that they "will be published in the future", and its nine public datasets, in a copy of the page stored on 16 December 2026, hold none of dance. Its coding of song has 37 measures; two of its other sheets have 36 and 51.
+- **In its shape: the atlas of living things that people build with their telephones.** Every observation is one chip with a picture, a day and a place. It becomes "research grade" when more than two thirds of those who name the species agree, two at the least (iNaturalist's help pages; Mesaglio and others, 2023). Some sixty million such observations have gone on to the world's index of biodiversity. *Here an observation is a clip and the species is the style; a clip keeps its place and its day (the list, X1.6.1).*
+- **In its discipline with what people post: the Berkeley Protocol** (the United Nations' human rights office with Berkeley, 2020), the first worldwide standard for using what is posted on social media as evidence: six phases, among them collection, preservation and verification.
+- **In its material: the makers of dance video sets.** The largest found (CIPE-Dance, June 2026) cut some 300,000 clips of more than thirty genres from the videos of about 500 creators on Douyin or TikTok and had one vision model describe every clip on five fixed aspects: which parts of the body move and how, the genre and its vocabulary, the expression, the camera, the look. Nothing checks a description: no person, no second source. The work on recognising a style from the body estimates the pose from the video and counts kinds of movement by part of the body (154 kinds of 16 parts in one study of 2021; Laban's measures in studies of 2025), on ten genres or so.
+- **In its measure of knowledge: a set of questions.** NRITYAM (June 2026): 9,260 questions and answers on the world's dance traditions in twelve languages, written and checked with dance artists of each place. *Not read in full that day: the session's reader was limited at the paper's site. Its samples are public.*
+
+Nobody was found who joins the halves: the clips people post, coded on one sheet, cross-referenced with texts and lessons, graded, and kept living, for every style.
+
+### What it answers
+
+1. **Questions, and beside them one open question.** A list every dance goes through is what lets 1,434 pictures be compared, shows what is missing in each, and tells the night what to look for. What the list did not ask is taken by one open question put to every source; what recurs there is proposed as a question.
+2. **Tens, not thousands.** The sheets that went round the world had 36 to 51 measures. The first list here has 46 (`pipeline_state/atlas_questions.json`): a film can answer 34 of them, a lesson 32, a text 40.
+3. **A question is asked of a source, not of a dance.** One film, one lesson, one text at a time, not shown the profile. The dance's answer is what sources of different kinds give alike. Today the order is the other way: a writer answers for the dance and witnesses are looked for afterwards.
+4. **Short answers that a rule can compare.** The reader of pairs compares prose with prose and has to be asked for every pair: some 110 pairs a day, and of the 40 agreements it found on its first day 30 were in words that fit any dance. A source coded once is compared with every other source by rule, and how common an answer is can be counted: that is what an agreement on it is worth.
+5. **Where sources differ, both answers stand, each with its place and time.** The machine counted 13 subjects of a dance until today, in prose; a profile is one page for one name.
+6. **The method grows in two ways.** The gaps give the night its work: a question no source of a dance answers names the kind of source that could. And the open question changes the list.
+
+### What is not known
+
+- Whether a small free model codes one source well on thirty questions at once; how often two coders agree; which questions tell one dance from another. Nothing was tried: the list was written by one session and no person who dances saw it.
+- The films already studied were described in prose by a reader that was given the dance's name. Coding that prose is a second-hand reading.
+- "Analyse the legs": the readers here watch a public video by its address and write what they see. The pose as numbers needs the video's frames, which the platforms' terms do not give; it waits with row 18 of the plan above.
+- What people post on TikTok and Instagram stays closed to the machine (row 3b). The short clips of YouTube are open to the search the machine already uses and are not read yet (row 3).
+
+### The order now (`LEDGER.md`, open item 54)
+
+1. **A trial of the list on what the machine already holds for the ready dances**: each film's, each lesson's and each profile's words coded apart, by two coders; counted: how often the coders agree on a question, and how often two sources of one dance agree against two sources of different dances.
+2. The questions that fail are rewritten or dropped, and the marks are set from what the trial shows.
+3. The cross-reference by rule goes into the dossier and the small ready file. The reader of pairs stays for what stays prose.
+4. The night looks for what is missing; short clips are coded on the list, without the dance's name.
+5. The open question is read for what recurs.
+
 ## The map of places (19 December 2026)
 
 The owner, that day: "absolute control that you command all the available sources that have information in them, and that you know how to take the information out of all these sources".
