@@ -47,6 +47,7 @@ def two_words(text):
 class Readers:
     """Two models, each answering by a rule the test gives. A third name writes profiles and is never asked."""
     enabled = True
+    pace_seconds = 0
 
     def __init__(self, first, second=None, names=("lite-a", "lite-b")):
         self.rules, self.names, self.last_model, self.asked = {names[0]: first, names[-1]: second or first}, names, None, []
@@ -289,6 +290,7 @@ class TheExamination(unittest.TestCase):
 
     def test_a_sitting_stops_when_no_model_answers_and_what_was_read_is_not_lost(self):
         class Nobody:
+            pace_seconds = 0
             enabled, last_model = True, None
             def gemini_models(self, strong=False): return []
             def askable(self, avoid=None, **_): return []
@@ -447,13 +449,56 @@ class TheStage(TemporaryProject):
             self.assertEqual((c["examination_questions_asked"], c["examination_batches_with_two_readings"], c["examination_batches"]), (40, 20, 20))
             state = jload(P.STATE)
             self.assertEqual((state["version"], state["updated"] is not None, len(state["nights"]), state["counts"]["all"]["read"]), (P.VERSION, True, 1, 2))
-            self.assertEqual(state["asked"]["batches"], 21)                               # twenty of the examination and one of the library: the day's budget is one for both sittings
+            self.assertEqual((state["nights"][0]["on"], state["nights"][0]["questions_day"], state["nights"][0]["batches"]), (jload(P.EXAMINED)["on"], P.questions_day(), 1))
             again = P.run(llm=Readers(by_the_book(exam, default="same")), budget=30)
             self.assertEqual((again["counters"].get("examination_sittings", 0), again["counters"]["tonight_read"], again["counters"]["pairs_read"]), (0, 0, 2))
             # a text of the profile changes: that pair is no longer read, and waits
             lib["kolo"]["pairs"][0] = pair("formation", 1, a="Danced in two straight lines facing each other.")
             third = P.run(llm=Readers(by_the_book(exam, default="apart")), budget=30)
             self.assertEqual((third["counters"]["tonight_read"], third["counters"]["pairs_same"], third["counters"]["pairs_apart"]), (1, 1, 1))
+
+    def test_the_examination_is_not_counted_against_the_batches_of_the_library_a_day_may_read(self):
+        """21 December: a sitting by hand in the morning took the examination and read ten batches, and the day's budget stood used up."""
+        self.world()
+        exam = jload(P.EXAM_FILE)
+        lib = {"kolo": {"ready": True, "pairs": [pair("formation", i) for i in range(1, 13)]}}            # twelve pairs: three batches
+        with unittest.mock.patch.object(P, "library", return_value=lib):
+            first = P.run(llm=Readers(by_the_book(exam, default="same")), budget=2)
+            self.assertEqual((first["counters"]["examination_questions_asked"], first["counters"]["tonight_batches"], first["counters"]["pairs_read"]), (40, 2, 10))
+            second = P.run(llm=Readers(by_the_book(exam, default="same")), budget=2)                    # the same day: its two batches are read
+            self.assertEqual((second["counters"]["tonight_batches"], second["counters"]["pairs_read"]), (0, 10))
+            third = P.run(llm=Readers(by_the_book(exam, default="same")), budget=3)                     # a day that may read three reads the third
+            self.assertEqual((third["counters"]["tonight_batches"], third["counters"]["pairs_read"], third["counters"]["pairs_waiting"]), (1, 12, 0))
+            self.assertNotIn("asked", jload(P.STATE))
+
+    def test_the_batches_are_counted_by_the_day_of_the_free_questions(self):
+        import datetime
+        utc = datetime.timezone.utc
+        self.assertEqual(P.questions_day(datetime.datetime(2026, 12, 21, 3, 20, tzinfo=utc)), "2026-12-20")       # a sitting by hand in the morning: the night before's day
+        self.assertEqual(P.questions_day(datetime.datetime(2026, 12, 21, 15, 0, tzinfo=utc)), "2026-12-21")       # the night
+        self.assertEqual(P.questions_day(datetime.datetime(2026, 12, 21, 7, 59, tzinfo=utc)), "2026-12-20")
+        self.assertEqual(P.questions_day(datetime.datetime(2026, 12, 21, 8, 0, tzinfo=utc)), "2026-12-21")
+        self.world()
+        exam = jload(P.EXAM_FILE)
+        lib = {"kolo": {"ready": True, "pairs": [pair("formation", i) for i in range(1, 13)]}}
+        with unittest.mock.patch.object(P, "library", return_value=lib):
+            with unittest.mock.patch.object(P, "questions_day", return_value="2026-12-20"):
+                morning = P.run(llm=Readers(by_the_book(exam, default="same")), budget=2)
+            with unittest.mock.patch.object(P, "questions_day", return_value="2026-12-21"):
+                night = P.run(llm=Readers(by_the_book(exam, default="same")), budget=2)                   # the night asks from another day: what the morning read is not counted against it
+            self.assertEqual((morning["counters"]["tonight_batches"], night["counters"]["tonight_batches"], night["counters"]["pairs_read"]), (2, 1, 12))
+
+    def test_the_reader_does_not_ask_faster_than_a_model_answers_in_a_minute(self):
+        class Slow:
+            pace_seconds = 5
+        import time
+        with unittest.mock.patch.object(time, "sleep") as sleep:
+            P._pace(Slow(), time.time() - 2)                                                            # two seconds since the last batch began: three to wait
+            P._pace(Slow(), time.time() - 9)                                                            # nine: none
+            P._pace(Readers(always("same")), 0.0)
+        self.assertEqual(len(sleep.call_args_list), 1)
+        self.assertTrue(2.5 < sleep.call_args_list[0][0][0] <= 3.0)
+        self.assertTrue(P.PACE * 15 >= 60)                                                              # no more than a model's fifteen in a minute
 
     def test_an_examination_that_was_not_answered_in_full_is_said_so_and_taken_again(self):
         self.world()

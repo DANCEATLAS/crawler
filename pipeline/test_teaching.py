@@ -135,7 +135,7 @@ class PatientClientTests(unittest.TestCase):
         rep = common.Report("fixture")
         with patch.object(common, "log"):
             llm.record(rep)
-        self.assertEqual(rep.notes, ["model trouble: overloaded 1"])
+        self.assertEqual(rep.notes, ["model trouble: overloaded 1", "answered by: gemini-3.1-flash-lite 1"])
 
     def test_the_run_record_says_which_quota_refused_which_model_and_on_what_kind_of_question(self):
         # the night of 21 November 2026 said only "day_quota_used_up 1": which model, which quota and what kind of question were in the log alone
@@ -147,7 +147,8 @@ class PatientClientTests(unittest.TestCase):
         rep = common.Report("fixture")
         with patch.object(common, "log"):
             llm.record(rep)
-        self.assertEqual(rep.notes, ["model trouble: day_quota_used_up 1", "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerDayPerProjectPerModel-FreeTier, on a video question)"])
+        self.assertEqual(rep.notes, ["model trouble: day_quota_used_up 1", "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerDayPerProjectPerModel-FreeTier, on a video question)",
+                                     "answered by: gemini-3.1-flash-lite 1"])
 
     def refusal(self, quota, limit, wait, metric="generate_content_free_tier_requests"):
         """A 429 as Gemini's free tier sends it: a long message, then the quota's name, its limit and the wait, all past the 400th character."""
@@ -177,7 +178,8 @@ class PatientClientTests(unittest.TestCase):
         with patch.object(common, "log"):
             llm.record(rep)
         self.assertEqual(rep.notes, ["model trouble: waited_seconds 13",
-                                     "refused for quota: gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 11s, on a video question)"])
+                                     "refused for quota: gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 11s, on a video question)",
+                                     "answered by: gemini-3.5-flash-lite 1"])
 
     def test_a_limit_by_the_day_named_past_the_400th_character_retires_the_model_for_the_run(self):
         # the same run: each flash model, 20 requests a day, "retry in 19153s"

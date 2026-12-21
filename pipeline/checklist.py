@@ -48,6 +48,13 @@ RANK = {"unknown": 0, "nothing": 0, "gap": 0, "paper": 1, "partial": 2, "nightly
 MOVES_KEPT = 600
 WHOLE = "VISION_AND_LIST.md"                              # the page made to be read in full at the start of every session (rule 19 of the ledger)
 WHOLE_LIMIT = 80000                                      # characters. Chosen by a session on 16 December 2026 from that day's page: what a session reads at its start and still has room to work in
+MOVED_ON_THE_PAGE = 10                                   # lines of "what moved" on that page; the rest are counted
+PROPOSED_ON_THE_PAGE = 5                                 # lines the machine proposed that the page writes out; the rest are counted
+FOLD_FROM = 3                                            # so many lines that work, side by side under one line with nothing beneath them, are given on one line by what they are called
+# 21 December 2026: the night runs the self-test before anything else, and the self-test holds this page under WHOLE_LIMIT. The page stood at
+# 78,587 characters, and two of its parts grew by themselves every night: the lines the machine proposes (up to forty were written out) and what
+# moved (twenty). A few more proposals and the night would have refused to run because of a page made for sessions. Those two parts are now
+# bounded, so only a session's own lines make the page longer, and a session runs the self-test before it publishes.
 LINE_ON_THE_PAGE = 140                                   # characters of one line's text on that page. 19 December 2026: the page passed the limit above twice in one day (81,600 characters in the morning; again with twenty
                                                          # more lines in the afternoon). The limit was not raised: every line is on the page, and the tail of a long one is in CHECKLIST.md. 170 in the morning, 140 since the afternoon.
                                                          # At about twenty lines a session this holds for a few sessions only: what stands on the page has to change, not the length of a line (the list, N10.1)
@@ -834,14 +841,18 @@ def whole(doc, lines, pic, detail, day):
     add("")
     add(", ".join("%s: %d" % (how, n) for how, n in (pic.get("moved_in_the_last_7_days") or {}).items()) or "nothing")
     recent = [m for m in reversed(detail.get("moved") or []) if m.get("how") in ("better", "worse") and days_between(m.get("day"), day) is not None and days_between(m.get("day"), day) <= 7]
-    for m in recent[:20]:
+    for m in recent[:MOVED_ON_THE_PAGE]:
         add("- %s: **%s** from %s to %s (%s)" % (m["how"], m["id"], m.get("from"), m.get("to"), m.get("day")))
+    if len(recent) > MOVED_ON_THE_PAGE:
+        add("- and %d more: `CHECKLIST.md` has each" % (len(recent) - MOVED_ON_THE_PAGE))
     add("")
     add("## What waits for a session")
     add("")
     add("- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: %d." % len(proposed))
-    for l in proposed[:40]:
-        add("  - **%s** %s" % (l["id"], l["text"]))
+    for l in proposed[:PROPOSED_ON_THE_PAGE]:
+        add("  - **%s** %s" % (l["id"], headline(l["text"])))
+    if len(proposed) > PROPOSED_ON_THE_PAGE:
+        add("  - and %d more: `CHECKLIST.md` has each" % (len(proposed) - PROPOSED_ON_THE_PAGE))
     waiting = detail.get("waiting")
     add("- Candidates of the red team waiting for a judgement: %d." % (len(waiting) if isinstance(waiting, (list, tuple)) else int(waiting or 0)))
     add("- Lines never gone over by a session: %d." % int(pic.get("never_gone_over_by_a_session") or 0))
@@ -854,15 +865,29 @@ def whole(doc, lines, pic, detail, day):
     add("## Every line kept by hand (%d), by domain" % len(by_hand))
     add("")
     add("`[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. "
-        "A line longer than %d characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole." % LINE_ON_THE_PAGE)
+        "A line longer than %d characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. "
+        "Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called." % LINE_ON_THE_PAGE)
+    parents = {l.get("parent") for l in by_hand if l.get("parent")}
+    folds = lambda l: l["state"] in WORKS and l["id"] not in parents and bool(l.get("parent"))
     add("")
     for d in doc.get("domains") or []:
         theirs = sorted((l for l in by_hand if l.get("domain") == d.get("id")), key=lambda l: natural(l["id"]))
         if not theirs:
             continue
         add("### %s. %s (%d lines: %d work, %d in part, %d do not)" % ((d.get("id"), d.get("name"), len(theirs)) + three(theirs)))
-        for l in theirs:
-            add("%s- %s **%s** %s" % ("  " * max(0, min(4, int(l.get("depth") or 1) - 1)), box(l), l["id"], headline(l["text"])))
+        k = 0
+        while k < len(theirs):
+            l = theirs[k]
+            indent = "  " * max(0, min(4, int(l.get("depth") or 1) - 1))
+            run_ = [l]
+            while folds(l) and k + len(run_) < len(theirs) and folds(theirs[k + len(run_)]) and theirs[k + len(run_)].get("parent") == l.get("parent"):
+                run_.append(theirs[k + len(run_)])
+            if len(run_) >= FOLD_FROM:
+                add("%s- [x] %s (%d lines that work; `CHECKLIST.md` has each)" % (indent, " ".join("**%s**" % x["id"] for x in run_), len(run_)))
+                k += len(run_)
+                continue
+            add("%s- %s **%s** %s" % (indent, box(l), l["id"], headline(l["text"])))
+            k += 1
         add("")
     add("## The lines the machine counts (%d), by kind" % len(counted))
     add("")
