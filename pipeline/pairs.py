@@ -832,6 +832,11 @@ def night(llm, lib, state, exam, examined, day, budget, deadline=None):
                 e["said"] = [verdict_of(r1), verdict_of(r2)]
             if v not in STANDING:
                 e["tries"] = (int(old.get("tries") or 0) + 1) if old.get("sha") == x["sha"] and old.get("version") == VERSION else 1
+                # what a reader copied when its reading was refused, for a session to read: on 21 December five pairs were asked
+                # twice, lost a reading both times and were left, and nothing said what the readers had written
+                refused = [{"said": r.get("said"), "a_words": r.get("a_words"), "b_words": r.get("b_words")} for r in (r1, r2) if r and r.get("verdict") is None and r.get("said")]
+                if refused:
+                    e["refused"] = refused
             dances.setdefault(x["_slug"], {})[x["key"]] = e
             n[v] += 1
             n["read"] += 1 if v in STANDING else 0

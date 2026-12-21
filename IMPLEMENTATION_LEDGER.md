@@ -1137,3 +1137,13 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Kept for the eye.** A reading refused because its copied words do not stand in the texts is kept with those words.
 
 **Checked:** 522 tests in two time zones; a rehearsal on a copy of the real files: three pairs settled again, the examination counted again with no question (20 of 26 found, 3 of 22 called specific, 13 of 16 specific found, passed, weighs), dossier, bundle and returns without error; 77 small files hold something specific, 9 agree in general words only on some subject.
+
+## 21 December 2026: the run after the rule, and what a lost reading leaves behind (pull request 117)
+
+**atlas_daily 145 (by hand, 04:15 UTC), read.** The examination was counted again from its kept readings and nothing was asked: 20 of 26 found, 3 of 22 general pairs called specific, 13 of 16 specific found; passed. The three pairs of the library whose phrases share no word were settled again as general. Five batches were asked and two had no second reader: the first model refused for the day (500 answered; it returns at 08:00 UTC). Nine pairs read.
+
+**The wall, measured.** The night of 20 December asked 531 questions; three runs by hand that morning 141 more, 68 of them of the first model. So that night took some 430 of the first model's 500 while the second stayed far from its limit. Every double reading needs one question of each (`LEDGER.md`, open item 53; the list, L6.1).
+
+**A loss, seen twice.** Five pairs were asked a second time, lost a reading again and are left (`TRIES`); most are steps, where both texts are long. The reading dict kept the copied words since pull request 116, and the library's file did not. `night` now writes them under the pair (`refused`). Nothing is changed in what is accepted until those words are read.
+
+523 tests.
