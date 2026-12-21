@@ -521,6 +521,15 @@ class TheNight(unittest.TestCase):
         self.assertEqual((n["batches"], n["batches_no_second_reader_answered"], n["read"], n["one_reading"], state["dances"]), (2, 2, 0, 0, {}))
         self.assertEqual(len(P.waiting(self.lib, state)), 4)                              # nothing was marked as tried: the pairs wait for a night with two readers
 
+    def test_a_pair_that_lost_a_reading_keeps_what_the_reader_copied(self):
+        wrong = lambda pairs: [{"pair": p["pair"], "verdict": "same", "weight": "specific", "a_words": "a ring of dancers holding hands", "b_words": two_words(p["b"])} for p in pairs]
+        state = {}
+        P.night(Readers(by_the_book(self.exam, default="same"), wrong), self.lib, state, self.exam, self.examined, DAY, budget=5)
+        e = state["dances"]["polka"]["formation|profile|film:f3"]
+        self.assertEqual((e["verdict"], e["tries"]), ("one_reading", 1))
+        self.assertEqual(e["refused"], [{"said": "same", "a_words": "a ring of dancers holding hands", "b_words": "Couples spin"}])      # the words are not in text A
+        self.assertEqual(len(P.waiting(self.lib, state)), 4)                              # asked again once
+
     def test_where_the_readers_differ_nothing_stands_and_what_each_said_is_kept(self):
         state = {}
         P.night(Readers(by_the_book(self.exam, default="same"), by_the_book(self.exam, default="apart")), self.lib, state, self.exam, self.examined, DAY, budget=5)
