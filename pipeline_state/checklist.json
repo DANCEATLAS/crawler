@@ -5207,7 +5207,10 @@
    "text": "The night runs by itself; a failure is seen and said",
    "state": "partial",
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-21",
+   "not_understood": [
+    "21 December: the night's first step is the self-test. Every test in it is a way for the night to stop itself: one of them measured a page that the night itself makes longer (J40). The list's other tests were gone over that day: they measure what only a session adds (stages, holes, open items, documents). The tests of the other stages were not gone over for the same fault."
+   ]
   },
   {
    "id": "N1.1",
@@ -5318,7 +5321,8 @@
     "The page leaves out what is not understood about each line (CHECKLIST.md keeps it) and gives the lines the machine counts as counts. A session reads the longer copy for the part it works on. Whether that is enough to see what does not fit together is not known.",
     "Its length is counted every night against a limit a session chose (80,000 characters). When the list passes it, the page or the limit has to change: nothing does that by itself.",
     "Whether another AI, given the repository, reads it in full is not known: the instructions say so, and nothing checks.",
-    "19 December: the page passed its limit twice in one day. A line is given by its first 140 characters. At about twenty lines a session it will pass again within a few sessions: what stands on the page has to change, not the length of a line."
+    "19 December: the page passed its limit twice in one day. A line is given by its first 140 characters. At about twenty lines a session it will pass again within a few sessions: what stands on the page has to change, not the length of a line.",
+    "21 December: the limit was held by a test the night runs before anything else, and two parts of the page grew every night by the machine's own hand: a few more proposed lines would have stopped every night (J40). Those parts are bounded now and lines that work side by side are given on one line: 76,070 characters. Only a session's own lines make the page longer. At about twenty lines a session it is at its limit again in a few sessions."
    ],
    "with": [
     "O7",
@@ -5327,7 +5331,7 @@
     "N11.3"
    ],
    "added": "2026-12-16",
-   "examined": "2026-12-19"
+   "examined": "2026-12-21"
   },
   {
    "id": "N12",
@@ -8004,7 +8008,7 @@
   {
    "id": "X1.9",
    "parent": "X1",
-   "state": "nothing",
+   "state": "partial",
    "text": "What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control",
    "not_understood": [
     "Counted on 17 December (public/catalog/dossier.json): for the 1,258 published dances, two kinds of source or more speak of the same subject 2,651 times, and nothing compares them 2,608 times. What is compared: two teachers' counts for 134 dances and the written tempo beside the measured one for 42.",
@@ -8012,7 +8016,9 @@
     "Only films read with the name alone can enter (X1.8). What a picture shows is written down nowhere, so pictures cannot enter at all.",
     "20 December: the reader is built (pipeline/pairs.py, stage `pairs`, before `dossier` every night). 3,677 pairs lie side by side in 686 dances, on nine subjects whose two sides are prose; 1,203 of them in the 206 ready dances, which are read first. Two models read each pair without the dance's name; a rule checks the words each copies; a pair whose answer is known and a control from another dance sit in every batch. It reads nothing of the library until it has passed the examination (X1.9.1).",
     "Not read by this reader: the count, the tempo and the songs (compared by rule elsewhere), a picture (nothing it shows is written down), and a film whose reader had been told what the profile says.",
-    "Both models are small, free and of one maker (X6, X15.10): the examination and the known pair of every batch are what is known of the mistakes they share."
+    "Both models are small, free and of one maker (X6, X15.10): the examination and the known pair of every batch are what is known of the mistakes they share.",
+    "21 December: the first 42 pairs of the library were read (six dances), and every 'same' and 'otherwise' among them read by eye. Of 20 'same', 17 are right and 3 are weak: a profile that lists solo, pair or group beside a film of a group; words copied from the two sides that do not say one thing. The one 'otherwise' is wrong (X1.10). At thirty batches a day the 1,203 pairs of the ready dances take ten days.",
+    "The slot 'dress' sets the profile's field on costume and setting beside what the film's dancers wear. Where that field speaks only of the setting (argentine-tango), the pair can only come out apart. The slot 'occasion' sets the profile's meaning beside the room a film was shot in."
    ],
    "with": [
     "X1.8",
@@ -8020,7 +8026,8 @@
     "A11.20"
    ],
    "added": "2026-12-17",
-   "examined": "2026-12-20"
+   "examined": "2026-12-21",
+   "shown_by": "atlas_daily 143 (by hand, 21 December): 42 pairs read by two models that had passed the examination (pipeline_state/pairs.json: 20 same, 1 otherwise, 10 apart, 7 cannot, 4 on which the two differed); read by eye the same hour"
   },
   {
    "id": "W.drill.where_it_belongs",
@@ -9334,10 +9341,11 @@
     "X1"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-20",
+   "examined": "2026-12-21",
    "not_understood": [
     "17 December: a grade exists from that day for the statements that were read (crossref.json, 'said': held, said too by the same encyclopedia, a source says otherwise). The dance's own file and the mentor's bundle do not carry it.",
-    "20 December: the small ready file says, subject by subject, what stands behind what it states (pipeline/bundle.py, `grades_of`): held (two kinds of source say the same), otherwise (a second kind says otherwise), read (set side by side, neither confirms the other), not_compared, one (one kind speaks). It grades subjects, not each statement, and one kind of grade only: true of the dance (X7.1). No night has written one yet."
+    "20 December: the small ready file says, subject by subject, what stands behind what it states (pipeline/bundle.py, `grades_of`): held (two kinds of source say the same), otherwise (a second kind says otherwise), read (set side by side, neither confirms the other), not_compared, one (one kind speaks). It grades subjects, not each statement, and one kind of grade only: true of the dance (X7.1). No night has written one yet.",
+    "21 December: a run wrote grades from the reader of pairs for the first time. 78 of 221 small files have a subject two kinds of source hold (74 the night before). One small file (acro-dance, partnering) says a second kind says otherwise, and that is wrong (X1.10): it stands in the published file until that pair is read again."
    ]
   },
   {
@@ -14196,7 +14204,9 @@
     "The night asks about 950 of the 1,000 free questions of the cheap readers. Seventeen lines of the scene are made by nothing yet; each is a reading over some 1,300 dances.",
     "Which reading goes first is decided by which stage a session happened to build first, not by what the launch rests on.",
     "20 December: seen in a run. Twenty-two hours after a day's free questions began, one of the two cheap readers had used all 500 of its own. The reader of pairs needs both, so it stands at the start of the night and its sixty questions come before the others'. Which stage has fewer at the end of a night because of it is not measured.",
-    "21 December: not only the number of questions. The two cheap readers are seldom both free at one hour: one night a day's questions were used up, the next the other model answered 'overloaded'. A stage that needs two of them in a row has to keep what each gives and come back for the rest."
+    "21 December: not only the number of questions. The two cheap readers are seldom both free at one hour: one night a day's questions were used up, the next the other model answered 'overloaded'. A stage that needs two of them in a row has to keep what each gives and come back for the rest.",
+    "21 December, counted from the run records: the nights of 16 to 20 December asked 531 to 767 questions in all (this list said 770 to 950). After the night of 767 the model that stands first had fewer than 25 of its 500 left; the other is asked far less. A reading by two needs both: the first model's day is the wall, and the other stages use it first. From this day each stage's record says which model answered. The schedule says 09:20 UTC; the nights began between 15:02 and 19:30 UTC.",
+    "The reader's batches are counted by the day of the free questions (it begins at 08:00 UTC), the examination is not counted against them, and it asks no faster than twelve batches a minute. Before this a sitting by hand in the morning used up the batches of the night to come."
    ],
    "with": [
     "O4",
@@ -16499,7 +16509,8 @@
     "The marks, chosen by a session and written in pipeline/pairs.py: at most 5 in 100 false yes, at most 10 in 100 false no, at least half of the 'same' found. Nobody but the session set them (X10.7).",
     "20 December, the first run (atlas_daily 141): not answered in full. One of the two models had no free questions left; the other read the hundred pairs alone: 4 false yes in 52, 2 false no in 87, 30 of 44 'same' found, all 11 conflicts found. One small model alone is past the mark for false yes. What two together make is not known: the night takes the examination again, at its start.",
     "20 December, afternoon: the question has a second version, written from the first model's misses (a clear 'same' called 'apart'; 'rows' beside 'one row' called a conflict). It has not been examined: the owner's browser closed before the day's free questions returned, and the night takes the examination by itself, at its start. Until it passes, nothing of the library is read.",
-    "21 December: the night did not finish it either (one model answered 'overloaded'). On the 27 pairs both models read, with the second version of the question: no false yes in 13, no false no in 24, 10 of 13 'same' found, 3 of 3 conflicts. Too few to say it passes. From this day the examination is taken in sittings and every reading is kept; the stage sits twice in a night."
+    "21 December: the night did not finish it either (one model answered 'overloaded'). On the 27 pairs both models read, with the second version of the question: no false yes in 13, no false no in 24, 10 of 13 'same' found, 3 of 3 conflicts. Too few to say it passes. From this day the examination is taken in sittings and every reading is kept; the stage sits twice in a night.",
+    "21 December, 03:20 UTC: answered in full by two models at one sitting, and passed. Together: no false yes in 52, no false no in 87, 31 of 44 'same' found, 9 of 11 conflicts found. Alone, one model gave 1 false yes and the other 1 false no. The first reading of the library the same hour showed two kinds of mistake that no pair of the examination holds: 'the dance includes X' beside a film without X called a conflict, and a list that leaves nothing out called confirmed. The mind that wrote the question wrote the examination."
    ],
    "with": [
     "X1.2",
@@ -16517,14 +16528,15 @@
    "not_understood": [
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
     "The night counts 'a source says otherwise' as one figure (21 on 19 December). Two communities may dance the dance of one name differently, and both are right.",
-    "20 December: where the reader of pairs says 'otherwise' the dossier lists the subject under the dance (`a_second_kind_says_otherwise`) for a session to look at. Nothing tells the three apart yet."
+    "20 December: where the reader of pairs says 'otherwise' the dossier lists the subject under the dance (`a_second_kind_says_otherwise`) for a session to look at. Nothing tells the three apart yet.",
+    "21 December: the first 'otherwise' the reader gave in the library is none of the three. The profile says the dance includes lifts and partner tricks; the one film shows a group whose dancers do not touch. One film does not show all a dance has. The question has to say so, and the examination has to hold such pairs."
    ],
    "with": [
     "X1.6.1",
     "A15"
    ],
    "added": "2026-12-19",
-   "examined": "2026-12-20"
+   "examined": "2026-12-21"
   },
   {
    "id": "X1.11",
@@ -16761,14 +16773,15 @@
    "not_understood": [
     "By eye, 20 December: of ten pairs made of one dance's written text and a NEIGHBOURING dance's film, five are 'same' by what the two texts say (dress, an accordion, a line of dancers moving sideways). A 'same' between a text and one film does not tell a dance from its neighbours.",
     "Every batch of the night holds one such pair from another dance chosen by a hash, not from a neighbour: it gives the rate for any two dances. The rate between neighbours is higher and nothing measures it.",
-    "Not built: the grade in the small ready file does not yet say what a 'held' is worth on each subject."
+    "Not built: the grade in the small ready file does not yet say what a 'held' is worth on each subject.",
+    "21 December: the first ten controls, rebuilt from the library and read by eye. Three came out 'same': on steps 2 of 6 (two dances whose texts both say walking steps, or stepping to the side) and on posture 1 of 1 (one dance's 'upright, soft knees, weight transfers' beside a film of another: the same words). On partnering the control came out 'otherwise', rightly. A 'same' in general words fits another dance one time in three on steps. The record keeps the counts of the controls, not the pairs themselves."
    ],
    "with": [
     "X2",
     "X7.1"
    ],
    "added": "2026-12-20",
-   "examined": "2026-12-20"
+   "examined": "2026-12-21"
   },
   {
    "id": "N.hole.J39",
@@ -16778,6 +16791,15 @@
     "ref": "J39"
    },
    "added": "2026-12-20"
+  },
+  {
+   "id": "N.hole.J40",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J40"
+   },
+   "added": "2026-12-21"
   }
  ],
  "how_it_grows_by_itself": [

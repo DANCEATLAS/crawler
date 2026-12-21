@@ -45,7 +45,8 @@ A false yes is the dear mistake: it writes "held by a second kind of source" und
 yes costs a night. The examination is taken again when the question changes, when a model that answered it is gone,
 and every EXAM_DAYS days. It is taken in sittings: every reading a model gives is kept, and the next sitting asks only for
 what is missing, because the two models are seldom both free at one hour (the free questions of a day run out; a model
-answers "overloaded"). The stage sits twice in a night, and the two sittings share one budget of batches.
+answers "overloaded"). The stage sits twice in a night; the sittings of one day of the free questions share one budget of
+batches of the library, and the examination is not counted against it.
 
 What this is not.
   - Proof of the dance. `same` says two kinds of source say one thing; no person who dances has confirmed anything
@@ -436,7 +437,8 @@ def examine(llm, exam, day, before=None):
     items, bs = exam["pairs"], batches(exam["pairs"])
     kept = (before or {}).get("readings") if before else None
     readings = {str(n): dict(kept.get(str(n)) or {}) for n in range(len(bs))} if isinstance(kept, dict) else {str(n): {} for n in range(len(bs))}
-    asked, silent, stopped = 0, 0, None
+    import time
+    asked, silent, stopped, last = 0, 0, None, 0.0
     for n, b in enumerate(bs):
         have = readings[str(n)]
         if len(have) >= 2:
@@ -444,7 +446,8 @@ def examine(llm, exam, day, before=None):
         if silent >= SILENT:
             stopped = "no model gave a reading of %d batches in a row: the rest was not asked at this sitting" % silent
             break
-        got = 0
+        _pace(llm, last)
+        last, got = time.time(), 0
         while len(have) < 2:
             r, model = read_once(llm, [dict(x) for x in b], avoid=set(have))
             if not model:
@@ -510,6 +513,30 @@ def due_for_examination(examined, day, exam=None):
 STANDING = VERDICTS + ("differed",)       # a pair that was read: a verdict of two readers, or their disagreement
 TRIES = 2                                 # a pair of which one reading could not be used is asked again once
 NO_SECOND = 2                             # batches no second model answered before a sitting of the night stops asking
+# Batches of the library a day may read. Every batch is one question to each of the two cheap models, and a model answers 500 a day.
+# Counted on 21 December from the run records: the nights of 16 to 20 December asked 531 to 767 questions in all, and after the night
+# of 767 the model that stands first had fewer than 25 left. How a night's questions fall between the two models was not written
+# anywhere until that day (each stage's record now says who answered). The number stays where it was until that is known.
+BATCHES_A_DAY = 30
+# Seconds from one batch to the next. A model refuses a sixteenth question in one minute; twelve a minute leaves the night's
+# share of waiting to the other stages (on 21 December thirty-one questions in three minutes cost a wait of 59 seconds).
+PACE = 5.0
+
+
+def questions_day(now=None):
+    """The day the batches are counted by is the day of the free questions: it begins at 08:00 UTC (midnight where the provider
+    counts them; 07:00 in its summer). A sitting by hand at 03:00 UTC still asks from the day of the night before it."""
+    import datetime
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return (now - datetime.timedelta(hours=8)).strftime("%Y-%m-%d")
+
+
+def _pace(llm, since):
+    """Wait until PACE seconds have passed since the last batch began (a stand-in reader in a test sets its own pace)."""
+    import time
+    wait = float(getattr(llm, "pace_seconds", PACE)) - (time.time() - since)
+    if wait > 0:
+        time.sleep(wait)
 
 
 def library(root="."):
@@ -610,9 +637,12 @@ def night(llm, lib, state, exam, examined, day, budget, deadline=None):
     n = {k: 0 for k in ("batches", "batches_thrown_away_for_a_known_pair", "batches_of_a_model_that_was_not_examined", "batches_nobody_answered", "batches_no_second_reader_answered", "read", "controls_read", "controls_same",
                         "known_asked", "known_right") + STANDING + ("one_reading", "unread")}
     seed = int(hashlib.sha1(day.encode("utf-8")).hexdigest()[:8], 16)
+    last = 0.0
     for b in range(min(budget, (len(work) + BATCH - 1) // BATCH)):
         if deadline and time.time() > deadline:
             break
+        _pace(llm, last)
+        last = time.time()
         batch = work[b * BATCH:(b + 1) * BATCH]
         known = known_all[(seed + b) % len(known_all)]
         ctrl = control(batch, lib, day)
@@ -700,32 +730,34 @@ def run(root=".", llm=None, budget=None, minutes=None):
     examined = jload(os.path.join(root, EXAMINED), {}) or {}
     llm = llm or LLM()
     # The stage sits twice in a night (at its start, and before the dossier is counted): what one sitting could not ask, because a
-    # model was overloaded or had no questions left, the other may. The two share one budget of batches for the day.
-    used = int((state.get("asked") or {}).get("batches") or 0) if (state.get("asked") or {}).get("on") == day else 0
-    budget = max(0, int(budget or os.environ.get("PAIRS_BATCHES", "30") or 30) - used)
+    # model was overloaded or had no questions left, the other may. The sittings of one day of the free questions, a run by hand
+    # among them, share one budget of batches of the LIBRARY. The examination is not counted against it: on 21 December a sitting
+    # by hand in the morning took the examination and read ten batches, and the day's budget stood used up for the night to come,
+    # which asks from another day's questions.
+    state.pop("asked", None)
+    qday = questions_day()
+    used = sum(int(n.get("batches") or 0) for n in state.get("nights") or [] if n.get("questions_day") == qday)
+    budget = max(0, int(budget or os.environ.get("PAIRS_BATCHES", "") or BATCHES_A_DAY) - used)
     deadline = time.time() + 60 * int(minutes or os.environ.get("PAIRS_MAX_MINUTES", "25") or 25)
     why = due_for_examination(examined, day, exam)
     if not llm.enabled:
         rep.note("no model can be asked: nothing was read")
     else:
-        if why and budget > 0:
+        if why:
             rep.note("the examination is taken: " + why)
             examined = examine(llm, exam, day, examined if resumable(examined, day, exam) else None)
-            sat = (examined["questions_asked_at_this_sitting"] + 1) // 2
-            budget, used = max(0, budget - sat), used + sat
             jsave(os.path.join(root, EXAMINED), examined)
             rep.inc("examination_sittings", 1)
             rep.inc("examination_questions_asked", examined["questions_asked_at_this_sitting"])
             why = due_for_examination(examined, day, exam)
         if examined.get("passed") and not why:
             n = night(llm, lib, state, exam, examined, day, budget, deadline)
-            used += n["batches"]
             for k, v in n.items():
                 rep.inc("tonight_" + k, v)
             if examined.get("retake"):
                 jsave(os.path.join(root, EXAMINED), examined)
                 rep.note("a model that had not taken the examination answered: nothing more is read until the examination is taken again")
-            state["nights"] = (state.get("nights") or [])[-29:] + [dict(n, on=day)]
+            state["nights"] = (state.get("nights") or [])[-29:] + [dict(n, on=day, questions_day=qday)]
         elif why:
             rep.inc("examination_not_answered_in_full", 1)
             rep.note("the examination is not finished and says nothing of the reader yet: %s of %s batches have two readings%s; it goes on at the next sitting" % (
@@ -736,7 +768,6 @@ def run(root=".", llm=None, budget=None, minutes=None):
                 t.get("false_yes"), t.get("of_pairs_that_are_not_same"), t.get("false_no"), t.get("of_pairs_that_are_not_otherwise"), t.get("yes_found"), t.get("of_pairs_that_are_same"),
                 ", ".join(examined.get("models") or []) or "none"))
         llm.record(rep)
-    state["asked"] = {"on": day, "batches": used}
     t = tally(state, lib)
     state["counts"] = t
     for k, v in t["all"].items():

@@ -240,6 +240,27 @@ class TheRealList(Base):
         self.assertLess(len(page), C.WHOLE_LIMIT, "the page is longer than a session reads in full: shorten it, or write in the list that it is no longer read in full (N10.1)")
         # it opens with what the product is for, and it is not counted among the documents a session has to read for the list
         self.assertLess(page.index("## What it is for"), page.index("## Every line kept by hand"))
+
+    def test_the_page_does_not_grow_by_itself_in_the_night(self):
+        # The night runs the self-test first, and the self-test holds the page under its limit. Two parts of the page are fed by the machine
+        # every night (what it proposes, what moved): forty proposals written out would have stopped the night (21 December 2026).
+        base = C.whole(self.doc, self.lines, self.pic, self.detail, "2026-12-16")
+        many = dict(self.lines)
+        for n in range(60):
+            many["X1.m%d" % (900 + n)] = {"id": "X1.m%d" % (900 + n), "parent": "X1", "domain": "X", "depth": 2, "state": "unknown", "machine": True,
+                                          "text": "A line the machine proposed in the night, long enough to matter on a page that is read in full: number %d" % n}
+        moved = dict(self.detail, moved=list(self.detail.get("moved") or []) + [{"id": "A%d" % n, "how": "better", "from": "nothing", "to": "partial", "day": "2026-12-15"} for n in range(300)])
+        grown = C.whole(self.doc, many, self.pic, moved, "2026-12-16")
+        self.assertLess(len(grown) - len(base), 2500)
+        self.assertIn("and %d more: `CHECKLIST.md` has each" % (len([l for l in many.values() if l.get("machine")]) - C.PROPOSED_ON_THE_PAGE), grown)
+        self.assertLess(len(grown), C.WHOLE_LIMIT)
+
+    def test_lines_that_work_side_by_side_are_given_on_one_line_and_none_is_lost(self):
+        page = C.whole(self.doc, self.lines, self.pic, self.detail, "2026-12-16")
+        row = next(r for r in page.split("\n") if "**O14.1** **O14.2**" in r)
+        self.assertTrue(row.strip().startswith("- [x] **O14.1**") and "lines that work; `CHECKLIST.md` has each" in row)
+        self.assertIn("**O14.23** ", page)                                               # the one of them that does not work is written out
+        self.assertNotIn("**O14.2** No", page)                                            # a folded line is not written out a second time
         self.assertNotIn(C.WHOLE, C.World(ROOT).documents)
         # 19 December 2026: the page had passed its limit. The limit stayed; a long line is given by its first words, cut at a word, and every line is still on the page
         long = "The beat for a learner who does not hear " * 8

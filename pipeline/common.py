@@ -302,6 +302,8 @@ class LLM:
         self._busy, self._unusable = {}, {}   # model -> consecutive "overloaded" answers / consecutive unusable answers
         self.why = {}              # what went wrong this stage, by kind — written into the run record (no log reading needed)
         self.spent = []            # (model, what the 429 said, was it a video question) for every question refused for quota this stage
+        self.answered = {}         # model -> questions it answered this stage. Each cheap model answers 500 a day and a reading by two
+                                   # needs both: until 21 December 2026 no record said how a night's questions fall between them.
         self.MAX_STRIKES = int(os.environ.get("LLM_MAX_STRIKES", "2"))
         self.timeout_fast = int(os.environ.get("LLM_TIMEOUT_FAST", "120"))
         self.timeout_strong = int(os.environ.get("LLM_TIMEOUT_STRONG", "420"))
@@ -609,6 +611,7 @@ class LLM:
                         out = self.parse_json(txt)
                         self.strikes[model] = self._busy[model] = self._unusable[model] = 0
                         self.last_model = model
+                        self.answered[model] = self.answered.get(model, 0) + 1
                         return out
                     except SpendingBlocked:
                         self.unanswered += 1
@@ -704,6 +707,8 @@ class LLM:
                 seen[key] = seen.get(key, 0) + 1
             rep.note("refused for quota: " + "; ".join(f"{m} ({q or 'no quota named'}{', on a video question' if v else ''}){f' x{n}' if n > 1 else ''}"
                                                        for (m, q, v), n in list(seen.items())[:10]))
+        if self.answered:   # who answered: the last note, so that what went wrong is read first
+            rep.note("answered by: " + ", ".join(f"{m} {n}" for m, n in sorted(self.answered.items(), key=lambda kv: (-kv[1], kv[0]))))
 
 # ----------------------------------------------------------------- run report
 class Report:
