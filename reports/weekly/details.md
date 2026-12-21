@@ -1,36 +1,36 @@
-# Dance Atlas — progress evidence · 14 Dec 2026
+# Dance Atlas — progress evidence · 21 Dec 2026
 
 [Simple weekly overview](../../WEEKLY_REPORT.md) · [Editorial decisions](../../EDITORIAL_LOG.md) · [Full vision](../../PRODUCT_VISION.md)
 
-Catalogue exported: 2026-12-14T03:40:16Z. Counts come from saved repository data; website rendering is not re-tested by this report.
+Catalogue exported: 2026-12-20T17:07:15Z. Counts come from saved repository data; website rendering is not re-tested by this report.
 
 ## Growth and preparation
 
 | Measure | Now | 7-day change | 28-day change |
 | --- | ---: | ---: | ---: |
-| Atlas entries | 1619 | +58 | +479 |
-| Published deep profiles in the Atlas | 1125 | +164 | +780 |
-| Researched profiles, including unpublished | 2083 | +366 | +1436 |
-| Dances with tutorial references | 471 | +84 | +379 |
-| Dances with a hero video | 1396 | +133 | +416 |
-| Hero videos with automated pass | 1130 | +106 | +546 |
-| Profiles with script ingredients | 421 | +98 | +342 |
-| Profiles passing structural class checks | 0 | ±0 | ±0 |
-| Script packs for published Atlas profiles | 1125 | +164 | +780 |
-| Packs without recorded content gaps | 6 | +4 | +6 |
-| Packs with teaching chapters withheld | 261 | +23 | +169 |
-| Tutorials studied for teaching methods | 783 | +176 | +712 |
-| Translation files for these packs | 76 | +13 | +45 |
-| Translations matching current master | 19 | +5 | +15 |
+| Atlas entries | 1841 | +230 | +546 |
+| Published deep profiles in the Atlas | 1434 | +331 | +894 |
+| Researched profiles, including unpublished | 2455 | +427 | +1477 |
+| Dances with tutorial references | 599 | +150 | +382 |
+| Dances with a hero video | 1709 | +402 | +628 |
+| Hero videos with automated pass | 1462 | +409 | +646 |
+| Profiles with script ingredients | 579 | +170 | +430 |
+| Profiles passing structural class checks | 1 | +1 | +1 |
+| Script packs for published Atlas profiles | 1434 | +331 | +894 |
+| Packs without recorded content gaps | 11 | +5 | +10 |
+| Packs with teaching chapters withheld | 348 | +94 | +205 |
+| Tutorials studied for teaching methods | 1089 | +333 | +852 |
+| Translation files for these packs | 82 | +6 | +40 |
+| Translations matching current master | 13 | −6 | +7 |
 | Current complete translations with native review recorded | 0 | ±0 | ±0 |
 | Languages with translation files | 9 | ±0 | ±0 |
 | Viral entries in saved seed collection | 154 | ±0 | ±0 |
-| Source-quote matches in published profiles | 7426 | +1102 | +5109 |
+| Source-quote matches in published profiles | 9589 | +2330 | +6018 |
 | Retired/merged catalogue entries | 122 | ±0 | ±0 |
 
 Historical trees are measured again using the same definitions. Changes are net counts, not the number of individual edits. A dash means comparison unavailable, not zero.
 
-Stored script index: 1133 packs, of which 1125 correspond to currently published Atlas profiles. Historical/removed entries do not count as current growth.
+Stored script index: 1442 packs, of which 1434 correspond to currently published Atlas profiles. Historical/removed entries do not count as current growth.
 
 Configured translation targets: 12; actual languages with files: 9. A configuration is not completed translation. Old master versions and untranslated scenes prevent a current-complete claim.
 
@@ -42,44 +42,44 @@ These are structural signals on published profiles. They are not proof of teachi
 
 | Content signal | Profiles |
 | --- | ---: |
-| Origins & history | 1114 / 1125 |
-| How it is danced | 894 / 1125 |
-| Music & instruments | 972 / 1125 |
-| Costume & setting | 892 / 1125 |
-| Occasions & meaning | 1089 / 1125 |
-| Notable figures | 835 / 1125 |
-| Regional variants | 914 / 1125 |
-| Lineage | 990 / 1125 |
-| Teaching: basic steps written out (3+) | 759 / 1125 |
-| Teaching: lesson ladder, 3 levels | 530 / 1125 |
-| Teaching: what to avoid / safety | 578 / 1125 |
-| Music DNA: tempo or meter | 499 / 1125 |
-| Music DNA: tempo and meter | 234 / 1125 |
-| Music DNA: rhythm pattern | 575 / 1125 |
-| Music DNA: instruments | 859 / 1125 |
-| Music DNA: sound described | 952 / 1125 |
-| Music DNA: verified recording | 155 / 1125 |
-| Movement DNA: footwork with counts | 25 / 1125 |
-| Movement DNA: posture | 602 / 1125 |
-| Movement DNA: arms & hands | 711 / 1125 |
-| Movement DNA: formation & space | 872 / 1125 |
-| Movement DNA: signature moves | 880 / 1125 |
-| Episode: hook & insight | 847 / 1125 |
-| Episode: story beats (5+) | 1056 / 1125 |
-| Episode: instructor persona | 1021 / 1125 |
-| Episode: music cue | 989 / 1125 |
-| Media: hero video passed the vision check | 770 / 1125 |
-| Media: licensed images (3+) | 373 / 1125 |
-| Media: tutorial videos (1+) | 414 / 1125 |
-| Media: reference footage (1+) | 367 / 1125 |
-| Context: tradition status known | 1116 / 1125 |
-| Context: seniors & children versions | 790 / 1125 |
-| Context: typed connections (2+) | 622 / 1125 |
-| Accuracy: every claim verified, 8+ claims | 164 / 1125 |
-| Accuracy: 3+ sources incl. a book, archive or scholar | 164 / 1125 |
-| Editorial: no open editor note | 1125 / 1125 |
-| Editorial: not a suspected double | 1125 / 1125 |
-| Editorial: read and approved by the editor | 1 / 1125 |
+| Origins & history | 1418 / 1434 |
+| How it is danced | 1157 / 1434 |
+| Music & instruments | 1258 / 1434 |
+| Costume & setting | 1151 / 1434 |
+| Occasions & meaning | 1389 / 1434 |
+| Notable figures | 1075 / 1434 |
+| Regional variants | 1186 / 1434 |
+| Lineage | 1264 / 1434 |
+| Teaching: basic steps written out (3+) | 995 / 1434 |
+| Teaching: lesson ladder, 3 levels | 705 / 1434 |
+| Teaching: what to avoid / safety | 781 / 1434 |
+| Music DNA: tempo or meter | 641 / 1434 |
+| Music DNA: tempo and meter | 303 / 1434 |
+| Music DNA: rhythm pattern | 789 / 1434 |
+| Music DNA: instruments | 1144 / 1434 |
+| Music DNA: sound described | 1247 / 1434 |
+| Music DNA: verified recording | 180 / 1434 |
+| Movement DNA: footwork with counts | 28 / 1434 |
+| Movement DNA: posture | 805 / 1434 |
+| Movement DNA: arms & hands | 918 / 1434 |
+| Movement DNA: formation & space | 1140 / 1434 |
+| Movement DNA: signature moves | 1156 / 1434 |
+| Episode: hook & insight | 1108 / 1434 |
+| Episode: story beats (5+) | 1372 / 1434 |
+| Episode: instructor persona | 1326 / 1434 |
+| Episode: music cue | 1295 / 1434 |
+| Media: hero video passed the vision check | 1151 / 1434 |
+| Media: licensed images (3+) | 486 / 1434 |
+| Media: tutorial videos (1+) | 545 / 1434 |
+| Media: reference footage (1+) | 475 / 1434 |
+| Context: tradition status known | 1427 / 1434 |
+| Context: seniors & children versions | 1040 / 1434 |
+| Context: typed connections (2+) | 839 / 1434 |
+| Accuracy: every claim verified, 8+ claims | 238 / 1434 |
+| Accuracy: 3+ sources incl. a book, archive or scholar | 237 / 1434 |
+| Editorial: no open editor note | 1434 / 1434 |
+| Editorial: not a suspected double | 1434 / 1434 |
+| Editorial: read and approved by the editor | 1 / 1434 |
 
 ## Evidence behind the whole-vision overview
 
@@ -115,39 +115,48 @@ Run logs cover the content pipeline, not every crawler/scorer, website, database
 
 | Stage | Latest recorded completion | Errors | Unanswered requests |
 | --- | --- | ---: | ---: |
-| audit | 2026-12-14T01:04:53Z | 0 | 0 |
-| build | 2026-12-14T03:40:16Z | 0 | 0 |
-| bundle | 2026-12-14T02:35:14Z | 0 | 0 |
-| canon | 2026-12-14T02:30:19Z | 0 | 0 |
-| checklist | 2026-12-14T08:14:27Z | 0 | 0 |
-| checklist_work | 2026-12-14T08:14:27Z | 0 | 0 |
-| crossref | 2026-12-14T02:35:13Z | 0 | 0 |
-| discover | 2026-12-14T01:05:30Z | 0 | 0 |
-| episodes | 2026-12-14T02:34:08Z | 0 | 0 |
-| experience | 2026-12-14T03:40:20Z | 0 | 0 |
-| films | 2026-12-14T02:35:10Z | 0 | 0 |
-| footage | 2026-12-14T02:22:18Z | 0 | 0 |
-| free_music | 2026-12-14T02:33:14Z | 0 | 0 |
-| health | 2026-12-14T01:04:53Z | 0 | 0 |
-| hero_qc | 2026-12-14T03:39:31Z | 0 | 7 |
-| moves | 2026-12-14T02:35:12Z | 0 | 0 |
-| music | 2026-12-14T02:32:56Z | 0 | 0 |
-| music_orders | 2026-12-14T02:35:13Z | 0 | 0 |
-| near | 2026-12-14T02:35:04Z | 0 | 0 |
-| pedagogy | 2026-12-14T02:19:17Z | 0 | 0 |
-| person | 2026-12-14T02:35:14Z | 0 | 0 |
-| pictures | 2026-12-14T02:25:38Z | 0 | 0 |
-| qc | 2026-12-14T01:53:56Z | 0 | 0 |
-| redteam | 2026-12-14T02:35:23Z | 0 | 0 |
-| report | 2026-12-14T02:37:46Z | 0 | 0 |
-| research | 2026-12-14T03:06:53Z | 0 | 5 |
-| returns | 2026-12-14T08:14:27Z | 0 | 0 |
-| survival | 2026-12-14T02:35:05Z | 0 | 0 |
-| sync | 2026-12-14T02:37:43Z | 0 | 0 |
-| teaching | 2026-12-14T02:04:20Z | 0 | 0 |
-| teaching_music | 2026-12-14T02:35:13Z | 0 | 0 |
-| tempo | 2026-12-14T02:33:39Z | 0 | 0 |
-| translate | 2026-12-14T02:35:01Z | 0 | 0 |
-| watch | 2026-12-14T02:36:11Z | 0 | 0 |
+| audit | 2026-12-20T15:17:53Z | 0 | 0 |
+| build | 2026-12-20T17:07:15Z | 0 | 0 |
+| bundle | 2026-12-20T17:54:14Z | 0 | 0 |
+| canon | 2026-12-20T17:40:18Z | 0 | 0 |
+| checklist | 2026-12-20T17:55:35Z | 0 | 0 |
+| checklist_work | 2026-12-20T17:55:34Z | 0 | 0 |
+| choices | 2026-12-20T17:54:15Z | 0 | 0 |
+| craft | 2026-12-20T17:14:50Z | 0 | 0 |
+| crossref | 2026-12-20T17:54:12Z | 0 | 0 |
+| discover | 2026-12-20T15:21:14Z | 0 | 0 |
+| dossier | 2026-12-20T17:54:12Z | 0 | 0 |
+| episodes | 2026-12-20T17:43:30Z | 0 | 0 |
+| experience | 2026-12-20T17:54:15Z | 0 | 0 |
+| films | 2026-12-20T17:44:50Z | 0 | 0 |
+| fit | 2026-12-20T17:54:14Z | 0 | 0 |
+| footage | 2026-12-20T17:26:43Z | 0 | 0 |
+| for_whom | 2026-12-20T17:18:18Z | 0 | 0 |
+| free_music | 2026-12-20T17:41:20Z | 0 | 0 |
+| health | 2026-12-20T15:17:53Z | 0 | 0 |
+| hero_qc | 2026-12-20T17:06:32Z | 0 | 0 |
+| moves | 2026-12-20T17:44:55Z | 0 | 0 |
+| music | 2026-12-20T17:41:06Z | 0 | 0 |
+| music_orders | 2026-12-20T17:54:13Z | 0 | 0 |
+| near | 2026-12-20T17:44:39Z | 0 | 0 |
+| outside | 2026-12-20T17:55:35Z | 0 | 0 |
+| pairs | 2026-12-20T15:20:48Z | 0 | 0 |
+| pedagogy | 2026-12-20T17:24:28Z | 0 | 3 |
+| person | 2026-12-20T17:54:14Z | 0 | 0 |
+| pictures | 2026-12-20T17:33:52Z | 0 | 0 |
+| places | 2026-12-20T17:55:04Z | 0 | 0 |
+| qc | 2026-12-20T16:59:34Z | 0 | 0 |
+| redteam | 2026-12-20T17:54:23Z | 0 | 0 |
+| report | 2026-12-20T17:56:28Z | 0 | 0 |
+| research | 2026-12-20T16:54:03Z | 0 | 0 |
+| returns | 2026-12-20T17:54:23Z | 0 | 0 |
+| survival | 2026-12-20T17:44:40Z | 0 | 0 |
+| sync | 2026-12-20T17:56:26Z | 0 | 0 |
+| teaching | 2026-12-20T17:13:15Z | 0 | 0 |
+| teaching_music | 2026-12-20T17:54:13Z | 0 | 0 |
+| tempo | 2026-12-20T17:43:00Z | 0 | 0 |
+| translate | 2026-12-20T17:44:34Z | 0 | 0 |
+| watch | 2026-12-20T17:54:33Z | 0 | 0 |
+| witness | 2026-12-20T17:54:11Z | 0 | 1 |
 
 [Run history](https://github.com/DANCEATLAS/crawler/actions) · [Database and platform limits](../../IMPLEMENTATION_LEDGER.md) · [Next work](../../NEXT_STEPS.md)
