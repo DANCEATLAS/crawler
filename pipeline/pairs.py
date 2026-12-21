@@ -43,7 +43,9 @@ hand: a hundred pairs with the answer a session gave by eye) was passed by this 
   missed yes  of the pairs whose answer is `same`, at least FOUND are read `same`.
 A false yes is the dear mistake: it writes "held by a second kind of source" under a statement that is not. A missed
 yes costs a night. The examination is taken again when the question changes, when a model that answered it is gone,
-and every EXAM_DAYS days.
+and every EXAM_DAYS days. It is taken in sittings: every reading a model gives is kept, and the next sitting asks only for
+what is missing, because the two models are seldom both free at one hour (the free questions of a day run out; a model
+answers "overloaded"). The stage sits twice in a night, and the two sittings share one budget of batches.
 
 What this is not.
   - Proof of the dance. `same` says two kinds of source say one thing; no person who dances has confirmed anything
@@ -307,18 +309,24 @@ def settle(first, second):
     return "differed"
 
 
+def read_once(llm, batch, avoid=()):
+    """One model reads one batch: (its reading, the model), or (None, None) when no model outside `avoid` answered.
+    A model that writes profiles is never asked (`witness.read` does the same)."""
+    block = {m for m in llm.gemini_models(False) if "lite" not in m} | set(avoid)
+    if not llm.askable(avoid=block):
+        return None, None
+    jd = llm.json(READ, question(batch), avoid=block, strong=False, temperature=0.0, max_tokens=1600)
+    model = llm.last_model
+    return (reading(jd, batch), model) if model else (None, None)
+
+
 def ask(llm, batch):
     """Two models read one batch, neither seeing the other's answer. Returns (standing verdicts, readings, the two models).
-    The first reader is not a model that writes profiles, and the second is not the first (`witness.read` does the same)."""
-    writers = {m for m in llm.gemini_models(False) if "lite" not in m}
-    user = question(batch)
-    one = reading(llm.json(READ, user, avoid=writers or None, strong=False, temperature=0.0, max_tokens=1600), batch)
-    m1 = llm.last_model
-    two, m2 = [None] * len(batch), None
-    if m1 and llm.askable(avoid=writers | {m1}):
-        two = reading(llm.json(READ, user, avoid=writers | {m1}, strong=False, temperature=0.0, max_tokens=1600), batch)
-        m2 = llm.last_model
-    return [settle(a, b) for a, b in zip(one, two)], list(zip(one, two)), (m1, m2)
+    The second is not the first; without a second, nothing stands."""
+    one, m1 = read_once(llm, batch)
+    two, m2 = read_once(llm, batch, avoid={m1}) if m1 else (None, None)
+    one, two = one or [None] * len(batch), two or [None] * len(batch)
+    return [settle(x, y) for x, y in zip(one, two)], list(zip(one, two)), (m1, m2)
 
 
 # ----------------------------------------------------------------- the examination
@@ -389,60 +397,119 @@ def score(items, said):
     return out
 
 
-def examine(llm, exam, day):
-    """The reader takes the examination: every pair read by two models, in batches of BATCH. Returns the record that is
-    written: the score of the two together and of each alone, the models, and every pair the reader got wrong."""
-    items = exam["pairs"]
-    said, alone, models, wrong, no_second, stopped = {}, ({}, {}), set(), [], 0, None
-    for b in batches(items):
-        if no_second >= NO_SECOND:                                 # the second model has no questions left today: the rest is not asked
-            stopped = "no second reader answered %d batches: the rest was not asked" % no_second
-            for x in b:
-                said[str(x["id"])] = alone[0][str(x["id"])] = alone[1][str(x["id"])] = "unread"
+UNFINISHED_DAYS = 7                # an examination begun and not finished within these days is begun again
+SILENT = 3                         # batches in a row from which no model gave a reading before a sitting stops asking
+
+
+def fingerprint(exam):
+    """Of what the readers are given: the question's version, the size of a batch and the texts of every pair. The answers
+    are not in it: an answer corrected by a session changes the score of the readings, not the readings."""
+    h = hashlib.sha1(("%d|%d" % (VERSION, BATCH)).encode("utf-8"))
+    for x in (exam or {}).get("pairs") or []:
+        h.update(("\n%s\t%s\t%s" % (x.get("id"), x.get("a"), x.get("b"))).encode("utf-8"))
+    return h.hexdigest()[:12]
+
+
+def _days(a, b):
+    from datetime import date
+    try:
+        return (date.fromisoformat(str(b)) - date.fromisoformat(str(a))).days
+    except ValueError:
+        return None
+
+
+def resumable(examined, day, exam):
+    """May the readings of an earlier sitting be kept? The same question, the same texts, not finished, and begun
+    within UNFINISHED_DAYS."""
+    age = _days((examined or {}).get("began"), day)
+    return bool(examined) and examined.get("version") == VERSION and examined.get("exam") == fingerprint(exam) and not examined.get("complete") \
+        and not examined.get("retake") and age is not None and 0 <= age <= UNFINISHED_DAYS and isinstance(examined.get("readings"), dict)
+
+
+def examine(llm, exam, day, before=None):
+    """One sitting of the examination. Every pair is to be read by two models, in fixed batches of BATCH; each reading a
+    model gives is kept, and a later sitting asks only for the readings still missing (`before`: the record of the
+    earlier sittings, when `resumable`). The first sittings (20 December 2026) each began again from nothing: one found a
+    model with no free questions left for the day, the next found it overloaded, and both threw away what the other
+    model had read. Returns the record that is written: `complete` when every batch has two readings; the score of the
+    two together, of each in the order they came, and of each model; every pair with what was said of it."""
+    items, bs = exam["pairs"], batches(exam["pairs"])
+    kept = (before or {}).get("readings") if before else None
+    readings = {str(n): dict(kept.get(str(n)) or {}) for n in range(len(bs))} if isinstance(kept, dict) else {str(n): {} for n in range(len(bs))}
+    asked, silent, stopped = 0, 0, None
+    for n, b in enumerate(bs):
+        have = readings[str(n)]
+        if len(have) >= 2:
             continue
-        verdicts, readings, (m1, m2) = ask(llm, [dict(x) for x in b])
-        no_second += 1 if not m2 else 0
-        models.update(m for m in (m1, m2) if m)
-        for x, v, (r1, r2) in zip(b, verdicts, readings):
+        if silent >= SILENT:
+            stopped = "no model gave a reading of %d batches in a row: the rest was not asked at this sitting" % silent
+            break
+        got = 0
+        while len(have) < 2:
+            r, model = read_once(llm, [dict(x) for x in b], avoid=set(have))
+            if not model:
+                break
+            asked += 1
+            if not any(r):                                     # it answered, and nothing in its answer could be used: not kept, asked again another time
+                break
+            have[model] = r
+            got += 1
+        silent = 0 if got else silent + 1
+    said, wrong, models = {}, [], []
+    alone, by_model = ({}, {}), {}
+    for n, b in enumerate(bs):
+        two = list(readings[str(n)].items())[:2]
+        for m, _ in two:
+            if m not in models:
+                models.append(m)
+        for k, x in enumerate(b):
             i = str(x["id"])
-            said[i] = v
-            alone[0][i], alone[1][i] = (r1 or {}).get("verdict") or "unread", (r2 or {}).get("verdict") or "unread"
-            if v not in right(x) and not (x["answer"] in ("apart", "cannot") and v in ("apart", "cannot", "differed", "one_reading", "unread")):
-                wrong.append({"id": i, "subject": x["subject"], "answer": x["answer"], "said": v, "first": alone[0][i], "second": alone[1][i]})
+            each = [((r[k] or {}).get("verdict") or "unread") if k < len(r) else "unread" for _, r in two] + ["unread", "unread"]
+            alone[0][i], alone[1][i] = each[0], each[1]
+            said[i] = settle(*[r[k] if k < len(r) else None for _, r in two]) if len(two) == 2 else ("one_reading" if two else "unread")
+            for (m, _), v in zip(two, each):
+                by_model.setdefault(m, {})[i] = v
+            if said[i] not in right(x) and not (x["answer"] in ("apart", "cannot") and said[i] in ("apart", "cannot", "differed", "one_reading", "unread")):
+                wrong.append({"id": i, "subject": x["subject"], "answer": x["answer"], "said": said[i], "first": each[0], "second": each[1]})
+    done = sum(1 for n in range(len(bs)) if len(readings[str(n)]) >= 2)
     together = score(items, said)
-    out = {"version": VERSION, "on": day, "models": sorted(models), "together": together, "first_reader_alone": score(items, alone[0]), "second_reader_alone": score(items, alone[1]),
+    out = {"version": VERSION, "exam": fingerprint(exam), "began": (before or {}).get("began") or day, "on": day,
+           "complete": done == len(bs), "batches": len(bs), "batches_with_two_readings": done, "questions_asked_at_this_sitting": asked,
+           "sittings": int((before or {}).get("sittings") or 0) + 1, "models": models,
+           "together": together, "first_reader_alone": score(items, alone[0]), "second_reader_alone": score(items, alone[1]),
+           "by_model": {m: score(items, {str(x["id"]): v.get(str(x["id"]), "unread") for x in items}) for m, v in by_model.items()},
            "the_marks": {"false_yes_at_most": FALSE_YES, "false_no_at_most": FALSE_NO, "yes_found_at_least": FOUND},
-           "passed": together["passed"] and len(models) >= 2, "got_wrong": wrong[:60],
-           # every pair: the verdict that stands, what the first reader said and what the second said. The first run (20 December) kept
-           # only the pairs whose standing verdict was wrong, and the first reader's false yes could not be read (`VULNERABILITIES.md`, J39)
-           "said": {str(x["id"]): [said[str(x["id"])], alone[0][str(x["id"])], alone[1][str(x["id"])]] for x in items}}
+           "passed": bool(done == len(bs) and together["passed"] and len(models) >= 2), "got_wrong": wrong[:60],
+           # every pair: the verdict that stands, what the first model to read it said and what the second said. The first run
+           # (20 December) kept only the pairs whose standing verdict was wrong, and one reader's false yes could not be read (J39)
+           "said": {str(x["id"]): [said[str(x["id"])], alone[0][str(x["id"])], alone[1][str(x["id"])]] for x in items},
+           "readings": readings}
     if stopped:
         out["stopped"] = stopped
     return out
 
 
-def due_for_examination(examined, day):
-    """Has this question passed, with models that are known, within EXAM_DAYS days? (why not, or None when it may run)"""
-    from datetime import date
+def due_for_examination(examined, day, exam=None):
+    """Why the reader has to sit the examination now, or None when its record stands (passed, or failed in full)."""
     if not examined or examined.get("version") != VERSION:
         return "this question has not taken the examination"
-    try:
-        age = (date.fromisoformat(day) - date.fromisoformat(str(examined.get("on")))).days
-    except ValueError:
+    if exam is not None and examined.get("exam") != fingerprint(exam):
+        return "the texts of the examination are not the ones that were read"
+    age = _days(examined.get("on"), day)
+    if age is None:
         return "the day of the last examination cannot be read"
-    if age > EXAM_DAYS or age < 0:
-        return "the last examination is %d days old" % age
     if examined.get("retake"):
         return "a model that had not taken the examination answered on %s" % examined["retake"]
-    if not examined.get("passed") and int((examined.get("together") or {}).get("read_by_one_reader_only") or 0) > 10:
-        return "the last examination was not answered in full"       # the models were away: that says nothing of the question
+    if not examined.get("complete"):
+        return "the examination is not finished: %s of %s batches have two readings" % (examined.get("batches_with_two_readings", 0), examined.get("batches", "its"))
+    if age > EXAM_DAYS or age < 0:
+        return "the last examination is %d days old" % age
     return None
 
 
-# ----------------------------------------------------------------- the library, and the night
 STANDING = VERDICTS + ("differed",)       # a pair that was read: a verdict of two readers, or their disagreement
 TRIES = 2                                 # a pair of which one reading could not be used is asked again once
-NO_SECOND = 2                             # batches no second model answered before the night, or the examination, stops asking
+NO_SECOND = 2                             # batches no second model answered before a sitting of the night stops asking
 
 
 def library(root="."):
@@ -632,35 +699,44 @@ def run(root=".", llm=None, budget=None, minutes=None):
             del entries[key]
     examined = jload(os.path.join(root, EXAMINED), {}) or {}
     llm = llm or LLM()
-    budget = int(budget or os.environ.get("PAIRS_BATCHES", "30") or 30)
+    # The stage sits twice in a night (at its start, and before the dossier is counted): what one sitting could not ask, because a
+    # model was overloaded or had no questions left, the other may. The two share one budget of batches for the day.
+    used = int((state.get("asked") or {}).get("batches") or 0) if (state.get("asked") or {}).get("on") == day else 0
+    budget = max(0, int(budget or os.environ.get("PAIRS_BATCHES", "30") or 30) - used)
     deadline = time.time() + 60 * int(minutes or os.environ.get("PAIRS_MAX_MINUTES", "25") or 25)
-    why = due_for_examination(examined, day)
+    why = due_for_examination(examined, day, exam)
     if not llm.enabled:
         rep.note("no model can be asked: nothing was read")
     else:
-        if why:
+        if why and budget > 0:
             rep.note("the examination is taken: " + why)
-            examined = examine(llm, exam, day)
-            budget -= len(batches(exam["pairs"]))
+            examined = examine(llm, exam, day, examined if resumable(examined, day, exam) else None)
+            sat = (examined["questions_asked_at_this_sitting"] + 1) // 2
+            budget, used = max(0, budget - sat), used + sat
             jsave(os.path.join(root, EXAMINED), examined)
-            rep.inc("examinations_taken", 1)
-        if examined.get("passed"):
-            n = night(llm, lib, state, exam, examined, day, max(0, budget), deadline)
+            rep.inc("examination_sittings", 1)
+            rep.inc("examination_questions_asked", examined["questions_asked_at_this_sitting"])
+            why = due_for_examination(examined, day, exam)
+        if examined.get("passed") and not why:
+            n = night(llm, lib, state, exam, examined, day, budget, deadline)
+            used += n["batches"]
             for k, v in n.items():
                 rep.inc("tonight_" + k, v)
             if examined.get("retake"):
                 jsave(os.path.join(root, EXAMINED), examined)
                 rep.note("a model that had not taken the examination answered: nothing more is read until the examination is taken again")
             state["nights"] = (state.get("nights") or [])[-29:] + [dict(n, on=day)]
-        elif due_for_examination(examined, day):
+        elif why:
             rep.inc("examination_not_answered_in_full", 1)
-            rep.note("the examination was not answered in full and says nothing of the reader: %s; it is taken again the next night" % (examined.get("stopped") or due_for_examination(examined, day)))
+            rep.note("the examination is not finished and says nothing of the reader yet: %s of %s batches have two readings%s; it goes on at the next sitting" % (
+                examined.get("batches_with_two_readings", 0), examined.get("batches", len(batches(exam["pairs"]))), ("; " + examined["stopped"]) if examined.get("stopped") else ""))
         else:
             t = examined.get("together") or {}
             rep.note("the reader did not pass its examination and reads nothing of the library: false yes %s of %s, false no %s of %s, yes found %s of %s, models %s" % (
                 t.get("false_yes"), t.get("of_pairs_that_are_not_same"), t.get("false_no"), t.get("of_pairs_that_are_not_otherwise"), t.get("yes_found"), t.get("of_pairs_that_are_same"),
                 ", ".join(examined.get("models") or []) or "none"))
         llm.record(rep)
+    state["asked"] = {"on": day, "batches": used}
     t = tally(state, lib)
     state["counts"] = t
     for k, v in t["all"].items():
@@ -669,6 +745,8 @@ def run(root=".", llm=None, budget=None, minutes=None):
     rep.inc("ready_dances_with_pairs", sum(1 for d in lib.values() if d["ready"]))
     rep.inc("ready_dances_all_of_whose_pairs_are_read", sum(1 for s, d in lib.items() if d["ready"] and all(is_read((state["dances"].get(s) or {}).get(p["key"]), p) for p in d["pairs"])))
     rep.inc("examination_passed", 1 if examined.get("passed") else 0)
+    rep.inc("examination_batches_with_two_readings", int(examined.get("batches_with_two_readings") or 0))
+    rep.inc("examination_batches", int(examined.get("batches") or len(batches(exam["pairs"]))))
     tg = examined.get("together") or {}
     for k in ("false_yes", "false_no", "yes_found", "right_doubt", "conflicts_found"):
         if k in tg:

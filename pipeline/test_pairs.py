@@ -258,22 +258,70 @@ class TheExamination(unittest.TestCase):
         # every pair is kept with the verdict that stands and what each reader said: a first run is read by eye from this
         self.assertEqual((len(mixed["said"]), mixed["said"]["n13"]), (100, ["differed", "same", "cannot"]))
         self.assertEqual(good["said"]["t01"], ["otherwise", "otherwise", "otherwise"])
-        # a single model cannot pass: nothing it says is confirmed by another. After two batches with no second reader the rest is not asked
+        # a single model cannot pass: nothing it says is confirmed by another. What it read is kept
         alone = Readers(by_the_book(self.exam), names=("lite-a",))
         one = P.examine(alone, self.exam, DAY)
-        self.assertEqual((one["passed"], len(alone.asked), one["together"]["read_by_one_reader_only"], one["stopped"]), (False, 2, 100, "no second reader answered 2 batches: the rest was not asked"))
-        self.assertIn("not answered in full", P.due_for_examination(one, DAY))           # it says nothing of the question, and is taken again
+        self.assertEqual((one["passed"], one["complete"], len(alone.asked), one["together"]["read_by_one_reader_only"], one["batches_with_two_readings"], one["batches"]), (False, False, 20, 100, 0, 20))
+        self.assertEqual(P.due_for_examination(one, DAY, self.exam), "the examination is not finished: 0 of 20 batches have two readings")
+
+    def test_the_examination_is_taken_in_sittings_and_every_reading_is_kept(self):
+        # the first sitting: one model has no questions left; the other reads all hundred pairs
+        first = P.examine(Readers(by_the_book(self.exam), names=("lite-a",)), self.exam, "2026-12-20")
+        self.assertTrue(P.resumable(first, "2026-12-21", self.exam))
+        # the second sitting, a day later: only the model that has not read is asked, and only once for each batch
+        both = Readers(by_the_book(self.exam))
+        second = P.examine(both, self.exam, "2026-12-21", first)
+        self.assertEqual(({m for m, _, _ in both.asked}, len(both.asked)), ({"lite-b"}, 20))
+        self.assertEqual((second["complete"], second["passed"], second["sittings"], second["began"], second["on"], second["models"], second["questions_asked_at_this_sitting"]),
+                         (True, True, 2, "2026-12-20", "2026-12-21", ["lite-a", "lite-b"], 20))
+        self.assertEqual((second["together"]["false_yes"], second["together"]["yes_found"], second["by_model"]["lite-b"]["yes_found"]), (0, 44, 44))
+        self.assertIsNone(P.due_for_examination(second, "2026-12-21", self.exam))        # it stands
+        self.assertFalse(P.resumable(second, "2026-12-21", self.exam))                    # and a finished examination is not gone on with
+        # a third sitting that would begin again asks nothing of what stands
+        again = Readers(by_the_book(self.exam))
+        P.examine(again, self.exam, "2026-12-21", dict(second, complete=False))
+        self.assertEqual(again.asked, [])
+        # half-way: a sitting that got through seven batches before the models fell silent
+        half = dict(first, readings={k: (v if int(k) < 7 else {}) for k, v in first["readings"].items()})
+        third = Readers(by_the_book(self.exam))
+        got = P.examine(third, self.exam, "2026-12-21", half)
+        self.assertEqual((len(third.asked), got["complete"]), (7 + 13 * 2, True))        # one reading for seven batches, two for thirteen
+
+    def test_a_sitting_stops_when_no_model_answers_and_what_was_read_is_not_lost(self):
+        class Nobody:
+            enabled, last_model = True, None
+            def gemini_models(self, strong=False): return []
+            def askable(self, avoid=None, **_): return []
+            def json(self, *a, **k): return None
+        first = P.examine(Readers(by_the_book(self.exam), names=("lite-a",)), self.exam, DAY)
+        silent = P.examine(Nobody(), self.exam, DAY, first)
+        self.assertEqual((silent["stopped"], silent["questions_asked_at_this_sitting"], silent["complete"]), ("no model gave a reading of 3 batches in a row: the rest was not asked at this sitting", 0, False))
+        self.assertEqual(silent["readings"], first["readings"])                           # nothing read before was thrown away
+        self.assertEqual(silent["together"]["read_by_one_reader_only"], 100)
+
+    def test_readings_are_kept_only_for_the_same_question_and_the_same_texts(self):
+        first = P.examine(Readers(by_the_book(self.exam), names=("lite-a",)), self.exam, DAY)
+        other_texts = dict(self.exam, pairs=[dict(self.items[0], b=self.items[0]["b"] + " And a drum.")] + self.items[1:])
+        self.assertFalse(P.resumable(first, DAY, other_texts))
+        self.assertEqual(P.due_for_examination(first, DAY, other_texts), "the texts of the examination are not the ones that were read")
+        self.assertFalse(P.resumable(first, "2026-12-30", self.exam))                    # begun more than a week ago: begun again
+        self.assertFalse(P.resumable(dict(first, version=P.VERSION + 1), DAY, self.exam))
+        self.assertFalse(P.resumable({}, DAY, self.exam))
+        # an answer a session corrects in the file changes the score of the readings, not the readings
+        corrected = dict(self.exam, pairs=[dict(self.items[0], answer="cannot" if self.items[0]["answer"] != "cannot" else "apart")] + self.items[1:])
+        self.assertEqual(P.fingerprint(corrected), P.fingerprint(self.exam))
+        self.assertTrue(P.resumable(first, DAY, corrected))
 
     def test_when_the_examination_is_due(self):
-        ok = {"version": P.VERSION, "on": "2026-12-01", "passed": True}
+        ok = {"version": P.VERSION, "on": "2026-12-01", "passed": True, "complete": True}
         self.assertIsNone(P.due_for_examination(ok, DAY))
         self.assertIn("has not taken", P.due_for_examination({}, DAY))
         self.assertIn("has not taken", P.due_for_examination(dict(ok, version=P.VERSION + 1), DAY))
         self.assertIn("days old", P.due_for_examination(dict(ok, on="2026-11-01"), DAY))
         self.assertIn("had not taken the examination", P.due_for_examination(dict(ok, retake=DAY), DAY))
-        # a failed examination stands until the question changes; one that the models did not answer in full is taken again
-        self.assertIsNone(P.due_for_examination(dict(ok, passed=False, together={"read_by_one_reader_only": 3}), DAY))
-        self.assertIn("not answered in full", P.due_for_examination(dict(ok, passed=False, together={"read_by_one_reader_only": 40}), DAY))
+        # a failed examination stands until the question changes; one that is not finished goes on
+        self.assertIsNone(P.due_for_examination(dict(ok, passed=False), DAY))
+        self.assertEqual(P.due_for_examination(dict(ok, passed=False, complete=False, batches_with_two_readings=7, batches=20), DAY), "the examination is not finished: 7 of 20 batches have two readings")
 
 
 def pair(subject, n, a="Danced in a closed circle that travels to the right.", b="A circle of twelve dancers travelling to the right."):
@@ -380,12 +428,12 @@ class TheStage(TemporaryProject):
         self.world()
         with unittest.mock.patch.object(P, "library", return_value={"kolo": {"ready": True, "pairs": [pair("formation", 1)]}}):
             r = P.run(llm=Readers(always("same")))
-            self.assertEqual((r["counters"]["examinations_taken"], r["counters"]["examination_passed"], r["counters"]["pairs_read"], r["counters"]["pairs_waiting"]), (1, 0, 0, 1))
+            self.assertEqual((r["counters"]["examination_sittings"], r["counters"]["examination_passed"], r["counters"]["pairs_read"], r["counters"]["pairs_waiting"]), (1, 0, 0, 1))
             self.assertTrue(any("did not pass its examination" in n for n in r["notes"]))
             self.assertFalse(jload(P.EXAMINED)["passed"])
             # the same question the next night: the examination is not taken again while its record is fresh, and still nothing is read
             r = P.run(llm=Readers(always("same")))
-            self.assertEqual((r["counters"].get("examinations_taken", 0), r["counters"]["pairs_read"]), (0, 0))
+            self.assertEqual((r["counters"].get("examination_sittings", 0), r["counters"]["pairs_read"]), (0, 0))
 
     def test_a_reader_that_passed_reads_the_library_and_a_second_night_finds_nothing_waiting(self):
         self.world()
@@ -394,12 +442,14 @@ class TheStage(TemporaryProject):
         with unittest.mock.patch.object(P, "library", return_value=lib):
             r = P.run(llm=Readers(by_the_book(exam, default="same")), budget=30)
             c = r["counters"]
-            self.assertEqual((r["errors"], c["examinations_taken"], c["examination_passed"], c["tonight_read"], c["pairs_read"], c["pairs_same"], c["pairs_waiting"], c["ready_dances_all_of_whose_pairs_are_read"]),
+            self.assertEqual((r["errors"], c["examination_sittings"], c["examination_passed"], c["tonight_read"], c["pairs_read"], c["pairs_same"], c["pairs_waiting"], c["ready_dances_all_of_whose_pairs_are_read"]),
                              ([], 1, 1, 2, 2, 2, 0, 1))
+            self.assertEqual((c["examination_questions_asked"], c["examination_batches_with_two_readings"], c["examination_batches"]), (40, 20, 20))
             state = jload(P.STATE)
             self.assertEqual((state["version"], state["updated"] is not None, len(state["nights"]), state["counts"]["all"]["read"]), (P.VERSION, True, 1, 2))
+            self.assertEqual(state["asked"]["batches"], 21)                               # twenty of the examination and one of the library: the day's budget is one for both sittings
             again = P.run(llm=Readers(by_the_book(exam, default="same")), budget=30)
-            self.assertEqual((again["counters"].get("examinations_taken", 0), again["counters"]["tonight_read"], again["counters"]["pairs_read"]), (0, 0, 2))
+            self.assertEqual((again["counters"].get("examination_sittings", 0), again["counters"]["tonight_read"], again["counters"]["pairs_read"]), (0, 0, 2))
             # a text of the profile changes: that pair is no longer read, and waits
             lib["kolo"]["pairs"][0] = pair("formation", 1, a="Danced in two straight lines facing each other.")
             third = P.run(llm=Readers(by_the_book(exam, default="apart")), budget=30)
@@ -410,10 +460,14 @@ class TheStage(TemporaryProject):
         exam = jload(P.EXAM_FILE)
         with unittest.mock.patch.object(P, "library", return_value={"kolo": {"ready": True, "pairs": [pair("formation", 1)]}}):
             r = P.run(llm=Readers(by_the_book(exam, default="same"), names=("lite-a",)))
-            self.assertEqual((r["counters"]["examinations_taken"], r["counters"]["examination_passed"], r["counters"]["examination_not_answered_in_full"], r["counters"]["pairs_read"]), (1, 0, 1, 0))
-            self.assertTrue(any("was not answered in full and says nothing of the reader" in n for n in r["notes"]))
-            again = P.run(llm=Readers(by_the_book(exam, default="same")))                 # the next night both models answer
-            self.assertEqual((again["counters"]["examinations_taken"], again["counters"]["examination_passed"], again["counters"]["pairs_read"]), (1, 1, 1))
+            self.assertEqual((r["counters"]["examination_sittings"], r["counters"]["examination_passed"], r["counters"]["examination_not_answered_in_full"], r["counters"]["pairs_read"]), (1, 0, 1, 0))
+            self.assertEqual((r["counters"]["examination_batches_with_two_readings"], r["counters"]["examination_questions_asked"]), (0, 20))
+            self.assertTrue(any("is not finished and says nothing of the reader yet: 0 of 20 batches have two readings" in n for n in r["notes"]))
+            both = Readers(by_the_book(exam, default="same"))
+            again = P.run(llm=both)                                                       # the second sitting: only the other model is asked, and the library is read at once
+            self.assertEqual((again["counters"]["examination_sittings"], again["counters"]["examination_questions_asked"], again["counters"]["examination_passed"], again["counters"]["pairs_read"]), (1, 20, 1, 1))
+            self.assertEqual({m for m, _, u in both.asked[:20]}, {"lite-b"})
+            self.assertEqual(jload(P.EXAMINED)["sittings"], 2)
 
     def test_with_no_model_nothing_is_read_and_it_is_said(self):
         self.world()
@@ -430,6 +484,10 @@ class WhereItStandsInTheNight(unittest.TestCase):
         from .run import DAILY
         self.assertLess(DAILY.index("pairs"), DAILY.index("research"))                    # before the stages that spend the day's free questions
         self.assertLess(DAILY.index("pairs"), DAILY.index("dossier"))
+        second = len(DAILY) - 1 - DAILY[::-1].index("pairs")                              # a second sitting, later in the night, before the dossier is counted
+        self.assertEqual(DAILY.count("pairs"), 2)
+        self.assertLess(DAILY.index("crossref"), second)
+        self.assertLess(second, DAILY.index("dossier"))
         self.assertLess(DAILY.index("dossier"), DAILY.index("bundle"))
         self.assertLess(DAILY.index("bundle"), DAILY.index("places"))
 
@@ -476,9 +534,10 @@ class WhatTheReturnsSay(TemporaryProject):
         night(pairs_in_the_library=3677, examination_passed=0)
         m = returns.measure(".", today=DAY)["stages"]["pairs"]
         self.assertEqual((m["weak"], m["says"]), (True, "the reader of pairs has not passed its examination and reads nothing; 3677 pairs lie side by side in the library"))
-        night(pairs_in_the_library=3677, examination_passed=0, examination_not_answered_in_full=1)
+        night(pairs_in_the_library=3677, examination_passed=0, examination_not_answered_in_full=1, examination_batches_with_two_readings=7, examination_batches=20)
         m = returns.measure(".", today=DAY)["stages"]["pairs"]
-        self.assertEqual((m["weak"], m["says"][:112]), (True, "the examination of the reader of pairs was not answered in full (a second model had no free questions left): not"))
+        self.assertTrue(m["weak"])
+        self.assertTrue(m["says"].startswith("the examination of the reader of pairs is not finished: 7 of 20 batches have two readings (the two models are seldom both free at one hour); nothing is known of the reader yet"))
         night(pairs_in_the_library=3677, pairs_read=150, pairs_waiting=3527, pairs_same=60, pairs_otherwise=2, pairs_apart=50, pairs_cannot=30, pairs_differed=8, examination_passed=1, examination_false_yes=1,
               tonight_read=150, tonight_batches_thrown_away_for_a_known_pair=1, ready_dances_with_pairs=206, ready_dances_all_of_whose_pairs_are_read=25, tonight_controls_read=30, tonight_controls_same=9)
         m = returns.measure(".", today=DAY)["stages"]["pairs"]
