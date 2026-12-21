@@ -1,6 +1,6 @@
 # Dance Atlas: what it is for, and the whole list
 
-_The machine wrote this page on 2026-12-20 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
+_The machine wrote this page on 2026-12-21 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
 
 ## What it is for
 
@@ -95,8 +95,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1434 published dances, 673 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3353 times, and nothing compares them 3304 times. Of 9589 statements in words, 40 are held by a second kind of source.
-4. To the agent: 221 dances have a small ready file for an agent; 221 of those files say, subject by subject, what stands behind what they state, and in 74 a second kind of source holds something; 0 agents were ever given the door.
+3. The one body: of 1434 published dances, 673 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3353 times, and nothing compares them 3269 times. Of 9589 statements in words, 40 are held by a second kind of source.
+4. To the agent: 221 dances have a small ready file for an agent; 221 of those files say, subject by subject, what stands behind what they state, and in 78 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. _The owner's: regular work for the assistant, once the next wall has moved_
@@ -111,7 +111,7 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 90, worse: 15, new: 330, gone: 14
+better: 84, worse: 14, new: 291, gone: 9
 - better: **X.chair.musician_of_the_style** from nothing to partial (2026-12-20)
 - better: **T.topic.adaptive_tutors** from nothing to partial (2026-12-20)
 - better: **T.topic.human_tutoring** from nothing to partial (2026-12-20)
@@ -776,4 +776,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 8 in part, 6 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 78587 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 78586 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

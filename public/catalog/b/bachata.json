@@ -478,7 +478,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -488,47 +488,67 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "traveling laterally or in compact box",
+     "second": "side-by-side or facing each other"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hand frame, forearm contact",
+     "second": "hand-to-hand connections"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "soft flexed knees",
+     "second": "soft knees"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "closed embrace",
+     "second": "Closed and open dance holds"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "toe tap or syncopated double-step",
+     "second": "taps on beats, rapid foot replacements, and syncopated steps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -569,7 +589,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -581,13 +601,13 @@
    }
   },
   "counts": {
-   "held": 1,
+   "held": 6,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 11,
+   "read": 3,
+   "not_compared": 3,
    "one": 1
   }
  },
  "more": "d/bachata.json",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

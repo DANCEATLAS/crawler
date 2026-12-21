@@ -241,7 +241,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -251,28 +251,36 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "close or open embrace",
+     "second": "close embrace"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "close or open embrace",
+     "second": "Close embrace"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -285,12 +293,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "step forward",
+     "second": "Walking steps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -314,11 +326,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "bandoneon, violin, piano",
+     "second": "piano, bandoneon"
+    }
    },
    "songs": {
     "grade": "one",
@@ -338,13 +354,13 @@
    }
   },
   "counts": {
-   "held": 0,
+   "held": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 3,
+   "not_compared": 0,
    "one": 6
   }
  },
  "more": "d/argentine-tango.json",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

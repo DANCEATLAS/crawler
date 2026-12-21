@@ -215,7 +215,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -231,18 +231,26 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Open cortege procession advancing forward",
+     "second": "moves in a line"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Couples dancing side by side",
+     "second": "couple holds hands"
+    }
    },
    "posture": {
     "grade": "not_compared",
@@ -311,13 +319,13 @@
    }
   },
   "counts": {
-   "held": 0,
+   "held": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 6,
+   "read": 1,
+   "not_compared": 3,
    "one": 7
   }
  },
  "more": "d/basse-danse-france.json",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

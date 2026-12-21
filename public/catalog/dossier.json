@@ -54,10 +54,10 @@
   "dances_with_a_film_read_by_the_name_alone": 429,
   "dances_whose_only_film_was_read_by_a_reader_told_what_the_profile_says": 328,
   "subjects_of_a_dance_two_kinds_or_more_speak_of": 3353,
-  "of_those_nothing_compares": 3304,
-  "subjects_of_a_dance_whose_witnesses_are_compared": 207,
-  "of_those_held": 156,
-  "subjects_of_a_dance_on_which_a_second_kind_says_otherwise": 0,
+  "of_those_nothing_compares": 3269,
+  "subjects_of_a_dance_whose_witnesses_are_compared": 242,
+  "of_those_held": 175,
+  "subjects_of_a_dance_on_which_a_second_kind_says_otherwise": 1,
   "subjects_of_a_dance_one_kind_speaks_of": 11072,
   "subjects_of_a_dance_nothing_speaks_of": 4217,
   "statements_in_words": 9589,
@@ -77,17 +77,17 @@
    "nothing_speaks_of_it": 16,
    "one_kind": 1007,
    "two_kinds_or_more": 411,
-   "two_kinds_and_nothing_compares_them": 411,
-   "compared": 0,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 406,
+   "compared": 5,
+   "held": 1,
    "the_second_is_only_a_film_whose_reader_was_told": 318
   },
   "dress": {
    "nothing_speaks_of_it": 128,
    "one_kind": 970,
    "two_kinds_or_more": 336,
-   "two_kinds_and_nothing_compares_them": 336,
-   "compared": 0,
+   "two_kinds_and_nothing_compares_them": 333,
+   "compared": 3,
    "held": 0,
    "the_second_is_only_a_film_whose_reader_was_told": 266
   },
@@ -95,45 +95,45 @@
    "nothing_speaks_of_it": 122,
    "one_kind": 966,
    "two_kinds_or_more": 346,
-   "two_kinds_and_nothing_compares_them": 346,
-   "compared": 0,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 341,
+   "compared": 5,
+   "held": 5,
    "the_second_is_only_a_film_whose_reader_was_told": 289
   },
   "partnering": {
    "nothing_speaks_of_it": 202,
    "one_kind": 936,
    "two_kinds_or_more": 296,
-   "two_kinds_and_nothing_compares_them": 296,
-   "compared": 0,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 291,
+   "compared": 5,
+   "held": 4,
    "the_second_is_only_a_film_whose_reader_was_told": 258
   },
   "posture": {
    "nothing_speaks_of_it": 302,
    "one_kind": 904,
    "two_kinds_or_more": 228,
-   "two_kinds_and_nothing_compares_them": 228,
-   "compared": 0,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 224,
+   "compared": 4,
+   "held": 1,
    "the_second_is_only_a_film_whose_reader_was_told": 201
   },
   "arms": {
    "nothing_speaks_of_it": 270,
    "one_kind": 892,
    "two_kinds_or_more": 272,
-   "two_kinds_and_nothing_compares_them": 272,
-   "compared": 0,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 270,
+   "compared": 2,
+   "held": 2,
    "the_second_is_only_a_film_whose_reader_was_told": 238
   },
   "steps": {
    "nothing_speaks_of_it": 151,
    "one_kind": 638,
    "two_kinds_or_more": 645,
-   "two_kinds_and_nothing_compares_them": 645,
-   "compared": 0,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 639,
+   "compared": 6,
+   "held": 3,
    "the_second_is_only_a_film_whose_reader_was_told": 137
   },
   "count": {
@@ -158,9 +158,9 @@
    "nothing_speaks_of_it": 151,
    "one_kind": 951,
    "two_kinds_or_more": 332,
-   "two_kinds_and_nothing_compares_them": 332,
-   "compared": 0,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 330,
+   "compared": 2,
+   "held": 2,
    "the_second_is_only_a_film_whose_reader_was_told": 271
   },
   "songs": {
@@ -176,9 +176,9 @@
    "nothing_speaks_of_it": 511,
    "one_kind": 748,
    "two_kinds_or_more": 175,
-   "two_kinds_and_nothing_compares_them": 175,
-   "compared": 0,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 172,
+   "compared": 3,
+   "held": 1,
    "the_second_is_only_a_film_whose_reader_was_told": 0
   }
  },
@@ -797,10 +797,21 @@
      "lesson"
     ]
    },
-   "compared": {},
+   "compared": {
+    "occasion": true,
+    "dress": false,
+    "formation": true,
+    "partnering": false,
+    "posture": false,
+    "steps": false,
+    "mistakes": false
+   },
    "statements": 6,
    "statements_held": 0,
    "statements_read": false,
+   "a_second_kind_says_otherwise": [
+    "partnering"
+   ],
    "name": "Acro dance",
    "state": "active_ready"
   },
@@ -3411,7 +3422,15 @@
      "lesson"
     ]
    },
-   "compared": {},
+   "compared": {
+    "occasion": false,
+    "dress": false,
+    "formation": true,
+    "partnering": true,
+    "posture": false,
+    "steps": true,
+    "instruments": true
+   },
    "statements": 6,
    "statements_held": 0,
    "statements_read": false,
@@ -4270,7 +4289,9 @@
      "lesson"
     ]
    },
-   "compared": {},
+   "compared": {
+    "steps": false
+   },
    "statements": 5,
    "statements_held": 0,
    "statements_read": false,
@@ -4538,7 +4559,15 @@
     ]
    },
    "compared": {
-    "tempo": true
+    "tempo": true,
+    "occasion": false,
+    "dress": false,
+    "formation": true,
+    "partnering": true,
+    "posture": true,
+    "arms": true,
+    "steps": true,
+    "mistakes": false
    },
    "statements": 6,
    "statements_held": 0,
@@ -4614,7 +4643,9 @@
    },
    "compared": {
     "count": true,
-    "tempo": true
+    "tempo": true,
+    "steps": true,
+    "mistakes": true
    },
    "statements": 8,
    "statements_held": 0,
@@ -5754,7 +5785,15 @@
      "lesson"
     ]
    },
-   "compared": {},
+   "compared": {
+    "occasion": false,
+    "formation": true,
+    "partnering": true,
+    "posture": false,
+    "arms": true,
+    "steps": false,
+    "instruments": true
+   },
    "statements": 7,
    "statements_held": 0,
    "statements_read": true,
@@ -6574,7 +6613,11 @@
      "lesson"
     ]
    },
-   "compared": {},
+   "compared": {
+    "occasion": false,
+    "formation": true,
+    "partnering": true
+   },
    "statements": 9,
    "statements_held": 0,
    "statements_read": true,
@@ -75286,5 +75329,5 @@
    "state": "building"
   }
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

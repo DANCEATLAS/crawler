@@ -238,7 +238,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -255,35 +255,47 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "counter-clockwise around the room",
+     "second": "rotating and moving in circular patterns"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Close bodily contact",
+     "second": "Closed dance hold"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "closed or semi-open holds",
+     "second": "closed ballroom frame"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson",
@@ -312,11 +324,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Strings",
+     "second": "strings"
+    }
    },
    "songs": {
     "grade": "one",
@@ -337,13 +353,13 @@
    }
   },
   "counts": {
-   "held": 0,
+   "held": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 2,
    "one": 4
   }
  },
  "more": "d/ballroom-dance.json",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

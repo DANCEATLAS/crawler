@@ -214,38 +214,50 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "competitive dance",
+     "second": "dance competition"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "group formations",
+     "second": "scattered formation"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "otherwise",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "partner tricks like the pitch tuck",
+     "second": "no direct partner contact"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -258,7 +270,7 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson",
@@ -293,7 +305,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -305,13 +317,13 @@
    }
   },
   "counts": {
-   "held": 0,
-   "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "held": 2,
+   "otherwise": 1,
+   "read": 4,
+   "not_compared": 0,
    "one": 5
   }
  },
  "more": "d/acro-dance.json",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

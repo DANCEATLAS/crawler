@@ -1,16 +1,16 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-20T17:54:23Z",
+ "updated": "2026-12-21T03:23:57Z",
  "stages": {
   "research": {
-   "says": "of 99 new candidates the writer researched in 7 days, 32 were published; 38 were not dances and 25 were second pages of listed dances; 0 candidates are queued; 113 listed dances were never researched",
+   "says": "of 70 new candidates the writer researched in 7 days, 28 were published; 28 were not dances and 13 were second pages of listed dances; 0 candidates are queued; 113 listed dances were never researched",
    "weak": true,
    "figures": {
-    "new_researched": 99,
-    "published": 32,
-    "not_dances": 38,
-    "listed_already": 25,
+    "new_researched": 70,
+    "published": 28,
+    "not_dances": 28,
+    "listed_already": 13,
     "queued": 0,
     "listed_never_researched": 113,
     "taken_out_before_the_writer": 0
@@ -144,20 +144,20 @@
    }
   },
   "dossier": {
-   "says": "of 3353 subjects of a dance that two kinds of source or more speak of, nothing compares 3304; witnesses are set side by side on 207 subjects and hold on 156; of 1434 published dances 673 are known by words alone, 571 of them from texts of one family; for 328 dances the only film was read by a reader that had been told what the profile says",
+   "says": "of 3353 subjects of a dance that two kinds of source or more speak of, nothing compares 3269; witnesses are set side by side on 242 subjects and hold on 175; of 1434 published dances 673 are known by words alone, 571 of them from texts of one family; for 328 dances the only film was read by a reader that had been told what the profile says",
    "weak": true,
    "figures": {
     "subjects_two_kinds_speak_of": 3353,
-    "of_those_nothing_compares": 3304,
-    "subjects_compared": 207,
-    "subjects_held": 156,
+    "of_those_nothing_compares": 3269,
+    "subjects_compared": 242,
+    "subjects_held": 175,
     "dances_known_by_words_alone": 673,
     "of_them_from_texts_of_one_family": 571,
     "dances_whose_only_film_reader_was_told": 328
    }
   },
   "places": {
-   "says": "of 86 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 10; 9 are only checked, looked at or measured); 24 are free to read and not read, 8 wait for the owner, 19 are closed, 16 were never asked; 215 dances have a small file for an agent, 215 of those files carry a grade on what they state, and 0 agents were ever given the door",
+   "says": "of 86 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 10; 9 are only checked, looked at or measured); 24 are free to read and not read, 8 wait for the owner, 19 are closed, 16 were never asked; 221 dances have a small file for an agent, 221 of those files carry a grade on what they state, and 0 agents were ever given the door",
    "weak": true,
    "figures": {
     "places_on_the_map": 86,
@@ -168,8 +168,8 @@
     "waiting_for_the_owner": 8,
     "closed": 19,
     "never_asked": 16,
-    "small_files": 215,
-    "small_files_with_a_grade": 215,
+    "small_files": 221,
+    "small_files_with_a_grade": 221,
     "agents_ever_given_the_door": 0
    }
   },
@@ -187,24 +187,24 @@
    }
   },
   "pairs": {
-   "says": "the examination of the reader of pairs was not answered in full (a second model had no free questions left): nothing is known of the reader yet and it reads nothing; 3677 pairs lie side by side in the library",
+   "says": "of 3717 pairs that lie side by side in the library, 42 are read and 3675 wait; of those read, a second kind of source says the same in 20, says otherwise in 1, speaks of something else in 10, cannot be compared in 7, and the two readers differed on 4; tonight 42 were read, 0 batches were thrown away by a pair whose answer is known, and of 10 pairs that were never about one dance the reader said 'same' of 3; all the pairs of 1 of 212 ready dances are read; in its examination the reader made 0 false yes",
    "weak": true,
    "figures": {
-    "pairs_in_the_library": 3677,
-    "read": 0,
-    "waiting": 3677,
-    "a_second_kind_says_the_same": 0,
-    "says_otherwise": 0,
-    "speaks_of_something_else": 0,
-    "cannot_be_compared": 0,
-    "the_two_readers_differed": 0,
-    "read_tonight": 0,
+    "pairs_in_the_library": 3717,
+    "read": 42,
+    "waiting": 3675,
+    "a_second_kind_says_the_same": 20,
+    "says_otherwise": 1,
+    "speaks_of_something_else": 10,
+    "cannot_be_compared": 7,
+    "the_two_readers_differed": 4,
+    "read_tonight": 42,
     "batches_thrown_away_by_a_known_pair": 0,
-    "controls_read_tonight": 0,
-    "controls_read_same_tonight": 0,
-    "ready_dances_with_pairs": 206,
-    "ready_dances_all_read": 0,
-    "examination_passed": false,
+    "controls_read_tonight": 10,
+    "controls_read_same_tonight": 3,
+    "ready_dances_with_pairs": 212,
+    "ready_dances_all_read": 1,
+    "examination_passed": true,
     "examination_false_yes": 0
    }
   },
@@ -308,10 +308,10 @@
    }
   },
   "health": {
-   "says": "the night asked 517 questions of all kinds; about 1000 cheap ones are free each day; 126 lessons found wait to be watched",
+   "says": "the night asked 591 questions of all kinds; about 1000 cheap ones are free each day; 126 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 517,
+    "questions_asked_last_night": 591,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 126
    }
@@ -350,7 +350,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 517,
+  "questions_asked_last_night": 591,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 126
  },
@@ -506,6 +506,29 @@
    "ready": 221,
    "lessons_waiting": 126,
    "questions": 517,
+   "without_a_film": 218
+  },
+  {
+   "night": "2026-12-21",
+   "weak": [
+    "canon",
+    "choices",
+    "crossref",
+    "dossier",
+    "episodes",
+    "free_music",
+    "hero_qc",
+    "moves",
+    "pairs",
+    "pedagogy",
+    "places",
+    "research",
+    "tempo",
+    "witness"
+   ],
+   "ready": 221,
+   "lessons_waiting": 126,
+   "questions": 591,
    "without_a_film": 218
   }
  ]
