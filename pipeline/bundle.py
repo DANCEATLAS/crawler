@@ -93,7 +93,9 @@ def _few(lessons, studies, key, n, width=120):
 
 GRADES_SAY = ("What stands behind what this file states, subject by subject. One kind of grade only: whether a second kind of source says the same of the dance. "
               "It does not say that a statement teaches well, may be taught, or is safe for a body, and no person who dances has confirmed anything. "
-              "held: two kinds of source say the same. otherwise: a second kind says otherwise (a flag to look at: another community's way, a stage version, another dance, or a mistake). "
+              "held: two kinds of source say the same specific thing, one that would not be true of most dances. general: two kinds agree, in words that fit many dances "
+              "(upright, soft knees, steps to the side): it does not tell this dance from another. otherwise: a second kind says otherwise (a flag to look at: another community's "
+              "way, a stage version, another dance, or a mistake). "
               "read: two kinds were set side by side and neither confirms the other. not_compared: two kinds speak and nothing has compared them yet. one: one kind of source speaks.")
 GRADED_FIELDS = {"steps": ["core.basic_steps"], "count": ["core.counted_steps_from_lessons"], "tempo": ["core.tempo"], "mistakes": ["core.avoid", "teach.what_goes_wrong"], "occasion": ["care.where_it_belongs"]}
 
@@ -104,16 +106,17 @@ def grades_of(e, read=None):
     the words each kind used. None when the dossier does not know the dance."""
     if not e:
         return None
-    out, n = {}, {"held": 0, "otherwise": 0, "read": 0, "not_compared": 0, "one": 0}
-    compared, other = e.get("compared") or {}, set(e.get("a_second_kind_says_otherwise") or [])
+    out, n = {}, {"held": 0, "general": 0, "otherwise": 0, "read": 0, "not_compared": 0, "one": 0}
+    compared, other, general = e.get("compared") or {}, set(e.get("a_second_kind_says_otherwise") or []), set(e.get("agree_in_general_words") or [])
     for subject, kinds in (e.get("subjects") or {}).items():
         real = [k for k in kinds if k != "film_told"]              # a film whose reader had been told what the profile says is no second kind
         if not real:
             continue
-        g = "otherwise" if subject in other else "held" if compared.get(subject) is True else "read" if subject in compared else "not_compared" if len(real) >= 2 else "one"
+        g = ("otherwise" if subject in other else "held" if compared.get(subject) is True else "general" if subject in general and subject in compared
+             else "read" if subject in compared else "not_compared" if len(real) >= 2 else "one")
         row = {"grade": g, "kinds": real}
-        if g in ("held", "otherwise"):
-            want = "same" if g == "held" else "otherwise"
+        if g in ("held", "general", "otherwise"):
+            want = {"held": "same", "general": "general", "otherwise": "otherwise"}[g]
             w = next(({"first": x["a_words"], "second": x["b_words"]} for key, x in sorted((read or {}).items())
                       if key.split("|", 1)[0] == subject and x.get("verdict") == want and x.get("a_words") and x.get("b_words")), None)
             if w:
@@ -231,6 +234,7 @@ def run(root="."):
     rep.inc("with_grades", sum(1 for b in bundles.values() if b.get("grades")))
     rep.inc("with_a_subject_two_kinds_of_source_hold", sum(1 for b in bundles.values() if ((b.get("grades") or {}).get("counts") or {}).get("held")))
     rep.inc("with_a_subject_on_which_a_second_kind_says_otherwise", sum(1 for b in bundles.values() if ((b.get("grades") or {}).get("counts") or {}).get("otherwise")))
+    rep.inc("with_a_subject_on_which_two_kinds_agree_in_general_words_only", sum(1 for b in bundles.values() if ((b.get("grades") or {}).get("counts") or {}).get("general")))
     rep.inc("with_three_ways_to_open", sum(1 for b in bundles.values() if len(b["open_with"]) >= 3))
     rep.inc("with_a_moment_to_show", sum(1 for b in bundles.values() if b["show"]))
     rep.inc("with_a_moment_from_the_teachers_chapters", sum(1 for b in bundles.values() if any(m["from"] == "the teacher's chapters" for m in b["show"])))

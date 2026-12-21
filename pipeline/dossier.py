@@ -63,7 +63,7 @@ SHOWN = ("active_ready", "building", "teaching_withheld", "story_ready_teaching_
 COMPARED_BY = {"count": "crossref: teachers of different channels", "tempo": "crossref: the written tempo beside the measured one"}
 # 20 December 2026: the reader of pairs (`pipeline/pairs.py`). Two models read what two kinds of source say of one subject,
 # without the dance's name, after passing an examination of a hundred pairs with known answers. "Compared" for these
-# subjects means a pair of the dance on it was read; "held" that a second kind says the same and none says otherwise.
+# subjects means a pair of the dance on it was read; "held" that a second kind says the same specific thing and none says otherwise.
 READ_BY_PAIRS = ("occasion", "dress", "formation", "partnering", "posture", "arms", "steps", "instruments", "mistakes")
 COMPARED_BY.update({k: "pairs: two models read the two texts side by side, without the dance's name" for k in READ_BY_PAIRS if k not in COMPARED_BY})
 
@@ -145,6 +145,11 @@ def entry(rec, lessons=(), shows=(), cross=None, canon=None, texts=1, read=None)
     other = sorted(k for k, v in (read or {}).items() if "otherwise" in v)
     if other:
         out["a_second_kind_says_otherwise"] = other      # a flag for a session: another community's way, a stage version, another dance, or a mistake (the list, X1.10)
+    # 21 December 2026: two kinds agree, in words that fit many dances (upright, soft knees, steps to the side). Not 'held': on
+    # that day 3 of the reader's first 10 controls, one dance's text beside ANOTHER dance's film, came out 'same' in such words.
+    general = sorted(k for k, v in (read or {}).items() if "general" in v and "same" not in v and "otherwise" not in v)
+    if general:
+        out["agree_in_general_words"] = general
     return out
 
 
@@ -178,6 +183,7 @@ def compute(dances):
               "subjects_of_a_dance_two_kinds_or_more_speak_of": total("two_kinds_or_more"), "of_those_nothing_compares": total("two_kinds_and_nothing_compares_them"),
               "subjects_of_a_dance_whose_witnesses_are_compared": total("compared"), "of_those_held": total("held"),
               "subjects_of_a_dance_on_which_a_second_kind_says_otherwise": sum(len(e.get("a_second_kind_says_otherwise") or ()) for _, _, e in dances.values()),
+              "subjects_of_a_dance_on_which_two_kinds_agree_in_general_words_only": sum(len(e.get("agree_in_general_words") or ()) for _, _, e in dances.values()),
               "subjects_of_a_dance_one_kind_speaks_of": total("one_kind"), "subjects_of_a_dance_nothing_speaks_of": total("nothing_speaks_of_it"),
               "statements_in_words": sum(e["statements"] for _, _, e in dances.values()), "statements_in_words_held": sum(e["statements_held"] for _, _, e in dances.values())}
     return {"contract": CONTRACT,
