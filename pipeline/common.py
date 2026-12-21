@@ -405,18 +405,24 @@ class LLM:
         j = json.loads(txt)
         return j["choices"][0]["message"]["content"]
 
-    def _gemini(self, model, system, user, temperature=0.2, max_tokens=4000, image_b64=None, timeout=300, strong=False, video_url=None, video_seconds=480, video_start=0):
+    def _gemini(self, model, system, user, temperature=0.2, max_tokens=4000, image_b64=None, timeout=300, strong=False, video_url=None, video_seconds=480, video_start=0,
+                video_fps=None, video_detail=False):
         parts = [{"text": user}]
         if image_b64:
             # the picture's kind is told from its first bytes: a PNG or WebP sent under the name of a JPEG is not always read
             kind = "image/png" if image_b64.startswith("iVBORw0K") else "image/webp" if image_b64.startswith("UklGR") else "image/jpeg"
             parts.append({"inline_data": {"mime_type": kind, "data": image_b64}})
         if video_url:
-            # a public YouTube URL is read by Gemini itself (nothing is downloaded here); video_seconds of it from video_start, low resolution
-            parts.append({"file_data": {"file_uri": video_url},
-                          "video_metadata": {"start_offset": f"{int(video_start)}s", "end_offset": f"{int(video_start) + int(video_seconds)}s"}})
+            # a public YouTube URL is read by Gemini itself (nothing is downloaded here); video_seconds of it from video_start, low resolution.
+            # 21 December 2026: the service shows a model ONE frame a second unless told otherwise, and at low resolution a frame is 66 tokens.
+            # A step is hardly on such a film. video_fps asks for more frames a second and video_detail for the full frame (258 tokens):
+            # for a short window only, since every frame is paid for in tokens (pipeline/deepwatch.py)
+            meta = {"start_offset": f"{int(video_start)}s", "end_offset": f"{int(video_start) + int(video_seconds)}s"}
+            if video_fps:
+                meta["fps"] = float(video_fps)
+            parts.append({"file_data": {"file_uri": video_url}, "video_metadata": meta})
         gen = {"temperature": temperature, "maxOutputTokens": max_tokens, "responseMimeType": "application/json"}
-        if video_url:
+        if video_url and not video_detail:
             gen["mediaResolution"] = "MEDIA_RESOLUTION_LOW"
         # Bound the "thinking" phase: unbounded thinking is what made 12-item judge calls exceed the socket timeout.
         # Models that reject the field (or a zero budget) are remembered and called without it.
@@ -575,7 +581,7 @@ class LLM:
         return []
 
     def json(self, system, user, strong=False, temperature=0.2, max_tokens=4000, image_b64=None, prefer=None, video_url=None, video_seconds=480,
-             video_start=0, avoid=None):
+             video_start=0, avoid=None, video_fps=None, video_detail=False):
         """Return parsed JSON from the first provider/model that works. None if all fail.
         video_url: a public YouTube URL to be watched (Gemini only; OpenAI models are skipped for that call); video_seconds of
         it are supplied, from video_start. avoid: models this question must not go to (a second, independent reading).
@@ -607,7 +613,8 @@ class LLM:
                         t0 = time.time()
                         txt = (self._openai(model, system, user, temperature, max_tokens, image_b64, timeout) if prov == "openai"
                                else self._gemini(model, system, user, temperature, max_tokens, image_b64, timeout, strong, video_url, video_seconds,
-                                                 **({"video_start": video_start} if video_start else {})))
+                                                 **dict({"video_start": video_start} if video_start else {},
+                                                        **({"video_fps": video_fps, "video_detail": video_detail} if (video_fps or video_detail) else {}))))
                         out = self.parse_json(txt)
                         self.strikes[model] = self._busy[model] = self._unusable[model] = 0
                         self.last_model = model
