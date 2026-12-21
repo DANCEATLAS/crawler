@@ -760,3 +760,31 @@ WHEN DONE
 On the built preview report: what /style/no-such-dance-xyz shows and its page title; that /style/hustle is unchanged; what a retired slug does; and what the Atlas page shows before the index arrives (slow the network down to see it) and after.
 ```
 
+## Batch 11 — the message
+
+Prepared on 21 December 2026 and **not sent**: it changes the public site, and waits for the owner's yes. Found that day by opening the site as a visitor (`VULNERABILITIES.md`, J47). It is small enough for the free build credits of one day (five on a fresh day); the 2.70 top-up credits stay untouched. After it: the same four pages ten times each on the built preview, then on the published site.
+
+```
+BATCH 11 — A DANCE PAGE MUST NOT FALL BECAUSE OF ITS VIDEO. Read the Project instructions first. Do exactly this and nothing else. If something is unclear, take the simplest reading and tell me what you chose; do not ask.
+
+WHAT A VISITOR SEES TODAY
+On the published site, on 21 December 2026, a dance page (/style/<slug>) was opened directly and watched for nine seconds, 28 times over 22 dances. 7 times the whole page was replaced by the route's error message ("This page could not be loaded just now."): /style/tango 4 times of 7, and /style/bossa-nova, /style/flamenco and /style/syrtos once each. The data had arrived each time (index.json and the dance's own file answered 200).
+
+WHAT WAS MEASURED
+The page first renders whole, with two iframes of class "card-video" (on /style/tango their ids are "yt-tango" and "yt-candombe": this dance and the next card). About one second later both iframes are gone from the document. About five seconds after the page opened React throws: NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node. The parent is the DIV of class "card-hero". The child is the IFRAME of class "card-video" with id "yt-candombe", which at that moment has no parent.
+
+THE CAUSE, READ IN THE BUILT CODE
+In the card's hero video (the component that builds the id `yt-${id}`), React renders the iframe, and an effect wraps it with the YouTube IFrame API: new YT.Player(thatId, ...). The effect's cleanup calls player.destroy(). destroy() takes the iframe out of the document, but the iframe is React's. When the effect runs again the iframe is no longer there, no video ever plays, the four-second fallback timer sets the failure state, React tries to remove the iframe it still holds, and throws. The route's error boundary then takes the whole page.
+
+THE REPAIR
+1. A player that wraps an iframe React rendered is never destroyed. In that cleanup, in place of destroy(): stop the video inside try/catch (player.stopVideo?.()), clear the timer, and drop the reference. Take nothing out of the document by hand: only React removes what React rendered.
+2. If the API's player has to be made again for the same iframe (the card becomes the active one again), make it only when document.getElementById(thatId) finds the iframe.
+3. Whatever happens inside the video (the API does not load, the video cannot be embedded, a timer fires late), the rest of the dance page stays. Put an error boundary around the hero video alone; its fallback is the card's present still image. The route's error boundary remains for everything else.
+4. If the cards on Home, in the Atlas and on /viral share this component, the one repair covers them. Do not change what the video looks like, when it plays, or the fallback to the still image after four seconds.
+
+RULES
+Read-only. No new npm dependency, no backend, no analytics. This batch changes how one component lets go of its player, not what any page shows. Check the result on the built preview (https://preview--dancingatlas.lovable.app), not only on the dev server.
+
+WHEN DONE
+On the built preview open /style/tango, /style/flamenco, /style/bossa-nova and /style/syrtos ten times each, wait ten seconds each time, and report how many times the error message appeared (it must be none) and whether the console shows any removeChild error. Report also that the video still plays where it played before, and that going to the next card and back does not break the page.
+```

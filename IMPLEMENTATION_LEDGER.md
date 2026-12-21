@@ -1157,3 +1157,17 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Written:** `pipeline_state/atlas_questions.json`, the first list: 46 questions in seven families, each of one source at a time, with the kinds of source that can answer it and, for 33 of them, the answers to choose from; one open question at its end. `pipeline/sheet.py` holds the list to its rules (between 30 and 80 questions; every subject the dossier counts is asked about; no question nobody can answer; "cannot tell" is always allowed and never listed). **No stage was built** (the list, X15.9): a question is tried on sources before it is asked every night.
 
 **Not done:** the trial. 528 tests.
+
+## 21 December 2026, afternoon: a second reader; two limits mended (pull request 119)
+
+**The owner, 12:42** (message 161; in full in `PRODUCT_VISION.md`): will it be helpful that another Claude chat would test all the platforms we work on, the project's aims and the potential to achieve them; if yes, the biggest overview and analysis it can generate, into the idea and its current mechanism.
+
+**Done.** A second reader was started on its own copy of the public repository, read only, with a brief that kept the builder's conclusions out (`CLEAN_READER.md` keeps the next version). It worked forty minutes. A session then counted again in the files the twelve things it named first: all twelve stand, two with a figure a little different (`INTELLIGENCE_PICTURE.md`, "A second reader"). Meanwhile the session opened the site as a visitor: a dance's page fell 7 times in 28.
+
+**Entered:** seven holes, J42 to J48 (`VULNERABILITIES.md`); open item 55 with the order of the mends (`LEDGER.md`); the list: X8.4.4 with two lines beneath it, D5.1, L1.12.9, X13.1, C7.1, A11.21; three lines of the owner's limits lowered from "kept" to "in part" (O14.10, O14.19, O14.20).
+
+**Mended that day.** The owner's address is out of `HANDOFF_V32.md`. The outside downloader is closed in `crawler.py`, `pipeline/teaching.py` and `pipeline/hero_qc.py`, and neither workflow installs it. `pipeline/test_limits.py` reads the repository itself at the night's first step: no code and no workflow names a downloader, the closed lanes start no program even where one is installed, and no record or file of code holds an address. The ledger's sentence on the study of exercise and depression says what the paper says (5 trials of dance, 107 people). The typed "48 pairs" of doubles is replaced by the count.
+
+**Written and not sent:** batch 11 for the window (`LOVABLE_BATCHES.md`): the repair of the page that falls. It waits for the owner's yes.
+
+**Not done:** everything else in open item 55. The learners' comments and a stranger's contact still stand in public files; the rule about the sacred is not mended; the doubles are not merged; the writer's contract is unchanged. 532 tests.
