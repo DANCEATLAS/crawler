@@ -154,6 +154,7 @@ All of it is GitHub work, tested, merged by pull request, no model calls, no cos
 | 23 Nov | B The mentor in Hebrew (`/mentor?lang=he`) | 5.60 (4.19 + 1.41) | 1.50 (4.20 in all, shown by Lovable at 12:35) | Sent at 12:14. Part of the way through, Lovable paused it with its notice "Your credits may run out before your next refill": the same credits pay for running apps, and the other project's running costs made the forecast. The owner was asked whether to continue at once or on the next day's free credits and answered "do what is right for the project"; "Keep working" at 12:31 finished it for 1.41 more, inside the expiring credits. The browser disconnected at 12:36, so the check was made on 24 November, on the built preview against `site.json` and `bdf_teaching_system.json`: of the 55 fixed words of `pages.mentor_he`, 47 are on the page as it loads, five more appear in an opened rule and an opened research note, two are the labels of the 29 dots (15 and 14), and one shows only when the file cannot be loaded; in Hebrew: the 29 rules, the 6 themes, the 10 cards of "When a learner struggles", the 6 moments, the 9 feelings, the 4 headings of belief, the 6 cards about a person; `dir="rtl"`, `lang="he"`, body 18 px, no sideways scroll; an English example sits left to right, aligned left; the links of the in-page index keep `?lang=he`; the switch marks the current reading; `?lang=fr` reads as English; `/mentor` is as before (its H1, its first rule, 29 rules); the links in the text of `/machine`, `/research` and `/vision` lead to the Hebrew reading (the top and bottom bars are unchanged, as asked); the home page, `/atlas` and `/style/hustle` with its details open are unchanged. | 24 Nov 10:19; live `/mentor?lang=he` reads Hebrew (H1, 7 sections, 29 rules), `/mentor` English |
 | 24 Nov | (before the day's batch) | | 1.48 (4.18 in all, and the day's 5 free credits: 9.18 shown at 10:15) | 0.02 less than at 12:35 the day before: the other project's drain is down from about 1.3 credits a day to almost nothing. | |
 | 24 Nov | 10 Two small truths: an unknown dance address says so; no old grouping on a first visit | 3.30 | 1.48 (balance page, 10:33: 4.18 in all and 1.7 of the day's free credits; the day's free credits paid for the batch) | 3 min 17 s. Lovable's own check ran on its machine (the built preview asks its browser to sign in). On the built preview: `/style/no-such-dance-xyz` shows the loading state and then "This dance is not in the atlas", the lead, "Back to the Atlas" (to `/atlas`) and "Search the atlas", which opens the site's search; the page title is "Not in the atlas — Dancing Atlas"; `/style/adowa-dance` still redirects to `/style/adowa`; `/style/hustle` with its details open is unchanged (the same 20,230 characters). A first visit, with the browser's stored copy of the library deleted and the page's text read every 20 ms: `/atlas`, `/flags` and `/tree` show "Reading the atlas…" and then the groups of the index ("1300 DANCES · 154 COUNTRIES", 154 flags, the tree); nothing of the bundled copy in between. | 10:29; live: the unknown address and a first visit to `/atlas` read the same; the home page still shows "41 dances ready to activate" |
+| 21 Dec | 11 A dance page must not fall because of its video (found by opening the site as a visitor; sent with the owner's yes) | 1.00 | 2.70 top-up untouched (6.70 shown at 14:35: the top-up and 4.00 of the day's free five) | Under two minutes. On the built preview: the new code stops the film and destroys nothing; the four pages that fell opened 13 times, none fell | 14:40; live: 8 times, none fell |
 
 **The other drain on the expiring credits, found and stopped on 23 November.** Between the evening of 21 November and the morning of 23 November the expiring line fell from 19.2 to 16.6 with no batch sent. The usage page showed why: another project in the same Lovable workspace was charged about 1.3 "Run" credits every day (its database server kept awake by scheduled jobs, one of them every minute). The owner said that project should not cost; its ten scheduled jobs were paused (not deleted; each can be enabled again). Dance Atlas itself has no running cost: it has no backend. Of the 90.9 expiring credits, 86.8 have gone into Dance Atlas batches, 2.6 into that project's running costs, and 1.50 were left at 12:35 on 23 November.
 
@@ -762,7 +763,7 @@ On the built preview report: what /style/no-such-dance-xyz shows and its page ti
 
 ## Batch 11 — the message
 
-Prepared on 21 December 2026 and **not sent**: it changes the public site, and waits for the owner's yes. Found that day by opening the site as a visitor (`VULNERABILITIES.md`, J47). It is small enough for the free build credits of one day (five on a fresh day); the 2.70 top-up credits stay untouched. After it: the same four pages ten times each on the built preview, then on the published site.
+Prepared on 21 December 2026 in the long form that follows first; it changes the public site, and waited for the owner's yes, which came at 14:26. Found that day by opening the site as a visitor (`VULNERABILITIES.md`, J47). It is small enough for the free build credits of one day (five on a fresh day); the 2.70 top-up credits stay untouched. After it: the same four pages ten times each on the built preview, then on the published site.
 
 ```
 BATCH 11 — A DANCE PAGE MUST NOT FALL BECAUSE OF ITS VIDEO. Read the Project instructions first. Do exactly this and nothing else. If something is unclear, take the simplest reading and tell me what you chose; do not ask.
@@ -787,4 +788,30 @@ Read-only. No new npm dependency, no backend, no analytics. This batch changes h
 
 WHEN DONE
 On the built preview open /style/tango, /style/flamenco, /style/bossa-nova and /style/syrtos ten times each, wait ten seconds each time, and report how many times the error message appeared (it must be none) and whether the console shows any removeChild error. Report also that the video still plays where it played before, and that going to the next card and back does not break the page.
+```
+
+**Sent on 21 December 2026 at 14:31 (the owner's time), with his yes, in a shorter form** (below, "as sent": the checks were left to the session, so that the message would stay inside the day's free credits). Lovable changed `src/routes/style.$id.tsx` only. **Cost: 1.00 credit** (the balance went from 7.70 to 6.70: of the day's free five; the 2.70 top-up credits are untouched). **Checked on the built preview:** the new build's code for the film no longer calls `destroy` and calls `stopVideo`; `/style/tango` six times, `/style/flamenco`, `/style/bossa-nova` and `/style/syrtos` twice each and `/style/salsa` once, each watched nine seconds: none fell, and the salsa page still holds its two frames of film. **Published at 14:40.** **Checked on the published site:** the same new code; tango four times, bossa nova twice, flamenco and syrtos once: none fell. Before the repair the same four pages had fallen 7 times in 10.
+
+### Batch 11 — as sent
+
+```
+BATCH 11 — A DANCE PAGE MUST NOT FALL BECAUSE OF ITS VIDEO. Read the Project instructions first. Do exactly this and nothing else. Keep it small: one component. If something is unclear, take the simplest reading and tell me what you chose; do not ask.
+
+WHAT A VISITOR SEES TODAY
+On the published site a dance page (/style/<slug>), opened directly and watched for nine seconds, was replaced 7 times in 28 by the route's error message ("This page could not be loaded just now."): /style/tango 4 times of 7. The data had arrived each time.
+
+THE CAUSE, READ IN THE BUILT CODE
+In the card's hero video (the component that builds the id yt-${id} and renders an iframe of class "card-video"), React renders the iframe, and an effect wraps it with the YouTube IFrame API: new YT.Player(thatId, ...). The effect's cleanup calls player.destroy(). destroy() takes the iframe out of the document, but the iframe is React's. When the effect runs again the iframe is gone, no video plays, the four-second fallback timer sets the failure state, React tries to remove the iframe it still holds, and throws: NotFoundError: Failed to execute 'removeChild' on 'Node'. The route's error boundary then takes the whole page.
+
+THE REPAIR
+1. A player that wraps an iframe React rendered is never destroyed. In that cleanup, in place of destroy(): stop the video inside try/catch (player.stopVideo?.()), clear the timer, and drop the reference. Take nothing out of the document by hand: only React removes what React rendered.
+2. If the player has to be made again for the same iframe, make it only when document.getElementById(thatId) finds the iframe.
+3. Put an error boundary around the hero video alone; its fallback is the card's present still image. Whatever happens inside the video, the rest of the dance page stays.
+Do not change what the video looks like, when it plays, or the fallback to the still image after four seconds.
+
+RULES
+Read-only. No new npm dependency, no backend, no analytics. Change this one component and nothing else. Do not run long checks: the result will be checked from outside, on the built preview.
+
+WHEN DONE
+Say in three lines which file changed and what the cleanup does now.
 ```

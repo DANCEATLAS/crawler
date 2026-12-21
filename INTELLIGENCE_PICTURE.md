@@ -284,6 +284,51 @@ Nobody was found who joins the halves: the clips people post, coded on one sheet
 
 **Where the brief was blind** (the reader's own last part). It called the code "standard library only" while the night installed a downloader. Its map left out the two platforms the knowledge comes from, Wikipedia and YouTube. It handed over the owner's limits as fixed walls, and three of the deepest findings press on those walls. And the owner's words reached the reader already translated and shortened by the builder. The next version of the brief gives no map.
 
+## Seeing the movement (21 December 2026, afternoon)
+
+**The owner, that day, 14:26** (in full in `PRODUCT_VISION.md`): "make sure videos are learned deeply"; "most of the dancing insight is from analyzing movement or mimicking"; "can this be now happening? or just save dif videos based on te crowd wisdom analysis"; and the same of music: its rights, and the best of it found.
+
+This section is what one session read that afternoon. Each work is named so that it can be read again; the papers were read as the summaries a search returned and no further, and the two pages of rules through a reader's summary of a stored copy.
+
+### What the machine did until that day
+
+A lesson's reader was shown the first eight minutes of a film, one frame a second, at low detail, and wrote a name and a line for each step: 2,847 steps for 1,007 lessons. A film of a performance was read once, five minutes of it, in general words. Nothing measured a movement, and nobody compared a reading with the screen (`VULNERABILITIES.md`, J49).
+
+### What the model service allows (its page on films, a copy stored on 2 November 2026)
+
+- A film is sampled at one frame a second unless more is asked for; a caller may ask for more frames a second, and for a part of the film by its seconds. The page says the default "may miss details in videos with rapid motion".
+- A frame is 66 tokens at low detail and 258 otherwise; sound is 32 tokens a second. So twenty-four seconds at eight frames a second in full detail is some fifty thousand tokens: a short window, not a lesson.
+- A public film of the video service may be handed over by its address: in preview, free, and on the free tier up to eight hours of film a day.
+- Some models, the machine's first free one among them, may be told to go through a long film by themselves, choosing where to look closely. Asking for more frames and for a part of the film works only without that.
+
+### What research says such a reader can do
+
+- Readers of this kind "perform poorly in understanding fine-grained motions" (MotionBench, 2025).
+- Set to judge movement, they agree with experts on coarse things and break down on which part of the body does what: agreement 0.70 against 0.10 (NextMotionQA, June 2026).
+
+So more frames may help and may not: the trial of close watching measures it on our own lessons before anything is built on it.
+
+### What numbers can be had
+
+- From one camera, the body's joints are found to within centimetres; the faults are jitter, feet that slide and movement no body makes (a paper of CVPR 2026 on natural motion from one camera).
+- The feet are the weak part: such readers "often fail to capture fine-grained articulations, especially in the feet" (FootMR, 3DV 2026). One work of May 2026 is on dance alone (DanceHMR).
+- The newest run as the film plays, on a strong graphics card (TokCap, December 2026: 52 frames a second). An older, lighter open reader of joints runs on any machine and in a browser; that is the one the free machine can carry.
+
+### What the rules allow (the video service's developer policies, a copy stored on 20 December 2026)
+
+No copy of a film is kept and its sound is not separated from its picture. Data taken through the interface is kept thirty days, then refreshed or deleted, and no new figure is made from it: a score built on likes or views is the page's own example. Nothing is taken by any way but the interface (`VULNERABILITIES.md`, J50).
+
+### What follows
+
+1. **Words from the service's films, numbers from free films.** The films people learn from stay where they are: the service's own model watches them, and BDF can show them in the service's own player at the right second. A movement can be measured only on a film that may be copied: 434 in the library carry an open licence on the open media archive.
+2. **A measure answers the list of questions.** Steps a minute, the rise and fall, the travel, where the arms are, how far the knees bend: these are answers to the body's questions of `pipeline_state/atlas_questions.json`, given by a coder that reads no words.
+3. **Mimicking, in the product, is the learner's own body.** The reader of joints that runs on the free machine also runs on a learner's device, sees nobody but the learner, and sends nothing away. What it needs beside it is the count of the step, which is what (1) and (2) are for.
+4. **The best lessons are chosen by what is in them,** not by a score made from learners' words.
+
+### Music, the same afternoon
+
+The doors of 1 December stand (`MUSIC_STRATEGY.md`). What changed outside, as a review of December 2026 puts it: "The model race turned into a rights race". Makers that say they trained on licensed music now sell songs with the right to use them in trade; two of the large record companies are still in court with the best-known maker; and an open model under a free licence, which the strategy named as the first candidate, has grown (its makers' card says it learned from licensed, free and machine-made music and that what it makes may be used in trade; nobody outside can check the card). None of this opens the door to the real recordings as a soundtrack: that is still a licence, and money.
+
 ## The map of places (19 December 2026)
 
 The owner, that day: "absolute control that you command all the available sources that have information in them, and that you know how to take the information out of all these sources".
