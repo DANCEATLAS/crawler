@@ -1,6 +1,6 @@
 # Gwoka — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -335,10 +335,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-and-2 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 1 et 2; demi-pointe; le pied bien  plat; ecoutez bien; on fait a
+Cues: 1 et 2; demi-pointe; le pied bien  plat; just keep moving; keep it going; ecoutez bien; on fait a
 Common mistakes the studied teachers name: lâcher le corps trop pour le coup
 
 Sources (5): https://en.wikipedia.org/wiki/Gwo_ka; https://www.wikidata.org/wiki/Q2915789; https://fr.wikipedia.org/wiki/Gwoka; https://es.wikipedia.org/wiki/Gwoka; https://ich.unesco.org/en/RL/00991

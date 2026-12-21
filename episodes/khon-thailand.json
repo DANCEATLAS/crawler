@@ -2,7 +2,7 @@
  "slug": "khon-thailand",
  "name": "Khon",
  "pack_version": "e2",
- "built_at": "2026-12-20T17:43:29Z",
+ "built_at": "2026-12-21T22:13:55Z",
  "researched_at": "2026-12-17T16:28:25Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -325,7 +325,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation"
+      "Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation",
+      "Teachers of this dance warn against: using hands to push off the floor when rising from a kneeling position"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -474,7 +475,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation"
+      "Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation",
+      "Teachers of this dance warn against: using hands to push off the floor when rising from a kneeling position"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -621,7 +623,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation"
+      "Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation",
+      "Teachers of this dance warn against: using hands to push off the floor when rising from a kneeling position"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -854,8 +857,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -866,11 +869,16 @@
    "2",
    "1 2 3 4"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "using hands to push off the floor when rising from a kneeling position"
+  ],
   "segment_order": [
    "intro",
    "breakdown",
-   "recap"
+   "full_demo",
+   "follow_along",
+   "recap",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -894,6 +902,26 @@
     "description": "Footwork and stepping posture for moving forward"
    },
    {
+    "name": "Khuk Khao",
+    "counts": "1",
+    "description": "Kneeling position with hands on knees."
+   },
+   {
+    "name": "Kao Tao Khwa",
+    "counts": "2",
+    "description": "Stepping forward with the right foot while kneeling."
+   },
+   {
+    "name": "Luk Khuen Yuen",
+    "counts": "3",
+    "description": "Standing up from a kneeling position."
+   },
+   {
+    "name": "Tang Liam",
+    "counts": "4",
+    "description": "Setting the posture with feet apart and knees bent."
+   },
+   {
     "name": "ย่องสะเอเ",
     "counts": "",
     "description": "Basic monkey stance with lower body bent and hands positioned."
@@ -902,21 +930,6 @@
     "name": "กระโดดลงวง",
     "counts": "",
     "description": "Jumping down backward movement starting from left leg."
-   },
-   {
-    "name": "กระที่บฟันกระบิล",
-    "counts": "",
-    "description": "Stomping foot next to the other with hand movement."
-   },
-   {
-    "name": "กระที่บกลับ",
-    "counts": "",
-    "description": "Alternating stomping movement with body rotation."
-   },
-   {
-    "name": "เลาะโละ",
-    "counts": "",
-    "description": "Transition movement between stances using toe taps."
    }
   ]
  },
@@ -936,6 +949,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "d92ecbe5b592f49c445177854cd630d0e2146ba9e746d7fb1bdbe12bb6a8150f",
+ "input_fingerprint": "e735c735d086d999cafc01e3bc49cc6293c347ddd897d0525688f47f7c0deaf3",
  "hero_checked": "pass"
 }

@@ -1,0 +1,198 @@
+{
+ "slug": "sarabande-spain",
+ "version": 4,
+ "fingerprint": "f3f95d74d6ede779",
+ "asked_at": "2026-12-21T22:23:33Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sarabande",
+   "kind": "encyclopedia",
+   "chars": 4674
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Zarabanda",
+   "kind": "encyclopedia",
+   "chars": 7051
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Sarabande",
+   "kind": "encyclopedia",
+   "chars": 5907
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Sarabanda",
+   "kind": "encyclopedia",
+   "chars": 2141
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Sarabande",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://archive.org/details/danceman068",
+   "kind": "book",
+   "chars": 1099
+  },
+  {
+   "url": "https://archive.org/details/histoireanecdot00unkngoog",
+   "kind": "book",
+   "chars": 1096
+  },
+  {
+   "url": "https://archive.org/details/miniaturesforpia00godo",
+   "kind": "book",
+   "chars": 3097
+  },
+  {
+   "url": "https://doi.org/10.56620/2587-9731-2023-3-009-025",
+   "kind": "study",
+   "chars": 1382,
+   "index": "doaj",
+   "title": "On the Role of the ‘‘Passionate’’ Rhythms of French Poetry of the 17th and Early 18th Centuries in the Genres of the chanson à danser and the danse chantée"
+  },
+  {
+   "url": "https://hal.sorbonne-universite.fr/hal-04018235v1",
+   "kind": "study",
+   "chars": 1271,
+   "index": "hal",
+   "title": "L’affaire du diable. La danse dans la controverse espagnole sur les spectacles"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The sarabande was banned in Spain in 1583 under severe penalties.",
+   "stands_on": "https://es.wikipedia.org/wiki/Zarabanda",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Punishment for dancing the zarabanda in 1583 included 200 lashes and six years in galleys for men.",
+   "stands_on": "https://es.wikipedia.org/wiki/Zarabanda",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Juan de Mariana described the dance as loose in words and ugly in motions in his 1609 treatise.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sarabande",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Sarabande",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Elle est « si lascive dans ses paroles, si impudique dans ses mouvements qu’elle suffit à enflammer même les personnes les plus honnêtes » (Juan de Mariana, Tratado contra los juegos publicos, 1609)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is mentioned as early as 1539 in Central America.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sarabande",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Sarabanda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Uma dança chamada \"zarabanda\" é mencionada pela primeira vez em 1539 em América Central no poema 'Vida e tempo de Maricastaña', escrito em Panamá por Fernando de Guzmán Mejía."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In France, the sarabande became a slow court dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sarabande",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Sarabanda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se espalhou para Itália no século XVII, e para França, onde se tornou uma dança de corte lenta."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Baroque suites typically placed the sarabande as the third movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sarabande",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Sarabanda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Vários músicos do Barroco do século XVIII escreveram suites em formulário binário que normalmente incluíam uma sarabanda como o terceiro dos quatro movimentos."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 11,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 11,
+  "same": 4,
+  "otherwise": 0,
+  "part": 4,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Sarabande",
+   "quote": "Elle peut être chantée et ses paroles lascives ont même conduit à son interdiction temporaire par Philippe II (1583).",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Sarabande",
+   "quote": "1583 wurde die Sarabanda in Spanien durch Philipp II. aufgrund ihres wilden und skandalösen Charakters verboten",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Zarabanda",
+   "quote": "Y Juan de Mariana, comentó alrededor de 1609: «solo quiero decir que entre las otras invenciones ha salido estos años un baile y cantar tan lascivo en las palabras, tan feo en los meneos, que basta para pegar fuego aun á las personas muy ho",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Zarabanda",
+   "quote": "La supuesta referencia a la zarabanda en Panamá en 1539​​deriva de una errata repetida durante más de un siglo.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Sarabande",
+   "quote": "In Frankreich und Deutschland deutlich langsamere. Mit Allemande, Courante und Gigue wurde die Sarabande zum Bestandteil der barocken Instrumentalsuite.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Sarabande",
+   "quote": "Mit Allemande, Courante und Gigue wurde die Sarabande zum Bestandteil der barocken Instrumentalsuite.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 1,
+  "eric": 0
+ }
+}

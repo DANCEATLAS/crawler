@@ -1,8 +1,8 @@
 {
  "slug": "yangko",
  "version": 4,
- "fingerprint": "fc930c25e1bb42c5",
- "asked_at": "2026-12-20T17:47:07Z",
+ "fingerprint": "723ee0a6825ef6ba",
+ "asked_at": "2026-12-21T22:16:32Z",
  "human_verified": false,
  "read_against": [
   {
@@ -44,7 +44,7 @@
  ],
  "not_fetched": [],
  "control": {
-  "how": "a statement of another dance",
+  "how": "a statement of this dance with its year changed",
   "came_out": "not stated by any source"
  },
  "readers": [
@@ -53,7 +53,7 @@
  ],
  "statements": [
   {
-   "text": "Yangko originated in the Song dynasty as Village Music.",
+   "text": "Yangko evolved from a Song dynasty dance form known as Village Music.",
    "stands_on": "https://en.wikipedia.org/wiki/Yangge",
    "said_too": [
     {
@@ -66,55 +66,68 @@
    "said_otherwise": []
   },
   {
-   "text": "The dance was simplified by the CCP into a specific four-step pattern.",
+   "text": "The dance is particularly favored by older people who gather in evening street sessions.",
    "stands_on": "https://en.wikipedia.org/wiki/Yangge",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The leader of the dance is known as the Umbrella Head.",
+   "text": "During the 1940s, the Chinese Communist Party reformed yangko into a simplified step sequence.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yangge",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The two primary structural formats of the dance are ground yangko and stilt yangko.",
    "stands_on": "https://en.wikipedia.org/wiki/Yangge",
    "said_too": [
     {
      "source": "https://fr.wikipedia.org/wiki/Yangge",
      "kind": "encyclopedia",
      "the_same_encyclopedia": true,
-     "quote": "La troupe de danse est dirigée par un danseur dirigeant connu sous le nom de santou (tête de parapluie)"
+     "quote": "Il existe deux types principaux de yangge. L'un est le Yangge sur Échasses, qui est exécuté sur des échasses, l'autre est le Yangge au Sol qui est plus courant et est exécuté sans échasses."
     }
    ],
    "said_otherwise": []
   },
   {
-   "text": "The dance is particularly popular among older people in cities and countryside.",
-   "stands_on": "https://fr.wikipedia.org/wiki/Yangge",
-   "said_too": [],
-   "said_otherwise": []
-  },
-  {
-   "text": "Struggle Yangko prohibited male performers from dressing as women.",
+   "text": "Guzi yangge in Shandong assigns dancers to five distinct functional roles.",
    "stands_on": "https://en.wikipedia.org/wiki/Yangge",
    "said_too": [
     {
      "source": "https://fr.wikipedia.org/wiki/Yangge",
      "kind": "encyclopedia",
      "the_same_encyclopedia": true,
-     "quote": "En fait, la danse limite la liberté artistique et l'improvisation avec des directives spécifiques auxquelles la danse doit adhérer, notamment : l'interdiction pour les artistes masculins de s'habiller en femmes"
+     "quote": "Dans le yangge guzi, chaque danseur joue l'un de cinq rôles - « Parapluie », « Tambour », « Bâton », « Fleur » ou « Clown » - les trois premiers sont nommés d'après les accessoires que tient le danseur, tandis que le quatrième fait référence à une femme danseuse."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Manchurian Yangge movements reflect traditional horse-riding and archery traditions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Yangge",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Yangge",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les interprètes du yangge mandchou dans le nord-est de la Chine portent généralement des vêtements mandchous traditionnels de la région. Le mouvement est libre et rapide, imitant la valeur d'une tribu excellant dans l'équitation et le tir."
     }
    ],
    "said_otherwise": []
   }
  ],
  "tally": {
-  "offered": 6,
+  "offered": 7,
   "names_nothing": 0,
   "from_its_own_source": 0,
   "not_in_the_source": 0,
   "reached_the_second_reader": 7,
-  "same": 3,
+  "same": 4,
   "otherwise": 0,
-  "part": 2,
-  "no": 0,
-  "the_two_differed": 1,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
   "not_judged": 0,
   "in_the_same_words": 0
  },
@@ -122,20 +135,14 @@
   {
    "statement": 1,
    "source": "https://fr.wikipedia.org/wiki/Yangge",
-   "quote": "La danse est simplifiée en une figure de trois pas rapides en avant, suivi d'un pas en arrière et d'une pause, avant répétition de la série.",
-   "why": "the two readers differed"
-  },
-  {
-   "statement": 3,
-   "source": "https://en.wikipedia.org/wiki/Yangge",
-   "quote": "It is especially popular among older people.",
+   "quote": "Il est très apprécié dans les campagnes et les villes du nord de la Chine, en particulier par les personnes âgées, et est l'une des formes les plus représentatives des arts populaires. Des foules de gens sortent dans la rue le soir et danse",
    "why": "part"
   },
   {
-   "statement": 3,
+   "statement": 1,
    "source": "https://doi.org/10.3389/fphys.2026.1785406",
    "quote": "To investigate the immediate effects of different cold environments on heart rate variability (HRV), surface electromyography (sEMG), and balance in older adults Yangko dance (a traditional Chinese folk dance) participants",
-   "why": "part"
+   "why": "no"
   }
  ],
  "verdict": "read",

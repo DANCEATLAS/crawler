@@ -1,6 +1,6 @@
 # Haitian dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-20 · judge 8.75 · 6/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-21 · judge 8.75 · 6/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Haitian dance master with deep cultural roots and teaching experience
@@ -115,7 +115,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
+Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
 Counting: count the Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs

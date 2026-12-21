@@ -505,6 +505,30 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-20"
+  },
+  {
+   "id": "N15.m1",
+   "parent": "N15",
+   "text": "Self-tuning pipeline budgets and watchdog mechanisms restart dropped runs automatically and adjust processing parameters.",
+   "why": "The document details pipeline/health.py managing self-tuning budgets in tuning.json and watchdog.yml restarting dropped daily runs.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21",
+   "from": "HANDOFF_V32.md"
+  },
+  {
+   "id": "A10.m1",
+   "parent": "A10",
+   "text": "Episode packs are generated for published profiles providing structured scenes, narration, music briefs, and visual guidelines.",
+   "why": "The document introduces pipeline/episodes.py building episode packs per published profile with scenes, narration, and briefs.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21",
+   "from": "HANDOFF_V32.md"
   }
  ],
  "ties": [
@@ -1437,6 +1461,78 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-20"
+  },
+  {
+   "line": "X1.13.9",
+   "asks": "How are dance artists chosen across twelve languages without creating bias?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21"
+  },
+  {
+   "line": "X1.13.9",
+   "asks": "What happens when external questions contradict the encyclopedia's core witness?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21"
+  },
+  {
+   "line": "X1.11",
+   "asks": "How are dances with only one witness stored until a second source is found?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21"
+  },
+  {
+   "line": "X1.11",
+   "asks": "Who decides the exact format of the grade displayed alongside the dance?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21"
+  },
+  {
+   "line": "X1.12",
+   "asks": "How can an automated check distinguish a quoted sentence from an independent retelling?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21"
+  },
+  {
+   "line": "X1.12",
+   "asks": "Where is the boundary drawn when a published profile is mirrored across multiple open sites?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21"
+  },
+  {
+   "line": "X1.13.2",
+   "asks": "How is it verified that the coder saw no other film names while working on the sheet?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21"
+  },
+  {
+   "line": "X1.13.2",
+   "asks": "What happens if a source sheet inadvertently references a dancer's profile?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-21"
   }
  ],
  "refused": [
@@ -2109,6 +2205,16 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-20"
+  },
+  {
+   "line": "X1.12",
+   "what": "A method to detect when published sentences reappear elsewhere without adding new information.",
+   "said": "This is a solution/task, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-21"
   }
  ],
  "nights": [
@@ -3417,6 +3523,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-21",
+   "visited": [
+    {
+     "line": "X1.13.9",
+     "how": "gone over",
+     "needed": [
+      "A list of global dance styles defined with dance artists.",
+      "Translations of dance questions into twelve languages.",
+      "An automated examiner to test the library against external sources.",
+      "A format for external dance questions that the library did not write.",
+      "Verification that dance artist collaborations cover twelve required languages.",
+      "A record of questions checked by independent dance experts."
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "X1.11",
+     "how": "gone over",
+     "needed": [
+      "A clean record of every witness that supports a dance statement",
+      "A rule that separates single-source claims from verified knowledge",
+      "A clear status showing which dances lack a second witness",
+      "A mechanism to hide insufficiently supported dances from the learner",
+      "A verified count of dances meeting the two-witness standard",
+      "A process to upgrade single-witness entries when a second source is found"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "X1.12",
+     "how": "gone over",
+     "needed": [
+      "A way to know if outside text is a source or a copy",
+      "A record of every published sentence in the library",
+      "Rules to tell an echo from an independent witness",
+      "A check for matching phrases across different sources",
+      "A standard for what counts as a distinct second witness",
+      "The library's own published text accessible for comparison"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "X1.13.2",
+     "how": "gone over",
+     "needed": [
+      "A clear way to ensure a source sheet contains no outside references.",
+      "A rule preventing the coder from seeing profiles or other film names.",
+      "A verification check that the source was coded independently.",
+      "A defined format for encoding a single isolated source.",
+      "An isolated workspace for coding a source without cross-contamination.",
+      "A record confirming no other source information was visible during coding."
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 2
+    }
+   ],
+   "documents": [
+    {
+     "document": "HANDOFF_V32.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Daily self-running pipeline for growth, quality control, and publishing catalogue updates",
+      "Prepaid OpenAI balance and model fallbacks for handling quota limits",
+      "Automated weekly library reports delivered via issue threads or SMTP email",
+      "Teacher intelligence extraction from tutorial videos into structured pedagogy patterns",
+      "Episode pack generation from verified research profiles and visual/music briefs",
+      "Health monitoring and self-tuning budgets for automated pipeline stability",
+      "Catalogue audit and merge overrides to filter non-dances and clean data",
+      "Hero QC metadata gates and vision checks for video frame verification"
+     ],
+     "returned": 3,
+     "offered": 2
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R38",
+     "how": "known"
+    },
+    {
+     "candidate": "R39",
+     "how": "known"
+    }
+   ],
+   "proposed": 11,
+   "confirmed": 10,
+   "refused": 1,
+   "control_failed": 0,
+   "new_lines": 2,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -3459,7 +3681,11 @@
   "X1.6.1": "2026-12-20",
   "X1.5.1": "2026-12-20",
   "X1.6.2": "2026-12-20",
-  "X1.10": "2026-12-20"
+  "X1.10": "2026-12-20",
+  "X1.13.9": "2026-12-21",
+  "X1.11": "2026-12-21",
+  "X1.12": "2026-12-21",
+  "X1.13.2": "2026-12-21"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -3498,10 +3724,10 @@
    "by": "gemini-3.5-flash-lite"
   },
   "HANDOFF_V32.md": {
-   "mark": "c21a5d0e2ce7",
+   "mark": "469f4ab943cc",
    "parts_read": 1,
    "of": 1,
-   "on": "2026-12-16",
+   "on": "2026-12-21",
    "by": "gemini-3.5-flash-lite"
   },
   "LOVABLE_UI_PROMPT.md": {
@@ -3673,18 +3899,32 @@
    "on": "2026-12-20",
    "why": "M4 covers sound, instruments, voice, key, harmony, and feel.",
    "as": "M4"
+  },
+  "R38": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-21",
+   "why": "Roles: who leads, who follows, for each step",
+   "as": "V6"
+  },
+  "R39": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-21",
+   "why": "The sound and musical properties, including harmony and tuning, are covered under the music's sound requirements.",
+   "as": "M4"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 199,
-   "refused": 65,
-   "confirmed": 132,
+   "proposed": 210,
+   "refused": 66,
+   "confirmed": 142,
    "thrown_out_by_a_session": 14,
    "checked": 4
   },
   "gemini-3.1-flash-lite": {
-   "checked": 197,
+   "checked": 208,
    "failed_the_control": 1,
    "proposed": 8,
    "refused": 2,

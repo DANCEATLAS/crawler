@@ -1,0 +1,821 @@
+{
+ "slug": "polska-sweden",
+ "name": "Polska (Sweden)",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:55Z",
+ "researched_at": "2026-12-21T19:47:03Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A patient Swedish folk dancer and fiddler who balances precise centrifugal physics with village styling.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Polska (Sweden)",
+   "polskor",
+   "slängpolska",
+   "bondpolska",
+   "bondepolska"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Polska (Sweden)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "One Turn Every Three Beats: The Living Spin of Sweden",
+     "This is Polska (Sweden). Late 16th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (zMOO8OiFhVA)",
+     "Title card: Polska (Sweden) · Sweden · Late 16th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Polska roots trace back to Polish court influence during the late 16th and early 17th centuries, associated with King Sigismund traveling from Poland to Sweden for his coronation around 1587 with court musicians.",
+     "The foreign dances merged with older Nordic visor, folk melodies, and courtly minuets that shifted from slow formal group figures in duple time to faster energetic 3/4 couple sections.",
+     "During the late 1600s, musicians improvised 3/4 dance music based on motivic material from slower duple dances."
+    ],
+    "on_screen": [
+     "Map: Sweden · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally danced as village and social entertainment across rural parishes, polska expressed regional community identity, with distinct stylistic variations preserved between villages only a few kilometers apart.",
+     "Following ethnographic recovery, it serves as a cornerstone of Nordic traditional folk dance and music gatherings.",
+     "Today it is a revived tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Couples dance in pairs, historically moving either on a single spot or traveling counterclockwise around the perimeter of the room.",
+     "The central turning figure requires partners to face each other and complete one full clockwise revolution per 3/4 measure.",
+     "In eighth-note styles, this fast spin alternates with a resting escort promenade where dancers walk, typically stepping on only beats one and three.",
+     "Watch for Polska turn, Bakmes turn, Slängpolska underarm turn."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (zMOO8OiFhVA)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples positioned either dancing on a single designated spot or progressing counterclockwise along the perimeter line of dance."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Polska music is predominantly in 3/4 time, categorized into sixteenth-note (smooth, even), eighth-note (often with asymmetrical beat lengths, such as an early second beat or late third beat), and triplet meters.",
+     "The typical tune features two eight-measure phrases, each repeated, creating a 32-bar structure repeated multiple times, though storpolska tunes extend to three or four phrases.",
+     "Listen for the Fiddle (violin).",
+     "The pulse is 3/4.",
+     "A driving acoustic violin melody in 3/4 characterized by repetitive eight-bar phrases, smooth sixteenth-note or bouncing eighth-note lines, and an elusive, floating or early second beat anchored by fiddlers audibly tapping the floor on beats one and three."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Sixteenth-note, eighth-note, or triplet subdivisions in 3/4; accents frequently on beats 1 and 3 with an asymmetrical, shifting second beat."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "King Sigismund (connected to the arrival of Polish musicians in Sweden around 1587).",
+     "Post-war researchers of the 1940s, 1950s, and 1960s, alongside Swedish ethnomusicology contributor B. Nyberg.",
+     "Variants include the slängpolska in Småland with spot turns and underarm passes; circulating sixteenth-note polskas in Hälsingland, Medelpad, and Bingsjö (Dalarna); eighth-note village variants in Dalarna (Boda, Rättvik, Orsa, Älvdalen, and Transtrand); slow bondpolska (bondepolska) in Uppland; and triplet polskas combining bakmes and polska turns in Värmland, Härjedalen, and Jämtland.",
+     "Derived from Renaissance/Baroque court dances including the polonaise, minuet, and early Nordic song melodies (visor); sibling to Norwegian pols, springleik, and springar, and Finnish/Danish polsk; parent offshoot to the early 20th-century Swedish national dance, the hambo."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Polska (Sweden) is sibling of Pols: Norwegian triple-meter dance sharing promenade, bakmes, and pols turns.",
+     "Polska (Sweden) is sibling of Springar: Norwegian triple-time dance featuring underarm turns and asymmetrical meters.",
+     "Polska (Sweden) is child of Hambo: Early 20th-century Swedish national couple dance derived directly from the polska tradition.",
+     "Polska (Sweden) is influence of Polonaise: Polish court dance that influenced the introduction and development of polska."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Escort promenade walk stepping forward on count 1 and count 3 while pausing or gliding through count 2.",
+     "Close facing couple hold maintaining central axis of balance.",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step onto the parish dance floors of Sweden to master the polska, an ancient triple-time couple dance that spins a full circle with every measure of a fiddle.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the resting walk and internalize the 1-and-3 timing.",
+   "level": "Level 1: The Resting Promenade",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the resting walk and internalize the 1-and-3 timing..",
+      "Level: Level 1: The Resting Promenade. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A patient Swedish folk dancer and fiddler who balances precise centrifugal physics with village styling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright partner frame facing directly or slightly offset to support continuous rotational momentum.",
+      "Escort hold during walking promenades; closed couple embrace during rapid rotations; single or double handholds lifting into underarm passes during slängpolska figures.",
+      "Upper bodies facing partner, matching centrifugal force and leaning slightly into the shared rotational center."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Sixteenth-note, eighth-note, or triplet subdivisions in 3/4; accents frequently on beats 1 and 3 with an asymmetrical, shifting second beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Escort promenade walk stepping forward on count 1 and count 3 while pausing or gliding through count 2.",
+      "Step 2: Close facing couple hold maintaining central axis of balance.",
+      "Footwork from the sources: Walking steps timed to beats 1 and 3 during promenade; continuous pivot stepping supporting one full revolution per 3/4 bar during polska turns.",
+      "Drill: Foot tap practice on counts 1 and 3 to fiddle music."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Clockwise couple pivot executing one complete 360-degree rotation across the three beats of a single measure.",
+      "Step 4: Bakmes turn rotating counterclockwise across two full measures (six beats) in western styles.",
+      "Drill: Solo forward walking stepping on counts 1 and 3, holding on count 2."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Partner escort walk following the counterclockwise perimeter."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling away from partner during rotation; avoid forcing even beats when dancing to asymmetrical regional polska fiddling."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3.",
+      "For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the resting walk and internalize the 1-and-3 timing..",
+      "Originally danced as village and social entertainment across rural parishes, polska expressed regional community identity, with distinct stylistic variations preserved between villages only a few kilometers apart.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Learn rotational partner mechanics across two full measures.",
+   "level": "Level 2: The Two-Bar Bakmes",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Learn rotational partner mechanics across two full measures..",
+      "Level: Level 2: The Two-Bar Bakmes. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A patient Swedish folk dancer and fiddler who balances precise centrifugal physics with village styling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright partner frame facing directly or slightly offset to support continuous rotational momentum.",
+      "Escort hold during walking promenades; closed couple embrace during rapid rotations; single or double handholds lifting into underarm passes during slängpolska figures.",
+      "Upper bodies facing partner, matching centrifugal force and leaning slightly into the shared rotational center."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Sixteenth-note, eighth-note, or triplet subdivisions in 3/4; accents frequently on beats 1 and 3 with an asymmetrical, shifting second beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Underarm turn pattern releasing one hand to let partner pass underneath before reconnecting (slängpolska style).",
+      "Drill: Facing partner balance and counter-tension check."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Polska turn: Clockwise couple rotation completing one full 360-degree turn per measure.",
+      "Bakmes turn: Counterclockwise couple rotation completing one full revolution over two measures.",
+      "Drill: Step pattern for half-turn per bar rotating counterclockwise."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Seamless transition from escort walk into bakmes rotation."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling away from partner during rotation; avoid forcing even beats when dancing to asymmetrical regional polska fiddling."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3.",
+      "For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Couples positioned either dancing on a single designated spot or progressing counterclockwise along the perimeter line of dance."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn rotational partner mechanics across two full measures..",
+      "King Sigismund (connected to the arrival of Polish musicians in Sweden around 1587).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute continuous clockwise rotations at one turn per measure.",
+   "level": "Level 3: The Full Polska Turn",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute continuous clockwise rotations at one turn per measure..",
+      "Level: Level 3: The Full Polska Turn. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A patient Swedish folk dancer and fiddler who balances precise centrifugal physics with village styling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright partner frame facing directly or slightly offset to support continuous rotational momentum.",
+      "Escort hold during walking promenades; closed couple embrace during rapid rotations; single or double handholds lifting into underarm passes during slängpolska figures.",
+      "Upper bodies facing partner, matching centrifugal force and leaning slightly into the shared rotational center."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Sixteenth-note, eighth-note, or triplet subdivisions in 3/4; accents frequently on beats 1 and 3 with an asymmetrical, shifting second beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Bakmes turn rotating counterclockwise across two full measures (six beats) in western styles.",
+      "Step 2: Underarm turn pattern releasing one hand to let partner pass underneath before reconnecting (slängpolska style).",
+      "Drill: Pivot step mechanics turning 360 degrees across beats 1, 2, and 3."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Slängpolska underarm turn: Intricate spot turn with underarm passes and shifting hand holds.",
+      "Escort promenade: Resting forward walk stepping specifically on beats one and three.",
+      "Drill: Coupled pivot maintaining shared rotational axis."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Alternating four bars of promenade with four bars of polska turns."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid pulling away from partner during rotation; avoid forcing even beats when dancing to asymmetrical regional polska fiddling."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3.",
+      "For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Couples positioned either dancing on a single designated spot or progressing counterclockwise along the perimeter line of dance."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute continuous clockwise rotations at one turn per measure..",
+      "Derived from Renaissance/Baroque court dances including the polonaise, minuet, and early Nordic song melodies (visor); sibling to Norwegian pols, springleik, and springar, and Finnish/Danish polsk; parent offshoot to the early 20th-century Swedish national dance, the hambo.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4",
+  "rhythm_pattern": "Sixteenth-note, eighth-note, or triplet subdivisions in 3/4; accents frequently on beats 1 and 3 with an asymmetrical, shifting second beat.",
+  "instruments": [
+   "Fiddle (violin)"
+  ],
+  "vocal_style": "Instrumental dance form; vocal roots connected historically to Nordic visor (songs).",
+  "musical_form": "Typically two related eight-measure phrases, each repeated (AABB, 32 measures total), repeated multiple times; expanded variants (storpolska) include three or four phrases.",
+  "mood": [
+   "driving",
+   "rotational",
+   "smooth",
+   "asymmetrical",
+   "hypnotic"
+  ],
+  "sound_description": "A driving acoustic violin melody in 3/4 characterized by repetitive eight-bar phrases, smooth sixteenth-note or bouncing eighth-note lines, and an elusive, floating or early second beat anchored by fiddlers audibly tapping the floor on beats one and three.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Polska (Sweden) (Sweden). Meter 3/4. Rhythm pattern: Sixteenth-note, eighth-note, or triplet subdivisions in 3/4; accents frequently on beats 1 and 3 with an asymmetrical, shifting second beat.. Instruments: Fiddle (violin). Vocal style: Instrumental dance form; vocal roots connected historically to Nordic visor (songs).. Form: Typically two related eight-measure phrases, each repeated (AABB, 32 measures total), repeated multiple times; expanded variants (storpolska) include three or four phrases.. Mood: driving, rotational, smooth, asymmetrical, hypnotic. It should sound like this: A driving acoustic violin melody in 3/4 characterized by repetitive eight-bar phrases, smooth sixteenth-note or bouncing eighth-note lines, and an elusive, floating or early second beat anchored by fiddlers audibly tapping the floor on beats one and three. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "zMOO8OiFhVA",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Fiddler's leather shoe rhythmically striking the plank floor on counts 1 and 3.",
+   "Aerial view of couple orbits tracing counterclockwise paths around the hall.",
+   "Archival black-and-white field footage from the 1940s-1960s showing village dancers."
+  ],
+  "costume_notes": null,
+  "setting_notes": "Originally danced as village and social entertainment across rural parishes, polska expressed regional community identity, with distinct stylistic variations preserved between villages only a few kilometers apart. Following ethnographic recovery, it serves as a cornerstone of Nordic traditional folk dance and music gatherings.",
+  "map": {
+   "country": "Sweden",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the costume & setting section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Polska_(dance)",
+  "https://www.wikidata.org/wiki/Q1766836",
+  "https://fr.wikipedia.org/wiki/Polska_(danse)"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "de8185a8dd8d32eae35d34c8c90f06d427b4973d871d8fd47354d4f917bf30e6",
+ "hero_checked": "pass"
+}

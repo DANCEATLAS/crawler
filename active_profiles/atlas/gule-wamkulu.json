@@ -1,13 +1,59 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers perform with extraordinary energy embodying spirits and animals.",
+          "name": "Zilombo embodiment"
+        }
+      ],
+      "tempo_feel": "extraordinary energy",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "scaring",
+        "entertaining"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "00334867a95db6624f803299c6002dc04d1d648302c1ab291f13747be9e941d9",
+  "fingerprint": "f4f06b0f185f7c5a9ad3ac84bd9a73382e2d67c012bdab50ce0d439fabef7cca",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +61,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical instruments and rhythmic patterns used to accompany Gule Wamkulu? Evidence needed: Ethnomusicological field recordings or detailed ethnographic surveys of Nyau performances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +91,18 @@
   ],
   "music_options": [],
   "name": "Gule Wamkulu",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c55c47616be561e9",
+      "next_evidence": "Ethnomusicological field recordings or detailed ethnographic surveys of Nyau performances.",
+      "question": "What are the specific musical instruments and rhythmic patterns used to accompany Gule Wamkulu?",
+      "source": "https://en.wikipedia.org/wiki/Gulewamkulu",
+      "status": "candidate_unreviewed",
+      "why_needed": "To complete the music_profile currently lacking source-supported technical details."
+    }
+  ],
+  "research_file": "research_results/gule-wamkulu.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +113,13 @@
   },
   "slug": "gule-wamkulu",
   "sources": [
-    "https://ich.unesco.org/en/RL/gule-wamkulu-00142",
-    "https://www.britannica.com/topic/Gule-Wamkulu"
+    "https://en.wikipedia.org/wiki/Gulewamkulu",
+    "https://www.wikidata.org/wiki/Q2104822",
+    "https://pt.wikipedia.org/wiki/Gule_Wamkulu",
+    "https://es.wikipedia.org/wiki/Gule_Wamkulu",
+    "https://fr.wikipedia.org/wiki/Gule_Wamkulu",
+    "https://ich.unesco.org/en/RL/00142"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

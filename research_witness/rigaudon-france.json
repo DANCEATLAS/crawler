@@ -1,0 +1,168 @@
+{
+ "slug": "rigaudon-france",
+ "version": 4,
+ "fingerprint": "3f4b17ccec4d75e8",
+ "asked_at": "2026-12-21T22:23:02Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Rigaudon",
+   "kind": "encyclopedia",
+   "chars": 2070
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Rigodón",
+   "kind": "encyclopedia",
+   "chars": 783
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Rigaudon",
+   "kind": "encyclopedia",
+   "chars": 5409
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Rigaudon",
+   "kind": "encyclopedia",
+   "chars": 1890
+  },
+  {
+   "url": "https://archive.org/details/birch_122up",
+   "kind": "book",
+   "chars": 2027
+  },
+  {
+   "url": "https://archive.org/details/birch_023up",
+   "kind": "book",
+   "chars": 4295
+  },
+  {
+   "url": "https://doi.org/10.16926/em.2019.14.13",
+   "kind": "study",
+   "chars": 2377,
+   "index": "doaj",
+   "title": "Rękopisy utworów skrzypcowych Marcelego Popławskiego ze zbiorów Biblioteki Narodowej w Warszawie"
+  },
+  {
+   "url": "https://doi.org/10.16926/em.2019.14.14",
+   "kind": "study",
+   "chars": 2417,
+   "index": "doaj",
+   "title": "Manuscripts of violin works by Marceli Popławski from the collections of the National Library in Warsaw"
+  },
+  {
+   "url": "https://doi.org/10.24193/subbmusica.2021.1.20",
+   "kind": "study",
+   "chars": 1630,
+   "index": "doaj",
+   "title": "MINUET - THE REMINISCENCE OF THE INDIVIDUAL DANCE FORM IN MAURICE RAVEL’S PIANO WORKS"
+  },
+  {
+   "url": "https://doi.org/10.24193/subbmusica.2020.2.19",
+   "kind": "study",
+   "chars": 896,
+   "index": "doaj",
+   "title": "MAURICE RAVEL : LE TOMBEAU DE COUPERIN – PART II. THE REMINISCENCE OF BAROQUE DANCE FORMS"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The rigaudon originated as a sprightly 17th-century French folk dance for couples associated with Vivarais, Languedoc, Dauphiné, and Provence.",
+   "stands_on": "https://en.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jean-Jacques Rousseau recorded that the dance was named after Parisian dance master M. Rigaud.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Rigaudon",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Rousseau berichtet (vom Hörensagen) in seinem Dictionnaire de la Musique 1768, der Tanz sei möglicherweise nach seinem Erfinder benannt, einem Herrn namens Rigaud."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Madame de Sévigné expressed appreciation for the dance among provincial high society in 1672.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The rigodon tradition was classified on France's inventory of Intangible Cultural Heritage in 2022.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Henry Purcell composed several rigaudons including one in C major (Z. 653) in 1687.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The pas de rigaudon step served as a conclusion to dancers' movements in 18th-century contredanse.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The folk rigodon remains actively practiced today from Provence to Savoy and Piedmont valles.",
+   "stands_on": "https://it.wikipedia.org/wiki/Rigaudon",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 5,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Rigodón",
+   "quote": "Es una especie de contradanza que se baila entre dos o más parejas con variedad de figuras. El aire es a dos tiempos y se divide en dos retornos fraseados de cuatro en cuatro compases empezando por la última nota del segundo tiempo. El paso",
+   "why": "no"
+  },
+  {
+   "statement": 6,
+   "source": "https://fr.wikipedia.org/wiki/Rigaudon",
+   "quote": "Le rigaudon ou rigodon est une danse traditionnelle de Provence, du Dauphiné et du Québec",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 0,
+  "eric": 0
+ }
+}

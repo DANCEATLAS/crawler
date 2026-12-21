@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hiragasy",
  "name": "Hiragasy",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MG"
@@ -12,11 +12,13 @@
   "name": "Hiragasy",
   "country": "Madagascar",
   "country_code": "MG",
+  "flag_emoji": "🇲🇬",
   "region": "Madagascar (Merina highlands)",
+  "family": "ritual-sacred",
   "era": "Late 18th century (Andrianampoinimerina era)",
-  "tagline": "Merina highland spectacle of oratory, song and acrobatic dance",
-  "profile": "Hiragasy (hira gasy, 'Malagasy song'; also vakodrazana) is a day-long musical spectacle and competition of the Merina of Madagascar's central highlands around Antananarivo, combining music, kabary oratory, singing and dance by costumed troupes (mpihira gasy) (Wikipedia; UNESCO). A performance follows a fixed structure - a sasitehaka prelude, kabary oration, songs, acrobatic dihy dance, and a closing vakodrazana; it generally involves two troupes and lasts about one hour and thirty minutes (UNESCO ICH, Hiragasy RL/01740). Costumes borrow red tunics, epaulettes and brass instruments from European military dress.",
-  "insight": "Hiragasy was codified in the late 18th century by Merina sovereign Andrianampoinimerina, who hired musicians to rally dyke- and rice-field builders and to draw crowds for his kabary speeches; UNESCO inscribed it in 2023 at the 18th session (18.COM) in Kasane, Botswana (UNESCO ICH, RL/01740).",
+  "tagline": "Merina highland spectacle of oratory, song, and acrobatic dance",
+  "profile": "Hiragasy is a traditional performing art of the Merina people in Madagascar’s central highlands, blending music, dance, and kabary oratory. Performances typically feature two troupes competing before an audience, following a structured sequence of song, speech, and movement. Recognized as a pillar of national identity, it serves as a vehicle for moral education, social cohesion, and political commentary.",
+  "insight": "Born in the late 18th century as a royal megaphone for King Andrianampoinimerina, Hiragasy evolved into a competitive, day-long theatrical dialogue where troupes battle for public favor through song, dance, and moral debate.",
   "aliases": [
    "Hira gasy",
    "Vakodrazana",
@@ -30,7 +32,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Hiragasy",
-   "https://ich.unesco.org/en/RL/hiragasy-a-performing-art-of-the-central-highlands-of-madagascar-01740"
+   "https://ich.unesco.org/en/RL/hiragasy-a-performing-art-of-the-central-highlands-of-madagascar-01740",
+   "https://www.wikidata.org/wiki/Q3553356",
+   "https://fr.wikipedia.org/wiki/Hiragasy",
+   "https://ich.unesco.org/en/RL/01740"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hiragasy",
   "wikidata_qid": "Q3553356",
@@ -38,10 +43,38 @@
   "hero_video_youtube_id": "oMULbm_aba0",
   "lat": -18.8792,
   "lng": 47.5079,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-21T20:34:42Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Hiragasy, or hira gasy, is a complex, day-long musical spectacle originating from the Merina ethnic group in the central highlands surrounding Antananarivo, Madagascar. The tradition emerged in the late 18th century when the sovereign Andrianampoinimerina utilized musicians to draw crowds for his political speeches, or kabary. Over time, these troupes became independent, evolving into a sophisticated theatrical form that combines music, dance, and oral literature. Today, Hiragasy is performed in public spaces, often as a competition between two or more troupes, with the winner determined by the audience’s applause. The performance is deeply rooted in Malagasy culture, serving as a medium for conveying moral, civic, and cultural values, as well as historical knowledge of ancestors. \n\nThe performance follows a rigid, conventional structure. It begins with the 'Sasitehaka,' a ten-minute opening featuring snare and bass drums. This is followed by the 'Mpikabary,' where a leader delivers a formal, poetic speech incorporating proverbs (ohabolana). The 'Renihira' (Queen Song) serves as the core of the performance, where singers explore a specific theme in harmony. The 'Dihy' segment showcases dancers, often performing acrobatic or martial arts-inspired movements, and the spectacle concludes with the 'Zanakira' or 'Vakodrazana.' \n\nMusically, Hiragasy draws on the 'bemiray' polyphonic traditions and the 'ba gasy' 12/8 ternary rhythm. The orchestra typically includes violins, trumpets, trombones, clarinets, and drums. Performers are traditionally barefoot and wear distinctive costumes: men in red 'malabary' tunics with straw hats, and women in Victorian-style dresses with traditional 'Tana ivoho' braids. The tradition is transmitted informally within families, with children often joining their parents on tour. While historically used by the royal court for communication, it remains a vibrant, living tradition that continues to influence contemporary Malagasy music and politics.",
+  "album_candidates": [
+   {
+    "title": "Ramilison Fenoarivo Hira Gasy",
+    "artist": "Ramilison Fenoarivo",
+    "source": "https://fr.wikipedia.org/wiki/Hiragasy",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/HiragasyAmpefy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/HiragasyAmpefy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 604,
+    "height": 453,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Lemurbaby (talk) / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHiragasyAmpefy.JPG",
+    "description": "Hiragasy performance near Ampefy, Madagascar"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -49,6 +82,209 @@
    "soft_fail": [
     "hd"
    ]
+  }
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The tradition began in the late 18th century under King Andrianampoinimerina to communicate with his subjects. During the colonial era, troupes were used to disseminate decrees, and after 1960, the form became an icon of national identity. It is inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity as of 2023.",
+   "how_it_is_danced": "Performers dance barefoot. The 'Dihy' segment features two primary styles: the 'true Dihy,' typically performed by two dancers with acrobatic or martial arts-inspired movements, and the 'Tsikandihy' (or Dihy Irery), performed by one male dancer, sometimes accompanied by a female. Women’s dances include 'latsi-tanana' (hand movements) reminiscent of Southeast Asian traditions, while men’s leg movements, 'diamanga,' recall traditional martial arts.",
+   "music_and_instruments": "The music utilizes a 12/8 ternary rhythm known as 'ba gasy.' The orchestra typically consists of violins, trumpets, trombones, clarinets, and drums (amponga). The performance incorporates polyphonic 'bemiray' singing traditions.",
+   "costume_and_setting": "Men wear red 'malabary' tunics, black pants, and straw hats with black ribbons. Women wear identical Victorian-style dresses in light colors and 'Tana ivoho' braids. Both wear 'lamba' cloth sashes. Performances occur in public spaces, outdoors or in halls.",
+   "occasions_and_meaning": "Hiragasy is present in festive and cultural events, serving to educate, maintain social cohesion, and promote peace. Themes often include love, moral dilemmas, and civic duty, presented with humor and proverbs.",
+   "notable_figures": "Ramilison Fenoarivo (also known as Ramilison Besigara) and Dada Gaby are noted troupes. Artists inspired by the form include Rakoto Frah, Mahaleo, and Rossy.",
+   "regional_variants": "While performances are concentrated in the Merina highlands around Antananarivo, the form has gained popularity along the coasts since 1960.",
+   "lineage": "The tradition synthesizes long-standing Merina artistic practices including music, dance, and oral literature (kabary, hainteny, ohabolana)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Diamanga: martial arts-inspired leg movements for men",
+    "Latsi-tanana: expressive hand gestures for women"
+   ],
+   "rhythm": "12/8 ternary pulse (ba gasy)",
+   "formation": "Circle or center-stage performance",
+   "level_notes": "Requires coordination of vocal harmony and specific stylized movement"
+  },
+  "claims": [
+   {
+    "text": "The tradition began in the late 18th century when King Andrianampoinimerina used musicians to draw crowds for his political speeches.",
+    "source": "https://en.wikipedia.org/wiki/Hiragasy"
+   },
+   {
+    "text": "Hiragasy is a performing art composed of song, dance, and speech.",
+    "source": "https://ich.unesco.org/en/RL/01740"
+   },
+   {
+    "text": "Performances typically last at least 1 hour and 30 minutes.",
+    "source": "https://fr.wikipedia.org/wiki/Hiragasy"
+   },
+   {
+    "text": "Men wear red malabary tunics and straw hats, while women wear Victorian-style dresses.",
+    "source": "https://fr.wikipedia.org/wiki/Hiragasy"
+   },
+   {
+    "text": "The music uses a 12/8 ternary rhythm called ba gasy.",
+    "source": "https://fr.wikipedia.org/wiki/Hiragasy"
+   },
+   {
+    "text": "The performance structure includes the Sasitehaka, Kabary, Renihira, Dihy, and Zanakira.",
+    "source": "https://fr.wikipedia.org/wiki/Hiragasy"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:HiragasyAmpefy.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/HiragasyAmpefy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/HiragasyAmpefy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 604,
+    "height": 453,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Lemurbaby (talk)",
+    "description": "Hiragasy performance near Ampefy, Madagascar",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHiragasyAmpefy.JPG",
+    "attribution": "Lemurbaby (talk) / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Specific footwork counts",
+   "Specific hip/torso movement descriptions",
+   "Partnering mechanics",
+   "Safety/avoidance guidelines for modern practice"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "12/8",
+   "rhythm_pattern": "ba gasy (ternary pulse)",
+   "instruments": [
+    "violins",
+    "trumpets",
+    "trombone",
+    "clarinets",
+    "drums (amponga)"
+   ],
+   "vocal_style": "polyphonic harmony",
+   "musical_form": "structured spectacle with kabary, song, and dance",
+   "mood_keywords": [
+    "theatrical",
+    "militaristic",
+    "didactic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Hira Gasy and Court Music",
+     "artist": "BBC Radio 3"
+    }
+   ],
+   "sound_description": "A militaristic, rhythmic sound driven by snare and bass drums, layered with brass and string melodies, punctuated by poetic oratory."
+  },
+  "movement_profile": {
+   "posture": "upright, expressive",
+   "footwork": "not described in sources",
+   "arms_and_hands": "latsi-tanana (hand movements)",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Performers occupy the center of the crowd; dancers perform in the center of the stage area",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Diamanga",
+     "description": "Martial arts-inspired leg movements performed by men"
+    },
+    {
+     "name": "Latsi-tanana",
+     "description": "Stylized hand movements performed by women"
+    }
+   ],
+   "levels_and_jumps": "acrobatic",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Royal Megaphone",
+   "logline": "Discover how a 18th-century political tool became Madagascar's most vibrant theatrical competition.",
+   "beats": [
+    "Introduction to the Merina highlands and the origins of Hiragasy",
+    "The role of the troupe leader and the art of Kabary",
+    "The militaristic opening of the Sasitehaka",
+    "The vocal harmony and themes of the Renihira",
+    "The acrobatic Dihy and the martial arts influence",
+    "The closing Vakodrazana and the audience's role in judging"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Understand the rhythm and basic posture",
+     "drills": [
+      "Clapping the 12/8 ternary pulse",
+      "Practicing upright posture"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Red tunics",
+    "Straw hats",
+    "Victorian-style dresses",
+    "Brass instruments"
+   ],
+   "instructor_persona": "A member of a traditional Hiragasy troupe",
+   "music_cue": "Militaristic drum beat transitioning into polyphonic song"
+  },
+  "connections": [
+   {
+    "name": "Kabary",
+    "relation": "shares_music",
+    "note": "The oratory tradition central to Hiragasy performances."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-21T20:34:42Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "study_video": "performance"
   }
  },
  "performances": [
@@ -108,6 +344,15 @@
    }
   }
  ],
- "fingerprint": "b0ec97ef6e59232c",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/hiragasy.json"
+ },
+ "fingerprint": "71fb47971a3e9172",
+ "updated": "2026-12-21"
 }

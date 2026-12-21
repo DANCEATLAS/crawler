@@ -289,7 +289,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -299,17 +299,164 @@
    {
     "key": "posture",
     "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "pnY7VPm9cNI",
+   "url": "https://www.youtube.com/watch?v=pnY7VPm9cNI",
+   "title": "Xaxado passo a passo com Romualdo Freitas (Arcoverde/PE)",
+   "channel": "Felipe Fiorenza Nunes",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "the teacher does not use a formal counting scheme, but rathe",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic Xaxado step with the right foot."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic Xaxado step with the left foot."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the 'corta-jaca' step."
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the 'meia-lua' step."
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the 'miudinho' step."
+    },
+    {
+     "t": "1:56",
+     "seconds": 116,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the 'traz-adiante' step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Xaxado batido",
+     "description": "A basic step involving a rhythmic, sliding sequence with the feet."
+    },
+    {
+     "name": "Corta-jaca",
+     "description": "A step involving a quick, cutting motion with the feet."
+    },
+    {
+     "name": "Meia-lua",
+     "description": "A step involving a semi-circular motion with the foot."
+    },
+    {
+     "name": "Miudinho",
+     "description": "A step involving small, quick movements."
+    },
+    {
+     "name": "Traz adiante",
+     "description": "A step involving bringing the foot forward."
+    }
+   ],
+   "cues": [
+    "Xaxado batido com pé direito",
+    "Xaxado batido com pé esquerdo",
+    "Trocando de pés",
+    "Corta-jaca",
+    "Meia-lua com a direita",
+    "Miudinho",
+    "Traz adiante"
+   ],
+   "teacher_style": "The teacher demonstrates the steps clearly and provides verbal cues to guide the students. He maintains a focused and encouraging atmosphere throughout the lesson.",
+   "distinctive_method": "The teacher uses a series of specific, named steps to break down the Xaxado dance, which is a common approach in traditional dance instruction.",
+   "what_works": [
+    "The teacher demonstrates each step clearly and slowly.",
+    "The teacher uses verbal cues to guide the students."
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme may make it difficult for some students to follow the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic Xaxado step with the right foot, dragging it across the floor.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 13,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic Xaxado step with the left foot, dragging it across the floor.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'corta-jaca' step, involving a quick, cutting motion with the feet.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 112,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'meia-lua' step, involving a semi-circular motion with the foot.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'miudinho' step, involving small, quick movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 156,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'traz-adiante' step, involving bringing the foot forward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -319,6 +466,6 @@
   "polished": false,
   "file": "episodes/xaxado.json"
  },
- "fingerprint": "a4bc4e3aef27951e",
- "updated": "2026-12-20"
+ "fingerprint": "ed07c5a0f654952c",
+ "updated": "2026-12-21"
 }

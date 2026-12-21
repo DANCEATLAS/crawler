@@ -219,7 +219,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -229,47 +229,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "suits",
+     "second": "suit jacket"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Closed partner hold",
+     "second": "closed ballroom hold"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Leader moves continuously forward; follower moves backward",
+     "second": "lead-and-follow traveling patterns"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Erect, firm body",
+     "second": "upright ballroom posture"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Leader's right arm encircles follower",
+     "second": "closed hold"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Pivot on supporting foot",
+     "second": "partners pivoting on their feet"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -293,11 +317,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "orchestral brass, reeds, strings, percussion",
+     "second": "piano, strings, brass, percussion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -317,11 +345,11 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 4,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 8,
+   "read": 1,
+   "not_compared": 0,
    "one": 5
   }
  },

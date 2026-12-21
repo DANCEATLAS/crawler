@@ -2,17 +2,39 @@
  "contract": "da_dance_v1",
  "slug": "highland-fling",
  "name": "Highland Fling",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "countries": [
+  "GB"
+ ],
  "card": {
   "slug": "highland-fling",
   "name": "Highland Fling",
-  "tagline": "The Highlands of Scotland — danced on a warrior's shield. The tight footwork is because the shield was that small.",
-  "profile": "The Highlands of Scotland — competitive solo dance traditionally performed on the shield of a fallen enemy. The tight footwork developed because the shield was that small. Performed at every Royal Edinburgh Military Tattoo since 1950; competitive Highland dance is a Commonwealth Games invitational sport.",
-  "insight": "The Scottish Highland Fling was traditionally danced atop a small round shield called a targe — points of the targe's central spike were intended to discipline the dancer's footwork; the modern competitive Fling has been governed by the Scottish Official Board of Highland Dancing since 1950.",
+  "country": "Scotland",
+  "country_code": "GB",
+  "flag_emoji": "🇬🇧",
+  "region": "Europe",
+  "family": "stage-contemporary",
+  "era": "19th century",
+  "tagline": "Vigorous solo Scottish dance of leaps and precise foot placements.",
+  "profile": "The Highland Fling is a Scottish solo dance that gained popularity in the early 19th century, evolving from stepping movements performed in social reels into an exacting solo display. Dancers wear a kilt and dance in 4/4 time, typically accompanied by a bagpiper playing strathspey tunes such as 'Monymusk'. The performance requires dancers to remain on the same spot across sequences of four, six, or eight steps, each lasting eight bars. Governed modernly by the Scottish Official Board of Highland Dancing (SOBHD), it is executed worldwide in examinations and competitions across beginner to championship levels.",
+  "insight": "Once clocked at a blistering 192 beats per minute, the Highland Fling was slowed by the SOBHD to 112–124 bpm to favour intricate hops, sheds, and turns pinned to a single spot.",
+  "aliases": [
+   "The Fling"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Highland_Fling",
+   "https://www.wikidata.org/wiki/Q1617922",
+   "https://fr.wikipedia.org/wiki/Highland_Fling",
+   "https://de.wikipedia.org/wiki/Highland_Fling",
+   "https://archive.org/details/danceman086",
+   "https://archive.org/details/danceman044"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Highland_Fling",
+  "wikidata_qid": "Q1617922",
   "unesco": false,
   "hero_video_youtube_id": "CfE7jHThiUc",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Amazing Grace",
@@ -28,11 +50,275 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-21T19:43:31Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Highland Fling gained popularity across Scotland in the early 19th century. In John Jamieson's 1808 Etymological Dictionary of the Scottish Language, the term was defined as a movement or species of movement in dancing rather than an isolated standalone performance. Speculation suggests that early solo renditions emerged as dancers displayed their favourite solo steps from the Strathspey Reel, a group social dance. Scottish folklore often claimed that warriors originally performed the dance upon a small round shield or targe following a victory, balancing over a central metal spike; however, written records first identify the Highland Fling as an independent dance in 1824, with its formal introduction to Scottish dance competitions occurring around 1840.\n\nTechnically, the modern Highland Fling demands rigorous physical precision, consisting of leaping, hopping, and intricate foot placements executed strictly in one place. Competitive presentations are structured into four-step, six-step, or eight-step routines, where each step spans eight musical bars. Dancers always commence with the first step, Shedding, and conclude with the Last Shedding, while intermediate steps such as Back-stepping, Toe-and-heel, Rocking, Second back-stepping, Cross-over, and Shake and turn are assigned or selected depending on competition rules set by the Scottish Official Board of Highland Dancing (SOBHD). Hand and arm movements operate under laws of opposition, alternating positions raised aloft or placed on the hip as the hopping leg shifts.\n\nAccompaniment for the Highland Fling is set in 4/4 time and is traditionally provided by live bagpipes playing a strathspey tune, most famously 'Monymusk'. Historical performance speeds have decreased dramatically over time: early tempos reached approximately 192 beats per minute a century ago, moderating to 152 bpm in the 1960s, 134 bpm in the 1980s, and settling into the SOBHD recommended tempo of 112 to 124 bpm by 2008. Beyond Scotland, the dance travelled across diasporic communities, including an adapted percussive version preserved by John Gillis in Cape Breton Island, Nova Scotia, recorded by Frank Rhodes in 1957.",
+  "album_candidates": [
+   {
+    "title": "Monymusk (Standard Strathspey Piping Repertoire)",
+    "artist": "Scottish Traditional Bagpipers",
+    "source": "https://en.wikipedia.org/wiki/Highland_Fling",
+    "verified": false
+   },
+   {
+    "title": "Sterling Castle (Cape Breton Strathspey)",
+    "artist": "Traditional Cape Breton Fiddlers / Pipers",
+    "source": "https://en.wikipedia.org/wiki/Highland_Fling",
+    "verified": false
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-01T17:58:31Z",
    "soft_fail": []
+  }
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Highland Fling gained broad popularity in the early 19th century. Early lexicography, notably John Jamieson's 1808 Etymological Dictionary of the Scottish Language, defined the Highland Fling as 'one species of movement' in dancing rather than a standalone individual dance. Prior to its separation, dancers performed solo setting steps on the spot alternated with travelling figures within social reels like the Strathspey Reel. A popular legend asserts that Highland warriors danced the Fling upon a small round targe (shield) bearing a sharp central spike after a victorious battle. Documented history dates its emergence as an independent solo dance to 1824, appearing at Scottish dance competitions around 1840.",
+   "how_it_is_danced": "The Highland Fling is a solo dance where the dancer strives to stay in the exact same spot throughout the performance. It is organized into structures of four steps (for primary, beginner, and novice competitors), six steps (for intermediate and premier competitors), or eight steps (rarely in SOBHD contests, though present at traditional Highland Games). Each step spans eight bars of music. The first step must be Shedding and the final step must be Last Shedding. Movement relies on consecutive hopping on one foot while the free leg works in opposition, executing touches, extensions to second position with heel raised, and placements in front or behind the supporting leg.",
+   "music_and_instruments": "Music for the dance is set in 4/4 time and is played primarily on the bagpipes using strathspey tunes, with 'Monymusk' cited as a standard selection. Outside Scotland, particularly in Ireland, the strathspey musical form itself is often termed a 'Highland Fling' or 'Fling'. The competitive tempo recommended by the SOBHD is 112 to 124 bpm (standardised in manuals at 114 bpm). This marks a deliberate deceleration from historic speeds, which were documented at 192 bpm around the turn of the 20th century, 152 bpm in the 1960s, and 134 bpm in the 1980s.",
+   "costume_and_setting": "Performers traditionally wear a kilt to execute the dance. It is danced in competition halls, outdoor arenas at traditional Highland Games, stage revues, and examination rooms for Highland technique and theory certifications worldwide.",
+   "occasions_and_meaning": "The dance is performed competitively across divisions ranging from primary to premier, at traditional Highland Games, and within structured technical examinations. While folklore links its movements to victory dances on targets, its modern practice centres on athletic discipline, adherence to SOBHD championship syllabi, and competitive judging.",
+   "notable_figures": "Dancer John Gillis of Cape Breton Island, Nova Scotia, preserved a percussive variant whose steps were recorded by Frank Rhodes in 1957. Pedagogical accounts include manuals published by Prof. Grant of Buffalo, New York (1892) and F. Leslie Clendenen (1903). In popular culture, Alan Cumming performed the Highland Fling in the 2002 feature film Nicholas Nickleby.",
+   "regional_variants": "On Cape Breton Island in Nova Scotia, a percussive step-dance style of the Fling was remembered by John Gillis and documented by Frank Rhodes in 1957; in this variant, each step is preceded by a circular travelling step danced to the first part of the tune 'Sterling Castle', followed by individual Fling steps danced to the second part.",
+   "lineage": "Derived from setting steps within the social Strathspey Reel, codified into competition solo dance in Scotland during the 19th and 20th centuries by teachers and later by the Scottish Official Board of Highland Dancing (SOBHD)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stand on spot, raise left arm curved upward and place right hand on hip",
+    "Hop on left foot while extending right toe to second position with heel raised (count 1)",
+    "Hop on left foot while bringing right foot up behind left leg with toe pointing down (count 2)",
+    "Hop on left foot while extending right toe to second position with heel raised (count 3)",
+    "Hop on left foot while bringing right foot up in front of left leg with toe pointing down (count 4)"
+   ],
+   "rhythm": "4/4 strathspey meter",
+   "formation": "Solo dancer remaining stationary on a single spot",
+   "level_notes": "Four-step versions are danced by primary, beginner, and novice competitors; six-step versions are performed by intermediate and premier dancers; eight-step versions appear at traditional Highland Games and theory exams."
+  },
+  "claims": [
+   {
+    "text": "The Highland Fling gained popularity as a solo dance in the early nineteenth century.",
+    "source": "https://en.wikipedia.org/wiki/Highland_Fling"
+   },
+   {
+    "text": "John Jamieson defined the Highland Fling in 1808 as a species of movement in dancing rather than an isolated particular dance.",
+    "source": "https://en.wikipedia.org/wiki/Highland_Fling"
+   },
+   {
+    "text": "A key objective for modern dancers is to remain rooted on the identical spot throughout the entire performance.",
+    "source": "https://en.wikipedia.org/wiki/Highland_Fling"
+   },
+   {
+    "text": "A percussive style of the dance remembered by John Gillis in Cape Breton Island was recorded by Frank Rhodes in 1957.",
+    "source": "https://en.wikipedia.org/wiki/Highland_Fling"
+   },
+   {
+    "text": "In 2008 the Scottish Official Board of Highland Dancing recommended a performance tempo between 112 and 124 beats per minute.",
+    "source": "https://en.wikipedia.org/wiki/Highland_Fling"
+   },
+   {
+    "text": "The dance is performed at multiple competition tiers from primary to premier as well as during theory and technique examinations.",
+    "source": "https://en.wikipedia.org/wiki/Highland_Fling"
+   },
+   {
+    "text": "Legend recounts that Highland warriors danced the Fling upon a targe shield after victory in battle.",
+    "source": "https://de.wikipedia.org/wiki/Highland_Fling"
+   },
+   {
+    "text": "Historical mentions date the dance as an independent solo form to 1824 and its competitive premiere to around 1840.",
+    "source": "https://de.wikipedia.org/wiki/Highland_Fling"
+   },
+   {
+    "text": "The execution of hand and arm gestures must follow laws of opposition during the dance.",
+    "source": "https://archive.org/details/danceman086"
+   },
+   {
+    "text": "In the opening step, the dancer hops on the left foot while extending the right toe to second position with heel raised on count one.",
+    "source": "https://archive.org/details/danceman086"
+   }
+  ],
+  "citation": {
+   "claims": 10,
+   "supported": 10,
+   "rate": 1.0
+  },
+  "gaps": [
+   "No detailed biomechanical descriptions of foot turnout angles or exact knee flexion angles are detailed in the sources.",
+   "Specific scoring deductions for competition mistakes are not itemised in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "112-124 bpm",
+   "meter": "4/4",
+   "rhythm_pattern": "Strathspey rhythm with dotted phrasing in 4/4 time",
+   "instruments": [
+    "Bagpipes"
+   ],
+   "vocal_style": "Instrumental (unaccompanied by voice in standard competition)",
+   "musical_form": "Strathspey tune in repeating eight-bar strains",
+   "mood_keywords": [
+    "Vigorous",
+    "Stately",
+    "Disciplined",
+    "Rhythmic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Monymusk",
+     "artist": "Traditional bagpipe repertoire"
+    },
+    {
+     "title": "Sterling Castle",
+     "artist": "Traditional Cape Breton repertoire"
+    }
+   ],
+   "sound_description": "A driving, martial strathspey tempo played on the Scottish Great Highland bagpipe, marked by crisp drones and sharp cut-and-dot melodic ornamentation in four-four time."
+  },
+  "movement_profile": {
+   "posture": "Upright body framework, standing vertically without traveling away from the spot.",
+   "footwork": "Rhythmical hops on one foot while the working leg extends to second position with heel raised, then pulls sharply behind or in front of the supporting calf with toe pointing down.",
+   "arms_and_hands": "Oppositional arm placement: one arm raised overhead with hand curved while the opposite hand rests on the hip, alternating smoothly when stepping legs swap.",
+   "hips_and_torso": "Held firm and upright above the leaping legs, maintaining equilibrium while turning or changing feet.",
+   "formation_and_space": "Solo performance confined strictly to a single spot; competitors are required to keep the initial and final steps anchored in that same place.",
+   "partnering": "None (strictly solo display).",
+   "tempo_feel": "Deliberate and highly controlled moderate tempo between 112 and 124 bpm, resisting historic rushed pacing.",
+   "signature_moves": [
+    {
+     "name": "Shedding",
+     "description": "The mandatory opening step involving hopping on one foot while extending the free leg to second position and drawing it alternately behind and in front of the leg."
+    },
+    {
+     "name": "Last Shedding",
+     "description": "The compulsory final step of the dance, mirroring the opening shedding sequences to finish the routine."
+    },
+    {
+     "name": "Shake and turn",
+     "description": "Step combining hopping foot shakes with quarter-turn rotations on each count."
+    },
+    {
+     "name": "Toe-and-heel",
+     "description": "A competition step featuring deliberate alternating placements of the toe and heel."
+    }
+   ],
+   "levels_and_jumps": "Continuous vertical springing and hopping on the ball of the foot with rapid mid-air extensions and leg flexions.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Drifting or traveling away from the spot; moving without observing the laws of arm-and-leg opposition; dropping the raised heel during toe extensions."
+  },
+  "episode_brief": {
+   "title_hook": "Dancing on the Shield",
+   "logline": "From mythical battlefield targes to modern competition platforms, discover how the Highland Fling transformed into a masterclass of airborne precision on a single spot.",
+   "beats": [
+    "Introduce the visual of a solo dancer pinned to a tiny square of grass at a Highland gathering, defying gravity without traveling an inch.",
+    "Trace the 1808 definition by John Jamieson of the 'fling' as a dance step rather than an independent dance.",
+    "Explore the romantic legend of warriors balancing across a spiky round targe, contrasted with its 1840 competitive emergence.",
+    "Analyze the dramatic deceleration of bagpipe tempo from 192 bpm in the early 1900s to the exacting 114 bpm of modern SOBHD rules.",
+    "Highlight the transatlantic crossing to Cape Breton Island, where John Gillis preserved an older percussive travelling variant to 'Sterling Castle'.",
+    "Demonstrate the mandatory opening 'Shedding' step, showcasing the precise law of opposition between arms and feet."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Novice",
+     "goal": "Master the four-bar hopping rhythm and basic arm opposition",
+     "drills": [
+      "Practice hopping four counts on the left foot, then four counts on the right foot.",
+      "Hold the left hand raised aloft while placing right hand on hip, then switch cleanly on cue.",
+      "Coordinate the single hop with extending the free toe into second position with heel raised."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the full First Step (Shedding) without drifting off the mark",
+     "drills": [
+      "Hop on left while extending right toe to second position (count 1).",
+      "Hop on left while drawing right toe behind the ankle, toe pointing down (count 2).",
+      "Hop on left while extending right toe back to second position (count 3).",
+      "Hop on left while drawing right toe across the front of the ankle (count 4)."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Complete the Shake and Turn with accurate quarter-rotations",
+     "drills": [
+      "Drill quarter-turns toward the left hand while executing continuous hops on the left foot.",
+      "Combine turning hops with alternating front and back leg placements on each quarter turn.",
+      "Perform a four-step competitive sequence transitioning seamlessly into Last Shedding at 114 bpm."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Pleated kilt swinging sharply in rhythm against mid-air leg movements",
+    "Highland targe shield with a spiked boss set on the turf",
+    "Close-up of soft ghillies pointing straight downward against the calf",
+    "The bagpiper sounding the opening measures of 'Monymusk'"
+   ],
+   "instructor_persona": "An exacting, supportive Highland dance adjudicator who focuses on upright posture, absolute stillness of spatial position, and crisp musicality.",
+   "music_cue": "A brisk opening drone followed by the rhythmic, dotted Strathspey beats of 'Monymusk' at 114 bpm."
+  },
+  "connections": [
+   {
+    "name": "Strathspey Reel",
+    "relation": "parent",
+    "note": "Early solo Highland Fling routines were based on individual preferred setting steps from the Strathspey Reel."
+   },
+   {
+    "name": "Sword Dance",
+    "relation": "sibling",
+    "note": "A fellow core competition dance within the official Highland dancing syllabus."
+   },
+   {
+    "name": "Seann Triubhas",
+    "relation": "sibling",
+    "note": "Forms the standard core of competitive Scottish Highland solo dances alongside the Highland Fling."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the Shedding pattern while seated upright in a sturdy chair: alternate extending the toe into second position with raised heel, followed by lifting the foot to tap behind and in front of the opposite ankle, while executing opposing arm positions.",
+    "standing_version": "Hold onto a ballet barre or stable chair back with one hand, eliminating continuous hopping in favour of rhythmic weight transfers and low-impact toe extensions to second position.",
+    "tempo_and_range": "Reduce tempo to 80–90 bpm and limit extensions to comfortable, low floor touches.",
+    "counts": "Counts 1 to 4 executed over slow, steady two-beat intervals.",
+    "avoid": [
+     "Jumping or continuous hopping on one foot",
+     "Quick quarter-turn rotations",
+     "Deep knee bending or high knee lifts"
+    ]
+   },
+   "children": {
+    "game_version": "Place a small marked square or cardboard disc on the floor; dancers must perform the hops and toe taps without letting their landing foot step outside the target square.",
+    "duration_minutes": "15",
+    "counts": "1, 2, 3, 4 counted aloud with spoken calls: 'Out, back, out, front!'",
+    "avoid": [
+     "Prolonged hopping without foot changes",
+     "Excessive repetitions causing ankle fatigue"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-21T19:43:31Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
   }
  },
  "performances": [
@@ -85,6 +371,15 @@
    }
   }
  ],
- "fingerprint": "43487399e40bb203",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/highland-fling.json"
+ },
+ "fingerprint": "7ac3cb34e335e3c9",
+ "updated": "2026-12-21"
 }

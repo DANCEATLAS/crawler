@@ -1,0 +1,192 @@
+{
+ "slug": "kuchipudi",
+ "version": 4,
+ "fingerprint": "bed7c6b44ac931c7",
+ "asked_at": "2026-12-21T22:32:07Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 6035
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 4846
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 870
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kuchipudi",
+   "kind": "encyclopedia",
+   "chars": 1423
+  },
+  {
+   "url": "https://archive.org/details/kuchipudidance00cent",
+   "kind": "book",
+   "chars": 3851
+  },
+  {
+   "url": "https://doi.org/10.55056/jec.1031",
+   "kind": "study",
+   "chars": 1191,
+   "index": "doaj",
+   "title": "Framework for real-time bounding box detection of Indian dance movements for multiple persons on a 5G multi-access edge computing server"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0310795",
+   "kind": "study",
+   "chars": 1783,
+   "index": "doaj",
+   "title": "Registered report: The effectiveness of a Bhagavad Gita intervention to reduce psychological distress in homeless people-A randomised controlled trial."
+  },
+  {
+   "url": "https://doi.org/10.6092/issn.2036-1599/6625",
+   "kind": "study",
+   "chars": 1122,
+   "index": "doaj",
+   "title": "Annotated Bibliography on Kuchipudi Dance Sources"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kuchipudi is recognized as one of the eight major Indian classical dance forms originating in Andhra Pradesh.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Evidence of Kuchipudi's earlier existence appears in 10th-century copper inscriptions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional musical instruments accompanying Kuchipudi include the mridangam, cymbals, veena, flute, and tambura.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The style of Kuchipudi is characterized as sharp and brilliant when performed to Carnatic music.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kuchipudi emerged in the village of Kuchelapuram in Andhra Pradesh.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kuchipudi takes its name from the village in the Krishna district of Andhra Pradesh.",
+   "stands_on": "https://archive.org/details/kuchipudidance00cent",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Kuchipudi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Kuchipudi is named after the village in Krishna district of Andhra Pradesh named Kuchipudi"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Popularity of Kuchipudi has expanded globally with worldwide performances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 11,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 1,
+  "otherwise": 0,
+  "part": 8,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Kuchipudi",
+   "quote": "Kuchipudi (en télugu: కూచిపూడి) es una danza clásica de la India de la región de Andhra Pradesh.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Kuchipudi",
+   "quote": "Le kuchipudi est une danse classique indienne.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Kuchipudi",
+   "quote": "El cantante es acompañado por una mridangam (un instrumento clásico de percusión del sur de India), un violín, una flauta y la tambura (un instrumento de cuerdas que se pulsan).",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Kuchipudi",
+   "quote": "Für die Musik kommen südindische Instrumente wie Mridangam (Perkussion), Flöte und Tambura (Saiteninstrument, das gezupft wird) zum Einsatz.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Kuchipudi",
+   "quote": "It originated in Kuchipudi, a village in the Indian state of Andhra Pradesh.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Kuchipudi",
+   "quote": "celle-ci vient du village de Kuchipudi dans l'État de l'Andhra Pradesh (sud de l'Inde)",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Kuchipudi",
+   "quote": "Kuchipudi ist auch der Name eines kleinen Dorfes im Taluk Divi des Distrikts Krishna. Ansässige Brahmanen praktizierten den Tanz und der Ort bekam daher seinen Namen.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Kuchipudi",
+   "quote": "La importancia de la forma del baile de Kuchipudi no es limitada sólo en India. Ahora, hay un número popular de profesores de Kuchipudi, coreógrafos y bailarínes en Norteamérica, Reino Unido, Australia y otras partes del mundo.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,8 +1,8 @@
 # Toyi-toyi — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic activist and political historian focused on collective movement, stamina, and vocal power.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Shook Apartheid
 NARRATION: This is Toyi-toyi. 1970s-1980s onward.
-ON SCREEN: Hero video, first 10 seconds (XPuQBqNhH1M)
+ON SCREEN: Hero video, first 10 seconds (_gQkWMekXeQ)
 ON SCREEN: Title card: Toyi-toyi · South Africa · 1970s-1980s onward
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Toyi-toyi begins as foot stomping and spontaneous chanting during pub
 NARRATION: Participants move in collective group formations, executing high-kneed marching steps that echo military drills while chanting political slogans or songs.
 NARRATION: Beginners join by matching the heavy, rhythmic footfalls of the crowd and responding to lead chants, maintaining energy over long spatial marches through public streets.
 NARRATION: Watch for High-knee foot stomp.
-ON SCREEN: Hero video full screen, 30–45 s (XPuQBqNhH1M)
+ON SCREEN: Hero video full screen, 30–45 s (_gQkWMekXeQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dense crowd or line marching formation moving through streets
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -302,7 +302,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Toyi-toyi requires no specific traditional attire or formal costume; participants dance in everyday clothing, protest attire, or union apparel. It takes place primarily in open public settings such as city streets, protest sites, and public squares during street demonstrations, service delivery protests, and trade union actions.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'XPuQBqNhH1M', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': '_gQkWMekXeQ', 'checked_by_vision_model': True, 'title': "White People can't march: A How to Toyi-Toyi Guide for Dummies"}
 Images: 1 licensed — philipp from cape town, south africa / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Close-up of boots and shoes stomping on asphalt, Wide shots of dense crowds moving in unified rhythm down broad avenues, Open mouths chanting call-and-response slogans
@@ -312,7 +312,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
+Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs

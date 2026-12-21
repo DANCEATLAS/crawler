@@ -2,18 +2,21 @@
  "contract": "da_music_card_v1",
  "slug": "jota-spain",
  "name": "Jota",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "one witness",
+   "value": "Jota",
+   "witnesses": [
+    "one catalogue"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -49,7 +52,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Jena, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +71,36 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Saludo / Bow",
+     "counts": "1, 2, 3",
+     "teacher": "Jena",
+     "lesson": "D5B_Xs008X0"
+    },
+    {
+     "step": "Figure Number 1",
+     "counts": "1-2-3, 1-2-3",
+     "teacher": "Jena",
+     "lesson": "D5B_Xs008X0"
+    },
+    {
+     "step": "Figure Number 2",
+     "counts": "1, 2, 3",
+     "teacher": "Jena",
+     "lesson": "D5B_Xs008X0"
+    },
+    {
+     "step": "Figure Number 3",
+     "counts": "2 measure and 3 counts",
+     "teacher": "Jena",
+     "lesson": "D5B_Xs008X0"
+    }
+   ],
+   "witnesses": [
+    "the teacher Jena, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -161,5 +199,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

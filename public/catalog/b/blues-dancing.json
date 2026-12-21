@@ -259,11 +259,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "Simple one-step or two-step",
+     "second": "Side to side basic step"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -299,7 +303,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -312,10 +316,10 @@
   },
   "counts": {
    "held": 0,
-   "general": 0,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 2,
+   "read": 1,
+   "not_compared": 0,
    "one": 11
   }
  },

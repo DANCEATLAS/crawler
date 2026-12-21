@@ -1,6 +1,6 @@
 # Naleyo — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 80 tutorial(s) of the african-diaspora family studied · videos studied: 80
+Source: 83 tutorial(s) of the african-diaspora family studied · videos studied: 83
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; bend your knees; flexin de rodillas; movimiento de cadera; lado lado
+Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (2): https://en.wikipedia.org/wiki/Naleyo; https://www.wikidata.org/wiki/Q124339531

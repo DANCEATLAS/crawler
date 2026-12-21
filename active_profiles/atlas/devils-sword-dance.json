@@ -1,13 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c6a81719010810705ea4d771acba4b43bb596cb9ce4fde849bad144a51719ad1",
+  "fingerprint": "260c3c300e5d9dfe9bb9eead3cd93623f068a7846b4f7048e11ca2de121236b0",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,7 +62,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
@@ -46,7 +92,7 @@
   "music_options": [],
   "name": "Devil's Sword Dance",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/devils-sword-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +103,12 @@
   },
   "slug": "devils-sword-dance",
   "sources": [
-    "https://en.wikipedia.org/wiki/Devil%27s_sword_dance",
-    "https://www.jeepe.jp/en/articles/oni-kenbai-iwate-guide-1352"
+    "https://en.wikipedia.org/wiki/Sword_dance",
+    "https://www.wikidata.org/wiki/Q512245",
+    "https://es.wikipedia.org/wiki/Danza_de_las_espadas",
+    "https://fr.wikipedia.org/wiki/Danse_avec_épée",
+    "https://de.wikipedia.org/wiki/Schwerttanz",
+    "https://it.wikipedia.org/wiki/Danza_della_spada"
   ],
   "state": "researching",
   "video_evidence": []

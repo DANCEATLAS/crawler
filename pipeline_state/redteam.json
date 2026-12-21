@@ -629,9 +629,114 @@
      "on": "2026-12-20"
     }
    ]
+  },
+  {
+   "id": "R43",
+   "what": "The distinction between 'display' and 'instructional' dance variants.",
+   "why": "The mentor fails to identify if a performance-only dance is safe or appropriate for a learner to attempt, causing injury or frustration.",
+   "fill": "Ethnographic classification tags for dance intent: 'for performance', 'for social participation', or 'for ritual'.",
+   "count": "1113 dances categorized by intent.",
+   "named_by": [
+    {
+     "chair": "ethnomusicologist",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "R44",
+   "what": "Kinesthetic feedback loop latency requirements.",
+   "why": "The mentor will fail if the system's reaction time to the user's movement creates a desync that disrupts the user's natural sense of rhythm.",
+   "fill": "A maximum millisecond threshold for motion-capture-to-visual-feedback synchronization.",
+   "count": "One universal benchmark for real-time responsiveness.",
+   "named_by": [
+    {
+     "chair": "ethnomusicologist",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "R45",
+   "what": "The 'gender-neutral' or 'role-agnostic' technical translation of partner dances.",
+   "why": "The mentor forces a specific gender role on the learner, failing to accommodate LGBTQ+ dancers or those wishing to learn both roles.",
+   "fill": "Standardized instructional scripts for 'lead' and 'follow' roles independent of the performer's gender.",
+   "count": "All 1113 dances indexed by role, not gender.",
+   "named_by": [
+    {
+     "chair": "ethnomusicologist",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "R46",
+   "what": "Proprioceptive safety markers for non-standard floor surfaces.",
+   "why": "The mentor fails the person by suggesting movements (like high-impact jumps) that are biomechanically dangerous on common home materials like concrete or tile.",
+   "fill": "A surface-compatibility safety matrix mapped to dance styles.",
+   "count": "1113 safety-rated dance profiles.",
+   "named_by": [
+    {
+     "chair": "ethnomusicologist",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "R47",
+   "what": "The regional taxonomy of dance authority and lineage permissions.",
+   "why": "A learner is taught a closed ceremonial form by an unauthorized AI mentor, violating oral traditions and incurring community censure or ritual taboo.",
+   "fill": "An ethnographic index recording lineage holder permissions per village, measureable as boolean community consent.",
+   "count": "0 dances with verified open lineage",
+   "named_by": [
+    {
+     "chair": "ethnomusicologist",
+     "part": "person",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "R48",
+   "what": "The gendered separation and role-exclusivity rules within partner and group dances.",
+   "why": "The mentor assigns inappropriate partner roles, violating traditional social rules of engagement in gender-segregated or sex-restricted cultural dances.",
+   "fill": "A strict sociolinguistic metadata tag per dance specifying permitted gender pairings, countable in the index.",
+   "count": "0 fully tagged partner dances",
+   "named_by": [
+    {
+     "chair": "ethnomusicologist",
+     "part": "person",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "R49",
+   "what": "The seasonal and ritual calendar constraints governing when a dance may be performed.",
+   "why": "The mentor teaches harvest or funerary dances out of season, breaking cultural taboos against untimely performance of sacred acts.",
+   "fill": "A calendar lookup database mapping dance titles to permissible Gregorian and lunar dates, measurable by date coverage.",
+   "count": "0 dances with temporal taboos mapped",
+   "named_by": [
+    {
+     "chair": "ethnomusicologist",
+     "part": "person",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-21"
+    }
+   ]
   }
  ],
- "last_id": 42,
+ "last_id": 49,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -722,6 +827,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-20",
    "who": "An ethnomusicologist who specializes in the conservation of oral musical traditions."
+  },
+  {
+   "by": "ethnomusicologist",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-21",
+   "who": "A dance ethnologist specialized in the politics of body representation and movement preservation."
   }
  ],
  "said_to_be_wrong": [
@@ -730,9 +841,15 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-16",
    "says": "The existing list fails to distinguish between 'beginner' and 'geriatric beginner'; a seventy-year-old's 'beginner' is not the same as a thirty-year-old's."
+  },
+  {
+   "chair": "ethnomusicologist",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-21",
+   "says": "The list of 'what a child can do' assumes developmental capability is a static fact rather than a cultural interpretation that varies by region."
   }
  ],
- "turn": 9,
+ "turn": 10,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -742,6 +859,7 @@
   "deaf_learner": 1,
   "blind_learner": 1,
   "keeper_of_a_tradition": 1,
-  "musician_of_the_style": 1
+  "musician_of_the_style": 1,
+  "ethnomusicologist": 1
  }
 }

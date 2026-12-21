@@ -1,6 +1,6 @@
 # Ceska beseda — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; what to avoid / common mistakes
 
@@ -319,9 +319,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 57 tutorial(s) of the ballroom-partner family studied · videos studied: 57
+Source: 61 tutorial(s) of the ballroom-partner family studied · videos studied: 61
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; back it up; walk walk
+Cues: side close side; 1-2-3; side together side; side step; 1 2 3; side; slow slow quick quick; triple step; man starts with right foot forward; lady starts with left foot back; schritt schrg zurck; doppel vorwrts
 
 Sources (3): https://en.wikipedia.org/wiki/Furiant; https://www.wikidata.org/wiki/Q11179556; https://de.wikipedia.org/wiki/Česká_beseda

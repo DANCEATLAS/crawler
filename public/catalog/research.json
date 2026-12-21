@@ -3,31 +3,31 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 144,
-  "read": 124,
+  "read": 127,
   "next": 6,
-  "waiting": 4,
-  "thin": 10,
+  "waiting": 3,
+  "thin": 8,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 61,
-  "papers": 75,
-  "papers_shown": 75,
-  "findings_checked": 571,
+  "owner_read": 64,
+  "papers": 78,
+  "papers_shown": 78,
+  "findings_checked": 585,
   "searches": 58,
-  "searches_asked": 40
+  "searches_asked": 41
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "mentoring",
-  "peer_tutoring_of_movement",
-  "life_skills_that_transfer",
-  "movement_direction",
-  "laban_movement_analysis",
-  "emotion_in_the_body"
+  "non_dancers_learning_to_move",
+  "dance_and_its_music_together",
+  "learning_in_the_first_language",
+  "mouth_music_for_dancing",
+  "music_with_a_part_left_out",
+  "how_a_talk_with_a_machine_is_begun"
  ],
  "groups": [
   {
@@ -560,12 +560,12 @@
     {
      "key": "peer_tutoring_of_movement",
      "name": "peer tutoring of movement",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "teach_back",
       "error_correction"
      ],
-     "on": "2026-11-23"
+     "on": "2026-12-21"
     },
     {
      "key": "peer_mentoring",
@@ -624,12 +624,57 @@
     {
      "key": "life_skills_that_transfer",
      "name": "life skills that transfer",
-     "state": "next",
+     "state": "read",
      "tags": [
       "method_made_visible",
       "long_road"
      ],
-     "on": "2026-11-23"
+     "on": "2026-12-21",
+     "principle": "Structured physical activity programs can intentionally teach life skills like emotional regulation and decision-making that learners successfully transfer to home, school, and other life domains.",
+     "for_the_teacher": [
+      "Explicitly connect movements and lesson activities to real-world life skills like managing emotions or making intentional decisions.",
+      "Design activities that actively promote positive peer interaction and a caring, autonomy-supportive climate."
+     ],
+     "findings": [
+      {
+       "finding": "A meta-study of positive youth development identified that effective programs feature specific life skill building activities combined with explicit transfer activities.",
+       "quote": "life skill program focus (life skill building activities and transfer activities)",
+       "source": "https://europepmc.org/article/MED/27695511"
+      },
+      {
+       "finding": "Virtual physical activity programs can successfully engage participants and facilitate positive emotional responses and life skill transfer during challenging times.",
+       "quote": "our findings also suggest virtual sport-based PYD activities may facilitate life skill transfer; an important developmental mechanism for learning",
+       "source": "https://europepmc.org/article/MED/34025014"
+      },
+      {
+       "finding": "Participants in an intentional physical activity development program scored favorably on managing emotions, resolving conflicts, helping others, and making intentional decisions.",
+       "quote": "Girls in GOTR compared favorably to the Sport and PE girls on all life skills-managing emotions, resolving conflicts, helping others, and making intentional decisions",
+       "source": "https://europepmc.org/article/MED/32615539"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/27695511",
+       "title": "A grounded theory of positive youth development through sport based on results from a qualitative meta-study",
+       "authors": "Holt NL, Neely KC, Slater LG, Camiré M, Côté J, Fraser-Thomas J, MacDonald D, Strachan L, Tamminen KA.",
+       "year": "2017",
+       "journal": "International review of sport and exercise psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/34025014",
+       "title": "Virtual Sport-Based Positive Youth Development During the COVID-19 Pandemic",
+       "authors": "Bates S, Greene D, O'Quinn L.",
+       "year": "2021",
+       "journal": "Child & adolescent social work journal : C & A"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/32615539",
+       "title": "Evaluating Girls on the Run in Promoting Positive Youth Development: Group Comparisons on Life Skills Transfer and Social Processes",
+       "authors": "Weiss MR, Kipp LE, Phillips Reichter A, Bolter ND.",
+       "year": "2020",
+       "journal": "Pediatric exercise science"
+      }
+     ]
     },
     {
      "key": "how_teachers_learn_to_teach",
@@ -694,22 +739,53 @@
     {
      "key": "movement_direction",
      "name": "movement direction",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "character_and_attitude",
       "reason_for_the_movement"
      ],
-     "on": "2026-11-30"
+     "on": "2026-12-21"
     },
     {
      "key": "laban_movement_analysis",
      "name": "laban movement analysis",
-     "state": "next",
+     "state": "read",
      "tags": [
       "reason_for_the_movement",
       "imagery"
      ],
-     "on": "2026-11-30"
+     "on": "2026-12-21",
+     "principle": "Laban Movement Analysis provides a systematic method to categorize and describe the structural, qualitative, spatial, and expressive characteristics of human movement.",
+     "for_the_teacher": [
+      "Guide learners to explore different effort qualities, such as changes in weight, space, time, and flow, to understand the expressive dynamics of their movements."
+     ],
+     "findings": [
+      {
+       "finding": "Laban Movement Analysis categorizes human movement into four primary areas known as BESS: Body, Effort, Shape, and Space.",
+       "quote": "In the U.S., Irmgard Bartenieff, a student of Laban's, later elaborated four categories – Body, Effort, Shape and Space – and this system (known as BESS) is still commonly taught today.",
+       "source": "https://en.wikipedia.org/wiki/Laban_movement_analysis"
+      },
+      {
+       "finding": "Specific motor elements and effort qualities are uniquely associated with expressing and enhancing basic emotions.",
+       "quote": "Each emotion was predicted by a unique set of motor elements and each motor element predicted only one emotion.",
+       "source": "https://europepmc.org/article/MED/26793147"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Laban_movement_analysis",
+       "title": "Laban movement analysis",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/26793147",
+       "title": "Emotion Regulation through Movement: Unique Sets of Movement Characteristics are Associated with and Enhance Basic Emotions",
+       "authors": "Shafir T, Tsachor RP, Welch KB.",
+       "year": "2015",
+       "journal": "Frontiers in psychology"
+      }
+     ]
     },
     {
      "key": "embodying_a_character",
@@ -908,12 +984,58 @@
     {
      "key": "emotion_in_the_body",
      "name": "emotion in the body",
-     "state": "next",
+     "state": "read",
      "tags": [
       "character_and_attitude",
       "feel_and_groove"
      ],
-     "on": "2026-12-01"
+     "on": "2026-12-21",
+     "principle": "Human emotions are expressed and recognized through dynamic body movements and postures, which are as critical as facial expressions for conveying emotional states.",
+     "for_the_teacher": [
+      "Encourage students to exaggerate their movements to help them embody and communicate the intended emotion of the dance.",
+      "Use chest and posture cues to help students physically manifest specific emotional qualities like confidence or openness.",
+      "Remind students that their whole body, not just their face, is a tool for expressing the emotional narrative of the dance."
+     ],
+     "when_it_does_not_apply": "The interpretation of body language and posture is often culture-dependent, and individuals with autism spectrum disorders may experience deficits in processing these emotional signals.",
+     "findings": [
+      {
+       "finding": "Basic emotions are readily identifiable through body movements, and exaggerating these movements increases both recognition accuracy and perceived emotional intensity.",
+       "quote": "Recognition tasks confirmed previous findings that basic emotions are readily identifiable from body movements, even when static form information is minimised by use of point-light displays",
+       "source": "https://europepmc.org/article/MED/15330366"
+      },
+      {
+       "finding": "The brain processes body expressions of emotion using neural mechanisms similar to those used for facial expressions, highlighting the importance of the whole body in emotional communication.",
+       "quote": "The fact that these two areas have previously been associated with the processing of faces and facial expressions [5-8] suggests synergies between facial and body-action expressions of emotion.",
+       "source": "https://europepmc.org/article/MED/14680638"
+      },
+      {
+       "finding": "Specific body postures, such as chest positioning or limb orientation, are reliable indicators of emotional states like confidence, aggression, or submissiveness.",
+       "quote": "When the posture of the chest is fuller, and it is positioned relatively forward, then this is a sign of confidence. If it is thrusting prominently forward, then this may be an indication that the person wants to be socially prominent",
+       "source": "https://en.wikipedia.org/wiki/Body_language"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/15330366",
+       "title": "Emotion perception from dynamic and static body expressions in point-light and full-light displays",
+       "authors": "Atkinson AP, Dittrich WH, Gemmell AJ, Young AW.",
+       "year": "2004",
+       "journal": "Perception"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/14680638",
+       "title": "Seeing fearful body expressions activates the fusiform cortex and amygdala",
+       "authors": "Hadjikhani N, de Gelder B.",
+       "year": "2003",
+       "journal": "Current biology : CB"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Body_language",
+       "title": "Body language",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
     },
     {
      "key": "somatic_practice",
@@ -952,7 +1074,7 @@
     {
      "key": "non_dancers_learning_to_move",
      "name": "non dancers learning to move",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "dance_is_for_everyone",
       "body_adaptation"
@@ -1392,7 +1514,7 @@
     {
      "key": "dance_and_its_music_together",
      "name": "dance and its music together",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "music_early",
       "counts_and_rhythm"
@@ -1663,7 +1785,7 @@
     {
      "key": "learning_in_the_first_language",
      "name": "learning in the first language",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "from_what_you_already_do",
       "dance_is_for_everyone"
@@ -1673,7 +1795,7 @@
     {
      "key": "mouth_music_for_dancing",
      "name": "mouth music for dancing",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "counts_and_rhythm",
       "culture_and_meaning"
@@ -1757,7 +1879,7 @@
     {
      "key": "music_with_a_part_left_out",
      "name": "music with a part left out",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "music_early",
       "layering"
@@ -2467,7 +2589,7 @@
     {
      "key": "how_a_talk_with_a_machine_is_begun",
      "name": "how a talk with a machine is begun",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "checks_in",
       "quick_win"
@@ -6591,12 +6713,12 @@
     {
      "key": "mentoring",
      "name": "mentoring",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "own_story",
       "long_road"
      ],
-     "on": "2026-11-28"
+     "on": "2026-12-21"
     },
     {
      "key": "deliberate_practice",
@@ -6745,6 +6867,133 @@
   }
  ],
  "papers": [
+  {
+   "key": "paper-med-34293715",
+   "title": "Comparison of exergames versus conventional exercises on the cognitive skills of older adults: a systematic review with meta-analysis",
+   "on": "2026-12-21",
+   "tags": [
+    "reason_to_return",
+    "social_connection"
+   ],
+   "authors": "Soares VN, Yoshida HM, Magna TS, Sampaio RAC, Fernandes PT.",
+   "year": "2021",
+   "journal": "Archives of gerontology and geriatrics",
+   "url": "https://europepmc.org/article/MED/34293715",
+   "cited_by": 33,
+   "principle": "Exergames may offer cognitive benefits for older adults comparable to or potentially better than conventional physical training, though results require cautious interpretation.",
+   "for_the_teacher": [
+    "Incorporate interactive elements that require cognitive engagement alongside physical movement to potentially enhance cognitive outcomes.",
+    "Use digital platforms or interactive feedback systems to provide a structured and engaging environment for older learners."
+   ],
+   "when_it_does_not_apply": "The findings are based on studies with methodological heterogeneity, and results for specific cognitive tests like TMT-A, TMT-B, and Stroop showed no statistically significant difference between exergames and conventional exercise.",
+   "findings": [
+    {
+     "finding": "Exergames can provide cognitive benefits for older adults that are measurable through standardized assessments.",
+     "quote": "There were differences in favor of exergames in MMSE (raw mean difference=-1.58, 95% CI: -2.87 to -0.28, p",
+     "source": "https://europepmc.org/article/MED/34293715"
+    },
+    {
+     "finding": "Some research suggests that exergames might induce neurophysiological improvements that warrant further study.",
+     "quote": "Some studies reported possible neurophysiological benefits induced by exergames, which should be explored in future investigations.",
+     "source": "https://europepmc.org/article/MED/34293715"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/34293715",
+     "title": "Comparison of exergames versus conventional exercises on the cognitive skills of older adults: a systematic review with meta-analysis",
+     "authors": "Soares VN, Yoshida HM, Magna TS, Sampaio RAC, Fernandes PT.",
+     "year": "2021",
+     "journal": "Archives of gerontology and geriatrics"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-31824295",
+   "title": "A Pilot Study of an In-Home Multicomponent Exergame Training for Older Adults: Feasibility, Usability and Pre-Post Evaluation",
+   "on": "2026-12-21",
+   "tags": [
+    "repetition",
+    "body_adaptation",
+    "reason_to_return"
+   ],
+   "authors": "Adcock M, Thalmann M, Schättin A, Gennaro F, de Bruin ED.",
+   "year": "2019",
+   "journal": "Frontiers in aging neuroscience",
+   "url": "https://europepmc.org/article/MED/31824295",
+   "cited_by": 46,
+   "principle": "In-home exergame training combining dance and cognitive tasks is a feasible and enjoyable way for older adults to improve physical and cognitive functions.",
+   "for_the_teacher": [
+    "Ensure the software interface is highly reliable and technically flawless to maintain user engagement.",
+    "Incorporate multicomponent training that blends dance movements with cognitive challenges to support physical and mental health.",
+    "Design the training to be accessible and usable for older adults in their home environment."
+   ],
+   "when_it_does_not_apply": "The study focused on healthy, independently living older adults; efficacy in other populations or over longer periods requires further randomized controlled trials.",
+   "findings": [
+    {
+     "finding": "Exergame training is a feasible and usable intervention for older adults in their own homes.",
+     "quote": "To summarize, the exergame is generally feasible and usable for healthy older adults applied in an in-home setting and provides an overall positive emotional game experience.",
+     "source": "https://europepmc.org/article/MED/31824295"
+    },
+    {
+     "finding": "Technical reliability is essential for the success of home-based digital training programs.",
+     "quote": "Nevertheless, flawless technical functionality should be a mandatory consideration.",
+     "source": "https://europepmc.org/article/MED/31824295"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/31824295",
+     "title": "A Pilot Study of an In-Home Multicomponent Exergame Training for Older Adults: Feasibility, Usability and Pre-Post Evaluation",
+     "authors": "Adcock M, Thalmann M, Schättin A, Gennaro F, de Bruin ED.",
+     "year": "2019",
+     "journal": "Frontiers in aging neuroscience"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-31938075",
+   "title": "A usability study of a multicomponent video game-based training for older adults",
+   "on": "2026-12-21",
+   "tags": [
+    "repetition",
+    "reason_to_return",
+    "body_adaptation"
+   ],
+   "authors": "Adcock M, Sonder F, Schättin A, Gennaro F, de Bruin ED.",
+   "year": "2020",
+   "journal": "European review of aging and physical activity : official journal of the European Group for Research into Elderly and Physical Activity",
+   "url": "https://europepmc.org/article/MED/31938075",
+   "cited_by": 56,
+   "principle": "Combining physical and cognitive tasks in a game-based format is a highly usable and effective way to improve motor and cognitive functions in older adults.",
+   "for_the_teacher": [
+    "Incorporate dual-task elements into dance lessons, such as asking students to perform a movement while simultaneously counting or naming objects.",
+    "Use a game-like structure with clear goals to maintain high student engagement and attendance.",
+    "Focus on exercises that combine strength, balance, and coordination to support functional movement in older learners."
+   ],
+   "when_it_does_not_apply": "The study focused on healthy, independently living older adults; results may differ for individuals with significant mobility impairments or cognitive decline.",
+   "findings": [
+    {
+     "finding": "Older adults show high adherence to video game-based training programs that combine physical and cognitive exercises.",
+     "quote": "Results showed a high training attendance rate (87.1%, 18/21 training sessions on average) and a low attrition rate (9.5%, 2 drop-outs).",
+     "source": "https://europepmc.org/article/MED/31938075"
+    },
+    {
+     "finding": "Integrating physical exercises like dance with cognitive challenges leads to measurable improvements in physical performance.",
+     "quote": "Gait speed under dual-task condition, lower extremity muscle strength and reaction times in a cognitive task (divided attention) showed significant improvements",
+     "source": "https://europepmc.org/article/MED/31938075"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/31938075",
+     "title": "A usability study of a multicomponent video game-based training for older adults",
+     "authors": "Adcock M, Sonder F, Schättin A, Gennaro F, de Bruin ED.",
+     "year": "2020",
+     "journal": "European review of aging and physical activity : official journal of the European Group for Research into Elderly and Physical Activity"
+    }
+   ]
+  },
   {
    "key": "paper-med-20356643",
    "title": "Differences in motor learning success are associated with differences in M1 excitability",
@@ -9925,6 +10174,6 @@
    ]
   }
  ],
- "fingerprint": "5992d9d9f3e2d100",
- "updated": "2026-12-20"
+ "fingerprint": "e008947896edc33a",
+ "updated": "2026-12-21"
 }

@@ -2,8 +2,8 @@
  "slug": "urban-kiz",
  "name": "Urban Kiz",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:50Z",
- "researched_at": "2026-10-29T16:15:47Z",
+ "built_at": "2026-12-21T22:13:56Z",
+ "researched_at": "2026-12-21T20:44:05Z",
  "qc_score": 10.0,
  "status": "draft",
  "release_status": "not_validated",
@@ -45,15 +45,15 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "persona": "Technical and precise, focusing on the mechanics of weight transfer.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Urban Kiz",
-   "Urbankiz",
-   "UrbanKiz",
+   "French Style Kizomba",
    "Kizomba 2.0",
-   "French Style Kizomba"
+   "Kizomba Fusion",
+   "New Style Kizomba"
   ]
  },
  "episode_1": {
@@ -64,7 +64,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "Emerging in 2010s Paris, Urban Kiz detached from Kizomba's grounded hips by straightening the legs, tracking geometric lines, and pausing weight transfers through a delayed 'and-principle.'",
+     "Beyond the Beat: The Geometry of Urban Kiz",
      "This is Urban Kiz. 2010s."
     ],
     "on_screen": [
@@ -78,9 +78,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Urban Kiz developed in Paris during the 2010s as a divergence from Kizomba.",
-     "During the 2000s, Kizomba was exported abroad and introduced by the Angolan diaspora into countries such as Portugal, France, the United Kingdom, the Netherlands, and Spain.",
-     "Early video distribution on YouTube and Vimeo helped popularize alternative approaches."
+     "Urban Kiz originated in Paris around 2013, pioneered by Curtis Seldon and Cherazad Benyoucef.",
+     "It evolved from the international spread of Kizomba, incorporating influences from hip-hop, R&B, and Tango.",
+     "The name 'UrbanKiz' was adopted in 2015 to resolve confusion caused by the dance being sold as traditional Kizomba."
     ],
     "on_screen": [
      "Map: France · Europe",
@@ -93,8 +93,8 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Urban Kiz functions as a modern social partner dance.",
-     "Its development and naming reflected an intentional effort to carve out a distinct identity for dancers blending street dance dynamics with partnered connection, separating it from traditional Angolan Kizomba while maintaining historical lineage.",
+     "Urban Kiz is primarily a social partner dance performed in clubs and at international dance festivals.",
+     "It is used as a medium for artistic expression and social interaction within the global dance community.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -107,26 +107,26 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "Urban Kiz is a partner dance characterized by straight legs, upright frames, and higher muscular tension and movement energy compared to grounded Kizomba.",
-     "Dancers move along straight lines, executing sudden reversals or turning at perpendicular angles.",
-     "Choreographic mechanics frequently employ hip-hop elements such as stops, taps, and isolations, alongside tango-derived pivots and follower pirouettes."
+     "Dancers maintain an upright posture with straight legs and increased body tension.",
+     "Movement is characterized by linear paths, sharp perpendicular turns, and the use of the '&-principle' for weight transfers.",
+     "Isolations, stops, and taps are frequently used to synchronize with the music's dynamic breaks.",
+     "Watch for The &-principle, Perpendicular turns."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (GTttjkcUfbc)",
-     "Signature moves — MISSING"
+     "Captions name each signature move as it appears",
+     "Formation: Linear paths; directional changes at perpendicular angles."
     ],
-    "music": "diegetic (the video's own sound), underscore under narration",
-    "needs": [
-     "signature_moves"
-    ]
+    "music": "diegetic (the video's own sound), underscore under narration"
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The dance is performed to Ghetto-Zouk, Tarraxinha (Tarraxa), Afrobeat, and remixes featuring R&B, Rap, Dance, and Hip Hop.",
-     "The music features dynamic shifts in pace, containing bridge transitions to slower tempos, abrupt breaks, and accelerations that dancers match through syncopations and isolations."
+     "The dance is performed to Ghetto-Zouk, Tarraxinha, and remixes of R&B, Rap, and Hip Hop.",
+     "The music is defined by dynamic changes in pace, including bridges, accelerations, and frequent breaks that dancers match with specific movements.",
+     "Music features Ghetto-Zouk, Tarraxinha, and remixes of R&B, Rap, and Hip Hop, characterized by frequent breaks and tempo shifts."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
@@ -143,16 +143,14 @@
     "code": "costume",
     "title": "The costume and the setting",
     "duration_s": 60,
-    "narration": [
-     "Originating in social dance scenes and clubs in Paris, Urban Kiz expanded across international dance and music festivals.",
-     "Specific costuming rules or historical attire are not detailed in the sources."
-    ],
+    "narration": [],
     "on_screen": [
      "Images — MISSING",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
     "needs": [
+     "costume_and_setting",
      "images"
     ]
    },
@@ -161,9 +159,9 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Key pioneers include Curtis Seldon and Cherazad (Sherazad) Benyoucef, who reshaped the movement around 2013, as well as dancers Enah Lebon and Moun.",
-     "The dance originated in Paris, France, and while it remains most prevalent in Europe, by 2020 it spread across dozens of annual festivals across all six developed continents.",
-     "Urban Kiz directly diverged from Angolan Kizomba, while integrating technical figures and movement concepts from Argentine Tango (such as pivots) as well as body isolations, stops, and taps from Hip Hop."
+     "Curtis Seldon, Cherazad Benyoucef, Enah Lebon, and Moun are widely recognized as the pioneers who established the UrbanKiz brand in Paris.",
+     "While the style originated in Paris, it has spread globally, with significant prevalence in Europe and festivals across six continents.",
+     "Urban Kiz is a derivative of Kizomba, incorporating elements from Tango (pivots) and Hip Hop (isolations, taps, and stops)."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -175,22 +173,22 @@
     "code": "family",
     "title": "Family tree",
     "duration_s": 40,
-    "narration": [],
-    "on_screen": [
-     "Connections — MISSING"
+    "narration": [
+     "Urban Kiz is parent of Kizomba: Urban Kiz diverged from traditional Kizomba, adopting a more upright posture and linear movement.",
+     "Urban Kiz is influence of Tango: Urban Kiz incorporates specific steps like pivots from Tango."
     ],
-    "music": "underscore",
-    "needs": [
-     "connections"
-    ]
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
    },
    {
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Establish an upright partner frame with straight legs and body tension",
-     "Initiate a forward or backward step using the &-principle by placing a light tap with 10 to 20 percent of body weight",
+     "Before we go, one step. Tap step: Place 10-20% of body weight on the moving foot.",
+     "Gradual weight transfer: Shift remaining weight to the tapped foot.",
      "Count it: 1-2-3-4-5-6-7.",
      "Chapter 1 takes it slowly from here."
     ],
@@ -205,6 +203,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
+     "Discover how a Parisian dance movement redefined the connection between partner, music, and space.",
      "Sources: 2 references are listed with the profile."
     ],
     "on_screen": [
@@ -219,17 +218,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "the first steps of Urban Kiz",
-   "level": null,
+   "goal": "Master the tap and weight transfer.",
+   "level": "Beginner",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: the first steps of Urban Kiz.",
-      "Level: beginner. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Chapter 1 — First steps. Today: Master the tap and weight transfer..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Technical and precise, focusing on the mechanics of weight transfer."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -240,14 +239,14 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Upright with straight legs and increased body tension.",
+      "Uses isolations similar to Hip Hop."
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -272,8 +271,10 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Establish an upright partner frame with straight legs and body tension",
-      "Step 2: Initiate a forward or backward step using the &-principle by placing a light tap with 10 to 20 percent of body weight"
+      "Step 1: Tap step: Place 10-20% of body weight on the moving foot.",
+      "Step 2: Gradual weight transfer: Shift remaining weight to the tapped foot.",
+      "Footwork from the sources: Uses the '&-principle': tap (10-20% weight) followed by a gradual weight transfer.",
+      "Drill: Practice the 10-20% weight tap."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +289,9 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Gradually complete the bodyweight transfer onto the stepping foot",
-      "Step 4: Travel along a straight linear path rather than circular curves"
+      "Step 3: Linear movement: Travel along a straight path.",
+      "Step 4: Perpendicular turn: Change direction at a 90-degree angle.",
+      "Drill: Execute the gradual weight shift."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -318,6 +320,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Avoid grounded, knee-bent posture typical of traditional Kizomba.",
       "Teachers of this dance warn against: hanging around the neck like a koala bear",
       "Teachers of this dance warn against: pushing too much and losing balance",
       "Teachers of this dance warn against: making the slide too big"
@@ -348,8 +351,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the first steps of Urban Kiz.",
-      "Urban Kiz functions as a modern social partner dance.",
+      "You can now: Master the tap and weight transfer..",
+      "Urban Kiz is primarily a social partner dance performed in clubs and at international dance festivals.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -363,17 +366,17 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "the building the dance of Urban Kiz",
-   "level": null,
+   "goal": "Maintain linear paths and perpendicular turns.",
+   "level": "Intermediate",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Urban Kiz.",
-      "Level: intermediate. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Chapter 2 — Building the dance. Today: Maintain linear paths and perpendicular turns..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Technical and precise, focusing on the mechanics of weight transfer."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -384,14 +387,14 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Upright with straight legs and increased body tension.",
+      "Uses isolations similar to Hip Hop."
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -416,8 +419,9 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Change direction sharply at a perpendicular angle or reverse along the line",
-      "Step 2: Perform stops, foot taps, and upper-body isolations matching musical breaks"
+      "Step 1: Tap step: Place 10-20% of body weight on the moving foot.",
+      "Step 2: Gradual weight transfer: Shift remaining weight to the tapped foot.",
+      "Drill: Walk in straight lines."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -432,10 +436,15 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute pivots or pirouettes for the follower during open or linear transitions"
+      "Step 3: Linear movement: Travel along a straight path.",
+      "Step 4: Perpendicular turn: Change direction at a 90-degree angle.",
+      "The &-principle: A step that begins with a tap (10-20% weight) followed by a gradual transfer of body weight.",
+      "Perpendicular turns: Changing direction at sharp 90-degree angles.",
+      "Drill: Execute 90-degree directional changes."
      ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7",
@@ -461,6 +470,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Avoid grounded, knee-bent posture typical of traditional Kizomba.",
       "Teachers of this dance warn against: hanging around the neck like a koala bear",
       "Teachers of this dance warn against: pushing too much and losing balance",
       "Teachers of this dance warn against: making the slide too big"
@@ -478,7 +488,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: 1-2-3-4-5-6-7.",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Linear paths; directional changes at perpendicular angles."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -491,8 +501,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the building the dance of Urban Kiz.",
-      "Key pioneers include Curtis Seldon and Cherazad (Sherazad) Benyoucef, who reshaped the movement around 2013, as well as dancers Enah Lebon and Moun.",
+      "You can now: Maintain linear paths and perpendicular turns..",
+      "Curtis Seldon, Cherazad Benyoucef, Enah Lebon, and Moun are widely recognized as the pioneers who established the UrbanKiz brand in Paris.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -515,8 +525,8 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Urban Kiz.",
-      "Level: advanced. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Technical and precise, focusing on the mechanics of weight transfer."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -527,14 +537,14 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Upright with straight legs and increased body tension.",
+      "Uses isolations similar to Hip Hop."
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
@@ -559,8 +569,8 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Perform stops, foot taps, and upper-body isolations matching musical breaks",
-      "Step 2: Execute pivots or pirouettes for the follower during open or linear transitions"
+      "Step 1: Linear movement: Travel along a straight path.",
+      "Step 2: Perpendicular turn: Change direction at a 90-degree angle."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -574,16 +584,17 @@
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [],
+     "narration": [
+      "The &-principle: A step that begins with a tap (10-20% weight) followed by a gradual transfer of body weight.",
+      "Perpendicular turns: Changing direction at sharp 90-degree angles."
+     ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
      "counts": "1-2-3-4-5-6-7",
-     "repetitions": 3,
-     "needs": [
-      "signature moves"
-     ]
+     "repetitions": 3
     },
     {
      "code": "combine",
@@ -605,6 +616,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Avoid grounded, knee-bent posture typical of traditional Kizomba.",
       "Teachers of this dance warn against: hanging around the neck like a koala bear",
       "Teachers of this dance warn against: pushing too much and losing balance",
       "Teachers of this dance warn against: making the slide too big"
@@ -622,7 +634,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: 1-2-3-4-5-6-7.",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Linear paths; directional changes at perpendicular angles."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -636,7 +648,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the dancing it fully of Urban Kiz.",
-      "Urban Kiz directly diverged from Angolan Kizomba, while integrating technical figures and movement concepts from Argentine Tango (such as pivots) as well as body isolations, stops, and taps from Hip Hop.",
+      "Urban Kiz is a derivative of Kizomba, incorporating elements from Tango (pivots) and Hip Hop (isolations, taps, and stops).",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -657,11 +669,15 @@
   "rhythm_pattern": null,
   "instruments": [],
   "vocal_style": null,
-  "musical_form": null,
-  "mood": [],
-  "sound_description": null,
+  "musical_form": "Dynamic changes of pace with bridges, accelerations, and breaks.",
+  "mood": [
+   "dynamic",
+   "urban",
+   "rhythmic"
+  ],
+  "sound_description": "Music features Ghetto-Zouk, Tarraxinha, and remixes of R&B, Rap, and Hip Hop, characterized by frequent breaks and tempo shifts.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Urban Kiz (France). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Urban Kiz (France). Form: Dynamic changes of pace with bridges, accelerations, and breaks.. Mood: dynamic, urban, rhythmic. It should sound like this: Music features Ghetto-Zouk, Tarraxinha, and remixes of R&B, Rap, and Hip Hop, characterized by frequent breaks and tempo shifts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,10 +716,10 @@
    "title": "ENAH & POCAHONTAS FEAT METHODZ | DOUBLE TROUBLE PART 1 - URBAN KIZ FAM"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
    "restricted_attire": false,
-   "from_sources": "Originating in social dance scenes and clubs in Paris, Urban Kiz expanded across international dance and music festivals. Specific costuming rules or historical attire are not detailed in the sources.",
+   "from_sources": null,
    "reference_images": [],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
@@ -714,9 +730,13 @@
   },
   "images": [],
   "footage": [],
-  "motifs": [],
-  "costume_notes": "Originating in social dance scenes and clubs in Paris, Urban Kiz expanded across international dance and music festivals. Specific costuming rules or historical attire are not detailed in the sources.",
-  "setting_notes": "Urban Kiz functions as a modern social partner dance. Its development and naming reflected an intentional effort to carve out a distinct identity for dancers blending street dance dynamics with partnered connection, separating it from traditional Angolan Kizomba while maintaining historical lineage.",
+  "motifs": [
+   "Geometric lines on the floor.",
+   "Upright posture comparison.",
+   "Sharp, synchronized stops."
+  ],
+  "costume_notes": null,
+  "setting_notes": "Urban Kiz is primarily a social partner dance performed in clubs and at international dance festivals. It is used as a medium for artistic expression and social interaction within the global dance community.",
   "map": {
    "country": "France",
    "region": "Europe",
@@ -785,17 +805,15 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "posture, arms and hands",
-  "signature moves",
-  "two or more connections"
+  "the costume & setting section"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Urban_Kiz",
   "https://www.wikidata.org/wiki/Q30674423"
  ],
- "claims_verified": 11,
- "claims": 11,
+ "claims_verified": 6,
+ "claims": 6,
  "polished": false,
- "input_fingerprint": "2f1231e1a745c28d1dadc9c4a6ff88139423b238a5f71371e44d8ddba0f1be70",
+ "input_fingerprint": "d38436ce6f36ececc846087fc4841421058c233edb8b6590f58151d7fb27927a",
  "hero_checked": "pass"
 }

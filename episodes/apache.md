@@ -1,6 +1,6 @@
 # Apache — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 31 tutorial(s) of the stage-contemporary family studied · videos studied: 31
+Source: 36 tutorial(s) of the stage-contemporary family studied · videos studied: 36
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; satu dua tiga empat lima enam tujuh lapan; dilakukan 1 kali gong; bergeser ke kiri 1 gong ke kanan 1 gong
+Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; rounded back over; up to your knees; stand all the way up
 
 Sources (8): https://en.wikipedia.org/wiki/Apache_(dance); https://www.wikidata.org/wiki/Q3702326; https://es.wikipedia.org/wiki/Apache_(baile); https://fr.wikipedia.org/wiki/Valse_chaloupée; https://it.wikipedia.org/wiki/Danse_Apache; https://archive.org/details/ghostdancerelig01moongoog; https://archive.org/details/landofpocotiempo00lummrich; https://archive.org/details/ERIC_ED128107

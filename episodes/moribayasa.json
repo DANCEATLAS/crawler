@@ -1,0 +1,363 @@
+{
+ "slug": "moribayasa",
+ "name": "Moribayasa",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:55Z",
+ "researched_at": "2026-12-21T20:14:49Z",
+ "qc_score": 9.1,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected Malinke elder woman who emphasizes the emotional weight and spiritual necessity of the dance",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Moribayasa",
+   "Moribayassa",
+   "Moriba Yassa",
+   "Death Dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Moribayasa",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Madwoman's Vow",
+     "This is Moribayasa. Ancient traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (429aKB_T9eU)",
+     "Title card: Moribayasa · Guinea · Ancient traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance is deeply embedded in Malinke spiritual history, where it serves as a mechanism for 'rebirth' after personal tragedy.",
+     "The name itself is derived from the Malinke words 'mori' (death) and 'bayassa' (dance), literally translating to 'death dance,' which signifies the death of a period of suffering and the return to life.",
+     "Historically, it was a rare event, performed only when a specific vow was fulfilled."
+    ],
+    "on_screen": [
+     "Map: Guinea · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Moribayasa is performed to fulfill a vow made during infertility, illness, or the death of a child.",
+     "It is a means of 'spiritual purification' and 'cosmic equilibrium.' In modern contexts, it is also performed at weddings, initiation rituals, and cultural festivals to celebrate resilience.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dancer begins with cautious movements that mirror the slow opening of the djembe.",
+     "As the tempo increases, the intensity rises into a 'high-intensity' style where the dancer forcefully shakes her entire body.",
+     "Key movements involve frantic shaking of the hips, arms, and legs.",
+     "Watch for The Vow Shake."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (429aKB_T9eU)",
+     "Captions name each signature move as it appears",
+     "Formation: Processional; moving from the village center to a specific tree"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The djembe is the primary instrument, providing a brisk and rhythmic foundation.",
+     "It is supported by the bell, which adds a contrasting rhythmic layer, and often the balafon or kora.",
+     "Listen for the Djembe, Dunun, Bell, Balafon.",
+     "The pulse is 4/4 or 12/8 depending on the specific djembe phrasing at about 140 beats a minute.",
+     "The sound is dominated by the sharp, percussive crack of the djembe and the deep resonance of the dunun. A constant metal bell provides a steady pulse against which the drummers play complex, accelerating polyrhythms."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: A brisk, driving djembe rhythm supported by a contrasting metal bell pattern"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally, the dancer wears 'haillons' (rags) to represent her state of hardship.",
+     "Upon completion, she changes into vibrant, brightly colored textiles like cotton or silk, often decorated with beadwork made from shells or seeds.",
+     "The setting is typically the village streets, concluding at the foot of a sacred tree where the rags are buried."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "While the sources mention the Malinke people collectively, the global spread of the rhythm is attributed to master drummers who brought the 'rythme de djembé' to international audiences.",
+     "In Guinea, the dance is specific to the Malinke culture.",
+     "Moribayasa is a folk dance subclass within the broader West African djembe tradition."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Moribayasa is sibling of Kuku: Another popular Malinke rhythm often taught alongside Moribayasa in djembe circles.",
+     "Moribayasa is sibling of Soli: A Malinke initiation dance that shares the high-intensity djembe tradition."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The dance is a spiritual ritual involving a vow to ancestors; traditionally, a woman may only perform this specific vow-fulfillment once in her lifetime."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Follow the journey of a Malinke woman as she sheds her rags and her past through an exhausting ritual of rhythmic rebirth.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "4/4 or 12/8 depending on the specific djembe phrasing",
+  "rhythm_pattern": "A brisk, driving djembe rhythm supported by a contrasting metal bell pattern",
+  "instruments": [
+   "Djembe",
+   "Dunun",
+   "Bell",
+   "Balafon",
+   "Kora"
+  ],
+  "vocal_style": "Call and response chanting with high-pitched ululations",
+  "musical_form": "Accelerando; starts with a slow introduction and builds to a frantic climax",
+  "mood": [
+   "energetic",
+   "cathartic",
+   "spiritual",
+   "intense",
+   "celebratory"
+  ],
+  "sound_description": "The sound is dominated by the sharp, percussive crack of the djembe and the deep resonance of the dunun. A constant metal bell provides a steady pulse against which the drummers play complex, accelerating polyrhythms.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Moribayasa (Guinea). Meter 4/4 or 12/8 depending on the specific djembe phrasing. Tempo about 140 bpm. Rhythm pattern: A brisk, driving djembe rhythm supported by a contrasting metal bell pattern. Instruments: Djembe, Dunun, Bell, Balafon, Kora. Vocal style: Call and response chanting with high-pitched ululations. Form: Accelerando; starts with a slow introduction and builds to a frantic climax. Mood: energetic, cathartic, spiritual, intense, celebratory. It should sound like this: The sound is dominated by the sharp, percussive crack of the djembe and the deep resonance of the dunun. A constant metal bell provides a steady pulse against which the drummers play complex, accelerating polyrhythms. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "429aKB_T9eU",
+   "checked_by_vision_model": true,
+   "title": "Moribayassa"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditionally, the dancer wears 'haillons' (rags) to represent her state of hardship. Upon completion, she changes into vibrant, brightly colored textiles like cotton or silk, often decorated with beadwork made from shells or seeds. The setting is typically the village streets, concluding at the foot of a sacred tree where the rags are buried.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "The contrast between tattered grey rags and vibrant, colorful silk",
+   "The roots of a large mango tree where items are buried",
+   "Sweat glistening on the dancer's skin under the West African sun",
+   "The blurring hands of the djembe player"
+  ],
+  "costume_notes": "Traditionally, the dancer wears 'haillons' (rags) to represent her state of hardship. Upon completion, she changes into vibrant, brightly colored textiles like cotton or silk, often decorated with beadwork made from shells or seeds. The setting is typically the village streets, concluding at the foot of a sacred tree where the rags are buried.",
+  "setting_notes": "Moribayasa is performed to fulfill a vow made during infertility, illness, or the death of a child. It is a means of 'spiritual purification' and 'cosmic equilibrium.' In modern contexts, it is also performed at weddings, initiation rituals, and cultural festivals to celebrate resilience.",
+  "map": {
+   "country": "Guinea",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Moribayassa",
+  "https://www.wikidata.org/wiki/Q3324074",
+  "https://fr.wikipedia.org/wiki/Moribayassa"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "e65bb2e335be174184323977fd4fc9ef552771e81c4c67ab618104badd2e42ea",
+ "hero_checked": "pass"
+}

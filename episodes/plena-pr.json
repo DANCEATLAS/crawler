@@ -1,0 +1,851 @@
+{
+ "slug": "plena-pr",
+ "name": "Plena",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:55Z",
+ "researched_at": "2026-12-21T19:50:35Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable Ponceño plenero and cultural historian who treats the hand frame drum as both an instrument and a community chronicle.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Plena",
+   "el periódico cantado",
+   "el periodico cantado",
+   "sung newspaper"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Plena",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Banned Beat of Barrio San Antón",
+     "This is Plena. c. 1900-present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (zXRMF2ndL2Y)",
+     "Title card: Plena · Puerto Rico · c. 1900-present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The plena emerged around the turn of the twentieth century in the coastal district of Ponce, Puerto Rico, with Barrio San Antón recognized as a primary cradle.",
+     "Music historian Francisco López Cruz noted musical elements as early as 1875, with dance appearing subsequently in Ponce.",
+     "Influenced by bomba, Caribbean migrants from Saint Kitts, Tortola, and Saint Thomas, and agricultural laborers in the sugar cane fields, the style emerged as an expressive outlet for popular working classes."
+    ],
+    "on_screen": [
+     "Map: Puerto Rico · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Plena functions as a narrative chronicle of popular life, romance, politics, and current news, tackling topics ranging from crimes and drownings to hurricanes and bank moratoriums.",
+     "It serves as an empowering satirical medium for the working classes.",
+     "In contemporary Puerto Rico and its diaspora, plena is played island-wide, particularly during the Christmas season and as the sonic backbone of civic protests, demonstrations, and street celebrations where spectators sing and clap along.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Gyrlsense - Bomba y Plena with Brendaliz Cepeda (https://archive.org/details/Gyrlsense_-_Bomba_y_Plena_with_Brendaliz_Cepeda)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (zXRMF2ndL2Y)",
+     "Signature moves — MISSING",
+     "Formation: Couples dancing socially within communal circles, street gatherings, or dance floors"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced",
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Plena music is structured in 2/4 time, featuring call-and-response antiphonal vocals where a soloist trades phrases with a chorus of one or two singers, with high harmony singing referred to as requintar.",
+     "Percussion is anchored by three panderetas (or panderos)—wooden hand frame drums with animal skins, traditionally goatskin, played without jingles.",
+     "Listen for the pandereta (seguidor), pandereta (punteador), pandereta (requinto), güiro.",
+     "The pulse is 2/4.",
+     "A crisp, syncopated rhythm in 2/4 time defined by the resonant slap and open tones of three handheld frame drums and the dry scraping of the güiro. Over this portable percussion ensemble, a lead singer belts out rhyming news and satire, answered immediately by an assertive, harmonized vocal chorus."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Para Todos Ustedes — Tito Matos and Los Pleneros de la 21; El Bombón de Elena — Ismael Rivera and Rafael Cortijo; Café con Ron — Bad Bunny and Los Pleneros de la Cresta",
+     "Waveform or rhythm-pattern graphic: Interlocking hand frame drum patterns with steady base beats from the seguidor, middle accents from the punteador, and improvisational flourishes from the requinto over a scraping güiro pattern"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical composers and performers who established the genre include Manuel 'El Canario' Jiménez, Rafael Hernández Marín, Efraín 'Mon' Rivera Castillo, Ángel Luis Torruellas, César Concepción, Rafael Cortijo, and Ismael Rivera.",
+     "In 1953, poet Luis Palés Matos celebrated the dance in his work 'Plena del Menéalo'.",
+     "Originating in Ponce's Barrio San Antón and coastal labor communities, plena expanded across the island, including San Juan, where big band orchestrations with brass sections emerged in the mid-twentieth century.",
+     "Plena shares Afro-Puerto Rican roots with bomba, but diverged into couple dance and portable hand-drum ensembles that integrated Spanish melodic traits, Caribbean calypso-like rhythms, and Cuban musical textures."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Plena is parent of Bomba: Plena evolved directly under the influence of bomba, sharing Afro-Puerto Rican roots and multi-drum percussive structures.",
+     "Plena is influence of Salsa: Plena rhythms, trombone arrangements, and call-and-response structures were infused into modern salsa by musicians like Cortijo and Willie Colón.",
+     "Plena is sibling of Calypso: Early plena arrangements by Caribbean immigrants in Ponce closely resembled the calypso rhythm of the Lesser Antilles.",
+     "Plena is sibling of Corrido: Shares the role of a sung narrative newspaper documenting historical events, tragedies, and current news for everyday people."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a portable frame-drum rhythm that was outlawed in 1917 became Puerto Rico's sung newspaper and island-wide anthem of resilience.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Internalize the 2/4 meter and identify the three pandereta drum voices alongside the güiro",
+   "level": "Rhythmic Grounding",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Internalize the 2/4 meter and identify the three pandereta drum voices alongside the güiro.",
+      "Level: Rhythmic Grounding. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Ponceño plenero and cultural historian who treats the hand frame drum as both an instrument and a community chronicle."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Handclapping by surrounding participants; partners originally danced without holding each other"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Interlocking hand frame drum patterns with steady base beats from the seguidor, middle accents from the punteador, and improvisational flourishes from the requinto over a scraping güiro pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Clap on the accented beats of the 2/4 frame drum rhythm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Distinguish the steady low thud of the seguidor from the high accents of the requinto"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Sing call-and-response refrains while maintaining a steady two-count step"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not confuse plena with bomba: in plena there is no improvisational challenge or duel between the dancer and the lead drum."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Internalize the 2/4 meter and identify the three pandereta drum voices alongside the güiro.",
+      "Plena functions as a narrative chronicle of popular life, romance, politics, and current news, tackling topics ranging from crimes and drownings to hurricanes and bank moratoriums.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute couple placement in open spacing without physical contact as historically performed",
+   "level": "Partner Spatial Awareness",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute couple placement in open spacing without physical contact as historically performed.",
+      "Level: Partner Spatial Awareness. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Ponceño plenero and cultural historian who treats the hand frame drum as both an instrument and a community chronicle."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Handclapping by surrounding participants; partners originally danced without holding each other"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Interlocking hand frame drum patterns with steady base beats from the seguidor, middle accents from the punteador, and improvisational flourishes from the requinto over a scraping güiro pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Face partner across open floor maintaining visual connection in 2/4 time"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Coordinate step-and-touch transitions across simple forward and backward orientations"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate spontaneous partner rotation while matching the antiphonal chorus"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not confuse plena with bomba: in plena there is no improvisational challenge or duel between the dancer and the lead drum."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Couples dancing socially within communal circles, street gatherings, or dance floors"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute couple placement in open spacing without physical contact as historically performed.",
+      "Key historical composers and performers who established the genre include Manuel 'El Canario' Jiménez, Rafael Hernández Marín, Efraín 'Mon' Rivera Castillo, Ángel Luis Torruellas, César Concepción, Rafael Cortijo, and Ismael Rivera.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Participate in an open-circle plena gathering with handclapping and responsive dancing",
+   "level": "Communal Integration",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Participate in an open-circle plena gathering with handclapping and responsive dancing.",
+      "Level: Communal Integration. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Ponceño plenero and cultural historian who treats the hand frame drum as both an instrument and a community chronicle."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Handclapping by surrounding participants; partners originally danced without holding each other"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Interlocking hand frame drum patterns with steady base beats from the seguidor, middle accents from the punteador, and improvisational flourishes from the requinto over a scraping güiro pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Step into and out of an interactive dance circle following chorus cues"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Execute syncopated weight changes responding to requinto improvisations without breaking partner alignment"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Lead a social chorus line responding to an improvising soloist"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not confuse plena with bomba: in plena there is no improvisational challenge or duel between the dancer and the lead drum."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Couples dancing socially within communal circles, street gatherings, or dance floors"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Participate in an open-circle plena gathering with handclapping and responsive dancing.",
+      "Plena shares Afro-Puerto Rican roots with bomba, but diverged into couple dance and portable hand-drum ensembles that integrated Spanish melodic traits, Caribbean calypso-like rhythms, and Cuban musical textures.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4",
+  "rhythm_pattern": "Interlocking hand frame drum patterns with steady base beats from the seguidor, middle accents from the punteador, and improvisational flourishes from the requinto over a scraping güiro pattern",
+  "instruments": [
+   "pandereta (seguidor)",
+   "pandereta (punteador)",
+   "pandereta (requinto)",
+   "güiro",
+   "cuatro",
+   "accordion",
+   "guitar",
+   "maracas"
+  ],
+  "vocal_style": "Antiphonal call-and-response between a lead soloist and a chorus, with occasional high octave vocal harmonies termed requintar",
+  "musical_form": "Strophic call-and-response with octosyllabic assonant verses, alternating refrain and improvisational soloist commentary",
+  "mood": [
+   "satirical",
+   "spirited",
+   "communal",
+   "rhythmic",
+   "expressive",
+   "narrative"
+  ],
+  "sound_description": "A crisp, syncopated rhythm in 2/4 time defined by the resonant slap and open tones of three handheld frame drums and the dry scraping of the güiro. Over this portable percussion ensemble, a lead singer belts out rhyming news and satire, answered immediately by an assertive, harmonized vocal chorus.",
+  "listen_before_composing": [
+   "Para Todos Ustedes — Tito Matos and Los Pleneros de la 21",
+   "El Bombón de Elena — Ismael Rivera and Rafael Cortijo",
+   "Café con Ron — Bad Bunny and Los Pleneros de la Cresta",
+   "Para todos ustedes — Los Pleneros de la 21 (2005)",
+   "DeBÍ TiRAR MáS FOToS — Bad Bunny (2025)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Plena (Puerto Rico). Meter 2/4. Rhythm pattern: Interlocking hand frame drum patterns with steady base beats from the seguidor, middle accents from the punteador, and improvisational flourishes from the requinto over a scraping güiro pattern. Instruments: pandereta (seguidor), pandereta (punteador), pandereta (requinto), güiro, cuatro, accordion, guitar, maracas. Vocal style: Antiphonal call-and-response between a lead soloist and a chorus, with occasional high octave vocal harmonies termed requintar. Form: Strophic call-and-response with octosyllabic assonant verses, alternating refrain and improvisational soloist commentary. Mood: satirical, spirited, communal, rhythmic, expressive, narrative. It should sound like this: A crisp, syncopated rhythm in 2/4 time defined by the resonant slap and open tones of three handheld frame drums and the dry scraping of the güiro. Over this portable percussion ensemble, a lead singer belts out rhyming news and satire, answered immediately by an assertive, harmonized vocal chorus. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "zXRMF2ndL2Y",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APhoenix-Musical_Instrument_Museum-Puerto_Rico_Exhibit-Cuatro_1900-1915.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ALp21-sept_2022.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Phoenix-Musical_Instrument_Museum-Puerto_Rico_Exhibit-Cuatro_1900-1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Phoenix-Musical_Instrument_Museum-Puerto_Rico_Exhibit-Cuatro_1900-1915.jpg/1280px-Phoenix-Musical_Instrument_Museum-Puerto_Rico_Exhibit-Cuatro_1900-1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Marine 69-71 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APhoenix-Musical_Instrument_Museum-Puerto_Rico_Exhibit-Cuatro_1900-1915.jpg",
+    "description": "A Cuatro, (c. 1900 - 1915) from Ciales, Puerto Rico on exhibit in the Musical Instrument Museum in Phoenix."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Lp21-sept_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lp21-sept_2022.jpg/1280px-Lp21-sept_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Raylaur15 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALp21-sept_2022.jpg",
+    "description": "Los Pleneros de la 21 at the Bronx Heritage Music Center, 2022"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Gyrlsense - Bomba y Plena with Brendaliz Cepeda",
+    "url": "https://archive.org/details/Gyrlsense_-_Bomba_y_Plena_with_Brendaliz_Cepeda",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Trio of goatskin panderetas showing different diameters held in hand without jingles",
+   "Notched wooden güiro scraped with a metal or wood pick",
+   "Crowded street corners and cafetines illuminated by lantern light in historic Ponce",
+   "Modern civic banners fluttering above singing crowds at a street gathering"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Plena functions as a narrative chronicle of popular life, romance, politics, and current news, tackling topics ranging from crimes and drownings to hurricanes and bank moratoriums. It serves as an empowering satirical medium for the working classes. In contemporary Puerto Rico and its diaspora, plena is played island-wide, particularly during the Christmas season and as the sonic backbone of civic protests, demonstrations, and street celebrations where spectators sing and clap along.",
+  "map": {
+   "country": "Puerto Rico",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "licensed images (3 needed)",
+  "the how-it-is-danced section",
+  "signature moves",
+  "the costume & setting section",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Plena",
+  "https://www.wikidata.org/wiki/Q2715398",
+  "https://es.wikipedia.org/wiki/Plena_(Puerto_Rico)",
+  "https://fr.wikipedia.org/wiki/Plena",
+  "https://pt.wikipedia.org/wiki/Plena",
+  "https://it.wikipedia.org/wiki/Plena"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "9a3076d74a4ba6edc7981c03ec41ff1c331d5c06ab1d29c7b3d379df06b8bb83",
+ "hero_checked": "pass"
+}

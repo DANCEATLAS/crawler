@@ -1,0 +1,135 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overexertion"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "3",
+        "game_version": "A light weight-shifting game matching the five-note quintolet rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Loss of balance"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Shift weight side to side between feet while seated.",
+        "standing_version": "Hold a stable support and gently shift weight between feet.",
+        "tempo_and_range": "Reduced tempo and small range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Gracefully shifts weight between feet in a very fluid movement.",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Light and fluid",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "drums"
+      ],
+      "meter": "",
+      "mood_keywords": [
+        "light",
+        "fluid",
+        "animated"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Quintolet (cinquillo) five-note figure",
+      "sound_description": "A light, fluid musical texture driven by drums, antiphonal vocal call-and-response, and the prominent five-note quintolet figure.",
+      "tempo_bpm": "",
+      "vocal_style": "Poetic song, antiphonal song form"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Gracefully shift weight between feet in a very fluid movement"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "Five-note quintolet (cinquillo) figure"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "0675cd58896b99244a519a2edf8cdd33b416c263d0067216ab128ef6e7990bce",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, formation_and_space, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific choreographic figures and formations were danced during the kontradans in Saint-Domingue? Evidence needed: Archival colonial dance manuals or local Haitian ethnographic records detailing figure dances."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:kontredans",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kontredans",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c3bf705854fa19bf",
+      "next_evidence": "Archival colonial dance manuals or local Haitian ethnographic records detailing figure dances.",
+      "question": "What specific choreographic figures and formations were danced during the kontradans in Saint-Domingue?",
+      "source": "https://en.wikipedia.org/wiki/Kontradans",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources detail the general origins and musical rhythm but lack technical movement descriptions for instruction."
+    }
+  ],
+  "research_file": "research_results/kontredans.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kontredans",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kontradans",
+    "https://www.wikidata.org/wiki/Q17077948",
+    "https://es.wikipedia.org/wiki/Kontradans"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -1,0 +1,140 @@
+{
+ "slug": "interpretive-dance",
+ "version": 4,
+ "fingerprint": "ed4ec9bdaf29262b",
+ "asked_at": "2026-12-21T22:31:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Interpretive_dance",
+   "kind": "encyclopedia",
+   "chars": 2150
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_interpretativa",
+   "kind": "encyclopedia",
+   "chars": 844
+  },
+  {
+   "url": "https://archive.org/details/ERIC_ED175547",
+   "kind": "book",
+   "chars": 1111
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1520624",
+   "kind": "study",
+   "chars": 1039,
+   "index": "eric",
+   "title": "Play, Imagination, Emotion, and Art in Literary Interpretation: Revisiting Old Work through a New Lens"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED175547",
+   "kind": "study",
+   "chars": 1595,
+   "index": "eric",
+   "title": "Musical Nurture in the Early Years of Children."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Interpretive dance began around 1900 with Isadora Duncan as a rebellion against ballet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Interpretive_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The style seeks to translate human emotions and fantasies into movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Interpretive_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers often use grandiloquent arm movements and floor work.",
+   "stands_on": "https://it.wikipedia.org/wiki/Danza_interpretativa",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ruth St. Denis influenced the style with Eastern spirituality and elaborate costumes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Interpretive_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance can be performed without music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Interpretive_dance",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Danza_interpretativa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Mentre era, e molto spesso è ancora, pensata come un'arte dello spettacolo, la danza interpretativa non deve essere eseguita con la musica."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Interpretive dance is used for the 'musical nurture' of children aged 4 to 6.",
+   "stands_on": "https://archive.org/details/ERIC_ED175547",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Danza_interpretativa",
+   "quote": "La danza interpretativa è una famiglia di stili di danza moderna che iniziò intorno al 1900 con Isadora Duncan.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Danza_interpretativa",
+   "quote": "Cerca di tradurre emozioni, condizioni, situazioni o fantasie umane in movimento ed espressione drammatica",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Interpretive_dance",
+   "quote": "It often includes grandiloquent movements of the arms, turns and drops to the floor.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://eric.ed.gov/?id=ED175547",
+   "quote": "Musical nurture and learnings may be developed through enjoyable and attentive listening experiences, performance with instruments (including singing) , and the creation of original compositions, effects, accompaniments, and other related a",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 2
+ }
+}

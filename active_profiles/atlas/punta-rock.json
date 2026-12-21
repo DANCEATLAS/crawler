@@ -1,0 +1,139 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Electric guitar",
+        "Bass",
+        "Keyboards",
+        "Drum kit",
+        "Traditional drums",
+        "Maracas",
+        "Turtle shells"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Energetic",
+        "Celebratory"
+      ],
+      "musical_form": "Contemporary adaptations of traditional songs",
+      "reference_recordings": [
+        {
+          "artist": "Banda Blanca",
+          "title": "Sopa de Caracol"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "An electrified fusion of traditional Garifuna percussion and modern pop instrumentation, characterized by a fast tempo and vocal harmonies.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "5906e3df7cc7832b9717e09144a5e9458c6c8ed394e1b8e9062cf4410a6602e5",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns and body movements associated with modern punta rock? Evidence needed: Ethnographic field studies or instructional video analysis of Garifuna dance practitioners."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:punta-rock",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Punta Rock",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "866f922df163ed66",
+      "next_evidence": "Ethnographic field studies or instructional video analysis of Garifuna dance practitioners.",
+      "question": "What are the specific footwork patterns and body movements associated with modern punta rock?",
+      "source": "https://en.wikipedia.org/wiki/Punta_rock",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources focus on music and history, leaving the actual dance technique undocumented."
+    }
+  ],
+  "research_file": "research_results/punta-rock.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "punta-rock",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Punta_rock",
+    "https://www.wikidata.org/wiki/Q3410876",
+    "https://de.wikipedia.org/wiki/Punta_Rock"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

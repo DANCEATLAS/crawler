@@ -31,6 +31,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-19"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show any specific instructions for learners with physical limitations or those who are unable to stand.",
+   "made_for": "people seeking to reconnect with their body",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "said to anyone",
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-21"
   }
  ],
  "moves": [
@@ -44,10 +65,54 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "10:11",
+   "who": "",
+   "kind": "when_it_is_hard",
+   "says": "The teacher suggests that if a difficult emotion like sadness, anger, or disappointment arises, the learner should locate where it is in their body and let it express itself through movement.",
+   "cue": "How does it express itself in your body?",
+   "case": "These learners are experiencing difficult emotions.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "10:48",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher tells the learners that there are no bad or good feelings, encouraging them to let their feelings take over their whole body.",
+   "cue": "There's no bad or good feelings.",
+   "case": "These learners may feel that some of their emotions are bad or wrong.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:52",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher reassures the learners that they do not need to perform a polished version of the movements, emphasizing that the focus is on the internal experience.",
+   "cue": "I don't need the polished version at all.",
+   "case": "These learners may feel pressure to perform the movements correctly or look a certain way.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "18:05",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher gives the learners the choice to yawn or take a deep breath if they feel like it while moving around the room.",
+   "cue": "Maybe yawn, maybe take a deep breath.",
+   "case": "These learners are in a state of self-exploration and may need to release tension.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Reconnect With Your Body | Somatic Movement Meditation for Safety & Self-Ownership"

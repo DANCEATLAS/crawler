@@ -1,0 +1,152 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex footwork",
+          "fast, dizzying turns"
+        ],
+        "counts": "Simple 1-2-3 count.",
+        "duration_minutes": "3",
+        "game_version": "Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "floor-striking with force",
+          "unsupported balance"
+        ],
+        "counts": "Simplified 1-2-3 count.",
+        "seated_version": "Perform the 3/4 rhythmic arm movements and seated foot-tapping.",
+        "standing_version": "Hold a chair for balance while practicing the 3/4 step at a reduced tempo.",
+        "tempo_and_range": "Reduced tempo and limited rotational range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms raised; in some couple forms, the man's arms surround the woman's.",
+      "difficulty": "beginner",
+      "footwork": "Triple-step rhythm; striking the floor with the right foot in specific figures.",
+      "formation_and_space": "Couples or large circles moving counter-clockwise.",
+      "hips_and_torso": "Rotational movement of the torso.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Face-to-face, generally without holding hands.",
+      "posture": "Upright and active.",
+      "signature_moves": [
+        {
+          "description": "Dancer leaves the circle, strikes the floor with the right foot, and returns.",
+          "name": "Center-entry"
+        }
+      ],
+      "tempo_feel": "Fast and lively.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "concertina",
+        "guitarra portuguesa",
+        "percussion"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "lively",
+        "fast",
+        "energetic"
+      ],
+      "musical_form": "Refrain and couplet structure.",
+      "reference_recordings": [
+        {
+          "artist": "Orfeon Académico de Coimbra",
+          "title": "Choral work"
+        }
+      ],
+      "rhythm_pattern": "Fast triple meter, similar to a waltz.",
+      "sound_description": "A fast-paced, rhythmic melody driven by the concertina and guitar, characterized by a distinct 3/4 pulse that encourages turning and circular movement.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Often includes improvised singing (desgarradas)."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Triple-step rhythm (1-2-3) performed with a turning motion.",
+        "Circle rotation in a counter-clockwise direction.",
+        "Center-entry figure: stepping into the circle and striking the floor with the right foot."
+      ],
+      "formation": "Couples face-to-face or large circles.",
+      "level_notes": "Beginners should focus on the 3/4 timing and the rotational movement before attempting the center-entry figures.",
+      "rhythm": "Fast 3/4 time."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "e833351403fb31170ad1a20eea06515fb8b09c0ba0e1cf28a50e78a87e4274da",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific regional differences in the 'Vira Batido' footwork? Evidence needed: Regional folklore association manuals."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:vira",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Vira",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3f830518154fc60a",
+      "next_evidence": "Regional folklore association manuals.",
+      "question": "What are the specific regional differences in the 'Vira Batido' footwork?",
+      "source": "https://pt.wikipedia.org/wiki/Vira",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide precise instructions for the different regional variants mentioned in the sources."
+    }
+  ],
+  "research_file": "research_results/vira.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "vira",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vira_(dance)",
+    "https://www.wikidata.org/wiki/Q3560556",
+    "https://pt.wikipedia.org/wiki/Vira",
+    "https://fr.wikipedia.org/wiki/Vira_(danse)"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

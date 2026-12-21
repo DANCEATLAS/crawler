@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kpanlogo",
  "name": "Kpanlogo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GH"
@@ -12,7 +12,9 @@
   "name": "Kpanlogo",
   "country": "Ghana",
   "country_code": "GH",
+  "flag_emoji": "🇬🇭",
   "region": "Sub-Saharan Africa",
+  "family": "folk-circle",
   "era": "Created early 1960s, shortly after independence (1957)",
   "tagline": "Ga recreational drum-dance of post-independence Accra youth",
   "profile": "Kpanlogo is a recreational dance and music form originating in the early 1960s among urban Ga youth in Accra, Ghana, now performed nationwide (Wikipedia). Its music draws on older Ga traditions - gome, oge and kolomashie - using the nono (metal bell), fao (gourd rattle) and a set of kpanlogo drums in 'male', 'female' and 'master' roles. The main bell pattern matches the Cuban son clave. Credited to Otoo Lincoln, who set an Ansee folktale about three princesses to a new beat, it was briefly restricted as 'indecent' before Kwame Nkrumah approved a revised choreography in 1965 (Ghana Goods; ThisWorldMusic).",
@@ -20,7 +22,9 @@
   "aliases": [
    "Kpanlogo dance",
    "Gbajo (original name)",
-   "Tswreshi-dance"
+   "Tswreshi-dance",
+   "Kpalongo",
+   "Gbadjo"
   ],
   "related": [
    "Kolomashie",
@@ -30,7 +34,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Kpanlogo",
-   "https://thisworldmusic.com/kpanlogo-african-drumming-dance-ghana/"
+   "https://thisworldmusic.com/kpanlogo-african-drumming-dance-ghana/",
+   "https://www.wikidata.org/wiki/Q16733731",
+   "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kpanlogo",
   "wikidata_qid": "Q16733731",
@@ -76,6 +82,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.45,
+  "last_researched_at": "2026-12-21T20:42:42Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kpanlogo, also known as Gbadjo, emerged in the early 1960s within the urban neighborhoods of Accra, Ghana, as a distinct cultural expression of the Ga ethnic group. At its inception, it functioned as a narrative form, where the term 'Gbadjo' signified a story in the Ga language. Performers would interpret tales in a choral setting, accompanied by percussion, with the choreography evolving to match the specific narrative being told. This innovative style was heavily influenced by American rock and roll, providing a platform for the younger generation to assert their identity and distinguish themselves from their elders in the wake of Ghanaian independence.\n\nThe dance is physically demanding, typically performed low to the ground with bent knees and a bent back. It is noted for its rhythmic and frequently sexually suggestive motions. In its early years, the dance was considered controversial, leading to documented instances where police seized musical instruments and detained performers for perceived indecency. Despite this initial friction, the form gained national prominence and is now enjoyed throughout the country as a recreational activity.\n\nMusically, Kpanlogo is rooted in older Ga traditions, specifically gome, oge, and kolomashie. The ensemble is composed of three primary instrument types: the nono (a metal bell), the fao (a gourd rattle), and a set of three kpanlogo drums. Each drum serves a distinct function: one represents the 'male voice,' another the 'female voice,' and the third, the 'master drum,' which directs the ensemble and provides improvisational flourishes. The foundational timeline of the music, played on the nono, is identical to the Cuban son clave and shares rhythmic similarities with the 'Bo Diddley beat.' Beyond its recreational use, Kpanlogo serves as a tool for education, awareness, and the affirmation of identity, reflecting the commitment of urban youth to shaping the political vision of post-colonial Africa.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -98,6 +111,185 @@
   "related_slugs": [
    "azonto"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Developed in the early 1960s in Accra, Ghana, by the Ga ethnic group. Originally known as 'Gbadjo,' meaning 'narrative' in the Ga language, the dance was a way to tell stories through song, percussion, and movement. It emerged as a distinct youth movement, influenced by American rock and roll, allowing young people to distance themselves from their elders' traditions while asserting their role in post-colonial Africa.",
+   "how_it_is_danced": "The dance is performed low to the ground with bent knees and a bent back. It frequently incorporates sexually suggestive motions. The performance is deeply linked to the narrative being sung by the group, with choreography adapting to the specific story being told.",
+   "music_and_instruments": "The ensemble consists of the nono (metal bell), fao (gourd rattle), and three kpanlogo drums. The drums are categorized by their roles: 'male voice,' 'female voice,' and 'master drum,' which leads and improvises. The nono plays the foundational timeline, which is identical to the Cuban son clave and the Bo Diddley beat.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Used for recreational gatherings and celebrations. It serves as a tool for education, awareness, and identity affirmation.",
+   "notable_figures": "C.K. Ladzekpo (master drummer).",
+   "regional_variants": "not described in sources",
+   "lineage": "Derived from Gome, Oge, and Kolomashie."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Bent knee stance",
+    "Bent back posture",
+    "Rhythmic hip movement"
+   ],
+   "rhythm": "Son clave / Bo Diddley beat",
+   "formation": "Group ensemble",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Kpanlogo originated in the 1960s among urban youth in Accra, Ghana.",
+    "source": "https://en.wikipedia.org/wiki/Kpanlogo"
+   },
+   {
+    "text": "C.K. Ladzekpo describes the dance as a symbol of youth commitment in post-colonial Africa.",
+    "source": "https://en.wikipedia.org/wiki/Kpanlogo"
+   },
+   {
+    "text": "The dance is performed low to the ground with bent knees and back, and includes suggestive motions.",
+    "source": "https://en.wikipedia.org/wiki/Kpanlogo"
+   },
+   {
+    "text": "Early performers faced police intervention and instrument seizure.",
+    "source": "https://en.wikipedia.org/wiki/Kpanlogo"
+   },
+   {
+    "text": "The music uses three types of instruments: nono, fao, and kpanlogo drums.",
+    "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)"
+   },
+   {
+    "text": "The bell pattern is identical to the Cuban son clave.",
+    "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)"
+   },
+   {
+    "text": "The dance was formerly called Gbadjo, meaning narrative.",
+    "source": "https://fr.wikipedia.org/wiki/Kpanlogo_(danse)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Costume details",
+   "Specific footwork",
+   "Instructor persona",
+   "Tempo/meter specifics"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Son clave / Bo Diddley beat",
+   "instruments": [
+    "nono",
+    "fao",
+    "kpanlogo drums"
+   ],
+   "vocal_style": "Choral storytelling",
+   "musical_form": "Call and response / Narrative",
+   "mood_keywords": [
+    "recreational",
+    "energetic",
+    "youthful"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A rhythmic ensemble featuring a metal bell providing the timeline, supported by a gourd rattle and three drums representing male, female, and master voices."
+  },
+  "movement_profile": {
+   "posture": "Low to the ground, bent knees, bent back.",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Sexually suggestive motions.",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "Low level.",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Beat of Independence",
+   "logline": "Discover the 1960s Accra dance that defined a generation's voice.",
+   "beats": [
+    "Introduction to the Ga youth movement",
+    "The story of Gbadjo",
+    "The rhythm of the nono",
+    "The controversy of the dance",
+    "Modern performance in Ghana"
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Metal bell",
+    "Bent knees",
+    "Urban Accra streets"
+   ],
+   "instructor_persona": "not described in sources",
+   "music_cue": "not described in sources"
+  },
+  "connections": [
+   {
+    "name": "Gome",
+    "relation": "influence",
+    "note": "Traditional Ga drumming style that influenced Kpanlogo."
+   },
+   {
+    "name": "Oge",
+    "relation": "influence",
+    "note": "Traditional Ga drumming style that influenced Kpanlogo."
+   },
+   {
+    "name": "Kolomashie",
+    "relation": "influence",
+    "note": "Traditional Ga drumming style that influenced Kpanlogo."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-21T20:42:42Z",
+  "qc_score": 9.45
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -146,6 +338,15 @@
    }
   }
  ],
- "fingerprint": "4a087b45fae450c2",
- "updated": "2026-12-20"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kpanlogo.json"
+ },
+ "fingerprint": "83f502a297167169",
+ "updated": "2026-12-21"
 }

@@ -36,13 +36,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jikey",
   "wikidata_qid": "Q6192596",
   "unesco": false,
-  "hero_video_youtube_id": "1HUChrXZYes",
+  "hero_video_youtube_id": "tGshqSPt2Hc",
   "video_stack": [
    {
-    "youtube_id": "1HUChrXZYes",
+    "youtube_id": "tGshqSPt2Hc",
     "role": "hero",
-    "title": "Talkshow ca múa nhạc đón năm mới 2021 cùng Jikey",
-    "channel": "Jikey",
+    "title": "SPM 2017 - PANGGUNG SENI TRADISIONAL JIKEY [26 OKT 2017",
+    "channel": "Berita RTM",
+    "hd": false
+   },
+   {
+    "youtube_id": "JOkRAhljLIw",
+    "role": "rendition",
+    "title": "A Song About Beautiful Javanese Women | Jikey",
+    "channel": "Walkabout Asia",
+    "hd": true
+   },
+   {
+    "youtube_id": "xqnguDPSESM",
+    "role": "rendition",
+    "title": "When Jikey Performances Lasted Until 3 AM | Malaysia",
+    "channel": "Walkabout Asia",
+    "hd": true
+   },
+   {
+    "youtube_id": "X_PPBZDQrzs",
+    "role": "rendition",
+    "title": "The Dance of Jikey | Traditional Theatre in Malaysia",
+    "channel": "Walkabout Asia",
     "hd": true
    }
   ],
@@ -59,11 +80,12 @@
   "profile_long": "ORIGINS AND HISTORY\nJikey is a secular Malay dance drama popular in the northern Peninsular states of Kedah and Perlis, with related traditions extending into Satun and Phuket in Thailand, as well as Cambodia. It is believed to have developed after the late 19th century from the chanting of zikir, an Islamic devotional practice, before gradually evolving into a secular theatrical art form. Over the decades, Jikey incorporated artistic elements from several established regional performing arts traditions, including Mak Yong, Hadrah, Bangsawan, and Mek Mulung.\n\nHOW IT IS DANCED\nMovement in Jikey is integrated with improvised dialogue, musical accompaniment, and physical theatrical performance. Characters such as kings, warriors, and comedians present distinct physical presences on stage, using dance and gesture to express dramatic roles and comedic tropes. However, specific movement techniques, footwork counts, and formal postures are not described in sources.\n\nMUSIC AND INSTRUMENTS\nMusic in Jikey plays a key role in identifying characters through leitmotifs. A full Jikey orchestra consists of large, medium, and small rebana frame drums without jingles, one tambourine, one hanging knobbed gong, five or more pairs of cerek bamboo stampers, one pair of kesi cymbals, and a double-reed oboe (serunai in Malay or pi in Thai). In practice, typical performance ensembles feature a violin, three rebana drums, and two cerek bamboo stampers to supply the driving rhythmic backdrop for singers and actors.\n\nCOSTUME AND SETTING\nCostumes and settings reflect traditional secular theatre productions in Kedah, Perlis, and Southern Thailand. Specific details regarding fabrics, colors, masks, or stage architecture are not described in sources.\n\nOCCASIONS AND MEANING\nJikey acts as popular community entertainment, drawing from local legends for its core repertoire. It prioritizes comedic performance and slapstick humor to engage audiences, turning sacred devotional roots into accessible secular theatre.\n\nNOTABLE FIGURES\nNotable individual performers, directors, or historical troupe leaders are not described in sources.\n\nREGIONAL VARIANTS\nJikey forms part of a shared Southeast Asian theatrical tradition. The genre is known as Likay in Thailand, particularly in the southern provinces of Satun and Phuket, and as Yike in Cambodia.\n\nLINEAGE\nRooted in Islamic zikir chanting, Jikey belongs to the broader Malay secular theatre family, maintaining strong artistic ties to Mak Yong, Bangsawan, Hadrah, and Mek Mulung.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-20T17:01:18Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-21T21:11:37Z",
    "soft_fail": [
+    "hd",
     "not_talking_head"
    ]
   },
@@ -232,7 +254,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -268,10 +290,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -286,11 +304,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 13,
+  "gaps": 12,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/jikey.json"
  },
- "fingerprint": "97c0ded67dfd37eb",
- "updated": "2026-12-20"
+ "fingerprint": "3a3f72545527e201",
+ "updated": "2026-12-21"
 }

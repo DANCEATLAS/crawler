@@ -1,0 +1,178 @@
+{
+ "slug": "morna",
+ "version": 4,
+ "fingerprint": "755d2ce91c86a857",
+ "asked_at": "2026-12-21T22:20:22Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Morna_(music)",
+   "kind": "encyclopedia",
+   "chars": 14474
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Morna",
+   "kind": "encyclopedia",
+   "chars": 2623
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Morna",
+   "kind": "encyclopedia",
+   "chars": 1660
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Morna",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01469",
+   "kind": "register",
+   "chars": 1511
+  },
+  {
+   "url": "https://archive.org/details/WWS_1932110201",
+   "kind": "book",
+   "chars": 3255
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The morna is a music and dance genre from Cape Verde, proclaimed Intangible Cultural Heritage of Humanity by UNESCO in 2019.",
+   "stands_on": "https://en.wikipedia.org/wiki/Morna_(music)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Morna",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A morna é um género musical e de dança de Cabo Verde proclamado Património Cultural Imaterial da Humanidade pela UNESCO a 11 de dezembro de 2019."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in pairs with a specific embrace and hand-hold, involving two body swings per bar.",
+   "stands_on": "https://en.wikipedia.org/wiki/Morna_(music)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The morna is traditionally performed with acoustic instruments like the guitar, violin, and cavaquinho.",
+   "stands_on": "https://ich.unesco.org/en/RL/01469",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre's themes often revolve around love, departure, and the longing known as saudade.",
+   "stands_on": "https://en.wikipedia.org/wiki/Morna_(music)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Eugénio Tavares is credited with introducing the romantic character of the morna in the early 20th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Morna_(music)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Morna",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Um dos grandes responsáveis pela temática da morna foi o poeta/compositor Eugénio Tavares, que introduziu no início do séc. XX o lirismo e a exploração de sentimentos, típicos do romantismo, lirismo esse que perdura até os dias de hoje na morna."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The São Vicente variant of the morna is known for its enriched chord sequences using passing chords.",
+   "stands_on": "https://en.wikipedia.org/wiki/Morna_(music)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 12,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 11,
+  "same": 2,
+  "otherwise": 0,
+  "part": 8,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://pt.wikipedia.org/wiki/Morna",
+   "quote": "A São Vicente morna é uma derivada da Brava morna. Ambos têm o mesmo andamento, mas na S. Vicente morna, as sequências de acordes foram enriquecidas com os acordes de passagem.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Morna",
+   "quote": "La morna, pratique musicale de Cabo Verde est inscrite sur la liste représentative du patrimoine culturel immatériel de l'humanité en décembre 2019.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Morna",
+   "quote": "La danza se realiza imprimiendo dos oscilaciones del cuerpo, a un lado, en un compás de la música, mientras que en el compás siguiente se hacen las oscilaciones al otro lado.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Morna",
+   "quote": "La danse s'effectue par deux balancements du corps d'un côté, à chaque mesure de la musique. Ensuite, à la mesure suivante, le balancement s'effectue de l'autre côté.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/Morna_(music)",
+   "quote": "Lyrics are usually in Cape Verdean Creole, and instrumentation often includes cavaquinho, clarinet, accordion, violin, piano and guitar.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Morna",
+   "quote": "Tradicionalmente tocada con instrumentos acústicos, la morna trata de reflejar la realidad insular del pueblo de Cabo Verde, el romantismo de sus cantantes y músicos y el amor por la tierra que se ha de abandonar pero queriendo quedarse.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Morna",
+   "quote": "Este género musical tiene como espina dorsal la «sodade» («saudade» en portugués).",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/RL/01469",
+   "quote": "The lyric poetry can be improvised, with topics including love, departure, separation, reunion, longing, the ocean and the motherland.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Morna",
+   "quote": "Née au milieu du XIXe siècle à Boa Vista (Cap-Vert), la « morna » chantée pour la « partida » (le départ) est popularisée dans les années 1920 à partir de l’île de Brava par le compositeur Eugénio Tavares.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

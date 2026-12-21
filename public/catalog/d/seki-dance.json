@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "seki-dance",
  "name": "Seki Dance",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NG"
@@ -35,6 +35,10 @@
   "hero_video_youtube_id": "cmD1Y1SsA0A",
   "tier": "needs_curation",
   "_is_sacred": false,
+  "research_gate": "review",
+  "qc_score": 0.0,
+  "last_researched_at": "2026-12-21T20:50:39Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -45,6 +49,42 @@
    "bolojo",
    "fanga"
   ]
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -102,6 +142,6 @@
    }
   }
  ],
- "fingerprint": "fa8d1f16a56eee1f",
- "updated": "2026-12-05"
+ "fingerprint": "591f7f1bfe5d849e",
+ "updated": "2026-12-21"
 }

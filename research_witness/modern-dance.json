@@ -1,0 +1,168 @@
+{
+ "slug": "modern-dance",
+ "version": 4,
+ "fingerprint": "3b5055d0f0f8463c",
+ "asked_at": "2026-12-21T22:32:43Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Modern_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Modern_Dance",
+   "kind": "encyclopedia",
+   "chars": 4975
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danza_moderna",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_moderne",
+   "kind": "encyclopedia",
+   "chars": 7414
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Dança_moderna",
+   "kind": "encyclopedia",
+   "chars": 6378
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01858",
+   "kind": "register",
+   "chars": 1295
+  },
+  {
+   "url": "https://archive.org/details/smash-hits-1981-04-02",
+   "kind": "book",
+   "chars": 1107
+  },
+  {
+   "url": "https://archive.org/details/TheBeginningsOfArt",
+   "kind": "book",
+   "chars": 4377
+  },
+  {
+   "url": "https://doi.org/10.3389/fpubh.2024.1425974",
+   "kind": "study",
+   "chars": 1854,
+   "index": "doaj",
+   "title": "Effects of modern dance programs on improving health-related physical fitness in girls"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-04557807v1",
+   "kind": "study",
+   "chars": 1618,
+   "index": "hal",
+   "title": "Mongolian Dance in the Face of Globalisation"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED207304",
+   "kind": "study",
+   "chars": 502,
+   "index": "eric",
+   "title": "Dance for Students with Orthopedic Conditions--Popular, Square, Folk, Modern, [and] Ballet."
+  },
+  {
+   "url": "https://doi.org/10.20310/1810-0201-2017-22-2(166)-48-54",
+   "kind": "study",
+   "chars": 2531,
+   "index": "doaj",
+   "title": "THE METHODS OF CHOREOGRAPHY PREPARATION OF GYMNASTS WITH THE USE OF MODERN DANCE MEANS"
+  },
+  {
+   "url": "https://univ-tlse2.hal.science/hal-04752144v1",
+   "kind": "study",
+   "chars": 2003,
+   "index": "hal",
+   "title": "Entre deux feux. Modernisme et activisme du New Dance Group aux Etats-Unis"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Modern dance is a broad genre of western concert or theatrical dance which includes dance styles such as ballet, folk, ethnic, religious, and social dancing",
+   "stands_on": "https://en.wikipedia.org/wiki/Modern_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Isadora Duncan was a predecessor of modern dance with her stress on the center or torso, bare feet, loose hair",
+   "stands_on": "https://en.wikipedia.org/wiki/Modern_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Martha Graham developed her own dance technique, Graham technique, that hinged on concepts of contraction and release",
+   "stands_on": "https://en.wikipedia.org/wiki/Modern_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_moderne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La technique de Martha Graham, par exemple, repose notamment sur les principes de contraction et de relâchement (« contraction and release ») et sur une utilisation expressive du centre du corps."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1946, after studying and performing with Doris Humphrey and Charles Weidman, Limón established his own company",
+   "stands_on": "https://en.wikipedia.org/wiki/Modern_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_moderna",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "José Limón, en 1946, luego de estudiar y actuar con Doris Humphrey y Charles Weidman, Limón estableció su propia compañía con Humphrey como director artístico."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The practice of Modern Dance in Germany is practiced and taught by dancers, choreographers and dance educators of different ages and styles",
+   "stands_on": "https://ich.unesco.org/en/RL/01858",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Rough Trade for securing and re-releasing Pere Ubu's classic Modern Dance LP which is worth the price for Non-Alignment Pact alone",
+   "stands_on": "https://archive.org/details/smash-hits-1981-04-02",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 2,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 8,
+  "eric": 10
+ }
+}

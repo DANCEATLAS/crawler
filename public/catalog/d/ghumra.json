@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ghumra",
  "name": "Ghumura",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,7 +12,9 @@
   "name": "Ghumura",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "Odisha (Kalahandi)",
+  "family": "folk-circle",
   "era": "References suggest ~10th century AD origins",
   "tagline": "Kalahandi's heroic pot-drum war dance of Odisha",
   "profile": "Ghumura (Ghumra) is a folk dance of the Kalahandi district of western Odisha, named after the ghumura - a pitcher-shaped earthen kettle-drum tied to the dancer's neck whose face is traditionally covered with monitor-lizard skin (Wikipedia; Swadesi). Classed as folk though its mudras carry classical resemblance, it began as a 'Veera Vadya' war dance used to embolden soldiers and is now performed during Nuakhai and Dussehra. It is male-oriented, performed in lines or geometric formations by 15-40 dancers, accompanied by nishan, dhol, taal and madal, and linked in myth to the Chandi Purana account of Durga's battle against Mahishasura (Wikipedia; IJHSSI).",
@@ -31,7 +33,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Ghumura_dance",
-   "https://www.ijhssi.org/papers/v4(10)/Version-2/E04102035039.pdf"
+   "https://www.ijhssi.org/papers/v4(10)/Version-2/E04102035039.pdf",
+   "https://www.wikidata.org/wiki/Q5557705",
+   "https://archive.org/details/kalahandi-kala-o-sanskruti-1989-2e-1992"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ghumura_dance",
   "wikidata_qid": "Q5557705",
@@ -44,6 +48,37 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-21T20:51:44Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Ghumura is a significant cultural tradition of the Kalahandi district in Odisha, India, deeply rooted in both mythological narratives and archaeological history. The dance takes its name from the ghumura, a pitcher-shaped earthen drum with a thin face and a large belly, which is traditionally played by the dancers themselves. Historically, the ghumura was classified as a 'Veera Vadya' or war instrument, used by kings and soldiers to generate excitement and martial spirit before and during combat. Over centuries, particularly during the British colonial period when the Paika warrior class had more leisure time, the tradition evolved from a purely martial function into a structured folk dance and musical performance.\n\nMythological accounts link the origin of the ghumura to the Chandi Purana, where it is described as a war instrument created from a combination of Lord Shiva's dambaru and Goddess Saraswati's veena, provided to Goddess Durga to aid in her battle against the demon Mahishasura. Other local traditions associate the instrument with the demon king Ravana, identifying it as the 'heroic dance of Lanka garh.' Archaeological findings support a long history for the tradition; terracotta objects resembling the ghumura have been discovered at the medieval site of Nehena, dated to the 9th and 10th centuries. Furthermore, stone carvings in the Nritya Mandir of the Konark Sun Temple and the Bhimeswar temple in Bhubaneswar depict individuals playing the ghumura, confirming its popularity by the 12th century A.D.\n\nIn its contemporary folk form, Ghumura is performed by groups in various geometric patterns, including circular, semi-circular, triangular, rectangular, and square formations. Specific dance styles are named after animal movements, such as the 'Go Spada' (cow foot) dance, 'Mesha Yudha' (sheep fighting) dance, and 'Kakuta Yudha' (hen fighting) dance. While the dance was once potentially caste-based, it has become a mass-participation tradition in Kalahandi, involving diverse communities. Modern performances often include 'Ghumura-Ladhei' or 'Badi-Ghumura,' where groups engage in a competitive exchange of complex, riddle-like songs regarding socio-economic and political issues, making the performance both a display of physical skill and intellectual engagement.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ghumura_dancer_India.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ghumura_dancer_India.JPG/1280px-Ghumura_dancer_India.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3456,
+    "height": 4608,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Akkkanksha / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhumura_dancer_India.JPG",
+    "description": "Ghumura dance folk dance orissa odisha"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ghumura_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ghumura_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1280,
+    "height": 855,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Government of Odisha / Wikimedia Commons / CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhumura_Dance.jpg",
+    "description": "Ghumura Dance during Odisha Tribal sports meet."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -54,6 +89,225 @@
    "bagha-nacha",
    "dalkhai"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance has deep historical roots, with archaeological evidence from the 9th and 10th centuries, including terracotta artifacts from Nehena and stone carvings at the Konark Sun Temple. Mythologically, it is associated with the Chandi Purana and the Mahabharata, where it served as a war instrument for deities and demons alike.",
+   "how_it_is_danced": "Performers dance in various geometric patterns including circles, semi-circles, triangles, rectangles, and squares. The dance includes specific styles like the 'Go Spada' (cow foot) dance, 'Mesha Yudha' (sheep fighting) dance, and 'Kakuta Yudha' (hen fighting) dance. Dancers play the ghumura drum while moving.",
+   "music_and_instruments": "The primary instrument is the ghumura, an earthen pitcher drum. It is accompanied by the nishan, dhol, taal, and madal. The music was historically used as war music to excite soldiers.",
+   "costume_and_setting": "Not described in sources beyond the mention of the ghumura instrument being tied to the dancer's neck and the use of monitor-lizard skin for the drum face.",
+   "occasions_and_meaning": "Originally a war-music (Rana-Badya), it is now performed during festivals like Dussehra and Nuakhai. It serves as a medium for social and political commentary through competitive song exchanges known as Badi-Ghumura.",
+   "notable_figures": "Dr. Mahendra Kumar Mishra (folklorist and ethnomusicologist), Shivam Bhasin Panda (poet), and the royal families of Bhawanipatna, Jayapatna, Madanpur Rampur, and Khariar.",
+   "regional_variants": "Ghumura-Ladhei and Badi-Ghumura are competitive variants involving song-based debates between groups.",
+   "lineage": "The dance is considered a 'Veera Vadya' (war instrument) tradition that transitioned into a folk dance form."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Circular movement",
+    "Semi-circular movement",
+    "Triangular formation movement",
+    "Rectangular formation movement",
+    "Square formation movement"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Circular, semi-circular, triangular, rectangular, and square formations.",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Ghumura dance is a folk dance of Kalahandi district of the Indian state Odisha.",
+    "source": "https://en.wikipedia.org/wiki/Ghumura_dance"
+   },
+   {
+    "text": "The origin of Ghumura goes back to ancient times.",
+    "source": "https://en.wikipedia.org/wiki/Ghumura_dance"
+   },
+   {
+    "text": "In the 12th century A.D. Ghumura dance was already popular, which is evident from a scene of one person playing the instrument Ghumura in a stone-hole of Nritya Mandir of Konark Sun Temple.",
+    "source": "https://en.wikipedia.org/wiki/Ghumura_dance"
+   },
+   {
+    "text": "Ghumura is an earthen pitcher and the imagination of the preparation of such pitcher into a musical instrument is a polygenetic development.",
+    "source": "https://en.wikipedia.org/wiki/Ghumura_dance"
+   },
+   {
+    "text": "According to Chandi Purana, while Durga, the eternal Sakti wanted to face Mahisasura in a Duet, she asked the Devas and the Devis to lend their weapons, war instruments and conveyances One of the war musical instrument collected was Ghumra instrument.",
+    "source": "https://archive.org/details/kalahandi-kala-o-sanskruti-1989-2e-1992"
+   },
+   {
+    "text": "Some claim that Ghumra was the war musical instrument of Ravana.",
+    "source": "https://archive.org/details/kalahandi-kala-o-sanskruti-1989-2e-1992"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Ghumura dancer India.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ghumura_dancer_India.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ghumura_dancer_India.JPG/1280px-Ghumura_dancer_India.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3456,
+    "height": 4608,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Akkkanksha",
+    "description": "Ghumura dance folk dance orissa odisha",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhumura_dancer_India.JPG",
+    "attribution": "Akkkanksha / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Ghumura Dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ghumura_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ghumura_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1280,
+    "height": 855,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Government of Odisha",
+    "description": "Ghumura Dance during Odisha Tribal sports meet.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhumura_Dance.jpg",
+    "attribution": "Government of Odisha / Wikimedia Commons / CC BY 4.0"
+   }
+  ],
+  "gaps": [
+   "Detailed physical technique (posture, specific footwork, arm movements)",
+   "Modern costume specifications",
+   "Specific musical notation or rhythm patterns"
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "Ghumura",
+    "Nishan",
+    "Dhol",
+    "Taal",
+    "Madal"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "War music (Rana-Badya) and competitive song-based debate (Badi-Ghumura)",
+   "mood_keywords": [
+    "Heroic",
+    "Exciting",
+    "Enchanting"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The sound is dominated by the rhythmic, percussive resonance of the earthen ghumura drum, accompanied by the nishan, dhol, and taal, creating an energetic and martial atmosphere."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Circular, semi-circular, triangular, rectangular, and square formations.",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Go Spada",
+     "description": "Cow Foot Dance"
+    },
+    {
+     "name": "Mesha Yudha",
+     "description": "Sheep Fighting Dance"
+    },
+    {
+     "name": "Kakuta Yudha",
+     "description": "Hen Fighting Dance"
+    },
+    {
+     "name": "Chaki",
+     "description": "Cross Dance"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The War Drum of Kalahandi",
+   "logline": "Discover how an ancient battlefield instrument transformed into the heroic Ghumura dance of Odisha.",
+   "beats": [
+    "Introduction to the ghumura instrument and its earthen construction.",
+    "The mythological origins in the Chandi Purana and the battle against Mahishasura.",
+    "Archaeological evidence from the 10th century and the Konark Sun Temple.",
+    "The transition from a 'Veera Vadya' war instrument to a community folk dance.",
+    "Demonstration of geometric formations like the circular and square patterns.",
+    "The competitive spirit of Badi-Ghumura and its role in social commentary."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Understand the basic circular formation",
+     "drills": [
+      "Walking in a circle",
+      "Maintaining rhythm while moving"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Earthen ghumura drums",
+    "Geometric dance formations",
+    "Stone carvings from Konark Sun Temple"
+   ],
+   "instructor_persona": "A local practitioner from the Kalahandi district with knowledge of both the performance and the historical context.",
+   "music_cue": "Rhythmic percussion of the ghumura drum."
+  },
+  "connections": [
+   {
+    "name": "Chhau dance",
+    "relation": "shares_region",
+    "note": "Both are prominent dance traditions from the Odisha region."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-21T20:51:44Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -106,6 +360,15 @@
    }
   }
  ],
- "fingerprint": "7c792c283415cd0e",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ghumra.json"
+ },
+ "fingerprint": "7c8670043e28a213",
+ "updated": "2026-12-21"
 }

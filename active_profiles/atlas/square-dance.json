@@ -1,0 +1,171 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex synchronized chains",
+          "fast physical contact"
+        ],
+        "counts": "4 to 8 counts",
+        "duration_minutes": "15",
+        "game_version": "Simplified circle and square game following fun spoken prompts."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "fast turns",
+          "sudden directional changes",
+          "deep knee bends"
+        ],
+        "counts": "4 to 8 counts per movement",
+        "seated_version": "Seated square dance using upper-body arm turns and clapping to calls.",
+        "standing_version": "Standing square formation with reduced walking tempo and no fast spins.",
+        "tempo_and_range": "Reduced tempo, walking steps only, limited spatial range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Grasping left hands or forearms with another dancer, walking around a central axis.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Four couples arranged in a square, with one couple on each side, facing the center of the set.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Dancers continuously change positions and partners until returning to their original home positions.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Grasping left hands or forearms with another dancer and walking halfway around a central axis.",
+          "name": "Allemande Left"
+        },
+        {
+          "description": "Ladies cross over the set and give hands, turning with the opposite gentleman.",
+          "name": "Ladies' Chain"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "fiddle",
+        "banjo",
+        "guitar",
+        "double bass",
+        "piano",
+        "accordion",
+        "concertina",
+        "hammered dulcimer"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "lively",
+        "energetic",
+        "upbeat"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "not described in sources",
+          "title": "Chinese Breakdown"
+        },
+        {
+          "artist": "not described in sources",
+          "title": "Blacksmith's Quadrille"
+        }
+      ],
+      "rhythm_pattern": "jigs and reels",
+      "sound_description": "Acoustic strings and fiddles playing traditional jigs and reels, accompanied by a caller giving spoken or sung directions to guide the dancers through shifting geometric patterns.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "live caller prompts or singing calls"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Allemande Left",
+        "Ladies' Chain",
+        "Right and Left Through",
+        "Promenade"
+      ],
+      "formation": "Four couples arranged in a square with one couple on each side facing the center",
+      "level_notes": "Modern western square dance begins with the Mainstream program consisting of roughly 70 core calls.",
+      "rhythm": "Standard 4/4 or jig meter driven by caller phrasing"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "b71d6a711b91b0f96a1a5d33e81295c8f6eb3523b023acef7edd9cb4426be279",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do regional style variations across Germany, the UK, and the US differ visually in footwork execution? Evidence needed: Video documentation of European square dance clubs."
+    ]
+  },
+  "id": "atlas:square-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Square dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1fb6a0517ac9690a",
+      "next_evidence": "Video documentation of European square dance clubs.",
+      "question": "How do regional style variations across Germany, the UK, and the US differ visually in footwork execution?",
+      "source": "https://en.wikipedia.org/wiki/Square_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensure international technical variations within Callerlab standards are represented accurately."
+    }
+  ],
+  "research_file": "research_results/square-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "square-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Square_dance",
+    "https://www.wikidata.org/wiki/Q1156994",
+    "https://es.wikipedia.org/wiki/Square_dance",
+    "https://fr.wikipedia.org/wiki/Square_dance",
+    "https://de.wikipedia.org/wiki/Square_Dance",
+    "https://archive.org/details/advancedsquareda002160mbp",
+    "https://archive.org/details/Lab_News_C1_to_C18_January_19_1951_to_September_14_1951_combined",
+    "https://archive.org/details/squaredanceusamu00putn"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

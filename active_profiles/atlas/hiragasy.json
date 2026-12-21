@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "latsi-tanana (hand movements)",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Performers occupy the center of the crowd; dancers perform in the center of the stage area",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "acrobatic",
+      "partnering": "not described in sources",
+      "posture": "upright, expressive",
+      "signature_moves": [
+        {
+          "description": "Martial arts-inspired leg movements performed by men",
+          "name": "Diamanga"
+        },
+        {
+          "description": "Stylized hand movements performed by women",
+          "name": "Latsi-tanana"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "violins",
+        "trumpets",
+        "trombone",
+        "clarinets",
+        "drums (amponga)"
+      ],
+      "meter": "12/8",
+      "mood_keywords": [
+        "theatrical",
+        "militaristic",
+        "didactic"
+      ],
+      "musical_form": "structured spectacle with kabary, song, and dance",
+      "reference_recordings": [
+        {
+          "artist": "BBC Radio 3",
+          "title": "Hira Gasy and Court Music"
+        }
+      ],
+      "rhythm_pattern": "ba gasy (ternary pulse)",
+      "sound_description": "A militaristic, rhythmic sound driven by snare and bass drums, layered with brass and string melodies, punctuated by poetic oratory.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "polyphonic harmony"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Diamanga: martial arts-inspired leg movements for men",
+        "Latsi-tanana: expressive hand gestures for women"
+      ],
+      "formation": "Circle or center-stage performance",
+      "level_notes": "Requires coordination of vocal harmony and specific stylized movement",
+      "rhythm": "12/8 ternary pulse (ba gasy)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9b09f52149d32f0e878ab76d758e50d38156bbcca202c223a1721eb2bfd8de13",
+  "fingerprint": "4a823e9f7ef9449620a66c7a20e908ed23e7bc4542c404540f3793b3bc87bfa5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +89,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific technical footwork patterns for the 'diamanga' and 'dihy' segments? Evidence needed: Video analysis of Ramilison Fenoarivo performances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +118,18 @@
   ],
   "music_options": [],
   "name": "Hiragasy",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fc3af866f1474ed0",
+      "next_evidence": "Video analysis of Ramilison Fenoarivo performances.",
+      "question": "What are the specific technical footwork patterns for the 'diamanga' and 'dihy' segments?",
+      "source": "https://en.wikipedia.org/wiki/Hiragasy",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for the movement_profile."
+    }
+  ],
+  "research_file": "research_results/hiragasy.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +141,9 @@
   "slug": "hiragasy",
   "sources": [
     "https://en.wikipedia.org/wiki/Hiragasy",
-    "https://ich.unesco.org/en/RL/hiragasy-a-performing-art-of-the-central-highlands-of-madagascar-01740"
+    "https://www.wikidata.org/wiki/Q3553356",
+    "https://fr.wikipedia.org/wiki/Hiragasy",
+    "https://ich.unesco.org/en/RL/01740"
   ],
   "state": "researching",
   "video_evidence": []

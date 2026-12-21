@@ -1,6 +1,6 @@
 # Saman Dance — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Sit in a tight single row kneeling on heels in seiza position
 NARRATION: Clap hands together in front of torso to establish rhythm
-NARRATION: Count it: 5-6-7-8 / 1-2-3-4.
+NARRATION: Count it: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4. The meter is Flexible percussive meter driven by vocal verses.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8. The meter is Flexible percussive meter driven by vocal verses.
 NARRATION: Rhythm pattern: Interlocking body percussion of hand claps, chest slaps, thigh slaps, and floor strikes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,7 +126,7 @@ NARRATION: Drill: Practice kneeling seiza posture comfortably
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternately slap chest and thighs with open palms
@@ -134,7 +134,7 @@ NARRATION: Step 4: Strike the floor in front of knees with palms
 NARRATION: Drill: Learn basic clap-chest-thigh slap pattern at slow tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,6 +147,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Out-of-sync hand placement, breaking the continuous line formation, or failing to match acceleration
+NARRATION: Teachers of this dance warn against: using fingers instead of the palm to clap, which causes pain
 NARRATION: Teachers of this dance warn against: crossing arms incorrectly
 NARRATION: Teachers of this dance warn against: mirroring the wrong arm position
 ON SCREEN: Side-by-side: source-supported correction
@@ -155,7 +156,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -186,7 +187,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4. The meter is Flexible percussive meter driven by vocal verses.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8. The meter is Flexible percussive meter driven by vocal verses.
 NARRATION: Rhythm pattern: Interlocking body percussion of hand claps, chest slaps, thigh slaps, and floor strikes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -200,7 +201,7 @@ NARRATION: Drill: Combine torso swaying left-to-right with chest slaps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Body Percussion Wave: Alternating chest slaps, hand claps, and thigh slaps executed across the line
@@ -209,7 +210,7 @@ NARRATION: Drill: Practice alternating percussive strikes with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,6 +223,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Out-of-sync hand placement, breaking the continuous line formation, or failing to match acceleration
+NARRATION: Teachers of this dance warn against: using fingers instead of the palm to clap, which causes pain
 NARRATION: Teachers of this dance warn against: crossing arms incorrectly
 NARRATION: Teachers of this dance warn against: mirroring the wrong arm position
 ON SCREEN: Side-by-side: source-supported correction
@@ -230,7 +232,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Single continuous horizontal line on stage
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -261,7 +263,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4. The meter is Flexible percussive meter driven by vocal verses.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8. The meter is Flexible percussive meter driven by vocal verses.
 NARRATION: Rhythm pattern: Interlocking body percussion of hand claps, chest slaps, thigh slaps, and floor strikes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -276,7 +278,7 @@ NARRATION: Drill: Perform fast alternating wave patterns in a tight line
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Body Percussion Wave: Alternating chest slaps, hand claps, and thigh slaps executed across the line
@@ -285,7 +287,7 @@ NARRATION: Drill: Sing along to lead verses while maintaining full percussive sp
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -298,6 +300,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Out-of-sync hand placement, breaking the continuous line formation, or failing to match acceleration
+NARRATION: Teachers of this dance warn against: using fingers instead of the palm to clap, which causes pain
 NARRATION: Teachers of this dance warn against: crossing arms incorrectly
 NARRATION: Teachers of this dance warn against: mirroring the wrong arm position
 ON SCREEN: Side-by-side: source-supported correction
@@ -306,7 +309,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Single continuous horizontal line on stage
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -344,10 +347,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 5-6-7-8 / 1-2-3-4
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: left right left right; bounce bounce; up down
-Common mistakes the studied teachers name: crossing arms incorrectly; mirroring the wrong arm position
+Cues: pukul paha sambil genjot; tangan kanan tepo bahu kiri; tangan kiri tepok paha kanan; punggung tangan tepok paha; left right left right; bounce bounce; up down
+Common mistakes the studied teachers name: using fingers instead of the palm to clap, which causes pain; crossing arms incorrectly; mirroring the wrong arm position
 
 Sources (6): https://en.wikipedia.org/wiki/Saman_(dance); https://www.wikidata.org/wiki/Q2367252; https://es.wikipedia.org/wiki/Saman_(baile); https://fr.wikipedia.org/wiki/Saman_(danse); https://it.wikipedia.org/wiki/Saman_(danza); https://ich.unesco.org/en/USL/00509

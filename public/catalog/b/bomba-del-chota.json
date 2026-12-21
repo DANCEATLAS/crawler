@@ -180,6 +180,14 @@
     "why": [
      "siblings: they grew from one root"
     ]
+   },
+   {
+    "slug": "plena-pr",
+    "name": "Plena",
+    "ready": false,
+    "why": [
+     "it grew out of Bomba del Chota"
+    ]
    }
   ]
  },
@@ -218,7 +226,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -228,32 +236,48 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "white trousers",
+     "second": "white trousers"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "two facing rows",
+     "second": "linear rows facing the camera"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "otherwise",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Close contact",
+     "second": "without physical partner holds"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
     "grade": "one",
@@ -262,12 +286,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "bottle or basket on the head",
+     "second": "near the bottle"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -291,11 +319,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Guiro",
+     "second": "percussion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -315,11 +347,11 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
-   "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "held": 4,
+   "general": 2,
+   "otherwise": 1,
+   "read": 1,
+   "not_compared": 0,
    "one": 5
   }
  },

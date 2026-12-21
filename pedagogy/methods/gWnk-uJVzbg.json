@@ -6,7 +6,7 @@
  "teacher": "K Looper",
  "teacher_key": "k-looper",
  "teacher_score": 40.2,
- "analysed_at": "2026-11-24T22:16:40Z",
+ "analysed_at": "2026-12-21T21:22:59Z",
  "url": "https://www.youtube.com/watch?v=gWnk-uJVzbg",
  "comments_read": 60,
  "schema": 3,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher identifies ten common mental and physical habits that cause awkwardness in beginner dancers. For each, she explains the underlying cause, such as trauma or overthinking, and provides a specific, actionable practice to overcome it. She emphasizes building confidence and connection to the music over rote memorization.",
-  "signature": "The teacher frames dance awkwardness as a psychological issue rooted in past trauma or fear of judgment, rather than just a lack of technical skill.",
+  "teacher_system": "The teacher identifies ten common psychological and technical barriers that cause awkwardness in beginner dancers. For each, she explains the underlying cause and provides a specific, actionable strategy to overcome it. She emphasizes building confidence and self-awareness to move beyond these limitations.",
+  "signature": "The teacher frames technical dance issues as emotional or psychological blocks, such as trauma or fear of judgment, and provides specific mental exercises to address them.",
   "screen": {
    "views": [
     "front",
@@ -30,32 +30,49 @@
     "captions"
    ],
    "editing": [
+    "slow_motion",
     "loop_replay"
    ]
   },
   "practices": [
    {
-    "tag": "mirror_view",
+    "tag": "names_the_feeling",
+    "t": "0:04",
+    "what": "The teacher identifies trauma as a primary cause of awkwardness, urging learners to acknowledge and forgive past negative experiences to regain confidence."
+   },
+   {
+    "tag": "feel_and_groove",
     "t": "1:41",
-    "what": "Practice dancing with your eyes closed to feel the music and identify where your body feels stiff versus free."
+    "what": "The teacher suggests practicing dance with eyes closed to shift focus from visual imitation to feeling the music and rhythm."
    },
    {
     "tag": "repetition",
-    "t": "3:16",
-    "what": "When a move feels awkward, pause, stay there, practice it slowly, and drill it repeatedly until you master and own it."
+    "t": "3:14",
+    "what": "The teacher advises pausing and repeating awkward movements slowly until they are mastered, rather than rushing through them."
    },
    {
-    "tag": "recap_and_practice_plan",
+    "tag": "play_and_variation",
+    "t": "3:46",
+    "what": "The teacher encourages interpreting choreography by adding personal energy and attitude instead of just imitating the teacher's exact movements."
+   },
+   {
+    "tag": "self_check",
     "t": "5:33",
-    "what": "Start by dancing confidently in front of yourself, film yourself without judgment, and practice in small public spaces to build confidence."
+    "what": "The teacher recommends filming oneself to identify and correct awkward movements without the pressure of external judgment."
    }
   ],
   "adaptations": [
    {
     "t": "2:34",
-    "difficulty": "Stiff movements due to lack of flexibility",
-    "adjustment": "Add a simple 10-15 minute daily stretching routine to your training.",
+    "difficulty": "Stiffness and lack of range of motion",
+    "adjustment": "Add a simple 10-15 minute daily stretching routine to improve flexibility.",
     "kind": "easier"
+   },
+   {
+    "t": "5:40",
+    "difficulty": "Fear of judgment in public",
+    "adjustment": "Practice alone in a quiet corner of a park or at home to build confidence.",
+    "kind": "mindset"
    }
   ],
   "entry_points": [
@@ -76,8 +93,8 @@
    ],
    "beliefs": [
     {
-     "t": "0:29",
-     "belief": "Anyone can dance, but awkwardness often stems from holding back out of fear rather than a lack of talent.",
+     "t": "0:34",
+     "belief": "Awkwardness is not a lack of talent, but a result of internal emotional barriers.",
      "about": "who_can_dance"
     },
     {
@@ -92,7 +109,7 @@
     },
     {
      "t": "5:46",
-     "belief": "Your art is not for approval, it is for expression.",
+     "belief": "Dance is for personal expression, not for seeking approval from others.",
      "about": "what_dancing_is_for"
     }
    ],
@@ -108,6 +125,11 @@
      "response": "The teacher advises forgiving past hurt, recognizing that past laughter was wrong, and proving to oneself that fear can be overcome."
     },
     {
+     "t": "0:23",
+     "feeling": "awkward",
+     "response": "The teacher validates this feeling as a common response to past trauma and encourages self-forgiveness."
+    },
+    {
      "t": "2:43",
      "feeling": "frustrated",
      "response": "The teacher advises staying in the awkward moment instead of running away, as facing discomfort is essential for growth."
@@ -116,6 +138,11 @@
      "t": "3:16",
      "feeling": "awkward",
      "response": "When a move feels awkward, pause and stay in that moment; it is the exact place you need to stay to fix it."
+    },
+    {
+     "t": "5:14",
+     "feeling": "afraid_of_looking_silly",
+     "response": "The teacher normalizes being judged, stating that even professionals are criticized, and advises dancing as if no one is watching."
     }
    ],
    "moments": [
@@ -155,53 +182,78 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Fear of judgment and feeling awkward",
+     "theme": "Feeling awkward despite years of practice",
      "tag": "other",
-     "count": 12
+     "count": 2
     },
     {
-     "theme": "Difficulty with balance when closing eyes",
+     "theme": "Difficulty copying choreography",
      "tag": "other",
-     "count": 1
+     "count": 2
+    },
+    {
+     "theme": "Trauma from past negative feedback",
+     "tag": "other",
+     "count": 3
     },
     {
      "theme": "Overthinking and looking robotic",
      "tag": "other",
      "count": 2
+    },
+    {
+     "theme": "Fear of judgment from others",
+     "tag": "other",
+     "count": 3
+    },
+    {
+     "theme": "Losing balance when closing eyes",
+     "tag": "other",
+     "count": 1
     }
    ],
    "clicked": [
+    {
+     "theme": "Understanding the psychological reasons for awkwardness",
+     "tag": "other",
+     "count": 5
+    },
     {
      "theme": "The advice to go back to basics",
      "tag": "other",
      "count": 2
     },
     {
-     "theme": "The focus on mental health and trauma",
+     "theme": "The encouragement to express oneself",
      "tag": "other",
-     "count": 4
+     "count": 2
     }
    ],
    "requests": [
     {
-     "theme": "Advice on auditions and becoming an idol",
+     "theme": "Advice on auditioning for K-pop companies",
      "tag": "other",
      "count": 4
+    },
+    {
+     "theme": "Advice on being an independent idol",
+     "tag": "other",
+     "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Feeling motivated and supported",
+     "theme": "Feeling supported and motivated",
      "tag": "other",
      "count": 5
     }
    ]
   },
-  "limits": "The video is a compilation of clips from various sources rather than a single continuous lesson, so it does not show the teacher demonstrating all the steps in real-time."
+  "limits": "The video is a compilation of clips and does not show a single, continuous, step-by-step dance lesson."
  },
- "kind": "lesson",
+ "kind": "teacher_talk",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-25T21:11:25Z",
   "attempts": 1,

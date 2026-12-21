@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "jhumar-pakistan",
  "name": "Jhumar",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
@@ -52,10 +52,11 @@
    "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher Gurkirat Saggu, in a filmed lesson",
     "the teacher Learn Bhangra, in a filmed lesson",
     "the teacher The Dance Mafia, in a filmed lesson"
    ],
-   "count": 8,
+   "count": 4,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -82,9 +83,34 @@
      "counts": "1-8",
      "teacher": "The Dance Mafia",
      "lesson": "IK0DTRBztTk"
+    },
+    {
+     "step": "Basic Jhoomar Step",
+     "counts": "1-2-3-and-4",
+     "teacher": "Gurkirat Saggu",
+     "lesson": "L8WagPVrH1A"
+    },
+    {
+     "step": "Budha Jhoomar",
+     "counts": "1-2-3-and-4",
+     "teacher": "Gurkirat Saggu",
+     "lesson": "L8WagPVrH1A"
+    },
+    {
+     "step": "Tez Taadi Jhoomar",
+     "counts": "1-2-3-and-4",
+     "teacher": "Gurkirat Saggu",
+     "lesson": "L8WagPVrH1A"
+    },
+    {
+     "step": "Fourth Step",
+     "counts": "1-2-3-and-4",
+     "teacher": "Gurkirat Saggu",
+     "lesson": "L8WagPVrH1A"
     }
    ],
    "witnesses": [
+    "the teacher Gurkirat Saggu, in a filmed lesson",
     "the teacher Learn Bhangra, in a filmed lesson",
     "the teacher The Dance Mafia, in a filmed lesson"
    ]
@@ -152,11 +178,19 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Keep expressions good",
+     "teachers": 1
+    },
+    {
      "call": "Keep it up",
      "teachers": 1
     },
     {
      "call": "Left leg first",
+     "teachers": 1
+    },
+    {
+     "call": "Left leg starts",
      "teachers": 1
     },
     {
@@ -200,5 +234,5 @@
   "the_tradition_is_named": "Pakistan, South Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

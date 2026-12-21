@@ -1,0 +1,154 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex closed ballroom frames",
+          "fast rotations"
+        ],
+        "counts": "1, 2, 3, hop",
+        "duration_minutes": "15",
+        "game_version": "A playful follow-the-leader circle game using the step-hop pattern without complex holds."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "jumps",
+          "rapid spinning",
+          "balance-challenging pivots"
+        ],
+        "counts": "1-2-3-4 for lateral weight shifts.",
+        "seated_version": "Execute upper body turns and tap feet to the 2/4 rhythm while seated.",
+        "standing_version": "Hold onto a sturdy chair back while practicing weight shifts and gentle side-steps without hops.",
+        "tempo_and_range": "Reduced tempo and eliminated all vertical hops to protect joints."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed ballroom hold or side-by-side promenade hold",
+      "difficulty": "beginner",
+      "footwork": "Two sidesteps (step-close-step-hop) left and right, followed by four turning steps",
+      "formation_and_space": "Couples traveling counter-clockwise around the room in a circle",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Low hops on the standing foot during lateral steps",
+      "partnering": "Paired dance where partners move in unison or mirror each other",
+      "posture": "Upright ballroom posture or relaxed folk stance",
+      "signature_moves": [
+        {
+          "description": "Alternating side-steps with a hop followed by a four-step couple rotation",
+          "name": "Schottische basic"
+        }
+      ],
+      "tempo_feel": "Slower than a standard polka in European contexts, faster in American balfolk",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "accordion",
+        "concertina",
+        "organillo",
+        "guitar",
+        "fiddle"
+      ],
+      "meter": "2/4 binary",
+      "mood_keywords": [
+        "jolly",
+        "spirited",
+        "lively"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A brisk, bouncing 2/4 rhythm driven by diatonic accordions or barrel organs, featuring crisp phrasing that resolves every eight bars with light accents.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step left to side, close right to left, step left to side, hop on left",
+        "Step right to side, close left to right, step right to side, hop on right",
+        "Execute four turning steps or hops with partner in closed ballroom hold"
+      ],
+      "formation": "Couples arranged in a circle moving counter-clockwise",
+      "level_notes": "Beginner-friendly social dance with clear mechanical counts.",
+      "rhythm": "2/4 time"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "eddf8bf63609171f8800cc4df99fad764881687a067030bd4f3036058032f75c",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific historical mechanisms caused the schottische to diverge so sharply into the brick-wide Madrid chotis versus the open American ballroom styles? Evidence needed: 19th-century municipal dance hall regulations in Madrid and New York."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:schottische",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Schottische",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9be3ea6055c62428",
+      "next_evidence": "19th-century municipal dance hall regulations in Madrid and New York.",
+      "question": "What specific historical mechanisms caused the schottische to diverge so sharply into the brick-wide Madrid chotis versus the open American ballroom styles?",
+      "source": "https://en.wikipedia.org/wiki/Schottische",
+      "status": "candidate_unreviewed",
+      "why_needed": "Explains the architectural and social pressures shaping regional variants."
+    }
+  ],
+  "research_file": "research_results/schottische.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "schottische",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Schottische",
+    "https://www.wikidata.org/wiki/Q329385",
+    "https://de.wikipedia.org/wiki/Schottisch_(Tanz)",
+    "https://es.wikipedia.org/wiki/Chotis",
+    "https://fr.wikipedia.org/wiki/Scottish",
+    "https://pt.wikipedia.org/wiki/Chotiça",
+    "https://archive.org/details/concertinahowtop00devi",
+    "https://archive.org/details/winnerstunesofwo00winn"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

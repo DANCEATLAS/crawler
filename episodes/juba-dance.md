@@ -1,6 +1,6 @@
 # Juba dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-20 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-21 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage
 
@@ -115,9 +115,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 80 tutorial(s) of the african-diaspora family studied · videos studied: 80
+Source: 83 tutorial(s) of the african-diaspora family studied · videos studied: 83
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; bend your knees; flexin de rodillas; movimiento de cadera; lado lado
+Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (4): https://en.wikipedia.org/wiki/Juba_dance; https://www.wikidata.org/wiki/Q747043; https://fr.wikipedia.org/wiki/Danse_Juba; https://de.wikipedia.org/wiki/Juba_(Tanz)

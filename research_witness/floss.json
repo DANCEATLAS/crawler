@@ -1,0 +1,162 @@
+{
+ "slug": "floss",
+ "version": 4,
+ "fingerprint": "8312b0e3373ee787",
+ "asked_at": "2026-12-21T22:36:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Floss_(dance)",
+   "kind": "encyclopedia",
+   "chars": 1952
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Baile_del_hilo_dental",
+   "kind": "encyclopedia",
+   "chars": 2566
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Floss_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 1725
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Floss_(danza)",
+   "kind": "encyclopedia",
+   "chars": 1498
+  },
+  {
+   "url": "https://archive.org/details/NPCM19350902",
+   "kind": "book",
+   "chars": 1095
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The floss is a dance and an Internet meme in which a person repeatedly swings their arms, with clenched fists, from the back of their body to the front, on alternating sides.",
+   "stands_on": "https://en.wikipedia.org/wiki/Floss_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name comes from the moves themselves, which involve 'a lot of fast arms and hip swings as though using a huge, invisible piece of dental floss'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Floss_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Baile_del_hilo_dental",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El nombre proviene de los movimientos en sí mismos, que involucran \"una gran cantidad de movimientos rápidos de brazos y caderas, como si se utilizara una enorme pieza invisible de hilo dental\"."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Floss_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Name kommt daher, dass die schnellen Arm- und Hüftschwünge wie mit einem riesigen, unsichtbaren Stück Zahnseide ausgeführt aussehen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest instance of the dance was published October 18, 2010 by the YouTube channel Ryan Mayall.",
+   "stands_on": "https://en.wikipedia.org/wiki/Floss_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves parallel arm swings, counter-hip movements, and a stare directed straight ahead.",
+   "stands_on": "https://de.wikipedia.org/wiki/Floss_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was banned at Ilfracombe Junior School due to perceived associations with bullying and violence.",
+   "stands_on": "https://it.wikipedia.org/wiki/Floss_(danza)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Baile_del_hilo_dental",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danza del hilo dental fue prohibida en la Escuela Ilfracombe Junior en Devon, Inglaterra. La decisión se tomó debido a sus asociaciones negativas percibidas con temas de violencia y acoso."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Russell Horning performed the dance during a live Saturday Night Live performance of Katy Perry's song 'Swish Swish' in May 2017.",
+   "stands_on": "https://en.wikipedia.org/wiki/Floss_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Baile_del_hilo_dental",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los videos del baile en las redes sociales se volvieron virales después de que Russell Horning (más tarde denominado \"Backpack Kid\") lo realizara durante una actuación en vivo de Saturday Night Live de la canción \"Swish Swish\" de Katy Perry, en mayo del año 2017."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Floss_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Videos des Tanzes gingen in sozialen Medien viral, nachdem der 15-jährige Russell Horning, der als „the backpack kid“ („das Rucksackkind“) bekannt wurde, ihn im Mai 2017 bei einer Saturday-Night-Live-Performance von Katy Perry zu ihrem Lied Swish Swish aufführte."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 5,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Baile_del_hilo_dental",
+   "quote": "El baile del hilo dental, también llamado danza del hilo dental o sencillamente baile del hilo (del inglés floss) es un movimiento de baile en el que una persona balancea repetidamente sus brazos, con los puños cerrados, desde la parte post",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Floss_(danza)",
+   "quote": "La floss dance (in italiano “ballo del filo interdentale”) è una mossa di danza in cui una persona fa oscillare ripetutamente le braccia, a pugno chiuso, dal retro del corpo verso la parte anteriore, da ciascun lato.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Baile_del_hilo_dental",
+   "quote": "Antes de 2017, el movimiento de baile ha aparecido en varios videos de YouTube, el más antiguo de los cuales data de octubre del año 2010.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Floss_(Tanz)",
+   "quote": "Vor 2017 war der Tanzschritt bereits in zahlreichen YouTube-Videos zu sehen, das erste davon stammt von Oktober 2010.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

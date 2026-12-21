@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "jota-spain",
  "name": "Jota",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -106,6 +106,19 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "FCrKNBHIt2U",
+    "title": "Easy Basque dance tutorial #5 -Fandango Jota",
+    "channel": "Wild West Ranch",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "fandango",
    "bolero"
@@ -375,25 +388,145 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "JOTAS ARAGONESAS 1972 Agrupacion De Coros Y Danza De Educacion Y Descanso De Zaragoza",
+    "url": "https://archive.org/details/JOTASARAGONESAS1972AgrupacionDeCorosYDanzaDeEducacionYDescansoDeZaragoza",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "JOTAS ARAGONESAS 1972 Agrupacion de coros y danza de educacion y descanso de Zaragoza Cara A: 1 JOTA DE ALCAÑIZ (D.R.) 2 SEGUIDILLAS DE LECIÑENA (Popular) 3 LO QUE NUESTRA JOTA VALE (D.R.) 4 CUANDO LLORA UNA MUJER (D.R.) 5 EN TU BALCON O VENTANA (D.R.) 6 PORQUE VI UN CUADRO DE GOYA (D.R.) Cara B: 1 ",
+    "source": "archive"
+   },
+   {
+    "title": "JOTAS de Camarillas 2024 ALL",
+    "url": "https://archive.org/details/borrador-camarillas-utube-jotas-2024-all",
+    "year": 2024,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Jotas de Camarillas .- Teruel-Aragón-España-EU. + Info at: https://camarillasweb.wordpress.com/2015/07/20/camarillas/ Uploaded 2024-02-08 by pp4mnk JOTAS DE CAMARILLAS 2024 – ALL 🎶 Amigos de la Jota de Camarillas Una recopilación imprescindible para amantes del folclore aragonés y de la jota tradici",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-20T16:16:55Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "D5B_Xs008X0",
+   "url": "https://www.youtube.com/watch?v=D5B_Xs008X0",
+   "title": "DANCE TUTORIAL || Jota Cabangan Philippine Folk Dance",
+   "channel": "Jena",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3 / 1-2-3-1-2-3",
+   "parts": [
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "intro",
+     "note": "Teacher introduces herself and outlines the tutorial"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Breakdown of the Saludo / Bow"
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "breakdown",
+     "note": "Breakdown of Figure Number 1"
+    },
+    {
+     "t": "3:38",
+     "seconds": 218,
+     "segment": "breakdown",
+     "note": "Breakdown of Figure Number 2"
+    },
+    {
+     "t": "6:01",
+     "seconds": 361,
+     "segment": "breakdown",
+     "note": "Breakdown of Figure Number 3"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Saludo / Bow",
+     "counts": "1, 2, 3",
+     "description": "Three steps turning into places for girls while boy places hands on waist."
+    },
+    {
+     "name": "Figure Number 1",
+     "counts": "1-2-3, 1-2-3",
+     "description": "Lateral arm positions with waltz steps."
+    },
+    {
+     "name": "Figure Number 2",
+     "counts": "1, 2, 3",
+     "description": "Step brush hop point and step touch movements."
+    },
+    {
+     "name": "Figure Number 3",
+     "counts": "2 measure and 3 counts",
+     "description": "Swing balance with waltz and three-turn step."
+    }
+   ],
+   "cues": [
+    "1, 2, 3 starting with your right",
+    "Step, point, step, back"
+   ],
+   "teacher_style": "The instructor stands alongside a partner to demonstrate footwork and arm positions while verbally explaining each figure step-by-step. She breaks down movements for both female and male roles with clear counts and directional cues.",
+   "distinctive_method": "Having a demonstration partner present side-by-side to simultaneously show distinct male and female footwork and arm variations.",
+   "what_works": [
+    "Demonstrating both male and female roles separately",
+    "Counting aloud during demonstrations"
+   ],
+   "what_hinders": [
+    "Camera angle remains static from the front throughout"
+   ],
+   "evidence": [
+    {
+     "start_s": 36,
+     "end_s": 48,
+     "topic": "teaching",
+     "observation": "Instructor stands beside partner facing camera and introduces the dance section.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 51,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork while explaining differences between girl and boy parts.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -403,6 +536,6 @@
   "polished": false,
   "file": "episodes/jota-spain.json"
  },
- "fingerprint": "b82b53b6ba561f89",
- "updated": "2026-12-20"
+ "fingerprint": "8ca727f9da4b4414",
+ "updated": "2026-12-21"
 }

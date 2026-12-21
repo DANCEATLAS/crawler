@@ -1,10 +1,10 @@
 {
  "slug": "yangko",
- "qc_at": "2026-12-13T02:05:52Z",
+ "qc_at": "2026-12-21T20:58:41Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 9.15,
+ "qc_score": 8.9,
  "gates": [
   {
    "gate": "has_name",
@@ -14,27 +14,27 @@
   {
    "gate": "tagline_len",
    "ok": true,
-   "detail": "81"
+   "detail": "83"
   },
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "185"
+   "detail": "196"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "In 1950, locked-out tram workers in Hong Kong performed the Yangko outside their"
+   "detail": "On January 3, 1950, locked-out Hong Kong tram workers took over Russell Street o"
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "629"
+   "detail": "577"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "2080"
+   "detail": "3007"
   },
   {
    "gate": "sections_filled",
@@ -44,7 +44,7 @@
   {
    "gate": "citations",
    "ok": true,
-   "detail": "5/6 rate=0.833"
+   "detail": "6/8 rate=0.75"
   },
   {
    "gate": "sources",
@@ -64,7 +64,7 @@
   {
    "gate": "banned_phrasing",
    "ok": true,
-   "detail": "foundational"
+   "detail": ""
   },
   {
    "gate": "ai_tells",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "3 paras"
+   "detail": "4 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,17 +84,17 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ritual', 'deities', 'prayer', 'spirit', 'monk'] read=open"
+   "detail": "sacred=False cues=['spirit', 'monk'] read=open"
   }
  ],
  "judge": {
   "accuracy": 8,
   "respect": 10,
-  "specificity": 10,
+  "specificity": 9,
   "teaching_value": 9,
   "is_a_dance": true,
   "factual_doubt": [
-   "The insight regarding the 1950 Hong Kong tram workers using red and green headpieces and signaling political identity is not supported by the mechanical evidence quotes beyond a brief contemporary mention."
+   "The claim that Hong Kong tram workers danced to a harmonica band is supported by the provided evidence, but the evidence does not explicitly state the date was January 3, 1950, nor does it confirm the specific 'red and green cloth headpieces' detail in the context of the tram workers."
   ],
   "harm_or_disrespect": [],
   "duplicate_suspicion": null,
@@ -103,20 +103,20 @@
   "adaptations_safe": true,
   "overall": 9,
   "verdict": "publish",
-  "notes": "Rich, highly specific profile on Yangko. Minor verification gap on the specific Hong Kong 1950s detail, but it does not invalidate the strong overall ethnological and historical accuracy."
+  "notes": "The profile is highly informative and well-structured. The minor factual doubt concerns the specific date and costume details of the 1950 Hong Kong event, which are not fully corroborated by the provided evidence snippet, though the event itself is supported. The teaching and adaptation sections are excellent."
  },
  "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
  "restriction": "open",
  "reasons": [
-  "judge_score=9.15",
+  "judge_score=8.9",
   "doubts=1"
  ],
  "citation": {
-  "claims": 6,
-  "supported": 5,
-  "rate": 0.833
+  "claims": 8,
+  "supported": 6,
+  "rate": 0.75
  },
- "researched_at": "2026-12-13T01:53:31Z"
+ "researched_at": "2026-12-21T19:37:25Z"
 }

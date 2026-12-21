@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Striking handled drums with drumsticks; manipulating ritual daggers (phurbus) attached to skulls and scarves",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Courtyard monastic circles and spatial clearing pathways within temple compounds",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Ensemble monastic formations depicting ritual encounters and philosophical confrontations",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Black Hat dancers wield a phurbu ritual dagger with skull and scarf to banish demonic forces and purify the space.",
+          "name": "Black Hat Purba Exorcism"
+        },
+        {
+          "description": "Dancers move rhythmically while playing the chos-rnga (handled frame drum) in the manner of early Bön priests.",
+          "name": "Drumming Step"
+        }
+      ],
+      "tempo_feel": "Solemn and controlled, governed by cymbal or lute cadence",
+      "what_to_avoid": "Casual secular performance, irreverent handling of consecrated deity masks, and performing without proper meditative empowerment."
+    },
+    "music_profile": {
+      "instruments": [
+        "rol-mo (pair cymbals)",
+        "chos-rnga (handled frame drums)",
+        "dramyin (seven-stringed lute)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "meditative",
+        "powerful",
+        "wrathful",
+        "ceremonial"
+      ],
+      "musical_form": "Liturgical accompaniment accompanying multi-day ritual phases",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic accompaniment driven by paired cymbals and frame drum strikes",
+      "sound_description": "A profound ritual soundscape anchored by the resonance of handled frame drums and crashing cymbals, accompanied by the deep harmonic chanting of Buddhist monks or the steady rhythmic strumming of the seven-stringed dramyin.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Monastic ritual chanting"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "Processional and courtyard formations around sacred focal points",
+      "level_notes": "Preserved and performed primarily by trained monks, nuns, and select villagers following scriptural guidelines.",
+      "rhythm": "Time kept by percussion such as rol-mo (cymbals) or dramyin (lute)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f53675453c181d31b85364abb82e56089738958cea1adb43eb2d9819b0944f7f",
+  "fingerprint": "f76a78d5ca4696efb1270911f45bf067f3601e526292ce4e66f4dfcbb257eb3d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +71,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific step-by-step footwork geometries and step sequences documented in classical Nyingma monastic dance notation manuals? Evidence needed: Review translations of monastic cham choreographic texts (chams-yig) from Himalayan monastic libraries."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -27,7 +83,8 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: Which specific cham choreographies are permitted for public secular education versus those restricted strictly to initiated monastics under tantric vows? Evidence needed: Consult guidelines published by the Royal Academy of Performing Arts of Bhutan or monastic authorities."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
@@ -45,8 +102,27 @@
   ],
   "music_options": [],
   "name": "Cham Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "16aff89c31f3b732",
+      "next_evidence": "Review translations of monastic cham choreographic texts (chams-yig) from Himalayan monastic libraries.",
+      "question": "What are the specific step-by-step footwork geometries and step sequences documented in classical Nyingma monastic dance notation manuals?",
+      "source": "https://de.wikipedia.org/wiki/Cham-Mysterien",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources state that texts exist containing detailed instructions for choreography, but no specific steps or footwork counts are described."
+    },
+    {
+      "domain": "review",
+      "id": "39bef018e4d0f5d6",
+      "next_evidence": "Consult guidelines published by the Royal Academy of Performing Arts of Bhutan or monastic authorities.",
+      "question": "Which specific cham choreographies are permitted for public secular education versus those restricted strictly to initiated monastics under tantric vows?",
+      "source": "https://en.wikipedia.org/wiki/Cham_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Cham is a consecrated tantric ritual involving deity embodiment, fasting, and visualization, requiring clear boundaries against inappropriate secular imitation."
+    }
+  ],
+  "research_file": "research_results/cham-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +134,13 @@
   "slug": "cham-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Cham_dance",
-    "https://en.wikipedia.org/wiki/Drametse_Ngacham"
+    "https://www.wikidata.org/wiki/Q138567",
+    "https://es.wikipedia.org/wiki/Cham_(baile)",
+    "https://fr.wikipedia.org/wiki/Cham_(danse)",
+    "https://pt.wikipedia.org/wiki/Cham_(dança)",
+    "https://de.wikipedia.org/wiki/Cham-Mysterien",
+    "https://ich.unesco.org/en/RL/00337"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

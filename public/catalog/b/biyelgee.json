@@ -251,7 +251,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -261,14 +261,18 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "gold and silver jewelry",
+     "second": "gold embroidered panels, long dangling earrings"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -281,26 +285,34 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hand and shoulder movements expressing everyday lifestyle",
+     "second": "expressive arm movements"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Squatting with the body inclined forward",
+     "second": "Squatting posture"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -324,7 +336,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -342,11 +354,11 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 3,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 4,
+   "not_compared": 0,
    "one": 4
   }
  },

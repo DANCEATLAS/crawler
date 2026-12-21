@@ -1,13 +1,54 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "typical Dayak music"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritual",
+        "solemn",
+        "protective"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "91e76b583dd07f21175da34d295102930d887097d0c5979a58f2d2c6f5ec3ced",
+  "fingerprint": "364e2f41e24de332a0a7761e859ee42c279f1f16a37be65965910fa3c82c93de",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +56,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific movement patterns or steps associated with the Bukung dancers? Evidence needed: Ethnographic field notes or dance notation from Dayak Tomun cultural practitioners."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +86,18 @@
   ],
   "music_options": [],
   "name": "Babukung",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "246e5891f301771c",
+      "next_evidence": "Ethnographic field notes or dance notation from Dayak Tomun cultural practitioners.",
+      "question": "What are the specific movement patterns or steps associated with the Bukung dancers?",
+      "source": "https://en.wikipedia.org/wiki/Babukung",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the ritual context but lack technical movement data required for the movement_profile."
+    }
+  ],
+  "research_file": "research_results/babukung.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +109,8 @@
   "slug": "babukung",
   "sources": [
     "https://en.wikipedia.org/wiki/Babukung",
-    "https://www.indonesia.travel/us/en/events/event-detail/festival-babukung/"
+    "https://www.wikidata.org/wiki/Q97241336"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

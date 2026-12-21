@@ -28,11 +28,80 @@
     "said elsewhere"
    ],
    "on": "2026-12-20"
+  },
+  {
+   "start": 0,
+   "end": 490,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "The video does not include any partnered dancing or floor work.",
+   "made_for": "people in their 50s and 60s wanting to dance without embarrassment",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-21"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "1:08",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher tells learners to keep their feet from opening too wide so they can comfortably bring the other foot in without losing balance.",
+   "cue": "Don't open too wide",
+   "case": "These learners might lose their balance when stepping wide.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "3:14",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher advises taking small steps backwards because learners might be dancing in a crowded space.",
+   "cue": "Don't travel too far",
+   "case": "These learners might be dancing in a crowded space.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "3:35",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher tells learners they can omit the arm movements if the coordination is too difficult.",
+   "cue": "If it's too difficult",
+   "case": "These learners may find arm and foot coordination difficult.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "4:15",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher explains that holding the arms in place does not mean keeping them stiff, allowing them to bounce and respond naturally to the body's movements.",
+   "cue": "Bounce and respond",
+   "case": "These learners might make their arms stiff when told to hold them in place.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 1
  },
- "made_for": "people in their 50s and 60s who feel embarrassed dancing"
+ "made_for": "people in their 50s and 60s who feel embarrassed dancing",
+ "read_to": 490,
+ "speakers": [],
+ "people_of_the_craft": []
 }

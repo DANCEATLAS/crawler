@@ -1,6 +1,6 @@
 # Jhumar — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; posture, arms and hands; the costume & setting section; notable figures; two or more connections
 
@@ -307,10 +307,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: 1 2 3 4 5 6 7 8; left leg first; reach at the last possible beat; use your delts; smile; keep it up
+Cues: 1 2 3 4 5 6 7 8; left leg starts; shoulder movement is important; keep expressions good; left leg first; reach at the last possible beat; use your delts; smile; keep it up
 Common mistakes the studied teachers name: using traps instead of delts for the shoulder shake
 
 Sources (3): https://en.wikipedia.org/wiki/Jhumar; https://www.wikidata.org/wiki/Q6191199; https://archive.org/details/celebrationoflif0000pani

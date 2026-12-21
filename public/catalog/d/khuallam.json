@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "khuallam",
  "name": "Khuallam",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,7 +12,9 @@
   "name": "Khuallam",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "Mizoram",
+  "family": "ritual-sacred",
   "era": "Traditional (pre-Christian/pre-colonial)",
   "tagline": "Mizo 'dance of the guests' performed at Khuangchawi",
   "profile": "Khuallam (Khual Lam) means 'dance of the guests' in Mizo (khual = guest, lam = dance) and is performed during the Khuangchawi ceremony, a community feast hosted by those seeking the prestigious 'Thangchhuah' title (Mizoram Government; Wikipedia, Khual Lam). Guests invited from neighbouring villages enter the venue dancing, wrapping the handwoven Mizo cloth 'Puandum' over their shoulders and swaying it as they move (Wikipedia). Distinctively, no song is sung; the dance is accompanied only by traditional instruments - chiefly gongs (dar/darbu) and the khuang drum - usually in a 7/8 beat (Wikipedia; Mizoram Government).",
@@ -30,7 +32,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Khual_Lam",
-   "https://mizoram.nic.in/about/dances.htm"
+   "https://mizoram.nic.in/about/dances.htm",
+   "https://www.wikidata.org/wiki/Q124985825"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Khual_Lam",
   "wikidata_qid": "Q124985825",
@@ -43,6 +46,16 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-21T20:46:30Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Khuallam, or 'Khual Lam,' is a traditional dance form originating from the Mizo people of the Indian state of Mizoram. The name translates directly from the Mizo language, where 'khual' signifies a guest and 'lam' signifies a dance. Historically, the dance served as a vital component of the Khuangchawi ceremony, a community feast hosted by individuals seeking the prestigious 'Thangchhuah' title. In pre-colonial Mizo society, achieving this title—through hunting or mastery of dance—was considered a prerequisite for the soul to enter Pialral, or heaven. During these ceremonies, guests invited from neighboring villages would perform the dance as they arrived at the host's location. \n\nThe performance is defined by the use of traditional handwoven shawls, which serve as the primary visual element. Female dancers wear the 'Puandum,' a large black shawl featuring stripes of red, yellow, and green. Male dancers wear the 'Ngotekherh,' a large white shawl characterized by black patterns and stripes. The choreography centers on the manipulation of these shawls. In the initial phase, dancers step forward while extending an arm, then retract the arm to create a swaying motion with the fabric. In the second phase, partners face one another, swaying side to side before bending and pushing their elbows backward to move the shawl. On rare occasions, such as major cultural festivals, more complex traditional steps are incorporated, including lifting the cloth high while squatting and then retracting the arm. \n\nMusically, the dance is distinct for its lack of vocal accompaniment. Instead, the rhythm is maintained exclusively by traditional instruments, specifically the 'dar' (gong) and the 'khuang' (drum). The music typically follows a 7/8 time signature. While the dance was once tied to specific social rites, it remains a living tradition today, performed at major Mizo cultural festivals and for honored guests, including government officials. The mythological origin of the dance is attributed to an event in Kawilam, where friends of Tlatea arrived carrying wine pots wrapped in cloth; the local residents, observing their movement, exclaimed that the guests were dancing, thus giving rise to the name.",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Historically linked to the Thangchhuah title and the Mizo belief system regarding the soul's journey to Pialral.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -53,62 +66,137 @@
    "cheraw"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "8o1gdLhtojc",
-   "url": "https://www.youtube.com/watch?v=8o1gdLhtojc",
-   "analysed_on": "2026-11-28",
-   "observation": {
-    "setting": "outdoor grassy area in a village setting with traditional bamboo and thatched-roof longhouses visible in the background, daytime",
-    "dancers": "mixed group of about ten men and women in traditional attire, forming a circle",
-    "formation_and_space": "group dances in a circle formation, moving in a circular path around the space",
-    "posture": "upright torso with slight forward lean during low steps, knees bent and springing with weight transferring on each beat",
-    "footwork": "stepping sideways with small jumps and heel lifts, synchronized to the beat; exact foot placement details cannot be seen due to grass and clothing",
-    "arms_and_hands": "arms held out to the sides holding wrapped shawls/blankets that flutter as they move; one man stands outside playing a drum and another makes rhythmic signals",
-    "hips_and_torso": "minimal hip movement, torso bobs up and down with the knee bends",
-    "partnering": "none, dancers move independently in the circle",
-    "levels_jumps_turns": "low level maintained with small hopping jumps and periodic crouching/squatting movements while turning",
-    "costume_and_props": "traditional woven wrap-around skirts and shawls/blankets with horizontal stripes in black, white, and red; patterned headbands; drum played by a standing performer",
-    "cannot_infer": "exact foot placement on the ground is obscured by grass and long garments; footwork details between low-resolution frames are uncertain",
-    "music_heard": {
-     "instruments": [
-      "drum",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 8,
-      "end_s": 15,
-      "what": "Dancers form a circle holding striped blankets across their shoulders and step rhythmically while hopping in unison."
-     },
-     {
-      "start_s": 40,
-      "end_s": 48,
-      "what": "Dancers crouch low while stepping sideways in a circle, holding their blankets spread wide."
-     },
-     {
-      "start_s": 115,
-      "end_s": 124,
-      "what": "Group dips down low simultaneously with knees bent deep, then rises back to a bounce step."
-     },
-     {
-      "start_s": 196,
-      "end_s": 204,
-      "what": "Dancers sweep their blankets outward and pivot while hopping on each beat."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated from the Mizo tradition of welcoming guests during the Khuangchawi ceremony. Mythologically, it is said to have begun when Tlatea's friends arrived in Kawilam carrying wine pots wrapped in cloth, leading locals to remark that the guests were dancing.",
+   "how_it_is_danced": "The dance involves rhythmic steps forward while extending and retracting arms to sway shawls. Partners face each other, swaying side to side, bending, and pushing elbows backward to move the fabric. Advanced traditional steps include lifting the cloth high while squatting.",
+   "music_and_instruments": "The dance is performed without singing. It is accompanied by the 'dar' (gong) and 'khuang' (drum), typically set to a 7/8 beat.",
+   "costume_and_setting": "Female dancers wear the Puandum (black shawl with red, yellow, and green stripes). Male dancers wear the Ngotekherh (white shawl with black patterns and stripes). It is performed at cultural festivals and for honored guests.",
+   "occasions_and_meaning": "Historically, it was performed during the Khuangchawi ceremony, where hosts sought the Thangchhuah title, a status linked to the Mizo belief in the afterlife (Pialral).",
+   "notable_figures": "Tlatea of Pangrawn (mythological figure associated with the origin story).",
+   "regional_variants": "not described in sources",
+   "lineage": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Khual Lam is a Mizo traditional dance from the Indian state of Mizoram that is performed for guests.",
+    "source": "https://en.wikipedia.org/wiki/Khual_Lam"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "Khual Lam means the dance of the guests, deriving from the Mizo words khual (meaning 'guest') and lam (meaning 'dance').",
+    "source": "https://en.wikipedia.org/wiki/Khual_Lam"
+   },
+   {
+    "text": "No songs are sung during the dance, rather, it is accompanied by traditional instruments mainly the dar (gong) and khuang (drum) with usually a 7/8 beat.",
+    "source": "https://en.wikipedia.org/wiki/Khual_Lam"
+   },
+   {
+    "text": "Female dancers wear Puandum, which is a handwoven big black shawl striped in red, yellow, and green.",
+    "source": "https://en.wikipedia.org/wiki/Khual_Lam"
+   },
+   {
+    "text": "Male dancers wear Ngotekherh, a traditional big white shawl with black patterns with and black and white stripes.",
+    "source": "https://en.wikipedia.org/wiki/Khual_Lam"
+   },
+   {
+    "text": "The Khuangchawi ceremony is where the Thangchhuah title is given, and it was necessary to invite people from the nearby villages on this occasion.",
+    "source": "https://en.wikipedia.org/wiki/Khual_Lam"
+   },
+   {
+    "text": "Native Kawilam people saw them and exclaimed: 'Oh look! Guests (can also be translated as strangers) are dancing toward us!' which bore the name Khual Lam.",
+    "source": "https://en.wikipedia.org/wiki/Khual_Lam"
+   },
+   {
+    "text": "Nowadays, it is performed in every major Mizo cultural festival but still maintains the tradition of performing for guests.",
+    "source": "https://en.wikipedia.org/wiki/Khual_Lam"
    }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 8,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork counts are not described in sources.",
+   "Formation and spatial path details are not described in sources.",
+   "Adaptations for seniors and children are not derivable from current sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "7/8",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "dar (gong)",
+    "khuang (drum)"
+   ],
+   "vocal_style": "None",
+   "musical_form": "Instrumental accompaniment",
+   "mood_keywords": [
+    "ceremonial",
+    "rhythmic",
+    "welcoming"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is characterized by the steady, percussive interplay between the gong and the drum, maintaining a distinct 7/8 time signature without any vocal melody."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Guests: Welcoming the Thangchhuah",
+   "logline": "Discover the rhythmic history of Khuallam, a Mizo tradition born from the arrival of guests at the Khuangchawi ceremony.",
+   "beats": [
+    "Introduction to the Mizo landscape and the meaning of 'Khual Lam'.",
+    "The mythological origin: Tlatea's friends arriving in Kawilam.",
+    "The spiritual significance of the Thangchhuah title and Pialral.",
+    "Costume breakdown: The Puandum and Ngotekherh shawls.",
+    "Choreography demonstration: The basic arm-sway and partner interaction.",
+    "The role of the dar and khuang in the 7/8 rhythm.",
+    "Khuallam in the modern era: Festivals and official welcomes."
+   ],
+   "visual_motifs": [
+    "The vibrant stripes of the Puandum shawl.",
+    "The rhythmic strike of the dar (gong).",
+    "Mountainous landscapes of Mizoram."
+   ],
+   "music_cue": "Steady 7/8 gong and drum rhythm."
+  },
+  "connections": [
+   {
+    "name": "Cheraw",
+    "relation": "shares_region",
+    "note": "Another traditional dance from Mizoram."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-21T20:46:30Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "formation": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "8222d8fe59405d9a",
- "updated": "2026-11-28"
+ },
+ "teaching_withheld": "Historically linked to the Thangchhuah title and the Mizo belief system regarding the soul's journey to Pialral.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/khuallam.json"
+ },
+ "fingerprint": "76a4b2c166eb54ec",
+ "updated": "2026-12-21"
 }

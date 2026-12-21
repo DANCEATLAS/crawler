@@ -1,13 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Expansive movements mimicking pulling ropes and hauling nets",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Mimicking the physical dragging of fishing nets",
+          "name": "Net Hauling"
+        },
+        {
+          "description": "Mimicking the tension of pulling ropes",
+          "name": "Rope Pulling"
+        },
+        {
+          "description": "Mimicking the act of lifting heavy loads onto shoulders",
+          "name": "Luggage Lifting"
+        }
+      ],
+      "tempo_feel": "Energetic and rhythmic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "rhythmic"
+      ],
+      "musical_form": "Modernized min'yo folk song",
+      "reference_recordings": [
+        {
+          "artist": "Takio Itō",
+          "title": "Takio no Sōran Bushi"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A modernized version of a traditional sea shanty featuring a faster rhythm and contemporary musical arrangement.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response with rhythmic shouts of 'Dokkoisho!' and 'Soran!'"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Mimicking ocean waves with arm movements",
+        "Dragging nets with sweeping arm and leg motions",
+        "Pulling ropes with rhythmic tension",
+        "Lifting luggage over the shoulders"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "Intermediate; requires physical coordination for mimetic movements.",
+      "rhythm": "Fast, rhythmic, punctuated by vocal calls"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ec467210b86ae97bfcfd27d804339b1a5973d88ccbd0e9282501e4567f6061a2",
+  "fingerprint": "c7734cc7b9427eadcd2f02ca9af01dd7277aa51b457e000ef19106ab6e32aa9a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +88,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns for the Nanchu Soran choreography? Evidence needed: Instructional video or technical dance manual for Nanchu Soran."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +106,6 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods"
     ]
   },
@@ -45,8 +117,18 @@
   ],
   "music_options": [],
   "name": "Soran Bushi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "4e3150f0297818ed",
+      "next_evidence": "Instructional video or technical dance manual for Nanchu Soran.",
+      "question": "What are the specific footwork patterns for the Nanchu Soran choreography?",
+      "source": "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the mimetic arm movements but lack detail on the lower body technique."
+    }
+  ],
+  "research_file": "research_results/soran-bushi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +140,17 @@
   "slug": "soran-bushi",
   "sources": [
     "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi",
-    "https://folkways-media.si.edu/docs/lesson_plans/FLP10052_japan_work_songs.pdf"
+    "https://www.wikidata.org/wiki/Q7667610",
+    "https://es.wikipedia.org/wiki/Sōran_Bushi",
+    "https://pt.wikipedia.org/wiki/Sōran_Bushi",
+    "https://de.wikipedia.org/wiki/Sōran_Bushi"
   ],
   "state": "researching",
-  "video_evidence": []
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/jRi4ASsghXk.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=jRi4ASsghXk"
+    }
+  ]
 }

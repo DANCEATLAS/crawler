@@ -1,8 +1,8 @@
 # Maculelê — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Bahian capoeira and Maculelê mestre, commanding yet playful, emphasizing timing, ancestral pride, and physical discipline.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: On every fourth beat inside the circle, dancers crash their right-hand wooden grimas or sparking plantation machetes against each other in mock combat.
 NARRATION: This is Maculelê. Colonial era; revived 1943.
-ON SCREEN: Hero video, first 10 seconds (kFEPjAW_64Q)
+ON SCREEN: Hero video, first 10 seconds (Hvs2Tf_aH1o)
 ON SCREEN: Title card: Maculelê · Brazil · Colonial era; revived 1943
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance occurs inside a circle called a roda, facing the atabaque d
 NARRATION: Dancers hold a pair of wooden grimas (or machetes) measuring 50 to 60 cm.
 NARRATION: Participants in the perimeter strike their sticks together in time and answer the soloist's calls.
 NARRATION: Watch for Quarto tempo clash, Facão spark clash.
-ON SCREEN: Hero video full screen, 30–45 s (kFEPjAW_64Q)
+ON SCREEN: Hero video full screen, 30–45 s (Hvs2Tf_aH1o)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular roda formation with two combatants occupying the center ring.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -329,7 +329,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'kFEPjAW_64Q', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'Hvs2Tf_aH1o', 'checked_by_vision_model': True, 'title': 'Maculelê - Espetáculo Ayeye (Nova Era)'}
 Images: 2 licensed — Turismo Bahia / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Alper Çuğun / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Sparks leaping from steel facões in the dark, Sisal grass skirts rustling to drum strikes, Hardwood grimas meeting squarely at eye level, Three graduated atabaque hand drums standing at the circle opening
@@ -339,9 +339,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 80 tutorial(s) of the african-diaspora family studied · videos studied: 80
+Source: 83 tutorial(s) of the african-diaspora family studied · videos studied: 83
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; bend your knees; flexin de rodillas; movimiento de cadera; lado lado
+Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
 
 Sources (6): https://en.wikipedia.org/wiki/Maculel%C3%AA_(stick_dance); https://www.wikidata.org/wiki/Q476719; https://pt.wikipedia.org/wiki/Maculelê; https://es.wikipedia.org/wiki/Maculelé; https://fr.wikipedia.org/wiki/Maculelê; https://de.wikipedia.org/wiki/Maculelê

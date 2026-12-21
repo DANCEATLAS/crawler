@@ -246,7 +246,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -256,47 +256,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "top hats, frock coats",
+     "second": "suit with a top hat"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "drummers in rows",
+     "second": "drummers are in a line"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "solo",
+     "second": "None"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "upright posture",
+     "second": "Upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "props by stock characters including fans, brooms",
+     "second": "the man with the cane uses it as a prop"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "weight shifts",
+     "second": "rhythmic steps, often on the balls of the feet"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -320,11 +344,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "chico, repique, piano",
+     "second": "drums"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -345,11 +373,11 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 1,
+   "not_compared": 1,
    "one": 4
   }
  },

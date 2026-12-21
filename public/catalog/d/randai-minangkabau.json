@@ -149,6 +149,19 @@
     "named"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "kZSVsTFBqko",
+    "title": "Tutorial Gerak Dasar Randai",
+    "channel": "MAK MANGGUANG",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "tari-piring"
   ]
@@ -469,24 +482,116 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    }
   ],
   "via": {
    "signature_moves": "lesson",
+   "rhythm": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "IN6kwp0MHJE",
+   "url": "https://www.youtube.com/watch?v=IN6kwp0MHJE",
+   "title": "Belajar menari Tari Randai - Sumatera Barat (bersama dosen tamu)",
+   "channel": "Dayu Sasrani",
+   "analysed_on": "2026-12-21",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "follow_along",
+     "note": "Students line up and practice the circular galombang movement in unison."
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and guides students into low silat stances."
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "follow_along",
+     "note": "Group forms a large circle formation and practices movement together."
+    },
+    {
+     "t": "6:00",
+     "seconds": 360,
+     "segment": "other",
+     "note": "Teacher demonstrates specific posture adjustments and circle spacing."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Galombang",
+     "counts": "1-2-3-4",
+     "description": "Rhythmic walking and striking sequence derived from silat in a circular formation."
+    }
+   ],
+   "cues": [
+    "Jalan",
+    "Belakang",
+    "Tepuk",
+    "Bawah"
+   ],
+   "common_mistakes": [
+    "Stepping out of alignment in the circular formation",
+    "Incorrect posture during low silat stances"
+   ],
+   "teacher_style": "The instructor guides the large group of students in a studio setting through continuous movement sequences, combining verbal instructions with physical demonstrations. She walks around the room, observing the students and offering corrections on posture and alignment.",
+   "distinctive_method": "Integrating traditional silat martial art postures directly into group dance practice within a studio circle.",
+   "what_works": [
+    "Group practice in formation allows students to mirror each other and the teacher."
+   ],
+   "what_hinders": [
+    "Large group size and camera angles can occasionally obscure detailed footwork."
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "Students moving in a line while clapping rhythmically.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "exact footwork details due to wide shot",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Students dropping into low martial arts stances in unison.",
+     "viewpoint": "front",
+     "cannot_infer": "precise weight transfer specifics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 345,
+     "topic": "movement",
+     "observation": "Group forming a large circle and practicing circular travel.",
+     "viewpoint": "front",
+     "cannot_infer": "full spatial layout",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "kZSVsTFBqko",
    "url": "https://www.youtube.com/watch?v=kZSVsTFBqko",
@@ -620,6 +725,6 @@
   "polished": false,
   "file": "episodes/randai-minangkabau.json"
  },
- "fingerprint": "1362150640b2bf8c",
- "updated": "2026-12-20"
+ "fingerprint": "91edadb47caf861e",
+ "updated": "2026-12-21"
 }

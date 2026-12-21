@@ -1,0 +1,824 @@
+{
+ "slug": "landler-switzerland",
+ "name": "Landler (Swiss form)",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:55Z",
+ "researched_at": "2026-12-21T19:46:02Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned Swiss 'Landler' musician and dancer who emphasizes rhythm and regional pride.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Landler (Swiss form)",
+   "Schweizer Landler",
+   "Innerschwyzer Landler",
+   "Landlermusik",
+   "Ländlerische Tänze"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Landler (Swiss form)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the Peaks",
+     "This is Landler (Swiss form). Late 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Landler (Swiss form) · Switzerland · Late 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Landler originated in the late 18th century, with the name appearing around 1780 to replace regional titles like 'Mödlinger' or 'Salzburger' dances.",
+     "It is widely considered a precursor to the waltz.",
+     "In Switzerland, it transitioned from a rustic dance performed in hobnail boots to a more elegant social dance in the 19th century."
+    ],
+    "on_screen": [
+     "Map: Switzerland · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a courtship dance ('Werbetanz') where men demonstrated their skill and agility to attract a partner.",
+     "It serves as a communal display of regional identity and is a staple of Swiss folk festivals.",
+     "In Switzerland, 'Ländlermusik' has become a 'pars pro toto' for an entire genre of traditional entertainment music.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "It is primarily a partner dance in 3/4 time characterized by hopping and stamping.",
+     "Couples perform intricate arm figures where they turn under each other's arms without breaking contact.",
+     "Steps are frequently improvised, and the dance often concludes with a waltz section.",
+     "Watch for Armfiguren, Stampfen."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Pairs moving in a circular path or individual couple spots"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is defined by a 3/4 meter, though rare 2/4 or 7/8 variants exist in specific regions.",
+     "Traditional Swiss instrumentation includes the clarinet, Schwyzerörgeli (accordion), and double bass.",
+     "Listen for the Schwyzerörgeli (accordion), Clarinet, Double bass, Zither.",
+     "The pulse is 3/4 at about 83 beats a minute.",
+     "A bright, bouncy acoustic sound dominated by the reedy texture of the accordion and the woody chirp of the clarinet, grounded by a percussive double bass."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Dornbacher Ländler — Joseph Lanner; Swissconsin, My Homeland: Swiss Folk Music in Wisconsin — Various Artists (2004)",
+     "Waveform or rhythm-pattern graphic: Strong downbeat followed by two lighter beats, often accented by rhythmic clapping (Paschen)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically danced in rural settings with heavy, nail-studded boots which were removed as the dance moved to formal halls.",
+     "Today, it is typically performed in traditional Swiss folk costumes (Tracht) during festivals, in village squares, or at specialized folk music restaurants."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Classical composers such as Ludwig van Beethoven, Franz Schubert, and Anton Bruckner frequently used Landler themes.",
+     "In the Swiss folk scene, figures like Stocker Sepp, Kasi Geisser, and Jost Ribary are credited with shaping the 'Zurich sound' that defined the national style in the 1930s and 40s.",
+     "In Central Switzerland (Innerschweiz), the tempo is typically 83 bpm, while in Tyrol it can reach 180 bpm.",
+     "The Landler is a descendant of the 'German Dance' (Deutscher Tanz) and is the direct ancestor of the Waltz."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Landler (Swiss form) is parent of Waltz: The Landler is widely considered the precursor to the modern waltz.",
+     "Landler (Swiss form) is sibling of Schuhplattler: Shares the tradition of rhythmic stamping and alpine origins.",
+     "Landler (Swiss form) is influence of Mazurka: In regions like Appenzell, there are fluid transitions between Landler and Mazurka forms."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step-hop on the first beat of the 3/4 measure",
+     "Rhythmic stamping (Stampfen) with the heels",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a rugged mountain stomp became the elegant ancestor of the waltz and a symbol of Swiss identity.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 3/4 step-hop",
+   "level": "The Groundwork",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 3/4 step-hop.",
+      "Level: The Groundwork. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Swiss 'Landler' musician and dancer who emphasizes rhythm and regional pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, allowing for heavy footwork",
+      "Intricate arm figures (Armfiguren) where partners weave and turn while holding hands",
+      "Relatively stable torso to facilitate complex arm movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Strong downbeat followed by two lighter beats, often accented by rhythmic clapping (Paschen).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 58 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step-hop on the first beat of the 3/4 measure",
+      "Step 2: Rhythmic stamping (Stampfen) with the heels",
+      "Footwork from the sources: Hopping and stamping (Stampfen) are central; steps are often improvised within the 3/4 meter",
+      "Drill: Walking to 3/4 time with a heavy first step"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Turning under the partner's raised arm while maintaining a hand grip",
+      "Step 4: Improvised footwork sequences following the 8-bar musical phrase",
+      "Drill: Adding a small hop on the first beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practicing the 'Stampfen' (stamp) on the downbeat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly stiff arms which prevent the fluid 'weaving' figures; do not rush the 83 bpm tempo"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 rhythm using lap-clapping and foot-tapping while seated. · For children: A 'follow the leader' style where children mimic the stamping and arm turns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythm using lap-clapping and foot-tapping while seated.",
+      "For children: A 'follow the leader' style where children mimic the stamping and arm turns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 83 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 3/4 step-hop.",
+      "Originally a courtship dance ('Werbetanz') where men demonstrated their skill and agility to attract a partner.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Basic partner turning",
+   "level": "The Connection",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Basic partner turning.",
+      "Level: The Connection. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Swiss 'Landler' musician and dancer who emphasizes rhythm and regional pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, allowing for heavy footwork",
+      "Intricate arm figures (Armfiguren) where partners weave and turn while holding hands",
+      "Relatively stable torso to facilitate complex arm movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Strong downbeat followed by two lighter beats, often accented by rhythmic clapping (Paschen).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 58 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Transition into a standard waltz hold for the finale",
+      "Drill: Holding hands in an open position while moving in a circle"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Armfiguren: Complex weaving of arms where partners turn under each other without releasing hands",
+      "Stampfen: Rhythmic stamping of the feet to accent the musical meter",
+      "Drill: Simple under-arm turns while maintaining the step-hop"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinating the stamp with the partner's movement"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly stiff arms which prevent the fluid 'weaving' figures; do not rush the 83 bpm tempo"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 rhythm using lap-clapping and foot-tapping while seated. · For children: A 'follow the leader' style where children mimic the stamping and arm turns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythm using lap-clapping and foot-tapping while seated.",
+      "For children: A 'follow the leader' style where children mimic the stamping and arm turns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Pairs moving in a circular path or individual couple spots"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 83 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Basic partner turning.",
+      "Classical composers such as Ludwig van Beethoven, Franz Schubert, and Anton Bruckner frequently used Landler themes.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute complex arm figures",
+   "level": "The Weave",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute complex arm figures.",
+      "Level: The Weave. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Swiss 'Landler' musician and dancer who emphasizes rhythm and regional pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, allowing for heavy footwork",
+      "Intricate arm figures (Armfiguren) where partners weave and turn while holding hands",
+      "Relatively stable torso to facilitate complex arm movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Strong downbeat followed by two lighter beats, often accented by rhythmic clapping (Paschen).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 58 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Improvised footwork sequences following the 8-bar musical phrase",
+      "Step 2: Transition into a standard waltz hold for the finale",
+      "Drill: Slow-motion arm weaving without footwork"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Armfiguren: Complex weaving of arms where partners turn under each other without releasing hands",
+      "Stampfen: Rhythmic stamping of the feet to accent the musical meter",
+      "Drill: Combining arm figures with the 83 bpm tempo"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transitioning from arm figures into a closed waltz hold"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly stiff arms which prevent the fluid 'weaving' figures; do not rush the 83 bpm tempo"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 3/4 rhythm using lap-clapping and foot-tapping while seated. · For children: A 'follow the leader' style where children mimic the stamping and arm turns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythm using lap-clapping and foot-tapping while seated.",
+      "For children: A 'follow the leader' style where children mimic the stamping and arm turns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Pairs moving in a circular path or individual couple spots"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 83 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute complex arm figures.",
+      "The Landler is a descendant of the 'German Dance' (Deutscher Tanz) and is the direct ancestor of the Waltz.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 83,
+  "meter": "3/4",
+  "rhythm_pattern": "Strong downbeat followed by two lighter beats, often accented by rhythmic clapping (Paschen)",
+  "instruments": [
+   "Schwyzerörgeli (accordion)",
+   "Clarinet",
+   "Double bass",
+   "Zither"
+  ],
+  "vocal_style": "Yodeling and Gstanzl (short, often humorous rhymed verses)",
+  "musical_form": "8-bar or 16-bar repeating phrases",
+  "mood": [
+   "cheerful",
+   "rustic",
+   "rhythmic",
+   "traditional"
+  ],
+  "sound_description": "A bright, bouncy acoustic sound dominated by the reedy texture of the accordion and the woody chirp of the clarinet, grounded by a percussive double bass.",
+  "listen_before_composing": [
+   "Dornbacher Ländler — Joseph Lanner",
+   "Swissconsin, My Homeland: Swiss Folk Music in Wisconsin — Various Artists (2004)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Landler (Swiss form) (Switzerland). Meter 3/4. Tempo about 83 bpm. Rhythm pattern: Strong downbeat followed by two lighter beats, often accented by rhythmic clapping (Paschen). Instruments: Schwyzerörgeli (accordion), Clarinet, Double bass, Zither. Vocal style: Yodeling and Gstanzl (short, often humorous rhymed verses). Form: 8-bar or 16-bar repeating phrases. Mood: cheerful, rustic, rhythmic, traditional. It should sound like this: A bright, bouncy acoustic sound dominated by the reedy texture of the accordion and the woody chirp of the clarinet, grounded by a percussive double bass. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 58
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 83
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically danced in rural settings with heavy, nail-studded boots which were removed as the dance moved to formal halls. Today, it is typically performed in traditional Swiss folk costumes (Tracht) during festivals, in village squares, or at specialized folk music restaurants.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGlaspalast_M%C3%BCnchen_1897_081.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Glaspalast_M%C3%BCnchen_1897_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Glaspalast_M%C3%BCnchen_1897_081.jpg/1280px-Glaspalast_M%C3%BCnchen_1897_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Emil Rau / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGlaspalast_M%C3%BCnchen_1897_081.jpg",
+    "description": "Ein Landler"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The bellows of a Schwyzerörgeli expanding and contracting",
+   "Dust rising from a wooden floor during a heavy stamp",
+   "Intricate embroidery on a Swiss Tracht (costume)",
+   "The circular motion of many couples moving in unison"
+  ],
+  "costume_notes": "Historically danced in rural settings with heavy, nail-studded boots which were removed as the dance moved to formal halls. Today, it is typically performed in traditional Swiss folk costumes (Tracht) during festivals, in village squares, or at specialized folk music restaurants.",
+  "setting_notes": "Originally a courtship dance ('Werbetanz') where men demonstrated their skill and agility to attract a partner. It serves as a communal display of regional identity and is a staple of Swiss folk festivals. In Switzerland, 'Ländlermusik' has become a 'pars pro toto' for an entire genre of traditional entertainment music.",
+  "map": {
+   "country": "Switzerland",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/L%C3%A4ndler",
+  "https://www.wikidata.org/wiki/Q166705",
+  "https://de.wikipedia.org/wiki/Ländler",
+  "https://es.wikipedia.org/wiki/Landler",
+  "https://fr.wikipedia.org/wiki/Ländler"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "52b9f2eeb5eae9beb45e537c13057a65019ae22543853fc037cf4f1c019047b2",
+ "hero_checked": null
+}

@@ -1,6 +1,6 @@
 # Tribal Fusion Belly Dance — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; two or more connections
 
@@ -137,7 +137,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly instead of feeling the movement
+NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 NARRATION: Teachers of this dance warn against: stretching too much in the beginning
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -202,7 +202,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly instead of feeling the movement
+NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 NARRATION: Teachers of this dance warn against: stretching too much in the beginning
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -267,7 +267,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly instead of feeling the movement
+NARRATION: Teachers of this dance warn against: trying to copy the teacher exactly
 NARRATION: Teachers of this dance warn against: stretching too much in the beginning
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
@@ -312,8 +312,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: free-form / breath-based
-Demonstration: views used by most teachers: mirror, front, back; tempo progression: slow → full
-Cues: deep slow hip circles; hips to one side in little pulses; breathe in arms come up; roll through the spine; belly rolls both directions; make a little bit space between feet; try to find some groove; keep the water inside; make it easy; try to make the shift; make some groovy in your chest; try to find in your spine
-Common mistakes the studied teachers name: trying to copy the teacher exactly instead of feeling the movement; stretching too much in the beginning
+Demonstration: views used by most teachers: mirror, back, front; tempo progression: slow → full
+Cues: deep slow hip circles; hips to one side in little pulses; breathe in arms come up; roll through the spine; belly rolls both directions; make a little bit space between feet; feel it moving inside your torso; let it go; make the plie; not too much in the beginning; try to make the head circle
+Common mistakes the studied teachers name: trying to copy the teacher exactly; stretching too much in the beginning
 
 Sources (4): https://en.wikipedia.org/wiki/Tribal_Fusion; https://www.wikidata.org/wiki/Q2743437; https://es.wikipedia.org/wiki/Danza_del_vientre_tribal; https://fr.wikipedia.org/wiki/Tribal_fusion

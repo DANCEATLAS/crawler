@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner holds",
+          "Long sequences of memorized figures"
+        ],
+        "counts": "Simplified 4-count phrases.",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' square where children mimic the caller's animal-themed figures."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid polka turns",
+          "Sudden changes of direction"
+        ],
+        "counts": "Strict 1-2-3-4 walking counts.",
+        "seated_version": "Perform the arm movements and 'vastuu' (forward and back) motions using the upper body while seated.",
+        "standing_version": "Focus on the walking figures at a reduced tempo, using a chair for balance during turns.",
+        "tempo_and_range": "Reduce tempo by 20%; limit the distance of the pass-throughs."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands are joined in circles or held with a partner in standard folk dance positions; arms move naturally with the gait.",
+      "difficulty": "intermediate",
+      "footwork": "A mix of walking, half-running, and rhythmic steps like the polka, depending on the specific figure.",
+      "formation_and_space": "Strict geometric patterns within a square or between two lines; requires awareness of the group's spatial alignment.",
+      "hips_and_torso": "Generally stable, with movement coming from the legs and feet.",
+      "levels_and_jumps": "Mostly grounded, though Karelian male 'ripaska' sections may include low crouches and kicks.",
+      "partnering": "Couples work as a unit to complete figures; frequent switching of focus between partner and the 'vis-à-vis' couple.",
+      "posture": "Upright and social, with a focus on eye contact with partners and opposing couples.",
+      "signature_moves": [
+        {
+          "description": "Couples move toward each other and back in a vis-à-vis formation.",
+          "name": "Vastuu"
+        },
+        {
+          "description": "A figure where couples pass through the space occupied by the opposite couple.",
+          "name": "Läpikäynti"
+        }
+      ],
+      "tempo_feel": "Varies from a steady march to a lively, bouncing polka.",
+      "what_to_avoid": "Avoid losing the square formation; the dance relies on all four couples reaching their positions simultaneously."
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Accordion",
+        "Harmonium",
+        "Vocal ensemble"
+      ],
+      "meter": "2/4 or 3/4",
+      "mood_keywords": [
+        "social",
+        "energetic",
+        "structured",
+        "festive"
+      ],
+      "musical_form": "Sectional, with distinct melodies for each dance figure (vuoro).",
+      "reference_recordings": [
+        {
+          "artist": "Värttinä",
+          "title": "Suojärven katrilli"
+        }
+      ],
+      "rhythm_pattern": "Steady pulse with melodic emphasis on the first beat of the measure.",
+      "sound_description": "A bright, driving folk sound led by fiddles and accordions, often featuring the layered, rhythmic vocal harmonies characteristic of Karelian folk music.",
+      "tempo_bpm": "110",
+      "vocal_style": "Traditional Karelian choral style, often high-pitched and rhythmic."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Walking step in time with the music for introductory figures",
+        "Circle left and right (piiri) with joined hands",
+        "Vis-à-vis (vastuu) approaching the opposite couple",
+        "Pass-through (läpikäynti) changing places with the opposite couple",
+        "Polka or waltz step for the 'karkelo' or chorus sections"
+      ],
+      "formation": "Square (four couples) or two opposing lines.",
+      "level_notes": "Beginners focus on the walking figures and spatial orientation; advanced dancers incorporate Karelian improvisation.",
+      "rhythm": "Varies by figure; typically 2/4 (polka) or 3/4 (waltz) time."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9c10637a6e962e706e49d783cfc7409010839e9e569b605ee8c80326ae60014f",
+  "fingerprint": "80463e9a437445c30424ad3496479c183d03c18ff40bbded9b84ea2dc0176230",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +99,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +115,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of the Suojärven katrilli that show the specific 'ripaska' improvisation steps? Evidence needed: https://en.wikipedia.org/wiki/V%C3%A4rttin%C3%A4_(album)"
     ]
   },
   "id": "atlas:katrilli",
@@ -45,8 +127,18 @@
   ],
   "music_options": [],
   "name": "Katrilli",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "81f2fee326730634",
+      "next_evidence": "https://en.wikipedia.org/wiki/V%C3%A4rttin%C3%A4_(album)",
+      "question": "Are there archival recordings of the Suojärven katrilli that show the specific 'ripaska' improvisation steps?",
+      "source": "https://en.wikipedia.org/wiki/V%C3%A4rttin%C3%A4_(album)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the Karelian male improvisation mentioned in the profile."
+    }
+  ],
+  "research_file": "research_results/katrilli.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +149,9 @@
   },
   "slug": "katrilli",
   "sources": [
-    "https://fi.wikipedia.org/wiki/Katrilli",
-    "https://www.kansantanssinyst.fi/kansantanssi/tanssit/katrilli/"
+    "https://en.wikipedia.org/wiki/V%C3%A4rttin%C3%A4_(album)",
+    "https://www.wikidata.org/wiki/Q3565512",
+    "https://es.wikipedia.org/wiki/Värttinä_(álbum)"
   ],
   "state": "researching",
   "video_evidence": []

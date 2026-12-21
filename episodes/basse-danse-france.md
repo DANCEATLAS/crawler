@@ -1,6 +1,6 @@
 # Basse danse — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; the costume & setting section
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Révérence (R): Solemn bow or curtsy taking place over one measure, beginning on the left foot.
 NARRATION: Branle (b): Step left shifting weight, then close right foot back to left with a slight torso oscillation in 6/4 time.
-NARRATION: Count it: 1-2-3-4-5-6.
+NARRATION: Count it: the teacher uses step abbreviations (r, b, ss, d) rather tha.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is Combined 6/4 and 3/2.
+NARRATION: Count: the teacher uses step abbreviations (r, b, ss, d) rather tha. The meter is Combined 6/4 and 3/2.
 NARRATION: Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Perform the opening révérence bow over one complete measure.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas simples (ss): Two steps taken in sequence—step forward left and close right, then step forward right and close left.
@@ -130,7 +130,7 @@ NARRATION: Step 4: Pas double (d): Three walking steps forward (left, right, lef
 NARRATION: Drill: Practice the lateral branle step to the left with gentle body oscillation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: the teacher uses step abbreviations (r, b, ss, d) rather tha.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is Combined 6/4 and 3/2.
+NARRATION: Count: the teacher uses step abbreviations (r, b, ss, d) rather tha. The meter is Combined 6/4 and 3/2.
 NARRATION: Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +194,7 @@ NARRATION: Drill: Execute three progressive walking steps forward (pas double) c
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Révérence: Formal opening or closing bow executed over one full measure starting with the left foot.
@@ -203,7 +203,7 @@ NARRATION: Drill: Drill the démarche stepping back on the right toe and shiftin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: the teacher uses step abbreviations (r, b, ss, d) rather tha.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open cortege procession advancing forward through the hall.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is Combined 6/4 and 3/2.
+NARRATION: Count: the teacher uses step abbreviations (r, b, ss, d) rather tha. The meter is Combined 6/4 and 3/2.
 NARRATION: Rhythm pattern: Hemiola alternating between two bars of 3/4 (3-3) and three bars of 2/4 (2-2-2) over a 6-beat cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,7 +268,7 @@ NARRATION: Drill: Rehearse the five consecutive pas doubles of the grande mesure
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Démarche (Reprise): Backward step on the toe followed by a forward and backward weight shift across three motions.
@@ -277,7 +277,7 @@ NARRATION: Drill: Execute the triple démarche sequence (rrr) with controlled ba
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,7 +297,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: the teacher uses step abbreviations (r, b, ss, d) rather tha.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open cortege procession advancing forward through the hall.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -336,10 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6
-Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: step on one and four; walk on the front half of your feet; never be walking heel-toe; step step step
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: the teacher uses step abbreviations (r, b, ss, d) rather tha
+Demonstration: views used by most teachers: overhead, front; tempo progression: slow
+Cues: schritt schrg zurck; doppel vorwrts; schritt links; schritt rechts; step on one and four; walk on the front half of your feet; never be walking heel-toe; step step step
 Common mistakes the studied teachers name: walking heel-toe
 
 Sources (7): https://en.wikipedia.org/wiki/Basse_danse; https://www.wikidata.org/wiki/Q810479; https://fr.wikipedia.org/wiki/Basse_danse; https://es.wikipedia.org/wiki/Baja_danza; https://pt.wikipedia.org/wiki/Basse_dance; https://de.wikipedia.org/wiki/Basse_danse; https://archive.org/details/capriolsuitefors0000warl

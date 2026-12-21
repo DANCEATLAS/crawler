@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 5,
-  "missing": 24
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,7 +45,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Chula Para Todos, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -54,7 +60,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Primeiro Passo",
+     "counts": "1-2-3",
+     "teacher": "Chula Para Todos",
+     "lesson": "cXyXmBxYMRQ"
+    },
+    {
+     "step": "Segundo Passo",
+     "counts": "1-2-3",
+     "teacher": "Chula Para Todos",
+     "lesson": "cXyXmBxYMRQ"
+    },
+    {
+     "step": "Terceiro Passo",
+     "counts": "1-2-3",
+     "teacher": "Chula Para Todos",
+     "lesson": "cXyXmBxYMRQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher Chula Para Todos, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -123,7 +152,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "garra, ponta, largo",
+     "teachers": 1
+    },
+    {
+     "call": "vamos de novo",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -147,5 +189,5 @@
   "the_tradition_is_named": "Portugal, Brazil, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

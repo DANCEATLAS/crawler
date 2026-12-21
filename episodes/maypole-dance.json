@@ -1,0 +1,917 @@
+{
+ "slug": "maypole-dance",
+ "name": "Maypole dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:55Z",
+ "researched_at": "2026-12-21T20:25:23Z",
+ "qc_score": 9.65,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Maypole dance",
+   "Maypole",
+   "May Day dance",
+   "ribbon dance",
+   "Maibaum"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Maypole dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Weaving the Spring: The Story of the Maypole",
+     "This is Maypole dance. Medieval origins; enribboned form standardized in the 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ncIAdeQGxoo)",
+     "Title card: Maypole dance · United Kingdom · Medieval origins; enribboned form standardized in the 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The earliest documented record of a maypole appears in Aachen in 1224, written by the Cistercian monk Caesarius of Heisterbach, who described a decorated tree crowned with wreaths erected in the town square.",
+     "By the 14th century, maypoles were firmly established across Southern Britain, France, and Italy, notably documented by Geoffrey Chaucer regarding the large parish pole at St Andrew Undershaft in London, and church records from 1588 in Exeter detailing feasting around a 'summer rod'."
+    ],
+    "on_screen": [
+     "Map: United Kingdom · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Maypole events occur primarily on May Day (1 May), May Eve (30 April), Pentecost (Whitsun), or Midsummer (late June).",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Maypole Dance (https://archive.org/details/maypole-dance)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "In standard enribboned configurations, an even number of dancers position themselves in a circle around the pole, facing so that the left side is toward the center while holding a streamer with the left hand near the end.",
+     "Dances execute rhythmic steps through 32-measure music strains in schottische or polka meter.",
+     "Watch for Single Touch Step, Heel and Toe Polka."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ncIAdeQGxoo)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular formation around a tall wooden central pole, moving along concentric circular paths"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Maypole performances rely on local instrumental traditions, ranging from brass bands and pipes to village fiddle accompaniment.",
+     "In 19th and early 20th-century English and educational arrangements, popular tunes like 'Come Lasses and Lads' or schottische compositions like 'Sugar Moon' provided the regular binary or duple cadence needed to keep dancers in sync while interweaving ribbons.",
+     "Listen for the Brass band, Fiddle, Pipe, Accordion.",
+     "The pulse is 2/4 or 4/4 at about 110 beats a minute.",
+     "Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Come Lasses and Lads — Massed Bands; Sugar Moon — Standard Schottische Ensemble",
+     "Waveform or rhythm-pattern graphic: Brisk duple or schottische beat with steady emphasis on alternating downbeats"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance takes place on village greens, town squares, or school grounds surrounding a central wooden pole that can range from modest height to several dozen meters tall.",
+     "In educational and community pageants, dancers frequently wear light summer clothing or traditional folk dress with bright dresses of red, blue, green, yellow, or white.",
+     "The pole itself is adorned with greenery, floral wreaths, carved craft symbols, or suspended ribbons of alternate colors attached to a top disc."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Historical accounts cite figures such as Caesarius of Heisterbach, who recorded the 1224 Aachen pole; Geoffrey Chaucer, who noted the St Andrew Undershaft pole; Duke John II of Brabant, who granted Brussels the right to erect its Meyboom in 1308; and physical education authors such as Gertrude Williams-Lundgren, who codified standard ribbon step routines in the early 20th century.",
+     "Regional forms vary across Europe.",
+     "The maypole tradition stems from medieval European May practices and seasonal foliage customs."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Maypole dance is shares music of Morris dance: Frequently performed alongside maypole events during English spring festivals.",
+     "Maypole dance is influence of Schottische: Provides the duple musical meter and basic step structure for 19th-century ribbon dances."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.",
+     "Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how medieval European communities erected tall timber masts to greet the warm season and evolved a vibrant ribbon-weaving tradition.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master circle orientation while holding the ribbon taut.",
+   "level": "Level 1: Circle & Streamer Grip",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master circle orientation while holding the ribbon taut..",
+      "Level: Level 1: Circle & Streamer Grip. Difficulty of the dance overall: beginner.",
+      "Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with eyes directed over the shoulder or along the direction of travel",
+      "Left hand holds streamer end near the pole axis; right arm extended or relaxed at side",
+      "Body turns slightly outward (halfway right) on the forward toe-touch while keeping head directed forward"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.",
+      "Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.",
+      "Footwork from the sources: Single touch-step: touch toe lightly forward on count 1, step forward on count 2; alternating sides",
+      "Drill: Stand facing tangential to circle with left shoulder to center."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step forward onto the left foot on count 2.",
+      "Step 4: Repeat single touch step with opposite footwork continuously along the strain.",
+      "Drill: Grasp streamer end securely with left hand at waist height."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walk 16 counts clockwise maintaining tension without pulling the pole."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Tether tangling caused by uneven stepping speed or changing circle radius abruptly."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns.",
+      "For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master circle orientation while holding the ribbon taut..",
+      "Maypole events occur primarily on May Day (1 May), May Eve (30 April), Pentecost (Whitsun), or Midsummer (late June).",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute basic touch-step timing to duple schottische music.",
+   "level": "Level 2: Single Touch-Step",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute basic touch-step timing to duple schottische music..",
+      "Level: Level 2: Single Touch-Step. Difficulty of the dance overall: beginner.",
+      "Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with eyes directed over the shoulder or along the direction of travel",
+      "Left hand holds streamer end near the pole axis; right arm extended or relaxed at side",
+      "Body turns slightly outward (halfway right) on the forward toe-touch while keeping head directed forward"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.",
+      "Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.",
+      "Drill: Practice light left toe-touch forward on count 1 with upper body turn."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step forward onto the left foot on count 2.",
+      "Step 4: Repeat single touch step with opposite footwork continuously along the strain.",
+      "Single Touch Step: A rhythmic forward step preceded by a light toe-touch with slight body rotation outward.",
+      "Heel and Toe Polka: Alternating heel-forward and toe-backward floor touches with torso leaning.",
+      "Drill: Step left foot forward on count 2."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Repeat with right foot on counts 3-4 through 32 measures."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Tether tangling caused by uneven stepping speed or changing circle radius abruptly."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns.",
+      "For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation around a tall wooden central pole, moving along concentric circular paths"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute basic touch-step timing to duple schottische music..",
+      "Historical accounts cite figures such as Caesarius of Heisterbach, who recorded the 1224 Aachen pole; Geoffrey Chaucer, who noted the St Andrew Undershaft pole; Duke John II of Brabant, who granted Brussels the right to erect its Meyboom in 1308; and physical education authors such as Gertrude Williams-Lundgren, who codified standard ribbon step routines in the early 20th century.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Weave ribbons seamlessly into braided patterns around the pole.",
+   "level": "Level 3: Synchronized Plaiting",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Weave ribbons seamlessly into braided patterns around the pole..",
+      "Level: Level 3: Synchronized Plaiting. Difficulty of the dance overall: beginner.",
+      "Your instructor: An enthusiastic folk dancer and historian who explains rhythmic counts clearly while bringing historic community customs to life."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright torso with eyes directed over the shoulder or along the direction of travel",
+      "Left hand holds streamer end near the pole axis; right arm extended or relaxed at side",
+      "Body turns slightly outward (halfway right) on the forward toe-touch while keeping head directed forward"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward onto the left foot on count 2.",
+      "Step 2: Repeat single touch step with opposite footwork continuously along the strain.",
+      "Drill: Divide circle into alternating inner and outer passing lanes."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Single Touch Step: A rhythmic forward step preceded by a light toe-touch with slight body rotation outward.",
+      "Heel and Toe Polka: Alternating heel-forward and toe-backward floor touches with torso leaning.",
+      "Drill: Execute touch-steps while weaving in and out around oncoming dancers."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Reverse circle orientation on cue to unwind braided ribbons."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Tether tangling caused by uneven stepping speed or changing circle radius abruptly."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns.",
+      "For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation around a tall wooden central pole, moving along concentric circular paths"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Weave ribbons seamlessly into braided patterns around the pole..",
+      "The maypole tradition stems from medieval European May practices and seasonal foliage customs.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Brisk duple or schottische beat with steady emphasis on alternating downbeats",
+  "instruments": [
+   "Brass band",
+   "Fiddle",
+   "Pipe",
+   "Accordion"
+  ],
+  "vocal_style": "Unison community singing or instrumental accompaniment",
+  "musical_form": "Symmetrical 8-bar and 32-bar repeating folk strains",
+  "mood": [
+   "festive",
+   "bright",
+   "cheerful",
+   "rhythmic",
+   "vernal"
+  ],
+  "sound_description": "Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point.",
+  "listen_before_composing": [
+   "Come Lasses and Lads — Massed Bands",
+   "Sugar Moon — Standard Schottische Ensemble"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Maypole dance (United Kingdom). Meter 2/4 or 4/4. Tempo about 110 bpm. Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats. Instruments: Brass band, Fiddle, Pipe, Accordion. Vocal style: Unison community singing or instrumental accompaniment. Form: Symmetrical 8-bar and 32-bar repeating folk strains. Mood: festive, bright, cheerful, rhythmic, vernal. It should sound like this: Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ncIAdeQGxoo",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance takes place on village greens, town squares, or school grounds surrounding a central wooden pole that can range from modest height to several dozen meters tall. In educational and community pageants, dancers frequently wear light summer clothing or traditional folk dress with bright dresses of red, blue, green, yellow, or white. The pole itself is adorned with greenery, floral wreaths, carved craft symbols, or suspended ribbons of alternate colors attached to a top disc.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFrederick_Goodall_Raising_the_Maypole.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACastle_Bytham_Maypole_Montage.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ALa_cuca%C3%B1a.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Frederick_Goodall_Raising_the_Maypole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/90/Frederick_Goodall_Raising_the_Maypole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Frederick Goodall / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFrederick_Goodall_Raising_the_Maypole.jpg",
+    "description": "Raising the Maypole"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Castle_Bytham_Maypole_Montage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Castle_Bytham_Maypole_Montage.jpg/1280px-Castle_Bytham_Maypole_Montage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "SiGarb / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACastle_Bytham_Maypole_Montage.jpg",
+    "description": "Carved inscription on old ladder in St James' church, Castle Bytham, Lincolnshire, which reads \"THIS WARE THE MAY POVL 1660\", suggesting that a maypole was set up in the village to celebrate the restoration of the Monarchy"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/La_cuca%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f3/La_cuca%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Francisco Goya / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_cuca%C3%B1a.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Agostino_Tassi_-_Competition_on_the_Capitoline_Hill_-_WGA22037.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Agostino_Tassi_-_Competition_on_the_Capitoline_Hill_-_WGA22037.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Agostino Tassi / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAgostino_Tassi_-_Competition_on_the_Capitoline_Hill_-_WGA22037.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Fachwerkhaus_mit_Maibaum%2C_K%C3%B6nigswinter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fachwerkhaus_mit_Maibaum%2C_K%C3%B6nigswinter.JPG/1280px-Fachwerkhaus_mit_Maibaum%2C_K%C3%B6nigswinter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kleuske / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFachwerkhaus_mit_Maibaum%2C_K%C3%B6nigswinter.JPG",
+    "description": "Timber framed house with Maibaum in Königswinter"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%22Red%22_maypole_at_Appignano_del_Tronto_%28AP%29_-_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%22Red%22_maypole_at_Appignano_del_Tronto_%28AP%29_-_Italy.jpg/1280px-%22Red%22_maypole_at_Appignano_del_Tronto_%28AP%29_-_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lucavagnarelli / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22Red%22_maypole_at_Appignano_del_Tronto_%28AP%29_-_Italy.jpg",
+    "description": "Every year, even today, on the night of 30 April, in many villages of Piceno like Appignano del Tronto citizens cut a poplar on which they put-up a red flag and the tree is erected in village squares or at crossroads."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Carl_Millner_Maibaumfest_1848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Carl_Millner_Maibaumfest_1848.jpg/1280px-Carl_Millner_Maibaumfest_1848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Karl Millner / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACarl_Millner_Maibaumfest_1848.jpg",
+    "description": "Maibaumfest vor einer Waldwirtschaft. Öl auf Leinwand. 51 x 64,5 cm. Links unten signiert, ortsbezeichnet \"München\" und datiert \"1848\"."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/A_Picture_of_a_Southern_Town-_Life_in_Wartime_Reading%2C_Berkshire%2C_England%2C_UK%2C_1945_D25384.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/A_Picture_of_a_Southern_Town-_Life_in_Wartime_Reading%2C_Berkshire%2C_England%2C_UK%2C_1945_D25384.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ministry of Information Photo Division Photographer / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AA_Picture_of_a_Southern_Town-_Life_in_Wartime_Reading%2C_Berkshire%2C_England%2C_UK%2C_1945_D25384.jpg",
+    "description": "A Picture of a Southern Town- Life in Wartime Reading, Berkshire, England, UK, 1945\nChildren dance around the Maypole in the sunshine on the grassy playing field at Shinfield Road School in Reading.  Behind them can be seen the school building and a view of the surrounding countryside."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Maypole Dance",
+    "url": "https://archive.org/details/maypole-dance",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Sacramento City Unified School District Activities - 1940",
+    "url": "https://archive.org/details/casacsh_000026",
+    "year": 1940,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Third Grade MayPole",
+    "url": "https://archive.org/details/Mtumenas-ThirdGradeMayPole235",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Simmons University May Day Celebration 5.5.2011 D.D.Teoli Jr. A.C.",
+    "url": "https://archive.org/details/simmons-university-may-day-celebration-5.5.2011",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Maypole Dance At Paint Branch Unitarian Universalist Church, May 19, 2019",
+    "url": "https://archive.org/details/maypole-dance-at-paint-branch-uu-church-may-19-2019",
+    "year": 2019,
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Brightly painted white-and-blue timber poles soaring against clear skies",
+   "Multi-colored ribbons braiding tightly down a central wooden shaft",
+   "Traditional brass band playing on a grassy village green"
+  ],
+  "costume_notes": "The dance takes place on village greens, town squares, or school grounds surrounding a central wooden pole that can range from modest height to several dozen meters tall. In educational and community pageants, dancers frequently wear light summer clothing or traditional folk dress with bright dresses of red, blue, green, yellow, or white. The pole itself is adorned with greenery, floral wreaths, carved craft symbols, or suspended ribbons of alternate colors attached to a top disc.",
+  "setting_notes": "Maypole events occur primarily on May Day (1 May), May Eve (30 April), Pentecost (Whitsun), or Midsummer (late June). While historically rooted in seasonal celebrations of spring vegetation, specific regional meanings evolved over time: in Hungary, small *májusfa* trees functioned as courtship displays placed by young men in front of a maiden's house; in Ascoli Piceno, Italy, the *albero di maggio* became connected to International Workers' Day and peasant rights; and in Scandinavian countries, Midsummer poles host joyful family ring dances during the long summer days.",
+  "map": {
+   "country": "United Kingdom",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Maypole",
+  "https://www.wikidata.org/wiki/Q76574",
+  "https://fr.wikipedia.org/wiki/Arbre_de_mai",
+  "https://de.wikipedia.org/wiki/Maibaum",
+  "https://it.wikipedia.org/wiki/Albero_di_maggio",
+  "https://archive.org/details/simplemaypoledan00will",
+  "https://archive.org/details/NPTG19281006"
+ ],
+ "claims_verified": 7,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "4601e133c16dfdc11373b83c5ff29be364ea6afca5b3390fbe247fd0842cad93",
+ "hero_checked": "pass"
+}

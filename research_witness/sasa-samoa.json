@@ -1,0 +1,143 @@
+{
+ "slug": "sasa-samoa",
+ "version": 4,
+ "fingerprint": "a26782cd03db8669",
+ "asked_at": "2026-12-21T22:26:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+   "kind": "encyclopedia",
+   "chars": 2224
+  },
+  {
+   "url": "https://archive.org/details/NPTG19360425",
+   "kind": "book",
+   "chars": 2129
+  },
+  {
+   "url": "https://doi.org/10.2298/MUZ1417259D",
+   "kind": "study",
+   "chars": 2398,
+   "index": "doaj",
+   "title": "Institutionalization of ethnochoreology in Serbia: The legacy of Ljubica Janković at the Institute of musicology SASA"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1261846",
+   "kind": "study",
+   "chars": 1082,
+   "index": "eric",
+   "title": "&quot;Tu&apos;utu&apos;u le upega i le loloto--Cast the Net into Deeper Waters&quot;: Using Research and Practice to Rethink Mathematics Pedagogy--Let&apos;s Dance!"
+  },
+  {
+   "url": "https://doi.org/10.1017/jie.2019.17",
+   "kind": "study",
+   "chars": 1645,
+   "index": "doaj",
+   "title": "Tu'utu'u le upega i le loloto—cast the net into deeper waters: exploring dance as a culturally sustaining mathematics pedagogy"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1307301",
+   "kind": "study",
+   "chars": 1647,
+   "index": "eric",
+   "title": "Tu&apos;utu&apos;u le upega i le loloto--Cast the Net into Deeper Waters: Exploring Dance as a Culturally Sustaining Mathematics Pedagogy"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED168334",
+   "kind": "study",
+   "chars": 1246,
+   "index": "eric",
+   "title": "Asian Pacific Perspectives: Samoans in the United States."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The sasa is a folk dance from Samoa performed by all ages and genders, usually while seated.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name of the dance literally means 'to strike' and involves rhythmic clapping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The movements represent daily activities like cooking, paddling, or cleaning.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was historically a village activity intended to create a perfect visual effect through large numbers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance begins with specific vocal commands from a leader to bow and sit up.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The sasa is a living tradition that is still practiced today.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sasa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://eric.ed.gov/?id=ED168334",
+   "quote": "Sasa (Sitting Dance)",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 5,
+   "source": "https://eric.ed.gov/?id=EJ1261846",
+   "quote": "Ways to explore the mathematics embedded in the Samoan sasa dance with students are described using a sample unit outline.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://doi.org/10.1017/jie.2019.17",
+   "quote": "We describe one example of a dance relevant to secondary school mathematics learning, the sāsā.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 3
+ }
+}

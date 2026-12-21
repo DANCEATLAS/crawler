@@ -103,6 +103,17 @@
   "tradition_status": "living",
   "tutorials": [
    {
+    "youtube_id": "pQ7DIrWsfUc",
+    "title": "Tamzara - Teaching video | Թամզարա - Ուսուցողական հոլովակ",
+    "channel": "KARIN Folk Dance and Song Group",
+    "level": "general",
+    "pos": 0,
+    "neg": 1,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "uIyZ0yxy5XY",
     "title": "Tamzara, Armenian Folk Dance Video Tutorial with the Arax Dancers",
     "channel": "Arax Fresno",
@@ -570,6 +581,80 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "uZCeaJM2QFY",
+   "url": "https://www.youtube.com/watch?v=uZCeaJM2QFY",
+   "title": "Թանգարանային գիշեր/Ազգային պարի բաց դաս- «Արեգ» խումբ-Թամզարա",
+   "channel": "Areg Folk Dance Troupe",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Armenian",
+   "counting_scheme": "the teacher uses rhythmic clapping to mark the beats",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The group performs the Tamzara dance in a circle formation."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the footwork in the center while the group follows."
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "music_practice",
+     "note": "The group continues to practice the steps with the music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Tamzara basic step",
+     "counts": "9/8",
+     "description": "A sequence of steps involving weight shifts and rhythmic footwork."
+    }
+   ],
+   "cues": [
+    "Clapping to the rhythm"
+   ],
+   "teacher_style": "The teacher leads the group by demonstrating the steps in the center of the circle. He uses non-verbal cues and rhythmic clapping to guide the dancers through the sequence.",
+   "distinctive_method": "The teacher uses a central, non-verbal, rhythmic-led approach to guide a large group in a circle formation.",
+   "what_works": [
+    "The teacher demonstrates the steps clearly in the center of the circle.",
+    "The repetitive nature of the dance makes it easy to follow."
+   ],
+   "what_hinders": [
+    "The video is filmed from an overhead angle, which can make it difficult to see the footwork clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The group is dancing in a circle with pinkie holds.",
+     "viewpoint": "overhead",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 16,
+     "end_s": 26,
+     "topic": "teaching",
+     "observation": "The teacher is in the center of the circle demonstrating the steps.",
+     "viewpoint": "overhead",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -581,6 +666,6 @@
   "polished": false,
   "file": "episodes/tamzara.json"
  },
- "fingerprint": "bfdf4187a145f809",
- "updated": "2026-12-20"
+ "fingerprint": "017f371b76255cf5",
+ "updated": "2026-12-21"
 }

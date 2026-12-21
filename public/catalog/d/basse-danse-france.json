@@ -435,6 +435,152 @@
  },
  "lessons": [
   {
+   "youtube_id": "6WAlRVym8hc",
+   "url": "https://www.youtube.com/watch?v=6WAlRVym8hc",
+   "title": "Evas Tanztutorial Teil 2 Basse danse commune",
+   "channel": "Eva Orlich",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "German",
+   "counting_scheme": "the teacher uses step abbreviations (r, b, ss, d) rather tha",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the second part of the Basse danse tutorial."
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "breakdown",
+     "note": "The teacher explains the closing figure (rdrb)."
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "The teacher explains the opening figure (Rb)."
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "breakdown",
+     "note": "The teacher explains the petite mesure (ss d + closing figure)."
+    },
+    {
+     "t": "3:12",
+     "seconds": 192,
+     "segment": "breakdown",
+     "note": "The teacher explains the moyenne mesure (ss ddd + closing figure)."
+    },
+    {
+     "t": "4:02",
+     "seconds": 242,
+     "segment": "breakdown",
+     "note": "The teacher explains variants of the closing figure."
+    },
+    {
+     "t": "4:40",
+     "seconds": 280,
+     "segment": "breakdown",
+     "note": "The teacher explains the beginning of the second part (bdrb)."
+    },
+    {
+     "t": "5:14",
+     "seconds": 314,
+     "segment": "recap",
+     "note": "The teacher summarizes the structure of the first and second parts."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Révérence (R)",
+     "counts": "r",
+     "description": "A formal bow or curtsy."
+    },
+    {
+     "name": "Branle (b)",
+     "counts": "b",
+     "description": "Two small side steps with torso oscillation."
+    },
+    {
+     "name": "Pas simple (ss)",
+     "counts": "ss",
+     "description": "Two steps, one left and one right."
+    },
+    {
+     "name": "Démarche (d)",
+     "counts": "d",
+     "description": "A gliding step, often performed backwards."
+    },
+    {
+     "name": "Double (d)",
+     "counts": "d",
+     "description": "A forward-moving step sequence."
+    }
+   ],
+   "cues": [
+    "Schritt schräg zurück",
+    "Doppel vorwärts",
+    "Schritt links",
+    "Schritt rechts"
+   ],
+   "teacher_style": "The teacher provides clear, structured explanations of historical dance steps, often using on-screen text to reinforce the terminology. She demonstrates the movements in a garden setting, maintaining a formal and instructional tone throughout the tutorial.",
+   "distinctive_method": "The teacher uses a letter-coded system (R, b, ss, d) to represent the steps, which is a direct reference to historical dance notation.",
+   "what_works": [
+    "The use of on-screen text to display the step sequences is very helpful.",
+    "The teacher breaks down complex sequences into smaller, manageable parts."
+   ],
+   "what_hinders": [
+    "The lack of verbal counting makes it difficult to understand the rhythm of the steps.",
+    "The overhead camera angle makes it hard to see the footwork clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 134,
+     "end_s": 149,
+     "topic": "movement",
+     "observation": "The teacher performs a sequence of steps in a garden, moving across the frame.",
+     "viewpoint": "overhead",
+     "cannot_infer": "The exact footwork is obscured by the distance and the angle.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 252,
+     "end_s": 260,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a sequence of steps, including a double.",
+     "viewpoint": "overhead",
+     "cannot_infer": "The precise weight transfer is difficult to see.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 336,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher performs a sequence of steps, including a double.",
+     "viewpoint": "overhead",
+     "cannot_infer": "The exact footwork is obscured by the distance.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 425,
+     "end_s": 436,
+     "topic": "movement",
+     "observation": "The teacher performs a sequence of steps, including a double.",
+     "viewpoint": "overhead",
+     "cannot_infer": "The precise weight transfer is difficult to see.",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "Q6cI7eg5eCc",
    "url": "https://www.youtube.com/watch?v=Q6cI7eg5eCc",
    "title": "FULL Medieval Dance Lesson - Bassadanza Gioliva!",
@@ -624,6 +770,6 @@
   "polished": false,
   "file": "episodes/basse-danse-france.json"
  },
- "fingerprint": "da76a381a4527a57",
- "updated": "2026-12-20"
+ "fingerprint": "5691f14690045c4a",
+ "updated": "2026-12-21"
 }

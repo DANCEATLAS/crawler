@@ -51,16 +51,24 @@
   "avoid": "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
  },
  "teach": {
-  "what_goes_wrong": [],
+  "what_goes_wrong": [
+   "hacer joroba",
+   "separar mucho los pies"
+  ],
   "what_teachers_say": [
    "cabecezzamente",
    "suavemente",
-   "en tres tiempos"
+   "en tres tiempos",
+   "1-2"
   ],
   "pictures_teachers_use": [
-   "media luna"
+   "media luna",
+   "sacar la colita como si quisieras sentarte en una silla",
+   "llevar la espalda en diagonal"
   ],
-  "care": [],
+  "care": [
+   "mantener la postura"
+  ],
   "from": "the lessons studied for this dance, as a machine read them"
  },
  "show": [
@@ -91,9 +99,24 @@
     "youtube_id": "Wk8gppGHBwg",
     "title": "Pasos básicos del tondero",
     "level": "beginner",
+    "published": "2020-05-23",
+    "minutes": 11,
     "counting": "1-2-3 / 1-2 1-2",
     "works": "Demonstrating steps from multiple angles including side and back views",
-    "hinders": "Lack of counts on some demonstrations"
+    "hinders": "Lack of counts on some demonstrations",
+    "learners": {
+     "comments_read": 66,
+     "say_they_are_stuck": 1,
+     "say_it_fell_into_place": 7
+    }
+   },
+   {
+    "youtube_id": "QG55Ukfn-k8",
+    "title": "TUTORIAL DE TONDERO -  PASO BÁSICO (MORROPANO)",
+    "level": "beginner",
+    "counting": "1-2 / ta-ta-ka-ta-ta",
+    "works": "The use of a mirror and back-view demonstrations.",
+    "hinders": "The fast pace of the transitions between variations."
    }
   ]
  },
@@ -106,9 +129,10 @@
  },
  "next": {
   "entry": {
-   "score": 37,
+   "score": 52,
    "because": [
     "its profile says of its difficulty: intermediate",
+    "a lesson was found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
    ],
@@ -177,8 +201,8 @@
    "oldest_since": "2026-12-02"
   },
   "lesson": {
-   "held": 0,
-   "oldest_since": null
+   "held": 1,
+   "oldest_since": "2026-12-21"
   },
   "picture": {
    "held": 1,
@@ -256,7 +280,7 @@
     ]
    },
    "count": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
      "lesson"
     ],
@@ -289,9 +313,10 @@
     ]
    },
    "mistakes": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "lesson"
     ],
     "grades": [
      "core.avoid",
@@ -303,9 +328,9 @@
    "held": 0,
    "general": 0,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
-   "one": 3
+   "read": 1,
+   "not_compared": 11,
+   "one": 1
   }
  },
  "more": "d/tondero.json",

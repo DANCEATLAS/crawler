@@ -2,7 +2,7 @@
  "slug": "bon-odori-japan",
  "name": "Bon Odori",
  "pack_version": "e2",
- "built_at": "2026-12-20T17:43:28Z",
+ "built_at": "2026-12-21T22:13:54Z",
  "researched_at": "2026-12-19T16:46:03Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -867,8 +867,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "rhythm",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -878,7 +878,12 @@
   "cues": [
    "clap in rhythm three times",
    "dig to your right twice",
-   "push forward twice"
+   "push forward twice",
+   "clap 2x clap 1x clap 1x",
+   "dig right 2x dig left 2x",
+   "coal over right shoulder coal over left shoulder",
+   "shade eyes and step back right left",
+   "push push spread arms out"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -891,6 +896,31 @@
     "name": "Tanko Bushi Sequence",
     "counts": "rhythm",
     "description": "Clapping, coal digging motions, shoulder arcs, steps back, and pushing forward"
+   },
+   {
+    "name": "Clap",
+    "counts": "1-2-3-4",
+    "description": "Clap twice, then once, then once."
+   },
+   {
+    "name": "Dig",
+    "counts": "1-2-3-4",
+    "description": "Step and dig right twice, then left twice."
+   },
+   {
+    "name": "Coal",
+    "counts": "1-2-3-4",
+    "description": "Mimic shoveling coal over the right shoulder, then the left."
+   },
+   {
+    "name": "Shade eyes",
+    "counts": "1-2-3-4",
+    "description": "Shade eyes with hand and step back right, then left."
+   },
+   {
+    "name": "Push",
+    "counts": "1-2-3-4",
+    "description": "Push forward twice, then spread arms out."
    }
   ]
  },
@@ -909,6 +939,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d65b55209160095585a7f843173578d75042fea18089ca3ced53229351422d64",
+ "input_fingerprint": "3b7e399e06ebd4f7428e4feba25b2c2f7d1220d7a9c5b67dce49bb70a38526bb",
  "hero_checked": "pass"
 }

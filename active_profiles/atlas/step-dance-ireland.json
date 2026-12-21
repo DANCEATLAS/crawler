@@ -1,0 +1,153 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex percussive combinations",
+          "Rigid posture for extended periods"
+        ],
+        "counts": "Simplified 4-bar sequences.",
+        "duration_minutes": "15",
+        "game_version": "Rhythm-based games focusing on simple step patterns."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "High-impact stamps",
+          "Balance-intensive movements"
+        ],
+        "counts": "Simplified 4-bar sequences.",
+        "seated_version": "Rhythmic tapping of feet while seated to maintain tempo.",
+        "standing_version": "Supported standing with chair for balance, focusing on foot placement.",
+        "tempo_and_range": "Reduced tempo, limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms held straight at sides.",
+      "difficulty": "intermediate",
+      "footwork": "Balls of feet, turned out, crossed legs, knees close together.",
+      "formation_and_space": "Solo or group (céilí).",
+      "hips_and_torso": "Rigid torso.",
+      "levels_and_jumps": "Includes leaps and high elevation on toes.",
+      "partnering": "not described in sources",
+      "posture": "Rigid upper body, arms held at sides.",
+      "signature_moves": [
+        {
+          "description": "Striking the heels of the hard shoes against each other.",
+          "name": "Clicking"
+        },
+        {
+          "description": "The toe of the hard shoe striking the floor.",
+          "name": "Trebles"
+        },
+        {
+          "description": "The entire foot striking the floor.",
+          "name": "Stamps"
+        }
+      ],
+      "tempo_feel": "Fast and precise.",
+      "what_to_avoid": "Videotaping of competitions is forbidden under CLRG rules."
+    },
+    "music_profile": {
+      "instruments": [
+        "fiddle",
+        "accordion",
+        "flute"
+      ],
+      "meter": "2/4, 4/4, 6/8, 9/8",
+      "mood_keywords": [
+        "energetic",
+        "rhythmic",
+        "precise"
+      ],
+      "musical_form": "Traditional set dances and jigs/reels.",
+      "reference_recordings": [],
+      "rhythm_pattern": "8-bar phrases, often with 'crooked' sections in traditional sets.",
+      "sound_description": "Perussive, driving rhythm characterized by the interplay of melodic instruments and the dancer's own footwork.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain upright, rigid posture with arms held straight at sides.",
+        "Turn feet outward and cross legs, keeping knees close together.",
+        "Execute rhythmic footwork on the balls of the feet.",
+        "Repeat 8-bar sequences on the right foot, then the left."
+      ],
+      "formation": "Solo or group (céilí) formations.",
+      "level_notes": "Beginners focus on posture and basic foot placement before advancing to complex percussive hard shoe techniques.",
+      "rhythm": "2/4, 4/4, 6/8, or 9/8 time signatures."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "1aba5552ffe36b9ea78ec273e8409571b53686fe9e6444f915c3d09e0134e0c9",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns for the 7.5 bar 'crooked' tunes? Evidence needed: Musicological analysis of traditional set tunes."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:step-dance-ireland",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Irish stepdance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3125c11656932fbf",
+      "next_evidence": "Musicological analysis of traditional set tunes.",
+      "question": "What are the specific rhythmic patterns for the 7.5 bar 'crooked' tunes?",
+      "source": "https://en.wikipedia.org/wiki/Irish_stepdance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for accurate musical accompaniment and understanding the structural variations in traditional sets."
+    }
+  ],
+  "research_file": "research_results/step-dance-ireland.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "step-dance-ireland",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Irish_stepdance",
+    "https://www.wikidata.org/wiki/Q1865501"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

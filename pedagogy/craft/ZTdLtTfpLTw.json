@@ -19,10 +19,120 @@
     "said elsewhere"
    ],
    "on": "2026-12-20"
+  },
+  {
+   "start": 0,
+   "end": 600,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show any actual movement exercises being demonstrated with performers in a studio.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-21"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any physical movement instruction or practical workshop exercises being performed.",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-21"
+  },
+  {
+   "start": 1200,
+   "end": 1310,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 0,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses the philosophy of movement direction and the inner work of actors rather than demonstrating physical exercises or teaching methods.",
+   "on": "2026-12-21"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "8:25",
+   "who": "Alexandra Baybutt",
+   "kind": "no_dance_background",
+   "says": "Avoid forcing arbitrary movement images onto actors who feel uncomfortable or lack the physical training to execute them.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "8:57",
+   "who": "Alexandra Baybutt",
+   "kind": "no_dance_background",
+   "says": "Support the actor to feel comfortable and confident with the director's requests through a process of making them feel safe.",
+   "cue": "",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "9:35",
+   "who": "Alexandra Baybutt",
+   "kind": "no_dance_background",
+   "says": "Work from the inside out using bodily sensations, gravity awareness, and posture so actors discover movement for themselves instead of receiving arbitrary instructions.",
+   "cue": "stand like this",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "15:10",
+   "who": "",
+   "kind": "image_or_cue",
+   "says": "The speaker recalls their dance teacher telling them to listen with their eyes, which they later understood as watching for information to compute.",
+   "cue": "listen with your eyes",
+   "case": "",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  }
+ ],
  "tries": {
   "0": 1
- }
+ },
+ "read_to": 1310,
+ "speakers": [
+  {
+   "name": "Russell Lucas",
+   "role": "theatremaker"
+  },
+  {
+   "name": "Alexandra Baybutt",
+   "role": "movement director"
+  },
+  {
+   "name": "Russell Lucas",
+   "role": "host"
+  }
+ ],
+ "people_of_the_craft": [
+  "Alexandra Baybutt",
+  "Sarah Perry"
+ ]
 }

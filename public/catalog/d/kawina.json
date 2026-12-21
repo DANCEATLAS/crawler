@@ -40,7 +40,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kawina_(music)",
   "wikidata_qid": "Q2249365",
   "unesco": false,
-  "hero_video_youtube_id": "cEr5RV-vppc",
+  "hero_video_youtube_id": "61DaIYrdi3I",
+  "video_stack": [
+   {
+    "youtube_id": "61DaIYrdi3I",
+    "role": "hero",
+    "title": "SEMBË LOBI KAWINA - \"Djolow\"",
+    "channel": "Somos We are Project",
+    "hd": true
+   },
+   {
+    "youtube_id": "kYSWEv960_o",
+    "role": "rendition",
+    "title": "THE STARR BOYS KAWINA BAND - Akuli banamba KENNY MAN ( officiel clip )",
+    "channel": "The Starr boys kawina band ",
+    "hd": true
+   },
+   {
+    "youtube_id": "eYk9X11j7ms",
+    "role": "rendition",
+    "title": "TEIWEI SPONSOR KAWINA LIVE SESSIE FULL LIVE VIDEO RECORD",
+    "channel": "🆁🅽-Media Pro N.V.",
+    "hd": true
+   },
+   {
+    "youtube_id": "nBY-IKMR3lI",
+    "role": "rendition",
+    "title": "Lusumaw Kawina Band & Kippen Dans FULL.... Bepcentrum Makandi Night (Present by Bigup Promotion)",
+    "channel": "🆁🅽-Media Pro N.V.",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -77,10 +107,10 @@
   "sacred_note": "Winti kawina is used for religious communication with spirits within the Winti tradition.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-09T21:42:26Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-21T21:09:46Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -212,16 +242,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -230,11 +256,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/kawina.json"
  },
- "fingerprint": "1c446da8ef4c3bf3",
- "updated": "2026-12-20"
+ "fingerprint": "c3526ddf0fbbb469",
+ "updated": "2026-12-21"
 }

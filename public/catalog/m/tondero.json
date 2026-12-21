@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 12,
+  "held": 1,
+  "one_witness": 11,
   "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
@@ -58,7 +58,7 @@
     "the teacher baldini dance, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -71,40 +71,47 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
-     "step": "Postura del cuerpo",
+     "step": "Paso básico (Morropano)",
      "counts": "1-2",
-     "teacher": "baldini dance",
-     "lesson": "Wk8gppGHBwg"
+     "teacher": "Las Orihuela",
+     "lesson": "QG55Ukfn-k8"
     },
     {
-     "step": "Movimiento de caderas",
+     "step": "Variación 1",
      "counts": "1-2",
-     "teacher": "baldini dance",
-     "lesson": "Wk8gppGHBwg"
+     "teacher": "Las Orihuela",
+     "lesson": "QG55Ukfn-k8"
     },
     {
-     "step": "El picadito",
-     "counts": "1-2-3",
-     "teacher": "baldini dance",
-     "lesson": "Wk8gppGHBwg"
+     "step": "Variación 2",
+     "counts": "1-2",
+     "teacher": "Las Orihuela",
+     "lesson": "QG55Ukfn-k8"
     },
     {
-     "step": "Picadito con avance",
-     "counts": "1-2-3",
-     "teacher": "baldini dance",
-     "lesson": "Wk8gppGHBwg"
+     "step": "Variación 3",
+     "counts": "1-2",
+     "teacher": "Las Orihuela",
+     "lesson": "QG55Ukfn-k8"
     },
     {
-     "step": "Picadito con avance y cadereo",
-     "counts": "1-2-3",
-     "teacher": "baldini dance",
-     "lesson": "Wk8gppGHBwg"
+     "step": "Variación 4",
+     "counts": "1-2",
+     "teacher": "Las Orihuela",
+     "lesson": "QG55Ukfn-k8"
+    },
+    {
+     "step": "Variación 5",
+     "counts": "1-2",
+     "teacher": "Las Orihuela",
+     "lesson": "QG55Ukfn-k8"
     }
    ],
    "witnesses": [
+    "the teacher Las Orihuela, in a filmed lesson",
     "the teacher baldini dance, in a filmed lesson"
    ]
   },
@@ -180,7 +187,15 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2",
+     "teachers": 1
+    },
+    {
      "call": "cabecezzamente",
+     "teachers": 1
+    },
+    {
+     "call": "derecha-izquierda",
      "teachers": 1
     },
     {
@@ -188,7 +203,15 @@
      "teachers": 1
     },
     {
+     "call": "siempre sentados",
+     "teachers": 1
+    },
+    {
      "call": "suavemente",
+     "teachers": 1
+    },
+    {
+     "call": "ta-ta-ka-ta-ta",
      "teachers": 1
     }
    ],
@@ -218,5 +241,5 @@
   "the_tradition_is_named": "Peru, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

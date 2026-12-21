@@ -1,13 +1,103 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Extended stamina sequences",
+          "Complex multi-character narrative acts",
+          "Plate balancing"
+        ],
+        "counts": "Simplified 4-count rhythmic patterns.",
+        "duration_minutes": "15",
+        "game_version": "A playful rhythm-copying game focusing on hand gestures and storytelling poses."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep squats (Ardhamandali)",
+          "Jumps and rapid turns",
+          "Brass plate balancing",
+          "Extreme spinal bends"
+        ],
+        "counts": "Slowed down 8-count or 4-count cycles.",
+        "seated_version": "Seated upper-body abhinaya (hand gestures and facial expressions) performed in a stable chair.",
+        "standing_version": "Supported standing practice using a barre or chair back for balance during basic foot taps.",
+        "tempo_and_range": "Reduced tempo with minimized knee flexion and eliminated plate balancing."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rhythmic hand gestures (mudras) and expressive sign language to convey stories and emotional states",
+      "difficulty": "advanced",
+      "footwork": "Extensive stage movements and exacting footwork utilizing traditional aduvus including Chaukam, Katteranatu, Kuppi Adugu, Ontaduvu, Jaraduvu, and Pakkanatu",
+      "formation_and_space": "Dynamic stage navigation ranging from solo presentations to large synchronized group formations",
+      "hips_and_torso": "Supple, fluid movements with more flexible torso carriage compared to geometric styles",
+      "levels_and_jumps": "Incorporates leaps, agile turns, and vertical level changes ranging from deep floor squats to elevated balancing acts",
+      "partnering": "not described in sources",
+      "posture": "Ardhamandali or Aramadi (half seating position or a partial squat, legs bent or knees flexed out)",
+      "signature_moves": [
+        {
+          "description": "Dancing on the raised edges of a brass plate while balancing objects such as a water pot on the head or oil lamps in the hands",
+          "name": "Tarangam"
+        },
+        {
+          "description": "An introductory song-and-dance composition where a character enters and establishes their identity",
+          "name": "Daravu"
+        }
+      ],
+      "tempo_feel": "Acerado y brillante (sharp and brilliant), shifting dynamically between fast pure rhythm and slow expressive narrative",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "mridangam",
+        "cymbals",
+        "veena",
+        "flute",
+        "tambura",
+        "violin"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "brilliant",
+        "expressive",
+        "rhythmic",
+        "sensual"
+      ],
+      "musical_form": "Compositions including darus, jatiswarams, tillanas, and padams set to Carnatic music",
+      "reference_recordings": [
+        {
+          "artist": "Tirtha Narayanayati",
+          "title": "Sri Krishna Leela Tarangini"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Rhythmic Carnatic music driven by the percussive clarity of the mridangam and cymbals, accompanied by melodic flute, veena, or violin, and punctuated by sung Telugu poetry.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Carnatic classical singing in the Telugu language"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Chaukam",
+        "Katteranatu",
+        "Kuppi Adugu",
+        "Ontaduvu",
+        "Jaraduvu",
+        "Pakkanatu"
+      ],
+      "formation": "Solo, duo, or group ensemble formations on stage",
+      "level_notes": "Formal training traditionally spans approximately 7 years, culminating in a first public stage performance known as Rangaprevasam.",
+      "rhythm": "Carnatic rhythmic cycles (talas) accompanying fast footwork and lyrical compositions"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7eb495d00a7f499fb1408f7ac18dc2f596eb142a0a450dd4404114b1e8c53a08",
+  "fingerprint": "008262bf136db069c5d7c01308bf8bedb73cc383b558fb2579b67ed6d5ed2153",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +105,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do regional variants in aduvus between traditional Kuchipudi schools (such as the Vempati style versus older temple lineages) alter foot placement counts? Evidence needed: Comparative instructional manuals and pedagogical records from the Kuchipudi Arts Academy."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +124,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What precise camera framing and floor sensor tolerances are required to safely monitor student balance during brass plate (tarangam) training without physical supervision? Evidence needed: Biomechanical evaluations of plate balancing and remote instructional feedback frameworks."
     ]
   },
   "id": "atlas:kuchipudi",
@@ -45,8 +136,27 @@
   ],
   "music_options": [],
   "name": "Kuchipudi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0dcbdb78d72026b1",
+      "next_evidence": "Biomechanical evaluations of plate balancing and remote instructional feedback frameworks.",
+      "question": "What precise camera framing and floor sensor tolerances are required to safely monitor student balance during brass plate (tarangam) training without physical supervision?",
+      "source": "https://en.wikipedia.org/wiki/Kuchipudi",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure remote learners do not suffer ankle or knee injuries while attempting balance items on hard surfaces."
+    },
+    {
+      "domain": "research",
+      "id": "dd52c233f9cbb5ed",
+      "next_evidence": "Comparative instructional manuals and pedagogical records from the Kuchipudi Arts Academy.",
+      "question": "How do regional variants in aduvus between traditional Kuchipudi schools (such as the Vempati style versus older temple lineages) alter foot placement counts?",
+      "source": "https://de.wikipedia.org/wiki/Kuchipudi",
+      "status": "candidate_unreviewed",
+      "why_needed": "Different teaching lineages emphasize varying geometrical precision and foot strike intensity."
+    }
+  ],
+  "research_file": "research_results/kuchipudi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +168,13 @@
   "slug": "kuchipudi",
   "sources": [
     "https://en.wikipedia.org/wiki/Kuchipudi",
-    "https://culturalindia.net/indian-dance/classical/kuchipudi.html"
+    "https://www.wikidata.org/wiki/Q1145471",
+    "https://es.wikipedia.org/wiki/Kuchipudi",
+    "https://fr.wikipedia.org/wiki/Kuchipudi",
+    "https://pt.wikipedia.org/wiki/Kuchipudi",
+    "https://de.wikipedia.org/wiki/Kuchipudi",
+    "https://archive.org/details/kuchipudidance00cent"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

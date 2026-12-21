@@ -257,7 +257,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -267,32 +267,44 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "long, full skirts",
+     "second": "long patterned floral skirt"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "circular and linear paths",
+     "second": "traveling in circles"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Erect",
+     "second": "upright torso"
+    }
    },
    "arms": {
     "grade": "not_compared",
@@ -357,11 +369,11 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 2,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 10,
+   "read": 3,
+   "not_compared": 5,
    "one": 2
   }
  },

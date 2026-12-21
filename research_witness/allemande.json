@@ -1,8 +1,8 @@
 {
  "slug": "allemande",
  "version": 4,
- "fingerprint": "fbe1d5d622c4b602",
- "asked_at": "2026-12-18T19:10:32Z",
+ "fingerprint": "f4a778fd36ed900d",
+ "asked_at": "2026-12-21T22:17:04Z",
  "human_verified": false,
  "read_against": [
   {
@@ -31,11 +31,6 @@
    "chars": 4271
   },
   {
-   "url": "https://archive.org/details/choixdelivresan00olscgoog",
-   "kind": "book",
-   "chars": 3870
-  },
-  {
    "url": "https://archive.org/details/danceman219",
    "kind": "book",
    "chars": 4374
@@ -46,11 +41,11 @@
    "chars": 968
   },
   {
-   "url": "https://doi.org/10.58335/football-s.944",
+   "url": "https://journals.openedition.org/jsse/383",
    "kind": "study",
-   "chars": 918,
+   "chars": 1633,
    "index": "doaj",
-   "title": "Les terrains du « football du dimanche » : le stade René Corbelle à Bully-les-Mines (Pas-de-Calais)"
+   "title": "Death and the Maiden in Joyce Carol Oates’s “Where Are You Going? Where Have You Been?”"
   },
   {
    "url": "https://ujm.hal.science/ujm-00598909v1",
@@ -67,18 +62,18 @@
    "title": "How To Dance through Time. Volume IV: The Elegance of Baroque Social Dance. [Videotape]."
   },
   {
-   "url": "https://doi.org/10.54563/mosaique.1389",
-   "kind": "study",
-   "chars": 947,
-   "index": "doaj",
-   "title": "Travail et reconnaissance dans la Phénoménologie de l’esprit de Hegel. Retour sur un épisode de philosophie sociale allemande"
-  },
-  {
    "url": "https://shs.hal.science/halshs-02959204v1",
    "kind": "study",
    "chars": 1078,
    "index": "hal",
    "title": "La danse dans l'espace germanique"
+  },
+  {
+   "url": "https://dumas.ccsd.cnrs.fr/dumas-02353807v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "L’expérience pédagogique et esthétique des écoles de danse Duncan (1904-1935) : transmission et incorporation de l’idéal d’un corps jeune, féminin et en mouvement"
   }
  ],
  "not_fetched": [],
@@ -92,79 +87,110 @@
  ],
  "statements": [
   {
-   "text": "An allemande is a Renaissance and Baroque dance and a common instrumental style in Baroque music.",
+   "text": "The allemande originated in the sixteenth century as a duple-meter dance considered very old, featuring a characteristic upbeat.",
    "stands_on": "https://en.wikipedia.org/wiki/Allemande",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The allemande originated in the 16th century as a duple metre dance with a characteristic double-knocking upbeat.",
+   "text": "Thoinot Arbeau documented that dancers formed a line of couples walking three steps then balancing on one foot.",
    "stands_on": "https://en.wikipedia.org/wiki/Allemande",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "In an allemande, couples hold one forearm and turn around each other to the left or right.",
-   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "text": "Jesuit scholar Marin Mersenne noted in 1636 that the allemande was no longer being danced in France.",
+   "stands_on": "https://de.wikipedia.org/wiki/Allemande",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "A later triple-time allemande variant survives in Germany and Switzerland as a social dance related to the waltz.",
-   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "text": "In 1702, Guillaume-Louis Pecour choreographed a couple dance named L'Allemande featuring arms crossed behind the back.",
+   "stands_on": "https://de.wikipedia.org/wiki/Allemande",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "Thoinot Arbeau described the allemande in 1588 as a slow processional dance in quadruple time with a lighter third section.",
+   "text": "Thoinot Arbeau described the dance as having moderate gravity and noted young men occasionally stealing partners from other dancers.",
    "stands_on": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "L'allemanda è una popolare danza di coppia rinascimentale e barocca d'origine tedesca.",
-   "stands_on": "https://it.wikipedia.org/wiki/Allemanda",
+   "text": "Arbeau instructed dancers to advance together in duple meter with three steps and a grève or foot in the air without jumping.",
+   "stands_on": "https://archive.org/details/danceman219",
    "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The third section of Arbeau's allemande is danced in a lighter duple meter with small springing hops similar to the courante.",
+   "stands_on": "https://archive.org/details/danceman219",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Johann Mattheson described the instrumental allemande in 1739 as expressing satisfaction and delighting in order and calm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Allemande",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pour Johann Mattheson (c. 1739), c'est  « une véritable invention allemande qui reflète un esprit satisfait et jovial se plaisant dans l’ordre et le calme »."
+    }
+   ],
    "said_otherwise": []
   }
  ],
  "tally": {
-  "offered": 4,
+  "offered": 9,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 2,
-  "reached_the_second_reader": 3,
-  "same": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 1,
   "otherwise": 0,
-  "part": 1,
-  "no": 1,
+  "part": 6,
+  "no": 0,
   "the_two_differed": 0,
   "not_judged": 0,
   "in_the_same_words": 0
  },
  "refused": [
   {
-   "statement": "the false one",
-   "source": "https://archive.org/details/danceman219",
-   "quote": "En 1588-1589, Thoinot Arbeau la décrit comme une danse lente de cortège à 4 temps, composée de trois parties musicales, dont la troisième est plus légère et plus sautillante.",
-   "why": "not in the source word for word"
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Allemande",
+   "quote": "Die ältere Tanzform war im 16. und frühen 17. Jahrhundert verbreitet",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Allemande",
+   "quote": "Der Grundschritt besteht aus drei Schritten und einem abschließenden grève oder Heben des freien Beins.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+   "quote": "Dans le 1° recueil de danses de bal pour l'année 1703, Raoul Feuillet et Louis Pécour la décrivent comme une danse complexe, où interviennent de nombreux « tours d'allemande », auxquels elle doit son nom.",
+   "why": "part"
   },
   {
    "statement": 4,
-   "source": "https://archive.org/details/danceman219",
-   "quote": "En 1588-1589, Thoinot Arbeau la décrit comme une danse lente de cortège à 4 temps, composée de trois parties musicales, dont la troisième est plus légère et plus sautillante.",
-   "why": "not in the source word for word"
-  },
-  {
-   "statement": 2,
-   "source": "https://it.wikipedia.org/wiki/Allemanda",
-   "quote": "Il ballo ha stile processionale e la coreografia che ne offre l'Orchésographie prevede che le coppie di ballerini procedano in fila da un capo all'altro della sala, ruotando infine intorno al partner per invertire la fila e tornare così al ",
-   "why": "no"
+   "source": "https://es.wikipedia.org/wiki/Alemanda",
+   "quote": "Esto recuerda el espíritu transmitido por Arbeau en su informe sobre esta danza: \"Al bailar la alemanda, un joven puede a veces robar una damisela, quitándosela a su compañero; el que queda así desposeído trata a su vez de robar la de otro.",
+   "why": "part"
   },
   {
    "statement": 5,
-   "source": "https://es.wikipedia.org/wiki/Alemanda",
-   "quote": "El origen de esta danza es alemán aunque se exprese con el término francés allemande.",
+   "source": "https://it.wikipedia.org/wiki/Allemanda",
+   "quote": "I danzatori compiono in genere tre passi seguiti da una grève, o pied en l'air, che consiste nel sollevamento del piede libero in aria come a mimare un piccolo calcio",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://it.wikipedia.org/wiki/Allemanda",
+   "quote": "La terza sezione andava danzata più animatamente con l'inserimento di piccoli salti tra un passo e l'altro come nella corrente.",
    "why": "part"
   }
  ],
@@ -172,7 +198,7 @@
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",
-  "doaj": 9,
+  "doaj": 1,
   "hal": 6,
   "eric": 1
  }

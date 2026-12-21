@@ -41,7 +41,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Buler%C3%ADas",
   "wikidata_qid": "Q1003594",
   "unesco": false,
-  "hero_video_youtube_id": "QUXRbrBqVYM",
+  "hero_video_youtube_id": "r3JW3RHutkM",
+  "video_stack": [
+   {
+    "youtube_id": "r3JW3RHutkM",
+    "role": "hero",
+    "title": "Lucía Benavides pataita por bulerías           #flamenco                         #youtube  #viral",
+    "channel": "Lucía Benavides Flamenco",
+    "hd": true
+   },
+   {
+    "youtube_id": "9eGAuxXokVo",
+    "role": "rendition",
+    "title": "Bulerías…. the Holy Grail of Flamenco 💃",
+    "channel": "Rina Orellana Flamenco",
+    "hd": true
+   },
+   {
+    "youtube_id": "T7pEVPTvpGU",
+    "role": "rendition",
+    "title": "EL YIYO POR BULERIAS ✨🕺💙❤️💚 #bulerias #flamenco #dance #love #gitanos #gypsy #trending #kalo",
+    "channel": "ALMAFLAMENC0",
+    "hd": true
+   },
+   {
+    "youtube_id": "O3Af8MWFDBI",
+    "role": "rendition",
+    "title": "How to dance Bulerias Flamenco dance lesson",
+    "channel": "ASAMI",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -82,12 +112,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-07T17:35:17Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-21T21:08:10Z",
    "soft_fail": [
-    "named"
+    "not_vertical"
    ]
   },
   "related_slugs": [
@@ -339,12 +369,64 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Anzonini del Puerto (S 131— S 133)",
+    "url": "https://archive.org/details/uwethno-delpuerto1979",
+    "year": 1979,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Internet Archive",
+    "description": "Contents: Flamenco music and dance. “Bulerias & solea por buleria”. Anzonini del Puerto (Manuel Bermudez)voice, “tabla”, palmas, dance; accompanied by Gary Hayes /guitar. Recorded by Gary Margason, John Ricker and Lucy Dunsmoor at the University of Washington Meany orchestral practice studio. S-122.",
+    "source": "archive"
+   },
+   {
+    "title": "EXPOSICION- ANGELITA GÓMEZ- BAILE Y MAGISTERIO",
+    "url": "https://archive.org/details/EXPOSICION_ANGELITA_GOMEZ-BAILE_Y_MAGISTERIO",
+    "year": 2017,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Visita panorámica a la Exposición \"Angelita Gómez\", baile y magisterio\" . Fondo sonoro: Manuel Torre cantando \"Yo no sé por qué\", bulerías y \"Cuando me eches de menos\", bulería por soleá. Una producción del Centro Andaluz de Documentación del Flamenco, Consejería de Cultura. Junta de Andalucía. ****",
+    "source": "archive"
+   },
+   {
+    "title": "Montalvo Cuadro Flamenco - Bulerías homenaje a Tomatito guitarra (extrait)",
+    "url": "https://archive.org/details/tcftv1qc-Montalvo_Cuadro_Flamenco_Bulerias_homenaje_a_Tomatito_guitarra_extrait",
+    "year": 2021,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "C’est demain que vous aurez la chance d’apercevoir l'ensemble Montalvo Cuadro Flamenco dans une prestation rythmée et mouvementée. Le spectacle sera diffusé en Live ce vendredi à 20h sur la page Facebook et YouTube de TCFtv. C’est un rendez-vous! Pour en savoir plus sur Culture en ligne, c'est sur h",
+    "source": "archive"
+   },
+   {
+    "title": "Pepe Torres - Baile por Bulerías",
+    "url": "https://archive.org/details/secuencia-01_20231110",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Pepe Torres - Baile por Bulerías",
+    "source": "archive"
+   },
+   {
+    "title": "File:La Argentinita - Bulerias ca. 1930 (guitarra Manolo de Huelva).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/La_Argentinita_-_Bulerias_ca._1930_%28guitarra_Manolo_de_Huelva%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain",
+    "description": "Dans les années 1930, La Argentinita danse des bulerías, accompagnée à la guitare par Manolo de Huelva.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_Argentinita_-_Bulerias_ca._1930_%28guitarra_Manolo_de_Huelva%29.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-20T16:13:19Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -356,10 +438,6 @@
     "label": "arms and hands"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -369,11 +447,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bulerias.json"
  },
- "fingerprint": "4b6c79e104dfb307",
- "updated": "2026-12-20"
+ "fingerprint": "1104cd8c02742c19",
+ "updated": "2026-12-21"
 }

@@ -1,13 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex finger bending that may frustrate developing motor skills"
+        ],
+        "counts": "Simplified 4-count or 8-count cycles",
+        "duration_minutes": "3",
+        "game_version": "The 'Harvest Circle': children dance around a central object, trying to mirror the leader's hand gestures without breaking the circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid rotations",
+          "Extended periods of standing without support"
+        ],
+        "counts": "Standard 8-count cycle",
+        "seated_version": "Perform the eight hand movements while seated in a circle, focusing on wrist flexibility and finger articulation.",
+        "standing_version": "Walk the circle at a reduced pace, using a chair for balance if needed during the hand transitions.",
+        "tempo_and_range": "Slower tempo; keep hand movements within a comfortable range of motion for the shoulders."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands move in opposite directions (left/right); palms folded with fingers at right angles to wrists; fingers straightening and bending",
+      "difficulty": "beginner",
+      "footwork": "Simple footwork moving in time to the rhythm and in the opposite direction of the partner",
+      "formation_and_space": "Concentric circles moving counter-clockwise around a central decorated pole or vase",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Low impact, no jumps described",
+      "partnering": "Couples dance together in the circle but do not touch",
+      "posture": "Upright and graceful",
+      "signature_moves": [
+        {
+          "description": "A specific cycle of eight movements that repeat throughout the dance",
+          "name": "Eight movements"
+        }
+      ],
+      "tempo_feel": "Slow and revolving",
+      "what_to_avoid": "Physical contact between partners"
+    },
+    "music_profile": {
+      "instruments": [
+        "Khene (bamboo flute/mouth organ)",
+        "Thon (drum)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "slow",
+        "graceful",
+        "harmonious",
+        "celebratory"
+      ],
+      "musical_form": "Cycles repeated according to the length of the music",
+      "reference_recordings": [],
+      "rhythm_pattern": "Steady beat marked by drums",
+      "sound_description": "A slow, melodic sound dominated by the breathy, polyphonic tones of the khene bamboo mouth organ, supported by the rhythmic, sharp pulse of the thon drum.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form two concentric circles: men inside, women outside",
+        "Position hands behind the body with palms folded and fingers at right angles to wrists",
+        "Bring hands forward to face level while straightening and bending fingers",
+        "Step in time with the drum beat, moving in the opposite direction of your partner",
+        "Rotate the entire formation counter-clockwise"
+      ],
+      "formation": "Concentric circles (men inner, women outer) revolving around a center point",
+      "level_notes": "The dance is considered easy to learn and accessible to all social statuses.",
+      "rhythm": "Slow, steady pulse marked by drums or khene"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "938df69626f2917a0aa7f2107c6fe8f26d5900c0f8025771f1a49225bb847d7e",
+  "fingerprint": "7def68fcaf096839fe9aa6651ed72eadc21e67b6e5ab67c50c419609c026b3db",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +86,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the regional variations (Salavane, Tangwaiy, etc.) specifically differ in footwork? Evidence needed: https://en.wikipedia.org/wiki/Romvong"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +104,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific eight movements that constitute one cycle of the Lam Vong? Evidence needed: https://en.wikipedia.org/wiki/Romvong"
     ]
   },
   "id": "atlas:lam-vong",
@@ -45,8 +116,27 @@
   ],
   "music_options": [],
   "name": "Lam Vong",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d8b14b2acd8a659e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Romvong",
+      "question": "What are the specific eight movements that constitute one cycle of the Lam Vong?",
+      "source": "https://en.wikipedia.org/wiki/Romvong",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional content, the exact sequence of the eight movements must be visualized."
+    },
+    {
+      "domain": "research",
+      "id": "f7d061e3c6be3e5b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Romvong",
+      "question": "How do the regional variations (Salavane, Tangwaiy, etc.) specifically differ in footwork?",
+      "source": "https://en.wikipedia.org/wiki/Romvong",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions they differ slightly in style and movement but does not describe the differences."
+    }
+  ],
+  "research_file": "research_results/lam-vong.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +147,10 @@
   },
   "slug": "lam-vong",
   "sources": [
-    "https://en.wikipedia.org/wiki/Dance_and_theatre_of_Laos",
-    "https://ich.unesco.org/en/RL/fonelamvonglao-lamvonglao-02099"
+    "https://en.wikipedia.org/wiki/Romvong",
+    "https://www.wikidata.org/wiki/Q6586192",
+    "https://fr.wikipedia.org/wiki/Romvong"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

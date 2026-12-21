@@ -1,0 +1,867 @@
+{
+ "slug": "step-dance-ireland",
+ "name": "Irish stepdance",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:56Z",
+ "researched_at": "2026-12-21T20:29:55Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A certified CLRG teacher emphasizing precision and tradition.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Irish stepdance",
+   "Irish step dancing",
+   "modern stepdance",
+   "feis dancing"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Irish stepdance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Sound of the Floor: Inside Irish Stepdance",
+     "This is Irish stepdance. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (JLeCLRK8Ws8)",
+     "Title card: Irish stepdance · Ireland · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated from traditional Irish social dancing, influenced by 17th-century quadrilles and the work of itinerant dancing masters.",
+     "The Gaelic League (1893) and CLRG (1927) formalized the practice, shifting it toward a competitive model.",
+     "The 1994 Riverdance production catalyzed a global surge in popularity and theatrical adaptation."
+    ],
+    "on_screen": [
+     "Map: Ireland · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Stepdance serves as both a competitive sport and a performance art.",
+     "Feiseanna are the primary competitive venues, while stage shows like Riverdance and Lord of the Dance represent the performance-oriented evolution of the tradition.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: VBGIGS Presents The Rhodes Academy of Irish Dance (https://archive.org/details/covbva-VBGIGS_Presents_The_Rhodes_Academy_of_Irish_Dance)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers maintain a rigid torso with arms at their sides, performing on the balls of the feet with legs turned outward and crossed.",
+     "Steps are organized into 8-bar sequences, traditionally performed on the right foot then repeated on the left.",
+     "Hard shoe techniques include clicking heels, trebles, and stamps.",
+     "Watch for Clicking, Trebles, Stamps."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (JLeCLRK8Ws8)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo or group (céilí)."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music follows specific time signatures: Reels (2/4 or 4/4), Slip Jigs (9/8), Hornpipes (2/4 or 4/4), and Jigs (6/8).",
+     "Traditional set dances use specific tunes that may contain 'crooked' bars, departing from the standard 8-bar formula.",
+     "Listen for the fiddle, accordion, flute.",
+     "The pulse is 2/4, 4/4, 6/8, 9/8.",
+     "Perussive, driving rhythm characterized by the interplay of melodic instruments and the dancer's own footwork."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: 8-bar phrases, often with 'crooked' sections in traditional sets."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Competitive dancers wear elaborate, custom-embroidered dresses or jackets, often featuring crystals and stiffened skirts.",
+     "Female dancers wear white poodle socks or black tights and synthetic ringlet wigs, while males wear plain black socks.",
+     "Competitions are held at festivals called feiseanna."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Michael Flatley, Jean Butler, and John McNamara are central figures in the development and popularization of modern Irish stepdance.",
+     "Munster style (balls of feet, percussive), Ulster style (heel-drumming, pair-based), and Connemara/sean-nós (swaying torso, arm movement).",
+     "Derived from traditional Irish social dance and quadrilles; evolved into competitive CLRG-governed stepdance and theatrical stage dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Irish stepdance is variant of sean-nós dance: A more fluid, less rigid style originating from Connemara.",
+     "Irish stepdance is sibling of céilí dance: Group-based traditional Irish dance often performed in competitions."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Maintain upright, rigid posture with arms held straight at sides.",
+     "Turn feet outward and cross legs, keeping knees close together.",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the discipline behind the rigid posture and rapid-fire footwork of Irish stepdance.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic posture and foot placement.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic posture and foot placement..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A certified CLRG teacher emphasizing precision and tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid upper body, arms held at sides.",
+      "Arms held straight at sides."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 9/8.",
+      "Rhythm pattern: 8-bar phrases, often with 'crooked' sections in traditional sets..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain upright, rigid posture with arms held straight at sides.",
+      "Step 2: Turn feet outward and cross legs, keeping knees close together.",
+      "Footwork from the sources: Balls of feet, turned out, crossed legs, knees close together.",
+      "Drill: Standing tall with arms at sides"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute rhythmic footwork on the balls of the feet.",
+      "Step 4: Repeat 8-bar sequences on the right foot, then the left.",
+      "Drill: Turning feet outward"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic weight transfer on balls of feet"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Videotaping of competitions is forbidden under CLRG rules."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo.",
+      "For children: Rhythm-based games focusing on simple step patterns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic posture and foot placement..",
+      "Stepdance serves as both a competitive sport and a performance art.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Irish stepdance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Irish stepdance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A certified CLRG teacher emphasizing precision and tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid upper body, arms held at sides.",
+      "Arms held straight at sides."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 9/8.",
+      "Rhythm pattern: 8-bar phrases, often with 'crooked' sections in traditional sets..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain upright, rigid posture with arms held straight at sides.",
+      "Step 2: Turn feet outward and cross legs, keeping knees close together."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute rhythmic footwork on the balls of the feet.",
+      "Step 4: Repeat 8-bar sequences on the right foot, then the left.",
+      "Clicking: Striking the heels of the hard shoes against each other.",
+      "Trebles: The toe of the hard shoe striking the floor."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Videotaping of competitions is forbidden under CLRG rules."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo.",
+      "For children: Rhythm-based games focusing on simple step patterns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Solo or group (céilí)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Irish stepdance.",
+      "Michael Flatley, Jean Butler, and John McNamara are central figures in the development and popularization of modern Irish stepdance.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Irish stepdance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Irish stepdance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A certified CLRG teacher emphasizing precision and tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid upper body, arms held at sides.",
+      "Arms held straight at sides."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 4/4, 6/8, 9/8.",
+      "Rhythm pattern: 8-bar phrases, often with 'crooked' sections in traditional sets..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute rhythmic footwork on the balls of the feet.",
+      "Step 2: Repeat 8-bar sequences on the right foot, then the left."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Stamps: The entire foot striking the floor."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Videotaping of competitions is forbidden under CLRG rules."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo.",
+      "For children: Rhythm-based games focusing on simple step patterns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Solo or group (céilí)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Irish stepdance.",
+      "Derived from traditional Irish social dance and quadrilles; evolved into competitive CLRG-governed stepdance and theatrical stage dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4, 4/4, 6/8, 9/8",
+  "rhythm_pattern": "8-bar phrases, often with 'crooked' sections in traditional sets.",
+  "instruments": [
+   "fiddle",
+   "accordion",
+   "flute"
+  ],
+  "vocal_style": null,
+  "musical_form": "Traditional set dances and jigs/reels.",
+  "mood": [
+   "energetic",
+   "rhythmic",
+   "precise"
+  ],
+  "sound_description": "Perussive, driving rhythm characterized by the interplay of melodic instruments and the dancer's own footwork.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Irish stepdance (Ireland). Meter 2/4, 4/4, 6/8, 9/8. Rhythm pattern: 8-bar phrases, often with 'crooked' sections in traditional sets.. Instruments: fiddle, accordion, flute. Form: Traditional set dances and jigs/reels.. Mood: energetic, rhythmic, precise. It should sound like this: Perussive, driving rhythm characterized by the interplay of melodic instruments and the dancer's own footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "JLeCLRK8Ws8",
+   "checked_by_vision_model": false,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Competitive dancers wear elaborate, custom-embroidered dresses or jackets, often featuring crystals and stiffened skirts. Female dancers wear white poodle socks or black tights and synthetic ringlet wigs, while males wear plain black socks. Competitions are held at festivals called feiseanna.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AIrish_dancers_in_team_costume%2C_Davis_Academy%2C_USA.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATrinity_Academy_of_Irish_Dance.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Irish_dancers_in_team_costume%2C_Davis_Academy%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Irish_dancers_in_team_costume%2C_Davis_Academy%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "U.S. Army / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIrish_dancers_in_team_costume%2C_Davis_Academy%2C_USA.jpg",
+    "description": "Members of the Davis Academy of Irish Dance leap before the Picatinny crowd"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Trinity_Academy_of_Irish_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Trinity_Academy_of_Irish_Dance.jpg/1280px-Trinity_Academy_of_Irish_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "John Benson / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATrinity_Academy_of_Irish_Dance.jpg",
+    "description": "Here I am shooting a performance at 3200 again.  Pretty usual.  Except this time it's to stop motion.  Takes about 3 stops more to do a dancer than a singer.  \n\nKids in the rotunda at the Overture."
+   }
+  ],
+  "footage": [
+   {
+    "title": "VBGIGS Presents The Rhodes Academy of Irish Dance",
+    "url": "https://archive.org/details/covbva-VBGIGS_Presents_The_Rhodes_Academy_of_Irish_Dance",
+    "year": 2023,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "PCN Kingston Resident in World Irish Dancing Championship",
+    "url": "https://archive.org/details/PCN_Kingston_Resident_in_World_Irish_Dancing_Championship",
+    "year": 2016,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "PCN Irish Step Dancing Dunleavy Shaffer School of Irish Dance",
+    "url": "https://archive.org/details/PCN_Irish_Step_Dancing_Dunleavy_Shaffer_School_of_Irish_Dance",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Mayor Menino Hosts World Irish Step Dancing Champions",
+    "url": "https://archive.org/details/Mayor_Menino_Hosts_World_Irish_Step_Dancing_Champions",
+    "year": 2013,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "S4 - Ep 15: Dancing Beyond Boundaries: The Step Crew Is Ready to Ignite the Dublin Irish Festival",
+    "url": "https://archive.org/details/dubloh-S4_Ep_15_-_Dancing_Beyond_Boundaries_-_The_Step_Crew_Is_Ready_to_Ignite_the_Dublin_Irish_F",
+    "year": 2025,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-ups of hard shoe tips hitting the floor",
+   "Ornate embroidery on competition dresses",
+   "The contrast between a rigid torso and moving feet"
+  ],
+  "costume_notes": "Competitive dancers wear elaborate, custom-embroidered dresses or jackets, often featuring crystals and stiffened skirts. Female dancers wear white poodle socks or black tights and synthetic ringlet wigs, while males wear plain black socks. Competitions are held at festivals called feiseanna.",
+  "setting_notes": "Stepdance serves as both a competitive sport and a performance art. Feiseanna are the primary competitive venues, while stage shows like Riverdance and Lord of the Dance represent the performance-oriented evolution of the tradition.",
+  "map": {
+   "country": "Ireland",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Irish_stepdance",
+  "https://www.wikidata.org/wiki/Q1865501"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "020b638c2d30411bebfa1f60e19219a94357b6e09acb0994d0c511542d62f4b8",
+ "hero_checked": "fail"
+}

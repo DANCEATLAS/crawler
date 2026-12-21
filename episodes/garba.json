@@ -1,0 +1,415 @@
+{
+ "slug": "garba",
+ "name": "Garba",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:55Z",
+ "researched_at": "2026-12-21T20:07:46Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An encouraging community choreographer from Gujarat who emphasizes joyful participation, devotion, and precise rhythmic circular awareness.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Garba",
+   "Garba dance",
+   "Garba of Gujarat",
+   "Garbo",
+   "Raas-garba"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Garba",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Flame inside the Circle: Gujarat's Living Rhythm",
+     "This is Garba. Traditional folk; UNESCO-inscribed 2023."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (dAvdW96KAEw)",
+     "Title card: Garba · India · Traditional folk; UNESCO-inscribed 2023"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Garba originates in the state of Gujarat as a devotional circular folk dance performed during Navaratri (or \"Nine Nights\"), a festival dedicated to Shakti, the primordial mother energy embodied by Durga or Amba Mata.",
+     "Etymologically, the term derives from the Sanskrit word *garbha*, meaning womb, signifying gestation, pregnancy, and the germinative power of life.",
+     "Historically, Garba was performed by women to mark life milestones such as marriage or a first menstrual cycle."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance is primarily performed during Navaratri, observed before Diwali in the lunar month of Kartik (corresponding to October/November).",
+     "It carries deep Tantric and devotional meaning, honouring the nine forms of Durga and celebrating fertility, womanhood, and creation.",
+     "Beyond its ritual function, Garba serves as an inclusive practice that dilutes socio-economic, gender, and religious boundaries within local communities and throughout the global Indian diaspora.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: The Dancing Feet (https://archive.org/details/dli.MoI.films.098)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Participants form counter-clockwise concentric circles around the illuminated central object, such as a garbo clay pot or a statue of the mother goddess Amba.",
+     "The choreography begins with simple step patterns, measured circular walks, hand claps, and singing in unison.",
+     "As the rhythm progresses, dancers accelerate, transitioning from slow circular movements into energetic, frenzied whirling.",
+     "Watch for Taali (Hand Clap), Mandala Whirling."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (dAvdW96KAEw)",
+     "Captions name each signature move as it appears",
+     "Formation: Concentric circles around a central clay pot or image, traveling counter-clockwise."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional Garba music relies on a combination of percussive and melodic instrumentation.",
+     "Central percussion is provided by the *dhol* and *dholak* (Indian double-headed drums), accompanied by metallic cymbals.",
+     "Listen for the dhol, dholak, cymbals, shehnai.",
+     "The pulse is 4/4 or 2/4 cyclic percussive meter at about 80 beats a minute.",
+     "Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Women traditionally perform Garba wearing a *chaniya choli*, a colorful embroidered skirt and blouse ensemble.",
+     "Men wear traditional attire such as the *kediyu*.",
+     "The dance takes place outdoors at public grounds, temple courtyards like the Ambaji temple, or indoors during festive gatherings."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Scholars K. K. Shastri and Prasad Brahmabhatt recorded comparative etymological hypotheses regarding Garbi.",
+     "Traditional songs written long ago continue to form the vocal repertoire transmitted by community practitioners, choreographers, and musicians.",
+     "Various kinds of Garba are danced by girls of every caste and community throughout Gujarat.",
+     "Derived from the ancient Sanskritic concept of Garbha Deep, Garba shares a sibling relationship with Dandiya Raas."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Garba is sibling of Dandiya Raas: A partner stick dance of Gujarat frequently paired with Garba during Navaratri festivities."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Garba is a devotional dance performed during Navaratri in honour of Goddess Amba/Durga (Shakti). It centers around a sacred illuminated clay pot (garbo) or divine image."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how millions across Gujarat and the diaspora step counter-clockwise around a single sacred flame during the nine nights of Navaratri.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 80,
+  "meter": "4/4 or 2/4 cyclic percussive meter",
+  "rhythm_pattern": "Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.",
+  "instruments": [
+   "dhol",
+   "dholak",
+   "cymbals",
+   "shehnai"
+  ],
+  "vocal_style": "Unison devotional singing of traditional Garba lyrics.",
+  "musical_form": "Devotional verse-chorus structure accelerating continuously from slow introduction to fast climax.",
+  "mood": [
+   "devotional",
+   "festive",
+   "energetic",
+   "joyous",
+   "inclusive"
+  ],
+  "sound_description": "Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Garba (India). Meter 4/4 or 2/4 cyclic percussive meter. Tempo about 80 bpm. Rhythm pattern: Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.. Instruments: dhol, dholak, cymbals, shehnai. Vocal style: Unison devotional singing of traditional Garba lyrics.. Form: Devotional verse-chorus structure accelerating continuously from slow introduction to fast climax.. Mood: devotional, festive, energetic, joyous, inclusive. It should sound like this: Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 56
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 80
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "dAvdW96KAEw",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Women traditionally perform Garba wearing a *chaniya choli*, a colorful embroidered skirt and blouse ensemble. Men wear traditional attire such as the *kediyu*. The dance takes place outdoors at public grounds, temple courtyards like the Ambaji temple, or indoors during festive gatherings. In domestic or portable settings, a decorated wooden or metal frame known as a *mandavi* (or *ghodi*) carrying the central lamp structure is carried to households, placed on the ground, and danced around by visiting groups.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGarba_%28dance%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGagra_choli.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATraditional_Folk_dance_garba_dress.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Garba_%28dance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Garba_%28dance%29.jpg/1280px-Garba_%28dance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AKS.9955 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGarba_%28dance%29.jpg",
+    "description": "A couple performing Garba (dance) in Vadodara, Gujarat during the festival of Navratri."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Gagra_choli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gagra_choli.jpg/1280px-Gagra_choli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AKS.9955 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGagra_choli.jpg",
+    "description": "Little girl in Gagra choli during Garba dance festival in Baroda."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Traditional_Folk_dance_garba_dress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Traditional_Folk_dance_garba_dress.jpg/1280px-Traditional_Folk_dance_garba_dress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Pratik Jain / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_Folk_dance_garba_dress.jpg",
+    "description": "Kediyu, a male dress for garba and chaniya choli for female.\nTraditional dressing for garba."
+   }
+  ],
+  "footage": [
+   {
+    "title": "The Dancing Feet",
+    "url": "https://archive.org/details/dli.MoI.films.098",
+    "year": 1962,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "The ' Garba' Dance Was Organized In The Mosque Premises",
+    "url": "https://archive.org/details/the-garba-dance-was-organized-in-the-mosque-premises",
+    "year": 2026,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Garba Dance Celebration In Tribal Area Of Rajasthan",
+    "url": "https://archive.org/details/garba-dance-celebration-in-tribal-area-of-rajasthan",
+    "year": 2024,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Perforated clay garbo pot with internal oil lamp flame",
+   "Vibrant embroidered chaniya choli skirts spinning in slow motion",
+   "Concentric circular pathways viewed from an overhead bird's-eye perspective"
+  ],
+  "costume_notes": "Women traditionally perform Garba wearing a *chaniya choli*, a colorful embroidered skirt and blouse ensemble. Men wear traditional attire such as the *kediyu*. The dance takes place outdoors at public grounds, temple courtyards like the Ambaji temple, or indoors during festive gatherings. In domestic or portable settings, a decorated wooden or metal frame known as a *mandavi* (or *ghodi*) carrying the central lamp structure is carried to households, placed on the ground, and danced around by visiting groups.",
+  "setting_notes": "The dance is primarily performed during Navaratri, observed before Diwali in the lunar month of Kartik (corresponding to October/November). It carries deep Tantric and devotional meaning, honouring the nine forms of Durga and celebrating fertility, womanhood, and creation. Beyond its ritual function, Garba serves as an inclusive practice that dilutes socio-economic, gender, and religious boundaries within local communities and throughout the global Indian diaspora.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Garba_(dance)",
+  "https://www.wikidata.org/wiki/Q882985",
+  "https://fr.wikipedia.org/wiki/Garba_(danse)",
+  "https://ich.unesco.org/en/RL/01962",
+  "https://archive.org/details/celebrationoflif0000pani"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a4f9a82d5080a0904e2884b2bc53543ab3543b2aaa40bc2e2657f87a5eb2113f",
+ "hero_checked": "pass"
+}

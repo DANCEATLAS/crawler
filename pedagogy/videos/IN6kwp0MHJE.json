@@ -1,0 +1,131 @@
+{
+ "youtube_id": "IN6kwp0MHJE",
+ "slug": "randai-minangkabau",
+ "dance": "Randai",
+ "title": "Belajar menari Tari Randai - Sumatera Barat (bersama dosen tamu)",
+ "channel": "Dayu Sasrani",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-21T21:37:35Z",
+ "url": "https://www.youtube.com/watch?v=IN6kwp0MHJE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor guides the large group of students in a studio setting through continuous movement sequences, combining verbal instructions with physical demonstrations. She walks around the room, observing the students and offering corrections on posture and alignment.",
+  "language": "Indonesian",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "follow_along",
+    "note": "Students line up and practice the circular galombang movement in unison."
+   },
+   {
+    "t": "1:07",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates and guides students into low silat stances."
+   },
+   {
+    "t": "3:10",
+    "segment": "follow_along",
+    "note": "Group forms a large circle formation and practices movement together."
+   },
+   {
+    "t": "6:00",
+    "segment": "other",
+    "note": "Teacher demonstrates specific posture adjustments and circle spacing."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Jalan",
+   "Belakang",
+   "Tepuk",
+   "Bawah"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Stepping out of alignment in the circular formation",
+   "Incorrect posture during low silat stances"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Galombang",
+    "counts": "1-2-3-4",
+    "description": "Rhythmic walking and striking sequence derived from silat in a circular formation."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Group practice in formation allows students to mirror each other and the teacher."
+   ],
+   "what_hinders": [
+    "Large group size and camera angles can occasionally obscure detailed footwork."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:21",
+    "text": "Jalan belakang"
+   },
+   {
+    "t": "1:07",
+    "text": "Tepuk"
+   },
+   {
+    "t": "2:36",
+    "text": "Saya kasih salam ke"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 3,
+    "end_s": 20,
+    "topic": "movement",
+    "observation": "Students moving in a line while clapping rhythmically.",
+    "viewpoint": "front and mirror",
+    "cannot_infer": "exact footwork details due to wide shot",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 110,
+    "end_s": 125,
+    "topic": "movement",
+    "observation": "Students dropping into low martial arts stances in unison.",
+    "viewpoint": "front",
+    "cannot_infer": "precise weight transfer specifics",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 320,
+    "end_s": 345,
+    "topic": "movement",
+    "observation": "Group forming a large circle and practicing circular travel.",
+    "viewpoint": "front",
+    "cannot_infer": "full spatial layout",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Integrating traditional silat martial art postures directly into group dance practice within a studio circle."
+ },
+ "attempts": 1
+}

@@ -1,0 +1,829 @@
+{
+ "slug": "perkhuli",
+ "name": "Perkhuli",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:55Z",
+ "researched_at": "2026-12-21T20:13:46Z",
+ "qc_score": 9.45,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Perkhuli",
+   "Ferkhuli",
+   "Perxuli",
+   "Pertskhuli",
+   "Multi-level perkhuli"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Perkhuli",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Living Towers of Svaneti",
+     "This is Perkhuli. Ancient."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (lpePFrdD1bc)",
+     "Title card: Perkhuli · Georgia · Ancient"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Perkhuli is an ancient Georgian tradition with deep roots in the northwestern mountainous region of Svaneti.",
+     "It was formally recognized for its historical significance when it was inscribed on the Intangible Cultural Heritage of Georgia list in 2013."
+    ],
+    "on_screen": [
+     "Map: Georgia · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "As a round dance, it serves as a communal expression of unity.",
+     "Its inclusion in the Intangible Cultural Heritage list highlights its role as a significant cultural marker for the Georgian people.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in a round formation.",
+     "In the multi-level version, one group of dancers stands on the shoulders of another group.",
+     "Movement involves rotating the circle, sometimes alternating between slow and fast rounds depending on the specific version and its time signature.",
+     "Watch for Multi-level tower."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (lpePFrdD1bc)",
+     "Captions name each signature move as it appears",
+     "Formation: A round dance (circle) that can expand vertically into multiple levels"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is performed in either 3/4 or 4/4 time.",
+     "The 3/4 time is typically associated with the multi-level forms, while the 4/4 time is used for versions that feature alternating slow and fast tempos.",
+     "Listen for the Vocal polyphony.",
+     "The pulse is 3/4 or 4/4.",
+     "The music is characterized by its rhythmic shifts, moving from a measured 4/4 time in slow rounds to a more driving tempo, or maintaining a consistent 3/4 meter for the complex multi-level tower formations."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Alternating slow and fast rounds in 4/4; steady 3/4 for multi-level"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed in the mountainous regions of Georgia, particularly Svaneti.",
+     "While specific costumes are not detailed in the sources, it is a predominantly male dance performed in communal settings."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The northwestern mountainous region of Svaneti is noted as being particularly rich in the Perkhuli repertoire, containing many of the 20 known versions.",
+     "Perkhuli is a 'predominantly male folk round dance' that has evolved into at least 20 distinct versions across Georgia."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Perkhuli is sibling of Partsa: Another Georgian dance featuring multi-level formations, specifically from the Guria region."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a closed circle with other male dancers",
+     "Link arms or shoulders to establish a communal frame",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the high Caucasus, men build rotating towers of flesh and bone to the sound of ancient polyphony.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic circle rotation",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic circle rotation.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and strong, necessary for supporting the weight of other dancers in multi-level versions",
+      "Linked with other dancers to form a continuous circle",
+      "Stable and centered to support the human tower"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 4/4.",
+      "Rhythm pattern: Alternating slow and fast rounds in 4/4; steady 3/4 for multi-level.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a closed circle with other male dancers",
+      "Step 2: Link arms or shoulders to establish a communal frame",
+      "Drill: Walking in a synchronized circle to a 4/4 beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute slow walking steps in a circular path for the 4/4 slow round",
+      "Step 4: Increase tempo for the fast round while maintaining the circle integrity",
+      "Drill: Maintaining arm linkage while changing tempo"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practicing the transition from slow to fast rounds"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Loss of synchronization in the circle which can destabilize the multi-level tower"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time.",
+      "For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic circle rotation.",
+      "As a round dance, it serves as a communal expression of unity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Develop the strength for the base",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Develop the strength for the base.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and strong, necessary for supporting the weight of other dancers in multi-level versions",
+      "Linked with other dancers to form a continuous circle",
+      "Stable and centered to support the human tower"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 4/4.",
+      "Rhythm pattern: Alternating slow and fast rounds in 4/4; steady 3/4 for multi-level.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: For advanced levels, ascend to the shoulders of the base dancers to form the second tier",
+      "Drill: Weight-bearing stance practice"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Multi-level tower: Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure",
+      "Drill: Synchronized circular movement while carrying static weight"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Communication cues for the circle"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Loss of synchronization in the circle which can destabilize the multi-level tower"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time.",
+      "For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: A round dance (circle) that can expand vertically into multiple levels"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Develop the strength for the base.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute the multi-level tower",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute the multi-level tower.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and strong, necessary for supporting the weight of other dancers in multi-level versions",
+      "Linked with other dancers to form a continuous circle",
+      "Stable and centered to support the human tower"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 4/4.",
+      "Rhythm pattern: Alternating slow and fast rounds in 4/4; steady 3/4 for multi-level.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Increase tempo for the fast round while maintaining the circle integrity",
+      "Step 2: For advanced levels, ascend to the shoulders of the base dancers to form the second tier",
+      "Drill: Safe mounting techniques for the upper tier"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Multi-level tower: Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure",
+      "Drill: Balancing on moving shoulders"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Rotating the full two-level structure in 3/4 time"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Loss of synchronization in the circle which can destabilize the multi-level tower"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time. · For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time.",
+      "For children: A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: A round dance (circle) that can expand vertically into multiple levels"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the multi-level tower.",
+      "Perkhuli is a 'predominantly male folk round dance' that has evolved into at least 20 distinct versions across Georgia.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4 or 4/4",
+  "rhythm_pattern": "Alternating slow and fast rounds in 4/4; steady 3/4 for multi-level",
+  "instruments": [
+   "Vocal polyphony"
+  ],
+  "vocal_style": "Georgian polyphonic singing",
+  "musical_form": "Sectional (slow and fast rounds)",
+  "mood": [
+   "stately",
+   "energetic",
+   "communal",
+   "powerful"
+  ],
+  "sound_description": "The music is characterized by its rhythmic shifts, moving from a measured 4/4 time in slow rounds to a more driving tempo, or maintaining a consistent 3/4 meter for the complex multi-level tower formations.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Perkhuli (Georgia). Meter 3/4 or 4/4. Rhythm pattern: Alternating slow and fast rounds in 4/4; steady 3/4 for multi-level. Instruments: Vocal polyphony. Vocal style: Georgian polyphonic singing. Form: Sectional (slow and fast rounds). Mood: stately, energetic, communal, powerful. It should sound like this: The music is characterized by its rhythmic shifts, moving from a measured 4/4 time in slow rounds to a more driving tempo, or maintaining a consistent 3/4 meter for the complex multi-level tower formations. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "lpePFrdD1bc",
+   "checked_by_vision_model": true,
+   "title": "“ერისიონი” ცეკვა - გურული ფერხული / Gurian perkhuli"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditionally performed in the mountainous regions of Georgia, particularly Svaneti. While specific costumes are not detailed in the sources, it is a predominantly male dance performed in communal settings.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ARoger_Pic._Danses_de_G%C3%A9orgie._1965._p.69.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Roger_Pic._Danses_de_G%C3%A9orgie._1965._p.69.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Roger_Pic._Danses_de_G%C3%A9orgie._1965._p.69.jpg/1280px-Roger_Pic._Danses_de_G%C3%A9orgie._1965._p.69.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Roger Pic / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARoger_Pic._Danses_de_G%C3%A9orgie._1965._p.69.jpg",
+    "description": "Danses de Géorgie. 1965 : photographies / Roger Pic"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The interlocking hands of the dancers",
+   "The vertical line of the human tower against the mountain backdrop",
+   "The circular path worn into the ground"
+  ],
+  "costume_notes": "Traditionally performed in the mountainous regions of Georgia, particularly Svaneti. While specific costumes are not detailed in the sources, it is a predominantly male dance performed in communal settings.",
+  "setting_notes": "As a round dance, it serves as a communal expression of unity. Its inclusion in the Intangible Cultural Heritage list highlights its role as a significant cultural marker for the Georgian people.",
+  "map": {
+   "country": "Georgia",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Perkhuli",
+  "https://www.wikidata.org/wiki/Q20580853"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "7563d09082f9ee1714bf3a8e397481dcd6a0af184f307f24dc31d8bcad36941c",
+ "hero_checked": "pass"
+}

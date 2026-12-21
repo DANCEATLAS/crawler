@@ -1,6 +1,6 @@
 # Chamamé — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Establish a close chest-to-chest embrace (abrazo) with a partner
 NARRATION: Step in sync with the alternating rhythm of the accordion and guitar
-NARRATION: Count it: 1-2-3 / tac-tac-ta-tac.
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / tac-tac-ta-tac. The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Alternating rhythmic and melodic sections driven by accordion and guitar.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -127,7 +127,7 @@ NARRATION: Drill: Establish comfortable chest-to-chest posture with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / tac-tac-ta-tac · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute improvisational foot taps and shifts without set choreography
@@ -135,7 +135,7 @@ NARRATION: Step 4: Vocalize the expressive sapukay cry during emotional peaks in
 NARRATION: Drill: Practice simple side-to-side weight shifts to 2/4 or 6/8 timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / tac-tac-ta-tac · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -154,7 +154,7 @@ OPTIONS: Seated or supported option: Perform upper body sway and foot taps while
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / tac-tac-ta-tac.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -185,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / tac-tac-ta-tac. The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Alternating rhythmic and melodic sections driven by accordion and guitar.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -200,7 +200,7 @@ NARRATION: Drill: Sync foot taps with accordion phrasing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / tac-tac-ta-tac · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute improvisational foot taps and shifts without set choreography
@@ -211,7 +211,7 @@ NARRATION: Drill: Practice smooth turning motions within the close embrace
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / tac-tac-ta-tac · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -230,7 +230,7 @@ OPTIONS: Seated or supported option: Perform upper body sway and foot taps while
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / tac-tac-ta-tac.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move freely across the floor or within communal celebratory circles
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -261,7 +261,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / tac-tac-ta-tac. The meter is 2/4 or 6/8.
+NARRATION: Count: 1-2-3. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Alternating rhythmic and melodic sections driven by accordion and guitar.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -276,7 +276,7 @@ NARRATION: Drill: Integrate upper body posture changes to reflect melancholic or
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / tac-tac-ta-tac · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Abrazo Próximo: A chest-to-chest close embrace where partners dance face to face without set choreography.
@@ -285,7 +285,7 @@ NARRATION: Drill: Practice timing the sapukay cry with musical peaks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / tac-tac-ta-tac · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -304,7 +304,7 @@ OPTIONS: Seated or supported option: Perform upper body sway and foot taps while
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / tac-tac-ta-tac.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move freely across the floor or within communal celebratory circles
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -343,9 +343,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3 / tac-tac-ta-tac
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: un dos tres; taca ta taca
+Cues: apertura pie izquierdo; junto pie derecho; levanto levemente el pie izquierdo; un dos tres; taca ta taca
 
 Sources (7): https://en.wikipedia.org/wiki/Chamam%C3%A9; https://www.wikidata.org/wiki/Q1060475; https://es.wikipedia.org/wiki/Chamamé; https://fr.wikipedia.org/wiki/Chamamé; https://pt.wikipedia.org/wiki/Chamamé; https://de.wikipedia.org/wiki/Chamamé; https://ich.unesco.org/en/RL/01600

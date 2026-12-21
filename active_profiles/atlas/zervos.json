@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Anticlockwise circle.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "lyre (Kemenche)",
+        "violin",
+        "lute",
+        "accordion",
+        "mandolin",
+        "gaida"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is characterized by a mix of stringed instruments like the lyre, violin, lute, and mandolin, often paired with the accordion or the gaida bagpipe.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Anticlockwise circle.",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "1203b20534bf23badd745b789af21a183add788a0d360d5ae3bbe2f4af2ff1c8",
+  "fingerprint": "e15d62593b627e417157ebdce526b55137e6bacafd23c85f596763681f388125",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +71,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns or step counts for Zervos? Evidence needed: Ethnographic field notes or dance manuals from the Karpathos or Thrace regions."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +101,18 @@
   ],
   "music_options": [],
   "name": "Zervos",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d6ca075d2be43bee",
+      "next_evidence": "Ethnographic field notes or dance manuals from the Karpathos or Thrace regions.",
+      "question": "What are the specific footwork patterns or step counts for Zervos?",
+      "source": "https://en.wikipedia.org/wiki/Zervos_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only describe the direction of the dance, not the steps themselves."
+    }
+  ],
+  "research_file": "research_results/zervos.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +124,7 @@
   "slug": "zervos",
   "sources": [
     "https://en.wikipedia.org/wiki/Zervos_(dance)",
-    "Source: Zervos (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Zervos_(dance)"
+    "https://www.wikidata.org/wiki/Q8069671"
   ],
   "state": "researching",
   "video_evidence": []

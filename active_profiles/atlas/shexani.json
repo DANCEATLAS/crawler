@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Left arm bent against the back, right arm forward against the dancer ahead.",
+      "difficulty": "beginner",
+      "footwork": "Two-step begun with the right foot and repeated with the left.",
+      "formation_and_space": "Line.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Interlocked hands with neighbors.",
+      "posture": "Upright, with arms interlocked.",
+      "signature_moves": [],
+      "tempo_feel": "Laid-back, bouncy.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "laid-back",
+        "bouncy"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a line with participants holding hands.",
+        "Position the left arm bent against the back.",
+        "Position the right arm forward against the neighbor.",
+        "Step with the right foot.",
+        "Repeat the step with the left foot."
+      ],
+      "formation": "Line.",
+      "level_notes": "Beginner.",
+      "rhythm": "Bouncy, laid-back."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "68dbf7314f7f7a9e3610770a37af47a74dd6b869768d978d1fc96e3b45edce7a",
+  "fingerprint": "e605257737218e0c35fe4e18f60dee21442dfaada43fff24f283e0ad8c5843c1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -16,7 +72,7 @@
     ],
     "research": [
       "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
@@ -45,7 +101,7 @@
   "music_options": [],
   "name": "Shexani",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/shexani.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,8 +112,7 @@
   },
   "slug": "shexani",
   "sources": [
-    "https://en.wikipedia.org/wiki/Assyrian_folk_dance",
-    "https://www.cairn.info/revue-europeenne-des-migrations-internationales-2019-3-page-41.htm"
+    "https://www.wikidata.org/wiki/Q3727626"
   ],
   "state": "researching",
   "video_evidence": [

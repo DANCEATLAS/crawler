@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "khon-thailand",
  "name": "Khon",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TH"
@@ -158,6 +158,17 @@
    ]
   },
   "tutorials": [
+   {
+    "youtube_id": "zbHn1j0RRm8",
+    "title": "โขนรุ่งอรุณ EP.6 | ฝึกซ้อมท่าพื้นฐานตัวลิง",
+    "channel": "Prathom 6 Roong Aroon",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "OHB70uO-KI8",
     "title": "การฝึกหัดเบื้องต้น โขนลิง เสนอ อาจารย์ขวัญฟ้า ศิวิจารย์",
@@ -525,15 +536,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
   },
@@ -698,6 +704,181 @@
      "observation": "Performer demonstrates scratching gestures associated with monkey roles.",
      "viewpoint": "front",
      "cannot_infer": "exact finger articulation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "tsZvMOYtaXs",
+   "url": "https://www.youtube.com/watch?v=tsZvMOYtaXs",
+   "title": "โขนรุ่งอรุณ EP.3 ฝึกหัดโขนท่าพื้นฐาน ท่าเต้นเสา",
+   "channel": "Prathom 6 Roong Aroon",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Thai",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson as the third basic Khon dance posture, called 'Ten Sao'."
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "The teacher explains the correct sitting posture, emphasizing straight back, neck, and head, and the placement of hands on knees."
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first step, 'Khuk Khao' (kneeling), and explains how to rise without using hands."
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "breakdown",
+     "note": "The teacher explains the second step, 'Kao Tao Khwa' (stepping forward with the right foot)."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "breakdown",
+     "note": "The teacher explains the third step, 'Luk Khuen Yuen' (standing up)."
+    },
+    {
+     "t": "2:41",
+     "seconds": 161,
+     "segment": "breakdown",
+     "note": "The teacher explains the fourth step, 'Tang Liam' (setting the posture)."
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the 'Ten Sao' posture."
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "recap",
+     "note": "The teacher reviews the sequence of steps leading up to the 'Ten Sao' posture."
+    },
+    {
+     "t": "4:45",
+     "seconds": 285,
+     "segment": "follow_along",
+     "note": "The teacher leads the students through the sequence of steps."
+    },
+    {
+     "t": "6:12",
+     "seconds": 372,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Ten Sao' dance movement, starting with the 'Ta Luek Duek' step."
+    },
+    {
+     "t": "6:43",
+     "seconds": 403,
+     "segment": "music_practice",
+     "note": "The teacher practices the 'Ten Sao' movement with the students, counting the steps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Khuk Khao",
+     "counts": "1",
+     "description": "Kneeling position with hands on knees."
+    },
+    {
+     "name": "Kao Tao Khwa",
+     "counts": "2",
+     "description": "Stepping forward with the right foot while kneeling."
+    },
+    {
+     "name": "Luk Khuen Yuen",
+     "counts": "3",
+     "description": "Standing up from a kneeling position."
+    },
+    {
+     "name": "Tang Liam",
+     "counts": "4",
+     "description": "Setting the posture with feet apart and knees bent."
+    }
+   ],
+   "cues": [
+    "หลังตรง คอตึง",
+    "เปิดปลายคาง",
+    "มือทั้ง 2 ข้าง วางบนหัวเข่า"
+   ],
+   "images": [
+    "The hands should be positioned as if there is a pillar in front of the dancer."
+   ],
+   "common_mistakes": [
+    "Using hands to push off the floor when rising from a kneeling position."
+   ],
+   "safety": [
+    "The teacher emphasizes the importance of maintaining a straight back and neck to avoid injury and ensure proper form."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement, emphasizing proper posture and technique. He demonstrates the steps himself and provides verbal corrections to ensure the students are performing the movements correctly.",
+   "distinctive_method": "The teacher uses a 'pillar' metaphor to help students visualize the correct hand and arm positioning for the 'Ten Sao' posture.",
+   "what_works": [
+    "The teacher breaks down each movement into small, manageable steps.",
+    "The teacher provides clear verbal cues and demonstrations for each step."
+   ],
+   "what_hinders": [
+    "The video does not include music, which might make it difficult for students to practice the rhythm of the dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 36,
+     "end_s": 48,
+     "topic": "movement",
+     "observation": "The teacher and students are sitting in a kneeling position with their hands on their knees, demonstrating the correct posture.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "The teacher demonstrates how to rise from a kneeling position without using hands.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 155,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Kao Tao Khwa' step, stepping forward with the right foot.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 222,
+     "end_s": 232,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Luk Khuen Yuen' step, standing up from a kneeling position.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 310,
+     "end_s": 320,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Tang Liam' posture, with feet apart and knees bent.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
      "verification": "model_candidate"
     }
    ],
@@ -877,6 +1058,6 @@
   "polished": false,
   "file": "episodes/khon-thailand.json"
  },
- "fingerprint": "5bef4eb8ae2ce17f",
- "updated": "2026-12-20"
+ "fingerprint": "e833670f481cd21c",
+ "updated": "2026-12-21"
 }

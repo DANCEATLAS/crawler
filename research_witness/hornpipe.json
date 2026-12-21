@@ -1,0 +1,148 @@
+{
+ "slug": "hornpipe",
+ "version": 4,
+ "fingerprint": "f3ed2a658b4f8f0e",
+ "asked_at": "2026-12-21T22:15:45Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hornpipe",
+   "kind": "encyclopedia",
+   "chars": 8138
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Hornpipe",
+   "kind": "encyclopedia",
+   "chars": 751
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Hornpipe",
+   "kind": "encyclopedia",
+   "chars": 700
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hornpipe_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Hornpipe",
+   "kind": "encyclopedia",
+   "chars": 1493
+  },
+  {
+   "url": "https://archive.org/details/concertinahowtop00devi",
+   "kind": "book",
+   "chars": 1418
+  },
+  {
+   "url": "https://doi.org/10.2478/v10231-011-0019-2",
+   "kind": "study",
+   "chars": 2565,
+   "index": "doaj",
+   "title": "One, Mad Hornpipe: Dance as a Tool of Subversion in Brian Friel’s Molly Sweeney"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The hornpipe is any of several dance forms and their associated tunes, played and danced in Great Britain and Ireland and elsewhere from the 16th century until the present day.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hornpipe",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In a 1609 pamphlet titled Old Meg of Hereford-shire, the hornpipe dance is described as a product of Lancashire.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hornpipe",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "One dance historian described the posture as a demonstration of the English spirit, 'The upper part of the body is kept in a state of calm repose, while the lower limbs are executing the most complicated, rapid, and difficult move-ments.'",
+   "stands_on": "https://en.wikipedia.org/wiki/Hornpipe",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "An Coimisiún Le Rincí Gaelacha requires a minimum tempo in competition of 76 beats per minute, and the standard tempo is 113 bpm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hornpipe",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1776, John Hawkins explained, 'The measure of the Hornpipe is triple time of six crotchets in a bar, four whereof are to be beat with a down, and two with an up hand.'",
+   "stands_on": "https://en.wikipedia.org/wiki/Hornpipe",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The hornpipe is a traditional English dance piece in a lively tempo, originally noted in 3/2 time.",
+   "stands_on": "https://de.wikipedia.org/wiki/Hornpipe_(Tanz)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hornpipe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tiene un ritmo de compás cuaternario."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 3,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Hornpipe",
+   "quote": "El hornpipe es una danza tradicional muy popular en la música de Escocia, Inglaterra e Irlanda que data del siglo XVI.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Hornpipe_(Tanz)",
+   "quote": "Die älteste Sammlung von volkstümlichen Hornpipes ist Thomas Marsdens Collection of original Lancashire Hornpipes, Old and New, die 1705 veröffentlicht wurde, nach einer anderen Angabe bereits 1697.",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Hornpipe",
+   "quote": "Se asemeja a los reels, pero se suele interpretar a un tiempo más pausado y el ritmo suele ser más uniforme en todas las partes del compás.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Hornpipe_(Tanz)",
+   "quote": "Die ältesten überlieferten Hornpipe-Melodien finden sich in Manuskripten des 16. Jahrhunderts. Sie sind in dreizähligen Takten (meist 3/2, seltener auch 9/4) notiert.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

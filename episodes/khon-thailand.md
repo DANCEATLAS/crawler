@@ -1,6 +1,6 @@
 # Khon — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -145,6 +145,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation
+NARRATION: Teachers of this dance warn against: using hands to push off the floor when rising from a kneeling position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -218,6 +219,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation
+NARRATION: Teachers of this dance warn against: using hands to push off the floor when rising from a kneeling position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -289,6 +291,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid realistic facial pantomime under masks; maintain strict adherence to codified physical language and avoid unauthorized improvisation
+NARRATION: Teachers of this dance warn against: using hands to push off the floor when rising from a kneeling position
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -330,9 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: 2; 1 2 3 4
+Common mistakes the studied teachers name: using hands to push off the floor when rising from a kneeling position
 
 Sources (6): https://en.wikipedia.org/wiki/Khon; https://www.wikidata.org/wiki/Q915953; https://es.wikipedia.org/wiki/Khon; https://fr.wikipedia.org/wiki/Khon; https://de.wikipedia.org/wiki/Khon; https://archive.org/details/ERIC_EJ1135105

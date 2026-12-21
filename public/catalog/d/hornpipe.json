@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hornpipe",
  "name": "Hornpipe",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IE"
@@ -11,11 +11,18 @@
   "slug": "hornpipe",
   "name": "Hornpipe",
   "country": "Ireland",
+  "country_code": "IE",
+  "flag_emoji": "🇮🇪",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "16th century",
-  "tagline": "Ireland, 16th century — ny of several dance forms and their associated tunes, played and danced in Great Britain and Ireland and el…",
-  "profile": "The hornpipe is any of several dance forms and their associated tunes, played and danced in Great Britain and Ireland and elsewhere from the 16th century until the present day. The dance is still performed in competition. George Frideric Handel's hornpipe from Water Music is one of his most famous compositions.",
+  "tagline": "A versatile British and Irish dance tradition evolving from 16th-century folk roots.",
+  "profile": "The hornpipe is a diverse dance form originating in the 16th century, spanning solo, country, and round dance styles across Great Britain and Ireland. Historically linked to a wind instrument of the same name, it evolved from triple-meter folk origins into a staple of 18th-century stage performance and maritime exercise. Today, it persists as a competitive hard-shoe dance and a recognized genre in traditional music.",
   "insight": "In a 1609 pamphlet titled Old Meg of Hereford-shire, the hornpipe dance is described as a product of Lancashire.",
+  "aliases": [
+   "Sailor's Hornpipe",
+   "College Hornpipe"
+  ],
   "related": [
    "abbots-bromley-horn-dance",
    "allemande",
@@ -30,7 +37,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Hornpipe",
-   "Source: Hornpipe on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Hornpipe"
+   "Source: Hornpipe on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Hornpipe",
+   "https://www.wikidata.org/wiki/Q1547484",
+   "https://es.wikipedia.org/wiki/Hornpipe",
+   "https://fr.wikipedia.org/wiki/Hornpipe",
+   "https://de.wikipedia.org/wiki/Hornpipe_(Tanz)",
+   "https://it.wikipedia.org/wiki/Hornpipe",
+   "https://archive.org/details/concertinahowtop00devi"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hornpipe",
   "wikidata_qid": "Q1547484",
@@ -45,7 +58,7 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Savage Hornpipe",
@@ -61,6 +74,57 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-21T20:38:06Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The hornpipe originated in the 16th century as a folk dance in Great Britain and Ireland, often associated with a wind instrument made from animal horn. Early forms included round dances, where couples performed in circles, and solo dances that emphasized strength and agility. By the 17th century, the hornpipe had entered the repertoire of English theater, where dancers performed between acts of larger productions. The dance became particularly associated with the maritime world, as sailors like Captain Cook encouraged its practice aboard ships to maintain physical fitness in confined spaces. This 'sailor's hornpipe' became a standard performance piece, with dancers often adopting the persona of 'Jack Tar.'\n\nTechnically, the dance underwent a significant evolution in meter. Early hornpipes were typically composed in triple time, such as 3/2 or 9/4, characterized by syncopation and lively, leaping melodies. By the 18th and 19th centuries, the form shifted toward common time (4/4), which remains the standard for many modern versions. The solo hornpipe is noted for its distinct posture: the upper body remains calm and collected, while the lower limbs execute rapid, intricate footwork. In modern competitive settings, particularly in Ireland, it is performed as a hard-shoe dance, allowing judges to clearly hear the rhythmic precision of the steps.\n\nMusical accompaniment for the hornpipe has been provided by a wide array of instruments, from traditional pipes to the concertina and fiddle. Baroque composers such as Henry Purcell and George Frideric Handel incorporated the hornpipe into their suites, cementing its place in classical music history. Despite its long history, the dance remains a living tradition, practiced in competitive Irish step dancing and folk circles throughout the British Isles. The legacy of the hornpipe is preserved through both historical manuscripts, such as those by John Playford, and the continued performance of tunes like 'The College Hornpipe' and 'The Sailor's Hornpipe.'",
+  "album_candidates": [
+   {
+    "title": "The concertina and how to play it",
+    "artist": "Various",
+    "source": "https://archive.org/details/concertinahowtop00devi",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Hornpipe_by_Andries_Dirksz_Both.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Hornpipe_by_Andries_Dirksz_Both.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 570,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Andries Both / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Hornpipe_by_Andries_Dirksz_Both.jpg",
+    "description": "The Hornpipe by Andries Dirksz Both, oil on copper, 12¾ x 17½ in. (32.39 cm x 44.45 cm), Crocker Art Museum"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Grown_Gentlemen_taught_to_Dance_%28BM_1892%2C0714.725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Grown_Gentlemen_taught_to_Dance_%28BM_1892%2C0714.725%29.jpg/1280px-Grown_Gentlemen_taught_to_Dance_%28BM_1892%2C0714.725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1929,
+    "height": 2500,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Print made by: John Goldar\n\nAfter: John Collet\nPublished by: Thomas Bradford / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGrown_Gentlemen_taught_to_Dance_%28BM_1892%2C0714.725%29.jpg",
+    "description": "A satire on pretensions to be fashionable showing an ungainly young man being instructed in dancing by a lithe fashionable teacher, who had curl papers in his hair, one of which is lettered “Newton” and another “Locke on Understanding” and who holds his pupil by the hand, while pointing to his own feet. The pupil has a handkerchief in his pocket and a paper lettered “The Lads a Dunce”. A violinist"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/%22The_Richmond%22_hornpipe_notation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/%22The_Richmond%22_hornpipe_notation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 650,
+    "height": 904,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Trumpetrep / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22The_Richmond%22_hornpipe_notation.png",
+    "description": "\"The Richmond\" hornpipe notation"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": false,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "5MPo8IE7Nyg",
@@ -89,6 +153,361 @@
    "furlana"
   ]
  },
- "fingerprint": "28ed6e427ba22419",
- "updated": "2026-12-20"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The hornpipe dates back to the 16th century, with early references in literature such as Barnabe Rich's 1581 account. It was historically linked to a wind instrument known as the pib-corn or hornpipe. By the 17th century, it had evolved into a popular stage dance in England and a standard exercise for Royal Navy sailors.",
+   "how_it_is_danced": "Solo hornpipes are traditionally danced with folded arms to display strength and a calm upper body. In country dance forms, couples perform a series of steps and turns. Competitive hornpipes are performed in hard shoes to emphasize the rhythmic tapping of the feet.",
+   "music_and_instruments": "Early hornpipes were written in triple meters like 3/2 or 9/4. By the 19th century, the form shifted to common time (4/4). Instruments include the fiddle, concertina, and traditional wind instruments.",
+   "costume_and_setting": "Historically, the sailor's hornpipe involved dressing as 'Jack Tar.' In modern competition, dancers wear hard shoes designed for percussive sound. Settings range from 18th-century ballrooms and theaters to modern competitive stages.",
+   "occasions_and_meaning": "The dance served as a social pastime, a theatrical performance, and a practical exercise for sailors. It is currently a staple of competitive Irish dance.",
+   "notable_figures": "George Frideric Handel, Henry Purcell, Captain James Cook, and the fiddler-publican James Hill.",
+   "regional_variants": "Variants include the Lancashire hornpipe, the Irish hard-shoe hornpipe, and the Northumbrian triple-time hornpipe.",
+   "lineage": "Related to jigs, reels, and various country dance forms documented in Playford's 'The Dancing Master'."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Maintain a calm, upright torso with arms folded across the chest.",
+    "Execute rapid, percussive footwork using hard shoes.",
+    "Syncopate the rhythm to match the 4/4 or 3/2 time signature."
+   ],
+   "rhythm": "4/4 or 3/2 time",
+   "formation": "Solo or couples in a line or circle",
+   "level_notes": "Beginners should focus on maintaining a steady, calm upper body while practicing basic rhythmic footwork."
+  },
+  "claims": [
+   {
+    "text": "The hornpipe is any of several dance forms and their associated tunes, played and danced in Great Britain and Ireland and elsewhere from the 16th century until the present day.",
+    "source": "https://en.wikipedia.org/wiki/Hornpipe"
+   },
+   {
+    "text": "In a 1609 pamphlet titled Old Meg of Hereford-shire, the hornpipe dance is described as a product of Lancashire.",
+    "source": "https://en.wikipedia.org/wiki/Hornpipe"
+   },
+   {
+    "text": "One dance historian described the posture as a demonstration of the English spirit, 'The upper part of the body is kept in a state of calm repose, while the lower limbs are executing the most complicated, rapid, and difficult move-ments.'",
+    "source": "https://en.wikipedia.org/wiki/Hornpipe"
+   },
+   {
+    "text": "An Coimisiún Le Rincí Gaelacha requires a minimum tempo in competition of 76 beats per minute, and the standard tempo is 113 bpm.",
+    "source": "https://en.wikipedia.org/wiki/Hornpipe"
+   },
+   {
+    "text": "In 1776, John Hawkins explained, 'The measure of the Hornpipe is triple time of six crotchets in a bar, four whereof are to be beat with a down, and two with an up hand.'",
+    "source": "https://en.wikipedia.org/wiki/Hornpipe"
+   },
+   {
+    "text": "The hornpipe is a traditional English dance piece in a lively tempo, originally noted in 3/2 time.",
+    "source": "https://de.wikipedia.org/wiki/Hornpipe_(Tanz)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:The Hornpipe by Andries Dirksz Both.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Hornpipe_by_Andries_Dirksz_Both.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Hornpipe_by_Andries_Dirksz_Both.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 570,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Andries Both",
+    "description": "The Hornpipe by Andries Dirksz Both, oil on copper, 12¾ x 17½ in. (32.39 cm x 44.45 cm), Crocker Art Museum",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Hornpipe_by_Andries_Dirksz_Both.jpg",
+    "attribution": "Andries Both / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Grown Gentlemen taught to Dance (BM 1892,0714.725).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Grown_Gentlemen_taught_to_Dance_%28BM_1892%2C0714.725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Grown_Gentlemen_taught_to_Dance_%28BM_1892%2C0714.725%29.jpg/1280px-Grown_Gentlemen_taught_to_Dance_%28BM_1892%2C0714.725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1929,
+    "height": 2500,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Print made by: John Goldar\n\nAfter: John Collet\nPublished by: Thomas Bradford",
+    "description": "A satire on pretensions to be fashionable showing an ungainly young man being instructed in dancing by a lithe fashionable teacher, who had curl papers in his hair, one of which is lettered “Newton” and another “Locke on Understanding” and who holds his pupil by the hand, while pointing to his own feet. The pupil has a handkerchief in his pocket and a paper lettered “The Lads a Dunce”. A violinist",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGrown_Gentlemen_taught_to_Dance_%28BM_1892%2C0714.725%29.jpg",
+    "attribution": "Print made by: John Goldar\n\nAfter: John Collet\nPublished by: Thomas Bradford / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:\"The Richmond\" hornpipe notation.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/%22The_Richmond%22_hornpipe_notation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/%22The_Richmond%22_hornpipe_notation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 650,
+    "height": 904,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Trumpetrep",
+    "description": "\"The Richmond\" hornpipe notation",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22The_Richmond%22_hornpipe_notation.png",
+    "attribution": "Trumpetrep / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific pedagogical methods for teaching the hornpipe to beginners beyond general posture.",
+   "Detailed descriptions of the 'round dance' steps from the 15th/16th century.",
+   "More extensive documentation on the specific 'sailor's hornpipe' choreography beyond the general persona."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "113",
+   "meter": "4/4 or 3/2",
+   "rhythm_pattern": "Even rhythm or syncopated, depending on the historical period.",
+   "instruments": [
+    "Fiddle",
+    "Concertina",
+    "Wind instruments"
+   ],
+   "vocal_style": "Not applicable",
+   "musical_form": "Two-part structure with repetitions",
+   "mood_keywords": [
+    "lively",
+    "cheerful",
+    "rhythmic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "The College Hornpipe",
+     "artist": "Traditional"
+    }
+   ],
+   "sound_description": "Lively and rhythmic, often featuring a distinct, percussive quality. The melody is typically upbeat, with clear divisions that allow for variation."
+  },
+  "movement_profile": {
+   "posture": "Upright and calm, with arms often folded across the chest.",
+   "footwork": "Rapid, percussive steps using hard shoes to emphasize the beat.",
+   "arms_and_hands": "Folded across the chest or held at the sides.",
+   "hips_and_torso": "Torso remains still and calm while the legs perform complex movements.",
+   "formation_and_space": "Solo, couples, or rounds.",
+   "partnering": "Couples perform turns and hand-swings.",
+   "tempo_feel": "Lively and energetic.",
+   "signature_moves": [
+    {
+     "name": "Hard shoe tapping",
+     "description": "Percussive footwork used to mark the rhythm."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Excessive upper body movement."
+  },
+  "episode_brief": {
+   "title_hook": "The Sailor's Step: Unlocking the Hornpipe",
+   "logline": "Discover the history and technique of the hornpipe, from 16th-century folk roots to the competitive stage.",
+   "beats": [
+    "Introduction to the hornpipe as a 16th-century folk dance.",
+    "The connection between the dance and the pib-corn instrument.",
+    "The sailor's hornpipe: exercise and life at sea.",
+    "Baroque influence: Handel and Purcell's compositions.",
+    "The evolution of meter: from 3/2 to 4/4.",
+    "Modern competition: the hard-shoe technique.",
+    "Demonstration of basic posture and footwork."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the calm upper body posture.",
+     "drills": [
+      "Standing still with folded arms.",
+      "Simple rhythmic tapping."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Hard shoes",
+    "Sailor attire",
+    "Historical manuscripts"
+   ],
+   "instructor_persona": "A knowledgeable folk dance historian or competitive Irish dance instructor.",
+   "music_cue": "A lively 4/4 hornpipe tune played on a fiddle."
+  },
+  "connections": [
+   {
+    "name": "Jig",
+    "relation": "shares_music",
+    "note": "Both are traditional dances often associated with similar musical structures."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the footwork while seated, focusing on rhythmic tapping.",
+    "standing_version": "Use a chair for balance while practicing the footwork.",
+    "tempo_and_range": "Reduced tempo to ensure comfort.",
+    "counts": "Simplified 4/4 counts.",
+    "avoid": [
+     "Jumps",
+     "Rapid turns"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythmic tapping game mimicking the sailor's hornpipe.",
+    "duration_minutes": "5",
+    "counts": "Simple 4-count patterns.",
+    "avoid": [
+     "Complex footwork"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-21T20:38:06Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
+ },
+ "lessons": [
+  {
+   "youtube_id": "OmBvXai_c9Y",
+   "url": "https://www.youtube.com/watch?v=OmBvXai_c9Y",
+   "title": "Advanced Hornpipe Tutorial ☘️ Learn Irish Dance Tricks & Steps",
+   "channel": "Tyler Schwartz Dance",
+   "analysed_on": "2026-12-21",
+   "level": "advanced",
+   "language": "English",
+   "counting_scheme": "8-2-3 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces the tutorial on an advanced hornpipe step."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "context",
+     "note": "Instructor explains why he is wearing soft shoes instead of hard shoes for the tutorial."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "Breakdown of the hornpipe step starting from the eighth bar."
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of the fast toe trick."
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "breakdown",
+     "note": "Explanation of the side extension and drum pullback."
+    },
+    {
+     "t": "6:20",
+     "seconds": 380,
+     "segment": "breakdown",
+     "note": "Refining the 360 turn and final drum walk."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Held compressed fast treble",
+     "counts": "8-2-3",
+     "description": "Back foot comes down for a held, compressed fast treble into a tip hop toe."
+    },
+    {
+     "name": "Fast toe trick",
+     "counts": "and-a",
+     "description": "Hopping and striking toes rapidly with a finessed rhythm."
+    },
+    {
+     "name": "Drum pullback",
+     "counts": "1-2-3-4",
+     "description": "Scooping in and immediately stepping to the side, picking up the front tap."
+    }
+   ],
+   "cues": [
+    "8-2-3",
+    "Down, treble and tip and toe",
+    "Push off the start of it",
+    "Swing, then switch feet"
+   ],
+   "images": [
+    "In the air you're throwing your feet as hard as you can",
+    "Like a hopping toe-toe-toe-toe",
+    "Squish the bug and drop a heel"
+   ],
+   "common_mistakes": [
+    "Walking the drop heel too pedestrian-like instead of digging the toe and heel hard into the floor",
+    "Letting the body run off without keeping it over the rhythm"
+   ],
+   "teacher_style": "The instructor breaks down advanced steps with detailed counts and rhythm explanations, speaking directly to camera before demonstrating footwork up close. He maintains an encouraging and precise tone, highlighting technique nuances like weight distribution and softness.",
+   "distinctive_method": "Breaking down the transition from the quietest brush-back to the sharpest accents to help separate the rhythm from the rest of the trick.",
+   "what_works": [
+    "Clear close-up camera angles on the feet",
+    "Detailed verbal breakdowns of the rhythm and weight changes"
+   ],
+   "what_hinders": [
+    "Advanced pace and complex terminology might be hard for beginners to follow"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 59,
+     "topic": "teaching",
+     "observation": "Instructor speaking to the camera explaining the context of the tutorial.",
+     "viewpoint": "front",
+     "cannot_infer": "footwork",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 148,
+     "end_s": 205,
+     "topic": "movement",
+     "observation": "Close-up on instructor's feet demonstrating the fast treble and toe-hop.",
+     "viewpoint": "back",
+     "cannot_infer": "exact subtle weight transfers in soft shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 427,
+     "end_s": 450,
+     "topic": "movement",
+     "observation": "Close-up on instructor's feet showing the gradual side motion and drum pullback.",
+     "viewpoint": "back",
+     "cannot_infer": "upper body posture during fast footwork",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/hornpipe.json"
+ },
+ "fingerprint": "07ad936a3a665280",
+ "updated": "2026-12-21"
 }

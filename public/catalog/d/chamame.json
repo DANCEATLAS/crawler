@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chamame",
  "name": "Chamamé",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -96,6 +96,19 @@
    "checked_at": "2026-11-07T17:39:38Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "zUOtdTZbgzQ",
+    "title": "\"Cómo bailar Chamamé\", por Lourdes Montenegro y Jonathan Roth",
+    "channel": "Cultura",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "schottische-bohemia",
    "tango"
@@ -343,21 +356,173 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "Ohp2t_aubMs",
+   "url": "https://www.youtube.com/watch?v=Ohp2t_aubMs",
+   "title": "Folklore Argentino - Chamamé (Pasos básicos)",
+   "channel": "Matias Gonzalez",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "full_demo",
+     "note": "The couple performs a short sequence of the dance."
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic step into three movements."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "slow_practice",
+     "note": "The teacher practices the basic step with increasing speed."
+    },
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "other",
+     "note": "The teacher demonstrates moving forward and backward."
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "other",
+     "note": "The teacher demonstrates turning in place."
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "other",
+     "note": "The teacher demonstrates turning in both roles."
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "other",
+     "note": "The teacher demonstrates a turn for the lady."
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "other",
+     "note": "The teacher demonstrates the zapateo."
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "other",
+     "note": "The teacher explains the embrace position for both partners."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico",
+     "counts": "1-2-3",
+     "description": "A three-movement step involving opening the left foot, closing the right foot, and lifting the left foot."
+    },
+    {
+     "name": "Zapateo",
+     "counts": "1-2-3",
+     "description": "A rhythmic footwork pattern performed by both partners."
+    }
+   ],
+   "cues": [
+    "Apertura pie izquierdo",
+    "Junto pie derecho",
+    "Levanto levemente el pie izquierdo"
+   ],
+   "safety": [
+    "Primero debemos doblar ligeramente las rodillas"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for basic Chamamé movements. He demonstrates the steps with a partner, emphasizing the importance of improvisation and musicality.",
+   "distinctive_method": "The teacher emphasizes that there is no fixed choreography for the Chamamé, encouraging couples to improvise their movements according to the music.",
+   "what_works": [
+    "The teacher breaks down the steps into simple, numbered movements.",
+    "The teacher provides clear, concise instructions for each step."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the steps.",
+    "The teacher does not provide enough repetition for each step."
+   ],
+   "evidence": [
+    {
+     "start_s": 18,
+     "end_s": 32,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step, breaking it down into three distinct movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher demonstrates moving forward and backward while maintaining the basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 67,
+     "topic": "movement",
+     "observation": "The teacher demonstrates turning in place while maintaining the basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 111,
+     "end_s": 122,
+     "topic": "movement",
+     "observation": "The teacher demonstrates turning in both roles.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 125,
+     "end_s": 134,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a turn for the lady while the gentleman maintains the basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 147,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the zapateo.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "zUOtdTZbgzQ",
    "url": "https://www.youtube.com/watch?v=zUOtdTZbgzQ",
@@ -513,6 +678,6 @@
   "polished": false,
   "file": "episodes/chamame.json"
  },
- "fingerprint": "2c630788bf40195d",
- "updated": "2026-12-20"
+ "fingerprint": "213640dc0c55f39a",
+ "updated": "2026-12-21"
 }

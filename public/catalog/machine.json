@@ -1,35 +1,29 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-21T04:16:52Z",
+ "generated_at": "2026-12-21T22:14:56Z",
  "last_night": {
-  "date": "2026-12-20",
-  "started": "2026-12-20T15:17:53Z",
-  "finished": "2026-12-20T17:56:28Z",
-  "minutes": 159,
-  "questions": 531,
-  "unanswered": 4,
-  "stages": 43,
+  "date": "2026-12-21",
+  "started": "2026-12-21T19:10:05Z",
+  "finished": "2026-12-21T22:14:54Z",
+  "minutes": 185,
+  "questions": 440,
+  "unanswered": 11,
+  "stages": 20,
   "errors": [],
   "trouble": [
-   "pairs: model trouble: waited_seconds 134, overloaded 3, model_gone 1",
-   "research: model trouble: overloaded 12, day_quota_used_up 5, timeout_or_network 3, unusable_answer 3, model_gone 1",
-   "qc: model trouble: waited_seconds 36",
-   "hero_qc: model trouble: waited_seconds 36, overloaded 1",
-   "teaching: model trouble: waited_seconds 87, model_gone 2, rate_limited 1, overloaded 1",
-   "for_whom: model trouble: waited_seconds 51",
-   "pedagogy: model trouble: waited_seconds 41, key_refused 2, model_gone 2, no_model_available 2, unusable_answer 1",
-   "episodes: model trouble: overloaded 1",
-   "witness: model trouble: unusable_answer 1, model_gone 1"
+   "crawl: tut stop: five searches in a row broke or gave nothing; the rest wait for tomorrow",
+   "pairs: model trouble: waited_seconds 264, overloaded 6, model_gone 1",
+   "research: model trouble: waited_seconds 45, overloaded 36, day_quota_used_up 5, model_gone 2, unusable_answer 1",
+   "qc: model trouble: waited_seconds 203, overloaded 8, timeout_or_network 3, model_gone 2",
+   "hero_qc: model trouble: waited_seconds 45, overloaded 5, model_gone 2, timeout_or_network 1",
+   "teaching: model trouble: waited_seconds 45, overloaded 5, model_gone 2, timeout_or_network 2",
+   "craft: model trouble: waited_seconds 42, overloaded 1, model_gone 1",
+   "for_whom: model trouble: waited_seconds 149, overloaded 4, model_gone 1",
+   "pedagogy: model trouble: waited_seconds 16, overloaded 10, unusable_answer 2, model_gone 2, key_refused 2, no_model_available 2, timeout_or_network 1",
+   "footage: model trouble: overloaded 2"
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-15",
-   "minutes": 139,
-   "questions": 621,
-   "unanswered": 1,
-   "errors": 0
-  },
   {
    "date": "2026-12-15",
    "minutes": 67,
@@ -78,18 +72,25 @@
    "questions": 531,
    "unanswered": 4,
    "errors": 0
+  },
+  {
+   "date": "2026-12-21",
+   "minutes": 185,
+   "questions": 440,
+   "unanswered": 11,
+   "errors": 0
   }
  ],
  "counts": {
-  "listed": 1841,
-  "researched": 1612,
-  "published": 1434,
-  "active_ready": 221,
-  "one_short": 273,
-  "two_short": 170,
-  "three_to_five_short": 258,
-  "story_ready_teaching_withheld": 207,
-  "lessons_studied": 1089,
+  "listed": 1857,
+  "researched": 1653,
+  "published": 1469,
+  "active_ready": 228,
+  "one_short": 276,
+  "two_short": 174,
+  "three_to_five_short": 270,
+  "story_ready_teaching_withheld": 213,
+  "lessons_studied": 1141,
   "performances_observed": 1020
  },
  "line": [
@@ -380,81 +381,90 @@
    "active_ready": 221,
    "lessons_studied": 1089,
    "performances_observed": 1020
+  },
+  {
+   "date": "2026-12-21",
+   "listed": 1857,
+   "researched": 1653,
+   "published": 1469,
+   "active_ready": 228,
+   "lessons_studied": 1141,
+   "performances_observed": 1020
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 20.0,
-   "published": 33.8,
-   "active_ready": 6.4
+   "listed": 21.0,
+   "published": 34.4,
+   "active_ready": 6.3
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 671
+   "profiles": 684
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 378
+   "profiles": 387
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 285
+   "profiles": 291
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 259
+   "profiles": 271
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 228
+   "profiles": 225
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 197
+   "profiles": 200
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 172
+   "profiles": 175
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 154
+   "profiles": 160
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 147
+   "profiles": 150
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 145
+   "profiles": 147
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 121
+   "profiles": 126
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 104
+   "profiles": 105
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 66
+   "profiles": 68
   },
   {
    "key": "status",
@@ -521,16 +531,6 @@
    ],
    "need_keys": [
     "footwork_counts"
-   ]
-  },
-  {
-   "slug": "allemande",
-   "name": "Allemande",
-   "needs": [
-    "a hero video that passed the vision check"
-   ],
-   "need_keys": [
-    "hero_video"
    ]
   },
   {
@@ -862,6 +862,16 @@
    "need_keys": [
     "study_video"
    ]
+  },
+  {
+   "slug": "capoeira",
+   "name": "Capoeira",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
   }
  ],
  "owner": {
@@ -871,57 +881,57 @@
  },
  "study": {
   "topics": 144,
-  "topics_read": 124,
+  "topics_read": 127,
   "first": {
    "topics": 78,
-   "read": 61
+   "read": 64
   },
   "next": [
-   "mentoring",
-   "peer_tutoring_of_movement",
-   "life_skills_that_transfer",
-   "movement_direction",
-   "laban_movement_analysis",
-   "emotion_in_the_body"
+   "non_dancers_learning_to_move",
+   "dance_and_its_music_together",
+   "learning_in_the_first_language",
+   "mouth_music_for_dancing",
+   "music_with_a_part_left_out",
+   "how_a_talk_with_a_machine_is_begun"
   ],
-  "papers_read": 75,
-  "lessons_studied": 409,
-  "teachers_studied": 378,
-  "findings_checked": 571,
+  "papers_read": 78,
+  "lessons_studied": 417,
+  "teachers_studied": 386,
+  "findings_checked": 585,
   "practices": 43,
   "practices_in_dna": 39
  },
  "last_crawl": {
-  "at": "2026-12-20T14:36:21Z",
+  "at": "2026-12-21T17:53:43Z",
   "hero": {
-   "to_try": 43,
-   "tried": 43,
-   "found": 34,
-   "once_more_under_the_new_search": 11,
+   "to_try": 30,
+   "tried": 30,
+   "found": 24,
+   "once_more_under_the_new_search": 0,
    "still_waiting_for_it": 0,
-   "looked_for_with_a_name_in_its_own_language": 18,
-   "found_as_a_small_film": 17,
+   "looked_for_with_a_name_in_its_own_language": 15,
+   "found_as_a_small_film": 6,
    "videos_left_out_by_reason": {
+    "its title and description do not name the dance": 108,
+    "fewer than 5 likes": 12,
+    "a music video, a song or a film": 20,
     "too short or too long": 2,
-    "its title and description do not name the dance": 296,
-    "a music video, a song or a film": 26,
-    "few likes or no comments, and its title does not name the dance": 3,
-    "fewer than 5 likes": 6,
-    "may not be shown inside a page": 2,
-    "few likes for its views": 3
+    "few likes for its views": 2
    }
   },
   "lessons": {
-   "due": 46,
-   "looked_at": 46,
-   "found": 36,
-   "second_looks": 25,
-   "one_more_lesson": 12,
+   "due": 37,
+   "looked_at": 12,
+   "found": 6,
+   "second_looks": 11,
+   "one_more_lesson": 3,
    "without_a_wider_articles_names": 0
   },
   "viral": {
    "found": 0
   },
-  "stops": []
+  "stops": [
+   "tut stop: five searches in a row broke or gave nothing; the rest wait for tomorrow"
+  ]
  }
 }

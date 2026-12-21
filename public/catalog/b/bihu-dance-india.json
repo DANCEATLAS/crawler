@@ -217,6 +217,16 @@
   },
   "near": [
    {
+    "slug": "kummi-tamil-nadu",
+    "name": "Kummi",
+    "ready": true,
+    "why": [
+     "same country",
+     "same family of dances",
+     "same meter"
+    ]
+   },
+   {
     "slug": "chari-dance",
     "name": "Chari Dance",
     "ready": false,
@@ -239,16 +249,6 @@
    {
     "slug": "ghoomar-india",
     "name": "Ghoomar",
-    "ready": false,
-    "why": [
-     "same country",
-     "same family of dances",
-     "same meter"
-    ]
-   },
-   {
-    "slug": "kummi-tamil-nadu",
-    "name": "Kummi",
     "ready": false,
     "why": [
      "same country",
@@ -336,11 +336,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "Sway",
+     "second": "Swaying"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -373,10 +377,10 @@
   },
   "counts": {
    "held": 0,
-   "general": 0,
+   "general": 1,
    "otherwise": 0,
    "read": 0,
-   "not_compared": 1,
+   "not_compared": 0,
    "one": 9
   }
  },

@@ -598,92 +598,131 @@
    "url": "https://www.youtube.com/watch?v=wMxEO5_262E",
    "title": "Tribal Fusion Bellydance Choreography class by Olga Meos / Amanati Pythia",
    "channel": "TribalPro",
-   "analysed_on": "2026-11-10",
+   "analysed_on": "2026-12-21",
    "level": "beginner",
    "language": "English, Russian",
-   "counting_scheme": "the teacher does not use a formal counting scheme, instead f",
+   "counting_scheme": "no specific counting scheme used",
    "parts": [
     {
      "t": "0:00",
      "seconds": 0,
      "segment": "intro",
-     "note": "The teacher introduces the class and the music."
+     "note": "Teacher introduces the class and the music artist."
     },
     {
      "t": "1:27",
      "seconds": 87,
      "segment": "warmup",
-     "note": "The teacher leads a warmup focusing on hip and torso movements."
+     "note": "Teacher leads a warmup focusing on hip and torso isolations."
     },
     {
      "t": "2:47",
      "seconds": 167,
      "segment": "breakdown",
-     "note": "The teacher breaks down the snake-like movements of the torso and arms."
+     "note": "Teacher breaks down torso and chest movements."
     },
     {
-     "t": "4:30",
-     "seconds": 270,
+     "t": "3:36",
+     "seconds": 216,
      "segment": "breakdown",
-     "note": "The teacher explains how to incorporate the legs into the movement."
+     "note": "Teacher breaks down arm movements."
     },
     {
      "t": "6:00",
      "seconds": 360,
      "segment": "breakdown",
-     "note": "The teacher demonstrates how to use the fingers and arms to create a wave-like effect."
+     "note": "Teacher breaks down hand and finger movements."
+    },
+    {
+     "t": "7:38",
+     "seconds": 458,
+     "segment": "breakdown",
+     "note": "Teacher breaks down elbow movements."
     }
    ],
    "steps": [
     {
-     "name": "Hip shifts",
-     "description": "Shifting the hips in different directions to create a groove."
+     "name": "hip isolations",
+     "description": "moving hips in different directions"
     },
     {
-     "name": "Torso snake",
-     "description": "A fluid, wave-like movement of the torso."
+     "name": "torso/chest undulations",
+     "description": "creating a figure-eight movement with the chest"
     },
     {
-     "name": "Arm snake",
-     "description": "A fluid, wave-like movement of the arms."
+     "name": "arm movements",
+     "description": "fluid, snake-like arm movements"
     },
     {
-     "name": "Finger wave",
-     "description": "A wave-like movement of the fingers and arms."
+     "name": "hand/finger movements",
+     "description": "soft, wave-like hand movements"
+    },
+    {
+     "name": "elbow movements",
+     "description": "drawing shapes with the elbows"
     }
    ],
    "cues": [
-    "Make a little bit space between feet",
-    "Try to find some groove",
-    "Keep the water inside",
-    "Make it easy",
-    "Try to make the shift",
-    "Make some groovy in your chest",
-    "Try to find in your spine",
-    "Make the snake finish on your arms"
+    "make a little bit space between feet",
+    "feel it moving inside your torso",
+    "let it go",
+    "make the plie"
    ],
    "images": [
-    "hips and pelvic is the bowl",
-    "keep the water inside",
+    "hips and pelvis in a bowl",
     "drawing the figure eight outside",
-    "snake which is traveling in your body",
+    "snake traveling in your body",
     "paints on your elbows"
    ],
    "common_mistakes": [
-    "Trying to copy the teacher exactly instead of feeling the movement"
+    "trying to copy the teacher exactly"
    ],
    "safety": [
-    "No yoga blocks or mats needed"
+    "no yoga blocks or mats needed"
    ],
-   "teacher_style": "The teacher explains the movements in both English and Russian, alternating between the two languages. She focuses on the feeling of the movement, using imagery to help students understand the flow and quality of the dance.",
+   "teacher_style": "The teacher uses a friendly and encouraging tone, frequently switching between English and Russian to explain movements. She emphasizes feeling the dance and encourages students to explore their own style rather than strictly imitating her.",
+   "distinctive_method": "The teacher encourages students to avoid imitating her exactly and instead focus on feeling the movement within their own bodies.",
    "what_works": [
-    "The teacher's use of imagery and focus on the feeling of the movement makes it easy to understand.",
-    "The breakdown of the movements into smaller, more manageable parts is helpful."
+    "clear verbal explanations",
+    "demonstrations in a mirror",
+    "encouraging tone"
    ],
    "what_hinders": [
-    "The lack of a formal counting scheme might make it difficult for some students to keep track of the rhythm."
+    "lack of specific counts",
+    "frequent language switching might be distracting for some"
+   ],
+   "evidence": [
+    {
+     "start_s": 140,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "Teacher demonstrates hip isolations by moving her hips in different directions while keeping her feet planted.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 247,
+     "end_s": 257,
+     "topic": "movement",
+     "observation": "Teacher demonstrates torso undulations by creating a figure-eight movement with her chest.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 336,
+     "end_s": 346,
+     "topic": "movement",
+     "observation": "Teacher demonstrates fluid, snake-like arm movements.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -749,6 +788,6 @@
   "polished": false,
   "file": "episodes/tribal-fusion-belly-dance.json"
  },
- "fingerprint": "8b5f99518f58bb7c",
- "updated": "2026-12-19"
+ "fingerprint": "8a483e5d1c5f7bab",
+ "updated": "2026-12-21"
 }

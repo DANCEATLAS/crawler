@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-20T17:56:28Z_
+_Generated 2026-12-21T22:47:34Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -88,6 +88,8 @@ _Generated 2026-12-20T17:56:28Z_
 | taarab-tanzania | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | egungun-nigeria | reject | 9.7 | insight_concrete, judge_score=9.7, not_a_dance, sacred |  |
 | tonada-chilena | reject | 9.7 | judge_score=9.7, not_a_dance |  |
+| doina | reject | 9.7 | judge_score=9.7, not_a_dance |  |
+| guarania | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -145,6 +147,7 @@ _Generated 2026-12-20T17:56:28Z_
 | you-got-served | reject | 9.35 | judge_score=9.35, not_a_dance |  |
 | winster-guisers | reject | 9.35 | sections_filled, sacred_handled, judge_score=9.35, not_a_dance, sacred |  |
 | pee-wee-s-big-adventure | reject | 9.35 | judge_score=9.35, doubts=1, not_a_dance |  |
+| nyahbinghi | reject | 9.35 | banned_phrasing, judge_score=9.35, not_a_dance, sacred |  |
 | postmodern-dance | reject | 9.3 | insight_concrete, judge_score=9.3, not_a_dance |  |
 | austrian-folk-dance | reject | 9.3 | judge_score=9.3, not_a_dance |  |
 | tyrolienne | reject | 9.3 | sections_filled, judge_score=9.3, not_a_dance |  |
@@ -300,9 +303,6 @@ _Generated 2026-12-20T17:56:28Z_
 | index-of-dance-articles | reject | 8.65 | country, judge_score=8.65, not_a_dance |  |
 | israelis | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | jewish | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
-| karnataka | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
-| levant | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance |  |
-| malaysia | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

@@ -1,6 +1,6 @@
 # Xaxado — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step laterally to the right side with the right foot.
 NARRATION: Drag the left foot across the floor toward the right foot, producing an audible scraping sound.
-NARRATION: Count it: .
+NARRATION: Count it: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -116,9 +116,10 @@ NARRATION: Step 1: Step laterally to the right side with the right foot.
 NARRATION: Step 2: Drag the left foot across the floor toward the right foot, producing an audible scraping sound.
 NARRATION: Footwork from the sources: Lateral step with the right foot followed by a dragging slide of the left foot along the ground.
 NARRATION: Drill: Practice right-foot lateral step in place.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ground the step with a firm rhythmic posture or downward strike of a prop simulating a rifle butt.
@@ -126,6 +127,7 @@ NARRATION: Step 4: Advance along the circular path or single file line while mai
 NARRATION: Drill: Add the trailing drag of the left foot to produce an audible floor scrape.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +146,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +175,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -184,9 +186,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step laterally to the right side with the right foot.
 NARRATION: Step 2: Drag the left foot across the floor toward the right foot, producing an audible scraping sound.
 NARRATION: Drill: Follow a leader in single file (fila indiana) maintaining uniform step spacing.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ground the step with a firm rhythmic posture or downward strike of a prop simulating a rifle butt.
@@ -197,6 +200,7 @@ NARRATION: Drill: Transition file into a closed circle while sustaining the late
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,7 +219,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle or Indian file (fila indiana), advancing in a directional path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -244,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -255,9 +259,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Ground the step with a firm rhythmic posture or downward strike of a prop simulating a rifle butt.
 NARRATION: Step 2: Advance along the circular path or single file line while maintaining the lateral-slide pattern.
 NARRATION: Drill: Hold a simulated staff or prop upright while stepping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Arraste lateral: Lateral step of the right foot followed by a dragging slide of the left foot creating a scraping sound.
@@ -266,6 +271,7 @@ NARRATION: Drill: Strike the prop butt against the floor in unison with the righ
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,7 +290,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle or Indian file (fila indiana), advancing in a directional path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -321,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher does not use a formal counting scheme, but rathe
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: xaxado batido com p direito; xaxado batido com p esquerdo; trocando de ps; corta-jaca; meia-lua com a direita; miudinho; traz adiante
 
 Sources (3): https://en.wikipedia.org/wiki/Xaxado; https://www.wikidata.org/wiki/Q3570841; https://pt.wikipedia.org/wiki/Xaxado

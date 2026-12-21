@@ -1,24 +1,65 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "Solo, or rare circle/semicircle",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "masculine"
+      ],
+      "musical_form": "verbunkos musical style",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
     "teaching": {
       "basic_steps": [
-        "Start in a proud, upright stance",
-        "Execute rhythmic stamps to establish the beat",
-        "Incorporate leg-slaps (slapping the thigh or boot) in sync with the music",
-        "Perform heel clicks while jumping or stepping",
-        "Improvise motifs based on the eight-measure musical phrasing"
+        "not described in sources"
       ],
-      "formation": "Primarily solo; occasionally circle or semicircle",
-      "level_notes": "Requires high physical stamina and a developed sense of rhythm for improvisation.",
-      "rhythm": "Verbunkos style, often with sharp, syncopated accents"
+      "formation": "Solo, or rare circle/semicircle",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "163190ee4ab0a77581f9ea11e474695bc6c8b655d9536e399f5fcde59fca08b4",
+  "fingerprint": "bf8d47e1d2941db128609bd780926cfd4bbddcea7e93efad76aacfcc634810d1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -26,9 +67,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic meters and tempo ranges associated with the verbunkos musical style? Evidence needed: Musicological analysis of the verbunkos style."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,7 +86,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific, non-restricted, public-domain archival recordings of Verbunk available for educational use? Evidence needed: Archival footage from the Hungarian Ethnographic Museum."
     ]
   },
   "id": "atlas:verbunk",
@@ -55,7 +98,26 @@
   ],
   "music_options": [],
   "name": "Verbunk",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "27e99cca9f76e24a",
+      "next_evidence": "Musicological analysis of the verbunkos style.",
+      "question": "What are the specific rhythmic meters and tempo ranges associated with the verbunkos musical style?",
+      "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a music profile that allows for accurate musical recreation."
+    },
+    {
+      "domain": "video",
+      "id": "0d3cb80a2b3e84bd",
+      "next_evidence": "Archival footage from the Hungarian Ethnographic Museum.",
+      "question": "Are there specific, non-restricted, public-domain archival recordings of Verbunk available for educational use?",
+      "source": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide visual references for the dance's movement characteristics."
+    }
+  ],
   "research_file": "research_results/verbunk.json",
   "runtime_active": false,
   "scope": {
@@ -72,6 +134,6 @@
     "https://fr.wikipedia.org/wiki/Danse_hongroise",
     "https://ich.unesco.org/en/RL/00147"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

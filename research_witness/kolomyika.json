@@ -1,0 +1,169 @@
+{
+ "slug": "kolomyika",
+ "version": 4,
+ "fingerprint": "4420991c59124146",
+ "asked_at": "2026-12-21T22:19:04Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kolomyika",
+   "kind": "encyclopedia",
+   "chars": 7827
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kolomeika",
+   "kind": "encyclopedia",
+   "chars": 6732
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kolomyika",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kolomyika",
+   "kind": "encyclopedia",
+   "chars": 5109
+  },
+  {
+   "url": "https://archive.org/details/micro_IA41152724_0036",
+   "kind": "book",
+   "chars": 4310
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The kolomyika is a Hutsul genre combining fast dance and comedic rhymed verses.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The verse consists of two lines of 14 syllables.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Ukrainian National Anthem was written in kolomyika verse.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kolomyika",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'hymne national de l'Ukraine a également été écrit en vers kolomyika."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Volodymyr Shukhevych collected over 8,000 versions in 1905.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kolomyika",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Une collection réalisée par Volodymyr Shukhevych en 1905 en contient plus de 8 000."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Béla Bartók believed the Hungarian swineherd dance derived from the kolomyika.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kolomyika",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En Hongrie, ce type rythmique est associé à la danse du porcher que Bartok croyait dérivée de la kolomyika ukrainienne."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Canada, the dance includes 'tricks' like human pyramids.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a living tradition used at weddings in western Ukraine.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolomyika",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kolomyika",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Dans l'ouest de l'Ukraine, ce sont des danses populaires pour les mariages."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 11,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Kolomeika",
+   "quote": "Se trata de una canción popular de dos versos, en la cual cada verso tiene 14 sílabas con una pausa obligatoria después de la octava sílaba.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Kolomyika",
+   "quote": "Le couplet de style kolomyika de la chanson est syllabique, composé de deux lignes de 14 syllabes (ou de quatre lignes : 8 + 6 + 8 + 6).",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Kolomeika",
+   "quote": "es el momento en que los asistentes con experiencia en danza escénica ejecutan sus “trucos” favoritos —levantamientos, giros, patadas altas, e incluso la formación de pirámides humanas—.",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://pt.wikipedia.org/wiki/Kolomyika",
+   "quote": "quando os participantes com experiência em dança de palco executam seus \"truques\" favoritos, que incluem levantamentos, giros, chutes altos e até mesmo a formação de pirâmides humanas.",
+   "why": "no"
+  },
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Kolomeika",
+   "quote": "Trajeron con ellos la kolomeika, que se mantuvo como baile social en bodas, encuentros y celebraciones religiosas.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

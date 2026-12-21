@@ -23,7 +23,12 @@
     "https://europepmc.org/article/MED/43082686",
     "https://europepmc.org/article/MED/43118836",
     "https://europepmc.org/article/MED/42065978",
-    "https://europepmc.org/article/MED/42775941"
+    "https://europepmc.org/article/MED/42775941",
+    "https://arxiv.org/abs/2612.28024",
+    "https://arxiv.org/abs/2612.26953",
+    "https://arxiv.org/abs/2612.26893",
+    "https://arxiv.org/abs/2612.23561",
+    "https://arxiv.org/abs/2612.19929"
    ],
    "why_people_stay": [
     "https://europepmc.org/article/MED/43148131",
@@ -76,7 +81,7 @@
    ]
   },
   "last_read": {
-   "makers_of_motion": "2026-12-13",
+   "makers_of_motion": "2026-12-21",
    "why_people_stay": "2026-12-14",
    "teaching_with_devices": "2026-12-15",
    "makers_of_music": "2026-12-16",
@@ -86,7 +91,7 @@
    "what_dancing_does": "2026-12-20"
   },
   "read": {
-   "makers_of_motion": 5,
+   "makers_of_motion": 10,
    "why_people_stay": 5,
    "teaching_with_devices": 5,
    "makers_of_music": 5,
@@ -96,7 +101,7 @@
    "what_dancing_does": 5
   },
   "kept": {
-   "makers_of_motion": 2,
+   "makers_of_motion": 6,
    "why_people_stay": 4,
    "teaching_with_devices": 3,
    "makers_of_music": 3,
@@ -457,6 +462,70 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-21",
+    "subject": "makers_of_motion",
+    "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+    "published": "2026-12-17",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2612.28024",
+    "says": "A new model, SeeMo, improves motion-conditioned video generation by 28.9% and 3D motion reconstruction by 6.6% by linking frozen video and motion generators through bidirectional attention.",
+    "touches": "L1.5",
+    "how": "supports",
+    "why": "Enhances the quality and realism of the BDF figure's movement, making it more enjoyable to watch.",
+    "by": {
+     "read": "gemini-3.1-flash-lite",
+     "confirmed": "gemini-3.5-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-21",
+    "subject": "makers_of_motion",
+    "title": "Beyond the Beat: Integrating Lyrics and Music for Emotion and Semantic Aware Dance Generation",
+    "published": "2026-12-16",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2612.26953",
+    "says": "A new framework generates dance sequences by identifying 'motif' keyframes where music, lyrics, and dance resonate, ensuring better semantic and emotional alignment between all three elements.",
+    "touches": "L1.7",
+    "how": "supports",
+    "why": "Improves the synchronization and artistic quality of the dance relative to the music and lyrics.",
+    "by": {
+     "read": "gemini-3.1-flash-lite",
+     "confirmed": "gemini-3.5-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-21",
+    "subject": "makers_of_motion",
+    "title": "From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation",
+    "published": "2026-12-16",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2612.26893",
+    "says": "A perception-guided framework improves motion generation by using feedback from rendered videos to optimize for visual realism and temporal coherence, rather than just 3D motion-space metrics.",
+    "touches": "L1.5",
+    "how": "supports",
+    "why": "Ensures the generated figure moves with higher perceptual quality and naturalness for the learner.",
+    "by": {
+     "read": "gemini-3.1-flash-lite",
+     "confirmed": "gemini-3.5-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-21",
+    "subject": "makers_of_motion",
+    "title": "Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation",
+    "published": "2026-12-15",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2612.23561",
+    "says": "SceneIFO improves scene-aware motion generation by using interaction-feedback optimization to ensure motions respect scene geometry and interaction goals during long-term rollouts.",
+    "touches": "L1.2",
+    "how": "supports",
+    "why": "Helps the figure interact naturally with the room environment, improving the visual experience.",
+    "by": {
+     "read": "gemini-3.1-flash-lite",
+     "confirmed": "gemini-3.5-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -575,8 +644,23 @@
     ],
     "how": "read",
     "kept": 3
+   },
+   {
+    "day": "2026-12-21",
+    "subject": "makers_of_motion",
+    "from_the_second_index": 25,
+    "in_the_index": 50,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 5,
+    "models": [
+     "gemini-3.1-flash-lite",
+     "gemini-3.5-flash-lite"
+    ],
+    "how": "read",
+    "kept": 4
    }
   ],
-  "turn": 8
+  "turn": 9
  }
 }

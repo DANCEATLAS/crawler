@@ -1,13 +1,66 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Carrying symbolic objects like a hatchet or fly-whisk",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circle of women and children around the patient",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A trance-based movement where the patient expresses their illness through dance.",
+          "name": "Dancing the disease"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Interference by sorcerers or the presence of a menstruating woman during a séance."
+    },
+    "music_profile": {
+      "instruments": [
+        "ng'oma yikulu",
+        "mphiningu",
+        "mboza"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "powerful",
+        "therapeutic",
+        "trance-inducing"
+      ],
+      "musical_form": "Dialogue between soloist and chorus",
+      "reference_recordings": [],
+      "rhythm_pattern": "Spirit-specific drum rhythms",
+      "sound_description": "A dialogue-based performance featuring a lead singer and a responding chorus, accompanied by the deep, resonant sound of carved wooden drums that can be heard for several kilometers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Circle formation by chorus",
+        "Rhythmic swaying in response to drum pulse",
+        "Trance-induced expressive movement",
+        "Call-and-response vocalization"
+      ],
+      "formation": "Circle",
+      "level_notes": "not described in sources",
+      "rhythm": "Spirit-specific drum rhythms"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "265cd89911e0bc817c7383422871e3c22e94b3fb3a80d82724d5910b5b8524cf",
+  "fingerprint": "0524e0fa545f4ea06bce79cde37be4afea11bf57d43434182824730f2160c1cd",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +68,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, non-sacred movement sequences that can be documented for educational purposes? Evidence needed: Fieldwork or ethnographic video analysis of secular/entertainment Vimbuza performances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +98,18 @@
   ],
   "music_options": [],
   "name": "Vimbuza",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "26fdbf4d19df7153",
+      "next_evidence": "Fieldwork or ethnographic video analysis of secular/entertainment Vimbuza performances.",
+      "question": "Are there specific, non-sacred movement sequences that can be documented for educational purposes?",
+      "source": "https://ich.unesco.org/en/RL/00158",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources focus on the ritual/sacred aspect, making pedagogical adaptation difficult."
+    }
+  ],
+  "research_file": "research_results/vimbuza.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +120,13 @@
   },
   "slug": "vimbuza",
   "sources": [
-    "https://ich.unesco.org/en/RL/vimbuza-healing-dance-00158",
-    "https://en.wikipedia.org/wiki/Vimbuza"
+    "https://en.wikipedia.org/wiki/Vimbuza",
+    "https://www.wikidata.org/wiki/Q611735",
+    "https://es.wikipedia.org/wiki/Vimbuza",
+    "https://fr.wikipedia.org/wiki/Vimbuza",
+    "https://de.wikipedia.org/wiki/Vimbuza",
+    "https://ich.unesco.org/en/RL/00158"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

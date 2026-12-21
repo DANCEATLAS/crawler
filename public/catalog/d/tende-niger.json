@@ -35,7 +35,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tende_(drum)",
   "wikidata_qid": "Q85805574",
   "unesco": false,
-  "hero_video_youtube_id": "q9q1WSL50Yc",
+  "hero_video_youtube_id": "dDDXI8pvtrY",
+  "video_stack": [
+   {
+    "youtube_id": "dDDXI8pvtrY",
+    "role": "hero",
+    "title": "Global Vision : Africa , Niger-  Tuareg \"Tufat Tende\"",
+    "channel": "globalvisionmovie",
+    "hd": false
+   },
+   {
+    "youtube_id": "2DOKq5DDe9g",
+    "role": "rendition",
+    "title": "🇳🇪 TUAREG AGADEZ TENDE DANCING CELEBRATION SAHARA DESERT AFRICA#touareg #niger #dance #music #africa",
+    "channel": "The Sahara Sahel Nomad Life ⵣ",
+    "hd": false
+   },
+   {
+    "youtube_id": "mkkdjcE62FA",
+    "role": "rendition",
+    "title": "🇳🇪 TUAREG AGADEZ TENDE DANCING SINGING SAHARA DESERT AFRICA #touareg #niger #dance #music #africa",
+    "channel": "The Sahara Sahel Nomad Life ⵣ",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -49,13 +72,12 @@
   "profile_long": "The tende is a central pillar of Tuareg social life, serving as the rhythmic foundation for gatherings in the desert regions of Niger and Mali. The name itself identifies the instrument at the heart of the tradition: a drum fashioned from a wooden mortar typically used for crushing grain. This transformation of a domestic tool into a musical instrument occurs by stretching a goatskin drumhead over the mortar's opening. To achieve the necessary tension, two wooden pestles, each approximately 1.25 meters in length, are used. The skin is rolled around these pestles at either end and then secured with rope. This construction allows for a unique tuning method where the pestles can be adjusted to tighten the skin. Because the dry desert air can cause the goatskin to lose its resonance, performers must periodically moisten the leather, either by applying water to the surface or by keeping water inside the mortar and tilting the instrument to dampen the skin from within.\n\nHistorically, the tende is considered a relatively modern addition to the Tuareg musical landscape compared to more ancient stringed instruments. Documentation of the drum began in the early 20th century, with notable accounts from Francis Rodd in the Aïr region in 1926 and recordings likely made by Laura Boulton in Timbuktu in 1934. Despite its more recent origins, it has become the most frequently played music in the community. Unlike the imzad, which is associated with a more formal and aristocratic tradition, the tende is the music of the people. It requires no specialized professional training to participate, making it a highly inclusive and communal form of expression. The music is almost exclusively the domain of women, who act as the primary instrumentalists and vocalists, leading the gathered crowd in song and rhythm.\n\nThe dance associated with the tende is inseparable from the music and the setting. It is most famously performed during camel festivals, where the relationship between the Tuareg and their livestock is celebrated. In these instances, the rhythm of the tende does not just move the human participants; it is used to guide trained camels. These animals are led to circle the musicians, performing a rhythmic 'dance' that mirrors the cadence of the drum. For the human dancers, the movement is characterized by its communal nature, involving clapping and singing in a call-and-response format. The atmosphere is one of shared celebration, often occurring during naming ceremonies, weddings, or evening social gatherings under the stars.\n\nIn the social hierarchy of Tuareg arts, the tende occupies a space of vibrant, everyday utility. While it may lack the formal prestige of the imzad, its role in maintaining community bonds is unsurpassed. The sight of women seated around the mortar-drum, their hands striking the goatskin while voices rise in unison, is a definitive image of Tuareg cultural endurance. The dance serves as a bridge between the domestic sphere—represented by the mortar and pestle—and the public festival, turning the tools of daily labor into the instruments of collective joy. Whether in the bustling markets of Timbuktu or the remote camps of the Aïr Mountains, the tende remains the essential soundtrack to the Tuareg experience, inviting every member of the community to join the circle.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-12T18:47:40Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-21T21:10:27Z",
    "soft_fail": [
-    "named",
-    "not_talking_head"
+    "hd"
    ]
   }
  },
@@ -229,7 +251,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -257,10 +279,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -274,11 +292,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tende-niger.json"
  },
- "fingerprint": "8a63135b2877fa1b",
- "updated": "2026-12-20"
+ "fingerprint": "86337904bcd6f048",
+ "updated": "2026-12-21"
 }

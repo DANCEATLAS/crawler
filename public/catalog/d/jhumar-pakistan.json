@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "jhumar-pakistan",
  "name": "Jhumar",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PK"
@@ -94,6 +94,17 @@
    ]
   },
   "tutorials": [
+   {
+    "youtube_id": "IK0DTRBztTk",
+    "title": "Jhumar | Easy and Basic Step | How to Learn Bhangra | The Dance Mafia #learnbhangraonline #eaaystep",
+    "channel": "The Dance Mafia",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "8P_mU4T_FWE",
     "title": "Learn Bhangra Dance Online Tutorial For Beginners | Single Jhummar Step By Step | Lesson 3",
@@ -381,15 +392,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
@@ -608,6 +614,142 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "L8WagPVrH1A",
+   "url": "https://www.youtube.com/watch?v=L8WagPVrH1A",
+   "title": "LEARN JHOOMAR | LEARN BHANGRA | BASIC JHOOMAR STEPS | EASY BHANGRA | GURKIRAT SAGGU | PURE BHANGRA",
+   "channel": "Gurkirat Saggu",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Punjabi",
+   "counting_scheme": "1-2-3-and-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance style, Jhoomar, and encourages viewers to subscribe."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "full_demo",
+     "note": "The teacher performs the dance steps to music."
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the leg and hand movements for the first step."
+    },
+    {
+     "t": "2:51",
+     "seconds": 171,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the second step, 'Budha Jhoomar'."
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the third step, 'Tez Taadi Jhoomar'."
+    },
+    {
+     "t": "4:56",
+     "seconds": 296,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the fourth step."
+    },
+    {
+     "t": "5:53",
+     "seconds": 353,
+     "segment": "music_practice",
+     "note": "The teacher performs the full routine to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Jhoomar Step",
+     "counts": "1-2-3-and-4",
+     "description": "A simple step involving leg and hand movements."
+    },
+    {
+     "name": "Budha Jhoomar",
+     "counts": "1-2-3-and-4",
+     "description": "A variation of the basic step with a jump on count 3."
+    },
+    {
+     "name": "Tez Taadi Jhoomar",
+     "counts": "1-2-3-and-4",
+     "description": "A faster version of the basic step."
+    },
+    {
+     "name": "Fourth Step",
+     "counts": "1-2-3-and-4",
+     "description": "A step with distinct hand movements."
+    }
+   ],
+   "cues": [
+    "Left leg starts",
+    "Shoulder movement is important",
+    "Keep expressions good"
+   ],
+   "images": [
+    "Jhoomar is a slow Bhangra"
+   ],
+   "teacher_style": "The teacher is encouraging and friendly, frequently asking viewers to subscribe and share. He breaks down steps clearly, focusing on both leg and hand movements.",
+   "distinctive_method": "The teacher explicitly labels the dance as a 'slow Bhangra' to help viewers understand the rhythm and style.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher demonstrates the steps slowly and clearly."
+   ],
+   "what_hinders": [
+    "The video lacks close-ups of the footwork, making it difficult to see the exact movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 143,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic leg movement, stepping forward and backward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 210,
+     "end_s": 218,
+     "topic": "movement",
+     "observation": "The teacher adds hand movements to the basic leg step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 303,
+     "end_s": 310,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Budha Jhoomar' step with a jump.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 408,
+     "end_s": 415,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Tez Taadi Jhoomar' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -670,6 +812,6 @@
   "polished": false,
   "file": "episodes/jhumar-pakistan.json"
  },
- "fingerprint": "42647eb4f7c7ad7f",
- "updated": "2026-12-20"
+ "fingerprint": "1d898e2f4401f6a5",
+ "updated": "2026-12-21"
 }

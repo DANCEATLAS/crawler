@@ -1,6 +1,6 @@
 # Baladi (Raqs Baladi) — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; two or more connections
 
@@ -79,7 +79,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand with knees softly bent, weight grounded through both feet.
 NARRATION: Execute heavy vertical hip drops by contracting the lateral waist while keeping shoulders level.
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 4-3-2-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 4-3-2-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: Practice standing with soft knees and shifting weight slowly w
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolate pelvic tilts forward and backward in time with the primary drum beats.
@@ -131,7 +131,7 @@ NARRATION: Step 4: Perform small stationary hip shimmies without raising arms hi
 NARRATION: Drill: Clap the Dum-Dum-Tek-Dum-Tek drum beats in tempo.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +143,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, floating lightweight posture, overly high classical arm positions, or wide across-the-floor travels.
+NARRATION: Teachers of this dance warn against: hurt knees
+NARRATION: Teachers of this dance warn against: stiff upper body
+NARRATION: Teachers of this dance warn against: weak ankles
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 107 bpm
@@ -180,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 4-3-2-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,7 +197,7 @@ NARRATION: Drill: Execute single hip drops on beats 1 and 2 of the Masmoudi Sogh
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolate pelvic tilts forward and backward in time with the primary drum beats.
@@ -205,7 +208,7 @@ NARRATION: Drill: Layer a relaxed stationary shimmy over slow accordion melodies
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,13 +220,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, floating lightweight posture, overly high classical arm positions, or wide across-the-floor travels.
+NARRATION: Teachers of this dance warn against: hurt knees
+NARRATION: Teachers of this dance warn against: stiff upper body
+NARRATION: Teachers of this dance warn against: weak ankles
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer maintaining a compact, stationary spatial footprint with minimal stage traversal.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 107 bpm
@@ -254,7 +260,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 4-3-2-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,7 +274,7 @@ NARRATION: Drill: Respond to accordion call-and-response sections with alternati
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Baladi Hip Drop: A heavy vertical drop of one hip accentuating the dominant Dum beat of the tabla.
@@ -277,7 +283,7 @@ NARRATION: Drill: Accelerate movement seamlessly into the fast staccato off-beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,13 +295,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, floating lightweight posture, overly high classical arm positions, or wide across-the-floor travels.
+NARRATION: Teachers of this dance warn against: hurt knees
+NARRATION: Teachers of this dance warn against: stiff upper body
+NARRATION: Teachers of this dance warn against: weak ankles
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer maintaining a compact, stationary spatial footprint with minimal stage traversal.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 107 bpm
@@ -334,9 +343,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 4-3-2-1
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: grow tall; tuck and roll; open and expand; roll it up
+Common mistakes the studied teachers name: hurt knees; stiff upper body; weak ankles
 
 Sources (4): https://en.wikipedia.org/wiki/Baladi; https://www.wikidata.org/wiki/Q804596; https://de.wikipedia.org/wiki/Baladi; https://it.wikipedia.org/wiki/Baladi

@@ -86,9 +86,103 @@
    "formation": "performance",
    "rhythm": "performance",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "OWf7AG1X0zc",
+   "url": "https://www.youtube.com/watch?v=OWf7AG1X0zc",
+   "title": "រៀនរាំចង្វាក់ខ្មែរ ចង្វាក់រាំក្បាច់ How to dance Khmer Traditional Ramkbach",
+   "channel": "Cambodia Technology",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Khmer",
+   "parts": [
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "intro",
+     "note": "The teacher introduces the Rom Kbach dance style."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "full_demo",
+     "note": "A group of students performs the dance."
+    },
+    {
+     "t": "3:51",
+     "seconds": 231,
+     "segment": "intro",
+     "note": "The teacher introduces a variation of the dance."
+    },
+    {
+     "t": "4:37",
+     "seconds": 277,
+     "segment": "full_demo",
+     "note": "The students perform the variation of the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Rom Kbach",
+     "description": "A traditional Khmer dance style involving graceful hand and arm movements."
+    }
+   ],
+   "teacher_style": "The teacher introduces the dance style and provides context for its cultural significance. She then invites students to demonstrate the steps while she provides commentary.",
+   "distinctive_method": "The teacher uses a demonstration-based approach where students perform the dance while she provides context and commentary.",
+   "what_works": [
+    "The video provides a clear demonstration of the dance by a group of students."
+   ],
+   "what_hinders": [
+    "The video lacks a step-by-step breakdown or verbal instructions on how to perform the movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The video begins with text on a blue background introducing the dance style.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 66,
+     "topic": "movement",
+     "observation": "A group of students performs the dance in a line, moving in unison.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 146,
+     "topic": "movement",
+     "observation": "The students perform the dance with specific hand gestures and footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 437,
+     "end_s": 447,
+     "topic": "movement",
+     "observation": "The students perform a variation of the dance with different footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "mE688LgQP_k",
@@ -130,6 +224,6 @@
    }
   }
  ],
- "fingerprint": "cf6ec6bc2c06c778",
- "updated": "2026-11-24"
+ "fingerprint": "d71bbb19f0fd1113",
+ "updated": "2026-12-21"
 }

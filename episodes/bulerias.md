@@ -1,8 +1,8 @@
 # Bulerias — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); posture, arms and hands
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Jerez festero, direct and encouraging, demanding rhythmic precision while inspiring spontaneous expressive daring.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Midnight Circle of Jerez
 NARRATION: This is Bulerias. Late 19th century.
-ON SCREEN: Hero video, first 10 seconds (QUXRbrBqVYM)
+ON SCREEN: Hero video, first 10 seconds (r3JW3RHutkM)
 ON SCREEN: Title card: Bulerias · Spain · Late 19th century
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed at high speed, requiring strict control over t
 NARRATION: Movements require agility and strength in the feet, executing intricate rhythmic patterns using the toe, heel, and ball of the foot.
 NARRATION: Unlike rigidly choreographed long forms, bulerías emphasizes spontaneous improvisation, dynamic rhythmic closures (remates) resolved on beat ten or beat four of the half-cycle, and personal flair.
 NARRATION: Watch for Remate on beat 10, Medio-compas footwork.
-ON SCREEN: Hero video full screen, 30–45 s (QUXRbrBqVYM)
+ON SCREEN: Hero video full screen, 30–45 s (r3JW3RHutkM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Performers form a semicircle; individual dancers take turns stepping into the center to dance a segment.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Bulerías thrives in intimate flamenco juergas, communal parties, and professional tablaos. The classic spatial setting is a semicircle of artists and participants who generate the continuous palmas and jaleo backing the dancer. Stage and festive attire follows general flamenco traditions, though the improvisational social context often involves street clothes or standard performance dress suited for rapid footwork.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'QUXRbrBqVYM', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'r3JW3RHutkM', 'checked_by_vision_model': True, 'title': 'Lucía Benavides pataita por bulerías           #flamenco                         #youtube  #viral'}
 Images: 1 licensed — José García y Ramos / Wikimedia Commons / Public domain (Public domain)
 Footage: Anzonini del Puerto (S 131— S 133) — https://archive.org/details/uwethno-delpuerto1979; EXPOSICION- ANGELITA GÓMEZ- BAILE Y MAGISTERIO — https://archive.org/details/EXPOSICION_ANGELITA_GOMEZ-BAILE_Y_MAGISTERIO; Montalvo Cuadro Flamenco - Bulerías homenaje a Tomatito guitarra (extrait) — https://archive.org/details/tcftv1qc-Montalvo_Cuadro_Flamenco_Bulerias_homenaje_a_Tomatito_guitarra_extrait; Pepe Torres - Baile por Bulerías — https://archive.org/details/secuencia-01_20231110; File:La Argentinita - Bulerias ca. 1930 (guitarra Manolo de Huelva).webm — https://upload.wikimedia.org/wikipedia/commons/0/0a/La_Argentinita_-_Bulerias_ca._1930_%28guitarra_Manolo_de_Huelva%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: The semicircle of clapping hands in soft lamplight, Close-up of boots striking wooden floorboards with heel and toe, Guitarist's fingers executing rapid rasgueados in A-Phrygian position
@@ -333,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
+Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
 Counting: count the 12/8 or alternating 6/8 and 3/4 hemiola bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs

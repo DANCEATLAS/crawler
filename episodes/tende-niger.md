@@ -1,8 +1,8 @@
 # Tende — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected Tuareg woman elder who leads the singing and drum preparation.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drum of the Desert Mortar
 NARRATION: This is Tende. 20th century to present.
-ON SCREEN: Hero video, first 10 seconds (q9q1WSL50Yc)
+ON SCREEN: Hero video, first 10 seconds (dDDXI8pvtrY)
 ON SCREEN: Title card: Tende · Niger · 20th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is a communal activity involving singing, hand-clapping, an
 NARRATION: While specific footwork for human dancers is not detailed in the primary sources, the dance is noted for its inclusivity and lack of specialized skill requirements.
 NARRATION: A unique feature of the tradition is the participation of camels; during festivals, riders guide their camels to circle the musicians, with the animals performing rhythmic steps in time with the mortar-drum's beat.
 NARRATION: Watch for Camel circling.
-ON SCREEN: Hero video full screen, 30–45 s (q9q1WSL50Yc)
+ON SCREEN: Hero video full screen, 30–45 s (dDDXI8pvtrY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular gathering around the musicians; camels circling the perimeter
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -311,7 +311,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'q9q1WSL50Yc', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'dDDXI8pvtrY', 'checked_by_vision_model': True, 'title': 'Global Vision : Africa , Niger-  Tuareg "Tufat Tende"'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The wooden mortar and pestles, Water being splashed on goatskin, Indigo-veiled riders on camels, The circular formation of the crowd
@@ -321,7 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
+Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs

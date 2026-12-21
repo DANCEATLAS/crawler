@@ -5,8 +5,8 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 9,
+  "held": 1,
+  "one_witness": 8,
   "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
@@ -68,22 +68,47 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
-     "step": "pas simple",
-     "counts": "1-2-3-4-5-6",
-     "teacher": "The Creative Contessa",
-     "lesson": "Q6cI7eg5eCc"
+     "step": "Révérence (R)",
+     "counts": "r",
+     "teacher": "Eva Orlich",
+     "lesson": "6WAlRVym8hc"
     },
     {
-     "step": "double",
+     "step": "Branle (b)",
+     "counts": "b",
+     "teacher": "Eva Orlich",
+     "lesson": "6WAlRVym8hc"
+    },
+    {
+     "step": "Pas simple (ss)",
+     "counts": "ss",
+     "teacher": "Eva Orlich",
+     "lesson": "6WAlRVym8hc"
+    },
+    {
+     "step": "Démarche (d)",
+     "counts": "d",
+     "teacher": "Eva Orlich",
+     "lesson": "6WAlRVym8hc"
+    },
+    {
+     "step": "Double (d)",
+     "counts": "d",
+     "teacher": "Eva Orlich",
+     "lesson": "6WAlRVym8hc"
+    },
+    {
+     "step": "pas simple",
      "counts": "1-2-3-4-5-6",
      "teacher": "The Creative Contessa",
      "lesson": "Q6cI7eg5eCc"
     }
    ],
    "witnesses": [
+    "the teacher Eva Orlich, in a filmed lesson",
     "the teacher The Creative Contessa, in a filmed lesson"
    ]
   },
@@ -143,6 +168,22 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Doppel vorwärts",
+     "teachers": 1
+    },
+    {
+     "call": "Schritt links",
+     "teachers": 1
+    },
+    {
+     "call": "Schritt rechts",
+     "teachers": 1
+    },
+    {
+     "call": "Schritt schräg zurück",
+     "teachers": 1
+    },
+    {
      "call": "step, step, step",
      "teachers": 1
     }
@@ -173,5 +214,5 @@
   "the_tradition_is_named": "France, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-21"
 }

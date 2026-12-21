@@ -1,6 +1,6 @@
 # Tondero — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -125,7 +125,7 @@ NARRATION: Step 1: Barefoot stance with weight slightly forward
 NARRATION: Step 2: Handkerchief held high in the right hand to mimic a bird's wing
 NARRATION: Footwork from the sources: Stumps and zapateos inspired by Romani bulerías; steps mimic the scratching of a rooster or the trot of a mule.
 NARRATION: Drill: Clap the 'Ton-Ton-Tun' pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
@@ -149,6 +149,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.
+NARRATION: Teachers of this dance warn against: hacer joroba
+NARRATION: Teachers of this dance warn against: separar mucho los pies
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs.
 MUSIC: silence
@@ -197,7 +199,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The 'fuga'—rapid, small steps with increased intensity
 NARRATION: Drill: Circular walking patterns
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
@@ -222,6 +224,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.
+NARRATION: Teachers of this dance warn against: hacer joroba
+NARRATION: Teachers of this dance warn against: separar mucho los pies
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs.
 MUSIC: silence
@@ -271,7 +275,7 @@ NEEDS: tempo
 NARRATION: Step 1: Circular pursuit of the partner mimicking a cockfight
 NARRATION: Step 2: The 'fuga'—rapid, small steps with increased intensity
 NARRATION: Drill: Rapid zapateo footwork
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2 1-2 · repetitions: 3
@@ -296,6 +300,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.
+NARRATION: Teachers of this dance warn against: hacer joroba
+NARRATION: Teachers of this dance warn against: separar mucho los pies
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on the handkerchief movements and upper body 'picaresque' gestures while seated. · For children: The 'Cock and Hen' game: children mimic the birds' movements and 'fly' with their handkerchiefs.
 MUSIC: silence
@@ -341,9 +347,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3 / 1-2 1-2
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: cabecezzamente; suavemente; en tres tiempos
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: cabecezzamente; suavemente; en tres tiempos; 1-2; ta-ta-ka-ta-ta; derecha-izquierda; siempre sentados
+Common mistakes the studied teachers name: hacer joroba; separar mucho los pies
 
 Sources (5): https://en.wikipedia.org/wiki/Tondero; https://www.wikidata.org/wiki/Q3531526; https://es.wikipedia.org/wiki/Tondero; https://fr.wikipedia.org/wiki/Tondero; https://it.wikipedia.org/wiki/Tondero

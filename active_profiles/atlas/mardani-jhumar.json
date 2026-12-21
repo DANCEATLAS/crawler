@@ -1,13 +1,71 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding each other's hands; carrying sword and shield.",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circle.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Men hold each other's hands; sometimes accompanied by Nacni (women).",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "mandar",
+        "nagara",
+        "dhak",
+        "shehnai",
+        "bansi"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "masculine energy"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Circular movement while holding hands",
+        "Carrying sword and shield"
+      ],
+      "formation": "Circle",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2ca2dfcb86124eed60bac6be140a367f3a6e7cf17fbc7872db131aa7cae3f34d",
+  "fingerprint": "54a104990077620a19344c9f143fa06f9ae2d8f70330b1e56be6706a708fd9dc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,8 +73,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
@@ -46,7 +103,7 @@
   "music_options": [],
   "name": "Mardani Jhumar",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/mardani-jhumar.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +114,8 @@
   },
   "slug": "mardani-jhumar",
   "sources": [
-    "https://en.wikipedia.org/wiki/Jhumair",
-    "https://www.ezcc-india.org/jharkhand.php"
+    "https://en.wikipedia.org/wiki/Mardani_Jhumar",
+    "https://www.wikidata.org/wiki/Q60742478"
   ],
   "state": "researching",
   "video_evidence": []

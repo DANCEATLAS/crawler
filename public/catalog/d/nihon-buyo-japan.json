@@ -130,6 +130,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "xdPNU6W5V0o",
+    "title": "【日本舞踊のお稽古】第10回 すり足 すぐできる3つの基礎と◯◯で歩くを伝授！  3basics that can be done immediately.",
+    "channel": "上條世乃絵  日本舞踊",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "Sv1pYDb2sUM",
     "title": "Japanese traditional dance Lesson 1",
     "channel": "Channel WA-League",
@@ -607,6 +618,140 @@
    }
   },
   {
+   "youtube_id": "sUB3EajPOMk",
+   "url": "https://www.youtube.com/watch?v=sUB3EajPOMk",
+   "title": "日本舞踊基礎講座　第1回「立ち座り・お辞儀・歩き方」　監修：若柳流宗家",
+   "channel": "若柳吉蔵の日本舞踊への扉",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Japanese",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the topic of the lesson."
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "The teacher explains how to enter the stage and perform the initial bow."
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the proper way to sit and bow with a fan."
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "breakdown",
+     "note": "The teacher explains the differences in walking between male and female roles."
+    },
+    {
+     "t": "7:28",
+     "seconds": 448,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson and mentions future tutorials."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Suri-ashi (sliding walk)",
+     "description": "A sliding walk where the feet stay in contact with the floor."
+    },
+    {
+     "name": "Kake-mawari (turning)",
+     "description": "A specific turning technique used to move on stage."
+    },
+    {
+     "name": "Seiza (sitting)",
+     "description": "The formal way of sitting on the floor."
+    }
+   ],
+   "cues": [
+    "おへそを下に向け",
+    "お尻を引き上げる",
+    "腰を落とす",
+    "足を掛けて回る",
+    "板を掴むようなイメージ"
+   ],
+   "images": [
+    "足の指で板を掴むようなイメージ",
+    "股に紙を挟んでその紙が落ちないような歩幅"
+   ],
+   "common_mistakes": [
+    "足の指が反り返ってしまうこと",
+    "着物の乱れ"
+   ],
+   "safety": [
+    "着物の乱れを直すこと"
+   ],
+   "teacher_style": "The teacher is formal and respectful, emphasizing the cultural significance and discipline of the dance. He provides clear, step-by-step instructions with a focus on posture and precise body alignment.",
+   "distinctive_method": "The teacher emphasizes the 'internal' feeling of the movement, such as the image of gripping the floor with the toes and holding a piece of paper between the thighs, rather than just focusing on the external shape.",
+   "what_works": [
+    "The teacher uses multiple camera angles to show the movements clearly.",
+    "The teacher explains the 'why' behind the movements, such as the cultural context of the walking style."
+   ],
+   "what_hinders": [
+    "The lack of verbal counts makes it harder to follow the rhythm of the movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is sitting in seiza, bowing to the camera to start the lesson.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 55,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teacher demonstrates suri-ashi, sliding his feet across the floor.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 112,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the transition from standing to sitting in seiza.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 224,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "The teacher demonstrates suri-ashi from a side angle.",
+     "viewpoint": "side, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 447,
+     "end_s": 453,
+     "topic": "movement",
+     "observation": "The teacher shows the correct placement of the toes while walking.",
+     "viewpoint": "side, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "uzg42APfN0M",
    "url": "https://www.youtube.com/watch?v=uzg42APfN0M",
    "title": "5分で学ぶ日本舞踊の基本「かぞえうた①」お辞儀と立ち座り｜The Basics of NIHON BUYO Kazo e Uta①Bowing, Sitting & Standing",
@@ -969,6 +1114,6 @@
   "polished": false,
   "file": "episodes/nihon-buyo-japan.json"
  },
- "fingerprint": "8ef217be4f86b87f",
- "updated": "2026-12-20"
+ "fingerprint": "33771577c49bd342",
+ "updated": "2026-12-21"
 }

@@ -2,9 +2,9 @@
  "slug": "verbunk",
  "name": "Verbunk",
  "pack_version": "e2",
- "built_at": "2026-12-20T17:43:30Z",
- "researched_at": "2026-10-29T01:59:46Z",
- "qc_score": 9.85,
+ "built_at": "2026-12-21T22:13:56Z",
+ "researched_at": "2026-12-21T20:30:25Z",
+ "qc_score": 8.7,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -61,7 +61,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "To lure young men into the army, 18th-century recruiters used wine, music, and this high-energy dance to demonstrate the physical prowess and noble status of military life.",
+     "The Dance of the Recruit",
      "This is Verbunk. 18th-19th century."
     ],
     "on_screen": [
@@ -75,9 +75,8 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "The Verbunk developed alongside the verbunkos musical style between the mid-18th and early 19th centuries.",
-     "It originated from the 'verbuválás' practice, where the Habsburg army used music, dance, and drink to attract recruits.",
-     "It eventually became a symbol of Hungarian national culture during the 19th-century Romantic era."
+     "The dance emerged from the verbuválás, a military recruitment practice where young men were enticed to join the army.",
+     "It is part of the 'new stratum' of Hungarian dances, appearing in the 18th century."
     ],
     "on_screen": [
      "Map: Hungary · Europe",
@@ -90,9 +89,7 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Originally a functional military recruitment tool, it evolved into a social dance used to open dance events.",
-     "It signifies masculine strength, freedom, and national pride.",
-     "In some traditions, it was performed upon request.",
+     "Traditionally, dance events opened with the verbunk, though in later periods it was performed mainly on request.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -105,13 +102,13 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dance is characterized by energetic improvisation and a rich repertoire of motifs.",
-     "While usually an irregular solo form, some variants use a regulated circle or semicircle formation.",
-     "Key movements include rhythmic leg-slapping, heel clicks, and stamps."
+     "The dance is primarily a solo male form characterized by irregular structure and a rich repertoire of motifs.",
+     "Rare variants exist that are performed in a circle or semicircle."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (TYgl6qfPdd4)",
-     "Signature moves — MISSING"
+     "Signature moves — MISSING",
+     "Formation: Solo, or rare circle/semicircle"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
     "needs": [
@@ -122,10 +119,7 @@
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
-    "narration": [
-     "The dance is performed to the 'verbunkos' musical style.",
-     "Historically, this music was used to create an atmosphere of excitement and nobility to attract soldiers."
-    ],
+    "narration": [],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
      "Verified recording — MISSING",
@@ -133,6 +127,7 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
+     "music_and_instruments",
      "tempo",
      "meter"
     ]
@@ -141,26 +136,24 @@
     "code": "costume",
     "title": "The costume and the setting",
     "duration_s": 60,
-    "narration": [
-     "Historically performed in village squares or taverns during recruitment drives.",
-     "Dancers often wore military-influenced attire or traditional peasant festive dress.",
-     "Today, it is performed at 'Táncház' (dance house) events and folklore festivals."
-    ],
+    "narration": [],
     "on_screen": [
      "Image gallery: 6 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore"
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
    },
    {
     "code": "people",
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "György Martin is cited as a prominent folklore expert who categorized the Verbunk within the 'new stratum' of Hungarian dance.",
-     "Researchers László Lajtha and Sándor Gönyey began systematic film documentation of the dance in the 1920s.",
-     "While widespread across the Hungarian language area, rare regulated variants in circles or semicircles exist.",
-     "The Verbunk is part of the 'new stratum' of Hungarian folk dance."
+     "György Martin is noted as a prominent folklore expert who categorized Hungarian dances.",
+     "Widespread across the Hungarian language area; rare regulated variants in a circle or semicircle are related to the Austrian Schuhplattler.",
+     "Part of the new stratum of Hungarian dances, alongside the Csárdás."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -172,36 +165,35 @@
     "code": "family",
     "title": "Family tree",
     "duration_s": 40,
-    "narration": [],
-    "on_screen": [
-     "Connections — MISSING"
+    "narration": [
+     "Verbunk is sibling of Csárdás: Both are part of the new stratum of Hungarian dances.",
+     "Verbunk is influence of Schuhplattler: Some regulated circle variants of the Verbunk are related to this Austrian dance."
     ],
-    "music": "underscore",
-    "needs": [
-     "connections"
-    ]
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
    },
    {
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
-    "narration": [
-     "Before we go, one step. Start in a proud, upright stance",
-     "Execute rhythmic stamps to establish the beat",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
-    ],
+    "narration": [],
     "on_screen": [
      "Instructor, front view, slow",
      "Count on screen"
     ],
-    "music": "lesson_slow"
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
    },
    {
     "code": "close",
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
+     "Discover the 18th-century dance that turned military recruitment into a national symbol of Hungarian vigor.",
      "Sources: 4 references are listed with the profile."
     ],
     "on_screen": [
@@ -268,32 +260,32 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Start in a proud, upright stance",
-      "Step 2: Execute rhythmic stamps to establish the beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Step 3: Incorporate leg-slaps (slapping the thigh or boot) in sync with the music",
-      "Step 4: Perform heel clicks while jumping or stepping"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "combine",
@@ -345,7 +337,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the first steps of Verbunk.",
-      "Originally a functional military recruitment tool, it evolved into a social dance used to open dance events.",
+      "Traditionally, dance events opened with the verbunk, though in later periods it was performed mainly on request.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -411,16 +403,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Improvise motifs based on the eight-measure musical phrasing"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -473,7 +466,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: .",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Solo, or rare circle/semicircle"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -487,7 +480,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the building the dance of Verbunk.",
-      "György Martin is cited as a prominent folklore expert who categorized the Verbunk within the 'new stratum' of Hungarian dance.",
+      "György Martin is noted as a prominent folklore expert who categorized Hungarian dances.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -553,17 +546,17 @@
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
-     "narration": [
-      "Step 1: Perform heel clicks while jumping or stepping",
-      "Step 2: Improvise motifs based on the eight-measure musical phrasing"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
      "counts": "",
-     "repetitions": 3
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
     },
     {
      "code": "step_b",
@@ -616,7 +609,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: .",
-      "Full tempo, the whole sequence, twice."
+      "Full tempo, the whole sequence, twice. Formation: Solo, or rare circle/semicircle"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -630,7 +623,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the dancing it fully of Verbunk.",
-      "The Verbunk is part of the 'new stratum' of Hungarian folk dance.",
+      "Part of the new stratum of Hungarian dances, alongside the Csárdás.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -651,11 +644,14 @@
   "rhythm_pattern": null,
   "instruments": [],
   "vocal_style": null,
-  "musical_form": null,
-  "mood": [],
+  "musical_form": "verbunkos musical style",
+  "mood": [
+   "energetic",
+   "masculine"
+  ],
   "sound_description": null,
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Verbunk (Hungary). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Verbunk (Hungary). Form: verbunkos musical style. Mood: energetic, masculine. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -694,10 +690,10 @@
    "title": null
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
    "restricted_attire": false,
-   "from_sources": "Historically performed in village squares or taverns during recruitment drives. Dancers often wore military-influenced attire or traditional peasant festive dress. Today, it is performed at 'Táncház' (dance house) events and folklore festivals.",
+   "from_sources": null,
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ABikkessy_Heinbucher_Verbunkos_dud%C3%A1s.jpg",
     "https://commons.wikimedia.org/wiki/File%3APSM_V41_D775_Csardas_hungarian_folk_dance.jpg",
@@ -761,9 +757,12 @@
    }
   ],
   "footage": [],
-  "motifs": [],
-  "costume_notes": "Historically performed in village squares or taverns during recruitment drives. Dancers often wore military-influenced attire or traditional peasant festive dress. Today, it is performed at 'Táncház' (dance house) events and folklore festivals.",
-  "setting_notes": "Originally a functional military recruitment tool, it evolved into a social dance used to open dance events. It signifies masculine strength, freedom, and national pride. In some traditions, it was performed upon request.",
+  "motifs": [
+   "18th-century military recruitment posters",
+   "Solo male dancers in traditional attire"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Traditionally, dance events opened with the verbunk, though in later periods it was performed mainly on request.",
   "map": {
    "country": "Hungary",
    "region": "Europe",
@@ -776,8 +775,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "436 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 436,
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -820,7 +819,9 @@
   "licensed reference footage",
   "posture, arms and hands",
   "signature moves",
-  "two or more connections",
+  "the music & instruments section",
+  "the costume & setting section",
+  "teaching steps written out",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -829,9 +830,9 @@
   "https://fr.wikipedia.org/wiki/Danse_hongroise",
   "https://ich.unesco.org/en/RL/00147"
  ],
- "claims_verified": 5,
- "claims": 5,
+ "claims_verified": 6,
+ "claims": 6,
  "polished": false,
- "input_fingerprint": "b595fdfefae639d522960abd7a16921e4463eae8106f98190ecaed2968b2bd36",
+ "input_fingerprint": "9b9a3aa8ad96574cbc46129ab6fbd7e59053a4e41e18bbadfbc4f270a00d6021",
  "hero_checked": "pass"
 }

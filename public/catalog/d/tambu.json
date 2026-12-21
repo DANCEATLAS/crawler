@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tambu",
  "name": "Tambu",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CW"
@@ -12,7 +12,9 @@
   "name": "Tambu",
   "country": "Curacao",
   "country_code": "CW",
+  "flag_emoji": "🇨🇼",
   "region": "-",
+  "family": "ritual-sacred",
   "era": "17th century (Dutch slavery era)",
   "tagline": "The 'Curacao blues' - Afro-Curacaoan drum, song and dance",
   "profile": "Tambu is the Afro-Curacaoan drum, song and dance complex, sometimes called 'the Curacao blues,' that emerged among enslaved Africans (largely from the Kongo/Angola region) under Dutch rule from the early 17th century. Per Wikipedia and ethnomusicologist Nanette de Jong, it centres on the tambu barrel drum and the chapi (hoe blade) struck as iron percussion, with call-and-response singing between a kantado and chorus over a 12/8 pulse. The accompanying dance is earthy and hip-driven yet governed by strict etiquette forbidding partners to touch; it was long banned by the Catholic Church and colonial government.",
@@ -31,7 +33,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Tambu_(music)",
-   "https://iupress.org/9780253223371/tambu/"
+   "https://iupress.org/9780253223371/tambu/",
+   "https://www.wikidata.org/wiki/Q1871532",
+   "https://pt.wikipedia.org/wiki/Tambú"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tambu_(music)",
   "wikidata_qid": "Q1871532",
@@ -44,6 +48,70 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.1,
+  "last_researched_at": "2026-12-21T20:43:37Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Tambu is an Afro-Curaçaoan cultural complex encompassing music, dance, and drumming that emerged during the 17th century under Dutch colonial rule. Initially associated with the stick-fighting tradition known as kokomakaku, the form was performed by enslaved people from Angola. As colonial authorities restricted martial practices, the tradition shifted its focus toward vocal wordplay and rhythmic percussion. The music is characterized by a binary structure consisting of the 'habri' (open) and 'sera' (closed) sections, typically performed during the 'Tambu Season' of November, December, and January. The instrumentation centers on the bari drum—originally a hollowed tree trunk and now often constructed from wooden vegetable boxes—and a collection of iron percussion instruments known as heru, most notably the chapi (a garden hoe blade). The dance itself is governed by rigid social etiquette, emphasizing rhythmic footwork and clapping while strictly forbidding physical contact between participants. Despite centuries of suppression by the Catholic Church and 20th-century permit laws, the tradition remains a vital expression of identity in Curaçao, Bonaire, and Aruba.",
+  "album_candidates": [
+   {
+    "title": "Nochi No Ke Lagami Bai",
+    "artist": "not described in sources",
+    "source": "https://en.wikipedia.org/wiki/Tambu_(music)",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Modern-Triangle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Modern-Triangle.jpg/1280px-Modern-Triangle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1587,
+    "height": 1479,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Freddythehat / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AModern-Triangle.jpg",
+    "description": "A modern triangle"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/ChurchOfStWillibrordus-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/ChurchOfStWillibrordus-2.jpg/1280px-ChurchOfStWillibrordus-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1399,
+    "height": 1142,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "ChurchOfStWillibrordus.jpg: Mjhagen\nderivative work: Rabanus Flavus (talk) / Wikimedia Commons / CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChurchOfStWillibrordus-2.jpg",
+    "description": "Photograph of the St. Willibrordus Church in Curaçao"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Collectie_Nationaal_Museum_van_Wereldculturen_RV-07-594_Trom_Nederlandse_Antillen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Collectie_Nationaal_Museum_van_Wereldculturen_RV-07-594_Trom_Nederlandse_Antillen.jpg/1280px-Collectie_Nationaal_Museum_van_Wereldculturen_RV-07-594_Trom_Nederlandse_Antillen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2832,
+    "height": 4256,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACollectie_Nationaal_Museum_van_Wereldculturen_RV-07-594_Trom_Nederlandse_Antillen.jpg",
+    "description": "Tambú drum, played among others at the Tambú of the same name, musical festivities in Curaçao atthe turn of the year."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Clapping_hands_in_the_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Clapping_hands_in_the_room.jpg/1280px-Clapping_hands_in_the_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Dquai / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AClapping_hands_in_the_room.jpg",
+    "description": "​室內人們拍動的雙手。"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Historically associated with 'muziek di zumbi' (spirit music) and subject to religious and colonial repression.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -56,57 +124,190 @@
    "calinda"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "qHFhV67Rfr0",
-   "url": "https://www.youtube.com/watch?v=qHFhV67Rfr0",
-   "analysed_on": "2026-12-06",
-   "observation": {
-    "setting": "an indoor/outdoor public social gathering or celebration space with seated onlookers under a canopy or roof",
-    "dancers": "mixed couples dancing together, plus a woman dancing with a child",
-    "formation_and_space": "partners dancing face-to-face in an open floor area surrounded by seated spectators",
-    "posture": "torso upright to slightly leaning back, knees flexed and bouncing, weight shifting between feet",
-    "footwork": "fast stepping and weight shifts on the beat with knees bending and straightening; exact heel-toe placement occluded",
-    "arms_and_hands": "arms held out to the sides or raised, hands open, without touching the partner",
-    "hips_and_torso": "active hip rotations and pelvic movements coordinated with steps",
-    "partnering": "face-to-face proximity without body contact or hand holding",
-    "levels_jumps_turns": "low to medium level with deep knee bends and bouncing; no jumps or prominent turns seen in the clips",
-    "costume_and_props": "casual everyday clothing: men in t-shirts and jeans; women in skirts, dresses, or pants",
-    "cannot_infer": "exact foot placement, weight distribution nuances, and full body framing due to camera cuts and varying shot angles",
-    "music_heard": {
-     "instruments": [
-      "drum",
-      "hoe blade / percussion"
-     ],
-     "vocals": "call and response",
-     "tempo_feel": "fast",
-     "meter_feel": "compound"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 4,
-      "what": "a man and woman facing each other with knees bent, arms raised, and hips moving dynamically without touching"
-     },
-     {
-      "start_s": 4,
-      "end_s": 8,
-      "what": "close face-to-face stepping with arms held wide and torso bouncing in place"
-     },
-     {
-      "start_s": 47,
-      "end_s": 58,
-      "what": "partners dancing side-by-side and face-to-face, alternating hip pulses and arm gestures without contact"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Tambu originated in the early 17th century among enslaved Africans from Angola in Curaçao. It was initially linked to the kokomakaku stick-fighting ritual, which was later suppressed by colonial authorities, leading to the tradition's evolution into a vocal and percussion-focused performance.",
+   "how_it_is_danced": "The dance is performed individually or in pairs. Participants use foot-stomping (pisotea) to match the drummer's rhythm and hand-clapping (brassa) to accentuate the downbeat. Strict etiquette forbids any physical contact between partners.",
+   "music_and_instruments": "The music features the bari (a single-headed barrel drum) and heru (iron percussion), including the chapi, wiri, agan, and triangle. The performance follows a binary structure: the habri, where the lead singer (pregon) delivers the message, and the sera, where the rhythm intensifies and the audience participates.",
+   "costume_and_setting": "Performances are most common during the 'Tambu Season' (November, December, and January). Historically, the tradition was performed in secret or underground due to colonial permit laws.",
+   "occasions_and_meaning": "Tambu serves as a vessel for historical memory and identity. It is often referred to as 'muziek di zumbi' (spirit music) and is used to convey messages through skillful wordplay.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "In Bonaire, the genre is also known as bari. It is found across Aruba, Bonaire, and Curaçao.",
+   "lineage": "The tradition evolved from the kokomakaku stick-fighting dance."
+  },
+  "claims": [
+   {
+    "text": "Tambú first emerged on Curaçao in the early stages of Dutch slave rule during the early 17th century.",
+    "source": "https://en.wikipedia.org/wiki/Tambu_(music)"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The original instrument in Tambú's early years was made out of a hollow tree trunk, its opening covered with animal skin.",
+    "source": "https://en.wikipedia.org/wiki/Tambu_(music)"
+   },
+   {
+    "text": "It is a customary rule that the audience and coro, remain silent during the habri.",
+    "source": "https://en.wikipedia.org/wiki/Tambu_(music)"
+   },
+   {
+    "text": "Dancing is governed by strict rules of etiquette. It can be danced either individually or in pairs, however it is forbidden for an individual to touch their partner when dancing together.",
+    "source": "https://en.wikipedia.org/wiki/Tambu_(music)"
+   },
+   {
+    "text": "Laws were relaxed during certain months of the year (November, December and January), which is now known as 'The Tambú Season'.",
+    "source": "https://en.wikipedia.org/wiki/Tambu_(music)"
+   },
+   {
+    "text": "The chapi, was an instrument born from the slave years in Curaçao but remains the most common used heru in contemporary Tambú to this day.",
+    "source": "https://en.wikipedia.org/wiki/Tambu_(music)"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Modern-Triangle.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Modern-Triangle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Modern-Triangle.jpg/1280px-Modern-Triangle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1587,
+    "height": 1479,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Freddythehat",
+    "description": "A modern triangle",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AModern-Triangle.jpg",
+    "attribution": "Freddythehat / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:ChurchOfStWillibrordus-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/ChurchOfStWillibrordus-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/ChurchOfStWillibrordus-2.jpg/1280px-ChurchOfStWillibrordus-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1399,
+    "height": 1142,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "ChurchOfStWillibrordus.jpg: Mjhagen\nderivative work: Rabanus Flavus (talk)",
+    "description": "Photograph of the St. Willibrordus Church in Curaçao",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChurchOfStWillibrordus-2.jpg",
+    "attribution": "ChurchOfStWillibrordus.jpg: Mjhagen\nderivative work: Rabanus Flavus (talk) / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Collectie Nationaal Museum van Wereldculturen RV-07-594 Trom Nederlandse Antillen.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Collectie_Nationaal_Museum_van_Wereldculturen_RV-07-594_Trom_Nederlandse_Antillen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Collectie_Nationaal_Museum_van_Wereldculturen_RV-07-594_Trom_Nederlandse_Antillen.jpg/1280px-Collectie_Nationaal_Museum_van_Wereldculturen_RV-07-594_Trom_Nederlandse_Antillen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2832,
+    "height": 4256,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "",
+    "description": "Tambú drum, played among others at the Tambú of the same name, musical festivities in Curaçao atthe turn of the year.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACollectie_Nationaal_Museum_van_Wereldculturen_RV-07-594_Trom_Nederlandse_Antillen.jpg",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Clapping hands in the room.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Clapping_hands_in_the_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Clapping_hands_in_the_room.jpg/1280px-Clapping_hands_in_the_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dquai",
+    "description": "​室內人們拍動的雙手。",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AClapping_hands_in_the_room.jpg",
+    "attribution": "Dquai / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific names of contemporary practitioners or notable figures.",
+   "Detailed descriptions of posture and torso movement.",
+   "Specific BPM ranges for the music."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "12/8",
+   "rhythm_pattern": "Alternating open (habri) and closed (sera) beats",
+   "instruments": [
+    "bari (drum)",
+    "chapi (hoe)",
+    "wiri",
+    "agan",
+    "triangle"
+   ],
+   "vocal_style": "Call-and-response between pregon (lead) and coro (chorus)",
+   "musical_form": "Binary (Habri and Sera)",
+   "mood_keywords": [
+    "intense",
+    "rhythmic",
+    "dialogue"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Nochi No Ke Lagami Bai",
+     "artist": "not described in sources"
+    }
+   ],
+   "sound_description": "A complex rhythmic dialogue featuring a deep-toned barrel drum and the sharp, metallic scraping and striking of iron tools, led by a vocal pregon."
+  },
+  "episode_brief": {
+   "title_hook": "The Forbidden Rhythm of Curaçao",
+   "logline": "Discover how a drum and a hoe blade became the heartbeat of Afro-Curaçaoan resistance.",
+   "beats": [
+    "Introduction to the Tambu drum and the history of the 17th-century Angolan diaspora.",
+    "The transition from martial kokomakaku stick-fighting to rhythmic wordplay.",
+    "The role of the chapi (hoe) as a percussive instrument.",
+    "The binary structure: Habri (the message) and Sera (the dance).",
+    "The etiquette of the dance: how to move without touching.",
+    "The history of repression: from the Catholic Church to the 1935 permit laws.",
+    "The Tambu Season: why the music comes alive in November, December, and January."
+   ],
+   "visual_motifs": [
+    "The chapi (hoe) striking an iron bar",
+    "The bari drum skin",
+    "The seasonal calendar for November-January"
+   ],
+   "music_cue": "The transition from a slow, melodic telele to the fast, intense sera rhythm."
+  },
+  "connections": [
+   {
+    "name": "kokomakaku",
+    "relation": "parent",
+    "note": "The original stick-fighting ritual that preceded Tambu."
+   },
+   {
+    "name": "bari",
+    "relation": "variant",
+    "note": "The name used for the drum and the dance in Bonaire."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-21T20:43:37Z",
+  "qc_score": 9.1
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "posture": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "5f23c9619c0439ae",
- "updated": "2026-12-06"
+ },
+ "teaching_withheld": "Historically associated with 'muziek di zumbi' (spirit music) and subject to religious and colonial repression.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/tambu.json"
+ },
+ "fingerprint": "26930240f19e06f5",
+ "updated": "2026-12-21"
 }

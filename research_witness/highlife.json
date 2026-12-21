@@ -1,0 +1,140 @@
+{
+ "slug": "highlife",
+ "version": 4,
+ "fingerprint": "32eb3c5a6717d112",
+ "asked_at": "2026-12-21T22:31:00Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Highlife",
+   "kind": "encyclopedia",
+   "chars": 9476
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Highlife",
+   "kind": "encyclopedia",
+   "chars": 1693
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Highlife_(musique)",
+   "kind": "encyclopedia",
+   "chars": 2586
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Highlife",
+   "kind": "encyclopedia",
+   "chars": 2384
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Highlife",
+   "kind": "encyclopedia",
+   "chars": 3894
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/02141",
+   "kind": "register",
+   "chars": 1372
+  },
+  {
+   "url": "https://archive.org/details/breakoutprofiles00stew",
+   "kind": "book",
+   "chars": 3842
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Highlife is a Ghanaian music genre that originated along the coastal cities of present-day Ghana in the 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Highlife",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Highlife_(musique)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le highlife, aussi écrit high-life, est un genre musical africain ayant émergé dans les années 1900 à Accra, en Côte-de-l'Or (désormais Ghana)."
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Highlife",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Highlife es un género musical que se originó en Ghana en la década de 1960"
+    }
+   ]
+  },
+  {
+   "text": "The term 'highlife' appeared in the early 1920s as a catch-phrase for the orchestrated indigenous songs played at exclusive clubs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Highlife",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jacob Sam and the Kumasi Trio recorded 'Yaa Amponsah' in 1928, widely regarded as the earliest example of Ghanaian guitar-band highlife.",
+   "stands_on": "https://en.wikipedia.org/wiki/Highlife",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Highlife music and dance was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2025.",
+   "stands_on": "https://ich.unesco.org/en/RL/02141",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Highlife_(musique)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "« La musique et la danse highlife » sont inscrites sur la liste représentative du patrimoine culturel immatériel de l'humanité par l'UNESCO en décembre 2025."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Highlife",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Im Jahr 2025 wurde Highlife-Musik und -Tanz von der UNESCO in die Repräsentative Liste des immateriellen Kulturerbes der Menschheit aufgenommen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Highlife is performed during weddings, funerals, festivals and naming ceremonies.",
+   "stands_on": "https://ich.unesco.org/en/RL/02141",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Highlife is characterized by jazzy horns and guitars which lead the band.",
+   "stands_on": "https://en.wikipedia.org/wiki/Highlife",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 2,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

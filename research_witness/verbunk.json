@@ -1,8 +1,8 @@
 {
  "slug": "verbunk",
  "version": 4,
- "fingerprint": "9b8b7a7a95ede596",
- "asked_at": "2026-12-20T17:52:04Z",
+ "fingerprint": "4bda0af4ef749af9",
+ "asked_at": "2026-12-21T22:27:04Z",
  "human_verified": false,
  "read_against": [
   {
@@ -18,7 +18,7 @@
   {
    "url": "https://ich.unesco.org/en/RL/00147",
    "kind": "register",
-   "chars": 1828
+   "chars": 1818
   },
   {
    "url": "https://doi.org/10.3390/heritage6040200",
@@ -53,47 +53,39 @@
  ],
  "statements": [
   {
-   "text": "The Verbunk developed alongside the verbunkos musical style from the mid-18th to the early 19th century.",
-   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
-   "said_too": [],
-   "said_otherwise": [
-    {
-     "source": "https://fr.wikipedia.org/wiki/Danse_hongroise",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "le verbunk (danse de recrutement d'hommes), apparu à la fin du XVIIIe siècle"
-    }
-   ]
-  },
-  {
-   "text": "The dance originated from the practice of enticing young men to join the army with music and drink.",
+   "text": "The verbunk is a male dance that developed alongside the verbunkos musical style from the mid-18th to the early 19th century.",
    "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "Hungarian troops were noted for their superior ability to keep time compared to other nationalities.",
+   "text": "Its origins lay in the Habsburg and later Austro-Hungarian recruiting practice of the verbuválás, where young men were enticed to join the army by offers of music, dance, drink, wealth and noble rank.",
    "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The Verbunk is typically the opening dance of a traditional dance event.",
+   "text": "The verbunk dances known today are most likely the remnants of a male dance that was integrated into and greatly morphed by the historical recruiting dance.",
    "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "The dance is characterized by a lack of strict rules, allowing for individual ingenuity.",
+   "text": "Its solo form is irregular in structure, rich in motifs and widespread across the Hungarian language area, but there also exist rare regulated variants danced in a circle or semicircle",
    "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
-   "said_too": [
-    {
-     "source": "https://ich.unesco.org/en/RL/00147",
-     "kind": "register",
-     "the_same_encyclopedia": false,
-     "quote": "The dancing is not bound to a precise choreography, but is marked instead by spontaneity, improvisation, and individual expression, including jumping contests."
-    }
-   ],
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditionally, dance events opened with the verbunk, though in later periods it was performed mainly on request.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The new stratum comprises dances attested to in sources of the 18th century or later. These dances, including the Verbunk and Csárdás, have come to define the Hungarian national dance tradition",
+   "stands_on": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
+   "said_too": [],
    "said_otherwise": []
   }
  ],
@@ -103,9 +95,9 @@
   "from_its_own_source": 0,
   "not_in_the_source": 0,
   "reached_the_second_reader": 4,
-  "same": 1,
-  "otherwise": 1,
-  "part": 1,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
   "no": 0,
   "the_two_differed": 0,
   "not_judged": 0,
@@ -113,9 +105,21 @@
  },
  "refused": [
   {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danse_hongroise",
+   "quote": "le verbunk (danse de recrutement d'hommes), apparu à la fin du XVIIIe siècle",
+   "why": "part"
+  },
+  {
    "statement": 1,
    "source": "https://ich.unesco.org/en/RL/00147",
    "quote": "The name of the dance is derived from the German term Werbung (changed into verbŭnk), meaning “recruitment”, reflecting its historical origins in the recruitment of dancers and soldiers for the military in the eighteenth century.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://doi.org/10.2298/GEI1702305P",
+   "quote": "Although the name of the dance-the Verbuňk-suggests a relationship with forced army recruitment in the 18th century (verbování comes from the German term for recruitment: Werbung)",
    "why": "part"
   }
  ],

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,7 +45,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Dayu Sasrani, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -58,7 +64,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Galombang",
+     "counts": "1-2-3-4",
+     "teacher": "Dayu Sasrani",
+     "lesson": "IN6kwp0MHJE"
+    }
+   ],
+   "witnesses": [
+    "the teacher Dayu Sasrani, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -128,6 +145,14 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Bawah",
+     "teachers": 1
+    },
+    {
+     "call": "Belakang",
+     "teachers": 1
+    },
+    {
      "call": "gerak gelek",
      "teachers": 1
     },
@@ -136,7 +161,15 @@
      "teachers": 1
     },
     {
+     "call": "Jalan",
+     "teachers": 1
+    },
+    {
      "call": "posisinya adalah",
+     "teachers": 1
+    },
+    {
+     "call": "Tepuk",
      "teachers": 1
     }
    ],
@@ -166,5 +199,5 @@
   "the_tradition_is_named": "Indonesia, Southeast Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

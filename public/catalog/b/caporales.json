@@ -218,7 +218,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -235,11 +235,15 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Linear blocks",
+     "second": "line formation"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -249,11 +253,15 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
     "grade": "not_compared",
@@ -263,12 +271,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "rhythmic stepping",
+     "second": "rhythmic stepping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -293,11 +305,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Trumpets, Trombones, Tubas",
+     "second": "brass"
+    }
    },
    "songs": {
     "grade": "one",
@@ -317,11 +333,11 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 1,
+   "not_compared": 4,
    "one": 3
   }
  },

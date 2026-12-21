@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -31,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A loud, percussive soundscape dominated by the sharp blast of the suona trumpet and the steady, driving beat of gongs and drums.",
+   "value": "A driving, resonant street sound defined by the crash of gongs and thunderous thumping of drums, pierced by high-pitched brass trumpet or shawm melodies. In processions, the clear solo voice of the umbrella leader cuts across the rhythm, promptly echoed in unison by the chorus of dancers.",
    "witnesses": [
     "the dance's research"
    ]
@@ -39,24 +39,10 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at 110",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    110,
-    110
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
-   "state": "one witness",
-   "value": "4/4",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "counted": {
    "state": "one witness",
@@ -69,7 +55,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Strong downbeats on drums and gongs",
+   "value": "Three-quick-step forward drive followed by a single-step backward retreat and pause",
    "witnesses": [
     "the dance's research"
    ]
@@ -118,10 +104,10 @@
    "state": "one witness",
    "value": [
     "Drum",
+    "Trumpet (hautbois/shawm)",
     "Gong",
-    "Trumpet (Suona)",
-    "Cymbals",
-    "Harmonica (historical variant)"
+    "Waistdrum (yaogu)",
+    "Harmonica"
    ],
    "witnesses": [
     "the dance's research"
@@ -130,7 +116,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Call and response; improvised quatrains",
+   "value": "Improvised solo call by the leader (santou) followed by group repetition of the last line; sung rhymed quatrains in theatrical adaptations",
    "witnesses": [
     "the dance's research"
    ]
@@ -148,7 +134,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Repetitive rhythmic cycles with melodic interludes",
+   "value": "Call-and-response vocal verses over continuous percussive meter; operatic quatrains of seven stanzas or varying line lengths",
    "witnesses": [
     "the dance's research"
    ]
@@ -226,5 +212,5 @@
   "the_tradition_is_named": "China, East Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-21"
 }

@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Counter-clockwise circular footwork with synchronized hand claps",
+          "source": "https://ich.unesco.org/en/RL/01962"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Concentric counter-clockwise circle formation open to all ages and genders around a central sacred focal point",
+          "source": "https://en.wikipedia.org/wiki/Garba_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rhythmic hand clapping in unison to beat accents, coordinated with circular stepping.",
+      "difficulty": "beginner",
+      "footwork": "Simple circular stepping patterns moving counter-clockwise, advancing to rapid whirling turns.",
+      "formation_and_space": "Concentric circles around a central clay pot or image, traveling counter-clockwise.",
+      "hips_and_torso": "Lyrical torso swaying that rotates inward toward the central garbo.",
+      "levels_and_jumps": "Primarily grounded stepping with light dynamic turns; low jumping occurs in modern energetic variations.",
+      "partnering": "Individual dancing within a shared communal circle; optional partner stick-tapping when merged with Dandiya Raas.",
+      "posture": "Upright yet flexible posture allowing fluid circular walking and rapid spinning.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic hand clapping executed in unison while stepping counter-clockwise.",
+          "name": "Taali (Hand Clap)"
+        },
+        {
+          "description": "Rapid spinning turns executed along the circular spatial path as the music reaches peak tempo.",
+          "name": "Mandala Whirling"
+        }
+      ],
+      "tempo_feel": "Starts as a lyrical, slow circular walk and transitions into high-energy frenzied whirling.",
+      "what_to_avoid": "Avoid breaking the counter-clockwise circular direction or disrupting the central focal space around the garbo."
+    },
+    "music_profile": {
+      "instruments": [
+        "dhol",
+        "dholak",
+        "cymbals",
+        "shehnai"
+      ],
+      "meter": "4/4 or 2/4 cyclic percussive meter",
+      "mood_keywords": [
+        "devotional",
+        "festive",
+        "energetic",
+        "joyous",
+        "inclusive"
+      ],
+      "musical_form": "Devotional verse-chorus structure accelerating continuously from slow introduction to fast climax.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.",
+      "sound_description": "Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance.",
+      "tempo_bpm": "Accelerating from moderate (approx. 80 BPM) to fast (140+ BPM)",
+      "vocal_style": "Unison devotional singing of traditional Garba lyrics."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a counter-clockwise circle facing inward toward the garbo pot or divine image.",
+        "Step circularly counter-clockwise using simple stepping patterns.",
+        "Clap hands in unison to the accent of the dhol beat while singing.",
+        "Gradually increase stepping speed as the drum tempo accelerates into whirling turns."
+      ],
+      "formation": "Counter-clockwise single or concentric circles around a central focal object.",
+      "level_notes": "Beginners focus on matching hand claps and stepping counter-clockwise in rhythm; advanced dancers execute fast spinning turns while maintaining circle alignment.",
+      "rhythm": "Accelerating metric rhythm driven by dhol beat, starting slow and building to fast tempo."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "14e78d91178d8304140c7b324683be4898015c5da6f5c6254d5a59531358d320",
+  "fingerprint": "a6a1ad81fe78d739771e5235a3dabe34fdb1bb36c48037b69b5b1164491972f6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +85,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +101,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step breakdown patterns (e.g., 2-step, 3-step, or 6-step garba) used in contemporary regional teaching? Evidence needed: Video analysis of foundational Garba workshop curricula from Gujarat dance academies."
     ]
   },
   "id": "atlas:garba",
@@ -45,8 +113,18 @@
   ],
   "music_options": [],
   "name": "Garba",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "bfa617b4fbbd9471",
+      "next_evidence": "Video analysis of foundational Garba workshop curricula from Gujarat dance academies.",
+      "question": "What are the exact step breakdown patterns (e.g., 2-step, 3-step, or 6-step garba) used in contemporary regional teaching?",
+      "source": "https://ich.unesco.org/en/RL/01962",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build granular motion-analysis models for interactive learning tools."
+    }
+  ],
+  "research_file": "research_results/garba.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +135,12 @@
   },
   "slug": "garba",
   "sources": [
-    "https://ich.unesco.org/en/RL/garba-of-gujarat-01962",
-    "https://en.wikipedia.org/wiki/Garba_(dance)"
+    "https://en.wikipedia.org/wiki/Garba_(dance)",
+    "https://www.wikidata.org/wiki/Q882985",
+    "https://fr.wikipedia.org/wiki/Garba_(danse)",
+    "https://ich.unesco.org/en/RL/01962",
+    "https://archive.org/details/celebrationoflif0000pani"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -1,0 +1,185 @@
+{
+ "youtube_id": "6WAlRVym8hc",
+ "slug": "basse-danse-france",
+ "dance": "Basse danse",
+ "title": "Evas Tanztutorial Teil 2 Basse danse commune",
+ "channel": "Eva Orlich",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-21T21:41:35Z",
+ "url": "https://www.youtube.com/watch?v=6WAlRVym8hc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, structured explanations of historical dance steps, often using on-screen text to reinforce the terminology. She demonstrates the movements in a garden setting, maintaining a formal and instructional tone throughout the tutorial.",
+  "language": "German",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the second part of the Basse danse tutorial."
+   },
+   {
+    "t": "1:08",
+    "segment": "breakdown",
+    "note": "The teacher explains the closing figure (rdrb)."
+   },
+   {
+    "t": "1:50",
+    "segment": "breakdown",
+    "note": "The teacher explains the opening figure (Rb)."
+   },
+   {
+    "t": "2:23",
+    "segment": "breakdown",
+    "note": "The teacher explains the petite mesure (ss d + closing figure)."
+   },
+   {
+    "t": "3:12",
+    "segment": "breakdown",
+    "note": "The teacher explains the moyenne mesure (ss ddd + closing figure)."
+   },
+   {
+    "t": "4:02",
+    "segment": "breakdown",
+    "note": "The teacher explains variants of the closing figure."
+   },
+   {
+    "t": "4:40",
+    "segment": "breakdown",
+    "note": "The teacher explains the beginning of the second part (bdrb)."
+   },
+   {
+    "t": "5:14",
+    "segment": "recap",
+    "note": "The teacher summarizes the structure of the first and second parts."
+   }
+  ],
+  "counting_scheme": "the teacher uses step abbreviations (r, b, ss, d) rather tha",
+  "cues": [
+   "Schritt schräg zurück",
+   "Doppel vorwärts",
+   "Schritt links",
+   "Schritt rechts"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "overhead"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Révérence (R)",
+    "counts": "r",
+    "description": "A formal bow or curtsy."
+   },
+   {
+    "name": "Branle (b)",
+    "counts": "b",
+    "description": "Two small side steps with torso oscillation."
+   },
+   {
+    "name": "Pas simple (ss)",
+    "counts": "ss",
+    "description": "Two steps, one left and one right."
+   },
+   {
+    "name": "Démarche (d)",
+    "counts": "d",
+    "description": "A gliding step, often performed backwards."
+   },
+   {
+    "name": "Double (d)",
+    "counts": "d",
+    "description": "A forward-moving step sequence."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The use of on-screen text to display the step sequences is very helpful.",
+    "The teacher breaks down complex sequences into smaller, manageable parts."
+   ],
+   "what_hinders": [
+    "The lack of verbal counting makes it difficult to understand the rhythm of the steps.",
+    "The overhead camera angle makes it hard to see the footwork clearly."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:08",
+    "text": "Die Schlussfigur müssen wir uns gut merken, denn sie kommt dreimal vor."
+   },
+   {
+    "t": "1:52",
+    "text": "Der erste Teil beginnt mit einer Révérence des Herrn zu seiner Dame."
+   },
+   {
+    "t": "2:29",
+    "text": "Das ist die kleine Mesure mit nur einem Double."
+   },
+   {
+    "t": "3:14",
+    "text": "Dann gibt es noch die Moyenne Mesure mit drei Doubles vorwärts."
+   },
+   {
+    "t": "5:16",
+    "text": "Hier seht ihr, wie diese Figuren zu einem ganzen Tanz zusammengesetzt werden."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 134,
+    "end_s": 149,
+    "topic": "movement",
+    "observation": "The teacher performs a sequence of steps in a garden, moving across the frame.",
+    "viewpoint": "overhead",
+    "cannot_infer": "The exact footwork is obscured by the distance and the angle.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 252,
+    "end_s": 260,
+    "topic": "movement",
+    "observation": "The teacher demonstrates a sequence of steps, including a double.",
+    "viewpoint": "overhead",
+    "cannot_infer": "The precise weight transfer is difficult to see.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 336,
+    "end_s": 350,
+    "topic": "movement",
+    "observation": "The teacher performs a sequence of steps, including a double.",
+    "viewpoint": "overhead",
+    "cannot_infer": "The exact footwork is obscured by the distance.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 425,
+    "end_s": 436,
+    "topic": "movement",
+    "observation": "The teacher performs a sequence of steps, including a double.",
+    "viewpoint": "overhead",
+    "cannot_infer": "The precise weight transfer is difficult to see.",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a letter-coded system (R, b, ss, d) to represent the steps, which is a direct reference to historical dance notation."
+ },
+ "attempts": 1
+}

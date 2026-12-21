@@ -32,6 +32,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Khanchobany_(dance)",
   "wikidata_qid": "Q3793330",
   "unesco": false,
+  "hero_video_youtube_id": "1SAYX44vUa0",
+  "video_stack": [
+   {
+    "youtube_id": "1SAYX44vUa0",
+    "role": "hero",
+    "title": "Traditional Dance Experience from Azerbaijan",
+    "channel": "Advantour Caucasus",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -66,10 +76,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-12-19T18:05:24Z",
-   "soft_fail": []
+   "checked_at": "2026-12-21T21:11:20Z",
+   "soft_fail": [
+    "named",
+    "not_vertical"
+   ]
   },
   "related_slugs": [
    "azerbaijani-folk-dance"
@@ -314,6 +328,6 @@
   "polished": false,
   "file": "episodes/khanchobany.json"
  },
- "fingerprint": "0ae57950d9d7891e",
- "updated": "2026-12-20"
+ "fingerprint": "ac605b34efc259d7",
+ "updated": "2026-12-21"
 }

@@ -1,8 +1,8 @@
 # Verbunk — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.85 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; the music & instruments section; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -11,78 +11,69 @@
 ## Episode 1 · Meet Verbunk · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: To lure young men into the army, 18th-century recruiters used wine, music, and this high-energy dance to demonstrate the physical prowess and noble status of military life.
+NARRATION: The Dance of the Recruit
 NARRATION: This is Verbunk. 18th-19th century.
 ON SCREEN: Hero video, first 10 seconds (TYgl6qfPdd4)
 ON SCREEN: Title card: Verbunk · Hungary · 18th-19th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The Verbunk developed alongside the verbunkos musical style between the mid-18th and early 19th centuries.
-NARRATION: It originated from the 'verbuválás' practice, where the Habsburg army used music, dance, and drink to attract recruits.
-NARRATION: It eventually became a symbol of Hungarian national culture during the 19th-century Romantic era.
+NARRATION: The dance emerged from the verbuválás, a military recruitment practice where young men were enticed to join the army.
+NARRATION: It is part of the 'new stratum' of Hungarian dances, appearing in the 18th century.
 ON SCREEN: Map: Hungary · Europe
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Originally a functional military recruitment tool, it evolved into a social dance used to open dance events.
-NARRATION: It signifies masculine strength, freedom, and national pride.
-NARRATION: In some traditions, it was performed upon request.
+NARRATION: Traditionally, dance events opened with the verbunk, though in later periods it was performed mainly on request.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is characterized by energetic improvisation and a rich repertoire of motifs.
-NARRATION: While usually an irregular solo form, some variants use a regulated circle or semicircle formation.
-NARRATION: Key movements include rhythmic leg-slapping, heel clicks, and stamps.
+NARRATION: The dance is primarily a solo male form characterized by irregular structure and a rich repertoire of motifs.
+NARRATION: Rare variants exist that are performed in a circle or semicircle.
 ON SCREEN: Hero video full screen, 30–45 s (TYgl6qfPdd4)
 ON SCREEN: Signature moves — MISSING
+ON SCREEN: Formation: Solo, or rare circle/semicircle
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The dance is performed to the 'verbunkos' musical style.
-NARRATION: Historically, this music was used to create an atmosphere of excitement and nobility to attract soldiers.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: tempo, meter
+NEEDS: music_and_instruments, tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Historically performed in village squares or taverns during recruitment drives.
-NARRATION: Dancers often wore military-influenced attire or traditional peasant festive dress.
-NARRATION: Today, it is performed at 'Táncház' (dance house) events and folklore festivals.
 ON SCREEN: Image gallery: 6 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
+NEEDS: costume_and_setting
 
 ### 7. The people (60 s) · `people`
-NARRATION: György Martin is cited as a prominent folklore expert who categorized the Verbunk within the 'new stratum' of Hungarian dance.
-NARRATION: Researchers László Lajtha and Sándor Gönyey began systematic film documentation of the dance in the 1920s.
-NARRATION: While widespread across the Hungarian language area, rare regulated variants in circles or semicircles exist.
-NARRATION: The Verbunk is part of the 'new stratum' of Hungarian folk dance.
+NARRATION: György Martin is noted as a prominent folklore expert who categorized Hungarian dances.
+NARRATION: Widespread across the Hungarian language area; rare regulated variants in a circle or semicircle are related to the Austrian Schuhplattler.
+NARRATION: Part of the new stratum of Hungarian dances, alongside the Csárdás.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-ON SCREEN: Connections — MISSING
+NARRATION: Verbunk is sibling of Csárdás: Both are part of the new stratum of Hungarian dances.
+NARRATION: Verbunk is influence of Schuhplattler: Some regulated circle variants of the Verbunk are related to this Austrian dance.
+ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
-NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Start in a proud, upright stance
-NARRATION: Execute rhythmic stamps to establish the beat
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
+NARRATION: Discover the 18th-century dance that turned military recruitment into a national symbol of Hungarian vigor.
 NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -110,17 +101,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Start in a proud, upright stance
-NARRATION: Step 2: Execute rhythmic stamps to establish the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Incorporate leg-slaps (slapping the thigh or boot) in sync with the music
-NARRATION: Step 4: Perform heel clicks while jumping or stepping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +133,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the first steps of Verbunk.
-NARRATION: Originally a functional military recruitment tool, it evolved into a social dance used to open dance events.
+NARRATION: Traditionally, dance events opened with the verbunk, though in later periods it was performed mainly on request.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -173,10 +162,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Improvise motifs based on the eight-measure musical phrasing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -198,14 +187,14 @@ NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Solo, or rare circle/semicircle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Verbunk.
-NARRATION: György Martin is cited as a prominent folklore expert who categorized the Verbunk within the 'new stratum' of Hungarian dance.
+NARRATION: György Martin is noted as a prominent folklore expert who categorized Hungarian dances.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -234,11 +223,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform heel clicks while jumping or stepping
-NARRATION: Step 2: Improvise motifs based on the eight-measure musical phrasing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -260,14 +248,14 @@ NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Solo, or rare circle/semicircle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Verbunk.
-NARRATION: The Verbunk is part of the 'new stratum' of Hungarian folk dance.
+NARRATION: Part of the new stratum of Hungarian dances, alongside the Csárdás.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -275,7 +263,7 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Verbunk (Hungary). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Verbunk (Hungary). Form: verbunkos musical style. Mood: energetic, masculine. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -283,20 +271,20 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically performed in village squares or taverns during recruitment drives. Dancers often wore military-influenced attire or traditional peasant festive dress. Today, it is performed at 'Táncház' (dance house) events and folklore festivals.
+Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'TYgl6qfPdd4', 'checked_by_vision_model': True, 'title': None}
 Images: 6 licensed — József Bikkessy Heinbucher / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); FOTO:Fortepan — ID 88685: Adományozó/Donor: Urbán Tamás. archive copy at the Wayback Machine / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Hajdugirl / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Koós Ildikó / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
+Motifs: 18th-century military recruitment posters, Solo male dancers in traditional attire
 
-Costume notes: Historically performed in village squares or taverns during recruitment drives. Dancers often wore military-influenced attire or traditional peasant festive dress. Today, it is performed at 'Táncház' (dance house) events and folklore festivals.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
+Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs

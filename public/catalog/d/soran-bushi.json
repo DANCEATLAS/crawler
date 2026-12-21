@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "soran-bushi",
  "name": "Soran Bushi",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -12,7 +12,9 @@
   "name": "Soran Bushi",
   "country": "Japan",
   "country_code": "JP",
+  "flag_emoji": "🇯🇵",
   "region": "Hokkaido",
+  "family": "folk-circle",
   "era": "Late 19th-early 20th century herring-fishing work song; modern Nanchu Soran dance from the early 1990s",
   "tagline": "Hokkaido herring-fishermen's sea shanty danced as net-hauling mime",
   "profile": "Soran Bushi is one of Japan's most famous min'yo (folk songs) and its associated dance, a sea shanty first sung by herring fishermen of Hokkaido to coordinate hauling nets (Wikipedia). The dance mimes pulling in fishing nets, the rolling waves and hauling the catch, punctuated by the call-and-response refrains 'Dokkoisho!' and 'Soran!', words used to encourage the fishermen's labor (Wikipedia). It emerged during the herring 'Golden Age' of the Meiji and Taisho eras (Reiroh). The widely known modern version, Nanchu Soran, was developed for Wakkanai Minami Junior High School and spread nationwide through schools (Wikipedia).",
@@ -31,7 +33,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi",
-   "https://folkways-media.si.edu/docs/lesson_plans/FLP10052_japan_work_songs.pdf"
+   "https://folkways-media.si.edu/docs/lesson_plans/FLP10052_japan_work_songs.pdf",
+   "https://www.wikidata.org/wiki/Q7667610",
+   "https://es.wikipedia.org/wiki/Sōran_Bushi",
+   "https://pt.wikipedia.org/wiki/Sōran_Bushi",
+   "https://de.wikipedia.org/wiki/Sōran_Bushi"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi",
   "wikidata_qid": "Q7667610",
@@ -97,6 +103,34 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.35,
+  "last_researched_at": "2026-12-21T20:45:37Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Soran Bushi originated as a sea shanty sung by herring fishermen on the Shakotan Peninsula of Hokkaido during the Meiji and Taisho eras. These workers, who arrived in the spring to earn their living, used the song to coordinate the heavy labor of hauling large drift nets and loading the catch onto boats. The name 'Soran' is derived from the refrain, which serves as a rhythmic vocalization rather than a word with specific semantic meaning. During the early 20th century, the song evolved through various improvisational, comic, or erotic lyrical iterations as it accompanied the daily rhythms of the fishing industry.\n\nThe most widely recognized contemporary iteration, known as Nanchu Soran, emerged in 1991 at the Wakkanai Minami Junior High School. The school's director commissioned singer Takio Ito to teach his 1988 modernized version of the song, 'Takio no Sōran Bushi,' to students. To accompany this faster, rhythmically updated music, Butoh dancer Jushō Kasuga developed a new choreography. This version features sweeping, expansive movements that mimic the ocean waves and the physical exertion of the fishermen. The dance includes gestures of dragging nets, pulling ropes, and lifting heavy luggage over the shoulders, punctuated by the traditional, energetic calls of 'Dokkoisho!' and 'Soran!'\n\nFollowing the school's success at the 1992 Folk Song and Dance Awards National Convention and their subsequent receipt of the Prime Minister’s Grand Prix in 1993, the Nanchu Soran version spread rapidly. It is now a fixture in the Japanese school curriculum, performed by students and dance groups across the country. While the original folk song remains a part of the broader min'yo tradition and is performed at events like the Bon Odori, the Nanchu Soran choreography has become the standard for modern public performances, blending historical labor-based gestures with contemporary stage-dance energy.",
+  "album_candidates": [
+   {
+    "title": "Takio no Sōran Bushi",
+    "artist": "Takio Itō",
+    "source": "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Soran_Bushi_Starting_Waves_%2827765444611%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Soran_Bushi_Starting_Waves_%2827765444611%29.png/1280px-Soran_Bushi_Starting_Waves_%2827765444611%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4875,
+    "height": 3013,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Sakuramai Toronto / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASoran_Bushi_Starting_Waves_%2827765444611%29.png",
+    "description": "Soran Bushi (ソーラン節) at our video shoot at the JCCC."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -108,6 +142,350 @@
    "bon-odori"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated as a work song for herring fishermen on the Shakotan Peninsula of Hokkaido. The modern Nanchu Soran version was created in 1991 by Jushō Kasuga for Wakkanai Minami Junior High School, utilizing Takio Ito's 1988 musical arrangement.",
+   "how_it_is_danced": "The dance features expansive arm and leg movements that mimic the physical labor of fishing. Performers act out the motion of ocean waves, dragging nets, pulling ropes, and lifting heavy loads onto their shoulders, accompanied by rhythmic shouts of 'Dokkoisho!' and 'Soran!'",
+   "music_and_instruments": "The music is a min'yo (folk song) modernized by Takio Ito in 1988. It features a faster rhythm and contemporary instrumentation compared to the traditional sea shanty version.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Originally used to coordinate fishing labor, the dance is now performed in schools nationwide and at festivals such as the Bon Odori.",
+   "notable_figures": "Takio Ito (singer of the modernized 1988 version) and Jushō Kasuga (Butoh dancer and choreographer of the Nanchu Soran version).",
+   "regional_variants": "The primary variant is Nanchu Soran, which is the version taught in schools nationwide.",
+   "lineage": "Derived from traditional Hokkaido herring-fishing work songs (min'yo)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Mimicking ocean waves with arm movements",
+    "Dragging nets with sweeping arm and leg motions",
+    "Pulling ropes with rhythmic tension",
+    "Lifting luggage over the shoulders"
+   ],
+   "rhythm": "Fast, rhythmic, punctuated by vocal calls",
+   "formation": "not described in sources",
+   "level_notes": "Intermediate; requires physical coordination for mimetic movements."
+  },
+  "claims": [
+   {
+    "text": "Sōran Bushi is one of the most famous traditional songs and dance (min'yō) in Japan.",
+    "source": "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi"
+   },
+   {
+    "text": "It is a sea shanty that is said to have been first sung by the fishermen of Hokkaido.",
+    "source": "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi"
+   },
+   {
+    "text": "The commonly known version of the song and dance is called Nanchū Sōran (南中ソーラン) and was created in 1991 at the Wakkanai Minami Junior High School.",
+    "source": "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi"
+   },
+   {
+    "text": "The choreography was developed by the Butoh dancer Jushō Kasuga, which includes acting ocean waves, fishermen dragging nets, pulling ropes and lifting luggage over their shoulders.",
+    "source": "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi"
+   },
+   {
+    "text": "During regular intervals of the dance, the words 'Dokkoisho! Dokkoisho!' and 'Soran! Soran!' are called.",
+    "source": "https://en.wikipedia.org/wiki/S%C5%8Dran_Bushi"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "images": [
+   {
+    "title": "File:Soran Bushi Starting Waves (27765444611).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Soran_Bushi_Starting_Waves_%2827765444611%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Soran_Bushi_Starting_Waves_%2827765444611%29.png/1280px-Soran_Bushi_Starting_Waves_%2827765444611%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4875,
+    "height": 3013,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Sakuramai Toronto",
+    "description": "Soran Bushi (ソーラン節) at our video shoot at the JCCC.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASoran_Bushi_Starting_Waves_%2827765444611%29.png",
+    "attribution": "Sakuramai Toronto / Wikimedia Commons / CC0"
+   }
+  ],
+  "gaps": [
+   "Detailed costume descriptions",
+   "Specific footwork and posture technicalities",
+   "Seated/children adaptations"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "Call-and-response with rhythmic shouts of 'Dokkoisho!' and 'Soran!'",
+   "musical_form": "Modernized min'yo folk song",
+   "mood_keywords": [
+    "energetic",
+    "rhythmic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Takio no Sōran Bushi",
+     "artist": "Takio Itō"
+    }
+   ],
+   "sound_description": "A modernized version of a traditional sea shanty featuring a faster rhythm and contemporary musical arrangement."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Expansive movements mimicking pulling ropes and hauling nets",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "Energetic and rhythmic",
+   "signature_moves": [
+    {
+     "name": "Net Hauling",
+     "description": "Mimicking the physical dragging of fishing nets"
+    },
+    {
+     "name": "Rope Pulling",
+     "description": "Mimicking the tension of pulling ropes"
+    },
+    {
+     "name": "Luggage Lifting",
+     "description": "Mimicking the act of lifting heavy loads onto shoulders"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "From the Herring Boats to the Classroom",
+   "logline": "Discover how a 19th-century Hokkaido sea shanty became a modern Japanese school dance sensation.",
+   "beats": [
+    "Introduction to the herring-fishing history of Hokkaido",
+    "The role of the work song in coordinating labor",
+    "The 1991 creation of Nanchu Soran at Wakkanai Minami Junior High",
+    "The contribution of Butoh dancer Jushō Kasuga",
+    "The nationwide spread through the school curriculum",
+    "Demonstration of the core mimetic movements"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn the basic rhythmic calls",
+     "drills": [
+      "Practice the 'Dokkoisho!' call",
+      "Practice the 'Soran!' call"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Master the mimetic arm movements",
+     "drills": [
+      "Practice the net-hauling motion",
+      "Practice the rope-pulling motion"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Ocean waves",
+    "Fishing nets",
+    "School gymnasium"
+   ],
+   "instructor_persona": "A dance educator familiar with Japanese min'yo traditions",
+   "music_cue": "Takio no Sōran Bushi by Takio Itō"
+  },
+  "connections": [
+   {
+    "name": "Min'yo",
+    "relation": "parent",
+    "note": "Soran Bushi is a traditional Japanese folk song (min'yo)."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-21T20:45:37Z",
+  "qc_score": 9.35
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
+   "formation": "performance",
+   "rhythm": "lesson",
+   "sound": "performance",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
+ },
+ "lessons": [
+  {
+   "youtube_id": "jRi4ASsghXk",
+   "url": "https://www.youtube.com/watch?v=jRi4ASsghXk",
+   "title": "Soran Bushi Tutorial, Video 3 Pt. 1",
+   "channel": "Your Classroom Dance Teacher",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "8-7-6-5-4-3-2-1",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance."
+    },
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first section of the dance."
+    },
+    {
+     "t": "2:07",
+     "seconds": 127,
+     "segment": "layering",
+     "note": "The teacher adds the call-and-response vocal cues to the dance."
+    },
+    {
+     "t": "3:36",
+     "seconds": 216,
+     "segment": "music_practice",
+     "note": "The teacher practices the dance with music."
+    },
+    {
+     "t": "4:51",
+     "seconds": 291,
+     "segment": "recap",
+     "note": "The teacher reviews the steps and encourages the students."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kamaete",
+     "counts": "1",
+     "description": "Jump out into a wide stance with hands behind the back."
+    },
+    {
+     "name": "Wave",
+     "counts": "8-1",
+     "description": "Extend the right arm across the body and wave."
+    },
+    {
+     "name": "Grab and Pull",
+     "counts": "1-2",
+     "description": "Reach out to grab a rope and pull it in."
+    },
+    {
+     "name": "Net Toss",
+     "counts": "3-4",
+     "description": "Take a net and toss it out."
+    },
+    {
+     "name": "Knot and Pull",
+     "counts": "1-2",
+     "description": "Tie a knot and pull it tight."
+    },
+    {
+     "name": "Shuffle and Tilt",
+     "counts": "1-4",
+     "description": "Shuffle to the side and tilt the body."
+    }
+   ],
+   "cues": [
+    "Kamaete!",
+    "Hi!",
+    "Dokkoi sho!",
+    "Soran!"
+   ],
+   "images": [
+    "grabbing a rope",
+    "pulling it in",
+    "taking a net",
+    "tossing it out",
+    "tying a knot",
+    "pulling it tight"
+   ],
+   "safety": [
+    "The teacher emphasizes the importance of deep lunges and strong arm movements."
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, frequently checking in with the students. She uses a clear, step-by-step approach, breaking down the choreography into manageable sections.",
+   "distinctive_method": "The teacher uses a combination of verbal cues, metaphors, and physical demonstrations to teach the dance, making it easy for students to follow.",
+   "what_works": [
+    "The teacher's clear, step-by-step approach and frequent check-ins make the dance easy to follow.",
+    "The use of vocal cues and metaphors helps to reinforce the steps."
+   ],
+   "what_hinders": [
+    "The fast pace of the dance might be challenging for some beginners."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher introduces herself and the dance in a friendly and encouraging manner.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 56,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first section of the dance, breaking it down into smaller steps.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 207,
+     "end_s": 217,
+     "topic": "teaching",
+     "observation": "The teacher adds the call-and-response vocal cues to the dance, demonstrating how to incorporate them.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 336,
+     "end_s": 346,
+     "topic": "movement",
+     "observation": "The teacher practices the dance with music, demonstrating the full sequence.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 451,
+     "end_s": 461,
+     "topic": "teaching",
+     "observation": "The teacher reviews the steps and encourages the students, reinforcing the key points.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "LN1I9HGQfpY",
@@ -160,6 +538,15 @@
    }
   }
  ],
- "fingerprint": "b8dc4b6cbe31f0da",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/soran-bushi.json"
+ },
+ "fingerprint": "0903b1c2cc28f59d",
+ "updated": "2026-12-21"
 }

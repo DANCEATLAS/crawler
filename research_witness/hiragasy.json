@@ -1,0 +1,127 @@
+{
+ "slug": "hiragasy",
+ "version": 4,
+ "fingerprint": "20220cd836a21128",
+ "asked_at": "2026-12-21T22:19:10Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hiragasy",
+   "kind": "encyclopedia",
+   "chars": 6021
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Hiragasy",
+   "kind": "encyclopedia",
+   "chars": 5366
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01740",
+   "kind": "register",
+   "chars": 1337
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The tradition began in the late 18th century when King Andrianampoinimerina used musicians to draw crowds for his political speeches.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiragasy",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hiragasy is a performing art composed of song, dance, and speech.",
+   "stands_on": "https://ich.unesco.org/en/RL/01740",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Hiragasy",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Hiragasy or hira gasy (hira: song; gasy: Malagasy) is a musical tradition in Madagascar,  particularly among the Merina ethnic group of the Highland regions around the capital of Antananarivo. It is a day-long spectacle of music, dance, and kabary oratory performed by a troupe"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Hiragasy",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Composé de discours, de musique, de chants, de danses et d'acrobaties propres à la culture des peuples des hauts plateaux centraux de Madagascar (les Merina en particulier)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances typically last at least 1 hour and 30 minutes.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hiragasy",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/01740",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "It generally involves two troupes and lasts about one hour and thirty minutes, following a standard structure, including drumming, greetings, storytelling, dance and folk songs."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Men wear red malabary tunics and straw hats, while women wear Victorian-style dresses.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hiragasy",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music uses a 12/8 ternary rhythm called ba gasy.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hiragasy",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance structure includes the Sasitehaka, Kabary, Renihira, Dihy, and Zanakira.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Hiragasy",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Hiragasy",
+   "quote": "men typically wear straw hats, red coats and pants inspired by 19th century French military garb, and matching lamba cloth sashes; women wear identical dresses designed after the style popular among ladies of the court during the Imperial p",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Hiragasy",
+   "quote": "Hiragasy follow a specific structure under the direction of the troupe leader who is often the oldest member and responsible for the presentation of kabary.  \n1. The Sasitehaka: Over the course of approximately ten minutes, the male members",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

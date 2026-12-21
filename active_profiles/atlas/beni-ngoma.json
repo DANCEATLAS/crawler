@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Beni is performed both as a mobile street parade and as a stationary dance for weddings.",
+          "source": "https://en.wikipedia.org/wiki/Beni_(music)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "performed both as a street parade and stationary as a wedding dance",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "large marching drums",
+        "brass instruments",
+        "percussion",
+        "wooden wind instruments"
+      ],
+      "meter": "Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "parade",
+        "military",
+        "competitive"
+      ],
+      "musical_form": "Competitive marching band parade and call-and-response song structure",
+      "reference_recordings": [],
+      "rhythm_pattern": "African cross-beats and polyrhythm over marching drum cadence",
+      "sound_description": "A driving blend of heavy marching drums, brass horns, and percussion delivering polyrhythmic African cross-beats accompanied by Swahili vocal melodies.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Swahili song call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Military drill-inspired marching modified to polyrhythmic timing"
+      ],
+      "formation": "Linear military drill lines, street parades, or stationary circles",
+      "level_notes": "Beginners focus on matching drill marching steps to cross-beat drum patterns.",
+      "rhythm": "African cross-beats and polyrhythms replacing standard Western march time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3375d42c7dc805b7b1c41e3fbb87c19984ac2ca936a69a0a3f3269a4afb39b4a",
+  "fingerprint": "2e49705b7915dc79a553223aa5945f860d1572850b768de0e487151aee568bec",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +80,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +97,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and arm positions are used by modern Matarumbeta band dancers during drill maneuvers? Evidence needed: Field video recordings of Matarumbeta bands in Dar es Salaam weddings."
     ]
   },
   "id": "atlas:beni-ngoma",
@@ -45,8 +109,18 @@
   ],
   "music_options": [],
   "name": "Beni Ngoma",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d4ed733cbc91fb62",
+      "next_evidence": "Field video recordings of Matarumbeta bands in Dar es Salaam weddings.",
+      "question": "What specific step patterns and arm positions are used by modern Matarumbeta band dancers during drill maneuvers?",
+      "source": "https://en.wikipedia.org/wiki/Beni_(music)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique details are absent in written sources, requiring visual documentation for instructional synthesis."
+    }
+  ],
+  "research_file": "research_results/beni-ngoma.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +131,8 @@
   },
   "slug": "beni-ngoma",
   "sources": [
-    "https://books.google.com/books/about/Dance_and_Society_in_Eastern_Africa_1890.html?id=qdokqx1a3aMC",
-    "https://en.wikipedia.org/wiki/Beni_(music)"
+    "https://en.wikipedia.org/wiki/Beni_(music)",
+    "https://www.wikidata.org/wiki/Q55605210"
   ],
   "state": "researching",
   "video_evidence": []

@@ -1,6 +1,6 @@
 # Jota — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Raise both arms high above the head in an open, curved carriage holding castanets.
 NARRATION: Execute triple-time waltz-like travelling steps moving forward and backward with a partner.
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count it: 1-2-3 / 1-2-3-1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.
+NARRATION: Count: 1-2-3 / 1-2-3-1-2-3. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,10 +123,10 @@ NARRATION: Step 1: Raise both arms high above the head in an open, curved carria
 NARRATION: Step 2: Execute triple-time waltz-like travelling steps moving forward and backward with a partner.
 NARRATION: Footwork from the sources: Waltzing steps embellished with light spring-like hops on the balls of the feet, rapid foot shifts, and regional variations in sharpness.
 NARRATION: Drill: Practice the 1-2-3 travelling step forward and backward across the floor.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate small spring-like hops on the balls of the feet between changes of weight.
@@ -134,7 +134,7 @@ NARRATION: Step 4: Click castanets or snap fingers (triscar) rhythmically on the
 NARRATION: Drill: Hold both arms in a curved position above the head for two consecutive minutes while stepping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.
+NARRATION: Count: 1-2-3 / 1-2-3-1-2-3. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,10 +196,10 @@ NEEDS: tempo
 NARRATION: Step 1: Raise both arms high above the head in an open, curved carriage holding castanets.
 NARRATION: Step 2: Execute triple-time waltz-like travelling steps moving forward and backward with a partner.
 NARRATION: Drill: Execute low springs on beat one of each triple-meter measure.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate small spring-like hops on the balls of the feet between changes of weight.
@@ -210,7 +210,7 @@ NARRATION: Drill: Isolate castanet rhythms using finger rolls and sharp strikes 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -229,7 +229,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing opposite one another in localized floor spaces, transitioning through group figures, circular rounds, or facing lines.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -260,7 +260,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.
+NARRATION: Count: 1-2-3 / 1-2-3-1-2-3. The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Triple-meter rhythmic pulse driven by strummed chordal strings or percussion, accented by castanet clicks and dotted eighth-sixteenth figures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -272,10 +272,10 @@ NEEDS: tempo
 NARRATION: Step 1: Incorporate small spring-like hops on the balls of the feet between changes of weight.
 NARRATION: Step 2: Click castanets or snap fingers (triscar) rhythmically on the main accents of the triple meter.
 NARRATION: Drill: Practice circular couple rotations around a central axis while maintaining eye contact.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Triscar: The rhythmic clicking of fingers used in place of or alongside castanet accompaniment.
@@ -284,7 +284,7 @@ NARRATION: Drill: Execute sharp direction changes and tijireta footwork without 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -303,7 +303,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing opposite one another in localized floor spaces, transitioning through group figures, circular rounds, or facing lines.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -342,9 +342,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
-Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / 1-2-3-1-2-3
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: 1 2 3 starting with your right; step point step back
 
 Sources (8): https://en.wikipedia.org/wiki/Jota_(music); https://www.wikidata.org/wiki/Q252626; https://es.wikipedia.org/wiki/Jota_(música); https://fr.wikipedia.org/wiki/Jota; https://pt.wikipedia.org/wiki/Jota_(música); https://de.wikipedia.org/wiki/Jota_(Tanz); https://archive.org/details/sietecancionespo00fall; https://archive.org/details/birch_122up

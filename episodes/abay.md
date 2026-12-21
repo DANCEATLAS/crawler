@@ -1,6 +1,6 @@
 # Abayı — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 7/8 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-21 · judge 10.0 · 7/8 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; notable figures; two or more connections
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Abayı · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: We explore the humor of middle age in Shaki.
+NARRATION: This is the humor of middle age in Shaki.
 NARRATION: This is Abayı, a traditional dance.
 ON SCREEN: Hero video, first 10 seconds (Lw9W3d8YFD0)
 ON SCREEN: Title card: Abayı · Azerbaijan · Traditional
@@ -20,23 +20,23 @@ MUSIC: theme (30 s)
 ### 2. Where and when (70 s) · `where`
 NARRATION: Abayı originates in the Shaki and Zaqatala regions of Azerbaijan.
 NARRATION: The name comes from local terminology where middle-aged people are called "Abayı." Composers from Shaki created the melody.
-NARRATION: Historically, Abayı began as a group performance before it evolved into an individual solo style.
+NARRATION: Historically, Abayı began as a group performance before it evolved into an individual solo dance style.
 ON SCREEN: Map: Azerbaijan · Europe
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The dance focuses on the theme of middle age.
-NARRATION: It serves as an entertaining performance that humorously portrays this phase of life.
-NARRATION: The practice offers health benefits, including cardiovascular improvement, muscle and bone strengthening, increased flexibility, better coordination, endurance, and stress reduction.
-NARRATION: Today, it remains a living tradition.
+NARRATION: The primary subject of Abayı is middle age.
+NARRATION: The dance serves as an entertaining performance that humorously portrays this phase of life.
+NARRATION: It offers health benefits including cardiovascular improvement, muscle and bone strengthening, increased flexibility, better coordination, endurance, and stress reduction.
+NARRATION: Today, it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Middle-aged men or women perform the dance at a slow tempo.
-NARRATION: Performers use exaggerated, humorous movements to convey the theme.
-NARRATION: While originally a group dance, modern practice focuses on individual solo performance.
+NARRATION: Middle-aged men or women perform this dance at a slow tempo.
+NARRATION: Performers use slightly exaggerated and humorous movements to convey the theme.
+NARRATION: While originally executed in groups, modern practice focuses on individual solo performance.
 NARRATION: Watch for the exaggeration of middle age.
 ON SCREEN: Hero video full screen, 30–45 s (Lw9W3d8YFD0)
 ON SCREEN: Captions name each signature move as it appears
@@ -44,10 +44,10 @@ ON SCREEN: Formation: Individual solo dance space; historically performed in gro
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Shaki composers created the melody.
+NARRATION: Shaki composers created the melody of Abayı.
 NARRATION: The performance uses a slow tempo and traditional Azerbaijani instruments: the tar, kamancha, saz, and daf.
 NARRATION: Listen for the tar, kamancha, saz, and daf.
-NARRATION: The music features a melody from Shaki musicians, driven by the rhythmic daf and the interplay of the tar, saz, and kamancha at a slow tempo suited for comedic pantomime.
+NARRATION: The music features a melody from Shaki musicians, driven by the rhythmic framing of the daf and the melodic interplay of the tar, saz, and kamancha at a slow, measured tempo suitable for comedic pantomime.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -61,7 +61,7 @@ MUSIC: underscore
 NEEDS: costume_and_setting, images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Abayı is an Azerbaijani folk dance that started as a group tradition in Shaki and Zaqatala before evolving into a solo form.
+NARRATION: Abayı belongs to the Azerbaijani folk dance tradition, originating as a group dance in Shaki and Zaqatala before evolving into its current solo form.
 ON SCREEN: Names on screen as they are spoken
 MUSIC: underscore
 NEEDS: notable_figures
@@ -74,9 +74,9 @@ NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, try one step. Adopt an exaggerated, humorous posture to portray middle age.
-NARRATION: Execute slow, deliberate steps to the measured tempo of the tar and daf.
+NARRATION: Execute slow, deliberate steps matched to the measured tempo of the tar and daf.
 NARRATION: Count it: .
-NARRATION: Chapter 1 begins slowly.
+NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
@@ -110,16 +110,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Adopt an exaggerated, humorous posture for middle age.
-NARRATION: Step 2: Execute slow, deliberate steps to the tempo of the tar and daf.
+NARRATION: Step 1: Adopt an exaggerated, humorous posture appropriate for portraying middle age.
+NARRATION: Step 2: Execute slow, deliberate steps matched to the measured tempo of the tar and daf.
 NARRATION: Drill: Step in place to a slow daf beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Incorporate theatrical body gestures that exaggerate middle-aged mannerisms.
-NARRATION: Drill: Practice adopting relaxed, exaggerated upper-body postures.
+NARRATION: Step 3: Incorporate theatrical body gestures that exaggerate middle-aged movement mannerisms.
+NARRATION: Drill: Practice adopting exaggerated, relaxed upper-body postures.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -132,7 +132,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempos or aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Performers execute the exaggerated arm, torso, and facial gestures depicting middle age while seated safely in a chair. · For children: Turn the performance into a character-acting game where children imitate the slow, funny walking habits of grandparents.
 MUSIC: silence
@@ -176,16 +176,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Adopt an exaggerated, humorous posture for middle age.
-NARRATION: Step 2: Execute slow, deliberate steps to the tempo of the tar and daf.
+NARRATION: Step 1: Adopt an exaggerated, humorous posture appropriate for portraying middle age.
+NARRATION: Step 2: Execute slow, deliberate steps matched to the measured tempo of the tar and daf.
 NARRATION: Drill: Isolate slow arm gestures depicting everyday middle-aged actions.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Incorporate theatrical body gestures that exaggerate middle-aged mannerisms.
-NARRATION: Middle-age exaggeration: Use humorous, exaggerated physical gestures to illustrate middle-aged mannerisms.
+NARRATION: Step 3: Incorporate theatrical body gestures that exaggerate middle-aged movement mannerisms.
+NARRATION: Middle-age exaggeration: Humorous, exaggerated physical gestures illustrating the mannerisms of middle age.
 NARRATION: Drill: Combine facial humor and body posture while stepping slowly.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -200,7 +200,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempos or aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Performers execute the exaggerated arm, torso, and facial gestures depicting middle age while seated safely in a chair. · For children: Turn the performance into a character-acting game where children imitate the slow, funny walking habits of grandparents.
 MUSIC: silence
@@ -243,15 +243,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute slow, deliberate steps to the tempo of the tar and daf.
-NARRATION: Step 2: Incorporate theatrical body gestures that exaggerate middle-aged mannerisms.
+NARRATION: Step 1: Execute slow, deliberate steps matched to the measured tempo of the tar and daf.
+NARRATION: Step 2: Incorporate theatrical body gestures that exaggerate middle-aged movement mannerisms.
 NARRATION: Drill: Perform a continuous solo sequence across the floor to live or recorded tar and kamancha music.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Middle-age exaggeration: Use humorous, exaggerated physical gestures to illustrate middle-aged mannerisms.
+NARRATION: Middle-age exaggeration: Humorous, exaggerated physical gestures illustrating the mannerisms of middle age.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -265,7 +265,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid fast tempos or aggressive athletic movements that detract from the slow, humorous characterization.
+NARRATION: Avoid fast tempo or aggressive athletic movements that detract from the slow, humorous characterization.
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Performers execute the exaggerated arm, torso, and facial gestures depicting middle age while seated safely in a chair. · For children: Turn the performance into a character-acting game where children imitate the slow, funny walking habits of grandparents.
 MUSIC: silence
@@ -309,7 +309,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 436 tutorial(s) of the folk-circle family studied · videos studied: 436
+Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs

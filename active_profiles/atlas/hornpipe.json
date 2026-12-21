@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex footwork"
+        ],
+        "counts": "Simple 4-count patterns.",
+        "duration_minutes": "5",
+        "game_version": "A rhythmic tapping game mimicking the sailor's hornpipe."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid turns"
+        ],
+        "counts": "Simplified 4/4 counts.",
+        "seated_version": "Perform the footwork while seated, focusing on rhythmic tapping.",
+        "standing_version": "Use a chair for balance while practicing the footwork.",
+        "tempo_and_range": "Reduced tempo to ensure comfort."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Folded across the chest or held at the sides.",
+      "difficulty": "intermediate",
+      "footwork": "Rapid, percussive steps using hard shoes to emphasize the beat.",
+      "formation_and_space": "Solo, couples, or rounds.",
+      "hips_and_torso": "Torso remains still and calm while the legs perform complex movements.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples perform turns and hand-swings.",
+      "posture": "Upright and calm, with arms often folded across the chest.",
+      "signature_moves": [
+        {
+          "description": "Percussive footwork used to mark the rhythm.",
+          "name": "Hard shoe tapping"
+        }
+      ],
+      "tempo_feel": "Lively and energetic.",
+      "what_to_avoid": "Excessive upper body movement."
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Concertina",
+        "Wind instruments"
+      ],
+      "meter": "4/4 or 3/2",
+      "mood_keywords": [
+        "lively",
+        "cheerful",
+        "rhythmic"
+      ],
+      "musical_form": "Two-part structure with repetitions",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "The College Hornpipe"
+        }
+      ],
+      "rhythm_pattern": "Even rhythm or syncopated, depending on the historical period.",
+      "sound_description": "Lively and rhythmic, often featuring a distinct, percussive quality. The melody is typically upbeat, with clear divisions that allow for variation.",
+      "tempo_bpm": "113",
+      "vocal_style": "Not applicable"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain a calm, upright torso with arms folded across the chest.",
+        "Execute rapid, percussive footwork using hard shoes.",
+        "Syncopate the rhythm to match the 4/4 or 3/2 time signature."
+      ],
+      "formation": "Solo or couples in a line or circle",
+      "level_notes": "Beginners should focus on maintaining a steady, calm upper body while practicing basic rhythmic footwork.",
+      "rhythm": "4/4 or 3/2 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5891a8bb74e1053bf84c013e46a868b4b792ff321b164e56cd7c15387e36d4b9",
+  "fingerprint": "759798e3b162522c6bd341eeee5c56608fbb8c58dc61284ff57f704318b0ed35",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +89,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, standardized 'sailor's hornpipe' steps that are consistent across different maritime traditions? Evidence needed: Historical dance manuals from the 19th century."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +105,6 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods"
     ]
   },
@@ -45,7 +116,17 @@
   ],
   "music_options": [],
   "name": "Hornpipe",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "894f59cb2d92b279",
+      "next_evidence": "Historical dance manuals from the 19th century.",
+      "question": "Are there specific, standardized 'sailor's hornpipe' steps that are consistent across different maritime traditions?",
+      "source": "https://en.wikipedia.org/wiki/Hornpipe",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a more concrete movement profile for the sailor's variant."
+    }
+  ],
   "research_file": "research_results/hornpipe.json",
   "runtime_active": false,
   "scope": {
@@ -58,8 +139,19 @@
   "slug": "hornpipe",
   "sources": [
     "https://en.wikipedia.org/wiki/Hornpipe",
-    "Source: Hornpipe on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Hornpipe"
+    "https://www.wikidata.org/wiki/Q1547484",
+    "https://es.wikipedia.org/wiki/Hornpipe",
+    "https://fr.wikipedia.org/wiki/Hornpipe",
+    "https://de.wikipedia.org/wiki/Hornpipe_(Tanz)",
+    "https://it.wikipedia.org/wiki/Hornpipe",
+    "https://archive.org/details/concertinahowtop00devi"
   ],
   "state": "researching",
-  "video_evidence": []
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/OmBvXai_c9Y.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=OmBvXai_c9Y"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "shexani",
  "name": "Shexani",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IQ"
@@ -58,6 +58,10 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "review",
+  "qc_score": 8.65,
+  "last_researched_at": "2026-12-21T20:46:06Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
    "verdict": "pass",
@@ -87,6 +91,45 @@
    "govend",
    "halay"
   ]
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 8,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -171,6 +214,6 @@
    }
   }
  ],
- "fingerprint": "2aa4da7a2a3fde97",
- "updated": "2026-12-20"
+ "fingerprint": "fd9382ae623a80d6",
+ "updated": "2026-12-21"
 }

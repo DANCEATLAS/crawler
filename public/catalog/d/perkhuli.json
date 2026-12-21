@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "perkhuli",
  "name": "Perkhuli",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GE"
@@ -12,7 +12,9 @@
   "name": "Perkhuli",
   "country": "Georgia",
   "country_code": "GE",
+  "flag_emoji": "🇬🇪",
   "region": "mountains",
+  "family": "folk-circle",
   "era": "Ancient",
   "tagline": "Georgia's ancient round/tower dance",
   "profile": "Perkhuli is a predominantly male Georgian folk round dance; its name comes from 'pekhi' (foot) (Wikipedia). Of at least 20 versions, the 'multi-level' perkhuli is among the most popular, with one group of dancers standing on another group's shoulders to music in 3/4 time; another version alternates slow and fast rounds in 4/4. The northwestern mountain region of Svaneti is especially rich in perkhuli repertoire. Often described as the ritual forebearer of all Georgian folk choreography, it is danced with songs and shouts and welcomes participants of any number (georgia.travel).",
@@ -31,7 +33,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Perkhuli",
-   "https://heritagesites.ge/uploads/files/599d49e41f7c0.pdf"
+   "https://heritagesites.ge/uploads/files/599d49e41f7c0.pdf",
+   "https://www.wikidata.org/wiki/Q20580853"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Perkhuli",
   "wikidata_qid": "Q20580853",
@@ -67,6 +70,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.45,
+  "last_researched_at": "2026-12-21T20:13:46Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Perkhuli represents a foundational element of Georgian folk culture, specifically rooted in the high-altitude landscapes of the northwestern Svaneti region. The dance is defined by its circular formation, a shape that historically linked participants in communal ritual. While the term encompasses a broad repertoire of at least 20 documented variations, the most visually striking is the 'multi-level' perkhuli. In this version, a base circle of men provides a stable platform for a second group of dancers to ascend and stand upon their shoulders, creating a rotating tower of bodies that moves in unison to the music.\n\nTechnically, the dance operates across different rhythmic structures depending on the specific regional variant. Some versions utilize a 3/4 time signature, particularly those involving the multi-level formations, while others alternate between slow and fast sections set to a 4/4 meter. The movement is collective rather than individualistic; the dancers are physically linked, often by the waist or shoulders, to maintain the integrity of the circle or the tower. This physical connection is essential for the stability of the upper tier in multi-level versions, where the weight distribution must be precise to allow the entire structure to rotate without collapsing.\n\nThe music for Perkhuli is typically vocal, often involving the complex polyphonic singing for which Georgia is famous. The tempo can shift dramatically, moving from a measured, solemn pace in the opening rounds to a rapid, energetic tempo as the dance progresses. These shifts in speed require the dancers to maintain tight synchronization, especially when navigating the transition between the slow and fast phases of the 4/4 variants. The 2013 inscription of Perkhuli on the Intangible Cultural Heritage of Georgia list reflects its status not merely as a performance but as a living monument to the social and ritual history of the Georgian people.\n\nIn contemporary practice, Perkhuli is maintained by both village communities in the mountains and professional folklore ensembles. The Svaneti region remains the primary repository for the most ancient forms of the dance, where it continues to be performed during traditional festivals. The preservation of these 20 variants ensures that the specific footwork and structural nuances—such as the transition from a single ring to a double-storied tower—are passed down through generations of male dancers.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -79,6 +89,206 @@
    "samaia",
    "kazbeguri"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Perkhuli is an ancient Georgian tradition with deep roots in the northwestern mountainous region of Svaneti. It was formally recognized for its historical significance when it was inscribed on the Intangible Cultural Heritage of Georgia list in 2013.",
+   "how_it_is_danced": "The dance is performed in a round formation. In the multi-level version, one group of dancers stands on the shoulders of another group. Movement involves rotating the circle, sometimes alternating between slow and fast rounds depending on the specific version and its time signature.",
+   "music_and_instruments": "The music is performed in either 3/4 or 4/4 time. The 3/4 time is typically associated with the multi-level forms, while the 4/4 time is used for versions that feature alternating slow and fast tempos.",
+   "costume_and_setting": "Traditionally performed in the mountainous regions of Georgia, particularly Svaneti. While specific costumes are not detailed in the sources, it is a predominantly male dance performed in communal settings.",
+   "occasions_and_meaning": "As a round dance, it serves as a communal expression of unity. Its inclusion in the Intangible Cultural Heritage list highlights its role as a significant cultural marker for the Georgian people.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "The northwestern mountainous region of Svaneti is noted as being particularly rich in the Perkhuli repertoire, containing many of the 20 known versions.",
+   "lineage": "Perkhuli is a 'predominantly male folk round dance' that has evolved into at least 20 distinct versions across Georgia."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Form a closed circle with other male dancers",
+    "Link arms or shoulders to establish a communal frame",
+    "Execute slow walking steps in a circular path for the 4/4 slow round",
+    "Increase tempo for the fast round while maintaining the circle integrity",
+    "For advanced levels, ascend to the shoulders of the base dancers to form the second tier"
+   ],
+   "rhythm": "Alternates between 3/4 time for towers and 4/4 time for slow/fast rounds",
+   "formation": "Round (circle) or multi-level tower",
+   "level_notes": "The basic round is accessible to beginners, but the multi-level tower requires significant strength and balance."
+  },
+  "claims": [
+   {
+    "text": "Perkhuli is a predominantly male folk round dance from Georgia.",
+    "source": "https://en.wikipedia.org/wiki/Perkhuli"
+   },
+   {
+    "text": "There are at least 20 different versions of the dance.",
+    "source": "https://en.wikipedia.org/wiki/Perkhuli"
+   },
+   {
+    "text": "The multi-level version involves dancers standing on the shoulders of others.",
+    "source": "https://en.wikipedia.org/wiki/Perkhuli"
+   },
+   {
+    "text": "One version of the dance alternates between slow and fast rounds in 4/4 time.",
+    "source": "https://en.wikipedia.org/wiki/Perkhuli"
+   },
+   {
+    "text": "The Svaneti region is a major center for this dance repertoire.",
+    "source": "https://en.wikipedia.org/wiki/Perkhuli"
+   },
+   {
+    "text": "The dance was officially recognized as intangible cultural heritage in 2013.",
+    "source": "https://en.wikipedia.org/wiki/Perkhuli"
+   },
+   {
+    "text": "The dance is currently practiced as a living tradition in Georgia.",
+    "source": "https://en.wikipedia.org/wiki/Perkhuli"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork patterns (steps) are not detailed in the sources.",
+   "Specific vocal lyrics or song titles are not listed.",
+   "The exact method of mounting the shoulders in the multi-level version is not described."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "3/4 or 4/4",
+   "rhythm_pattern": "Alternating slow and fast rounds in 4/4; steady 3/4 for multi-level",
+   "instruments": [
+    "Vocal polyphony"
+   ],
+   "vocal_style": "Georgian polyphonic singing",
+   "musical_form": "Sectional (slow and fast rounds)",
+   "mood_keywords": [
+    "stately",
+    "energetic",
+    "communal",
+    "powerful"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is characterized by its rhythmic shifts, moving from a measured 4/4 time in slow rounds to a more driving tempo, or maintaining a consistent 3/4 meter for the complex multi-level tower formations."
+  },
+  "movement_profile": {
+   "posture": "Upright and strong, necessary for supporting the weight of other dancers in multi-level versions",
+   "footwork": "Circular walking or stepping patterns; specific steps not described in sources",
+   "arms_and_hands": "Linked with other dancers to form a continuous circle",
+   "hips_and_torso": "Stable and centered to support the human tower",
+   "formation_and_space": "A round dance (circle) that can expand vertically into multiple levels",
+   "partnering": "Communal; dancers work as a single unit to support the tower",
+   "tempo_feel": "Varies between slow, deliberate movements and fast, energetic rounds",
+   "signature_moves": [
+    {
+     "name": "Multi-level tower",
+     "description": "Dancers stand on the shoulders of the base circle to create a two-tiered rotating structure"
+    }
+   ],
+   "levels_and_jumps": "Two levels (base and upper tier); no jumps described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "Loss of synchronization in the circle which can destabilize the multi-level tower"
+  },
+  "episode_brief": {
+   "title_hook": "The Living Towers of Svaneti",
+   "logline": "In the high Caucasus, men build rotating towers of flesh and bone to the sound of ancient polyphony.",
+   "beats": [
+    "A wide shot of the Svaneti mountains at dawn",
+    "A group of men gathering in a circle, linking arms",
+    "The first slow steps of the 4/4 round dance",
+    "The transition as the tempo quickens and the circle tightens",
+    "The dramatic ascent of the second tier of dancers onto shoulders",
+    "The rotating human tower moving in 3/4 time",
+    "Close-up on the faces of the base dancers showing the physical strain and focus"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic circle rotation",
+     "drills": [
+      "Walking in a synchronized circle to a 4/4 beat",
+      "Maintaining arm linkage while changing tempo",
+      "Practicing the transition from slow to fast rounds"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Develop the strength for the base",
+     "drills": [
+      "Weight-bearing stance practice",
+      "Synchronized circular movement while carrying static weight",
+      "Communication cues for the circle"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute the multi-level tower",
+     "drills": [
+      "Safe mounting techniques for the upper tier",
+      "Balancing on moving shoulders",
+      "Rotating the full two-level structure in 3/4 time"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The interlocking hands of the dancers",
+    "The vertical line of the human tower against the mountain backdrop",
+    "The circular path worn into the ground"
+   ],
+   "instructor_persona": "A village elder from Svaneti, emphasizing strength, unity, and the weight of tradition",
+   "music_cue": "A transition from a low, droning polyphonic chant to a rhythmic 3/4 melody"
+  },
+  "connections": [
+   {
+    "name": "Partsa",
+    "relation": "sibling",
+    "note": "Another Georgian dance featuring multi-level formations, specifically from the Guria region."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Participants sit in a circle and perform synchronized arm movements and rhythmic clapping to the 4/4 time.",
+    "standing_version": "A single-level slow round dance with hand-holding for balance, avoiding the multi-level tower.",
+    "tempo_and_range": "Maintain the slow round tempo throughout; reduce the step size.",
+    "counts": "Simple 1-2-3-4 walking counts.",
+    "avoid": [
+     "Shoulder mounting",
+     "Fast rotations",
+     "Sudden tempo changes"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' circle dance where children try to match the speed of the 'elder' in the center.",
+    "duration_minutes": "3",
+    "counts": "1-2-3 for the 3/4 version; 1-2-3-4 for the 4/4 version.",
+    "avoid": [
+     "Standing on shoulders",
+     "High-impact weight bearing"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-21T20:13:46Z",
+  "qc_score": 9.45
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -132,6 +342,15 @@
    }
   }
  ],
- "fingerprint": "cbe9ee124a9afff1",
- "updated": "2026-12-13"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/perkhuli.json"
+ },
+ "fingerprint": "6227c794dcbc5f49",
+ "updated": "2026-12-21"
 }

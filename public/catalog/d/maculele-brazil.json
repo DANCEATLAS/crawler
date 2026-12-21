@@ -41,7 +41,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Maculel%C3%AA_(stick_dance)",
   "wikidata_qid": "Q476719",
   "unesco": false,
-  "hero_video_youtube_id": "kFEPjAW_64Q",
+  "hero_video_youtube_id": "Hvs2Tf_aH1o",
+  "video_stack": [
+   {
+    "youtube_id": "Hvs2Tf_aH1o",
+    "role": "hero",
+    "title": "Maculelê - Espetáculo Ayeye (Nova Era)",
+    "channel": "Um Quê de Negritude",
+    "hd": true
+   },
+   {
+    "youtube_id": "F9UhzFEkYwE",
+    "role": "rendition",
+    "title": "MACULELÊ",
+    "channel": "Borrachinha - Capoeira",
+    "hd": true
+   },
+   {
+    "youtube_id": "Qo6nOt4Mkm0",
+    "role": "rendition",
+    "title": "Maculelê com Contramestre Vaguinho da Escola Piracicabana de Capoeira Angola.",
+    "channel": "Escola Piracicabana de Capoeira Angola - EPCA",
+    "hd": false
+   },
+   {
+    "youtube_id": "3ea5lVezHjo",
+    "role": "rendition",
+    "title": "5 Minute Basic Brazilian Dance | Maculele | Brazilian Warrior Workout",
+    "channel": "Hip Shake Fitness",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -79,15 +109,11 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-10T19:10:48Z",
-   "soft_fail": [
-    "hd",
-    "named",
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-21T21:10:04Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "capoeira",
@@ -339,13 +365,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
@@ -357,11 +379,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/maculele-brazil.json"
  },
- "fingerprint": "7e898888d7c11591",
- "updated": "2026-12-20"
+ "fingerprint": "d7c281ef5cc4933d",
+ "updated": "2026-12-21"
 }

@@ -1,13 +1,76 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hand clapping (brassa) to accentuate the downbeat.",
+      "difficulty": "beginner",
+      "footwork": "Stomping (pisotea) with one foot planted.",
+      "formation_and_space": "Individual or pairs in a circle or gathering.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Forbidden to touch.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Stomping the foot to the drummer's rhythm.",
+          "name": "Pisotea"
+        },
+        {
+          "description": "Hand clapping to accentuate the downbeat.",
+          "name": "Brassa"
+        }
+      ],
+      "tempo_feel": "Faster and more intense in the sera section.",
+      "what_to_avoid": "Do not touch your partner while dancing."
+    },
+    "music_profile": {
+      "instruments": [
+        "bari (drum)",
+        "chapi (hoe)",
+        "wiri",
+        "agan",
+        "triangle"
+      ],
+      "meter": "12/8",
+      "mood_keywords": [
+        "intense",
+        "rhythmic",
+        "dialogue"
+      ],
+      "musical_form": "Binary (Habri and Sera)",
+      "reference_recordings": [
+        {
+          "artist": "not described in sources",
+          "title": "Nochi No Ke Lagami Bai"
+        }
+      ],
+      "rhythm_pattern": "Alternating open (habri) and closed (sera) beats",
+      "sound_description": "A complex rhythmic dialogue featuring a deep-toned barrel drum and the sharp, metallic scraping and striking of iron tools, led by a vocal pregon.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response between pregon (lead) and coro (chorus)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Plant one foot firmly on the floor.",
+        "Stomp the other foot to the rhythm of the drum (pisotea).",
+        "Clap hands (brassa) to accentuate the downbeat."
+      ],
+      "formation": "Individual or pairs",
+      "level_notes": "Beginner-friendly, provided the etiquette of no-touching is observed.",
+      "rhythm": "12/8 pulse"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c45af52480cf715ced3056bf52ca668968c7255b6e9198215a77083dd2e1f3fb",
+  "fingerprint": "ab3aa6c1a9eb2efdc871476c6c6c96371639bcd022becc0af289bf9a01bd54d3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +78,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific postural requirements for the Tambu dancer? Evidence needed: Ethnographic observation or instructional video analysis."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +107,18 @@
   ],
   "music_options": [],
   "name": "Tambu",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a840393f7551ed87",
+      "next_evidence": "Ethnographic observation or instructional video analysis.",
+      "question": "What are the specific postural requirements for the Tambu dancer?",
+      "source": "https://en.wikipedia.org/wiki/Tambu_(music)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe footwork and etiquette but lack detail on the upper body and posture."
+    }
+  ],
+  "research_file": "research_results/tambu.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +130,9 @@
   "slug": "tambu",
   "sources": [
     "https://en.wikipedia.org/wiki/Tambu_(music)",
-    "https://iupress.org/9780253223371/tambu/"
+    "https://www.wikidata.org/wiki/Q1871532",
+    "https://pt.wikipedia.org/wiki/Tambú"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

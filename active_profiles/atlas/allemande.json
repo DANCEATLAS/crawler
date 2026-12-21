@@ -3,98 +3,149 @@
     "adaptations": {
       "children": {
         "avoid": [
-          "complex complex arm-weaving tangles",
-          "extended static posture holds",
-          "fast rotational dizziness"
+          "Complex back-to-back arm holds",
+          "Rigid historical posture corrections"
         ],
-        "counts": "4 simple counts per movement phrase.",
-        "duration_minutes": "3",
-        "game_version": "A playful processional line game where children hold hands and march forward in rhythm, swapping partners on cue."
+        "counts": "Count 1 (step), 2 (step), 3 (step), 4 (little kick).",
+        "duration_minutes": "15",
+        "game_version": "The Partner Thief game based on Arbeau's description: dancers process in a long line, and on a drum signal, an extra dancer tags in to steal a partner while everyone matches the step-step-step-kick pattern."
       },
       "derived": true,
       "seniors": {
         "avoid": [
-          "fast spinning turns",
-          "deep knee bends",
-          "sudden shifts in balance"
+          "Jumping or hopping variations from the third section",
+          "Quick overhead arm twists",
+          "Rapid turns"
         ],
-        "counts": "4 slow counts per sequence matching a halved musical tempo.",
-        "seated_version": "Perform the arm-turn variations and hand gestures while seated in a stable chair with upright posture.",
-        "standing_version": "Execute the walking steps and arm holds with optional wall or partner support for balance.",
-        "tempo_and_range": "Reduced tempo and shortened step range, eliminating all small hops or jumps."
+        "counts": "Counts 1, 2, 3 forward walk; count 4 low toe tap.",
+        "seated_version": "Perform the three-count forward leg extensions and foot lifts while seated in an upright chair, maintaining posture and gentle arm clasping with a partner.",
+        "standing_version": "Perform the processional walk along a stable barre or supported by a partner, stepping three paces and executing a low toe tap instead of an elevated leg lift.",
+        "tempo_and_range": "Maintain a slow, unhurried walking tempo; keep leg lifts below shin height."
       }
     },
     "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "Couples hold hands in lines, transitioning in later styles to crossed-arm holds on the back and complex arm-weaving turns",
-      "difficulty": "intermediate",
-      "footwork": "Three walking steps forward followed by a grève or pied en l'air (lifting the free foot without a jump)",
-      "formation_and_space": "Couples arranged in a line moving forward down the length of the room and performing turns at the end",
-      "hips_and_torso": "Calm and composed, avoiding excessive swaying or exaggerated lower body movement",
-      "levels_and_jumps": "Low level floor movements, with small springing steps and hops introduced only in the livelier third section",
-      "partnering": "Couples hold hands or forearms, with historical accounts noting partners occasionally stealing each other's partners",
-      "posture": "Stately, upright, and formal with moderate gravity",
-      "signature_moves": [
+      "feedback_rules": [
         {
-          "description": "Lifting the free foot into the air on the final beat of the 4-step sequence without executing a jump.",
-          "name": "Grève (Pied en l'air)"
+          "description": "Dancers must keep the grève on the fourth count as a smooth foot suspension without jumping in the first two sections; camera cannot assess foot tension inside period footwear.",
+          "source": "https://archive.org/details/danceman219"
         },
         {
-          "description": "Couples holding forearms or hands to turn around each other while ducking beneath joined arms.",
+          "description": "Couples must remain hand-in-hand throughout line progressions and evolutions rather than releasing hands.",
+          "source": "https://es.wikipedia.org/wiki/Alemanda"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Renaissance processional step unit: Step left (count 1), step right (count 2), step left (count 3), and execute grève droicte (pied en l'air) by extending the unweighted right foot forward without jumping on count 4.",
+          "source": "https://archive.org/details/danceman219"
+        },
+        {
+          "description": "Renaissance reversal unit: Execute a half turn while holding hands at the end of the room to face back along the hall and retrace the path in retrograde.",
+          "source": "https://archive.org/details/danceman219"
+        },
+        {
+          "description": "Allemande courante variation: Execute the three-step and grève pattern while adding light springing hops under each movement as in the courante.",
+          "source": "https://archive.org/details/danceman219"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to sustain single-leg balance during the suspended grève without hopping.",
+          "source": "https://archive.org/details/danceman219"
+        },
+        {
+          "description": "Maintenance of continuous hand clasping with a partner during coordinated directional turns.",
+          "source": "https://es.wikipedia.org/wiki/Alemanda"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Couple processional in a column where multiple pairs line up behind a lead couple, advancing together down the length of the hall in duple meter.",
+          "source": "https://archive.org/details/danceman219"
+        },
+        {
+          "description": "Eighteenth-century social set dancing involving entwined arm figures and rotations under clasped hands.",
+          "source": "https://de.wikipedia.org/wiki/Allemande"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Couples hold hands side-by-side during processionals; in 18th-century forms, hands remain clasped overhead and behind backs through intricate arm turns",
+      "difficulty": "beginner",
+      "footwork": "Three deliberate walking steps forward or backward followed by a grève (raising the unweighted foot in the air without a jump)",
+      "formation_and_space": "Couples arranged one behind another in a long column, processing along the hall and turning half-way at the perimeter",
+      "hips_and_torso": "Quiet, steady torso facing the line of direction, turning smoothly during partner inversions",
+      "levels_and_jumps": "Primarily grounded walking level with foot suspensions; small hops introduced in the Renaissance third section",
+      "partnering": "Couples dance side by side clasping inside hands, executing turns and arm entwinements without breaking hand contact",
+      "posture": "Upright, grave, and ceremonious court posture with noble bearing",
+      "signature_moves": [
+        {
+          "description": "Lifting the free leg forward into the air on the fourth beat without a springing hop",
+          "name": "Greve (Pied en l'air)"
+        },
+        {
+          "description": "Adding small hops beneath the steps during the lively third musical section",
+          "name": "Allemande Courante Hop"
+        },
+        {
+          "description": "Eighteenth-century arm intertwining figure where partners pass under clasped hands",
           "name": "Tour d'Allemande"
         }
       ],
-      "tempo_feel": "Moderate and flowing, transitioning from processional gravity to graceful arm interactions",
-      "what_to_avoid": "Avoid rushing the tempo, excessive modern synchronization, and ungrounded modern ballet extensions not supported by period treatises"
+      "tempo_feel": "Moderate, deliberate, and calm in early walking sections; light and springing in the after-dance",
+      "what_to_avoid": "Avoid excessive hopping or abrupt syncopations during the grave processional section; maintain gentle hand contact without pulling."
     },
     "music_profile": {
       "instruments": [
-        "lute",
-        "harpsichord",
-        "theorbo",
-        "organ",
-        "keyboard instruments"
+        "Harpsichord",
+        "Lute",
+        "Theorbo",
+        "Organ",
+        "Viola da gamba",
+        "Consort strings"
       ],
-      "meter": "duple or quadruple meter (2/2, 2/4, or 4/4), shifting to triple meter (3/4) in later 18th-century variants",
+      "meter": "2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 18th-century German variants)",
       "mood_keywords": [
-        "grave",
-        "ceremonious",
-        "serious",
-        "calm",
-        "orderly",
-        "satisfying"
+        "Grave",
+        "Ceremonious",
+        "Satisfied",
+        "Calm",
+        "Orderly"
       ],
-      "musical_form": "binary form with section repeats and continuous imitative counterpoint",
+      "musical_form": "Binary form with repeats (AABB), often paired with a triple-meter after-dance (tripla/proportz) in early periods",
       "reference_recordings": [
         {
           "artist": "Jean Rondeau",
           "title": "Allemande from the fourth French Suite"
+        },
+        {
+          "artist": "William Byrd",
+          "title": "The Queens Almaine"
         }
       ],
-      "rhythm_pattern": "duple meter with a characteristic double-knocking upbeat of two or three sixteenth notes",
-      "sound_description": "A measured, flowing instrumental texture featuring continuous pulse, imitative counterpoint, and an anacrusis upbeat that establishes a calm, orderly, and ceremonious mood.",
+      "rhythm_pattern": "Anacrusis of one to three sixteenth notes or eighth notes leading into flowing, continuous duple pulse",
+      "sound_description": "A steady, moderate duple beat established by a short upbeat, flowing in broken style and imitation across keyboard or plucked strings without heavy syncopation.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "instrumental form without required vocal accompaniment"
+      "vocal_style": "Instrumental dance form; vocal performance not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Step forward with the left foot on beat one",
-        "Step forward with the right foot on beat two",
-        "Step forward with the left foot on beat three",
-        "Raise the right foot slightly into a grève or pied en l'air on beat four without a jump"
+        "Pas du gaulche: Step forward onto the left foot",
+        "Pas du droit: Step forward onto the right foot",
+        "Pas du gaulche: Step forward onto the left foot again",
+        "Greve droicte: Raise the right foot into the air without jumping (pied en l'air)",
+        "Pas du droit: Step forward onto the right foot",
+        "Pas du gaulche: Step forward onto the left foot",
+        "Pas du droit: Step forward onto the right foot again",
+        "Greve gaulche: Raise the left foot into the air without jumping"
       ],
-      "formation": "A single line of couples holding hands, moving down the length of the hall",
-      "level_notes": "Maintain a moderate, stately posture with controlled, measured steps and deliberate foot placement",
-      "rhythm": "Duple or quadruple meter with a characteristic anacrusis upbeat"
+      "formation": "Column of couples holding inside hands, moving down the length of the hall",
+      "level_notes": "Beginners start with the basic walking progression of three paces forward and a held leg lift before attempting the half turn or the jumping variants of the allemande courante.",
+      "rhythm": "Duple meter (2/2 or 2/4) with regular phrasing, occasionally alternating step-and-lift patterns"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "de0f7b06e6e382a62c4c3f718c9a5e113b0de05c5156e2b04471f62d5d941760",
+  "fingerprint": "c00902ff4ea7e7beb2768dd17620cf477c566f84db15f0a0bb257718010ae56b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -102,8 +153,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the exact step tallies and weight distributions for the 18th-century French arm-figure allemandes described by Dubois? Evidence needed: Detailed critical analysis of Dubois's Principes d'Allemandes notation manuals."
+      "Investigate: What specific footwork and step combinations coordinate with the 12 arm figures documented in Dubois's Principes d'Allemandes? Evidence needed: Detailed critical analysis of Dubois's Principes d'Allemandes notation manuals and Riou & Vart's 1991 reconstruction."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -119,7 +169,7 @@
     ],
     "video": [
       "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: How do period reconstruction groups physically execute the forearm turns without violating historical ergonomic constraints? Evidence needed: Video documentation from historical dance ensembles specializing in 17th-century social dance."
+      "Investigate: How did Guillaume-Louis Pecour's 1702 choreography 'L'Allemande' execute the arm hold with crossed hands behind the back in performance? Evidence needed: Choreographic transcription and motion capture of Pecour's score from the 1703 Recueil de danses de bal."
     ]
   },
   "id": "atlas:allemande",
@@ -133,21 +183,21 @@
   "open_questions": [
     {
       "domain": "research",
-      "id": "7b7b2479a4e4fadd",
-      "next_evidence": "Detailed critical analysis of Dubois's Principes d'Allemandes notation manuals.",
-      "question": "What are the exact step tallies and weight distributions for the 18th-century French arm-figure allemandes described by Dubois?",
+      "id": "5419c4ce71069a55",
+      "next_evidence": "Detailed critical analysis of Dubois's Principes d'Allemandes notation manuals and Riou & Vart's 1991 reconstruction.",
+      "question": "What specific footwork and step combinations coordinate with the 12 arm figures documented in Dubois's Principes d'Allemandes?",
       "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
       "status": "candidate_unreviewed",
-      "why_needed": "Needed to bridge the gap between 16th-century processional steps and later ballroom arm-weaving variants."
+      "why_needed": "Dubois describes complex upper-body entwining figures, but interactive dance modules require precise step tallies and weight distributions."
     },
     {
       "domain": "video",
-      "id": "d33b1644fbcbf0de",
-      "next_evidence": "Video documentation from historical dance ensembles specializing in 17th-century social dance.",
-      "question": "How do period reconstruction groups physically execute the forearm turns without violating historical ergonomic constraints?",
-      "source": "https://en.wikipedia.org/wiki/Allemande",
+      "id": "9c708e6b3a128154",
+      "next_evidence": "Choreographic transcription and motion capture of Pecour's score from the 1703 Recueil de danses de bal.",
+      "question": "How did Guillaume-Louis Pecour's 1702 choreography 'L'Allemande' execute the arm hold with crossed hands behind the back in performance?",
+      "source": "https://de.wikipedia.org/wiki/Allemande",
       "status": "candidate_unreviewed",
-      "why_needed": "Ensures accurate teaching posture for intermediate partnering drills."
+      "why_needed": "To visually calibrate automated skeletal tracking for partner interaction in early 18th-century French theatrical dance."
     }
   ],
   "research_file": "research_results/allemande.json",
@@ -167,7 +217,6 @@
     "https://es.wikipedia.org/wiki/Alemanda",
     "https://fr.wikipedia.org/wiki/Allemande_(danse)",
     "https://it.wikipedia.org/wiki/Allemanda",
-    "https://archive.org/details/choixdelivresan00olscgoog",
     "https://archive.org/details/danceman219",
     "https://archive.org/details/pianofortealbumc02bohm"
   ],

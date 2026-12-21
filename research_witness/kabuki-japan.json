@@ -1,0 +1,175 @@
+{
+ "slug": "kabuki-japan",
+ "version": 4,
+ "fingerprint": "ea1f1233a5199e2c",
+ "asked_at": "2026-12-21T22:19:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kabuki",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kabuki",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kabuki",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Kabuki",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kabuki",
+   "kind": "encyclopedia",
+   "chars": 5283
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00163",
+   "kind": "register",
+   "chars": 1574
+  },
+  {
+   "url": "https://archive.org/details/ERIC_ED236712",
+   "kind": "book",
+   "chars": 4372
+  },
+  {
+   "url": "https://doi.org/10.5965/1982615x18442025180",
+   "kind": "study",
+   "chars": 1255,
+   "index": "doaj",
+   "title": "Uma reflexão sobre a constituição das drag queens em interlocução com as personificações do Japão"
+  },
+  {
+   "url": "https://hal.science/hal-05431641v1",
+   "kind": "study",
+   "chars": 2173,
+   "index": "hal",
+   "title": "Le nō est-il soluble dans le théâtre ? Retour sur la définition problématique d’un art scénique japonais / Is Noh soluble in theater? Revisiting the problematic definition of a Japanese stage art"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED072446",
+   "kind": "study",
+   "chars": 1016,
+   "index": "eric",
+   "title": "Shakespeare: Kabuki-Style."
+  },
+  {
+   "url": "https://doi.org/10.6092/issn.2039-2281/3284",
+   "kind": "study",
+   "chars": 2296,
+   "index": "doaj",
+   "title": "Anna Pavlova, danzatrice eurasiana? (I parte)"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED236712",
+   "kind": "study",
+   "chars": 1278,
+   "index": "eric",
+   "title": "Learning From the Treasures: Acting Techniques from the Classic Japanese Theater and Their Relationship to the West."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kabuki is thought to have originated in the early Edo period, when the art's founder, Izumo no Okuni, formed a female dance troupe that performed dances and light sketches in Kyoto.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kabuki",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The art form later developed into its present all-male theatrical form after women were banned from performing in kabuki theatre in 1629.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kabuki",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2008, it was inscribed in the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kabuki",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kabuki",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El kabuki se encuentra en la lista de Obras Maestras del Patrimonio Oral e Intangible de la Humanidad de la Unesco desde el 24 de noviembre del 2005."
+    }
+   ]
+  },
+  {
+   "text": "Also during the Genroku period was the development of the mie style of posing, credited to kabuki actor Ichikawa Danjūrō I, alongside the development of the mask-like kumadori makeup worn by kabuki actors in some plays.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kabuki",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Another speciality of the Kabuki stage is a footbridge (hanamichi) that extends into the audience.",
+   "stands_on": "https://ich.unesco.org/en/RL/00163",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Male actors specialized in women’s roles are called onnagata.",
+   "stands_on": "https://ich.unesco.org/en/RL/00163",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 0,
+  "otherwise": 1,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Kabuki",
+   "quote": "y en 1629 las mujeres fueron expulsadas de los escenarios con el supuesto propósito de proteger la moral pública.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Kabuki",
+   "quote": "L'interdiction des troupes de femmes propulsa ce type de troupes au premier rang, les jeunes garçons pouvant jouer les rôles féminins à s'y méprendre.",
+   "why": "no"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Kabuki",
+   "quote": "Kabuki wurde im Jahr 2005 in die UNESCO-Liste der Meisterwerke des mündlichen und immateriellen Erbes der Menschheit (seit 2008 Repräsentative Liste des immateriellen Kulturerbes der Menschheit) aufgenommen.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 6,
+  "hal": 1,
+  "eric": 2
+ }
+}

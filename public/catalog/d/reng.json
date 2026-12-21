@@ -73,35 +73,149 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "published",
     "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "_E2EiOIjM3I",
+   "url": "https://www.youtube.com/watch?v=_E2EiOIjM3I",
+   "title": "آموزش رقص کلاسیک ایرانی رنگ - بخش اول | Reng Persian Classical Dance Tutorial",
+   "channel": "iamladydivine",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Persian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Demonstration of the routine with music"
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "Welcome and introduction of the first part"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "Explanation of the mannequin move and posture tips"
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "breakdown",
+     "note": "Review of the pause move and variations"
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "breakdown",
+     "note": "Combining footwork and direction changes"
+    },
+    {
+     "t": "2:59",
+     "seconds": 179,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of hand and wrist movements"
+    },
+    {
+     "t": "5:15",
+     "seconds": 315,
+     "segment": "follow_along",
+     "note": "Putting legs and hands together"
+    },
+    {
+     "t": "5:48",
+     "seconds": 348,
+     "segment": "recap",
+     "note": "Closing remarks and outro"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Mannequin move",
+     "counts": "1-2-3-4",
+     "description": "Cross each leg over another while walking on toes with engaged muscles."
+    },
+    {
+     "name": "Pause move",
+     "counts": "1",
+     "description": "Keep one foot on the floor supporting body weight, bend the other knee to the side with heel off the ground."
+    }
+   ],
+   "cues": [
+    "contract your muscles for better balance",
+    "one leg on pause move",
+    "four mannequin moves"
+   ],
+   "images": [
+    "like you want your head to rest on your hands"
+   ],
+   "common_mistakes": [
+    "not keeping the supporting leg slightly rotated",
+    "dropping heels during the pause move"
+   ],
+   "safety": [
+    "contract your muscles for better balance"
+   ],
+   "teacher_style": "The instructor patiently explains foot and arm placements step by step with a supporting assistant. She emphasizes posture, weight distribution, and precise wrist movements.",
+   "distinctive_method": "Breaking down the upper body arm/wrist circles separately from footwork before combining them.",
+   "what_works": [
+    "clear verbal instructions for both feet and hands",
+    "demonstration with an assistant in front of a mirror"
+   ],
+   "what_hinders": [
+    "changing camera angles can disrupt following along"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 8,
+     "topic": "movement",
+     "observation": "Two dancers perform a choreographed routine in front of a mirror wall.",
+     "viewpoint": "front view, mirrored",
+     "cannot_infer": "exact footwork details due to wide angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 23,
+     "end_s": 57,
+     "topic": "teaching",
+     "observation": "Teacher speaks to the camera while demonstrating posture and leg alignment.",
+     "viewpoint": "front view, mirrored",
+     "cannot_infer": "subtle weight shifts",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "KhSxudF3XzE",
@@ -169,6 +283,6 @@
    }
   }
  ],
- "fingerprint": "7cb5983303dfc771",
- "updated": "2026-12-16"
+ "fingerprint": "dea9ee7843b42e88",
+ "updated": "2026-12-21"
 }

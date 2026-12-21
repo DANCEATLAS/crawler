@@ -1,26 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Uses the '&-principle': tap (10-20% weight) followed by a gradual weight transfer.",
+      "formation_and_space": "Linear paths; directional changes at perpendicular angles.",
+      "hips_and_torso": "Uses isolations similar to Hip Hop.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Requires leader and follower to apply the '&-principle' in synchronization.",
+      "posture": "Upright with straight legs and increased body tension.",
+      "signature_moves": [
+        {
+          "description": "A step that begins with a tap (10-20% weight) followed by a gradual transfer of body weight.",
+          "name": "The &-principle"
+        },
+        {
+          "description": "Changing direction at sharp 90-degree angles.",
+          "name": "Perpendicular turns"
+        }
+      ],
+      "tempo_feel": "Responsive to dynamic changes, accelerations, and breaks in the music.",
+      "what_to_avoid": "Avoid grounded, knee-bent posture typical of traditional Kizomba."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dynamic",
+        "urban",
+        "rhythmic"
+      ],
+      "musical_form": "Dynamic changes of pace with bridges, accelerations, and breaks.",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Music features Ghetto-Zouk, Tarraxinha, and remixes of R&B, Rap, and Hip Hop, characterized by frequent breaks and tempo shifts.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
     "teaching": {
       "basic_steps": [
-        "Establish an upright partner frame with straight legs and body tension",
-        "Initiate a forward or backward step using the &-principle by placing a light tap with 10 to 20 percent of body weight",
-        "Gradually complete the bodyweight transfer onto the stepping foot",
-        "Travel along a straight linear path rather than circular curves",
-        "Change direction sharply at a perpendicular angle or reverse along the line",
-        "Perform stops, foot taps, and upper-body isolations matching musical breaks",
-        "Execute pivots or pirouettes for the follower during open or linear transitions"
+        "Tap step: Place 10-20% of body weight on the moving foot.",
+        "Gradual weight transfer: Shift remaining weight to the tapped foot.",
+        "Linear movement: Travel along a straight path.",
+        "Perpendicular turn: Change direction at a 90-degree angle."
       ],
-      "formation": "Two-person partner dance moving along straight linear lanes",
-      "level_notes": "Beginners must master the '&-principle' of delayed weight transfers, maintain straight-leg tension, and navigate perpendicular angles without defaulting to grounded circular hip motion.",
-      "rhythm": "Dynamic and variable tempo with breaks, accelerations, and contratempos matching Ghetto-Zouk and hip-hop beats"
+      "formation": "Partner dance.",
+      "level_notes": "Requires mastery of the '&-principle' and the ability to maintain straight-leg posture.",
+      "rhythm": "Dynamic tempo with frequent accelerations, breaks, and bridges."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4ef630c9c51672131e9de9362e7e496e8cc9f0f00e4515d40e27c008d1117ed1",
+  "fingerprint": "38c685b3e54466cd2a9e3ad422dc898ce4436b53e138e8215d162fb91e6305dc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -28,9 +80,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical instruments used in Ghetto-Zouk and Tarraxinha? Evidence needed: Musicological analysis of Ghetto-Zouk."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -54,7 +106,17 @@
   ],
   "music_options": [],
   "name": "Urban Kiz",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "0fc784fa48b2d39a",
+      "next_evidence": "Musicological analysis of Ghetto-Zouk.",
+      "question": "What are the specific musical instruments used in Ghetto-Zouk and Tarraxinha?",
+      "source": "https://en.wikipedia.org/wiki/Urban_Kiz",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete music profile for the documentary studio."
+    }
+  ],
   "research_file": "research_results/urban-kiz.json",
   "runtime_active": false,
   "scope": {

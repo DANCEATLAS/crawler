@@ -1,6 +1,6 @@
 # Bon Odori — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
 
@@ -312,9 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: rhythm
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: clap in rhythm three times; dig to your right twice; push forward twice
+Cues: clap in rhythm three times; dig to your right twice; push forward twice; clap 2x clap 1x clap 1x; dig right 2x dig left 2x; coal over right shoulder coal over left shoulder; shade eyes and step back right left; push push spread arms out
 
 Sources (4): https://en.wikipedia.org/wiki/Obon; https://www.wikidata.org/wiki/Q1152364; https://es.wikipedia.org/wiki/Bon_Odori; https://pt.wikipedia.org/wiki/Bon_Odori

@@ -76,6 +76,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "Rg5ikmylkrM",
+    "title": "XIBELANI 101: HOW TO DANCE XIBELANI (TSONGA TRADITIONAL DANCE) LIKE A PRO - THE TUTORIAL",
+    "channel": "Benitta Danielle",
+    "level": "advanced",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "362T3sE2-qk",
     "title": "Tsonga dance tutorial | Xibelani | SA YouTuber",
     "channel": "Phindile Mathebula",
@@ -294,6 +305,95 @@
    }
   },
   {
+   "youtube_id": "BMllvmsGwjs",
+   "url": "https://www.youtube.com/watch?v=BMllvmsGwjs",
+   "title": "Let's learn how to dance Xibelani | Vatsonga Culture | Quadria XaHumba ♡",
+   "channel": "Quadria XaHumba",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "context",
+     "note": "The teacher explains the cultural significance of the Xibelani dance and the traditional skirt."
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic hip-shaking movement without the skirt."
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "layering",
+     "note": "The teacher demonstrates the movement while wearing the traditional skirt."
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "music_practice",
+     "note": "The teacher practices the dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic hip shake",
+     "description": "Rapid, rhythmic hip-shaking from side to side while knees are bent."
+    }
+   ],
+   "cues": [
+    "shake your waist from left to right",
+    "move your waist up and down"
+   ],
+   "teacher_style": "The teacher provides a friendly, conversational introduction to the cultural context of the dance. She then gives clear, simple instructions for the basic movement, encouraging the viewer to find their own comfortable rhythm.",
+   "distinctive_method": "The teacher emphasizes the cultural history and the specific purpose of the traditional skirt before teaching the physical movement.",
+   "what_works": [
+    "The teacher breaks the movement down into simple, manageable parts.",
+    "The teacher demonstrates the movement both with and without the traditional skirt."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the hip movement.",
+    "The teacher does not provide specific counts or a rhythmic structure to follow."
+   ],
+   "evidence": [
+    {
+     "start_s": 303,
+     "end_s": 315,
+     "topic": "movement",
+     "observation": "The teacher stands with knees bent and shakes her hips from side to side.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 333,
+     "topic": "movement",
+     "observation": "The teacher demonstrates moving her hips in an up-and-down motion.",
+     "viewpoint": "side, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 334,
+     "end_s": 345,
+     "topic": "movement",
+     "observation": "The teacher performs the hip-shaking movement while wearing the traditional skirt.",
+     "viewpoint": "side, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "Rg5ikmylkrM",
    "url": "https://www.youtube.com/watch?v=Rg5ikmylkrM",
    "title": "XIBELANI 101: HOW TO DANCE XIBELANI (TSONGA TRADITIONAL DANCE) LIKE A PRO - THE TUTORIAL",
@@ -456,6 +556,6 @@
   "polished": false,
   "file": "episodes/xibelani.json"
  },
- "fingerprint": "2dd9ce8706696fdc",
- "updated": "2026-12-20"
+ "fingerprint": "0514d3022dbeb45a",
+ "updated": "2026-12-21"
 }

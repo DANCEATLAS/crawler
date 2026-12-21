@@ -2,7 +2,7 @@
  "slug": "tondero",
  "name": "Tondero",
  "pack_version": "e2",
- "built_at": "2026-12-20T17:43:30Z",
+ "built_at": "2026-12-21T22:13:56Z",
  "researched_at": "2026-12-19T16:35:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -282,7 +282,7 @@
       "Drill: Clap the 'Ton-Ton-Tun' pattern"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -326,7 +326,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
+      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.",
+      "Teachers of this dance warn against: hacer joroba",
+      "Teachers of this dance warn against: separar mucho los pies"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -431,7 +433,7 @@
       "Drill: Circular walking patterns"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -476,7 +478,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
+      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.",
+      "Teachers of this dance warn against: hacer joroba",
+      "Teachers of this dance warn against: separar mucho los pies"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -582,7 +586,7 @@
       "Drill: Rapid zapateo footwork"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -627,7 +631,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision."
+      "Avoid rigid upper body posture; the dance requires a blend of 'picaresque' fluidity and rhythmic precision.",
+      "Teachers of this dance warn against: hacer joroba",
+      "Teachers of this dance warn against: separar mucho los pies"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -785,20 +791,28 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3 / 1-2 1-2",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, back, mirror",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "cabecezzamente",
    "suavemente",
-   "en tres tiempos"
+   "en tres tiempos",
+   "1-2",
+   "ta-ta-ka-ta-ta",
+   "derecha-izquierda",
+   "siempre sentados"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "hacer joroba",
+   "separar mucho los pies"
+  ],
   "segment_order": [
    "intro",
    "breakdown",
@@ -830,6 +844,31 @@
     "name": "Picadito con avance y cadereo",
     "counts": "1-2-3",
     "description": "Picadito with advance and hip movement done in a half-moon shape."
+   },
+   {
+    "name": "Paso básico (Morropano)",
+    "counts": "1-2",
+    "description": "Flexing knees and shifting weight while keeping the back straight."
+   },
+   {
+    "name": "Variación 1",
+    "counts": "1-2",
+    "description": "Adding a double step to the right or left."
+   },
+   {
+    "name": "Variación 2",
+    "counts": "1-2",
+    "description": "Performing the basic step while looking to the sides."
+   },
+   {
+    "name": "Variación 3",
+    "counts": "1-2",
+    "description": "Adding a half-toe step to the basic movement."
+   },
+   {
+    "name": "Variación 4",
+    "counts": "1-2",
+    "description": "Moving while performing the basic step."
    }
   ]
  },
@@ -849,6 +888,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "57253c8a20f131ea6649c265b1b384c6a8e0e5ce65b6138b9d5a855f39c565f7",
+ "input_fingerprint": "9b904ec9673cee5c2d3720d1876a48457e6cdd8c9d00243f60674142e45e7bf6",
  "hero_checked": "pass"
 }

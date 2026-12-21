@@ -1,0 +1,829 @@
+{
+ "slug": "palo-de-mayo-nicaragua",
+ "name": "Palo de Mayo",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:55Z",
+ "researched_at": "2026-12-21T20:18:39Z",
+ "qc_score": 8.65,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A cultural elder from Bluefields, proud and rhythmic, emphasizing the history of every song.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Palo de Mayo",
+   "Maypole dance",
+   "Mayo Ya",
+   "Palo Mayo"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Palo de Mayo",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "In 1874, a missionary described the dance as 'heathenish noise' performed by moonlight; today it is a national symbol of Nicaragua's plurinational identity under the rallying cry 'Mayo Ya!'",
+     "This is Palo de Mayo. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (t3m_Zm0tjbA)",
+     "Title card: Palo de Mayo · Nicaragua · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated in Bluefields, Nicaragua, in the 17th century, likely introduced by British settlers in the early 1830s.",
+     "It modified the English ribbon pole dance by incorporating West African Shango elements.",
+     "In 1874, Moravian missionary J.E. Lundberg documented its performance at night amidst 'heathenish noise.' The Sandinista government later promoted the festival in the 1980s as a national tourist attraction."
+    ],
+    "on_screen": [
+     "Map: Nicaragua · Central America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Celebrated throughout May, the dance welcomes the rainy season and symbolizes fertility and new life.",
+     "The pole represents masculinity, while the ribbons and fruits represent femininity.",
+     "It is a collective act of communication between the community and the 'goddess of fertility,' Mayaya.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers form a circle around a central wooden pole.",
+     "In the traditional 'old style,' women held hands and performed a two-slap polka movement.",
+     "A specific Nicaraguan variant involves women dancing around the pole and using their hands to reject men who approach them.",
+     "Watch for Tulululu, The Rejection."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (t3m_Zm0tjbA)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular around a pole or a linear street parade (Tulululu)"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is an electric evolution of acoustic Creole mento.",
+     "Historical instruments included tree-trunk bongo drums, washboard bass, coconut scrapers, and donkey jawbones.",
+     "Listen for the Electric guitar, Electric bass, Horn section, Tap drums.",
+     "The pulse is 4/4 at about 120 beats a minute.",
+     "A high-energy, electric fusion of Caribbean mento and calypso, characterized by driving percussion, bright horn stabs, and repetitive, catchy call-and-response vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Mayaya lost the key — Traditional; Read, read, read, Mama Hooker — Los Bárbaros del Ritmo",
+     "Waveform or rhythm-pattern graphic: Syncopated, intense rhythms derived from mento but accelerated"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance takes place around a tall wooden pole decorated with colored ribbons and sometimes tropical fruits like mangoes and pineapples.",
+     "Historically, women wore elegant dresses for the polka-style dance, while modern festival versions often feature short skirts.",
+     "The most famous historical site for the celebration was 'Long Field' in Bluefields."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Silvester Hodgson (known as Tanto) was a barefoot composer from the Beholden barrio who wrote new songs annually, including 'Judith Drownded.' Miss Lizzie was a cultural leader who sought to preserve the 'old style' by teaching youth through 70-year-old dancers.",
+     "The band Dimension Costeña popularized the genre throughout Nicaragua in the 1980s.",
+     "In Belize, the tradition includes plaiting the maypole, coconut tree climbing, and greasy pole competitions.",
+     "Palo de Mayo is a descendant of European May Day celebrations and the British ribbon pole dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Palo de Mayo is parent of Mento: Palo de Mayo music is an electric reworking of acoustic Creole mento.",
+     "Palo de Mayo is influence of Shango: Incorporated elements of spirit possession from this West African religion.",
+     "Palo de Mayo is influence of Polka: The 'old style' of the dance was described as an elegant polka."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a circle around the central pole",
+     "Perform a two-slap rhythmic movement (traditional style)",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a British maypole was transformed by African rhythms into Nicaragua's most sensual and politically charged dance tradition.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the Tulululu",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the Tulululu.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A cultural elder from Bluefields, proud and rhythmic, emphasizing the history of every song."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but fluid, allowing for significant hip mobility",
+      "Used by women to signal rejection of male partners; used to form arches in the Tulululu",
+      "Sensual, intense hip movements are central to the modern style"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated, intense rhythms derived from mento but accelerated.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a circle around the central pole",
+      "Step 2: Perform a two-slap rhythmic movement (traditional style)",
+      "Footwork from the sources: Two-slap rhythmic steps in the traditional style; rhythmic walking in the Tulululu",
+      "Drill: Walking in time to the 4/4 mento beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Women rotate around the pole with sensual hip movements",
+      "Step 4: Men approach the circle and are rejected by women's hand gestures",
+      "Drill: Forming the arm arch with a partner"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Passing through the arch without breaking rhythm"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly rigid posture; the dance requires fluid hip movement and rhythmic synchronization with the 'tap' drums."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'two-slap' rhythm using hands on knees; use arm gestures for the 'Rejection' and 'Tulululu' arch while seated. · For children: The 'Plunder the Tree' game: dance in a circle around a pole decorated with fruit and try to retrieve a fruit when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'two-slap' rhythm using hands on knees; use arm gestures for the 'Rejection' and 'Tulululu' arch while seated.",
+      "For children: The 'Plunder the Tree' game: dance in a circle around a pole decorated with fruit and try to retrieve a fruit when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the Tulululu.",
+      "Celebrated throughout May, the dance welcomes the rainy season and symbolizes fertility and new life.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Traditional Polka",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Traditional Polka.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A cultural elder from Bluefields, proud and rhythmic, emphasizing the history of every song."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but fluid, allowing for significant hip mobility",
+      "Used by women to signal rejection of male partners; used to form arches in the Tulululu",
+      "Sensual, intense hip movements are central to the modern style"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated, intense rhythms derived from mento but accelerated.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Join the Tulululu line by passing under the arm-arches of other couples",
+      "Drill: The 'two-slap' footwork pattern"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Tulululu: A parade move where couples form an arch with their arms and others pass underneath",
+      "The Rejection: Women use hand gestures to tell approaching men 'no' or 'not yet'",
+      "Drill: Holding hands in a circle while maintaining the step"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Clapping twice in sync with the percussion"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly rigid posture; the dance requires fluid hip movement and rhythmic synchronization with the 'tap' drums."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'two-slap' rhythm using hands on knees; use arm gestures for the 'Rejection' and 'Tulululu' arch while seated. · For children: The 'Plunder the Tree' game: dance in a circle around a pole decorated with fruit and try to retrieve a fruit when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'two-slap' rhythm using hands on knees; use arm gestures for the 'Rejection' and 'Tulululu' arch while seated.",
+      "For children: The 'Plunder the Tree' game: dance in a circle around a pole decorated with fruit and try to retrieve a fruit when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Circular around a pole or a linear street parade (Tulululu)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Traditional Polka.",
+      "Silvester Hodgson (known as Tanto) was a barefoot composer from the Beholden barrio who wrote new songs annually, including 'Judith Drownded.' Miss Lizzie was a cultural leader who sought to preserve the 'old style' by teaching youth through 70-year-old dancers.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Sensual Hip Isolations",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Sensual Hip Isolations.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A cultural elder from Bluefields, proud and rhythmic, emphasizing the history of every song."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but fluid, allowing for significant hip mobility",
+      "Used by women to signal rejection of male partners; used to form arches in the Tulululu",
+      "Sensual, intense hip movements are central to the modern style"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated, intense rhythms derived from mento but accelerated.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Men approach the circle and are rejected by women's hand gestures",
+      "Step 2: Join the Tulululu line by passing under the arm-arches of other couples",
+      "Drill: Isolating hip movements while circling the pole"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Tulululu: A parade move where couples form an arch with their arms and others pass underneath",
+      "The Rejection: Women use hand gestures to tell approaching men 'no' or 'not yet'",
+      "Drill: The 'Rejection' hand gesture sequence"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combining hip fluidity with the fast electric tempo"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly rigid posture; the dance requires fluid hip movement and rhythmic synchronization with the 'tap' drums."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'two-slap' rhythm using hands on knees; use arm gestures for the 'Rejection' and 'Tulululu' arch while seated. · For children: The 'Plunder the Tree' game: dance in a circle around a pole decorated with fruit and try to retrieve a fruit when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'two-slap' rhythm using hands on knees; use arm gestures for the 'Rejection' and 'Tulululu' arch while seated.",
+      "For children: The 'Plunder the Tree' game: dance in a circle around a pole decorated with fruit and try to retrieve a fruit when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Circular around a pole or a linear street parade (Tulululu)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Sensual Hip Isolations.",
+      "Palo de Mayo is a descendant of European May Day celebrations and the British ribbon pole dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "4/4",
+  "rhythm_pattern": "Syncopated, intense rhythms derived from mento but accelerated",
+  "instruments": [
+   "Electric guitar",
+   "Electric bass",
+   "Horn section",
+   "Tap drums",
+   "Portable electric organ",
+   "Jawbone of a donkey (historical)"
+  ],
+  "vocal_style": "Call-and-response (antiphony) with a lead soloist and choral backing",
+  "musical_form": "Four-line stanzas repeated multiple times; rhythm-dominant over melody",
+  "mood": [
+   "sensual",
+   "intense",
+   "celebratory",
+   "rhythmic"
+  ],
+  "sound_description": "A high-energy, electric fusion of Caribbean mento and calypso, characterized by driving percussion, bright horn stabs, and repetitive, catchy call-and-response vocals.",
+  "listen_before_composing": [
+   "Mayaya lost the key — Traditional",
+   "Read, read, read, Mama Hooker — Los Bárbaros del Ritmo"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Palo de Mayo (Nicaragua). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Syncopated, intense rhythms derived from mento but accelerated. Instruments: Electric guitar, Electric bass, Horn section, Tap drums, Portable electric organ, Jawbone of a donkey (historical). Vocal style: Call-and-response (antiphony) with a lead soloist and choral backing. Form: Four-line stanzas repeated multiple times; rhythm-dominant over melody. Mood: sensual, intense, celebratory, rhythmic. It should sound like this: A high-energy, electric fusion of Caribbean mento and calypso, characterized by driving percussion, bright horn stabs, and repetitive, catchy call-and-response vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "t3m_Zm0tjbA",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance takes place around a tall wooden pole decorated with colored ribbons and sometimes tropical fruits like mangoes and pineapples. Historically, women wore elegant dresses for the polka-style dance, while modern festival versions often feature short skirts. The most famous historical site for the celebration was 'Long Field' in Bluefields.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATraje_folcl%C3%B3rico_del_palo_de_mayo_en_Nicaragua.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Traje_folcl%C3%B3rico_del_palo_de_mayo_en_Nicaragua.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Traje_folcl%C3%B3rico_del_palo_de_mayo_en_Nicaragua.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Olivia Wall / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraje_folcl%C3%B3rico_del_palo_de_mayo_en_Nicaragua.png",
+    "description": "Nicaraguan dancers performing Palo de Mayo traditional dance from the Caribbean coast of Nicaragua"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Multi-colored ribbons intertwining on a bare wooden pole",
+   "Tropical fruits hanging from tree branches",
+   "Barefoot dancers on the Caribbean coast",
+   "The 'Tulululu' arch stretching down a long street"
+  ],
+  "costume_notes": "The dance takes place around a tall wooden pole decorated with colored ribbons and sometimes tropical fruits like mangoes and pineapples. Historically, women wore elegant dresses for the polka-style dance, while modern festival versions often feature short skirts. The most famous historical site for the celebration was 'Long Field' in Bluefields.",
+  "setting_notes": "Celebrated throughout May, the dance welcomes the rainy season and symbolizes fertility and new life. The pole represents masculinity, while the ribbons and fruits represent femininity. It is a collective act of communication between the community and the 'goddess of fertility,' Mayaya.",
+  "map": {
+   "country": "Nicaragua",
+   "region": "Central America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Palo_de_Mayo",
+  "https://www.wikidata.org/wiki/Q16615430",
+  "https://es.wikipedia.org/wiki/Palo_de_Mayo",
+  "https://de.wikipedia.org/wiki/Palo_de_Mayo"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "bbe4e04c2aa8b139a640b65cba51d814cafe22b68cbd6e39b00d5f6f6e9c4dc0",
+ "hero_checked": "pass"
+}

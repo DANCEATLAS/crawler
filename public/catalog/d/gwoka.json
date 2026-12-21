@@ -79,6 +79,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "xbZYZKDtOYk",
+    "title": "Cours de Gwoka débutant - Alexa Gonfier",
+    "channel": "Tèt Kolé",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "VcUR76prNVk",
     "title": "Erasmus+: traditional gwoka dance tutorial",
     "channel": "viviane gustave",
@@ -341,6 +352,76 @@
  },
  "lessons": [
   {
+   "youtube_id": "V3SgXqNbYwM",
+   "url": "https://www.youtube.com/watch?v=V3SgXqNbYwM",
+   "title": "Dunham Technique Seminar 2013: Gwoka World Dance Class Part 1",
+   "channel": "Danielle N. Hall, M.A.",
+   "analysed_on": "2026-12-21",
+   "level": "mixed",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "Students take turns dancing in the center of a circle while others clap."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Improvisational Gwoka",
+     "description": "Solo dancer in the center of a circle responds to the rhythm of the drums."
+    }
+   ],
+   "cues": [
+    "Just keep moving",
+    "Keep it going"
+   ],
+   "teacher_style": "The teacher facilitates a communal, improvisational environment where students take turns dancing in the center of a circle. She encourages active participation from all students through clapping and rhythmic engagement.",
+   "distinctive_method": "The teacher uses a 'lawonn' (circle) format where the focus is on individual improvisation and dialogue with the live drummers rather than learning a set choreography.",
+   "what_works": [
+    "The communal circle format encourages participation",
+    "The live drumming provides clear rhythmic feedback"
+   ],
+   "what_hinders": [
+    "Lack of verbal instruction or breakdown of specific steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "A student in a red skirt dances in the center of a circle, moving her hips and skirt while others clap.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 15,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "A student in a blue skirt enters the center and performs improvisational movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The student in the blue skirt continues to dance, incorporating turns and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "VcUR76prNVk",
    "url": "https://www.youtube.com/watch?v=VcUR76prNVk",
    "title": "Erasmus+: traditional gwoka dance tutorial",
@@ -558,6 +639,6 @@
   "polished": false,
   "file": "episodes/gwoka.json"
  },
- "fingerprint": "5aaea23595f4ace7",
- "updated": "2026-12-20"
+ "fingerprint": "64f901b26d6ce31f",
+ "updated": "2026-12-21"
 }

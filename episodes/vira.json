@@ -1,0 +1,830 @@
+{
+ "slug": "vira",
+ "name": "Vira",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:56Z",
+ "researched_at": "2026-12-21T20:33:29Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A member of a traditional Portuguese 'rancho folclórico'.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Vira",
+   "vira do Minho",
+   "vira galego",
+   "vira minhoto",
+   "vira português"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Vira",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Turning Dance of Minho",
+     "This is Vira. 16th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (MzjHdszCokA)",
+     "Title card: Vira · Portugal · 16th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The vira is considered one of the oldest Portuguese folk dances.",
+     "Its origins are debated, with some researchers linking it to the 18th-century waltz and others to the 16th-century tordion.",
+     "Gil Vicente’s mention of the dance in 'Nau d’Amores' confirms its presence in the Minho region by the 16th century."
+    ],
+    "on_screen": [
+     "Map: Portugal · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The vira is performed at festivals and community gatherings.",
+     "Some variants, like the 'Vira das Sortes', were historically associated with specific social functions, such as when young men were called to military service.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in couples or large circles.",
+     "In couple form, partners face each other without holding hands, often with arms raised.",
+     "In circle form, the group rotates counter-clockwise.",
+     "Watch for Center-entry."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (MzjHdszCokA)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples or large circles moving counter-clockwise."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is in 3/4 time, played at a fast tempo.",
+     "Traditional instruments include the concertina, the Portuguese guitar, and various percussion instruments.",
+     "Listen for the concertina, guitarra portuguesa, percussion.",
+     "The pulse is 3/4.",
+     "A fast-paced, rhythmic melody driven by the concertina and guitar, characterized by a distinct 3/4 pulse that encourages turning and circular movement."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Choral work — Orfeon Académico de Coimbra",
+     "Waveform or rhythm-pattern graphic: Fast triple meter, similar to a waltz."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers typically wear traditional Minho regional costumes.",
+     "The dance is performed in public spaces, including streets and town squares, as well as on stage during folklore festivals."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Manuel Raposo Marques (composer), Gil Vicente (playwright), Gonçalo Sampaio (researcher), Mario de Sampayo Ribeiro (researcher), Tomaz Ribas (researcher).",
+     "Vira Antigo, Vira das Sortes, Vira Valseado, Vira de Costas, Vira das Desgarradas, Vira Batido, Vira de Três Pulos, Vira de Dois Pulos, Vira corrido, Vira de cruz.",
+     "Linked to the tordion, fandango, and the 18th-century waltz."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Vira is shares music of Waltz: The vira shares a triple-meter rhythm with the waltz, though it is performed at a faster tempo.",
+     "Vira is influence of Fandango: Some researchers suggest a historical link between the vira and the fandango."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Triple-step rhythm (1-2-3) performed with a turning motion.",
+     "Circle rotation in a counter-clockwise direction.",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the Vira, a centuries-old Portuguese tradition that turns the dance floor into a rotating circle of energy.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 3/4 triple step.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 3/4 triple step..",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: A member of a traditional Portuguese 'rancho folclórico'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Arms raised; in some couple forms, the man's arms surround the woman's.",
+      "Rotational movement of the torso."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Fast triple meter, similar to a waltz..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Triple-step rhythm (1-2-3) performed with a turning motion.",
+      "Step 2: Circle rotation in a counter-clockwise direction.",
+      "Footwork from the sources: Triple-step rhythm; striking the floor with the right foot in specific figures.",
+      "Drill: Rhythmic stepping to 3/4 music"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Center-entry figure: stepping into the circle and striking the floor with the right foot.",
+      "Drill: Basic turning in place"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping.",
+      "For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 3/4 triple step..",
+      "The vira is performed at festivals and community gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the circle rotation.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the circle rotation..",
+      "Level: Intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A member of a traditional Portuguese 'rancho folclórico'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Arms raised; in some couple forms, the man's arms surround the woman's.",
+      "Rotational movement of the torso."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Fast triple meter, similar to a waltz..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Triple-step rhythm (1-2-3) performed with a turning motion.",
+      "Step 2: Circle rotation in a counter-clockwise direction.",
+      "Drill: Maintaining counter-clockwise flow"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Center-entry figure: stepping into the circle and striking the floor with the right foot.",
+      "Center-entry: Dancer leaves the circle, strikes the floor with the right foot, and returns.",
+      "Drill: Coordinating finger snaps with steps"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping.",
+      "For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Couples or large circles moving counter-clockwise."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the circle rotation..",
+      "Manuel Raposo Marques (composer), Gil Vicente (playwright), Gonçalo Sampaio (researcher), Mario de Sampayo Ribeiro (researcher), Tomaz Ribas (researcher).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform the center-entry figure.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform the center-entry figure..",
+      "Level: Advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A member of a traditional Portuguese 'rancho folclórico'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Arms raised; in some couple forms, the man's arms surround the woman's.",
+      "Rotational movement of the torso."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Fast triple meter, similar to a waltz..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Circle rotation in a counter-clockwise direction.",
+      "Step 2: Center-entry figure: stepping into the circle and striking the floor with the right foot.",
+      "Drill: Timing the exit from the circle"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Center-entry: Dancer leaves the circle, strikes the floor with the right foot, and returns.",
+      "Drill: Precise floor-striking technique"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping.",
+      "For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Couples or large circles moving counter-clockwise."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform the center-entry figure..",
+      "Linked to the tordion, fandango, and the 18th-century waltz.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4",
+  "rhythm_pattern": "Fast triple meter, similar to a waltz.",
+  "instruments": [
+   "concertina",
+   "guitarra portuguesa",
+   "percussion"
+  ],
+  "vocal_style": "Often includes improvised singing (desgarradas).",
+  "musical_form": "Refrain and couplet structure.",
+  "mood": [
+   "lively",
+   "fast",
+   "energetic"
+  ],
+  "sound_description": "A fast-paced, rhythmic melody driven by the concertina and guitar, characterized by a distinct 3/4 pulse that encourages turning and circular movement.",
+  "listen_before_composing": [
+   "Choral work — Orfeon Académico de Coimbra"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Vira (Portugal). Meter 3/4. Rhythm pattern: Fast triple meter, similar to a waltz.. Instruments: concertina, guitarra portuguesa, percussion. Vocal style: Often includes improvised singing (desgarradas).. Form: Refrain and couplet structure.. Mood: lively, fast, energetic. It should sound like this: A fast-paced, rhythmic melody driven by the concertina and guitar, characterized by a distinct 3/4 pulse that encourages turning and circular movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "MzjHdszCokA",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dancers typically wear traditional Minho regional costumes. The dance is performed in public spaces, including streets and town squares, as well as on stage during folklore festivals.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AViraDoMinho.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/ViraDoMinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ViraDoMinho.jpg/1280px-ViraDoMinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "amatnecks / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AViraDoMinho.jpg",
+    "description": "Foto da dança folclórica portuguesa o Vira do minho"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Traditional Minho embroidery",
+   "Circular movement patterns",
+   "Concertina players"
+  ],
+  "costume_notes": "Dancers typically wear traditional Minho regional costumes. The dance is performed in public spaces, including streets and town squares, as well as on stage during folklore festivals.",
+  "setting_notes": "The vira is performed at festivals and community gatherings. Some variants, like the 'Vira das Sortes', were historically associated with specific social functions, such as when young men were called to military service.",
+  "map": {
+   "country": "Portugal",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vira_(dance)",
+  "https://www.wikidata.org/wiki/Q3560556",
+  "https://pt.wikipedia.org/wiki/Vira",
+  "https://fr.wikipedia.org/wiki/Vira_(danse)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "4a5e5bb82bf6a52b95d74b48087e6c324f914f456d4dc51c33dff1cc877bb172",
+ "hero_checked": "pass"
+}

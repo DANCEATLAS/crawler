@@ -1,6 +1,6 @@
 # Grotesque dance — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-21 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 82 tutorial(s) of the classical-court family studied · videos studied: 82
+Source: 84 tutorial(s) of the classical-court family studied · videos studied: 84
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; 1 2 3 4; one two; 2; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
+Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui
 
 Sources (3): https://en.wikipedia.org/wiki/Grotesque_dance; https://www.wikidata.org/wiki/Q5610714; https://it.wikipedia.org/wiki/Danza_grottesca

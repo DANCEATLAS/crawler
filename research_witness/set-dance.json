@@ -1,0 +1,146 @@
+{
+ "slug": "set-dance",
+ "version": 4,
+ "fingerprint": "19aae752fcf0e06b",
+ "asked_at": "2026-12-21T22:26:36Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Irish_set_dancing",
+   "kind": "encyclopedia",
+   "chars": 4930
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Set_dance",
+   "kind": "encyclopedia",
+   "chars": 603
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Set_Dance",
+   "kind": "encyclopedia",
+   "chars": 6638
+  },
+  {
+   "url": "https://doi.org/10.47408/jldhe.v0i15.538",
+   "kind": "study",
+   "chars": 1688,
+   "index": "doaj",
+   "title": "Partners in a changing dance: embedding academic literacies in unit and course curricula"
+  }
+ ],
+ "not_fetched": [
+  "https://archive.org/details/AncientIrishMusic"
+ ],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Irish set dancing is danced in groups of eight or four dancers to Irish tunes and is based on French quadrilles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_set_dancing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Gaelic League and Catholic Church discouraged set dancing, supported by the Public Dance Halls Act 1935.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_set_dancing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In some rural homesteads, an iron kitchen pot was placed under flagstones to amplify the sound of the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_set_dancing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Four couples form a square with couples designated as First Tops, Second Tops, First Sides, and Second Sides.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_set_dancing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Set dance differs from square dance by not requiring a caller, as the sequence is determined by the set's name.",
+   "stands_on": "https://en.wikipedia.org/wiki/Irish_set_dancing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Connie Ryan led the revival of Irish set dancing in the 1980s, reconstructing dances untouched for decades.",
+   "stands_on": "https://de.wikipedia.org/wiki/Set_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Willie Clancy Summer School in County Clare hosts the largest annual set dancing gathering.",
+   "stands_on": "https://de.wikipedia.org/wiki/Set_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Solo set dances were distinct tune types played on instruments like the bagpipes requiring specialized dances.",
+   "stands_on": "https://archive.org/details/AncientIrishMusic",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 2,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": "the false one",
+   "source": "https://de.wikipedia.org/wiki/Set_Dance",
+   "quote": "Der Verfolgung des Social Set Dances durch die Kirche und damit durch den irischen Staat bis in die 1970er bewirkte, dass viele Sets in Vergessenheit gerieten und der Set Dance selbst sehr unpopulär wurde.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Set_Dance",
+   "quote": "Der Verfolgung des Social Set Dances durch die Kirche und damit durch den irischen Staat bis in die 1970er bewirkte, dass viele Sets in Vergessenheit gerieten und der Set Dance selbst sehr unpopulär wurde.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Set_Dance",
+   "quote": "Die Sets basieren auf der französischen Quadrille, die von der Britischen Armee im 19. Jahrhundert nach Irland gebracht wurde.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Set_Dance",
+   "quote": "Im Allgemeinen wird der Fuß dabei verhältnismäßig flach bewegt, Sprünge usw. werden vermieden. In der Regel stellen sich vier Paare im Viereck auf (Ausnahme: Half Sets, die mit 2 Paaren getanzt werden). Sowohl alle acht beteiligten Tänzer a",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Set_Dance",
+   "quote": "Vom Square Dance und Round Dance unterscheidet sich der Set Dance in der Regel durch den fehlenden Caller (bzw. Cuer), der den jeweiligen Tanz vorgibt. Sollte dennoch gecallt werden, ist dies nur als Hilfestellung für Anfänger oder ungeübte",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

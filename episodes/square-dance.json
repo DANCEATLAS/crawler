@@ -1,0 +1,881 @@
+{
+ "slug": "square-dance",
+ "name": "Square dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:56Z",
+ "researched_at": "2026-12-21T20:50:14Z",
+ "qc_score": 9.25,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned western caller with a steady rhythmic voice and an encouraging demeanor",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Square dance",
+   "Modern western square dance",
+   "hoedown",
+   "quadrille"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Square dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Caller's Command",
+     "This is Square dance. 17th-century roots, 19th-20th century American form."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (JHqS1bOOLVc)",
+     "Title card: Square dance · United States · 17th-century roots, 19th-20th century American form"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Square dance traces its roots to traditional folk dances including the English Morris dance and English country dances documented in John Playford's 1651 collection, 'The English Dancing Master'.",
+     "In the early 1800s, these merged with French quadrilles and cotillions, traveling to North America with European settlers.",
+     "After the American Revolution, African American slaves playing music for the dances began calling out steps, establishing the tradition of the caller."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Square dances occur at social gatherings, barn dances, club meetings, and international jamborees.",
+     "The activity gained widespread institutional backing when 31 U.S. states designated it as their official state dance following a campaign initiated by square dancers in the 1970s.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Barn Dance Bonanza: Stepping Up Learning with Rhythm and Fun at Peebles Elementary! (https://archive.org/details/kilisdtx-Barn_Dance_Bonanza_-_Stepping_Up_Learning_with_Rhythm_and_Fun_at_Peebles_Elementary)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Four couples form a square set, with one couple on each side facing the center.",
+     "Dancers execute movements prompted by a caller to the beat of the music, changing positions and partners continuously.",
+     "Most calls take between 4 and 32 counts.",
+     "Watch for Allemande Left, Ladies' Chain."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (JHqS1bOOLVc)",
+     "Captions name each signature move as it appears",
+     "Formation: Four couples arranged in a square, with one couple on each side, facing the center of the set."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional square dancing relies on live acoustic music played on fiddles, banjos, guitars, and double basses, with regional instruments like accordions or hammered dulcimers also appearing.",
+     "Repertoire draws heavily from Scottish and Irish jigs and reels adapted into old-time music.",
+     "Listen for the fiddle, banjo, guitar, double bass.",
+     "Acoustic strings and fiddles playing traditional jigs and reels, accompanied by a caller giving spoken or sung directions to guide the dancers through shifting geometric patterns."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Chinese Breakdown — not described in sources; Blacksmith's Quadrille — not described in sources",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Attire varies by club and occasion, ranging from informal clothing to traditional square dance garments.",
+     "Traditional male attire features long-sleeve western shirts with collar corners and neckties, while women traditionally wear wide-swung petticoats, layered skirts, and pettipants.",
+     "Events take place in community halls, clubs, and large festivals organized by dedicated associations."
+    ],
+    "on_screen": [
+     "Image gallery: 5 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Lloyd 'Pappy' Shaw promoted traditional western square dancing in the 1930s by collecting definitions from callers nationwide.",
+     "Henry Ford promoted the dance extensively through books, events, and school programs in the 1920s.",
+     "Regional variants include traditional New England, Appalachian, and Western styles, alongside modern western square dance taught internationally.",
+     "Square dance descends directly from English country dances, Morris dances, and the 18th-century French quadrille and cotillion, branching into traditional American old-time styles and globally standardized modern western square dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Square dance is sibling of Contra dance: Shares early English country dance ancestry and is frequently alternated with traditional square dance in revival groups.",
+     "Square dance is parent of Quadrille: 18th-century French dance that heavily influenced square dance formations and figures."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Allemande Left",
+     "Ladies' Chain",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Eight dancers form a square to execute intricate geometric figures called live by a master of ceremonies.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Learn the square formation and couple numbering",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Learn the square formation and couple numbering.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned western caller with a steady rhythmic voice and an encouraging demeanor"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grasping left hands or forearms with another dancer, walking around a central axis."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Allemande Left",
+      "Step 2: Ladies' Chain",
+      "Drill: Stand in a square of four couples"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Right and Left Through",
+      "Step 4: Promenade",
+      "Drill: Identify head and side couples"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walk counterclockwise around the set"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls. · For children: Simplified circle and square game following fun spoken prompts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls.",
+      "For children: Simplified circle and square game following fun spoken prompts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn the square formation and couple numbering.",
+      "Square dances occur at social gatherings, barn dances, club meetings, and international jamborees.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute basic calls on cue",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute basic calls on cue.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned western caller with a steady rhythmic voice and an encouraging demeanor"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grasping left hands or forearms with another dancer, walking around a central axis."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Allemande Left",
+      "Step 2: Ladies' Chain",
+      "Drill: Practice Allemande Left grip and turn"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Right and Left Through",
+      "Step 4: Promenade",
+      "Allemande Left: Grasping left hands or forearms with another dancer and walking halfway around a central axis.",
+      "Ladies' Chain: Ladies cross over the set and give hands, turning with the opposite gentleman.",
+      "Drill: Execute Right and Left Through"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform Ladies' Chain sequence"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls. · For children: Simplified circle and square game following fun spoken prompts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls.",
+      "For children: Simplified circle and square game following fun spoken prompts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Four couples arranged in a square, with one couple on each side, facing the center of the set."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute basic calls on cue.",
+      "Lloyd 'Pappy' Shaw promoted traditional western square dancing in the 1930s by collecting definitions from callers nationwide.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Master advanced western square dance figures",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Master advanced western square dance figures.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned western caller with a steady rhythmic voice and an encouraging demeanor"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grasping left hands or forearms with another dancer, walking around a central axis."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Right and Left Through",
+      "Step 2: Promenade",
+      "Drill: Wagonwheel execution"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Allemande Left: Grasping left hands or forearms with another dancer and walking halfway around a central axis.",
+      "Ladies' Chain: Ladies cross over the set and give hands, turning with the opposite gentleman.",
+      "Drill: Teacup chain sequence"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls. · For children: Simplified circle and square game following fun spoken prompts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated square dance using upper-body arm turns and clapping to calls.",
+      "For children: Simplified circle and square game following fun spoken prompts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Four couples arranged in a square, with one couple on each side, facing the center of the set."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master advanced western square dance figures.",
+      "Square dance descends directly from English country dances, Morris dances, and the 18th-century French quadrille and cotillion, branching into traditional American old-time styles and globally standardized modern western square dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "fiddle",
+   "banjo",
+   "guitar",
+   "double bass",
+   "piano",
+   "accordion",
+   "concertina",
+   "hammered dulcimer"
+  ],
+  "vocal_style": "live caller prompts or singing calls",
+  "musical_form": null,
+  "mood": [
+   "lively",
+   "energetic",
+   "upbeat"
+  ],
+  "sound_description": "Acoustic strings and fiddles playing traditional jigs and reels, accompanied by a caller giving spoken or sung directions to guide the dancers through shifting geometric patterns.",
+  "listen_before_composing": [
+   "Chinese Breakdown — not described in sources",
+   "Blacksmith's Quadrille — not described in sources"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Square dance (United States). Instruments: fiddle, banjo, guitar, double bass, piano, accordion, concertina, hammered dulcimer. Vocal style: live caller prompts or singing calls. Mood: lively, energetic, upbeat. It should sound like this: Acoustic strings and fiddles playing traditional jigs and reels, accompanied by a caller giving spoken or sung directions to guide the dancers through shifting geometric patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "JHqS1bOOLVc",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Attire varies by club and occasion, ranging from informal clothing to traditional square dance garments. Traditional male attire features long-sleeve western shirts with collar corners and neckties, while women traditionally wear wide-swung petticoats, layered skirts, and pettipants. Events take place in community halls, clubs, and large festivals organized by dedicated associations.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMtmusicfestsqdance.png",
+    "https://commons.wikimedia.org/wiki/File%3ADance._Square_Dancing_at_North_Branch_Y.M.C.A_BAnQ_P48S1P06773.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASchleswig-Holstein%2C_Itzehoe%2C_Museumsfest_2014_NIK_7581.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mtmusicfestsqdance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mtmusicfestsqdance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMtmusicfestsqdance.png",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Dance._Square_Dancing_at_North_Branch_Y.M.C.A_BAnQ_P48S1P06773.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Dance._Square_Dancing_at_North_Branch_Y.M.C.A_BAnQ_P48S1P06773.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Conrad Poirier / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADance._Square_Dancing_at_North_Branch_Y.M.C.A_BAnQ_P48S1P06773.jpg",
+    "description": "We see couples dancing folk dances to the branch of the Young Men's Christian Association (YMCA) located at 5500 Park Avenue in Montreal."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Schleswig-Holstein%2C_Itzehoe%2C_Museumsfest_2014_NIK_7581.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Schleswig-Holstein%2C_Itzehoe%2C_Museumsfest_2014_NIK_7581.JPG/1280px-Schleswig-Holstein%2C_Itzehoe%2C_Museumsfest_2014_NIK_7581.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Nightflyer / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASchleswig-Holstein%2C_Itzehoe%2C_Museumsfest_2014_NIK_7581.JPG",
+    "description": "Eine Square-dance-Gruppe in Itzehoe auf dem Museumsfest 2014"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Quadrille_set_five_person_set_colonial_ball_at_the_Albert_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Quadrille_set_five_person_set_colonial_ball_at_the_Albert_Hall.jpg/1280px-Quadrille_set_five_person_set_colonial_ball_at_the_Albert_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Johnscotaus / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AQuadrille_set_five_person_set_colonial_ball_at_the_Albert_Hall.jpg",
+    "description": "Set dancing at Colonial Ball at the Albert Hall, Canberra presented by the Monaro Folk Society Sepia setting (2016"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Square_dancing_at_the_John_C._Campbell_Folk_School_in_Brasstown%2C_North_Carolina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Square_dancing_at_the_John_C._Campbell_Folk_School_in_Brasstown%2C_North_Carolina.jpg/1280px-Square_dancing_at_the_John_C._Campbell_Folk_School_in_Brasstown%2C_North_Carolina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Harrison Keely / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASquare_dancing_at_the_John_C._Campbell_Folk_School_in_Brasstown%2C_North_Carolina.jpg",
+    "description": "A square dance at the John C. Campbell Folk School in Brasstown, North Carolina"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Barn Dance Bonanza: Stepping Up Learning with Rhythm and Fun at Peebles Elementary!",
+    "url": "https://archive.org/details/kilisdtx-Barn_Dance_Bonanza_-_Stepping_Up_Learning_with_Rhythm_and_Fun_at_Peebles_Elementary",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "A chalk square on a polished floor",
+   "Petticoats swirling as couples spin",
+   "The caller speaking into a stage microphone"
+  ],
+  "costume_notes": "Attire varies by club and occasion, ranging from informal clothing to traditional square dance garments. Traditional male attire features long-sleeve western shirts with collar corners and neckties, while women traditionally wear wide-swung petticoats, layered skirts, and pettipants. Events take place in community halls, clubs, and large festivals organized by dedicated associations.",
+  "setting_notes": "Square dances occur at social gatherings, barn dances, club meetings, and international jamborees. The activity gained widespread institutional backing when 31 U.S. states designated it as their official state dance following a campaign initiated by square dancers in the 1970s.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Square_dance",
+  "https://www.wikidata.org/wiki/Q1156994",
+  "https://es.wikipedia.org/wiki/Square_dance",
+  "https://fr.wikipedia.org/wiki/Square_dance",
+  "https://de.wikipedia.org/wiki/Square_Dance",
+  "https://archive.org/details/advancedsquareda002160mbp",
+  "https://archive.org/details/Lab_News_C1_to_C18_January_19_1951_to_September_14_1951_combined",
+  "https://archive.org/details/squaredanceusamu00putn"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "e096fe5b72858e9fd37e8e23c4a13ab201a4a490c690db3842f35717e5b488ed",
+ "hero_checked": "pass"
+}

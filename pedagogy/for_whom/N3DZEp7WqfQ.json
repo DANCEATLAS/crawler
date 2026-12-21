@@ -44,6 +44,27 @@
    "limits": "The teacher demonstrates arm and foot positions while seated on the floor, explaining terms and breaking down movements for beginners.",
    "made_for": "principiantes | Pasos iniciales de ballet | Ballet para niñas",
    "on": "2026-12-20"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 9,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any specific instructions for learners with physical limitations or those who are not children.",
+   "made_for": "niñas y niños principiantes",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "invented",
+    "said to anyone",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-21"
   }
  ],
  "moves": [
@@ -57,10 +78,109 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "20:12",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher tells the learners to scrape their knees and feet, using the word 'raspar' to help them understand the movement.",
+   "cue": "raspen la rodilla, raspen los pies",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "20:18",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher warns the learners not to lift their toes or heels at any moment, emphasizing the importance of keeping the foot on the floor.",
+   "cue": "no levanten ni los dedos ni el talón",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "20:28",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher tells the learners they can bend their knees or stretch them as they like, as they are just playing.",
+   "cue": "pueden doblar la rodilla, pueden estirarlas como quieran",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "20:44",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher asks the learners to listen to the sound their feet make if she stops talking.",
+   "cue": "traten de escuchar el sonido que hacen sus pies",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "21:41",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher uses the analogy of a pencil and a notebook to explain the importance of the foot's pressure on the floor.",
+   "cue": "imaginen que su pie es un lápiz",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "22:20",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher explains that they cannot lift their foot to turn, but must keep it firmly on the floor.",
+   "cue": "no van a levantar el pie y van a girar",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "25:06",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher reassures the learners that it is normal if their legs get stuck, as they are still learning.",
+   "cue": "si sienten que las piernas se atoran, es que nos estamos cargando",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "29:46",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher encourages the learners to jump as high as they can, using their arms to help them.",
+   "cue": "traten de saltar lo más alto que puedan",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "29:52",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher uses the imagery of grabbing air to help the learners understand how to use their arms to jump higher.",
+   "cue": "imaginen que quieren agarrar la mayor cantidad de aire posible",
+   "case": "These learners are children who are beginners.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1800,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "principiantes | Ballet para niñas"

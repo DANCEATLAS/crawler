@@ -248,16 +248,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -266,25 +262,139 @@
    {
     "key": "arms",
     "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "cXyXmBxYMRQ",
+   "url": "https://www.youtube.com/watch?v=cXyXmBxYMRQ",
+   "title": "Aulas de chula - passo a passo - método facilitado - 1º Passo",
+   "channel": "Chula Para Todos",
+   "analysed_on": "2026-12-21",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3 / garra-ponta-largo",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the chula tutorial series."
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the first step starting with the left foot."
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the jumping variation of the first step."
+    },
+    {
+     "t": "3:02",
+     "seconds": 182,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the second step starting with the right foot."
+    },
+    {
+     "t": "4:10",
+     "seconds": 250,
+     "segment": "recap",
+     "note": "Teacher reviews the sequence from the beginning."
+    },
+    {
+     "t": "5:26",
+     "seconds": 326,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the third step starting with the left foot over the spear."
+    },
+    {
+     "t": "6:13",
+     "seconds": 373,
+     "segment": "recap",
+     "note": "Teacher combines all taught steps from the beginning."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Primeiro Passo",
+     "counts": "1-2-3",
+     "description": "Tapping and crossing sequence starting with the left foot."
+    },
+    {
+     "name": "Segundo Passo",
+     "counts": "1-2-3",
+     "description": "Tapping sequence starting with the right foot at the front."
+    },
+    {
+     "name": "Terceiro Passo",
+     "counts": "1-2-3",
+     "description": "Footwork crossing over and around the spear."
+    }
+   ],
+   "cues": [
+    "começando pelo pé esquerdo",
+    "garra, ponta, largo",
+    "pé direito à frente",
+    "vamos de novo"
+   ],
+   "teacher_style": "The teacher introduces each sequence with spoken explanations before demonstrating footwork close-up from the front angle. He systematically breaks down each segment, repeats it slowly, and then reviews the complete choreography.",
+   "distinctive_method": "Focusing exclusively on close-up footwork against a static camera angle with minimal upper body movement.",
+   "what_works": [
+    "Close-up framing of the feet makes footwork clear.",
+    "Progressive tempo changes from slow to full speed.",
+    "Frequent recaps connecting previous steps."
+   ],
+   "what_hinders": [
+    "Lack of verbal counts makes timing hard to track."
+   ],
+   "evidence": [
+    {
+     "start_s": 18,
+     "end_s": 50,
+     "topic": "teaching",
+     "observation": "Teacher speaking directly to the camera with a collection of regional items in the background.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "Close-up of boots performing repetitive tapping steps next to a spear on a wooden floor.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 150,
+     "end_s": 208,
+     "topic": "movement",
+     "observation": "Demonstrating jumping steps across the spear line.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "landing impact force",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -294,6 +404,6 @@
   "polished": false,
   "file": "episodes/chula-portugal.json"
  },
- "fingerprint": "306f5dde73912b74",
- "updated": "2026-12-20"
+ "fingerprint": "53f213ce3c370d8b",
+ "updated": "2026-12-21"
 }

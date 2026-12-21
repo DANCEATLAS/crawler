@@ -234,40 +234,56 @@
     }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Couples traveling around a dance floor",
+     "second": "solo couples dancing together"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "close or semi-closed proximity",
+     "second": "closed or semi-open hold"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright ballroom posture",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Side-to-side",
+     "second": "stepping side to side"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -291,7 +307,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -305,11 +321,15 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "stiff, purely European ballroom posture",
+     "second": "Standing up too straight"
+    },
     "grades": [
      "core.avoid",
      "teach.what_goes_wrong"
@@ -317,11 +337,11 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 1,
+   "held": 2,
+   "general": 5,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 8,
+   "read": 2,
+   "not_compared": 1,
    "one": 3
   }
  },

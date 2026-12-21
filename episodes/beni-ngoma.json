@@ -1,0 +1,821 @@
+{
+ "slug": "beni-ngoma",
+ "name": "Beni Ngoma",
+ "pack_version": "e2",
+ "built_at": "2026-12-21T22:13:54Z",
+ "researched_at": "2026-12-21T20:08:33Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable East African ethnomusicologist and parade band director",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Beni Ngoma",
+   "Beni",
+   "Mbeni",
+   "Beni dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Beni Ngoma",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Marching to Their Own Beat: The Story of Beni Ngoma",
+     "This is Beni Ngoma. 1890s-present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (LXN8o-MrTsA)",
+     "Title card: Beni Ngoma · Tanzania · 1890s-present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Beni originated in urban Swahili communities on the Kenyan coast during the 1890s within competitive neighborhood cultural associations.",
+     "Ethnomusicologists Vander Biesen and De Beukelaer note that adapting European marching brass bands expressed upinzani, the habit of opposition.",
+     "The movement spread to Tanga and Dar es Salaam around 1914 and reached Nyasaland around 1918."
+    ],
+    "on_screen": [
+     "Map: Tanzania · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Beni has served as competitive entertainment between neighborhood associations, an expression of youth independence in the late colonial period, a vehicle for political opposition, and a communication network during labor strikes.",
+     "It remains a popular form of wedding entertainment centered on rhythm, dance, and audience participation.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (LXN8o-MrTsA)",
+     "Signature moves — MISSING",
+     "Formation: performed both as a street parade and stationary as a wedding dance"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced",
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Beni music relies on large marching drums, brass instruments, and percussion, interpreting indigenous ngoma rhythms.",
+     "As the style adapted, Western trumpets were sometimes replaced by local wooden wind instruments.",
+     "Listen for the large marching drums, brass instruments, percussion, wooden wind instruments.",
+     "The pulse is Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time.",
+     "A driving blend of heavy marching drums, brass horns, and percussion delivering polyrhythmic African cross-beats accompanied by Swahili vocal melodies."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: African cross-beats and polyrhythm over marching drum cadence"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear military-style uniforms and regalia that appropriate colonial officer hierarchies and symbols of authority.",
+     "Settings include urban neighborhood competitions, street parades, detention camps, and wedding celebrations."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Variants developed as Beni spread across Kenya, Tanzania (including Zanzibar), Malawi (Nyasaland), Zambia (Northern Rhodesia), and Mozambique, giving rise to related regional genres such as Mganda, Kalela, and Malipenga.",
+     "Derived from European colonial military brass bands and Swahili neighborhood competition traditions, Beni influenced regional African drill-dance traditions across East and Central Africa."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Beni Ngoma is variant of Malipenga: A closely related military-mimicry dance variant using mimed singing horns developed in Nyasaland/Malawi.",
+     "Beni Ngoma is variant of Mganda: A regional variant of colonial military drill dance.",
+     "Beni Ngoma is variant of Kalela: A related competitive dance society tradition of Central and East Africa."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Military drill-inspired marching modified to polyrhythmic timing",
+     "Count it: count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how East African dancers transformed British and German military drill into a vibrant street dance of resistance and celebration.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master military parade stepping tuned to indigenous drum beats",
+   "level": "Basic Drill Step",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master military parade stepping tuned to indigenous drum beats.",
+      "Level: Basic Drill Step. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable East African ethnomusicologist and parade band director"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars. The meter is Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time.",
+      "Rhythm pattern: African cross-beats and polyrhythm over marching drum cadence.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Military drill-inspired marching modified to polyrhythmic timing",
+      "Drill: Marching in line to polyrhythmic drum counts"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master military parade stepping tuned to indigenous drum beats.",
+      "Beni has served as competitive entertainment between neighborhood associations, an expression of youth independence in the late colonial period, a vehicle for political opposition, and a communication network during labor strikes.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Beni Ngoma",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Beni Ngoma.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable East African ethnomusicologist and parade band director"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars. The meter is Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time.",
+      "Rhythm pattern: African cross-beats and polyrhythm over marching drum cadence.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Military drill-inspired marching modified to polyrhythmic timing"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: performed both as a street parade and stationary as a wedding dance"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Beni Ngoma.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Beni Ngoma",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Beni Ngoma.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable East African ethnomusicologist and parade band director"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars. The meter is Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time.",
+      "Rhythm pattern: African cross-beats and polyrhythm over marching drum cadence.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Military drill-inspired marching modified to polyrhythmic timing"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: performed both as a street parade and stationary as a wedding dance"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Beni Ngoma.",
+      "Derived from European colonial military brass bands and Swahili neighborhood competition traditions, Beni influenced regional African drill-dance traditions across East and Central Africa.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time",
+  "rhythm_pattern": "African cross-beats and polyrhythm over marching drum cadence",
+  "instruments": [
+   "large marching drums",
+   "brass instruments",
+   "percussion",
+   "wooden wind instruments"
+  ],
+  "vocal_style": "Swahili song call-and-response",
+  "musical_form": "Competitive marching band parade and call-and-response song structure",
+  "mood": [
+   "festive",
+   "rhythmic",
+   "parade",
+   "military",
+   "competitive"
+  ],
+  "sound_description": "A driving blend of heavy marching drums, brass horns, and percussion delivering polyrhythmic African cross-beats accompanied by Swahili vocal melodies.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Beni Ngoma (Tanzania). Meter Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time. Rhythm pattern: African cross-beats and polyrhythm over marching drum cadence. Instruments: large marching drums, brass instruments, percussion, wooden wind instruments. Vocal style: Swahili song call-and-response. Form: Competitive marching band parade and call-and-response song structure. Mood: festive, rhythmic, parade, military, competitive. It should sound like this: A driving blend of heavy marching drums, brass horns, and percussion delivering polyrhythmic African cross-beats accompanied by Swahili vocal melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "LXN8o-MrTsA",
+   "checked_by_vision_model": true,
+   "title": "BENI GULE OKOMA KWAMBIRI - AFRICAN TRADITIONAL DANCES, MALAWI"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers wear military-style uniforms and regalia that appropriate colonial officer hierarchies and symbols of authority. Settings include urban neighborhood competitions, street parades, detention camps, and wedding celebrations.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABeni_dance%2C_Mangochi.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASpielleute_der_Kaiserlichen_Schutztruppe.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Beni_dance%2C_Mangochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Beni_dance%2C_Mangochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "National Archives of Malawi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABeni_dance%2C_Mangochi.jpg",
+    "description": "Beni dance from Mangochi district, southern Malawi"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Spielleute_der_Kaiserlichen_Schutztruppe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Spielleute_der_Kaiserlichen_Schutztruppe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Carl Vincenti / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASpielleute_der_Kaiserlichen_Schutztruppe.jpg",
+    "description": "Military marching band of the Kaiser's Schutztruppe"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Brass trumpets and large marching drums",
+   "Military-style tunic uniforms and medals",
+   "Processional street parade lines"
+  ],
+  "costume_notes": "Performers wear military-style uniforms and regalia that appropriate colonial officer hierarchies and symbols of authority. Settings include urban neighborhood competitions, street parades, detention camps, and wedding celebrations.",
+  "setting_notes": "Beni has served as competitive entertainment between neighborhood associations, an expression of youth independence in the late colonial period, a vehicle for political opposition, and a communication network during labor strikes. It remains a popular form of wedding entertainment centered on rhythm, dance, and audience participation.",
+  "map": {
+   "country": "Tanzania",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "455 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 455,
+  "counting": "count the Polyrhythmic cross-meter adapted from 2/4 or 4/4 march time bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "remate",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "the how-it-is-danced section",
+  "signature moves",
+  "notable figures",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Beni_(music)",
+  "https://www.wikidata.org/wiki/Q55605210"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "8e9082eaac1f4415d22653a0ed9a8ee9db554a7cd0736fc2f9a03704bb37ac39",
+ "hero_checked": "pass"
+}

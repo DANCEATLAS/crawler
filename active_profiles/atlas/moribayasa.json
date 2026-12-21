@@ -1,13 +1,71 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Frantic and expressive movements, often reaching out or shaking to release energy",
+      "difficulty": "advanced",
+      "footwork": "Progressively speeding up from walking steps to rapid, frantic steps that match the drum intensity",
+      "formation_and_space": "Processional; moving from the village center to a specific tree",
+      "hips_and_torso": "Forceful shaking of the hips and torso is the primary expressive element",
+      "levels_and_jumps": "Primarily grounded with occasional energetic leaps during the peak of the dance",
+      "partnering": "None; solo ritual dancer supported by a circle of musicians and observers",
+      "posture": "Low center of gravity, knees bent, torso slightly forward to allow for full-body shaking",
+      "signature_moves": [
+        {
+          "description": "A high-intensity full-body vibration used to purge negative energy",
+          "name": "The Vow Shake"
+        }
+      ],
+      "tempo_feel": "High-intensity and driving",
+      "what_to_avoid": "Avoid performing the ritual burial of clothes if not part of the specific cultural vow process"
+    },
+    "music_profile": {
+      "instruments": [
+        "Djembe",
+        "Dunun",
+        "Bell",
+        "Balafon",
+        "Kora"
+      ],
+      "meter": "4/4 or 12/8 depending on the specific djembe phrasing",
+      "mood_keywords": [
+        "energetic",
+        "cathartic",
+        "spiritual",
+        "intense",
+        "celebratory"
+      ],
+      "musical_form": "Accelerando; starts with a slow introduction and builds to a frantic climax",
+      "reference_recordings": [],
+      "rhythm_pattern": "A brisk, driving djembe rhythm supported by a contrasting metal bell pattern",
+      "sound_description": "The sound is dominated by the sharp, percussive crack of the djembe and the deep resonance of the dunun. A constant metal bell provides a steady pulse against which the drummers play complex, accelerating polyrhythms.",
+      "tempo_bpm": "Starts slow, accelerating to 140+ BPM",
+      "vocal_style": "Call and response chanting with high-pitched ululations"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Slow body undulation following the initial djembe pulse",
+        "Gradual acceleration of footwork as the tempo picks up",
+        "Forceful shaking of the hips and torso",
+        "Frantic movement of arms and legs in coordination with rapid drumming",
+        "High-pitched ululations at peak intensity"
+      ],
+      "formation": "Traditionally a solo processional through a village; modernly a group stage formation",
+      "level_notes": "Requires high cardiovascular endurance and the ability to isolate shaking movements at high speeds.",
+      "rhythm": "Brisk and rhythmic djembe-based meter with a distinct accelerando"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3fb356e0ca09e0528229ddbfa8b105b7f5a027b2bebec4d7404a14e76d9ec89c",
+  "fingerprint": "dd7db39bba30e18ee59291dde79d4f010446380ae078c21915ac3656830f8fdf",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +73,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific songs or lyrics beyond the one provided in the French source that are mandatory for the ritual? Evidence needed: https://fr.wikipedia.org/wiki/Moribayassa"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +90,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns and counts used during the 'frantic' phase of the dance? Evidence needed: https://en.wikipedia.org/wiki/Moribayassa"
     ]
   },
   "id": "atlas:moribayasa",
@@ -45,8 +102,27 @@
   ],
   "music_options": [],
   "name": "Moribayasa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2a22e7e2df5136e0",
+      "next_evidence": "https://en.wikipedia.org/wiki/Moribayassa",
+      "question": "What are the specific footwork patterns and counts used during the 'frantic' phase of the dance?",
+      "source": "https://en.wikipedia.org/wiki/Moribayassa",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe the movement as 'frantic' but do not provide the technical breakdown required for interactive teaching."
+    },
+    {
+      "domain": "research",
+      "id": "6b7ff4616aa5f87e",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Moribayassa",
+      "question": "Are there specific songs or lyrics beyond the one provided in the French source that are mandatory for the ritual?",
+      "source": "https://fr.wikipedia.org/wiki/Moribayassa",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete music profile for learners, the vocal component needs more depth."
+    }
+  ],
+  "research_file": "research_results/moribayasa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +134,9 @@
   "slug": "moribayasa",
   "sources": [
     "https://en.wikipedia.org/wiki/Moribayassa",
-    "https://face2faceafrica.com/article/why-malinke-women-of-guinea-perform-the-popular-moribayassa-praise-dance-in-ragged-clothes"
+    "https://www.wikidata.org/wiki/Q3324074",
+    "https://fr.wikipedia.org/wiki/Moribayassa"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }
