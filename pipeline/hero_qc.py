@@ -65,15 +65,9 @@ def video_meta(ids):
     return out
 
 def ytdlp_dims(vid):
-    if not shutil.which("yt-dlp"):
-        return None
-    try:
-        out = subprocess.run(["yt-dlp", "--skip-download", "--no-warnings", "--print", "%(width)s|%(height)s|%(fps)s", "https://www.youtube.com/watch?v=" + vid],
-                             capture_output=True, text=True, timeout=60)
-        w, h, fps = (out.stdout.strip().split("|") + ["", "", ""])[:3]
-        return {"width": int(w) if w.isdigit() else None, "height": int(h) if h.isdigit() else None, "fps": float(fps) if fps.replace(".", "", 1).isdigit() else None}
-    except Exception as e:
-        return None
+    """21 December 2026: closed. A second reader of the project found that the machine searched YouTube with an outside downloader so as to spend no search quota. YouTube's terms allow automated access only through its own interface, and the owner's limit is that nothing is scraped against a platform's terms (VULNERABILITIES.md, J43). Nothing here reaches YouTube any more: a film's width and height are not read, and the two checks that
+    used them (landscape, 720 lines) are not made."""
+    return None
 
 def thumbnail_b64(vid):
     for u in (f"https://i.ytimg.com/vi/{vid}/maxresdefault.jpg", f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"):
