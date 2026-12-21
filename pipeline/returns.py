@@ -239,20 +239,23 @@ def measure(root=".", today=None):
     # the reader of pairs (20 December 2026): weak while it has not passed its examination, and while more pairs wait than are read
     c = _c(last, "pairs")
     if c:
-        lib, read, wait, same, other, apart, cannot, differed, passed, fy, tonight, thrown, ready, ready_done, ctrl, ctrl_same = (int(c.get(k) or 0) for k in (
+        lib, read, wait, same, other, apart, cannot, differed, passed, fy, tonight, thrown, ready, ready_done, ctrl, ctrl_same, general, ctrl_general, weighs = (int(c.get(k) or 0) for k in (
             "pairs_in_the_library", "pairs_read", "pairs_waiting", "pairs_same", "pairs_otherwise", "pairs_apart", "pairs_cannot", "pairs_differed", "examination_passed", "examination_false_yes",
-            "tonight_read", "tonight_batches_thrown_away_for_a_known_pair", "ready_dances_with_pairs", "ready_dances_all_of_whose_pairs_are_read", "tonight_controls_read", "tonight_controls_same"))
+            "tonight_read", "tonight_batches_thrown_away_for_a_known_pair", "ready_dances_with_pairs", "ready_dances_all_of_whose_pairs_are_read", "tonight_controls_read", "tonight_controls_same",
+            "pairs_general", "tonight_controls_general", "examination_weighs"))
         put("pairs", ("the examination of the reader of pairs is not finished: %d of %d batches have two readings (the two models are seldom both free at one hour); nothing is known of the reader yet "
                       "and it reads nothing; %d pairs lie side by side in the library" % (int(c.get("examination_batches_with_two_readings") or 0), int(c.get("examination_batches") or 0), lib))
                      if (not passed and int(c.get("examination_not_answered_in_full") or 0)) else
                      ("the reader of pairs has not passed its examination and reads nothing; %d pairs lie side by side in the library" % lib) if not passed else
-                     ("of %d pairs that lie side by side in the library, %d are read and %d wait; of those read, a second kind of source says the same in %d, says otherwise in %d, speaks of something "
-                      "else in %d, cannot be compared in %d, and the two readers differed on %d; tonight %d were read, %d batches were thrown away by a pair whose answer is known, and of %d pairs "
-                      "that were never about one dance the reader said 'same' of %d; all the pairs of %d of %d ready dances are read; in its examination the reader made %d false yes"
-                      % (lib, read, wait, same, other, apart, cannot, differed, tonight, thrown, ctrl, ctrl_same, ready_done, ready, fy)),
-            not passed or wait > read, pairs_in_the_library=lib, read=read, waiting=wait, a_second_kind_says_the_same=same, says_otherwise=other, speaks_of_something_else=apart,
+                     ("of %d pairs that lie side by side in the library, %d are read and %d wait; of those read, a second kind of source says the same specific thing in %d, agrees in general "
+                      "words only in %d, says otherwise in %d, speaks of something else in %d, cannot be compared in %d, and the two readers differed on %d; tonight %d were read, %d batches were "
+                      "thrown away by a pair whose answer is known, and of %d pairs that were never about one dance the reader said 'same' of a specific thing in %d and of a general one in %d; "
+                      "all the pairs of %d of %d ready dances are read; in its examination the reader made %d false yes%s"
+                      % (lib, read, wait, same, general, other, apart, cannot, differed, tonight, thrown, ctrl, ctrl_same, ctrl_general, ready_done, ready, fy,
+                         "" if weighs else ", and did not show that it tells a specific 'same' from a general one: every 'same' is written general")),
+            not passed or wait > read, pairs_in_the_library=lib, read=read, waiting=wait, a_second_kind_says_the_same=same, agree_in_general_words_only=general, says_otherwise=other, speaks_of_something_else=apart,
             cannot_be_compared=cannot, the_two_readers_differed=differed, read_tonight=tonight, batches_thrown_away_by_a_known_pair=thrown, controls_read_tonight=ctrl,
-            controls_read_same_tonight=ctrl_same, ready_dances_with_pairs=ready, ready_dances_all_read=ready_done, examination_passed=bool(passed), examination_false_yes=fy)
+            controls_read_same_tonight=ctrl_same, controls_read_general_tonight=ctrl_general, tells_specific_from_general=bool(weighs), ready_dances_with_pairs=ready, ready_dances_all_read=ready_done, examination_passed=bool(passed), examination_false_yes=fy)
     c = _c(last, "moves")
     if c:
         n, d, w = int(c.get("steps_named") or 0), int(c.get("different_names") or 0), int(c.get("words_shared_by_five_dances") or 0)

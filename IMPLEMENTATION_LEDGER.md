@@ -1111,3 +1111,17 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Who answered** (`pipeline/common.py`). Each stage's record ends with a note of how many questions each model answered. Counted from the records that day: the nights of 16 to 20 December asked 531 to 767 questions, and after the night of 767 the first model had fewer than 25 of its 500 left. Nothing said how the questions fall between the two models; a reading by two needs both. The day's thirty batches stay until that is read.
 
 516 tests.
+
+## 21 December 2026: a "same" carries a weight; the third version of the question (pull request 115)
+
+**What the first reading showed, read by eye** (the entry above). Of ten controls, one dance's text beside another dance's film, three came out "same" in words that fit both dances. The one "otherwise" was wrong: "the dance includes lifts" beside one film of a group that does not touch. A profile that lists "solo, pair or group" was read as confirmed by a film of a group. And of the 22 pairs of the examination a session now judged to agree in general words only, the second version had called 12 "same" (`VULNERABILITIES.md`, J41).
+
+**The question, version 3** (`pipeline/pairs.py`, `READ`). With "same" the reader gives a weight, specific or general, each with what it means in things a film or a text names; what agrees in general words only is "same" with the weight general, no longer "cannot"; a list that leaves nothing out states nothing; "includes" beside one film without it is "apart"; the copied words are the two phrases that say the one thing. Thirteen invented examples, none a text of the examination.
+
+**What stands.** One reader's "same" whose weight is not given as specific is "general". Two readers: both specific, "same"; one or both general, "general"; a general beside a doubt, "cannot". `STANDING` has "general". The dossier lists the subjects on which two kinds agree in general words only (`agree_in_general_words`); the small ready file grades them "general", with the words each kind used, and counts them apart from "held"; the returns say both numbers and both rates of the controls.
+
+**The examination** (`pipeline_state/pairs_examination.json`): 104 pairs in 21 batches. Four added (e01 to e04), found by a search of the library for the two kinds and judged by eye, from dances outside the twenty and outside the six already read. A weight judged by eye on 38 of the 48 pairs where "same" may be said. `score` counts the "same" that have to be found among the 26 not judged general, and the weight by itself (`weighs`): not a gate. A reader past that mark reads, and `night` writes every "same" it gives as "general".
+
+**Kept for the eye.** `pairs.json` keeps the last eighty controls with their verdict and words, and the known pairs that came out wrong: on 21 December the controls could be read only by rebuilding them from the library.
+
+**Checked:** 519 tests in two time zones; a rehearsal on a copy with stand-in readers through pairs, dossier, bundle, returns, checklist and door: no error. **Not checked by any of it:** what the two models make of the third version. The run by hand after the merge takes the examination and is read by eye.

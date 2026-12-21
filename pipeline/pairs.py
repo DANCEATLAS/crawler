@@ -22,9 +22,12 @@ How a pair is read.
   - The two texts are given WITHOUT the dance's name (its names are taken out of both), with the subject. A reader that
     knows a famous dance must not answer from what it knows (`VULNERABILITIES.md`, J33).
   - Two models read every pair, each without the other's answer. One verdict of four: `same` (B states, in its own
-    words, a specific thing A states), `otherwise` (on a specific point both speak of, they cannot both be right),
-    `apart` (each is specific, of different things: another setting, moment or detail), `cannot` (one is too general or
-    too uncertain to compare).
+    words, a thing A states), `otherwise` (on a specific point both speak of, they cannot both be right), `apart` (each
+    is specific, of different things: another setting, moment or detail), `cannot` (one is too short or too uncertain to
+    compare). Since 21 December a `same` carries a weight: `specific` when the thing both state would not be true of
+    most dances (a named step, a named prop, seated rows), `general` when it would fit many (upright, soft knees, steps
+    to the side). A pair both readers call `same` and not both call specific is written `general`: it says the two
+    sources agree and does not say the statement tells this dance from another.
   - A rule, not a model: for `same` and `otherwise` the reader copies the words of each text that carry its verdict,
     and they have to stand in the texts. A verdict whose words do not stand is not a reading.
   - A verdict stands for a pair only when both models gave it. Where they differ the pair is written `differed` and
@@ -42,7 +45,9 @@ hand: a hundred pairs with the answer a session gave by eye) was passed by this 
   false no    of the pairs whose answer is not `otherwise`, at most FALSE_NO are read `otherwise`;
   missed yes  of the pairs whose answer is `same`, at least FOUND are read `same`.
 A false yes is the dear mistake: it writes "held by a second kind of source" under a statement that is not. A missed
-yes costs a night. The examination is taken again when the question changes, when a model that answered it is gone,
+yes costs a night. A fourth count does not close the gate and decides what a `same` is worth: of the pairs a session
+judged to agree in general words only, at most WEIGHT_FALSE may be read `same` with the weight specific. A reader past
+that mark still reads, and every `same` it gives is written `general`. The examination is taken again when the question changes, when a model that answered it is gone,
 and every EXAM_DAYS days. It is taken in sittings: every reading a model gives is kept, and the next sitting asks only for
 what is missing, because the two models are seldom both free at one hour (the free questions of a day run out; a model
 answers "overloaded"). The stage sits twice in a night; the sittings of one day of the free questions share one budget of
@@ -65,13 +70,23 @@ import unicodedata
 
 from .research import _said, _said_not, _vnorm
 
-VERSION = 2                       # of the question: a new question is a new reader, and takes the examination again
+VERSION = 3                       # of the question: a new question is a new reader, and takes the examination again
 # 1 (20 December 2026, morning): the four verdicts and three rules. Read alone by one small model in its first run, it found 30 of 44 'same' and all
 #   11 conflicts, with 4 false yes in 52 and 2 false no in 87. Read by eye, its misses were of one kind: a clear 'same' called 'apart' (an accordion
 #   in both lists; a white handkerchief in both hands), and 'rows' beside 'one row' called a conflict.
 # 2 (the same day): one specific thing stated by both is enough; alternatives; two languages; ten invented examples. None of the examples is a
-#   pair of the examination, and none uses its texts.
+#   pair of the examination, and none uses its texts. Examined in full on 21 December by two models: together no false yes in 52, no false no in
+#   87, 31 of 44 'same' found, 9 of 11 conflicts found. Passed. Its first 42 pairs of the library were read by eye the same hour. Of 20 'same', 17
+#   were right and 3 weak; its one 'otherwise' was wrong (the profile says the dance includes lifts, the one film shows a group that does not
+#   touch); of ten controls 3 came out 'same', in words that fit both dances (upright, soft knees; steps to the side). And of the 22 pairs of the
+#   examination that a session judged to agree in general words only, it had called 12 'same' although the question said such a pair is 'cannot'.
+# 3 (21 December): a 'same' is given a weight, specific or general, and what agrees in general words only is 'same' with the weight general,
+#   no longer 'cannot'; a list that leaves nothing out states nothing; 'the dance includes X' beside one film without X is 'apart'; the copied
+#   words are the two phrases that say the one thing. Thirteen invented examples. The examination holds four new pairs of the two kinds the
+#   library showed, from dances the reading had not touched, and a session's judgment of the weight of every pair where 'same' may be said.
 VERDICTS = ("same", "otherwise", "apart", "cannot")
+READINGS = VERDICTS + ("general",)          # what one reader's answer comes to for one pair: a 'same' whose weight is not 'specific' is 'general'
+WEIGHTS = ("specific", "general")
 SUBJECTS = {"occasion": "when and where it is danced", "dress": "what is worn and held", "formation": "the formation and the use of space",
             "partnering": "who dances with whom, and the hold", "posture": "posture", "arms": "arms and hands", "steps": "what the feet do",
             "instruments": "the instruments", "mistakes": "what goes wrong, and what to avoid"}
@@ -80,6 +95,7 @@ SUBJECTS = {"occasion": "when and where it is danced", "dress": "what is worn an
 KIND_SAYS = {"words": "written texts about the dance", "film": "what a machine wrote down of one film of the dance being danced",
              "lesson": "what one teacher says and shows in one filmed lesson"}
 FALSE_YES, FALSE_NO, FOUND = 0.05, 0.10, 0.50
+WEIGHT_FALSE = 0.20               # of the pairs judged to agree in general words only, at most this share read 'same' with the weight specific
 EXAM_DAYS = 30
 BATCH = 5                         # pairs of the library in one question; a known pair and a control are added to each
 EXAM_FILE = os.path.join("pipeline_state", "pairs_examination.json")
@@ -231,33 +247,39 @@ def pairs_of(by, names=()):
 READ = """You compare two short texts about ONE subject of a dance. Text A and text B were written separately, from different sources, and neither writer saw the other's text. The dance's name was taken out of both ("the dance"). Do not guess which dance it is and do not use anything you know about any dance: judge only from the words of the two texts.
 
 For each pair give one verdict:
-"same": B states, in its own words, a specific thing that A states about this subject. Specific means it would not be true of most dances. That the dancers stand upright, move to the music, wear traditional dress, use their arms expressively, or that percussion or drums are heard, is NOT specific, and two texts that share only such things are "cannot".
+"same": B states, in its own words, a thing that A states about this subject. With "same" give a weight:
+   "specific" when the thing both state would not be true of most dances: a named step or figure, a named instrument, a named garment or an object held, a counted pattern, a particular arrangement (two facing lines, seated rows, one dancer inside a ring).
+   "general" when it would fit many dances: an upright posture, soft or bent knees, shifting weight, steps to the side, walking steps, holding hands, couples on a dance floor, dancing as a group, a circle, drums or percussion, traditional or colourful dress, weddings and festivals.
 "otherwise": on a specific point that BOTH texts speak of, they cannot both be right (A: two lines facing each other, B: one closed circle; A: no contact between partners, B: a close embrace).
 "apart": each text says specific things, but of different things: another setting, another moment, another part of the body, another detail. Neither confirms the other, and they do not conflict.
-"cannot": one of the texts is too general, too short or too uncertain to compare, or says that the thing could not be seen.
+"cannot": one of the texts is too short or too uncertain to compare, says that the thing could not be seen, or states nothing that the other could confirm.
 
 Rules for the hard cases:
-- B does not have to state everything A states. ONE specific thing stated by both is enough for "same", even when B also says things A does not mention: one named instrument that is in both lists; the same object held in the hand; the same arrangement of the dancers.
-- When A offers alternatives ("a line or a circle", "in rows or a semicircle") and B shows one of them, that is "same". One row where A says rows is a small difference, not a conflict.
+- B does not have to state everything A states. ONE thing stated by both is enough for "same", even when B also says things A does not mention: one named instrument that is in both lists; the same object held in the hand; the same arrangement of the dancers. The weight is that of the thing they share, not of the rest of either text.
+- When A offers alternatives ("a line or a circle", "in rows or a semicircle") and B shows one of them, that is "same". One row where A says rows is a small difference, not a conflict. But a list that leaves nothing out ("solo, in pairs or in groups", "fast or slow", "indoors or outdoors") states nothing: when that is all A says of what B shows, the verdict is "cannot".
 - A text that says "often", "typically", "traditionally", "usually", "may" or "primarily" leaves room. When B shows something different from what such a text says, the verdict is "apart", not "otherwise".
+- B is one film or one lesson. When A says the dance includes, can include or sometimes has something, and B does not show it or says there is none, the verdict is "apart": one film does not show everything a dance has. "otherwise" needs A to say always, only or never, or to describe the same thing differently.
 - A small difference in a detail, beside a clear agreement on the main thing, is still "same". When the main thing each text says about the subject conflicts, the verdict is "otherwise", whatever else agrees.
 - The two texts may be in different languages: judge what they say.
-- When all that the two texts share is general, the verdict is "cannot", however alike they sound.
+- When all that the two texts share is general, the verdict is "same" with the weight "general", however alike they sound. In doubt between the two weights, say "general".
 
 Examples (invented; they are about no dance you will be given):
-SUBJECT the instruments. A: fiddle, bagpipe, frame drum. B: bagpipe, clapping. -> "same" (a_words "bagpipe", b_words "bagpipe")
+SUBJECT the instruments. A: fiddle, bagpipe, frame drum. B: bagpipe, clapping. -> "same", weight "specific" (a_words "bagpipe", b_words "bagpipe")
 SUBJECT the instruments. A: kora, balafon, djembe. B: a live band with rhythm instruments. -> "cannot"
-SUBJECT the formation and the use of space. A: A line or an open circle of dancers linked by the arms. B: Eight dancers side by side in one row, arms linked. -> "same" (a_words "A line", b_words "in one row")
-SUBJECT posture. A: Upright, with a lifted chest. B: Upright torso, relaxed shoulders. -> "cannot"
+SUBJECT the formation and the use of space. A: A line or an open circle of dancers linked by the arms. B: Eight dancers side by side in one row, arms linked. -> "same", weight "specific" (a_words "linked by the arms", b_words "arms linked")
+SUBJECT posture. A: Upright, with a lifted chest. B: Upright torso, relaxed shoulders. -> "same", weight "general" (a_words "Upright", b_words "Upright torso")
+SUBJECT what the feet do. A: Small steps from side to side, the weight changing on each beat. B: Stepping side to side in time with the music. -> "same", weight "general" (a_words "steps from side to side", b_words "Stepping side to side")
 SUBJECT what is worn and held. A: Dancers typically wear embroidered festival costumes. B: Jeans and T-shirts in a rehearsal room. -> "apart"
-SUBJECT arms and hands. A: Each dancer balances a lit candle on the palm. B: The dancers hold candles in their open hands. -> "same" (a_words "a lit candle on the palm", b_words "hold candles in their open hands")
+SUBJECT arms and hands. A: Each dancer balances a lit candle on the palm. B: The dancers hold candles in their open hands. -> "same", weight "specific" (a_words "a lit candle on the palm", b_words "hold candles in their open hands")
 SUBJECT who dances with whom, and the hold. A: Danced by men only, with no contact. B: Mixed couples in a closed hold. -> "otherwise" (a_words "men only", b_words "Mixed couples")
 SUBJECT when and where it is danced. A: Danced at weddings and harvest feasts. B: A studio with mirrors; a class in progress. -> "apart"
-SUBJECT what goes wrong, and what to avoid. A: Do not look down at the feet. B: no mires al suelo mientras giras. -> "same" (a_words "look down", b_words "no mires al suelo")
+SUBJECT what goes wrong, and what to avoid. A: Do not look down at the feet. B: no mires al suelo mientras giras. -> "same", weight "general" (a_words "look down", b_words "no mires al suelo")
 SUBJECT what the feet do. A: A basic step of three counts with a hop on the third. B: Fast footwork; the exact steps cannot be seen under the long skirts. -> "cannot"
+SUBJECT the formation and the use of space. A: Danced solo, in pairs or in groups. B: Six dancers in two rows. -> "cannot"
+SUBJECT what is worn and held. A: Some groups dance it with fans or scarves. B: The dancers' hands are empty throughout. -> "apart"
 
-For "same" and "otherwise" copy the words that carry your verdict: a_words from text A and b_words from text B, each copied exactly as written, between 1 and 12 words. For "apart" and "cannot" leave both empty.
-Answer as JSON: {"pairs": [{"pair": 1, "verdict": "same", "a_words": "...", "b_words": "..."}, {"pair": 2, "verdict": "cannot", "a_words": "", "b_words": ""}]}"""
+For "same" and "otherwise" copy the words that carry your verdict: a_words from text A and b_words from text B, each copied exactly as written, between 1 and 12 words. They are the two phrases that say the one thing (for "same") or that cannot both be right (for "otherwise"). For "apart" and "cannot" leave both empty, and leave the weight empty for every verdict but "same".
+Answer as JSON: {"pairs": [{"pair": 1, "verdict": "same", "weight": "specific", "a_words": "...", "b_words": "..."}, {"pair": 2, "verdict": "cannot", "weight": "", "a_words": "", "b_words": ""}]}"""
 
 
 def question(batch):
@@ -276,7 +298,8 @@ def stands(words, text):
 
 def reading(jd, batch):
     """What one model said of a batch: [{verdict, a_words, b_words} or None], one for each pair, in order. A verdict that
-    is not one of the four is no reading; a `same` or an `otherwise` whose words do not stand in the two texts is no reading."""
+    is not one of the four is no reading; a `same` or an `otherwise` whose words do not stand in the two texts is no reading.
+    A `same` whose weight is not given as specific is written `general`: the doubt goes to the weaker claim."""
     out = [None] * len(batch)
     for item in (jd.get("pairs") if isinstance(jd, dict) and isinstance(jd.get("pairs"), list) else []):
         try:
@@ -290,6 +313,8 @@ def reading(jd, batch):
             if not (stands(aw, batch[n]["a"]) and stands(bw, batch[n]["b"])):
                 out[n] = {"verdict": None, "why": "the words it copied do not stand in the texts", "said": v}
                 continue
+            if v == "same" and str(item.get("weight") or "").strip().lower() != "specific":
+                v = "general"
             out[n] = {"verdict": v, "a_words": aw[:160], "b_words": bw[:160]}
         else:
             out[n] = {"verdict": v}
@@ -305,8 +330,10 @@ def settle(first, second):
         return "one_reading"
     if v1 == v2:
         return v1
-    if {v1, v2} == {"apart", "cannot"}:
-        return "cannot"                       # both say nothing is confirmed and nothing conflicts
+    if {v1, v2} == {"same", "general"}:
+        return "general"                      # both say the two texts agree; one of them says in words that fit many dances
+    if {v1, v2} <= {"apart", "cannot", "general"}:
+        return "cannot"                       # both say nothing specific is confirmed and nothing conflicts
     return "differed"
 
 
@@ -355,8 +382,14 @@ def problems(exam):
             out.append("%s: a text or the reason for its answer is missing" % i)
         if x.get("twin_of") is not None and str(x["twin_of"]) not in ids:
             out.append("%s: its twin is not in the file" % i)
+        if x.get("weight") is not None and (x["weight"] not in WEIGHTS or "same" not in right(x)):
+            out.append("%s: a weight that is not one of the two, or on a pair of which 'same' may not be said" % i)
     by = {v: sum(1 for x in items if x.get("answer") == v) for v in VERDICTS}
     out += ["fewer than ten pairs whose answer is '%s': %d" % (v, n) for v, n in by.items() if n < 10]
+    for w in WEIGHTS:
+        n = sum(1 for x in items if x.get("weight") == w)
+        if n < 10:
+            out.append("fewer than ten pairs judged to agree in a %s thing: %d" % (w, n))
     return out
 
 
@@ -379,22 +412,36 @@ def batches(items, size=BATCH):
 
 def score(items, said):
     """The examination, counted. items: its pairs; said: {id: the verdict that was given, or a word for none}.
-    A `same` counts as a false yes only where no careful reader may say `same`; likewise `otherwise`."""
+    A `same` counts as a false yes only where no careful reader may say `same`; likewise `otherwise`. A `general` (the
+    readers say the texts agree, in words that fit many dances) is never a false yes: it claims nothing of this dance.
+    The `same` that have to be found are those a session did not judge general; and the weight is counted by itself."""
     n = lambda test: sum(1 for x in items if test(x, said.get(str(x["id"]))))
+    label = lambda x: x.get("weight") if "same" in right(x) else None
     not_same = n(lambda x, v: "same" not in right(x))
     not_other = n(lambda x, v: "otherwise" not in right(x))
     yes = n(lambda x, v: x["answer"] == "same")
+    firm = n(lambda x, v: x["answer"] == "same" and label(x) != "general")
+    general = n(lambda x, v: label(x) == "general")
+    specific = n(lambda x, v: label(x) == "specific")
     conflict = n(lambda x, v: x["answer"] == "otherwise")
     doubt = n(lambda x, v: x["answer"] in ("apart", "cannot"))
-    out = {"pairs": len(items), "given_a_verdict_by_both_readers": n(lambda x, v: v in VERDICTS),
+    out = {"pairs": len(items), "given_a_verdict_by_both_readers": n(lambda x, v: v in READINGS),
            "false_yes": n(lambda x, v: v == "same" and "same" not in right(x)), "of_pairs_that_are_not_same": not_same,
            "false_no": n(lambda x, v: v == "otherwise" and "otherwise" not in right(x)), "of_pairs_that_are_not_otherwise": not_other,
-           "yes_found": n(lambda x, v: x["answer"] == "same" and v == "same"), "of_pairs_that_are_same": yes,
-           "yes_missed": n(lambda x, v: x["answer"] == "same" and v not in right(x)),
+           "yes_found": n(lambda x, v: x["answer"] == "same" and v in ("same", "general")), "of_pairs_that_are_same": yes,
+           "firm_yes_found": n(lambda x, v: x["answer"] == "same" and label(x) != "general" and (v == "same" or (v == "general" and label(x) is None))),
+           "of_pairs_that_are_same_and_not_general": firm,
+           "yes_missed": n(lambda x, v: x["answer"] == "same" and v not in right(x) and v != "general"),
            "conflicts_found": n(lambda x, v: x["answer"] == "otherwise" and v == "otherwise"), "of_pairs_that_conflict": conflict,
            "right_doubt": n(lambda x, v: x["answer"] in ("apart", "cannot") and v not in ("same", "otherwise")), "of_pairs_where_doubt_is_right": doubt,
+           "general_where_same_may_not_be_said": n(lambda x, v: v == "general" and "same" not in right(x)),
+           "general_called_specific": n(lambda x, v: label(x) == "general" and v == "same"), "of_pairs_that_agree_in_general_words": general,
+           "specific_found": n(lambda x, v: label(x) == "specific" and v == "same"), "specific_called_general": n(lambda x, v: label(x) == "specific" and v == "general"),
+           "of_pairs_that_agree_on_a_specific_thing": specific,
            "the_two_readers_differed": n(lambda x, v: v == "differed"), "read_by_one_reader_only": n(lambda x, v: v in ("one_reading", "unread"))}
-    out["passed"] = bool(len(items) >= 100 and out["false_yes"] <= FALSE_YES * not_same and out["false_no"] <= FALSE_NO * not_other and out["yes_found"] >= FOUND * yes)
+    out["passed"] = bool(len(items) >= 100 and out["false_yes"] <= FALSE_YES * not_same and out["false_no"] <= FALSE_NO * not_other and out["firm_yes_found"] >= FOUND * firm)
+    # does the reader tell a specific 'same' from a general one? Not a gate: a reader that does not still reads, and every 'same' it gives is written general
+    out["weighs"] = bool(general >= 10 and specific >= 10 and out["general_called_specific"] <= WEIGHT_FALSE * general)
     return out
 
 
@@ -458,7 +505,7 @@ def examine(llm, exam, day, before=None):
             have[model] = r
             got += 1
         silent = 0 if got else silent + 1
-    said, wrong, models = {}, [], []
+    said, wrong, weighed, models = {}, [], [], []
     alone, by_model = ({}, {}), {}
     for n, b in enumerate(bs):
         two = list(readings[str(n)].items())[:2]
@@ -472,8 +519,12 @@ def examine(llm, exam, day, before=None):
             said[i] = settle(*[r[k] if k < len(r) else None for _, r in two]) if len(two) == 2 else ("one_reading" if two else "unread")
             for (m, _), v in zip(two, each):
                 by_model.setdefault(m, {})[i] = v
-            if said[i] not in right(x) and not (x["answer"] in ("apart", "cannot") and said[i] in ("apart", "cannot", "differed", "one_reading", "unread")):
+            fine = (said[i] in right(x) or (said[i] == "general" and "same" in right(x))
+                    or (x["answer"] in ("apart", "cannot") and said[i] in ("apart", "cannot", "general", "differed", "one_reading", "unread")))
+            if not fine:
                 wrong.append({"id": i, "subject": x["subject"], "answer": x["answer"], "said": said[i], "first": each[0], "second": each[1]})
+            if "same" in right(x) and x.get("weight") in WEIGHTS and said[i] in ("same", "general") and said[i] != {"specific": "same", "general": "general"}[x["weight"]]:
+                weighed.append({"id": i, "subject": x["subject"], "judged": x["weight"], "said": "specific" if said[i] == "same" else "general", "first": each[0], "second": each[1]})
     done = sum(1 for n in range(len(bs)) if len(readings[str(n)]) >= 2)
     together = score(items, said)
     out = {"version": VERSION, "exam": fingerprint(exam), "began": (before or {}).get("began") or day, "on": day,
@@ -481,8 +532,10 @@ def examine(llm, exam, day, before=None):
            "sittings": int((before or {}).get("sittings") or 0) + 1, "models": models,
            "together": together, "first_reader_alone": score(items, alone[0]), "second_reader_alone": score(items, alone[1]),
            "by_model": {m: score(items, {str(x["id"]): v.get(str(x["id"]), "unread") for x in items}) for m, v in by_model.items()},
-           "the_marks": {"false_yes_at_most": FALSE_YES, "false_no_at_most": FALSE_NO, "yes_found_at_least": FOUND},
+           "the_marks": {"false_yes_at_most": FALSE_YES, "false_no_at_most": FALSE_NO, "yes_found_at_least": FOUND, "general_called_specific_at_most": WEIGHT_FALSE},
            "passed": bool(done == len(bs) and together["passed"] and len(models) >= 2), "got_wrong": wrong[:60],
+           # the pairs whose weight the readers gave otherwise than the session that judged them: for a session to read
+           "weighed_otherwise": weighed[:60], "weighs": bool(done == len(bs) and together["weighs"] and len(models) >= 2),
            # every pair: the verdict that stands, what the first model to read it said and what the second said. The first run
            # (20 December) kept only the pairs whose standing verdict was wrong, and one reader's false yes could not be read (J39)
            "said": {str(x["id"]): [said[str(x["id"])], alone[0][str(x["id"])], alone[1][str(x["id"])]] for x in items},
@@ -510,7 +563,8 @@ def due_for_examination(examined, day, exam=None):
     return None
 
 
-STANDING = VERDICTS + ("differed",)       # a pair that was read: a verdict of two readers, or their disagreement
+STANDING = ("same", "general") + VERDICTS[1:] + ("differed",)      # a pair that was read: a verdict of two readers, or their disagreement
+KEPT_FOR_THE_EYE = 80                     # controls, and known pairs that came out wrong, kept with their words for a session to read
 TRIES = 2                                 # a pair of which one reading could not be used is asked again once
 NO_SECOND = 2                             # batches no second model answered before a sitting of the night stops asking
 # Batches of the library a day may read. Every batch is one question to each of the two cheap models, and a model answers 500 a day.
@@ -603,11 +657,12 @@ def standing(state, slug):
 
 
 def held(verdicts):
-    """A subject of a dance, from the verdicts of its pairs: 'held' when a second kind of source says the same and none
-    says otherwise; 'otherwise' when one says otherwise; else None (read, and nothing confirmed)."""
+    """A subject of a dance, from the verdicts of its pairs: 'held' when a second kind of source says the same specific
+    thing and none says otherwise; 'general' when they agree in words that fit many dances; 'otherwise' when one says
+    otherwise; else None (read, and nothing confirmed)."""
     if "otherwise" in verdicts:
         return "otherwise"
-    return "held" if "same" in verdicts else None
+    return "held" if "same" in verdicts else "general" if "general" in verdicts else None
 
 
 def tally(state, lib=None):
@@ -635,7 +690,9 @@ def night(llm, lib, state, exam, examined, day, budget, deadline=None):
     known_all = exam["pairs"]
     dances, known_state, controls = state.setdefault("dances", {}), state.setdefault("known", {"asked": 0, "right": 0, "batches_thrown_away": 0}), state.setdefault("controls", {})
     n = {k: 0 for k in ("batches", "batches_thrown_away_for_a_known_pair", "batches_of_a_model_that_was_not_examined", "batches_nobody_answered", "batches_no_second_reader_answered", "read", "controls_read", "controls_same",
-                        "known_asked", "known_right") + STANDING + ("one_reading", "unread")}
+                        "controls_general", "known_asked", "known_right") + STANDING + ("one_reading", "unread")}
+    weighs = bool(examined.get("weighs"))                 # a reader that did not show it tells a specific 'same' from a general one: its 'same' is written general
+    eye_controls, eye_known = state.setdefault("controls_read", []), state.setdefault("known_not_right", [])
     seed = int(hashlib.sha1(day.encode("utf-8")).hexdigest()[:8], 16)
     last = 0.0
     for b in range(min(budget, (len(work) + BATCH - 1) // BATCH)):
@@ -671,28 +728,38 @@ def night(llm, lib, state, exam, examined, day, budget, deadline=None):
         kv = next(v for x, v in zip(asked, verdicts) if x.get("_known"))
         n["known_asked"] += 1
         known_state["asked"] += 1
+        ok = kv in right(known) or (kv == "general" and "same" in right(known)) or (known["answer"] in ("apart", "cannot") and kv not in ("same", "otherwise"))
+        if not ok:
+            eye_known.append({"on": day, "id": known["id"], "answer": known["answer"], "said": kv})
+            del eye_known[:-KEPT_FOR_THE_EYE]
         if (kv == "same" and "same" not in right(known)) or (kv == "otherwise" and "otherwise" not in right(known)):
             n["batches_thrown_away_for_a_known_pair"] += 1
             known_state["batches_thrown_away"] += 1
             continue
-        ok = kv in right(known) or (known["answer"] in ("apart", "cannot") and kv not in ("same", "otherwise"))
         n["known_right"] += 1 if ok else 0
         known_state["right"] += 1 if ok else 0
         for x, v, (r1, r2) in zip(asked, verdicts, readings):
             if x.get("_known"):
                 continue
+            if v == "same" and not weighs:
+                v = "general"
             if x.get("_control"):
                 if v in STANDING:
-                    c = controls.setdefault(x["subject"], {"read": 0, "same": 0, "otherwise": 0})
+                    c = controls.setdefault(x["subject"], {"read": 0, "same": 0, "general": 0, "otherwise": 0})
                     c["read"] += 1
-                    c["same"] += 1 if v == "same" else 0
-                    c["otherwise"] += 1 if v == "otherwise" else 0
+                    for k in ("same", "general", "otherwise"):
+                        c[k] = int(c.get(k) or 0) + (1 if v == k else 0)
                     n["controls_read"] += 1
                     n["controls_same"] += 1 if v == "same" else 0
+                    n["controls_general"] += 1 if v == "general" else 0
+                    # kept with its words: a control that comes out 'same' is the reader's own false yes on the library, and a session reads it
+                    eye_controls.append(dict({"on": day, "subject": x["subject"], "a_of": x["of"], "b_of": x["b_from"], "verdict": v},
+                                             **({"a_words": r1.get("a_words"), "b_words": r1.get("b_words")} if v in ("same", "general", "otherwise") else {})))
+                    del eye_controls[:-KEPT_FOR_THE_EYE]
                 continue
             old = (dances.get(x["_slug"]) or {}).get(x["key"]) or {}
             e = {"sha": x["sha"], "version": VERSION, "verdict": v, "on": day, "readers": [m for m in (m1, m2) if m]}
-            if v in ("same", "otherwise"):
+            if v in ("same", "general", "otherwise"):
                 e.update(a_words=r1["a_words"], b_words=r1["b_words"])
             elif v == "differed":
                 e["said"] = [r1.get("verdict"), r2.get("verdict")]
@@ -765,7 +832,7 @@ def run(root=".", llm=None, budget=None, minutes=None):
         else:
             t = examined.get("together") or {}
             rep.note("the reader did not pass its examination and reads nothing of the library: false yes %s of %s, false no %s of %s, yes found %s of %s, models %s" % (
-                t.get("false_yes"), t.get("of_pairs_that_are_not_same"), t.get("false_no"), t.get("of_pairs_that_are_not_otherwise"), t.get("yes_found"), t.get("of_pairs_that_are_same"),
+                t.get("false_yes"), t.get("of_pairs_that_are_not_same"), t.get("false_no"), t.get("of_pairs_that_are_not_otherwise"), t.get("firm_yes_found"), t.get("of_pairs_that_are_same_and_not_general"),
                 ", ".join(examined.get("models") or []) or "none"))
         llm.record(rep)
     t = tally(state, lib)
@@ -779,8 +846,12 @@ def run(root=".", llm=None, budget=None, minutes=None):
     rep.inc("examination_batches_with_two_readings", int(examined.get("batches_with_two_readings") or 0))
     rep.inc("examination_batches", int(examined.get("batches") or len(batches(exam["pairs"]))))
     tg = examined.get("together") or {}
-    for k in ("false_yes", "false_no", "yes_found", "right_doubt", "conflicts_found"):
+    for k in ("false_yes", "false_no", "yes_found", "firm_yes_found", "right_doubt", "conflicts_found", "general_called_specific", "specific_found"):
         if k in tg:
             rep.inc("examination_" + k, int(tg[k]))
+    rep.inc("examination_weighs", 1 if examined.get("weighs") else 0)
+    if examined.get("passed") and not examined.get("weighs"):
+        rep.note("the reader does not tell a specific 'same' from a general one (of %s pairs judged general it called %s specific): every 'same' it gives is written general" % (
+            tg.get("of_pairs_that_agree_in_general_words"), tg.get("general_called_specific")))
     rep.inc("file_rewritten", 1 if save_if_changed(os.path.join(root, STATE), state, day) else 0)
     return rep.finish()
