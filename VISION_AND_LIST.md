@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 263 | 8 | 194 | 61 |
-| **L0.2** The widest knowledge | partial | 266 | 21 | 89 | 156 |
+| **L0.2** The widest knowledge | partial | 266 | 21 | 90 | 155 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 29 | 80 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -95,7 +95,7 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1434 published dances, 673 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3353 times, and nothing compares them 3258 times. Of 9589 statements in words, 40 are held by a second kind of source.
+3. The one body: of 1434 published dances, 673 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3353 times, and nothing compares them 3253 times. Of 9589 statements in words, 40 are held by a second kind of source.
 4. To the agent: 221 dances have a small ready file for an agent; 221 of those files say, subject by subject, what stands behind what they state, and in 78 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
@@ -111,7 +111,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 85, worse: 14, new: 293, gone: 9
+better: 86, worse: 14, new: 293, gone: 9
+- better: **X1.9.2** from nothing to partial (2026-12-21)
 - better: **X1.9** from nothing to partial (2026-12-21)
 - better: **X.chair.musician_of_the_style** from nothing to partial (2026-12-20)
 - better: **T.topic.adaptive_tutors** from nothing to partial (2026-12-20)
@@ -121,8 +122,7 @@ better: 85, worse: 14, new: 293, gone: 9
 - better: **F.watch.what_dancing_does** from nothing to partial (2026-12-20)
 - better: **X1.9.1** from nothing to partial (2026-12-20)
 - better: **N.stage.outside** from partial to nightly (2026-12-20)
-- better: **X8.4.2** from nothing to partial (2026-12-20)
-- and 89 more: `CHECKLIST.md` has each
+- and 90 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -463,7 +463,7 @@ better: 85, worse: 14, new: 293, gone: 9
 - [ ] **R8** Progress that means something to the person
 - [ ] **R9** Being reminded, without being nagged
 
-### X. Truth (82 lines: 5 work, 34 in part, 43 do not)
+### X. Truth (82 lines: 5 work, 35 in part, 42 do not)
 - [~] **X1** Nothing is put before a person on one witness (rule 12)
   - [ ] **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source …
   - [~] **X1.2** The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's …
@@ -478,7 +478,7 @@ better: 85, worse: 14, new: 293, gone: 9
   - [~] **X1.8** A second kind of witness had not read the first: the reader of a film or of a lesson is not told what the profile says before it writes …
   - [~] **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the …
     - [~] **X1.9.1** A hundred pairs with known answers, judged by eye first: the reader of pairs is measured on them before it runs on the rest
-    - [ ] **X1.9.2** A 'same' is worth what it is above the control: how often the reader says 'same' of one dance's text beside another dance's, by subject
+    - [~] **X1.9.2** A 'same' is worth what it is above the control: how often the reader says 'same' of one dance's text beside another dance's, by subject
   - [ ] **X1.10** A source that says otherwise is told apart: a mistake, a copy gone wrong, or another community's way of the same dance
   - [ ] **X1.11** What one good witness alone says is kept and shown with its grade: a gate of two witnesses takes out the least documented dances
   - [ ] **X1.12** The library's own words found again elsewhere are an echo, not a witness: its published sentences are known and matched

@@ -54,11 +54,11 @@
   "dances_with_a_film_read_by_the_name_alone": 429,
   "dances_whose_only_film_was_read_by_a_reader_told_what_the_profile_says": 328,
   "subjects_of_a_dance_two_kinds_or_more_speak_of": 3353,
-  "of_those_nothing_compares": 3258,
-  "subjects_of_a_dance_whose_witnesses_are_compared": 253,
-  "of_those_held": 165,
+  "of_those_nothing_compares": 3253,
+  "subjects_of_a_dance_whose_witnesses_are_compared": 258,
+  "of_those_held": 166,
   "subjects_of_a_dance_on_which_a_second_kind_says_otherwise": 0,
-  "subjects_of_a_dance_on_which_two_kinds_agree_in_general_words_only": 20,
+  "subjects_of_a_dance_on_which_two_kinds_agree_in_general_words_only": 24,
   "subjects_of_a_dance_one_kind_speaks_of": 11072,
   "subjects_of_a_dance_nothing_speaks_of": 4217,
   "statements_in_words": 9589,
@@ -78,8 +78,8 @@
    "nothing_speaks_of_it": 16,
    "one_kind": 1007,
    "two_kinds_or_more": 411,
-   "two_kinds_and_nothing_compares_them": 406,
-   "compared": 5,
+   "two_kinds_and_nothing_compares_them": 405,
+   "compared": 6,
    "held": 0,
    "the_second_is_only_a_film_whose_reader_was_told": 318
   },
@@ -87,18 +87,18 @@
    "nothing_speaks_of_it": 128,
    "one_kind": 970,
    "two_kinds_or_more": 336,
-   "two_kinds_and_nothing_compares_them": 332,
-   "compared": 4,
-   "held": 0,
+   "two_kinds_and_nothing_compares_them": 331,
+   "compared": 5,
+   "held": 1,
    "the_second_is_only_a_film_whose_reader_was_told": 266
   },
   "formation": {
    "nothing_speaks_of_it": 122,
    "one_kind": 966,
    "two_kinds_or_more": 346,
-   "two_kinds_and_nothing_compares_them": 341,
-   "compared": 5,
-   "held": 2,
+   "two_kinds_and_nothing_compares_them": 340,
+   "compared": 6,
+   "held": 1,
    "the_second_is_only_a_film_whose_reader_was_told": 289
   },
   "partnering": {
@@ -134,7 +134,7 @@
    "two_kinds_or_more": 645,
    "two_kinds_and_nothing_compares_them": 635,
    "compared": 10,
-   "held": 4,
+   "held": 3,
    "the_second_is_only_a_film_whose_reader_was_told": 137
   },
   "count": {
@@ -159,9 +159,9 @@
    "nothing_speaks_of_it": 151,
    "one_kind": 951,
    "two_kinds_or_more": 332,
-   "two_kinds_and_nothing_compares_them": 330,
-   "compared": 2,
-   "held": 2,
+   "two_kinds_and_nothing_compares_them": 328,
+   "compared": 4,
+   "held": 4,
    "the_second_is_only_a_film_whose_reader_was_told": 271
   },
   "songs": {
@@ -801,6 +801,7 @@
    "compared": {
     "occasion": false,
     "dress": false,
+    "formation": false,
     "partnering": false,
     "posture": false,
     "steps": false,
@@ -810,6 +811,7 @@
    "statements_held": 0,
    "statements_read": false,
    "agree_in_general_words": [
+    "formation",
     "occasion",
     "posture"
    ],
@@ -4571,7 +4573,8 @@
     "partnering": false,
     "posture": false,
     "arms": false,
-    "steps": false,
+    "steps": true,
+    "instruments": true,
     "mistakes": false
    },
    "statements": 6,
@@ -4581,8 +4584,7 @@
     "arms",
     "formation",
     "partnering",
-    "posture",
-    "steps"
+    "posture"
    ],
    "name": "Bachata",
    "state": "active_ready"
@@ -6636,7 +6638,7 @@
    },
    "compared": {
     "occasion": false,
-    "formation": true,
+    "formation": false,
     "partnering": false,
     "posture": false,
     "steps": true,
@@ -6646,6 +6648,7 @@
    "statements_held": 0,
    "statements_read": true,
    "agree_in_general_words": [
+    "formation",
     "partnering",
     "posture"
    ],
@@ -6715,12 +6718,15 @@
     ]
    },
    "compared": {
-    "steps": true,
+    "steps": false,
     "mistakes": false
    },
    "statements": 7,
    "statements_held": 0,
    "statements_read": false,
+   "agree_in_general_words": [
+    "steps"
+   ],
    "name": "Batuque",
    "state": "active_ready"
   },
@@ -7621,11 +7627,14 @@
    },
    "compared": {
     "tempo": true,
-    "steps": true
+    "steps": false
    },
    "statements": 7,
    "statements_held": 0,
    "statements_read": true,
+   "agree_in_general_words": [
+    "steps"
+   ],
    "name": "Bhangra",
    "state": "active_ready"
   },
@@ -7954,7 +7963,8 @@
     "partnering": false,
     "posture": false,
     "arms": false,
-    "steps": false
+    "steps": false,
+    "instruments": true
    },
    "statements": 5,
    "statements_held": 0,
@@ -8139,10 +8149,16 @@
      "lesson"
     ]
    },
-   "compared": {},
+   "compared": {
+    "occasion": false,
+    "dress": true
+   },
    "statements": 7,
    "statements_held": 0,
    "statements_read": false,
+   "agree_in_general_words": [
+    "occasion"
+   ],
    "name": "Biguine (Martinique)",
    "state": "active_ready"
   },

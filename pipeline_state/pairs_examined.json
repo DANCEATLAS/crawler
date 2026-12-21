@@ -1,27 +1,28 @@
 {
  "version": 3,
+ "rules": 2,
  "exam": "c7743b52c7eb",
  "began": "2026-12-21",
  "on": "2026-12-21",
  "complete": true,
  "batches": 21,
  "batches_with_two_readings": 21,
- "questions_asked_at_this_sitting": 42,
- "sittings": 1,
+ "questions_asked_at_this_sitting": 0,
+ "sittings": 2,
  "models": [
   "gemini-3.5-flash-lite",
   "gemini-3.1-flash-lite"
  ],
  "together": {
   "pairs": 104,
-  "given_a_verdict_by_both_readers": 94,
+  "given_a_verdict_by_both_readers": 95,
   "false_yes": 1,
   "of_pairs_that_are_not_same": 56,
   "false_no": 0,
   "of_pairs_that_are_not_otherwise": 91,
   "yes_found": 36,
   "of_pairs_that_are_same": 44,
-  "firm_yes_found": 21,
+  "firm_yes_found": 20,
   "of_pairs_that_are_same_and_not_general": 26,
   "yes_missed": 7,
   "conflicts_found": 8,
@@ -29,12 +30,12 @@
   "right_doubt": 48,
   "of_pairs_where_doubt_is_right": 49,
   "general_where_same_may_not_be_said": 9,
-  "general_called_specific": 4,
+  "general_called_specific": 3,
   "of_pairs_that_agree_in_general_words": 22,
-  "specific_found": 14,
-  "specific_called_general": 0,
+  "specific_found": 13,
+  "specific_called_general": 1,
   "of_pairs_that_agree_on_a_specific_thing": 16,
-  "the_two_readers_differed": 4,
+  "the_two_readers_differed": 3,
   "read_by_one_reader_only": 6,
   "passed": true,
   "weighs": true
@@ -42,24 +43,24 @@
  "first_reader_alone": {
   "pairs": 104,
   "given_a_verdict_by_both_readers": 102,
-  "false_yes": 2,
+  "false_yes": 1,
   "of_pairs_that_are_not_same": 56,
   "false_no": 0,
   "of_pairs_that_are_not_otherwise": 91,
   "yes_found": 40,
   "of_pairs_that_are_same": 44,
-  "firm_yes_found": 24,
+  "firm_yes_found": 23,
   "of_pairs_that_are_same_and_not_general": 26,
   "yes_missed": 3,
   "conflicts_found": 8,
   "of_pairs_that_conflict": 11,
-  "right_doubt": 46,
+  "right_doubt": 47,
   "of_pairs_where_doubt_is_right": 49,
-  "general_where_same_may_not_be_said": 10,
-  "general_called_specific": 9,
+  "general_where_same_may_not_be_said": 11,
+  "general_called_specific": 7,
   "of_pairs_that_agree_in_general_words": 22,
-  "specific_found": 15,
-  "specific_called_general": 0,
+  "specific_found": 14,
+  "specific_called_general": 1,
   "of_pairs_that_agree_on_a_specific_thing": 16,
   "the_two_readers_differed": 0,
   "read_by_one_reader_only": 2,
@@ -75,7 +76,7 @@
   "of_pairs_that_are_not_otherwise": 91,
   "yes_found": 39,
   "of_pairs_that_are_same": 44,
-  "firm_yes_found": 23,
+  "firm_yes_found": 22,
   "of_pairs_that_are_same_and_not_general": 26,
   "yes_missed": 4,
   "conflicts_found": 9,
@@ -83,10 +84,10 @@
   "right_doubt": 47,
   "of_pairs_where_doubt_is_right": 49,
   "general_where_same_may_not_be_said": 13,
-  "general_called_specific": 6,
+  "general_called_specific": 5,
   "of_pairs_that_agree_in_general_words": 22,
-  "specific_found": 15,
-  "specific_called_general": 0,
+  "specific_found": 14,
+  "specific_called_general": 1,
   "of_pairs_that_agree_on_a_specific_thing": 16,
   "the_two_readers_differed": 0,
   "read_by_one_reader_only": 4,
@@ -97,24 +98,24 @@
   "gemini-3.5-flash-lite": {
    "pairs": 104,
    "given_a_verdict_by_both_readers": 101,
-   "false_yes": 2,
+   "false_yes": 1,
    "of_pairs_that_are_not_same": 56,
    "false_no": 0,
    "of_pairs_that_are_not_otherwise": 91,
    "yes_found": 39,
    "of_pairs_that_are_same": 44,
-   "firm_yes_found": 23,
+   "firm_yes_found": 22,
    "of_pairs_that_are_same_and_not_general": 26,
    "yes_missed": 4,
    "conflicts_found": 8,
    "of_pairs_that_conflict": 11,
-   "right_doubt": 46,
+   "right_doubt": 47,
    "of_pairs_where_doubt_is_right": 49,
-   "general_where_same_may_not_be_said": 10,
-   "general_called_specific": 9,
+   "general_where_same_may_not_be_said": 11,
+   "general_called_specific": 7,
    "of_pairs_that_agree_in_general_words": 22,
-   "specific_found": 15,
-   "specific_called_general": 0,
+   "specific_found": 14,
+   "specific_called_general": 1,
    "of_pairs_that_agree_on_a_specific_thing": 16,
    "the_two_readers_differed": 0,
    "read_by_one_reader_only": 3,
@@ -130,7 +131,7 @@
    "of_pairs_that_are_not_otherwise": 91,
    "yes_found": 40,
    "of_pairs_that_are_same": 44,
-   "firm_yes_found": 24,
+   "firm_yes_found": 23,
    "of_pairs_that_are_same_and_not_general": 26,
    "yes_missed": 3,
    "conflicts_found": 9,
@@ -138,10 +139,10 @@
    "right_doubt": 47,
    "of_pairs_where_doubt_is_right": 49,
    "general_where_same_may_not_be_said": 13,
-   "general_called_specific": 6,
+   "general_called_specific": 5,
    "of_pairs_that_agree_in_general_words": 22,
-   "specific_found": 15,
-   "specific_called_general": 0,
+   "specific_found": 14,
+   "specific_called_general": 1,
    "of_pairs_that_agree_on_a_specific_thing": 16,
    "the_two_readers_differed": 0,
    "read_by_one_reader_only": 3,
@@ -169,9 +170,9 @@
    "id": "n73",
    "subject": "partnering",
    "answer": "same",
-   "said": "differed",
+   "said": "cannot",
    "first": "apart",
-   "second": "same"
+   "second": "general"
   },
   {
    "id": "n37",
@@ -202,7 +203,7 @@
    "subject": "formation",
    "answer": "same",
    "said": "one_reading",
-   "first": "same",
+   "first": "general",
    "second": "unread"
   },
   {
@@ -240,16 +241,16 @@
  ],
  "weighed_otherwise": [
   {
-   "id": "n35",
-   "subject": "formation",
-   "judged": "general",
-   "said": "specific",
-   "first": "same",
+   "id": "k01",
+   "subject": "dress",
+   "judged": "specific",
+   "said": "general",
+   "first": "general",
    "second": "same"
   },
   {
-   "id": "n29",
-   "subject": "instruments",
+   "id": "n35",
+   "subject": "formation",
    "judged": "general",
    "said": "specific",
    "first": "same",
@@ -326,7 +327,7 @@
   ],
   "n11": [
    "general",
-   "same",
+   "general",
    "general"
   ],
   "n12": [
@@ -380,9 +381,9 @@
    "same"
   ],
   "n22": [
-   "same",
-   "same",
-   "same"
+   "general",
+   "general",
+   "general"
   ],
   "n23": [
    "cannot",
@@ -411,13 +412,13 @@
   ],
   "n28": [
    "one_reading",
-   "same",
+   "general",
    "unread"
   ],
   "n29": [
-   "same",
-   "same",
-   "same"
+   "general",
+   "general",
+   "general"
   ],
   "n30": [
    "apart",
@@ -472,7 +473,7 @@
   "n40": [
    "general",
    "general",
-   "same"
+   "general"
   ],
   "n41": [
    "cannot",
@@ -635,9 +636,9 @@
    "general"
   ],
   "n73": [
-   "differed",
+   "cannot",
    "apart",
-   "same"
+   "general"
   ],
   "n74": [
    "same",
@@ -675,8 +676,8 @@
    "apart"
   ],
   "k01": [
-   "same",
-   "same",
+   "general",
+   "general",
    "same"
   ],
   "k02": [

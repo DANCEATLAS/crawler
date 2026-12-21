@@ -27,13 +27,14 @@
    "formation|profile|film:KeqgvrUKRkQ": {
     "sha": "a53b4ae77c79",
     "version": 3,
-    "verdict": "one_reading",
+    "verdict": "general",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "a_words": "group",
+    "b_words": "scattered formation"
    },
    "partnering|profile|film:KeqgvrUKRkQ": {
     "sha": "6ef70e9c3da1",
@@ -70,13 +71,16 @@
    "steps|profile|lesson:uuq6UbhrgM4": {
     "sha": "ed0bd12496bf",
     "version": 3,
-    "verdict": "one_reading",
+    "verdict": "differed",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "said": [
+     "apart",
+     "same"
+    ]
    },
    "steps|lesson:uuq6UbhrgM4|film:KeqgvrUKRkQ": {
     "sha": "f3f4c87aa95e",
@@ -199,7 +203,7 @@
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "tries": 2
    },
    "steps|lesson:OZJyRAJSLYQ|film:p_BiS4xKq3Q": {
     "sha": "2510fe9f2aad",
@@ -310,13 +314,14 @@
    "steps|profile|film:cm5j4Zbvqag": {
     "sha": "0dc89620deb0",
     "version": 3,
-    "verdict": "one_reading",
+    "verdict": "general",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "a_words": "side-to-side",
+    "b_words": "Stepping side-to-side"
    },
    "steps|profile|lesson:oj-S6T4oZeU": {
     "sha": "1208cf30646e",
@@ -327,18 +332,19 @@
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "tries": 2
    },
    "steps|profile|lesson:uYogZ8wGrv0": {
     "sha": "6b25bdbfb245",
     "version": 3,
-    "verdict": "one_reading",
+    "verdict": "same",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "a_words": "Three steps followed by a toe tap",
+    "b_words": "Three steps side to side with a tap"
    },
    "steps|lesson:oj-S6T4oZeU|film:cm5j4Zbvqag": {
     "sha": "c3d2b55af2f5",
@@ -367,13 +373,14 @@
    "instruments|profile|film:cm5j4Zbvqag": {
     "sha": "892ade824b47",
     "version": 3,
-    "verdict": "one_reading",
+    "verdict": "same",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "a_words": "Bass guitar, Bongos",
+    "b_words": "bass guitar, percussion, bongos"
    },
    "mistakes|profile|lesson:uYogZ8wGrv0": {
     "sha": "174cc79fb60b",
@@ -402,13 +409,13 @@
    "steps|profile|lesson:dhHGdBBF7Xk": {
     "sha": "fa59a2438bce",
     "version": 3,
-    "verdict": "unread",
+    "verdict": "one_reading",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "tries": 2
    },
    "mistakes|profile|lesson:DcgSb1aYUO0": {
     "sha": "1da841090b38",
@@ -433,7 +440,7 @@
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "tries": 2
    },
    "dress|profile|film:zTciRj7UUlk": {
     "sha": "39fd11b7dab2",
@@ -444,7 +451,7 @@
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
-    "tries": 1
+    "tries": 2
    },
    "formation|profile|film:zTciRj7UUlk": {
     "sha": "e5db92048adb",
@@ -553,14 +560,15 @@
    "formation|profile|film:Dof0DN46nbM": {
     "sha": "1ec1c17eb8ea",
     "version": 3,
-    "verdict": "same",
+    "verdict": "general",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
     "a_words": "Open cortege procession advancing forward",
-    "b_words": "moves in a line, side by side"
+    "b_words": "moves in a line, side by side",
+    "by_rule": "the two phrases share no word"
    },
    "partnering|profile|film:Dof0DN46nbM": {
     "sha": "a007692b41a7",
@@ -635,14 +643,15 @@
    "steps|profile|lesson:Kn1-anzDK3Q": {
     "sha": "bc3ce956bc4c",
     "version": 3,
-    "verdict": "same",
+    "verdict": "general",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
     "a_words": "rapidly flex and release the knees",
-    "b_words": "Oscillating hips alternating sides"
+    "b_words": "Oscillating hips alternating sides",
+    "by_rule": "the two phrases share no word"
    },
    "mistakes|profile|lesson:Kn1-anzDK3Q": {
     "sha": "641985804ffd",
@@ -663,14 +672,15 @@
    "steps|profile|lesson:Ax3LF-EPvKU": {
     "sha": "b38dfd9d02a9",
     "version": 3,
-    "verdict": "same",
+    "verdict": "general",
     "on": "2026-12-21",
     "readers": [
      "gemini-3.5-flash-lite",
      "gemini-3.1-flash-lite"
     ],
     "a_words": "Vigorous leg kicks",
-    "b_words": "Hop on one foot while lifting the other knee"
+    "b_words": "Hop on one foot while lifting the other knee",
+    "by_rule": "the two phrases share no word"
    }
   },
   "big-apple": {
@@ -757,6 +767,65 @@
      "same",
      "cannot"
     ]
+   },
+   "steps|profile|lesson:8SR9nDmkldI": {
+    "sha": "9b1ef880fe3f",
+    "version": 3,
+    "verdict": "unread",
+    "on": "2026-12-21",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "tries": 1
+   },
+   "steps|lesson:8SR9nDmkldI|film:H1K5M5xluZs": {
+    "sha": "6ba7e7a9171c",
+    "version": 3,
+    "verdict": "cannot",
+    "on": "2026-12-21",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ]
+   },
+   "instruments|profile|film:H1K5M5xluZs": {
+    "sha": "6f89fb9488e4",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-21",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "Brass, Woodwinds, Percussion, Piano",
+    "b_words": "saxophone, piano, double bass, drums, brass instruments"
+   }
+  },
+  "biguine-martinique": {
+   "occasion|profile|film:bb8gooqjNRg": {
+    "sha": "cb29548605cf",
+    "version": 3,
+    "verdict": "general",
+    "on": "2026-12-21",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "cultural festivals, and the annual carnival",
+    "b_words": "outdoor public spaces in Martinique"
+   },
+   "dress|profile|film:bb8gooqjNRg": {
+    "sha": "2fc16cee7c08",
+    "version": 3,
+    "verdict": "same",
+    "on": "2026-12-21",
+    "readers": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "a_words": "doudou dress for women, a colorful Caribbean garment",
+    "b_words": "women in colorful layered skirts with headties/hats and white blouses"
    }
   }
  },
@@ -768,7 +837,7 @@
    "otherwise": 0
   },
   "steps": {
-   "read": 7,
+   "read": 9,
    "same": 0,
    "general": 2,
    "otherwise": 0
@@ -792,15 +861,15 @@
    "otherwise": 1
   },
   "formation": {
-   "read": 1,
+   "read": 2,
    "same": 0,
    "general": 0,
    "otherwise": 1
   }
  },
  "known": {
-  "asked": 13,
-  "right": 12,
+  "asked": 16,
+  "right": 13,
   "batches_thrown_away": 0
  },
  "nights": [
@@ -823,6 +892,29 @@
    "cannot": 9,
    "differed": 3,
    "one_reading": 7,
+   "unread": 3,
+   "on": "2026-12-21",
+   "questions_day": "2026-12-20"
+  },
+  {
+   "batches": 5,
+   "batches_thrown_away_for_a_known_pair": 0,
+   "batches_of_a_model_that_was_not_examined": 0,
+   "batches_nobody_answered": 0,
+   "batches_no_second_reader_answered": 2,
+   "read": 9,
+   "controls_read": 3,
+   "controls_same": 0,
+   "controls_general": 0,
+   "known_asked": 3,
+   "known_right": 1,
+   "same": 4,
+   "general": 3,
+   "otherwise": 0,
+   "apart": 0,
+   "cannot": 1,
+   "differed": 1,
+   "one_reading": 3,
    "unread": 3,
    "on": "2026-12-21",
    "questions_day": "2026-12-20"
@@ -931,9 +1023,42 @@
    "verdict": "otherwise",
    "a_words": "Circle formation",
    "b_words": "Two parallel lines"
+  },
+  {
+   "on": "2026-12-21",
+   "subject": "formation",
+   "a_of": "acro-dance",
+   "b_of": "aerial-dance",
+   "verdict": "apart"
+  },
+  {
+   "on": "2026-12-21",
+   "subject": "steps",
+   "a_of": "bachata",
+   "b_of": "cajun-music",
+   "verdict": "cannot"
+  },
+  {
+   "on": "2026-12-21",
+   "subject": "steps",
+   "a_of": "big-apple",
+   "b_of": "seungmu",
+   "verdict": "cannot"
   }
  ],
  "known_not_right": [
+  {
+   "on": "2026-12-21",
+   "id": "t06",
+   "answer": "otherwise",
+   "said": "differed"
+  },
+  {
+   "on": "2026-12-21",
+   "id": "t05",
+   "answer": "otherwise",
+   "said": "one_reading"
+  },
   {
    "on": "2026-12-21",
    "id": "t06",
@@ -945,30 +1070,30 @@
   "by_subject": {
    "occasion": {
     "same": 0,
-    "general": 2,
+    "general": 3,
     "otherwise": 0,
     "apart": 3,
     "cannot": 0,
     "differed": 0,
-    "read": 5
+    "read": 6
    },
    "dress": {
-    "same": 0,
+    "same": 1,
     "general": 0,
     "otherwise": 0,
     "apart": 3,
     "cannot": 1,
     "differed": 0,
-    "read": 4
+    "read": 5
    },
    "formation": {
-    "same": 2,
-    "general": 2,
+    "same": 1,
+    "general": 4,
     "otherwise": 0,
     "apart": 0,
     "cannot": 0,
     "differed": 1,
-    "read": 5
+    "read": 6
    },
    "partnering": {
     "same": 1,
@@ -998,22 +1123,22 @@
     "read": 3
    },
    "steps": {
-    "same": 4,
-    "general": 7,
+    "same": 3,
+    "general": 10,
     "otherwise": 0,
     "apart": 0,
-    "cannot": 7,
-    "differed": 1,
-    "read": 19
+    "cannot": 8,
+    "differed": 2,
+    "read": 23
    },
    "instruments": {
-    "same": 2,
+    "same": 4,
     "general": 0,
     "otherwise": 0,
     "apart": 0,
     "cannot": 0,
     "differed": 0,
-    "read": 2
+    "read": 4
    },
    "mistakes": {
     "same": 0,
@@ -1026,16 +1151,17 @@
    }
   },
   "all": {
-   "read": 55,
-   "same": 9,
-   "general": 24,
+   "read": 64,
+   "same": 10,
+   "general": 30,
    "otherwise": 0,
    "apart": 10,
-   "cannot": 9,
-   "differed": 3,
+   "cannot": 10,
+   "differed": 4,
    "in_the_library": 3717,
-   "waiting": 3662
+   "waiting": 3653
   }
  },
+ "rules": 2,
  "updated": "2026-12-21"
 }

@@ -1,7 +1,7 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-21T04:02:23Z",
+ "updated": "2026-12-21T04:16:51Z",
  "stages": {
   "research": {
    "says": "of 70 new candidates the writer researched in 7 days, 28 were published; 28 were not dances and 13 were second pages of listed dances; 0 candidates are queued; 113 listed dances were never researched",
@@ -144,13 +144,13 @@
    }
   },
   "dossier": {
-   "says": "of 3353 subjects of a dance that two kinds of source or more speak of, nothing compares 3258; witnesses are set side by side on 253 subjects and hold on 165; of 1434 published dances 673 are known by words alone, 571 of them from texts of one family; for 328 dances the only film was read by a reader that had been told what the profile says",
+   "says": "of 3353 subjects of a dance that two kinds of source or more speak of, nothing compares 3253; witnesses are set side by side on 258 subjects and hold on 166; of 1434 published dances 673 are known by words alone, 571 of them from texts of one family; for 328 dances the only film was read by a reader that had been told what the profile says",
    "weak": true,
    "figures": {
     "subjects_two_kinds_speak_of": 3353,
-    "of_those_nothing_compares": 3258,
-    "subjects_compared": 253,
-    "subjects_held": 165,
+    "of_those_nothing_compares": 3253,
+    "subjects_compared": 258,
+    "subjects_held": 166,
     "dances_known_by_words_alone": 673,
     "of_them_from_texts_of_one_family": 571,
     "dances_whose_only_film_reader_was_told": 328
@@ -187,26 +187,26 @@
    }
   },
   "pairs": {
-   "says": "of 3717 pairs that lie side by side in the library, 55 are read and 3662 wait; of those read, a second kind of source says the same specific thing in 9, agrees in general words only in 24, says otherwise in 0, speaks of something else in 10, cannot be compared in 9, and the two readers differed on 3; tonight 55 were read, 0 batches were thrown away by a pair whose answer is known, and of 13 pairs that were never about one dance the reader said 'same' of a specific thing in 0 and of a general one in 4; all the pairs of 4 of 212 ready dances are read; in its examination the reader made 1 false yes",
+   "says": "of 3717 pairs that lie side by side in the library, 64 are read and 3653 wait; of those read, a second kind of source says the same specific thing in 10, agrees in general words only in 30, says otherwise in 0, speaks of something else in 10, cannot be compared in 10, and the two readers differed on 4; tonight 9 were read, 0 batches were thrown away by a pair whose answer is known, and of 3 pairs that were never about one dance the reader said 'same' of a specific thing in 0 and of a general one in 0; all the pairs of 5 of 212 ready dances are read; in its examination the reader made 1 false yes",
    "weak": true,
    "figures": {
     "pairs_in_the_library": 3717,
-    "read": 55,
-    "waiting": 3662,
-    "a_second_kind_says_the_same": 9,
-    "agree_in_general_words_only": 24,
+    "read": 64,
+    "waiting": 3653,
+    "a_second_kind_says_the_same": 10,
+    "agree_in_general_words_only": 30,
     "says_otherwise": 0,
     "speaks_of_something_else": 10,
-    "cannot_be_compared": 9,
-    "the_two_readers_differed": 3,
-    "read_tonight": 55,
+    "cannot_be_compared": 10,
+    "the_two_readers_differed": 4,
+    "read_tonight": 9,
     "batches_thrown_away_by_a_known_pair": 0,
-    "controls_read_tonight": 13,
+    "controls_read_tonight": 3,
     "controls_read_same_tonight": 0,
-    "controls_read_general_tonight": 4,
+    "controls_read_general_tonight": 0,
     "tells_specific_from_general": true,
     "ready_dances_with_pairs": 212,
-    "ready_dances_all_read": 4,
+    "ready_dances_all_read": 5,
     "examination_passed": true,
     "examination_false_yes": 1
    }
@@ -311,10 +311,10 @@
    }
   },
   "health": {
-   "says": "the night asked 661 questions of all kinds; about 1000 cheap ones are free each day; 126 lessons found wait to be watched",
+   "says": "the night asked 670 questions of all kinds; about 1000 cheap ones are free each day; 126 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 661,
+    "questions_asked_last_night": 670,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 126
    }
@@ -353,7 +353,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 661,
+  "questions_asked_last_night": 670,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 126
  },
@@ -531,7 +531,7 @@
    ],
    "ready": 221,
    "lessons_waiting": 126,
-   "questions": 661,
+   "questions": 670,
    "without_a_film": 218
   }
  ]
