@@ -1079,3 +1079,21 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 - `places`: 14 open places asked, 9 answered.
 
 **Mended** (`VULNERABILITIES.md`, J39). `pipeline/run.py`: the stage stands at the start of the night, after `audit`. `pipeline/pairs.py`: a batch no second model answered is not written and is no try; after two the night stops, and so does the examination; an examination not answered in full is said to be so and taken again; the record keeps, for every pair, the verdict that stands and what each reader said. `pipeline/returns.py` says which of the two it was. 507 tests.
+
+## 20 December 2026, 15:04: the question's second version; the browser closed before it could be examined (pull request 112)
+
+**Pull request 112** (`pipeline/pairs.py`, `pipeline/test_pairs.py`; 508 tests). The first model's misses on the first version, read by eye, were of one kind: a clear "same" called "apart", and "rows" beside "one row" called a conflict. The second version adds three rules (one specific thing stated by both is enough; B showing one of A's alternatives is "same"; the texts may be in two languages) and ten invented examples; a test holds that no example is a text of the examination. `VERSION` is 2: a new question is a new reader and takes the examination before it reads anything.
+
+**Not done.** The examination was to be taken in full by hand once the day's free questions of the second model had returned (08:00 UTC). The owner closed his browser at 15:04 his time (message 158), four minutes after. Nothing was dispatched. The night takes the examination by itself at its start.
+
+**Where the day ended.** main `61d1b23`. The reader has read nothing of the library. 215 small ready files carry grades; in 72 a second kind of source holds something, all of it from what the machine knew before this day (the count by two teachers, the written tempo beside the measured one). Message 158 and this entry were written after the browser closed and are published with the next change.
+
+## 21 December 2026: the examination is taken in sittings (pull request 113)
+
+**The owner:** "open" (message 159).
+
+**The night of 20 December, read.** 43 stage records, no error. `pairs`, at the start of the night as placed the day before: 14 questions asked where 40 were meant. One model answered "overloaded" three times; after two batches with no second reading the examination stopped and was written "not answered in full". 36 pairs had been read by the first model and 27 by both. On the 27, with the second version of the question: together no false yes in 13 and no false no in 24, 10 of 13 "same" found, 3 of 3 conflicts found; the first model alone, on its 36: no false yes in 16, 15 of 18 found. Nothing of the library was read.
+
+**What was wrong** (`VULNERABILITIES.md`, J39, shown again). Each sitting began the examination from nothing and needed both models free for forty questions in a row. Two sittings failed for two different reasons and each threw away what one model had read.
+
+**Mended.** `pipeline/pairs.py`: `examine` takes one sitting: the readings of earlier sittings are kept when the question and the texts are the same (`fingerprint`, `resumable`), only the missing readings are asked for, and a sitting stops after three batches in a row from which no model gave a reading. The record holds `readings` (every batch, by model), `complete`, `sittings`, and the score by model. `pipeline/run.py`: the stage sits a second time before `dossier`. The two sittings share one budget of batches for the day (`pipeline_state/pairs.json`, `asked`). `pipeline/returns.py` says how many batches have two readings. 511 tests. Rehearsed on a copy with stand-in readers: one model alone (twenty questions, nothing complete), the same model again (no question asked), both (twenty questions, complete, the library read with what was left of the day's budget).
