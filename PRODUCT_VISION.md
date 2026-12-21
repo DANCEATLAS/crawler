@@ -2,6 +2,12 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models or launch; Lovable builds only as the prepared batches of `LOVABLE_BATCHES.md` (owner, 21 November).
 
+## Owner update — 21 December 2026, 14:26: films learned deeply; the music's limit
+
+**His words, as he wrote them (English).** "yes ok - go - also make sure videos are learned deeply - how can that happen - most of the dancing insight is from analyzing movement or mimicking - i want to know this is solved. also i want to solve the music rights and music researched. i want to know both in vid/music you find me the best, you learn from vids or mimick is key to learn the dance, developing this capacity is key, can this be now happening? or just save dif videos based on te crowd wisdom analysis. i need to know the dance teaching has hacked this limit and also the music limit."
+
+("yes ok - go" answered the two things put to him at 14:00: the setting of his account that keeps his address private, and the repair of the site's page. Both were done within the half hour. What was found that afternoon about films and music: `INTELLIGENCE_PICTURE.md`, "Seeing the movement"; `VULNERABILITIES.md`, J49 and J50; the order of work: `LEDGER.md`, open item 56.)
+
 ## Owner update — 21 December 2026, 12:42: another Claude chat
 
 **His words, as he wrote them (English).** "will it be helpful that another claud chat would test all the platforms we work on and the project aims and potential to achieve them - will it help find better ideas and issues that need work in? if yes, develop the biggest overview and analysis it can generate with highest creative and deepest philosopical into the idea and its current mechanism."

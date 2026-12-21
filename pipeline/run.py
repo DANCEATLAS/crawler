@@ -31,6 +31,8 @@ def _env_int(k, d):
 
 DAILY = ["bootstrap", "health", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "witness", "crossref", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
+BY_HAND = ("deepwatch",)      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
+
 
 def stages_of(stage):
     """What one run does. "daily" is the whole night. One name is one stage. Several names with commas are run in the order given, in one run:
@@ -40,7 +42,7 @@ def stages_of(stage):
     if stage == "daily":
         return list(DAILY)
     names = [n.strip() for n in (stage or "").split(",") if n.strip()]
-    return names if names and all(n in DAILY or n == "selftest" for n in names) else None
+    return names if names and all(n in DAILY or n in BY_HAND or n == "selftest" for n in names) else None
 
 
 def main(argv=None):
@@ -165,6 +167,8 @@ def main(argv=None):
                 from . import sync; results[st] = sync.run(only=only)
             elif st == "report":
                 from . import report; results[st] = report.run()
+            elif st == "deepwatch":        # 21 December 2026, by hand only: is a step seen when the window of a lesson is watched at eight frames a second and in full detail, by two readers
+                from . import deepwatch; results[st] = deepwatch.run()
             elif st == "selftest":
                 from . import selftest; results[st] = selftest.run()
                 if (results[st].get("counters") or {}).get("failures"):

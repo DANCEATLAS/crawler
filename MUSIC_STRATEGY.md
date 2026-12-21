@@ -1,5 +1,18 @@
 # Music choices for Active Profiles
 
+## 21 December 2026: where the four doors stand
+
+**The owner, that day** (in full in `PRODUCT_VISION.md`): "i want to solve the music rights and music researched"; "you find me the best"; "i need to know the dance teaching has hacked this limit and also the music limit". The rights are not a limit that can be broken: they are the four doors written below on 1 December. Where each stands, as the machine itself counted on the night of 20 December:
+
+| Door | Stands at |
+|---|---|
+| A. Free recordings | 706 gathered for 194 dances. None read: none heard, none put to the test of rights. A tempo is measured for 157 of the 689 recordings found. |
+| B. The real recordings in their owners' players | A song is held for 72 of the 1,044 dances asked; for 826 the music has another name, or none, in the catalogue asked. No link and no playlist is given to anybody. |
+| C. Music of our own, made for teaching | The orders are written. No maker is chosen, no piece is made, and none may be without the owner's written go. |
+| D. A licence | Money. Not now. |
+
+**What changed outside** (a review of December 2026, read as a search returned it): makers that say they trained on licensed music now give the right to use what they make in trade; the open model named below as the first candidate stands under a free licence, and its makers' card says what it makes may be used in trade. **The order** is in `LEDGER.md`, open item 56: the free recordings read first, then the canon and the links, then the first pieces of our own as one prepared step for his go.
+
 ## 7 December 2026: the teaching instrument (the owner's direction; the research arm)
 
 **His words (16:47 Japan time; in full in `PRODUCT_VISION.md`).** The rights to real recordings will not be solved soon by a small company that lives on grants and answers to no investor. Money will be spent one day; until then everything is built to the point where spending is the most economical and strategic thing to do. So: build now the research that a future tool for making music can be connected to, so that it makes music that is "the most authentic, closest to source, yet genuine, original, and acceptable by the harshest critics", **made for teaching**: a version that is slower to follow, then more advanced ones; music that is felt in the background while the mentor "is kind of singing it, using his teaching to become a singing", in the learner's own language. The student is still offered a playlist of the most important real songs. "We need an absolute teaching instrument of music."

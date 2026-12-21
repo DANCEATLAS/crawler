@@ -1171,3 +1171,17 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Written and not sent:** batch 11 for the window (`LOVABLE_BATCHES.md`): the repair of the page that falls. It waits for the owner's yes.
 
 **Not done:** everything else in open item 55. The learners' comments and a stranger's contact still stand in public files; the rule about the sacred is not mended; the doubles are not merged; the writer's contract is unchanged. 532 tests.
+
+## 21 December 2026, afternoon: two things done with his yes; how a film is watched (pull request 120)
+
+**The owner, 14:26** (message 162; in full in `PRODUCT_VISION.md`): yes to the two things put to him; make sure films are learned deeply, since the insight of dancing is in the movement; solve the music's rights and its research; is the limit broken.
+
+**Done with his yes.** His account keeps its address private (the service confirmed it): a change made through his browser no longer carries it. Batch 11 was sent in a short form for one credit of the day's free five; the page that fell 7 times in 28 was opened 21 times after the repair, on the built preview and on the published site, and did not fall (`LOVABLE_BATCHES.md`).
+
+**Found** (`VULNERABILITIES.md`, J49 and J50; `INTELLIGENCE_PICTURE.md`, "Seeing the movement"): a lesson's reader was shown one frame a second at low detail, for the first eight minutes; and the ranking of teachers by learners' comments, kept and published, is what the video service's rules for its interface bar.
+
+**Built, to be run by hand and not by the night:** `pipeline/deepwatch.py`. The window of a lesson in which the teacher shows the step is read by two models at one frame a second and low detail, and again at eight frames a second and full detail; the readings are set side by side count by count. `pipeline/common.py` lets a caller ask for frames a second and for full detail (`video_fps`, `video_detail`); every other caller is unchanged. `pipeline/run.py` knows trials run by hand (`BY_HAND`). 8 tests.
+
+**Written:** open item 56 (`LEDGER.md`), with the three ways to the movement and the four doors of music; where the doors stand (`MUSIC_STRATEGY.md`).
+
+**Not done:** the trial had not been run when this was written; nothing measures a film; J50 is not mended; and the mends of open item 55 still come first. 540 tests.
