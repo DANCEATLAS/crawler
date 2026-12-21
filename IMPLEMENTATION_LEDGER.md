@@ -1125,3 +1125,15 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **Kept for the eye.** `pairs.json` keeps the last eighty controls with their verdict and words, and the known pairs that came out wrong: on 21 December the controls could be read only by rebuilding them from the library.
 
 **Checked:** 519 tests in two time zones; a rehearsal on a copy with stand-in readers through pairs, dossier, bundle, returns, checklist and door: no error. **Not checked by any of it:** what the two models make of the third version. The run by hand after the merge takes the examination and is read by eye.
+
+## 21 December 2026: the third version read by eye; a specific "same" has to share a word (pull request 116)
+
+**The run by hand after pull request 115 (atlas_daily 144, 03:57 UTC), read.** The examination was answered in full at one sitting by both models (42 questions) and passed: 1 false yes in 56, no false no in 91, 21 of 26 "same" found, 8 of 11 conflicts, 4 of 22 general pairs called specific (the mark; each model alone 9 and 6). 15 batches of the library before the second model answered "overloaded" twice: 55 pairs read, 9 specific, 24 general, none "otherwise"; 13 controls, none specific, 4 general, 2 "otherwise". Each stage's record said who answered (36 and 34).
+
+**By eye.** Of the 9 specific: 5 right, 1 weak, 3 whose two copied phrases do not say one thing (`LEDGER.md`, open item 53).
+
+**The rule** (`pipeline/pairs.py`, `RULES = 2`, `verdict_of`). A reading "same" stands as specific only when the two phrases the reader copied share a word: small letters, accents aside, a plural or an ending aside, without the words every text about a dance has. A phrase in another language (letters outside the English alphabet, or a small list of words) is left to the readers' weight. Applied where two readings are settled, so readings kept from before it are settled again by it: the library's (three pairs went to general, marked `by_rule`), and the examination's, which is counted again from its kept readings without asking (`may_be_counted_again`; its day stays the day its last reading was given).
+
+**Kept for the eye.** A reading refused because its copied words do not stand in the texts is kept with those words.
+
+**Checked:** 522 tests in two time zones; a rehearsal on a copy of the real files: three pairs settled again, the examination counted again with no question (20 of 26 found, 3 of 22 called specific, 13 of 16 specific found, passed, weighs), dossier, bundle and returns without error; 77 small files hold something specific, 9 agree in general words only on some subject.
