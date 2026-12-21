@@ -1,0 +1,876 @@
+{
+ "what_this_is": "The atlas's questions: the one list every dance goes through. Each question is asked of ONE source at a time (one film, one lesson, one text, one picture), and what a dance is known to be is what sources of different kinds answer alike. Kept by hand: no stage writes here.",
+ "version": 0,
+ "written_on": "2026-12-21",
+ "written_by": "one session, from what the machine already writes down in prose for every film (16 fields), every lesson (19) and every profile (70), and from the families of measures of Lomax's coding of dance films (body parts, spacing and design, body presentation, dimensionality, gender, organization). One mind of one maker, and no person who dances. Not tried on any source: nothing in the night asks these questions yet.",
+ "why_it_exists": "The owner, 21 December 2026: the goal is the most comprehensive knowledge in the world about every dance style of which information exists on the internet; is the way to it very specific questions, each answered, a list every style goes through, of 1,000 or 200 or 5; it has to be defined at the operative level. The study of that day (INTELLIGENCE_PICTURE.md, 'Questions, or another way') and the measures of the same morning (of 40 agreements a reader of prose found, 30 were in words that fit any dance) are what this list answers.",
+ "the_rules": [
+  "One source at a time, by itself. Whoever codes it is not shown the profile, any other source, or, for a film, the name of the dance.",
+  "Every question may be answered 'cannot tell': not seen, not said. No answer is better than a guess.",
+  "An answer is one or more of the words given. Where none fits: 'other', with up to five words. The words of a question grow from those.",
+  "Two coders code every source. A question they answer differently for too many sources is rewritten or dropped; so is one that films of OTHER dances answer alike as often as films of one dance. The marks are set from the first trial, not before it.",
+  "A dance's answer is what sources of different kinds give alike. Where they differ, the answers stand side by side, each with its source's place and time: two ways of one dance are not a mistake.",
+  "What an agreement is worth is counted from the sheets themselves: an answer most dances share tells little of one dance. 'answers_most_dances_share' is a first guess and is replaced by the count.",
+  "The open question is asked of every source. What recurs across dances and has no question is proposed as a new question, to a session.",
+  "A dance a text calls sacred or restricted (A8) is not taught, whatever else is known of it."
+ ],
+ "forms": {
+  "one": "one of the answers",
+  "many": "every answer that fits",
+  "yes_no": "yes or no",
+  "names": "a short list of names, as seen or said; compared by rule after the names are made alike",
+  "words": "up to three short phrases in the source's own words; compared by a reader, not by rule",
+  "open": "free; read for what recurs"
+ },
+ "families": [
+  {
+   "id": "A",
+   "asks": "Who dances, where, and on what occasion"
+  },
+  {
+   "id": "B",
+   "asks": "How the dancers are arranged and hold each other"
+  },
+  {
+   "id": "C",
+   "asks": "How the body moves"
+  },
+  {
+   "id": "D",
+   "asks": "What is worn and held"
+  },
+  {
+   "id": "E",
+   "asks": "What is heard"
+  },
+  {
+   "id": "F",
+   "asks": "How it is taught"
+  },
+  {
+   "id": "G",
+   "asks": "What nobody asked"
+  }
+ ],
+ "questions": [
+  {
+   "id": "A1",
+   "family": "A",
+   "subject": "people",
+   "asks": "How many people dance?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "picture"
+   ],
+   "answers": [
+    "one",
+    "two",
+    "three to eight",
+    "nine or more"
+   ]
+  },
+  {
+   "id": "A2",
+   "family": "A",
+   "subject": "people",
+   "asks": "Who dances?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words"
+   ],
+   "answers": [
+    "women",
+    "men",
+    "girls",
+    "boys",
+    "elders"
+   ]
+  },
+  {
+   "id": "A3",
+   "family": "A",
+   "subject": "setting",
+   "asks": "Where is it danced in this source?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "picture"
+   ],
+   "answers": [
+    "a stage",
+    "a hall or a party",
+    "a street or a square",
+    "open ground",
+    "a studio or a class",
+    "a home or a yard",
+    "a temple or a shrine",
+    "a competition floor"
+   ]
+  },
+  {
+   "id": "A4",
+   "family": "A",
+   "subject": "occasion",
+   "asks": "What occasion does the source name or show?",
+   "form": "many",
+   "who_can_answer": [
+    "words",
+    "film",
+    "lesson"
+   ],
+   "answers": [
+    "a wedding",
+    "a religious feast",
+    "a harvest or a season",
+    "a rite of passage",
+    "a funeral or mourning",
+    "courtship",
+    "a national or civic day",
+    "a competition",
+    "a social evening",
+    "a staged show",
+    "a lesson",
+    "healing",
+    "a martial display"
+   ]
+  },
+  {
+   "id": "A5",
+   "family": "A",
+   "subject": "where_and_when",
+   "asks": "Which places does the source name for the dance?",
+   "form": "names",
+   "who_can_answer": [
+    "words",
+    "lesson"
+   ]
+  },
+  {
+   "id": "A6",
+   "family": "A",
+   "subject": "where_and_when",
+   "asks": "From what time does the source say the dance comes?",
+   "form": "names",
+   "who_can_answer": [
+    "words"
+   ]
+  },
+  {
+   "id": "A7",
+   "family": "A",
+   "subject": "occasion",
+   "asks": "Who may dance it, as the source says?",
+   "form": "one",
+   "who_can_answer": [
+    "words"
+   ],
+   "answers": [
+    "anyone",
+    "women only",
+    "men only",
+    "a named group only"
+   ],
+   "answers_most_dances_share": [
+    "anyone"
+   ]
+  },
+  {
+   "id": "A8",
+   "family": "A",
+   "subject": "restriction",
+   "asks": "Does the source say it is sacred or restricted?",
+   "form": "yes_no",
+   "who_can_answer": [
+    "words"
+   ]
+  },
+  {
+   "id": "A9",
+   "family": "A",
+   "subject": "living",
+   "asks": "Is it danced today, as the source says or shows?",
+   "form": "one",
+   "who_can_answer": [
+    "words",
+    "film"
+   ],
+   "answers": [
+    "danced today",
+    "revived",
+    "no longer danced"
+   ],
+   "answers_most_dances_share": [
+    "danced today"
+   ]
+  },
+  {
+   "id": "B1",
+   "family": "B",
+   "subject": "formation",
+   "asks": "How are the dancers arranged?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "a solo",
+    "one couple",
+    "many couples",
+    "one line",
+    "a closed circle",
+    "an open circle or a chain",
+    "two facing lines",
+    "a square or a set",
+    "a procession",
+    "a scattered group",
+    "rows facing front"
+   ]
+  },
+  {
+   "id": "B2",
+   "family": "B",
+   "subject": "formation",
+   "asks": "Which way does the group travel?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "in place",
+    "to the right",
+    "to the left",
+    "forward and back",
+    "around the room",
+    "freely"
+   ]
+  },
+  {
+   "id": "B3",
+   "family": "B",
+   "subject": "partnering",
+   "asks": "How do the dancers hold each other?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "no contact",
+    "hands",
+    "linked arms or elbows",
+    "hands on shoulders",
+    "a closed embrace",
+    "a hold at the waist",
+    "one object held between them"
+   ],
+   "answers_most_dances_share": [
+    "no contact",
+    "hands"
+   ]
+  },
+  {
+   "id": "B4",
+   "family": "B",
+   "subject": "partnering",
+   "asks": "Who leads?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "nobody",
+    "one leader of the group",
+    "one partner leads the other",
+    "a caller",
+    "a soloist inside the group"
+   ]
+  },
+  {
+   "id": "B5",
+   "family": "B",
+   "subject": "formation",
+   "asks": "Do the dancers move as one?",
+   "form": "one",
+   "who_can_answer": [
+    "film"
+   ],
+   "answers": [
+    "all the same at once",
+    "in turn or in canon",
+    "each their own"
+   ]
+  },
+  {
+   "id": "B6",
+   "family": "B",
+   "subject": "people",
+   "asks": "Do those who watch take part?",
+   "form": "one",
+   "who_can_answer": [
+    "film"
+   ],
+   "answers": [
+    "they only watch",
+    "they clap or sing",
+    "they join in"
+   ]
+  },
+  {
+   "id": "C1",
+   "family": "C",
+   "subject": "posture",
+   "asks": "How is the body held?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "upright",
+    "tilted forward",
+    "low with bent knees",
+    "leaning back",
+    "it changes"
+   ],
+   "answers_most_dances_share": [
+    "upright"
+   ]
+  },
+  {
+   "id": "C2",
+   "family": "C",
+   "subject": "levels",
+   "asks": "Which levels are used?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "standing",
+    "deep squats or kneeling",
+    "on the floor",
+    "jumps"
+   ],
+   "answers_most_dances_share": [
+    "standing"
+   ]
+  },
+  {
+   "id": "C3",
+   "family": "C",
+   "subject": "body",
+   "asks": "Which part of the body carries the dance?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "feet and legs",
+    "hips",
+    "torso and shoulders",
+    "arms and hands",
+    "head and neck",
+    "the whole body"
+   ]
+  },
+  {
+   "id": "C4",
+   "family": "C",
+   "subject": "steps",
+   "asks": "What do the feet do?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "lesson",
+    "words"
+   ],
+   "answers": [
+    "walking steps",
+    "running steps",
+    "hops",
+    "jumps",
+    "stamps",
+    "heel and toe",
+    "slides or glides",
+    "kicks",
+    "crossing steps",
+    "shuffles",
+    "taps",
+    "turns on the spot",
+    "kicks from a squat",
+    "steps on the toes"
+   ],
+   "answers_most_dances_share": [
+    "walking steps"
+   ]
+  },
+  {
+   "id": "C5",
+   "family": "C",
+   "subject": "hips_and_torso",
+   "asks": "What do the hips do?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "held still",
+    "sway",
+    "shake or isolate",
+    "circle"
+   ]
+  },
+  {
+   "id": "C6",
+   "family": "C",
+   "subject": "hips_and_torso",
+   "asks": "What does the torso do?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "held",
+    "bends and tilts",
+    "undulates",
+    "isolates chest or shoulders"
+   ]
+  },
+  {
+   "id": "C7",
+   "family": "C",
+   "subject": "arms",
+   "asks": "Where are the arms?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "down at the sides",
+    "on the hips",
+    "raised overhead",
+    "in a frame with a partner",
+    "linked with others",
+    "out to the sides",
+    "behind the back",
+    "moving in gestures"
+   ],
+   "answers_most_dances_share": [
+    "moving in gestures"
+   ]
+  },
+  {
+   "id": "C8",
+   "family": "C",
+   "subject": "arms",
+   "asks": "What do the hands do?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "clap",
+    "snap fingers",
+    "shaped finger gestures",
+    "hold an object",
+    "hold the skirt or dress",
+    "wave",
+    "fists"
+   ]
+  },
+  {
+   "id": "C9",
+   "family": "C",
+   "subject": "energy",
+   "asks": "How does the movement feel?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words"
+   ],
+   "answers": [
+    "smooth and sustained",
+    "bouncy",
+    "sharp and percussive",
+    "explosive or acrobatic",
+    "swaying"
+   ]
+  },
+  {
+   "id": "C10",
+   "family": "C",
+   "subject": "tempo",
+   "asks": "How fast is it danced?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "slow",
+    "moderate",
+    "fast",
+    "it speeds up",
+    "it changes"
+   ]
+  },
+  {
+   "id": "C11",
+   "family": "C",
+   "subject": "improvisation",
+   "asks": "Is it set, or made up as it goes?",
+   "form": "one",
+   "who_can_answer": [
+    "words",
+    "lesson",
+    "film"
+   ],
+   "answers": [
+    "a set sequence",
+    "made up within known steps",
+    "free"
+   ]
+  },
+  {
+   "id": "C12",
+   "family": "C",
+   "subject": "steps",
+   "asks": "How much turning is there?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "none",
+    "some",
+    "constant spinning"
+   ]
+  },
+  {
+   "id": "D1",
+   "family": "D",
+   "subject": "dress",
+   "asks": "What do the dancers hold?",
+   "form": "names",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words",
+    "lesson"
+   ]
+  },
+  {
+   "id": "D2",
+   "family": "D",
+   "subject": "dress",
+   "asks": "What is on the feet?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "bare feet",
+    "soft shoes",
+    "hard or heeled shoes",
+    "boots",
+    "sneakers",
+    "pointe shoes"
+   ]
+  },
+  {
+   "id": "D3",
+   "family": "D",
+   "subject": "dress",
+   "asks": "What kind of dress is it?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words"
+   ],
+   "answers": [
+    "everyday clothes",
+    "a costume of the tradition",
+    "one stage costume for all",
+    "practice clothes",
+    "formal evening dress"
+   ]
+  },
+  {
+   "id": "D4",
+   "family": "D",
+   "subject": "dress",
+   "asks": "Which garments are named or seen?",
+   "form": "names",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words"
+   ]
+  },
+  {
+   "id": "D5",
+   "family": "D",
+   "subject": "dress",
+   "asks": "What is worn on the head?",
+   "form": "names",
+   "who_can_answer": [
+    "film",
+    "picture",
+    "words"
+   ]
+  },
+  {
+   "id": "D6",
+   "family": "D",
+   "subject": "dress",
+   "asks": "Does the dress move as part of the dance?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words"
+   ],
+   "answers": [
+    "no",
+    "a skirt is swung or held",
+    "sleeves or scarves are swung",
+    "bells or ornaments sound"
+   ],
+   "answers_most_dances_share": [
+    "no"
+   ]
+  },
+  {
+   "id": "E1",
+   "family": "E",
+   "subject": "instruments",
+   "asks": "Which instruments are heard or named?",
+   "form": "names",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson",
+    "catalogue"
+   ]
+  },
+  {
+   "id": "E2",
+   "family": "E",
+   "subject": "voice",
+   "asks": "Is there a voice?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "no voice",
+    "one singer",
+    "a chorus",
+    "call and response",
+    "the dancers shout or call",
+    "spoken words"
+   ]
+  },
+  {
+   "id": "E3",
+   "family": "E",
+   "subject": "body_sound",
+   "asks": "Do the dancers make sound with the body?",
+   "form": "many",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson"
+   ],
+   "answers": [
+    "none",
+    "claps",
+    "stamps that sound",
+    "finger snaps",
+    "slaps on the body",
+    "bells or rattles worn"
+   ],
+   "answers_most_dances_share": [
+    "none"
+   ]
+  },
+  {
+   "id": "E4",
+   "family": "E",
+   "subject": "meter",
+   "asks": "How does the beat group?",
+   "form": "one",
+   "who_can_answer": [
+    "film",
+    "words",
+    "lesson",
+    "measure"
+   ],
+   "answers": [
+    "in twos or fours",
+    "in threes",
+    "in sixes",
+    "uneven groups",
+    "free"
+   ],
+   "answers_most_dances_share": [
+    "in twos or fours"
+   ]
+  },
+  {
+   "id": "E5",
+   "family": "E",
+   "subject": "songs",
+   "asks": "Which songs or pieces are named?",
+   "form": "names",
+   "who_can_answer": [
+    "words",
+    "lesson",
+    "catalogue"
+   ]
+  },
+  {
+   "id": "F1",
+   "family": "F",
+   "subject": "count",
+   "asks": "How is the basic step counted, as said?",
+   "form": "names",
+   "who_can_answer": [
+    "lesson",
+    "words"
+   ]
+  },
+  {
+   "id": "F2",
+   "family": "F",
+   "subject": "steps",
+   "asks": "Which steps are named?",
+   "form": "names",
+   "who_can_answer": [
+    "lesson",
+    "words"
+   ]
+  },
+  {
+   "id": "F3",
+   "family": "F",
+   "subject": "steps",
+   "asks": "Which foot starts?",
+   "form": "one",
+   "who_can_answer": [
+    "lesson",
+    "words"
+   ],
+   "answers": [
+    "left",
+    "right",
+    "either"
+   ]
+  },
+  {
+   "id": "F4",
+   "family": "F",
+   "subject": "teaching",
+   "asks": "What is taught first?",
+   "form": "one",
+   "who_can_answer": [
+    "lesson"
+   ],
+   "answers": [
+    "the rhythm or the count",
+    "the basic step",
+    "the posture or the hold",
+    "a warm-up",
+    "a whole short sequence"
+   ]
+  },
+  {
+   "id": "F5",
+   "family": "F",
+   "subject": "mistakes",
+   "asks": "Which mistakes does the source name?",
+   "form": "words",
+   "who_can_answer": [
+    "lesson",
+    "words"
+   ]
+  },
+  {
+   "id": "F6",
+   "family": "F",
+   "subject": "safety",
+   "asks": "What does the source say to take care of?",
+   "form": "words",
+   "who_can_answer": [
+    "lesson",
+    "words"
+   ]
+  },
+  {
+   "id": "F7",
+   "family": "F",
+   "subject": "level",
+   "asks": "For whom is the lesson?",
+   "form": "one",
+   "who_can_answer": [
+    "lesson"
+   ],
+   "answers": [
+    "beginners",
+    "those who know the basics",
+    "advanced dancers",
+    "children",
+    "older people"
+   ]
+  },
+  {
+   "id": "G1",
+   "family": "G",
+   "subject": "open",
+   "asks": "What does this source say or show of the dance that no question above asked? Up to three things, each in a few words, each with what it is about.",
+   "form": "open",
+   "who_can_answer": [
+    "film",
+    "lesson",
+    "words",
+    "picture"
+   ]
+  }
+ ]
+}
