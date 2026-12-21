@@ -160,17 +160,8 @@ def api(path,params,keys):
             raise
 
 def _ytdlp_search(q,n=20):
-    import subprocess,shutil
-    if not shutil.which("yt-dlp"): return []
-    try:
-        out=subprocess.run(["yt-dlp","ytsearch"+str(n)+":"+q,"--flat-playlist","--no-warnings","--print","id"],capture_output=True,text=True,timeout=90)
-        seen=set(); uniq=[]
-        for ln in out.stdout.splitlines():
-            i=ln.strip()
-            if i and i not in seen: seen.add(i); uniq.append(i)
-        return uniq[:n]
-    except Exception as e:
-        sys.stderr.write("ytdlp fail "+q+": "+str(e)+"\n"); return []
+    # 21 December 2026: closed. A second reader of the project found that the machine searched YouTube with an outside downloader so as to spend no search quota. YouTube's terms allow automated access only through its own interface, and the owner's limit is that nothing is scraped against a platform's terms (VULNERABILITIES.md, J43). Nothing here reaches YouTube any more: every search goes through the API below, inside its cap.
+    return []
 
 API_SEARCHES=[0]; API_SEARCH_MAX=int(os.environ.get("API_SEARCH_MAX","80"))
 def search_ids(q,keys,n=14):
@@ -270,7 +261,7 @@ def pick_hero(dance,keys,native=None):
         asked.append(q); cands=look(search_ids(q,keys))
         if cands: break
     if not cands:
-        for l in lesson_languages(dance.get("country"),native):   # the dance's own name, in the languages of its country: yt-dlp only, no search quota
+        for l in lesson_languages(dance.get("country"),native):   # the dance's own name, in the languages of its country. Closed since 21 December 2026 (see _ytdlp_search): these searches find nothing until they are asked through the API
             asked.append(native[l]); cands=look(_ytdlp_search(native[l],20))
             if cands: break
     if not cands:   # nothing passes the popular rule: the films whose own title names the dance, the most liked first
@@ -300,7 +291,7 @@ def lesson_eval(dance,keys,skip=(),native=None):
             own+=_ytdlp_search(t.replace("{n}",native[l]),20)
     if not langs:     # no name in a language of its country is known: that language's searches with the name the atlas has
         for t in TUT_LOCAL.get(TUT_LANG.get(re.sub(r"\s*\([^)]*\)","",norm((dance.get("country") or "").split(",")[0])).strip()),[]):
-            own+=_ytdlp_search(t.replace("{n}",name),20)   # own-language searches cost no API quota: yt-dlp only
+            own+=_ytdlp_search(t.replace("{n}",name),20)   # own-language searches: closed since 21 December 2026 (see _ytdlp_search)
     found=bool(ids or own)
     own=[i for i in dict.fromkeys(own) if i not in skip][:25]
     ids=[i for i in dict.fromkeys(own+ids) if i not in skip][:50]   # the own-language finds first: one question to the video service takes fifty

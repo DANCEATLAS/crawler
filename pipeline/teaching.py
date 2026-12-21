@@ -2,7 +2,7 @@
 
 A standing research mission, separate from the atlas of dances (owner direction, 17 November 2026): find, filter and join
 everything that shows how dancing is best taught, so that BDF's way of teaching rests on evidence and keeps deepening.
-Every night, on free allowances only (Gemini free tier, YouTube Data API units, Europe PMC, arXiv, Wikipedia, yt-dlp):
+Every night, on free allowances only (Gemini free tier, YouTube Data API units, Europe PMC, arXiv, Wikipedia):
 
 1. FIND LESSONS      beside the lessons the crawler finds for each dance, the lessons that teach what every dance shares
                      (the beat, groove, balance, confidence, first steps), in several languages   → pedagogy/foundation_lessons.json
@@ -609,7 +609,7 @@ WIDER = {
     "conditions_shape_movement": 'ABSTRACT:affordances AND ABSTRACT:movement AND (ABSTRACT:learning OR ABSTRACT:skill)',
     "embodying_a_character": 'ABSTRACT:acting AND ABSTRACT:embodiment',
 }
-# What every dance shares. Lessons for people who believe they cannot dance: slug, title, searches (free, yt-dlp).
+# What every dance shares. Lessons for people who believe they cannot dance: slug, title, searches (closed since 21 December 2026: see ytdlp_search).
 FOUNDATIONS = [
     ("first-steps", "First steps", [   # for people who believe they cannot dance
         "how to dance for absolute beginners", "learn to dance at home for beginners step by step", "two step dance tutorial for beginners",
@@ -817,15 +817,9 @@ def praise(comments):
     return sum(low.count(s) for s in PRAISE), sum(low.count(s) for s in COMPLAINT)
 
 def ytdlp_search(q, n=15):
-    import shutil, subprocess
-    if not shutil.which("yt-dlp"):
-        return []
-    try:
-        out = subprocess.run(["yt-dlp", f"ytsearch{n}:{q}", "--flat-playlist", "--no-warnings", "--print", "id"], capture_output=True, text=True, timeout=90)
-        return list(dict.fromkeys(x.strip() for x in out.stdout.splitlines() if x.strip()))[:n]
-    except Exception as e:
-        warn("yt-dlp search failed:", type(e).__name__)
-        return []
+    """21 December 2026: closed. A second reader of the project found that the machine searched YouTube with an outside downloader so as to spend no search quota. YouTube's terms allow automated access only through its own interface, and the owner's limit is that nothing is scraped against a platform's terms (VULNERABILITIES.md, J43). Nothing here reaches YouTube any more. The searches for the lessons every dance shares, for the talks and for the lessons made
+    for a kind of person find nothing new until they are asked through YouTube's own interface, inside its free quota."""
+    return []
 
 def fetch_comments(yid, n=60):
     """The public comments under a lesson (YouTube Data API, one quota unit). Text only: no author is read or kept."""

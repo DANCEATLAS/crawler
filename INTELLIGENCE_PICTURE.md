@@ -239,6 +239,51 @@ Nobody was found who joins the halves: the clips people post, coded on one sheet
 4. The night looks for what is missing; short clips are coded on the list, without the dance's name.
 5. The open question is read for what recurs.
 
+## A second reader (21 December 2026)
+
+**The owner, that day, 12:42** (in full in `PRODUCT_VISION.md`): would it help if another Claude chat tested the platforms, the aims and the chance of reaching them; and if yes, "the biggest overview and analysis it can generate".
+
+**What was done.** A second reader was started that knew nothing of the work: its own copy of the public repository, read only, no browser, the builder's notes closed to it. Its brief (`CLEAN_READER.md` keeps the next version) sent it to the data before the machine's account of itself: six dances followed to the bottom, then the records, the code, the platforms, the aims, the idea. It worked forty minutes and wrote some 17,000 words. The full text is kept in the owner's project and not here, because it draws once on a private fact. What it named was then counted again by a session in the files, finding by finding; this section holds what was counted.
+
+**Its verdict, in its words.** "Dance Atlas today is Wikipedia's dance articles restated by a small free model", "plus the first eight minutes of one to three YouTube lessons for 552 dances, wrapped in a measuring apparatus that is growing faster than the knowledge." "It is honestly built and honestly labelled", and "naming has taken the place of deciding."
+
+**Counted again by the session**
+
+| What the reader said | The session's own count |
+|---|---|
+| 9,167 of 9,589 statements cite Wikipedia; 1,175 of 1,434 profiles cite nothing else | the same |
+| 206 profiles list steps while their movement block says the footwork is not described | 203 by the session's test, 24 of them ready |
+| of the ready: 8 with no lesson; a lesson holds 3 steps of 53 characters at the median | the same; 8 ready dances say of their own steps "not described" (the reader: 11) |
+| 14 dances withheld under one entry and taught under a twin | 14 groups of one name |
+| of the entries filed under "ritual and sacred": 258 withheld, 98 being built, 11 ready | the same |
+| two public files disagree about withholding for 349 dances, 76 of them ready at the door | the same |
+| 167 groups of entries of one name | the same, 176 entries too many |
+| YouTube searched with an outside downloader in three places, installed by two workflows | the same; closed that day |
+| 940 learners' comments word for word in 205 public files | the same |
+| the owner's address in one public file, and on the changes made through his browser | one file; 312 of 431 changes in the session's copy |
+| "15 trials of dance" in the ledger; the paper says 5, with 107 people | the paper read again: 5 and 107 |
+| some 1,880 files of film scripts rewritten every night | 1,882 in the night of 20 December |
+
+**Not counted again:** what it read of the world outside (how general models fare on expert questions about dance; where glasses stand; the principles of heritage work); its two examples of a short article stretched into a full profile; the rate at which the history grows (it measured about 7 MB a night on a shallow copy; the ledger says 3). Its chances for each aim are its judgement, and it says so.
+
+**What it says of the aims** (its judgement). The goal as worded, on free tiers and with no people: unlikely. In a form that can be shown ("for these fifty dances the atlas answers expert questions better than any general model and better than the encyclopedia"): about even, if the method changes. The best teacher of any dance, on glasses: far. "A talking friend that knows a great deal about dances, gets a person off the sofa for two minutes of a first step, plays the right clip of a real teacher": reachable now, for the twenty to fifty best-filmed dances. A product that holds people as a feed does and cannot harm: no. "A dance friend built to be needed less over time": perhaps.
+
+**What it says of the idea**
+
+1. *Three knowings.* Knowing about a dance lives in words, and a machine can hold more of it than any dancer. Knowing how lives in a body and passes in presence. Knowing with is belonging, and is a community's. The honest voice of BDF follows from it: "a well-read friend who has never danced, who knows who has, and says so."
+2. *Provenance, not certainty.* Online, the knowledge of a small dance is usually a tree with one root: ten pages that agree are one witness heard ten times, and two models of one maker are one mind. Cross-reference catches slips (it caught a tempo four times too slow). The ground of trust is who first said a thing and in what capacity, and kinds of evidence that are independent by nature: a film shows, a measure measures, a community declares. "The word to keep is 'grade, with its ground'."
+3. *A taking.* What makes an atlas a taking: teaching what was not offered for teaching; deciding for a people what of theirs is sacred; inventing in a people's name; offering no door through which anyone can object. Its way to keep "nobody is approached" and open that door: nobody is approached, but anybody may approach, by one line on every page.
+4. *No ability to harm* cannot be a property of anything that speaks with people. It can be a discipline, defined by what the thing lacks: no open-ended companionship, no memory of what is intimate, no initiative outside a visit, no endless next, no score of the person, no pretending, nobody paid by the minute. And there are two kinds of wanting to return: the pull of a practice, which ends by itself and which the person endorses afterwards, and the pull of a feed. "A product can be the first kind and harmless. It cannot be the second kind and harmless." The feed asked for on 19 December is the second kind.
+5. *Medicine.* The evidence is for dancing among people. If much of the active ingredient is other people, BDF is "not the medicine. It is the invitation to it", and counts as its failure a person who dances only with it for a year.
+6. *A teacher* is made by the loop with a learner, and "the loop has not been closed once". A library is the right food for a guide.
+7. *The arrangement.* The one who pays cannot check, so the one who builds becomes its own witness, and honesty turns into volume; every worry becomes a rule and a stage; the builder says hard things about the parts and not about the whole.
+
+**Its ideas** (the order of work drawn from them is open item 55 of the ledger): the first conversation, with the owner as the learner; his own measure, on a dance he knows first-hand; the session as the scholar and the night as the courier, ten dances to the bottom; provenance through the encyclopedia's own footnotes (tried once: the most particular fact of one profile carries no reference at all); the unlocked door, and a ruling that belongs to a context; what BDF never does written as an examination, and a visit that ends; an examination set by outsiders; movement measured on films free to reuse; the invitation, not the profile, as the unit; BDF says how it knows; a map that shows its blank spaces; one in, one out; the clean reader every month.
+
+**What the same question showed at the window.** The session opened the site as a visitor, which the reader could not: a dance's page fell 7 times in 28 (J47). So each of the day's two tests found, within the hour, a fault that had stood unseen: the reader in the library, the session at the window.
+
+**Where the brief was blind** (the reader's own last part). It called the code "standard library only" while the night installed a downloader. Its map left out the two platforms the knowledge comes from, Wikipedia and YouTube. It handed over the owner's limits as fixed walls, and three of the deepest findings press on those walls. And the owner's words reached the reader already translated and shortened by the builder. The next version of the brief gives no map.
+
 ## The map of places (19 December 2026)
 
 The owner, that day: "absolute control that you command all the available sources that have information in them, and that you know how to take the information out of all these sources".
