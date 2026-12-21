@@ -45,8 +45,6 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
-      - name: Install yt-dlp
-        run: pip install --upgrade yt-dlp
       - name: Self-test (offline)
         run: python -m pipeline.run selftest
       - name: Run pipeline
@@ -74,7 +72,7 @@ jobs:
           CRAFT_BUDGET: "16"
           CRAFT_SEARCHES: "2"
           # lessons made for a kind of person (15 December 2026: teaching.FOR_PEOPLE and pipeline/for_whom.py). PERSON_SEARCHES: searches a
-          # night, in their own turn through 93 searches in up to twelve languages (free, yt-dlp), beside the three of FOUNDATION_SEARCHES.
+          # night, in their own turn through 93 searches in up to twelve languages (closed since 21 December 2026: pipeline/teaching.py, ytdlp_search), beside the three of FOUNDATION_SEARCHES.
           # FOR_WHOM_BUDGET: questions a night to the two cheap models that watch video; two questions read and check ten minutes of such a
           # lesson. Measured on the nights of 11 to 14 December: the teaching stage took 4 to 9 of its 40 minutes with three searches; the
           # night asked about 135 questions of the models that watch video (teaching 34, the lesson study 91, the hero check 10). Not
@@ -133,7 +131,7 @@ jobs:
           WITNESS_MAX_MINUTES: "30"
           # teaching research for the Best Dance Friend (BDF_TEACHING_SYSTEM.md): lessons watched a day for HOW the teacher teaches
           # (one free video call each, read together with the public comments; BASICS_SHARE of them teach what every dance shares),
-          # free searches a day for such basics lessons (yt-dlp, no API search quota), research topics written a day from open sources,
+          # searches a day for such basics lessons (closed since 21 December 2026: pipeline/teaching.py, ytdlp_search), research topics written a day from open sources,
           # and papers a day from the open search (Europe PMC, most cited first)
           TEACHING_BUDGET: "10"
           BASICS_SHARE: "3"
