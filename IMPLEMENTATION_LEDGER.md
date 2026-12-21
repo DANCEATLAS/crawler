@@ -1147,3 +1147,13 @@ The owner's third talk of the day (`PRODUCT_VISION.md`, 12:52; `LEDGER.md`, "Wha
 **A loss, seen twice.** Five pairs were asked a second time, lost a reading again and are left (`TRIES`); most are steps, where both texts are long. The reading dict kept the copied words since pull request 116, and the library's file did not. `night` now writes them under the pair (`refused`). Nothing is changed in what is accepted until those words are read.
 
 523 tests.
+
+## 21 December 2026, noon: the goal defined; the atlas's questions (pull request 118)
+
+**The owner, 12:01** (message 160; in full in `PRODUCT_VISION.md`): the goal is the most comprehensive knowledge in the world about every dance style of which information exists on the internet; is the way to it very specific questions, each answered, and how many; go and learn how those who build a growing picture from chips do it, and what is closest to Dance Atlas.
+
+**Read that day** (`INTELLIGENCE_PICTURE.md`, "Questions, or another way"): how intelligence work breaks a few questions into specific ones; competency questions; a fixed schema beside open reading; the never-ending learner; living reviews; a writer that asks before it writes; completeness against peers; and, closest to this library, Lomax's coding of dance films, the atlas of living things built from people's observations, the Berkeley Protocol, the largest set of dance clips cut from social video, and a set of 9,260 questions on the world's dances. One paper could not be read in full (the reader's service was limited at its site). **Answered there, of 17 December's open question:** Lomax's codings of dance are still not public as data.
+
+**Written:** `pipeline_state/atlas_questions.json`, the first list: 46 questions in seven families, each of one source at a time, with the kinds of source that can answer it and, for 33 of them, the answers to choose from; one open question at its end. `pipeline/sheet.py` holds the list to its rules (between 30 and 80 questions; every subject the dossier counts is asked about; no question nobody can answer; "cannot tell" is always allowed and never listed). **No stage was built** (the list, X15.9): a question is tried on sources before it is asked every night.
+
+**Not done:** the trial. 528 tests.

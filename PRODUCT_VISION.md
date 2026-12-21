@@ -2,6 +2,18 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models or launch; Lovable builds only as the prepared batches of `LOVABLE_BATCHES.md` (owner, 21 November).
 
+## Owner update — 21 December 2026: the goal defined; questions, or another way
+
+**12:01, translated from Hebrew.** "My question is philosophical now, for the sake of understanding, and you will break it down into practice."
+
+**The goal.** "For the building of every dance style, which right now is the most critical thing, we want to reach a database that, broadly, holds the most comprehensive knowledge in the world about every dance style of which information exists on the internet. That is the definition."
+
+**The question.** "Does the way to obtain this knowledge pass through asking very specific questions, and then obtaining the answer to each. It may be that every dance style has to go through a checklist of, I don't know, 1,000 questions, or 200, or 5. That has to be defined here at the operative level. But the philosophy is: will your method of work develop, will it be more developed, if you have to answer a question or a number of questions, will that develop you, or is there another way to do it."
+
+**What he expects.** "To go and learn this idea from the side of programming: how the people who know how to drive AI toward building a picture of information that has to keep developing and growing do it, because the sources change"; "dancers put up reels all the time". "To understand how the people who build a picture from chips of information on the internet do it, and to look for the thing closest to the idea of Dance Atlas in the joining of chips of information, which come mainly from social media, where people put videos of themselves dancing, and you cross-reference, and you understand that it is danced in such a way, and you analyse the legs, and you see everything, and you make intelligence pictures that become more and more complete all the time", until they "answer the definition I gave you here of what our goal is."
+
+(What was read that day and what it answers is in `INTELLIGENCE_PICTURE.md`, "Questions, or another way"; the first list of questions is `pipeline_state/atlas_questions.json`; the order of work is `LEDGER.md`, open item 54.)
+
 ## Owner update — 19 December 2026: control of the whole road; the feed; other minds
 
 **12:18, translated from Hebrew.** The parts in quotation marks are his words; the rest is shortened.
