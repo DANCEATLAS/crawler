@@ -1,5 +1,5 @@
 {
- "what_this_is": "The examination of the reader of pairs (pipeline/pairs.py): a hundred pairs of short texts about one subject of a dance, each with the answer a session gave by eye. The reader runs on the library only after passing it, and one of these pairs sits in every batch it reads. Kept by hand: no stage writes here.",
+ "what_this_is": "The examination of the reader of pairs (pipeline/pairs.py): a hundred and four pairs of short texts about one subject of a dance, each with the answer a session gave by eye. The reader runs on the library only after passing it, and one of these pairs sits in every batch it reads. Kept by hand: no stage writes here.",
  "judged_on": "2026-12-20",
  "judged_by": "one session, reading both texts of each pair: one mind of one maker, and no person who dances. It measures the reader, not the dances.",
  "why_it_exists": "A mind from outside (another AI the owner carried the brief to, 19 December 2026) said the comparing should begin with an examination of a hundred comparisons judged by hand, from twenty dances, among them pairs that look alike and are not and pairs where 'cannot be known' is right, the reader counted on false yes, missed yes and right doubt (pipeline_state/outside_carried.json; LEDGER.md, open item 52; the list, X1.9.1).",
@@ -18,12 +18,14 @@
   "Twenty dances, five of each kind: well documented (texts of three families or more, two teachers, a film), thinly documented (texts of one family), a disputed origin (the profile's own history says so), regional variants (a long section of variants). Chosen by a session for spread across the world.",
   "n01 to n80: four pairs from each dance, drawn by a fixed rule from all its pairs (a subject not twice in one dance; the subject least drawn so far first). All eighty were judged and all eighty are kept: none was set aside after being read.",
   "k01 to k10: the written text of one of the twenty beside the film of a neighbouring dance, judged by what the two texts say. Fourteen such pairs were read; two were set aside as too close to call by eye and two as surplus.",
-  "t01 to t10: for ten pairs whose answer is 'same', a twin whose B was rewritten by hand with its decisive detail changed. Among the eighty drawn pairs none was a clear 'otherwise': without the twins the examination could not test it."
+  "t01 to t10: for ten pairs whose answer is 'same', a twin whose B was rewritten by hand with its decisive detail changed. Among the eighty drawn pairs none was a clear 'otherwise': without the twins the examination could not test it.",
+  "e01 to e04 (21 December): found by a search of the library for the two kinds (a profile that says 'includes' beside a film that says 'none'; a profile that lists solo, pairs or groups), from dances outside the twenty and outside the six the first reading had read; nine candidates of each kind were read by eye and the four whose answer is plain were kept."
  ],
  "what_the_judging_showed": [
   "Of eighty pairs drawn from the library, by eye: 39 same, 27 apart, 14 cannot, 0 otherwise. A film mostly shows another setting than the text describes (a class, a party, a stage), not another dance.",
   "Of ten pairs with a NEIGHBOURING dance's film, five are 'same' by what the texts say: dances of one region share dress, formation and instruments. A 'same' between a text and one film does not tell a dance from its neighbours; the control in every batch measures how often that happens.",
-  "On posture the two sides share 'upright' and little else: five of six such pairs are 'cannot'."
+  "On posture the two sides share 'upright' and little else: five of six such pairs are 'cannot'.",
+  "21 December: the first 42 pairs of the library, read by eye after the reader. Two kinds of pair that none of the hundred holds: 'the dance includes X' beside one film without X (read as a conflict), and a list that leaves nothing out, 'solo, pair or group', beside a film of one of them (read as confirmed). Four such pairs were added (e01 to e04), from dances that reading had not touched. Two were all the library holds of the first kind by a search for its words."
  ],
  "pairs": [
   {
@@ -62,7 +64,8 @@
    "b": "Partner dance in close and open hold, turning and moving together in a localized space in front of the bar.",
    "answer": "same",
    "or": "apart",
-   "why": "a partner dance, the partners turning around each other; B shows one couple, not the circle of couples"
+   "why": "a partner dance, the partners turning around each other; B shows one couple, not the circle of couples",
+   "weight": "general"
   },
   {
    "id": "n04",
@@ -199,7 +202,8 @@
    "a": "Two facing lines (longways set); movement occurs in the 'aisle' between lines and behind the lines during the march Longways set (two parallel lines of 5-8 couples)",
    "b": "Two parallel lines facing each other, with the lead couple at the top of the lines. The dancers move forward and back, and the lead couple performs figures down the center of the lines.",
    "answer": "same",
-   "why": "two lines facing each other, in both"
+   "why": "two lines facing each other, in both",
+   "weight": "specific"
   },
   {
    "id": "n15",
@@ -224,7 +228,8 @@
    "a": "Hands joined at shoulder height for turns; arms crossed for do-si-do; linked elbows for the reel",
    "b": "Dancers hold hands with partners during turns and swings. When not in contact, arms are held at the sides or used for balance.",
    "answer": "same",
-   "why": "hands joined for the turns, in both"
+   "why": "hands joined for the turns, in both",
+   "weight": "general"
   },
   {
    "id": "n17",
@@ -236,7 +241,8 @@
    "a": "Paired dance involving turning together without letting go of the partner, punctuated by brief moments of conversation when instruments pause.",
    "b": "couples hold hands and move together in a coordinated fashion, with some lead and follow evident in the turns",
    "answer": "same",
-   "why": "couples who keep hold of each other and turn together, in both"
+   "why": "couples who keep hold of each other and turn together, in both",
+   "weight": "general"
   },
   {
    "id": "n18",
@@ -274,7 +280,8 @@
    "b": "the dancers move in a circle, rotating around the center of the room",
    "answer": "same",
    "or": "apart",
-   "why": "couples travel around the hall; B: the dancers circle the centre of the room"
+   "why": "couples travel around the hall; B: the dancers circle the centre of the room",
+   "weight": "general"
   },
   {
    "id": "n21",
@@ -323,7 +330,8 @@
    "a": "It is a staple of joyous occasions such as weddings, circumcisions, and the return of travelers. It serves as a symbol of national identity and communal solidarity, particularly for Palestinian and Syrian communities.",
    "b": "A banquet hall or wedding reception venue with tables, chairs, guests seated on the sides, and a polished marble dance floor.",
    "answer": "same",
-   "why": "a wedding, in both"
+   "why": "a wedding, in both",
+   "weight": "general"
   },
   {
    "id": "n25",
@@ -372,7 +380,8 @@
    "b": "The women start in a line, then move in a circle; the man and woman dance in a couple formation.",
    "answer": "same",
    "or": "apart",
-   "why": "a circle, in both; B shows a couple and no second ring"
+   "why": "a circle, in both; B shows a couple and no second ring",
+   "weight": "general"
   },
   {
    "id": "n29",
@@ -385,7 +394,8 @@
    "b": "accordion",
    "answer": "same",
    "or": "apart",
-   "why": "a garmon is an accordion; B hears an accordion"
+   "why": "a garmon is an accordion; B hears an accordion",
+   "weight": "general"
   },
   {
    "id": "n30",
@@ -410,7 +420,8 @@
    "b": "A large indoor banquet hall or restaurant with tables, a decorated Christmas tree, and a stage in the background where a musician is playing an accordion.",
    "answer": "apart",
    "or": "same",
-   "why": "A: weddings and gatherings; B: a banquet hall with a Christmas tree, a party that is not said to be a wedding"
+   "why": "A: weddings and gatherings; B: a banquet hall with a Christmas tree, a party that is not said to be a wedding",
+   "weight": "general"
   },
   {
    "id": "n32",
@@ -459,7 +470,8 @@
    "a": "Dancers enter in a line (fila) into a patio or open space. A line or circle of women in the patio; in Panama, a loose couple formation.",
    "b": "line formation transforming into circles and individual pairings across the stage",
    "answer": "same",
-   "why": "a line, a circle and pairs, in both"
+   "why": "a line, a circle and pairs, in both",
+   "weight": "general"
   },
   {
    "id": "n36",
@@ -471,7 +483,8 @@
    "a": "Hands often held high for clapping; arms used to manipulate the large skirt.",
    "b": "arms raised above head, holding and manipulating skirts, or extended outward",
    "answer": "same",
-   "why": "hands held high, and the skirt worked with the arms, in both"
+   "why": "hands held high, and the skirt worked with the arms, in both",
+   "weight": "specific"
   },
   {
    "id": "n37",
@@ -495,7 +508,8 @@
    "a": "Dancers wear traditional clothing with floating dupattas (scarves) and anklets. As the girls spin, their dupattas float outward in the air and their anklets produce a rhythmic tinkling sound.",
    "b": "one woman in traditional beige salwar kameez with dupatta; girls in dresses and leggings with hair in braids",
    "answer": "same",
-   "why": "traditional clothing with a dupatta, in both"
+   "why": "traditional clothing with a dupatta, in both",
+   "weight": "specific"
   },
   {
    "id": "n39",
@@ -543,7 +557,8 @@
    "a": "Primarily a solo dance performed in a small, central space, often on a wooden 'tablao' for resonance. Soloist performing in front of a semi-circle of musicians and singers.",
    "b": "group standing in a line clapping and singing while soloists dance in front of them on a wooden board",
    "answer": "same",
-   "why": "a soloist dancing in front of those who sing and clap, on a wooden board, in both"
+   "why": "a soloist dancing in front of those who sing and clap, on a wooden board, in both",
+   "weight": "specific"
   },
   {
    "id": "n43",
@@ -568,7 +583,8 @@
    "a": "Rigid, upright torso with a proud chest and slightly bent knees to absorb footwork impact.",
    "b": "upright torso, spine held tall, chest open, knees slightly bent when stepping and stamping",
    "answer": "same",
-   "why": "a proud, open chest and slightly bent knees, in both"
+   "why": "a proud, open chest and slightly bent knees, in both",
+   "weight": "general"
   },
   {
    "id": "n45",
@@ -580,7 +596,8 @@
    "a": "Traditional Chilean attire for men includes a huaso's hat, shirts, a flannel poncho, riding pants, a short jacket, riding boots, and spurs. Women typically wear traditional flowered dresses. In Bolivia and Argentina, attire aligns with local regional folk costumes such as Gaucho-inspired dress. Performances take place in fondas, cuecódromos, and festival venues during national celebrations like the Fiestas Patrias.",
    "b": "Man wears a dark hat, patterned poncho, dark trousers, and boots. Woman wears a white dress with red patterned ruffles and sash. Both hold white handkerchiefs.",
    "answer": "same",
-   "why": "hat, poncho and boots for the man and a dress for the woman, in both"
+   "why": "hat, poncho and boots for the man and a dress for the woman, in both",
+   "weight": "specific"
   },
   {
    "id": "n46",
@@ -592,7 +609,8 @@
    "a": "guitar, accordion, guitarron, harp, tambourine, charango, violin, sicus, zamponas, trumpets, tubas",
    "b": "guitar, accordion, percussion, harp",
    "answer": "same",
-   "why": "guitar, accordion and harp, in both"
+   "why": "guitar, accordion and harp, in both",
+   "weight": "specific"
   },
   {
    "id": "n47",
@@ -616,7 +634,8 @@
    "a": "Right hand holds and twirls a white handkerchief overhead or in circular gestures; left hand placed on the hip",
    "b": "Both dancers hold and wave white handkerchiefs overhead while circling each other.",
    "answer": "same",
-   "why": "a white handkerchief held overhead, in both"
+   "why": "a white handkerchief held overhead, in both",
+   "weight": "specific"
   },
   {
    "id": "n49",
@@ -628,7 +647,8 @@
    "a": "None; group unison",
    "b": "None, the dancers perform as a group.",
    "answer": "same",
-   "why": "no partnering, a group, in both"
+   "why": "no partnering, a group, in both",
+   "weight": "general"
   },
   {
    "id": "n50",
@@ -640,7 +660,8 @@
    "a": "Groups of 10-15 sitting in rows or a semi-circle on a stage Seated group (10-15 members) sitting cross-legged on a platform",
    "b": "A single line of dancers sitting on the floor, facing the camera.",
    "answer": "same",
-   "why": "a row of dancers sitting on the floor, in both"
+   "why": "a row of dancers sitting on the floor, in both",
+   "weight": "specific"
   },
   {
    "id": "n51",
@@ -690,7 +711,8 @@
    "b": "side-to-side stepping and small heel-toe touches synchronized to the beat",
    "answer": "same",
    "or": "apart",
-   "why": "steps to the right and to the left; B: side-to-side stepping"
+   "why": "steps to the right and to the left; B: side-to-side stepping",
+   "weight": "general"
   },
   {
    "id": "n55",
@@ -714,7 +736,8 @@
    "a": "None; individual in a group formation",
    "b": "none, solo execution in group formation",
    "answer": "same",
-   "why": "nobody partners; each alone in a group, in both"
+   "why": "nobody partners; each alone in a group, in both",
+   "weight": "general"
   },
   {
    "id": "n57",
@@ -727,7 +750,8 @@
    "b": "Couples occupy the center of the floor, surrounded by a crowd of spectators.",
    "answer": "same",
    "or": "apart",
-   "why": "couples, in both"
+   "why": "couples, in both",
+   "weight": "general"
   },
   {
    "id": "n58",
@@ -765,7 +789,8 @@
    "b": "Indoor dance hall or club with stage lighting and a crowd of spectators.",
    "answer": "apart",
    "or": "same",
-   "why": "A: concerts, parties, competitions; B: a hall with stage lights and spectators, the event not named"
+   "why": "A: concerts, parties, competitions; B: a hall with stage lights and spectators, the event not named",
+   "weight": "general"
   },
   {
    "id": "n61",
@@ -777,7 +802,8 @@
    "a": "large drums, small drums, tambourines, brass cymbals, leather bagpipes, flutes",
    "b": "drums, flute",
    "answer": "same",
-   "why": "drums and a flute, in both"
+   "why": "drums and a flute, in both",
+   "weight": "general"
   },
   {
    "id": "n62",
@@ -789,7 +815,8 @@
    "a": "Performers wear traditional garments appropriate to the region. Men typically wear a clean white dishdasha, anchoring their hands around one another's waists or holding their wooden sticks firmly at chest and head level. Women and girls who participate wear full-length traditional dresses, leaving their long hair unbound to allow maximum movement during the head-swaying hair toss. Performances take place in wide outdoor public spaces, stadium grounds, festive plazas, or private event halls capable of accommodating two full lines of dancers and central musicians.",
    "b": "Men wear traditional white thobes and headgear, holding swords or sticks; women wear traditional dresses and have long hair.",
    "answer": "same",
-   "why": "white robes for the men, sticks in the hand, the women's long hair, in both"
+   "why": "white robes for the men, sticks in the hand, the women's long hair, in both",
+   "weight": "specific"
   },
   {
    "id": "n63",
@@ -801,7 +828,8 @@
    "a": "Two static or slowly advancing parallel rows of ~20 men facing each other across an open arena floor. Two parallel rows of about twenty performers facing each other, with musicians in the middle and solo tricksters/women in the surrounding space.",
    "b": "Men stand in two parallel lines facing each other; women stand in a line in front of the men.",
    "answer": "same",
-   "why": "two parallel rows of men facing each other, in both"
+   "why": "two parallel rows of men facing each other, in both",
+   "weight": "specific"
   },
   {
    "id": "n64",
@@ -813,7 +841,8 @@
    "a": "One hand holding a bamboo stick elevated and nodding up and down; secondary performers spin, throw, and catch rifles or swords.",
    "b": "Men hold swords or bamboo sticks vertically or horizontally; women hold their hair or let it hang loose to flip it.",
    "answer": "same",
-   "why": "bamboo sticks and swords in the hand, in both"
+   "why": "bamboo sticks and swords in the hand, in both",
+   "weight": "specific"
   },
   {
    "id": "n65",
@@ -826,7 +855,8 @@
    "b": "There is some partnering, with couples holding hands or performing lifts.",
    "answer": "same",
    "or": "apart",
-   "why": "couples, and lifts or acrobatics; A begins with a circle in which nobody partners"
+   "why": "couples, and lifts or acrobatics; A begins with a circle in which nobody partners",
+   "weight": "general"
   },
   {
    "id": "n66",
@@ -852,7 +882,8 @@
    "b": "The footwork is fast and energetic, involving quick steps, hops, and kicks. The steps are performed on the beat.",
    "answer": "same",
    "or": "cannot",
-   "why": "fast footwork with kicks, in both"
+   "why": "fast footwork with kicks, in both",
+   "weight": "general"
   },
   {
    "id": "n68",
@@ -925,7 +956,8 @@
    "a": "Rigid synchronicity between head dancer (lead) and tail dancer (support and propulsion)",
    "b": "the two dancers in each costume work in close coordination to mimic the lion's movements",
    "answer": "same",
-   "why": "two dancers, the head and the tail, working as one, in both"
+   "why": "two dancers, the head and the tail, working as one, in both",
+   "weight": "specific"
   },
   {
    "id": "n74",
@@ -937,7 +969,8 @@
    "a": "Head dancer holds weight of frame overhead while pulling control cords for eyes, mouth, and ears",
    "b": "the front dancer manipulates the lion's head and eyes, while the rear dancer supports the body",
    "answer": "same",
-   "why": "the front dancer works the head and the eyes, in both"
+   "why": "the front dancer works the head and the eyes, in both",
+   "weight": "specific"
   },
   {
    "id": "n75",
@@ -950,7 +983,8 @@
    "b": "a city street, likely for a festive or celebratory occasion",
    "answer": "cannot",
    "or": "same",
-   "why": "B: 'a city street, likely festive'; A names the occasions"
+   "why": "B: 'a city street, likely festive'; A names the occasions",
+   "weight": "general"
   },
   {
    "id": "n76",
@@ -962,7 +996,8 @@
    "a": "Southern lion heads are traditionally crafted from papier-mâché over a bamboo frame, decorated with fur, painted patterns, pop-up eyes, moving ears, and a central horn. Northern lion costumes feature golden wooden heads with long shaggy red, orange, and yellow fur. Performances take place in public streets, outdoor plazas, performance stages, or atop tiered wooden stools and elevated poles (jongs).",
    "b": "elaborate, colorful lion costumes with fur and decorative elements; elevated poles",
    "answer": "same",
-   "why": "a lion costume with fur, and raised poles, in both"
+   "why": "a lion costume with fur, and raised poles, in both",
+   "weight": "specific"
   },
   {
    "id": "n77",
@@ -1000,7 +1035,8 @@
    "b": "Casual practice wear including sports bras, tank tops, skirts, and wrap-around skirts or pareos",
    "answer": "apart",
    "or": "same",
-   "why": "A: the costume of bark fibre, shells and flowers; B: practice clothes; a pareo is in both"
+   "why": "A: the costume of bark fibre, shells and flowers; B: practice clothes; a pareo is in both",
+   "weight": "general"
   },
   {
    "id": "n80",
@@ -1025,7 +1061,8 @@
    "a": "Traditional Chilean attire for men includes a huaso's hat, shirts, a flannel poncho, riding pants, a short jacket, riding boots, and spurs. Women typically wear traditional flowered dresses. In Bolivia and Argentina, attire aligns with local regional folk costumes such as Gaucho-inspired dress. Performances take place in fondas, cuecódromos, and festival venues during national celebrations like the Fiestas Patrias.",
    "b": "female wears a long patterned floral skirt with ruffled hem and heeled character shoes, hair in braided style with flowers; male wears a white shirt, red patterned sash, dark trousers, and tall boots with spurs",
    "answer": "same",
-   "why": "boots with spurs for the man and a flowered dress or skirt for the woman, in both: two dances of one region dress alike"
+   "why": "boots with spurs for the man and a flowered dress or skirt for the woman, in both: two dances of one region dress alike",
+   "weight": "specific"
   },
   {
    "id": "k02",
@@ -1038,7 +1075,8 @@
    "a": "Rigid, upright torso with a proud chest and slightly bent knees to absorb footwork impact.",
    "b": "upright, chest lifted, strong and proud torso with slight arched back during turns",
    "answer": "same",
-   "why": "a proud, lifted chest and an upright torso, in both"
+   "why": "a proud, lifted chest and an upright torso, in both",
+   "weight": "general"
   },
   {
    "id": "k03",
@@ -1078,7 +1116,8 @@
    "a": "Violin, Tsymbaly, Sopilka, Accordion, Bandura",
    "b": "accordion, percussion",
    "answer": "same",
-   "why": "an accordion, in both"
+   "why": "an accordion, in both",
+   "weight": "general"
   },
   {
    "id": "k06",
@@ -1104,7 +1143,8 @@
    "a": "Dancers wear traditional clothing with floating dupattas (scarves) and anklets. As the girls spin, their dupattas float outward in the air and their anklets produce a rhythmic tinkling sound.",
    "b": "traditional Punjabi suits (salwar kameez) with colorful dupattas",
    "answer": "same",
-   "why": "traditional dress with dupattas, in both"
+   "why": "traditional dress with dupattas, in both",
+   "weight": "specific"
   },
   {
    "id": "k08",
@@ -1276,6 +1316,64 @@
    "b": "the two girls stand still facing each other and clap in time; they never turn or travel",
    "answer": "otherwise",
    "why": "A: rapid wheeling in circles; B: standing still, never turning"
+  },
+  {
+   "id": "e01",
+   "dance": "jazz-dance",
+   "made": "added on 21 December 2026 from the library: a kind of pair the first reading of the library showed the second version of the question gets wrong; from a dance that reading had not touched",
+   "subject": "partnering",
+   "a_kind": "words",
+   "b_kind": "film",
+   "a": "in vernacular styles like Lindy hop, dynamic and rhythmically responsive; theatrical jazz includes stylized partnering",
+   "b": "none, solo dancing in unison and canon",
+   "answer": "apart",
+   "or": "cannot",
+   "why": "A says that some styles of the dance include partnering; B is one film of dancers in unison without partners. One film does not show everything a dance has: no conflict, and nothing confirmed"
+  },
+  {
+   "id": "e02",
+   "dance": "classical-ballet",
+   "made": "added on 21 December 2026 from the library: a kind of pair the first reading of the library showed the second version of the question gets wrong; from a dance that reading had not touched",
+   "subject": "partnering",
+   "a_kind": "words",
+   "b_kind": "film",
+   "a": "Includes lifts and support, typically introduced as dancers gain strength.",
+   "b": "none between partners; dancers hold hands in a linked line",
+   "answer": "apart",
+   "or": "cannot",
+   "why": "A says the dance includes lifts and support; B is one film with none between partners. 'Includes' leaves room for a film without it: no conflict, nothing confirmed"
+  },
+  {
+   "id": "e03",
+   "dance": "jig",
+   "made": "added on 21 December 2026 from the library: a kind of pair the first reading of the library showed the second version of the question gets wrong; from a dance that reading had not touched",
+   "subject": "partnering",
+   "a_kind": "words",
+   "b_kind": "film",
+   "a": "solo, pairs, or groups in set formations",
+   "b": "Couples hold each other with standard and open ballroom-style holds, spinning, lifting, and dipping each other.",
+   "answer": "cannot",
+   "or": "apart",
+   "why": "A lists solo, pairs or groups, which leaves nothing out and states nothing; that B shows couples in holds confirms nothing"
+  },
+  {
+   "id": "e04",
+   "dance": "loure",
+   "made": "added on 21 December 2026 from the library: a kind of pair the first reading of the library showed the second version of the question gets wrong; from a dance that reading had not touched",
+   "subject": "partnering",
+   "a_kind": "words",
+   "b_kind": "film",
+   "a": "Solo or pair.",
+   "b": "independent solo movements in close proximity, brief hand holds and passing turns without continuous physical contact",
+   "answer": "cannot",
+   "or": "apart",
+   "why": "A says only 'solo or pair': too short, and a list that states nothing; B's solo movements with brief hand holds confirm nothing"
   }
- ]
+ ],
+ "the_weight_of_a_same": {
+  "judged_on": "2026-12-21",
+  "what_it_is": "Where 'same' may be said of a pair, a session judged by eye what the two texts share: 'specific' (it would not be true of most dances: a longways set, a white handkerchief, seated rows, a lion's head) or 'general' (it would fit many: upright with bent knees, holding hands in turns, couples on a floor, a wedding, drums). A pair with no weight could be read either way and is not counted.",
+  "counted": "16 specific, 22 general, 10 left without a weight",
+  "why": "The second version of the question said a pair that shares only general things is 'cannot'; examined on 21 December it called 12 of these 22 'same'. In the library the same hour, 3 of 10 controls (one dance's text beside another dance's film) came out 'same', in such words. The grade 'held' was being given to agreements that do not tell a dance from another."
+ }
 }
