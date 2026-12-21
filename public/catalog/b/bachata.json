@@ -469,7 +469,7 @@
   "clock_started": "2026-12-02"
  },
  "grades": {
-  "what_this_is": "What stands behind what this file states, subject by subject. One kind of grade only: whether a second kind of source says the same of the dance. It does not say that a statement teaches well, may be taught, or is safe for a body, and no person who dances has confirmed anything. held: two kinds of source say the same. otherwise: a second kind says otherwise (a flag to look at: another community's way, a stage version, another dance, or a mistake). read: two kinds were set side by side and neither confirms the other. not_compared: two kinds speak and nothing has compared them yet. one: one kind of source speaks.",
+  "what_this_is": "What stands behind what this file states, subject by subject. One kind of grade only: whether a second kind of source says the same of the dance. It does not say that a statement teaches well, may be taught, or is safe for a body, and no person who dances has confirmed anything. held: two kinds of source say the same specific thing, one that would not be true of most dances. general: two kinds agree, in words that fit many dances (upright, soft knees, steps to the side): it does not tell this dance from another. otherwise: a second kind says otherwise (a flag to look at: another community's way, a stage version, another dance, or a mistake). read: two kinds were set side by side and neither confirms the other. not_compared: two kinds speak and nothing has compared them yet. one: one kind of source speaks.",
   "subjects": {
    "where_and_when": {
     "grade": "one",
@@ -495,18 +495,18 @@
     ]
    },
    "formation": {
-    "grade": "held",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
     "in_their_words": {
-     "first": "traveling laterally or in compact box",
-     "second": "side-by-side or facing each other"
+     "first": "Couples move within localized spaces on social dance floors",
+     "second": "Couples dancing side-by-side or facing each other on a wooden dance floor"
     }
    },
    "partnering": {
-    "grade": "held",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
@@ -517,7 +517,7 @@
     }
    },
    "posture": {
-    "grade": "held",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
@@ -528,26 +528,26 @@
     }
    },
    "arms": {
-    "grade": "held",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
     "in_their_words": {
-     "first": "closed embrace",
+     "first": "open position or places right hand on follower's back in closed embrace",
      "second": "Closed and open dance holds"
     }
    },
    "steps": {
-    "grade": "held",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
     "in_their_words": {
-     "first": "toe tap or syncopated double-step",
-     "second": "taps on beats, rapid foot replacements, and syncopated steps"
+     "first": "forward-backward step",
+     "second": "forward-backward"
     },
     "grades": [
      "core.basic_steps"
@@ -601,7 +601,8 @@
    }
   },
   "counts": {
-   "held": 6,
+   "held": 1,
+   "general": 5,
    "otherwise": 0,
    "read": 3,
    "not_compared": 3,

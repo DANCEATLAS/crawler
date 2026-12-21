@@ -39,7 +39,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
 | **L0.1** The best teacher | 263 lines | 61 | 194 | 8 | 63 | T2.3, T2.2, T3.8, T3.7, T3.6, T3.4, T6, T6.m2, T6.m1, T12, T12.m2, T12.m1, T11, T14 |
-| **L0.2** The widest knowledge | 264 lines | 155 | 88 | 21 | 200 | V3, X1.12, X1.11, X1.10, X1.9, X1.9.2, X1.6.2, X1.6.2.m2, X1.6.2.m1, X1.6.1, X1.6.1.m1, X1.5.1, X1.3, X1.1 |
+| **L0.2** The widest knowledge | 266 lines | 156 | 89 | 21 | 210 | V3, X1.12, X1.11, X1.10, X1.9.2, X1.6.2, X1.6.2.m2, X1.6.2.m1, X1.6.1, X1.6.1.m1, X1.5.1, X1.3, X1.1, A8 |
 | **L0.3** Its behaviour fitted to each person | 113 lines | 80 | 29 | 4 | 64 | P2, P2.6, P2.5, P2.5.1, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P4.1.1, P8 |
 | **L0.4** People want to keep using it | 63 lines | 53 | 8 | 2 | 42 | R1, R1.m1, R1.3, R1.2, R1.1, R5, R5.4, R5.2, R5.1, R6, K1, R4, R7.1, R8 |
 
@@ -55,7 +55,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **L1.8** A person's first five minutes succeed with no help | 3 lines | 2 | 1 | 0 | 0 | R4, R13 |
 | **L1.9** The cost of one hour of BDF for one person is known and can be paid from grants | 7 lines | 5 | 0 | 2 | 2 | O3, O1, O2, B9 |
 | **L1.10** The law of the first countries allows it: children, machines that befriend, privacy, music | 27 lines | 20 | 5 | 2 | 10 | C1, C1.m3, C1.m2, C1.m1, C3, C3.m1, C5, C8, C10, C10.m3, C10.m2, C12, D6 |
-| **L1.11** The library is locked in: enough dances stand ready on every line | 57 lines | 26 | 26 | 5 | 83 | X1.12, X1.11, X1.10, X1.9, X1.9.2, X1.6.2, X1.6.2.m2, X1.6.2.m1, X1.6.1, X1.6.1.m1, X1.5.1, X1.3, X1.1, X14.2 |
+| **L1.11** The library is locked in: enough dances stand ready on every line | 59 lines | 27 | 27 | 5 | 91 | X1.12, X1.11, X1.10, X1.9.2, X1.6.2, X1.6.2.m2, X1.6.2.m1, X1.6.1, X1.6.1.m1, X1.5.1, X1.3, X1.1, X14.2 |
 | **L1.12** A written test says when the gate is open, and who decides | 18 lines | 18 | 0 | 0 | 4 | T12, T12.m2, T12.m1 |
 | **L1.13** Reachable by as many people as possible around the world (the owner, 7 December) | 8 lines | 4 | 2 | 2 | 1 | D7, O1 |
 | **L1.14** The body that launches exists: a legal form, names free to use, the few people a launch cannot do without | 5 lines | 5 | 0 | 0 | 3 | O8, O9, O10, K5 |
@@ -76,10 +76,10 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **T12** The examination: a bank of conversations that any future BDF must pass before it meets a person | nothing | 6: L0.1, L0.2, L0.4, L1.1, L1.3, L1.12 | 7 | 5 |
 | **X1.3** A second source is found for the dances researched from one text: 465 published dances have nothing to be read against | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 3 | 0 |
 | **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 2 | 0 |
-| **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 2 | 2 |
 | **X1.6.1** Every fact taken from a source keeps where, when, among whom and of which variant of the dance it is said | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 1 | 1 |
 | **X1.5.1** Every statement is traced to who first said or saw it: the earliest source that can be named, and the sources that only repeat it | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 0 | 0 |
 | **X1.6.2** Every fact keeps its kind: something seen, a reading of what was seen, a claim about the past, or a convention of teaching | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 0 | 2 |
+| **X1.9.2** A 'same' is worth what it is above the control: how often the reader says 'same' of one dance's text beside another dance's, by subject | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 0 | 0 |
 | **X1.10** A source that says otherwise is told apart: a mistake, a copy gone wrong, or another community's way of the same dance | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 0 | 0 |
 | **X1.11** What one good witness alone says is kept and shown with its grade: a gate of two witnesses takes out the least documented dances | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 0 | 0 |
 | **X1.12** The library's own words found again elsewhere are an echo, not a witness: its published sentences are known and matched | nothing | 6: L0.1, L0.2, L0.3, L1.7, L1.11, L1.12 | 0 | 0 |
@@ -137,7 +137,7 @@ The night feeds 360 lines (counted by the machine and standing at least in part)
 | **W** The worlds | 37 | 70% | 8 | 0 |
 | **P** The person | 97 | 69% | 21 | 2 |
 | **D** Devices and platforms | 17 | 65% | 2 | 1 |
-| **X** Truth | 146 | 64% | 15 | 16 |
+| **X** Truth | 148 | 64% | 15 | 17 |
 | **N** The machine | 174 | 63% | 51 | 9 |
 | **M** The music school | 90 | 57% | 33 | 0 |
 | **A** The library | 99 | 46% | 17 | 5 |
@@ -179,10 +179,11 @@ Lines written by hand that are said to work, or to work in part, where nothing i
 - **L.months.10** What takes months: The names and the body: whether "Dance Atlas" and "BDF" are free to use, and the legal form. Not started
 - **L.months.11** What takes months: People: a first circle that tries it and a community take months to gather, and by rule nothing gathers them now
 
-### Ties that can be judged today (144; the first 12)
+### Ties that can be judged today (146; the first 12)
 
 Both ends exist at least in part and nobody wrote what makes the tie hold or why it does not fit. A session, not the machine, writes that.
 
+- **X1.8 ↔ X1.9.** A second kind of witness had not read the first: the reader of a film or of a lesson is not told what the profile says before it writes down what it sees and hears ↔ What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control
 - **X1.9.1 ↔ X1.2.** A hundred pairs with known answers, judged by eye first: the reader of pairs is measured on them before it runs on the rest ↔ The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py)
 - **L1.1.2 ↔ D1.** A figure at full height standing in the room, seen with both eyes. By geometry a figure of 1.75 metres needs about 45 degrees of height from two metres. Read 13 December 2026: see-through glasses of 51 and of 70 degrees are on sale, and a pair of 70 degrees that shows the room through cameras is set for spring 2027 ↔ The list of devices and what each can do today, kept current
 - **L1.12.8.1 ↔ D1.** The watch that says 'now': by search, at every session, against the list of what a platform must be able to do (L1.1.1 to L1.1.11) ↔ The list of devices and what each can do today, kept current
@@ -193,18 +194,17 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 - **P2.2 ↔ M1.** What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ↔ The music a dance is danced to, by its own name, with two witnesses
 - **P14 ↔ X1.** The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December) ↔ Nothing is put before a person on one witness (rule 12)
 - **X1.2 ↔ A2.** The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py) ↔ Dances researched
-- **F8.1.1 ↔ X1.** The newest studies on the eight subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them ↔ Nothing is put before a person on one witness (rule 12)
-- **P2.2 ↔ P1.** What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ↔ The map of needs: what a person may ask for, and the dances that answer
+- **X1.9 ↔ A11.20.** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control ↔ The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares them (the first step of the plan of 30 November: 'count what we have ... it shows where every dance is thin')
 
 ## The picture on 2026-12-21
 
-- **1274 lines**: 570 written by hand, 697 counted by the machine, 7 proposed by the machine and confirmed by a second model. The list has not grown since 2026-12-20.
-- **729 do not work, 442 work in part, 103 work.** By state: nightly 72, kept 31, partial 442, unknown 103, nothing 364, paper 95, gap 167.
-- **691 questions nobody has answered** are written on the lines by sessions; 67 more were asked by the machine.
-- **The list works on itself:** 12 nights so far, the last on 2026-12-20; 40 lines gone over, 9 documents read, 21 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 84 lines moved up, 14 fell back, 291 are new, 9 are gone.
-- **Ties: 1093 declared. 12 hold, with what made them hold. 38 do not fit. 1043 are open.** In 351 of the open ones a line is ahead of the line it needs. 87 lines written by hand are tied to nothing.
+- **1276 lines**: 570 written by hand, 699 counted by the machine, 7 proposed by the machine and confirmed by a second model. The list grew by 2 since 2026-12-20.
+- **730 do not work, 443 work in part, 103 work.** By state: nightly 72, kept 31, partial 443, unknown 103, nothing 363, paper 95, gap 169.
+- **705 questions nobody has answered** are written on the lines by sessions; 67 more were asked by the machine.
+- **The list works on itself:** 12 nights so far, the last on 2026-12-20; 40 lines gone over, 9 documents read, 21 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 85 lines moved up, 14 fell back, 293 are new, 9 are gone.
+- **Ties: 1093 declared. 12 hold, with what made them hold. 38 do not fit. 1043 are open.** In 350 of the open ones a line is ahead of the line it needs. 87 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
-- **765 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 374 are still one line; 98 say nothing of what is not understood.
+- **767 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 374 are still one line; 98 say nothing of what is not understood.
 - **Documents: 36 in the repository; 9 read for this list, 19 never read for it, 8 made by the machine.** Outside the repository 3 were never read for it.
 - **From outside: of the watch's 14 subjects, 0 were answered by a search of the web, 8 are read in studies, and no open index answers 6.** 22 readings of studies are kept, bearing on 14 lines: 1 speak against a line, 0 are about something the list lacks.
 - **Forecasts: 11 made, 0 due.** The next comes due on 2027-02-20.
@@ -218,7 +218,7 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 | **B** The mentor's body | 19 | 14 | 18 (95%) | 1 | 0 | 9 | 0 |
 | **E** The mentor's eyes and ears | 16 | 11 | 15 (94%) | 1 | 0 | 9 | 0 |
 | **K** Community | 22 | 13 | 19 (86%) | 3 | 0 | 10 | 0 |
-| **L** The launch: the stage at which we go to market | 102 | 86 | 88 (86%) | 13 | 1 | 103 | 0 |
+| **L** The launch: the stage at which we go to market | 102 | 86 | 88 (86%) | 13 | 1 | 105 | 0 |
 | **R** Returning: boredom, the feed, staying | 36 | 28 | 30 (83%) | 4 | 2 | 35 | 0 |
 | **C** Care and law | 29 | 19 | 22 (76%) | 5 | 2 | 11 | 0 |
 | **V** The movement: the dance itself | 29 | 17 | 22 (76%) | 6 | 1 | 7 | 0 |
@@ -226,8 +226,8 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 | **W** The worlds | 37 | 16 | 26 (70%) | 8 | 3 | 7 | 0 |
 | **P** The person | 97 | 38 | 67 (69%) | 27 | 3 | 51 | 0 |
 | **D** Devices and platforms | 17 | 12 | 11 (65%) | 4 | 2 | 9 | 0 |
-| **X** Truth | 146 | 85 | 93 (64%) | 48 | 5 | 191 | 0 |
-| **N** The machine | 174 | 18 | 110 (63%) | 30 | 34 | 30 | 0 |
+| **X** Truth | 148 | 85 | 94 (64%) | 49 | 5 | 201 | 0 |
+| **N** The machine | 174 | 18 | 110 (63%) | 30 | 34 | 32 | 0 |
 | **M** The music school | 90 | 25 | 51 (57%) | 37 | 2 | 6 | 0 |
 | **A** The library | 99 | 76 | 46 (46%) | 39 | 14 | 95 | 0 |
 | **O** Money and organisation | 50 | 46 | 15 (30%) | 9 | 26 | 27 | 0 |
@@ -291,7 +291,7 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 
 Every other tie is open: 1043 of them. A tie is not taken to hold because both of its ends look well.
 
-### A line ahead of the line it needs (351)
+### A line ahead of the line it needs (350)
 
 - **D1** (partial) needs **L1.1** (nothing): The list of devices and what each can do today, kept current ← A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping
 - **L1.1.1** (partial) needs **L1.12.5** (nothing): Talk answered at the speed of talk, in the person's language, that can be interrupted and can speak first. Read 13 December 2026: a platform open to any developer answers in about four tenths of a second, in 70 languages, and can be interrupted; speaking first is a preview ← It answers: so responsive that the person feels they are travelling the world through it
@@ -380,8 +380,7 @@ Every other tie is open: 1043 of them. A tie is not taken to hold because both o
 - **A11.7** (partial) needs **X1.6** (paper): Research beyond medicine: ethnochoreology, dance history, theses ← Every bit that speaks of a dance is gathered from every open place, however small, and kept as a witness to be cross-referenced: a big picture built from crumbs (the owner, 17 December, 15:10)
 - **X1.5** (partial) needs **X1.7** (paper): Whether two sources depend on each other is known: a book the encyclopedia drew on, or one that drew on it, is one witness ← How a full picture is built from crumbs and made sure of is itself studied: what the field knows, what our own runs and measures show, and the method the machine follows, written down (the owner, 17 December, 16:50: 'this research, to understand how this is done, seems critical')
 - **X1.8** (partial) needs **X6** (nothing): A second kind of witness had not read the first: the reader of a film or of a lesson is not told what the profile says before it writes down what it sees and hears ← Two readers that share one mistake: every model that reads and writes is of one family
-- **X1.8** (partial) needs **X1.9** (nothing): A second kind of witness had not read the first: the reader of a film or of a lesson is not told what the profile says before it writes down what it sees and hears ← What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control
-- **A11.20** (partial) needs **X1.9** (nothing): The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares them (the first step of the plan of 30 November: 'count what we have ... it shows where every dance is thin') ← What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control
+- **X1.9** (partial) needs **X7** (paper): What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control ← Every statement a learner acts on carries a grade from the sources that hold it (the package)
 - **P2.2** (partial) needs **R1.m1** (nothing): What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart ← What is offered next: chosen from what the person has just done, without their asking
 - **E7** (partial) needs **T6.m1** (nothing): When to say it: during the move or after ← The moment BDF begins to speak while music plays: on which beat, over which part of the music
 - **L1.1.1** (partial) needs **T6.m2** (nothing): Talk answered at the speed of talk, in the person's language, that can be interrupted and can speak first. Read 13 December 2026: a platform open to any developer answers in about four tenths of a second, in 70 languages, and can be interrupted; speaking first is a preview ← Being interrupted: BDF hears that the person has begun to speak, and stops
@@ -647,6 +646,9 @@ Every other tie is open: 1043 of them. A tie is not taken to hold because both o
 
 ## What moved (the newest first)
 
+- 2026-12-21 · **N.hole.J41** is new (by what the machine counts). "Held by a second kind of source" was given to agreements that fit any dance.
+- 2026-12-21 · **N.hole.J40** is new (by what the machine counts). The night could have stopped itself over a page made for sessions.
+- 2026-12-21 · **X1.9** moved up: nothing → partial. What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control
 - 2026-12-20 · **X1.6.2.m2** is new (by the machine's proposal). A standard tag for every piece of knowledge indicating its source type.
 - 2026-12-20 · **X1.6.2.m1** is new (by the machine's proposal). A clear boundary between what is observed, what is interpreted, and what is conventional rule.
 - 2026-12-20 · **X1.6.1.m1** is new (by the machine's proposal). Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
@@ -704,9 +706,6 @@ Every other tie is open: 1043 of them. A tie is not taken to hold because both o
 - 2026-12-19 · **N.stage.outside** moved up: unknown → partial. The night's stage: outside
 - 2026-12-19 · **N.stage.places** fell back: nightly → partial. The night's stage: places
 - 2026-12-19 · **P6.3** is new (by a session). A learner who does not see: every move told in words alone (where the weight is, which way the body faces), a home place in the room to come back to, and the count by sound and by touch
-- 2026-12-19 · **P6.2** is new (by a session). BDF's words for a learner who does not hear: all of it as text, and sign languages, which are languages of their own in each country
-- 2026-12-19 · **P6.1** is new (by a session). The beat for a learner who does not hear: by sight (a pulse shown, the figure's own bounce) and by touch (a phone or a watch that taps the count); every signal of the lesson given without sound
-- 2026-12-19 · **P5.1** is new (by a session). A dancer who uses a wheelchair: the chair's own moves are the steps (the roll, the turn, the tilt), the room a turn needs, and which dances have a wheelchair form of their own
 
 ## What the watch read outside (22 readings of studies; the newest first)
 
@@ -973,7 +972,7 @@ Each is one model's reading of one abstract, checked against it by a second mode
 
 ### L. The launch: the stage at which we go to market
 
-The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps. *102 lines: 88 do not work, 13 in part, 1 work; 103 questions.*
+The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps. *102 lines: 88 do not work, 13 in part, 1 work; 105 questions.*
 
 - [ ] **L0** The product, as the owner defined it on 13 December: the best teacher, with the widest knowledge, able to fit its behaviour to each person, in a product people want to keep using — *nothing*
   - ? Each of the four is a claim about people. Nothing held is evidence for any of them with a real person.
@@ -1199,6 +1198,8 @@ The owner, 13 December: the stage that matters is the one where the experience i
     - ? Which reading goes first is decided by which stage a session happened to build first, not by what the launch rests on.
     - ? 20 December: seen in a run. Twenty-two hours after a day's free questions began, one of the two cheap readers had used all 500 of its own. The reader of pairs needs both, so it stands at the start of the night and its sixty questions come before the others'. Which stage has fewer at the end of a night because of it is not measured.
     - ? 21 December: not only the number of questions. The two cheap readers are seldom both free at one hour: one night a day's questions were used up, the next the other model answered 'overloaded'. A stage that needs two of them in a row has to keep what each gives and come back for the rest.
+    - ? 21 December, counted from the run records: the nights of 16 to 20 December asked 531 to 767 questions in all (this list said 770 to 950). After the night of 767 the model that stands first had fewer than 25 of its 500 left; the other is asked far less. A reading by two needs both: the first model's day is the wall, and the other stages use it first. From this day each stage's record says which model answered. The schedule says 09:20 UTC; the nights began between 15:02 and 19:30 UTC.
+    - ? The reader's batches are counted by the day of the free questions (it begins at 08:00 UTC), the examination is not counted against them, and it asks no faster than twelve batches a minute. Before this a sitting by hand in the morning used up the batches of the night to come.
     - with: O4, A16.2, X10.5
   - 12 lines counted by the machine (ledger): 12 do not work, 0 in part, 0 work. Those that do not: months 1; months 2; months 3; months 4; months 5; months 6; months 7; months 8; months 9; months 10; months 11; months 12.
 - [ ] **L7** The day of activation: every ready profile is given to the agent at once — *nothing*
@@ -2105,7 +2106,7 @@ Why a bored person turns to BDF and not to short videos, and comes back. *36 lin
 
 ### X. Truth
 
-How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *146 lines: 93 do not work, 48 in part, 5 work; 191 questions.*
+How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *148 lines: 94 do not work, 49 in part, 5 work; 201 questions.*
 
 - [~] **X1** Nothing is put before a person on one witness (rule 12) — *partial*
   - ? Held by two witnesses on 17 December: how 114 dances are counted, the tempo of 23, and the songs and performers two catalogues name. Not held: any of the 8,371 statements the profiles make in words (X1.1).
@@ -2186,13 +2187,15 @@ How anything said to a person is made true: witnesses, identity, sources, and th
     - ? A reader given only the name still knows the name. For a famous dance it may write down what it knows and not what it sees. Not tested: the same film shown under another dance's name.
     - ? 19 December: the outside mind names it first among what the method lacks: take what a source says before the reader has seen the profile. Built for films on 17 December; the reader of a lesson is still told.
     - with: X2, X6, X1.9
-  - [ ] **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control — *nothing*
+  - [~] **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control — *partial*
     - ? Counted on 17 December (public/catalog/dossier.json): for the 1,258 published dances, two kinds of source or more speak of the same subject 2,651 times, and nothing compares them 2,608 times. What is compared: two teachers' counts for 134 dances and the written tempo beside the measured one for 42.
     - ? Measured the same day: a comparison by fixed words is too loose to be one. The written formation and the film's named the same kind of formation for 82 of 100 dances, and for 55 of 100 when each profile was set beside another dance's film; for instruments 59 against 23. So the join is a reader's work, and its control is a pair that should not agree.
     - ? Only films read with the name alone can enter (X1.8). What a picture shows is written down nowhere, so pictures cannot enter at all.
     - ? 20 December: the reader is built (pipeline/pairs.py, stage `pairs`, before `dossier` every night). 3,677 pairs lie side by side in 686 dances, on nine subjects whose two sides are prose; 1,203 of them in the 206 ready dances, which are read first. Two models read each pair without the dance's name; a rule checks the words each copies; a pair whose answer is known and a control from another dance sit in every batch. It reads nothing of the library until it has passed the examination (X1.9.1).
     - ? Not read by this reader: the count, the tempo and the songs (compared by rule elsewhere), a picture (nothing it shows is written down), and a film whose reader had been told what the profile says.
     - ? Both models are small, free and of one maker (X6, X15.10): the examination and the known pair of every batch are what is known of the mistakes they share.
+    - ? 21 December: the first 42 pairs of the library were read (six dances), and every 'same' and 'otherwise' among them read by eye. Of 20 'same', 17 are right and 3 are weak: a profile that lists solo, pair or group beside a film of a group; words copied from the two sides that do not say one thing. The one 'otherwise' is wrong (X1.10). At thirty batches a day the 1,203 pairs of the ready dances take ten days.
+    - ? The slot 'dress' sets the profile's field on costume and setting beside what the film's dancers wear. Where that field speaks only of the setting (argentine-tango), the pair can only come out apart. The slot 'occasion' sets the profile's meaning beside the room a film was shot in.
     - with: X1.8, X7, A11.20
     - [~] **X1.9.1** A hundred pairs with known answers, judged by eye first: the reader of pairs is measured on them before it runs on the rest — *partial*
       - ? Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.
@@ -2206,16 +2209,22 @@ How anything said to a person is made true: witnesses, identity, sources, and th
       - ? 20 December, the first run (atlas_daily 141): not answered in full. One of the two models had no free questions left; the other read the hundred pairs alone: 4 false yes in 52, 2 false no in 87, 30 of 44 'same' found, all 11 conflicts found. One small model alone is past the mark for false yes. What two together make is not known: the night takes the examination again, at its start.
       - ? 20 December, afternoon: the question has a second version, written from the first model's misses (a clear 'same' called 'apart'; 'rows' beside 'one row' called a conflict). It has not been examined: the owner's browser closed before the day's free questions returned, and the night takes the examination by itself, at its start. Until it passes, nothing of the library is read.
       - ? 21 December: the night did not finish it either (one model answered 'overloaded'). On the 27 pairs both models read, with the second version of the question: no false yes in 13, no false no in 24, 10 of 13 'same' found, 3 of 3 conflicts. Too few to say it passes. From this day the examination is taken in sittings and every reading is kept; the stage sits twice in a night.
+      - ? 21 December, 03:20 UTC: answered in full by two models at one sitting, and passed. Together: no false yes in 52, no false no in 87, 31 of 44 'same' found, 9 of 11 conflicts found. Alone, one model gave 1 false yes and the other 1 false no. The first reading of the library the same hour showed two kinds of mistake that no pair of the examination holds: 'the dance includes X' beside a film without X called a conflict, and a list that leaves nothing out called confirmed. The mind that wrote the question wrote the examination.
+      - ? 21 December, the third version of the question: the examination has 104 pairs (four added of the two kinds the library showed) and a weight judged by eye on 38 of the 48 pairs where 'same' may be said. The 'same' that have to be found are the 26 not judged general. Not examined yet by the two models.
       - with: X1.2, X6
     - [ ] **X1.9.2** A 'same' is worth what it is above the control: how often the reader says 'same' of one dance's text beside another dance's, by subject — *nothing*
       - ? By eye, 20 December: of ten pairs made of one dance's written text and a NEIGHBOURING dance's film, five are 'same' by what the two texts say (dress, an accordion, a line of dancers moving sideways). A 'same' between a text and one film does not tell a dance from its neighbours.
       - ? Every batch of the night holds one such pair from another dance chosen by a hash, not from a neighbour: it gives the rate for any two dances. The rate between neighbours is higher and nothing measures it.
       - ? Not built: the grade in the small ready file does not yet say what a 'held' is worth on each subject.
+      - ? 21 December: the first ten controls, rebuilt from the library and read by eye. Three came out 'same': on steps 2 of 6 (two dances whose texts both say walking steps, or stepping to the side) and on posture 1 of 1 (one dance's 'upright, soft knees, weight transfers' beside a film of another: the same words). On partnering the control came out 'otherwise', rightly. A 'same' in general words fits another dance one time in three on steps. The record keeps the counts of the controls, not the pairs themselves.
+      - ? 21 December, built in part (J41): the reader gives every 'same' a weight, and one that is not specific for both readers is written 'general', graded 'general' in the small ready file and not counted as held. The controls are kept with their words. Not built: a specific thing that neighbouring dances share (a region's dress) is still 'held'; nothing sets a pair that came out 'same' beside a neighbour's film.
       - with: X2, X7.1
   - [ ] **X1.10** A source that says otherwise is told apart: a mistake, a copy gone wrong, or another community's way of the same dance — *nothing*
     - ? Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.
     - ? The night counts 'a source says otherwise' as one figure (21 on 19 December). Two communities may dance the dance of one name differently, and both are right.
     - ? 20 December: where the reader of pairs says 'otherwise' the dossier lists the subject under the dance (`a_second_kind_says_otherwise`) for a session to look at. Nothing tells the three apart yet.
+    - ? 21 December: the first 'otherwise' the reader gave in the library is none of the three. The profile says the dance includes lifts and partner tricks; the one film shows a group whose dancers do not touch. One film does not show all a dance has. The question has to say so, and the examination has to hold such pairs.
+    - ? 21 December: the third version of the question says that 'the dance includes X' beside one film without X is 'apart'. Two such pairs are in the examination.
     - ? (the machine asks) How does the system automatically detect when two different community dance styles share a common ancestor?
     - ? (the machine asks) What specific criteria distinguish a corrupted dance record from a legitimate local adaptation?
     - with: X1.6.1, A15
@@ -2233,14 +2242,7 @@ How anything said to a person is made true: witnesses, identity, sources, and th
     - with: X1.5, X1.2
   - [~] **X.board.by_rule** Cross-reference by rule: how teachers count, and how fast the music is — *partial*; the board: level 2; built 7 December (rule 12): 70 dances counted the same by two teachers; 16 tempos held by the research and a measure; the dissent is named
   - [ ] **T.drill.cross_checked** The mentor says only what sources that do not depend on each other agree on — *nothing*; 0 of 221 dances on the starting line; 0 of 1086 that may be taught; waits for the cross-reference machine (the package)
-  - [ ] **N.hole.J32** A rate of quotes found read as certainty. — *gap*; a named gap of the register (VULNERABILITIES.md, J32)
-  - [ ] **N.hole.J33** The witness had read the statement. — *gap*; a named gap of the register (VULNERABILITIES.md, J33)
-  - [ ] **N.hole.J34** Nobody had judged what the chairs named. — *gap*; a named gap of the register (VULNERABILITIES.md, J34)
-  - [ ] **N.hole.J35** A word for "in" counted as a word for dancing. — *gap*; a named gap of the register (VULNERABILITIES.md, J35)
-  - [ ] **N.hole.J36** No map of the places. — *gap*; a named gap of the register (VULNERABILITIES.md, J36)
-  - [ ] **N.hole.J37** Built on a service that had been retired. — *gap*; a named gap of the register (VULNERABILITIES.md, J37)
-  - [ ] **N.hole.J38** A request was sent to the owner unprepared. — *gap*; a named gap of the register (VULNERABILITIES.md, J38)
-  - [ ] **N.hole.J39** The reader of pairs stood late in the night, where one of its two models has no questions left; and its record could not be read. — *gap*; a named gap of the register (VULNERABILITIES.md, J39)
+  - 10 lines counted by the machine (hole): 10 do not work, 0 in part, 0 work. Those that do not: J32; J33; J34; J35; J36; J37; J38; J39; J40; J41.
 - [ ] **X10** This list itself: that it grows, that every line is gone over, that it does not flatter — *paper*
   - ? It was written in one sitting by one model. What is not on it because that model cannot see it?
   - [~] **X10.1** The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven' — *partial*
@@ -2449,6 +2451,8 @@ How anything said to a person is made true: witnesses, identity, sources, and th
 - [ ] **X7** Every statement a learner acts on carries a grade from the sources that hold it (the package) — *paper*
   - ? 17 December: a grade exists from that day for the statements that were read (crossref.json, 'said': held, said too by the same encyclopedia, a source says otherwise). The dance's own file and the mentor's bundle do not carry it.
   - ? 20 December: the small ready file says, subject by subject, what stands behind what it states (pipeline/bundle.py, `grades_of`): held (two kinds of source say the same), otherwise (a second kind says otherwise), read (set side by side, neither confirms the other), not_compared, one (one kind speaks). It grades subjects, not each statement, and one kind of grade only: true of the dance (X7.1). No night has written one yet.
+  - ? 21 December: a run wrote grades from the reader of pairs for the first time. 78 of 221 small files have a subject two kinds of source hold (74 the night before). One small file (acro-dance, partnering) says a second kind says otherwise, and that is wrong (X1.10): it stands in the published file until that pair is read again.
+  - ? 21 December: a sixth grade, 'general': two kinds agree in words that fit many dances. It is not counted where the road counts files in which a second kind holds something.
   - with: X1
   - [ ] **X7.1** A grade is of one kind: true of the dance, teaches well, may be taught, safe for a body; each has its own witnesses — *nothing*
     - ? Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.
@@ -2664,9 +2668,10 @@ Grants and no investors, costs, continuity, the handover from one AI to the next
 
 ### N. The machine
 
-The nightly work, its engines, its window, its records. *174 lines: 110 do not work, 30 in part, 34 work; 30 questions.*
+The nightly work, its engines, its window, its records. *174 lines: 110 do not work, 30 in part, 34 work; 32 questions.*
 
 - [~] **N1** The night runs by itself; a failure is seen and said — *partial*
+  - ? 21 December: the night's first step is the self-test. Every test in it is a way for the night to stop itself: one of them measured a page that the night itself makes longer (J40). The list's other tests were gone over that day: they measure what only a session adds (stages, holes, open items, documents). The tests of the other stages were not gone over for the same fault.
   - [~] **N1.1** The record of runs holds real runs and nothing else — *partial*
     - ? Until 13 December the tests wrote their own runs into it: 48 of 400 records that day, 8 with errors. The suite now puts the record back as it was. To be confirmed by the first run after the merge and by the first scheduled night.
     - ? Which other record can a test write into? Only this one was looked at.
@@ -2711,6 +2716,7 @@ The nightly work, its engines, its window, its records. *174 lines: 110 do not w
     - ? Its length is counted every night against a limit a session chose (80,000 characters). When the list passes it, the page or the limit has to change: nothing does that by itself.
     - ? Whether another AI, given the repository, reads it in full is not known: the instructions say so, and nothing checks.
     - ? 19 December: the page passed its limit twice in one day. A line is given by its first 140 characters. At about twenty lines a session it will pass again within a few sessions: what stands on the page has to change, not the length of a line.
+    - ? 21 December: the limit was held by a test the night runs before anything else, and two parts of the page grew every night by the machine's own hand: a few more proposed lines would have stopped every night (J40). Those parts are bounded now and lines that work side by side are given on one line: 76,070 characters. Only a session's own lines make the page longer. At about twenty lines a session it is at its limit again in a few sessions.
     - with: O7, X10, N14, N11.3
   - [ ] **N.hole.J7** Nothing limits what a new session has to read before it can think. — *gap*; a named gap of the register (VULNERABILITIES.md, J7)
 - [~] **N11** This list is seen on every platform: the repository, the project's notes, the site — *partial*

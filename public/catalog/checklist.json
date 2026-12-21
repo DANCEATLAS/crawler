@@ -61,19 +61,18 @@
     "id": "L0.2",
     "says": "The widest knowledge",
     "state": "partial",
-    "rests_on": 264,
+    "rests_on": 266,
     "work": 21,
-    "partly": 88,
-    "do_not": 155,
+    "partly": 89,
+    "do_not": 156,
     "by_hand": 137,
-    "by_hand_that_do_not_work": 84,
-    "questions": 200,
+    "by_hand_that_do_not_work": 83,
+    "questions": 210,
     "weakest": [
      "V3",
      "X1.12",
      "X1.11",
      "X1.10",
-     "X1.9",
      "X1.9.2",
      "X1.6.2",
      "X1.6.2.m2",
@@ -82,7 +81,8 @@
      "X1.6.1.m1",
      "X1.5.1",
      "X1.3",
-     "X1.1"
+     "X1.1",
+     "A8"
     ]
    },
    {
@@ -366,18 +366,17 @@
     "id": "L1.11",
     "says": "The library is locked in: enough dances stand ready on every line",
     "state": "partial",
-    "rests_on": 57,
+    "rests_on": 59,
     "work": 5,
-    "partly": 26,
-    "do_not": 26,
+    "partly": 27,
+    "do_not": 27,
     "by_hand": 42,
-    "by_hand_that_do_not_work": 16,
-    "questions": 83,
+    "by_hand_that_do_not_work": 15,
+    "questions": 91,
     "weakest": [
      "X1.12",
      "X1.11",
      "X1.10",
-     "X1.9",
      "X1.9.2",
      "X1.6.2",
      "X1.6.2.m2",
@@ -444,26 +443,26 @@
   ]
  },
  "picture": {
-  "lines": 1274,
+  "lines": 1276,
   "written_by_hand": 570,
-  "counted_by_the_machine": 697,
+  "counted_by_the_machine": 699,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 7,
   "by_state": {
    "nightly": 72,
    "proven": 0,
    "kept": 31,
-   "partial": 442,
+   "partial": 443,
    "unknown": 103,
-   "nothing": 364,
+   "nothing": 363,
    "paper": 95,
-   "gap": 167
+   "gap": 169
   },
   "work": 103,
-  "partly": 442,
-  "do_not_work": 729,
-  "questions_nobody_has_answered": 691,
+  "partly": 443,
+  "do_not_work": 730,
+  "questions_nobody_has_answered": 705,
   "questions_asked_by_the_machine": 67,
-  "never_gone_over_by_a_session": 765,
+  "never_gone_over_by_a_session": 767,
   "gone_over_more_than_30_days_ago": 0,
   "still_one_line": 374,
   "say_nothing_of_what_is_not_understood": 98,
@@ -472,8 +471,8 @@
    "hold_with_what_made_them_hold": 12,
    "do_not_fit": 38,
    "open": 1043,
-   "a_line_ahead_of_the_line_it_needs": 351,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 144,
+   "a_line_ahead_of_the_line_it_needs": 350,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 146,
    "lines_by_hand_tied_to_nothing": 87,
    "do_not_fit_proposed_by_the_machine": 1
   },
@@ -513,9 +512,9 @@
    "lines_a_reading_bears_on": 14
   },
   "moved_in_the_last_7_days": {
-   "better": 84,
+   "better": 85,
    "worse": 14,
-   "new": 291,
+   "new": 293,
    "gone": 9
   },
   "shield": {
@@ -534,12 +533,12 @@
    "least_ready_part_of_the_world": "Africa",
    "its_share_ready": 0.062,
    "long_lead_items_not_begun": 6,
-   "ties_that_can_be_judged_today": 144
+   "ties_that_can_be_judged_today": 146
   },
-  "grew_by": 0,
+  "grew_by": 2,
   "since": "2026-12-20",
-  "last_grew_on": "2026-12-20",
-  "days_since_it_grew": 1
+  "last_grew_on": "2026-12-21",
+  "days_since_it_grew": 0
  },
  "shield": {
   "what_this_is": "Where the work leans, read from the list's own records every night (pipeline/shield.py). A number here is a question to a session, never a verdict.",
@@ -684,23 +683,6 @@
      "questions_on_it": 4
     },
     {
-     "id": "X1.9",
-     "says": "What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control",
-     "state": "nothing",
-     "the_launch_rests_on_it_in": 6,
-     "which": [
-      "L0.1",
-      "L0.2",
-      "L0.3",
-      "L1.7",
-      "L1.11",
-      "L1.12"
-     ],
-     "lines_that_need_it": 2,
-     "lines_under_it": 2,
-     "questions_on_it": 6
-    },
-    {
      "id": "X1.6.1",
      "says": "Every fact taken from a source keeps where, when, among whom and of which variant of the dance it is said",
      "state": "nothing",
@@ -752,6 +734,23 @@
      "questions_on_it": 2
     },
     {
+     "id": "X1.9.2",
+     "says": "A 'same' is worth what it is above the control: how often the reader says 'same' of one dance's text beside another dance's, by subject",
+     "state": "nothing",
+     "the_launch_rests_on_it_in": 6,
+     "which": [
+      "L0.1",
+      "L0.2",
+      "L0.3",
+      "L1.7",
+      "L1.11",
+      "L1.12"
+     ],
+     "lines_that_need_it": 0,
+     "lines_under_it": 0,
+     "questions_on_it": 5
+    },
+    {
      "id": "X1.10",
      "says": "A source that says otherwise is told apart: a mistake, a copy gone wrong, or another community's way of the same dance",
      "state": "nothing",
@@ -766,7 +765,7 @@
      ],
      "lines_that_need_it": 0,
      "lines_under_it": 0,
-     "questions_on_it": 3
+     "questions_on_it": 5
     },
     {
      "id": "X1.11",
@@ -1570,10 +1569,10 @@
     {
      "id": "X",
      "name": "Truth",
-     "lines": 146,
-     "do_not_work": 93,
+     "lines": 148,
+     "do_not_work": 94,
      "fed_by_the_night": 15,
-     "rose_in_30_days": 16,
+     "rose_in_30_days": 17,
      "share_that_does_not_work": 0.64
     },
     {
@@ -1850,8 +1849,18 @@
    ]
   },
   "ties_to_judge_first": {
-   "can_be_judged_today": 144,
+   "can_be_judged_today": 146,
    "first": [
+    {
+     "between": [
+      "X1.8",
+      "X1.9"
+     ],
+     "says": [
+      "A second kind of witness had not read the first: the reader of a film or of a lesson is not told what the profile says before it writes down what it sees and hears",
+      "What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control"
+     ]
+    },
     {
      "between": [
       "X1.9.1",
@@ -1954,22 +1963,12 @@
     },
     {
      "between": [
-      "F8.1.1",
-      "X1"
+      "X1.9",
+      "A11.20"
      ],
      "says": [
-      "The newest studies on the eight subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them",
-      "Nothing is put before a person on one witness (rule 12)"
-     ]
-    },
-    {
-     "between": [
-      "P2.2",
-      "P1"
-     ],
-     "says": [
-      "What is offered: the parts of the world and the regions in them; the kind of movement (from the hip, the feet, the shoulders); what the music is of (love, heroism); and whatever else tells the dances apart",
-      "The map of needs: what a person may ask for, and the dances that answer"
+      "What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control",
+      "The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares them (the first step of the plan of 30 November: 'count what we have ... it shows where every dance is thin')"
      ]
     }
    ]
@@ -2028,7 +2027,7 @@
    "work": 1,
    "partly": 13,
    "do_not": 88,
-   "questions": 103,
+   "questions": 105,
    "share_that_does_not_work": 0.86,
    "not_reached_from_the_launch": 0
   },
@@ -2135,12 +2134,12 @@
    "name": "Truth",
    "he": "אמת",
    "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 146,
+   "lines": 148,
    "by_hand": 85,
    "work": 5,
-   "partly": 48,
-   "do_not": 93,
-   "questions": 191,
+   "partly": 49,
+   "do_not": 94,
+   "questions": 201,
    "share_that_does_not_work": 0.64,
    "not_reached_from_the_launch": 0
   },
@@ -2154,7 +2153,7 @@
    "work": 34,
    "partly": 30,
    "do_not": 110,
-   "questions": 30,
+   "questions": 32,
    "share_that_does_not_work": 0.63,
    "not_reached_from_the_launch": 0
   },
@@ -7322,16 +7321,10 @@
     "whose_state_is": "nothing"
    },
    {
-    "line": "X1.8",
+    "line": "X1.9",
     "state": "partial",
-    "waits_for": "X1.9",
-    "whose_state_is": "nothing"
-   },
-   {
-    "line": "A11.20",
-    "state": "partial",
-    "waits_for": "X1.9",
-    "whose_state_is": "nothing"
+    "waits_for": "X7",
+    "whose_state_is": "paper"
    },
    {
     "line": "P2.2",
@@ -9012,6 +9005,14 @@
     "X2"
    ],
    [
+    "X1.8",
+    "X1.9"
+   ],
+   [
+    "X1.9",
+    "A11.20"
+   ],
+   [
     "L0.1",
     "T1"
    ],
@@ -9486,6 +9487,27 @@
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-21",
+   "id": "N.hole.J41",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-21",
+   "id": "N.hole.J40",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-21",
+   "id": "X1.9",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
   {
    "day": "2026-12-20",
    "id": "X1.6.2.m2",
@@ -10857,27 +10879,6 @@
    "how": "new",
    "to": "nothing",
    "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "F.watch.natural_behaviour_with_a_person",
-   "how": "new",
-   "to": "nothing",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "F1.7",
-   "how": "new",
-   "to": "paper",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-16",
-   "id": "N10.1",
-   "how": "new",
-   "to": "partial",
-   "by": "a session"
   }
  ],
  "forecasts": [
@@ -10995,7 +10996,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 765,
+  "never_gone_over_by_a_session": 767,
   "still_one_line": [
    "L1.1.1",
    "L1.1.2",
@@ -16633,8 +16634,11 @@
    "domain": "N",
    "text": "The night runs by itself; a failure is seen and said",
    "state": "partial",
+   "not_understood": [
+    "21 December: the night's first step is the self-test. Every test in it is a way for the night to stop itself: one of them measured a page that the night itself makes longer (J40). The list's other tests were gone over that day: they measure what only a session adds (stages, holes, open items, documents). The tests of the other stages were not gone over for the same fault."
+   ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-21"
   },
   {
    "id": "N1.1",
@@ -16762,7 +16766,8 @@
     "The page leaves out what is not understood about each line (CHECKLIST.md keeps it) and gives the lines the machine counts as counts. A session reads the longer copy for the part it works on. Whether that is enough to see what does not fit together is not known.",
     "Its length is counted every night against a limit a session chose (80,000 characters). When the list passes it, the page or the limit has to change: nothing does that by itself.",
     "Whether another AI, given the repository, reads it in full is not known: the instructions say so, and nothing checks.",
-    "19 December: the page passed its limit twice in one day. A line is given by its first 140 characters. At about twenty lines a session it will pass again within a few sessions: what stands on the page has to change, not the length of a line."
+    "19 December: the page passed its limit twice in one day. A line is given by its first 140 characters. At about twenty lines a session it will pass again within a few sessions: what stands on the page has to change, not the length of a line.",
+    "21 December: the limit was held by a test the night runs before anything else, and two parts of the page grew every night by the machine's own hand: a few more proposed lines would have stopped every night (J40). Those parts are bounded now and lines that work side by side are given on one line: 76,070 characters. Only a session's own lines make the page longer. At about twenty lines a session it is at its limit again in a few sessions."
    ],
    "with": [
     "O7",
@@ -16771,7 +16776,7 @@
     "N11.3"
    ],
    "added": "2026-12-16",
-   "examined": "2026-12-19"
+   "examined": "2026-12-21"
   },
   {
    "id": "N12",
@@ -20381,14 +20386,16 @@
    "parent": "X1",
    "domain": "X",
    "text": "What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control",
-   "state": "nothing",
+   "state": "partial",
    "not_understood": [
     "Counted on 17 December (public/catalog/dossier.json): for the 1,258 published dances, two kinds of source or more speak of the same subject 2,651 times, and nothing compares them 2,608 times. What is compared: two teachers' counts for 134 dances and the written tempo beside the measured one for 42.",
     "Measured the same day: a comparison by fixed words is too loose to be one. The written formation and the film's named the same kind of formation for 82 of 100 dances, and for 55 of 100 when each profile was set beside another dance's film; for instruments 59 against 23. So the join is a reader's work, and its control is a pair that should not agree.",
     "Only films read with the name alone can enter (X1.8). What a picture shows is written down nowhere, so pictures cannot enter at all.",
     "20 December: the reader is built (pipeline/pairs.py, stage `pairs`, before `dossier` every night). 3,677 pairs lie side by side in 686 dances, on nine subjects whose two sides are prose; 1,203 of them in the 206 ready dances, which are read first. Two models read each pair without the dance's name; a rule checks the words each copies; a pair whose answer is known and a control from another dance sit in every batch. It reads nothing of the library until it has passed the examination (X1.9.1).",
     "Not read by this reader: the count, the tempo and the songs (compared by rule elsewhere), a picture (nothing it shows is written down), and a film whose reader had been told what the profile says.",
-    "Both models are small, free and of one maker (X6, X15.10): the examination and the known pair of every batch are what is known of the mistakes they share."
+    "Both models are small, free and of one maker (X6, X15.10): the examination and the known pair of every batch are what is known of the mistakes they share.",
+    "21 December: the first 42 pairs of the library were read (six dances), and every 'same' and 'otherwise' among them read by eye. Of 20 'same', 17 are right and 3 are weak: a profile that lists solo, pair or group beside a film of a group; words copied from the two sides that do not say one thing. The one 'otherwise' is wrong (X1.10). At thirty batches a day the 1,203 pairs of the ready dances take ten days.",
+    "The slot 'dress' sets the profile's field on costume and setting beside what the film's dancers wear. Where that field speaks only of the setting (argentine-tango), the pair can only come out apart. The slot 'occasion' sets the profile's meaning beside the room a film was shot in."
    ],
    "with": [
     "X1.8",
@@ -20396,7 +20403,7 @@
     "A11.20"
    ],
    "added": "2026-12-17",
-   "examined": "2026-12-20"
+   "examined": "2026-12-21"
   },
   {
    "id": "W.drill.where_it_belongs",
@@ -22086,13 +22093,15 @@
    "state": "paper",
    "not_understood": [
     "17 December: a grade exists from that day for the statements that were read (crossref.json, 'said': held, said too by the same encyclopedia, a source says otherwise). The dance's own file and the mentor's bundle do not carry it.",
-    "20 December: the small ready file says, subject by subject, what stands behind what it states (pipeline/bundle.py, `grades_of`): held (two kinds of source say the same), otherwise (a second kind says otherwise), read (set side by side, neither confirms the other), not_compared, one (one kind speaks). It grades subjects, not each statement, and one kind of grade only: true of the dance (X7.1). No night has written one yet."
+    "20 December: the small ready file says, subject by subject, what stands behind what it states (pipeline/bundle.py, `grades_of`): held (two kinds of source say the same), otherwise (a second kind says otherwise), read (set side by side, neither confirms the other), not_compared, one (one kind speaks). It grades subjects, not each statement, and one kind of grade only: true of the dance (X7.1). No night has written one yet.",
+    "21 December: a run wrote grades from the reader of pairs for the first time. 78 of 221 small files have a subject two kinds of source hold (74 the night before). One small file (acro-dance, partnering) says a second kind says otherwise, and that is wrong (X1.10): it stands in the published file until that pair is read again.",
+    "21 December: a sixth grade, 'general': two kinds agree in words that fit many dances. It is not counted where the road counts files in which a second kind holds something."
    ],
    "with": [
     "X1"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-20"
+   "examined": "2026-12-21"
   },
   {
    "id": "X12",
@@ -22574,7 +22583,7 @@
    "domain": "N",
    "text": "The night's stage: health",
    "state": "nightly",
-   "figure": "last ran 2026-12-20; no error; the night asked 591 questions of all kinds; about 1000 cheap ones are free each day; 126 lessons found wait to be watched",
+   "figure": "last ran 2026-12-20; no error; the night asked 661 questions of all kinds; about 1000 cheap ones are free each day; 126 lessons found wait to be watched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -22977,7 +22986,7 @@
    "domain": "N",
    "text": "The night's stage: checklist",
    "state": "nightly",
-   "figure": "last ran 2026-12-20; no error",
+   "figure": "last ran 2026-12-21; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -28361,7 +28370,9 @@
     "The night asks about 950 of the 1,000 free questions of the cheap readers. Seventeen lines of the scene are made by nothing yet; each is a reading over some 1,300 dances.",
     "Which reading goes first is decided by which stage a session happened to build first, not by what the launch rests on.",
     "20 December: seen in a run. Twenty-two hours after a day's free questions began, one of the two cheap readers had used all 500 of its own. The reader of pairs needs both, so it stands at the start of the night and its sixty questions come before the others'. Which stage has fewer at the end of a night because of it is not measured.",
-    "21 December: not only the number of questions. The two cheap readers are seldom both free at one hour: one night a day's questions were used up, the next the other model answered 'overloaded'. A stage that needs two of them in a row has to keep what each gives and come back for the rest."
+    "21 December: not only the number of questions. The two cheap readers are seldom both free at one hour: one night a day's questions were used up, the next the other model answered 'overloaded'. A stage that needs two of them in a row has to keep what each gives and come back for the rest.",
+    "21 December, counted from the run records: the nights of 16 to 20 December asked 531 to 767 questions in all (this list said 770 to 950). After the night of 767 the model that stands first had fewer than 25 of its 500 left; the other is asked far less. A reading by two needs both: the first model's day is the wall, and the other stages use it first. From this day each stage's record says which model answered. The schedule says 09:20 UTC; the nights began between 15:02 and 19:30 UTC.",
+    "The reader's batches are counted by the day of the free questions (it begins at 08:00 UTC), the examination is not counted against them, and it asks no faster than twelve batches a minute. Before this a sitting by hand in the morning used up the batches of the night to come."
    ],
    "with": [
     "O4",
@@ -30396,7 +30407,7 @@
    "domain": "N",
    "text": "The night's stage: dossier",
    "state": "partial",
-   "figure": "last ran 2026-12-21; no error; it gave little for what it spent: of 3353 subjects of a dance that two kinds of source or more speak of, nothing compares 3269; witnesses are set side by side on 242 subjects and hold on 175; of 1434 published dances 673 are known by words alone, 571 of them from texts of one family; for 328 dances the only film was read by a reader that had been told what the profile says",
+   "figure": "last ran 2026-12-21; no error; it gave little for what it spent: of 3353 subjects of a dance that two kinds of source or more speak of, nothing compares 3258; witnesses are set side by side on 253 subjects and hold on 165; of 1434 published dances 673 are known by words alone, 571 of them from texts of one family; for 328 dances the only film was read by a reader that had been told what the profile says",
    "added": "2026-12-17",
    "bound": {
     "kind": "stage",
@@ -30474,7 +30485,7 @@
    "domain": "N",
    "text": "The night's stage: outside",
    "state": "nightly",
-   "figure": "last ran 2026-12-20; no error; the night put 0 questions to a model of another maker and 0 were answered; the owner carried the brief to another AI 1 times, and 49 things were named in what came back; 3 of what outside minds named waits for a session to judge",
+   "figure": "last ran 2026-12-21; no error; the night put 0 questions to a model of another maker and 0 were answered; the owner carried the brief to another AI 1 times, and 49 things were named in what came back; 3 of what outside minds named waits for a session to judge",
    "added": "2026-12-19",
    "bound": {
     "kind": "stage",
@@ -31041,7 +31052,9 @@
     "The marks, chosen by a session and written in pipeline/pairs.py: at most 5 in 100 false yes, at most 10 in 100 false no, at least half of the 'same' found. Nobody but the session set them (X10.7).",
     "20 December, the first run (atlas_daily 141): not answered in full. One of the two models had no free questions left; the other read the hundred pairs alone: 4 false yes in 52, 2 false no in 87, 30 of 44 'same' found, all 11 conflicts found. One small model alone is past the mark for false yes. What two together make is not known: the night takes the examination again, at its start.",
     "20 December, afternoon: the question has a second version, written from the first model's misses (a clear 'same' called 'apart'; 'rows' beside 'one row' called a conflict). It has not been examined: the owner's browser closed before the day's free questions returned, and the night takes the examination by itself, at its start. Until it passes, nothing of the library is read.",
-    "21 December: the night did not finish it either (one model answered 'overloaded'). On the 27 pairs both models read, with the second version of the question: no false yes in 13, no false no in 24, 10 of 13 'same' found, 3 of 3 conflicts. Too few to say it passes. From this day the examination is taken in sittings and every reading is kept; the stage sits twice in a night."
+    "21 December: the night did not finish it either (one model answered 'overloaded'). On the 27 pairs both models read, with the second version of the question: no false yes in 13, no false no in 24, 10 of 13 'same' found, 3 of 3 conflicts. Too few to say it passes. From this day the examination is taken in sittings and every reading is kept; the stage sits twice in a night.",
+    "21 December, 03:20 UTC: answered in full by two models at one sitting, and passed. Together: no false yes in 52, no false no in 87, 31 of 44 'same' found, 9 of 11 conflicts found. Alone, one model gave 1 false yes and the other 1 false no. The first reading of the library the same hour showed two kinds of mistake that no pair of the examination holds: 'the dance includes X' beside a film without X called a conflict, and a list that leaves nothing out called confirmed. The mind that wrote the question wrote the examination.",
+    "21 December, the third version of the question: the examination has 104 pairs (four added of the two kinds the library showed) and a weight judged by eye on 38 of the 48 pairs where 'same' may be said. The 'same' that have to be found are the 26 not judged general. Not examined yet by the two models."
    ],
    "with": [
     "X1.2",
@@ -31059,7 +31072,9 @@
    "not_understood": [
     "Named by a mind from outside (another AI, carried by the owner, 19 December) and entered that day after a session looked at it.",
     "The night counts 'a source says otherwise' as one figure (21 on 19 December). Two communities may dance the dance of one name differently, and both are right.",
-    "20 December: where the reader of pairs says 'otherwise' the dossier lists the subject under the dance (`a_second_kind_says_otherwise`) for a session to look at. Nothing tells the three apart yet."
+    "20 December: where the reader of pairs says 'otherwise' the dossier lists the subject under the dance (`a_second_kind_says_otherwise`) for a session to look at. Nothing tells the three apart yet.",
+    "21 December: the first 'otherwise' the reader gave in the library is none of the three. The profile says the dance includes lifts and partner tricks; the one film shows a group whose dancers do not touch. One film does not show all a dance has. The question has to say so, and the examination has to hold such pairs.",
+    "21 December: the third version of the question says that 'the dance includes X' beside one film without X is 'apart'. Two such pairs are in the examination."
    ],
    "asked_by_the_machine": [
     "How does the system automatically detect when two different community dance styles share a common ancestor?",
@@ -31070,7 +31085,7 @@
     "A15"
    ],
    "added": "2026-12-19",
-   "examined": "2026-12-20"
+   "examined": "2026-12-21"
   },
   {
    "id": "X1.11",
@@ -31303,7 +31318,7 @@
    "domain": "N",
    "text": "The night's stage: pairs",
    "state": "partial",
-   "figure": "last ran 2026-12-21; no error; it gave little for what it spent: of 3717 pairs that lie side by side in the library, 42 are read and 3675 wait; of those read, a second kind of source says the same in 20, says otherwise in 1, speaks of something else in 10, cannot be compared in 7, and the two readers differed on 4; tonight 42 were read, 0 batches were thrown away by a pair whose answer is known, and of 10 pairs that were never about one dance the reader said 'same' of 3; all the pairs of 1 of 212 ready dances are read; in its examination the reader made 0 false yes",
+   "figure": "last ran 2026-12-21; no error; it gave little for what it spent: of 3717 pairs that lie side by side in the library, 55 are read and 3662 wait; of those read, a second kind of source says the same specific thing in 9, agrees in general words only in 24, says otherwise in 0, speaks of something else in 10, cannot be compared in 9, and the two readers differed on 3; tonight 55 were read, 0 batches were thrown away by a pair whose answer is known, and of 13 pairs that were never about one dance the reader said 'same' of a specific thing in 0 and of a general one in 4; all the pairs of 4 of 212 ready dances are read; in its examination the reader made 1 false yes",
    "added": "2026-12-20",
    "bound": {
     "kind": "stage",
@@ -31332,14 +31347,16 @@
    "not_understood": [
     "By eye, 20 December: of ten pairs made of one dance's written text and a NEIGHBOURING dance's film, five are 'same' by what the two texts say (dress, an accordion, a line of dancers moving sideways). A 'same' between a text and one film does not tell a dance from its neighbours.",
     "Every batch of the night holds one such pair from another dance chosen by a hash, not from a neighbour: it gives the rate for any two dances. The rate between neighbours is higher and nothing measures it.",
-    "Not built: the grade in the small ready file does not yet say what a 'held' is worth on each subject."
+    "Not built: the grade in the small ready file does not yet say what a 'held' is worth on each subject.",
+    "21 December: the first ten controls, rebuilt from the library and read by eye. Three came out 'same': on steps 2 of 6 (two dances whose texts both say walking steps, or stepping to the side) and on posture 1 of 1 (one dance's 'upright, soft knees, weight transfers' beside a film of another: the same words). On partnering the control came out 'otherwise', rightly. A 'same' in general words fits another dance one time in three on steps. The record keeps the counts of the controls, not the pairs themselves.",
+    "21 December, built in part (J41): the reader gives every 'same' a weight, and one that is not specific for both readers is written 'general', graded 'general' in the small ready file and not counted as held. The controls are kept with their words. Not built: a specific thing that neighbouring dances share (a region's dress) is still 'held'; nothing sets a pair that came out 'same' beside a neighbour's film."
    ],
    "with": [
     "X2",
     "X7.1"
    ],
    "added": "2026-12-20",
-   "examined": "2026-12-20"
+   "examined": "2026-12-21"
   },
   {
    "id": "N.hole.J39",
@@ -31352,6 +31369,32 @@
    "bound": {
     "kind": "hole",
     "ref": "J39"
+   }
+  },
+  {
+   "id": "N.hole.J40",
+   "parent": "X1",
+   "domain": "X",
+   "text": "The night could have stopped itself over a page made for sessions.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J40)",
+   "added": "2026-12-21",
+   "bound": {
+    "kind": "hole",
+    "ref": "J40"
+   }
+  },
+  {
+   "id": "N.hole.J41",
+   "parent": "X1",
+   "domain": "X",
+   "text": "\"Held by a second kind of source\" was given to agreements that fit any dance.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J41)",
+   "added": "2026-12-21",
+   "bound": {
+    "kind": "hole",
+    "ref": "J41"
    }
   },
   {

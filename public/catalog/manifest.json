@@ -1,6 +1,6 @@
 {
  "contract": "da_manifest_v1",
- "generated_at": "2026-12-21T03:23:57Z",
+ "generated_at": "2026-12-21T04:02:23Z",
  "library": "Dance Atlas",
  "what_this_is": "The whole Dance Atlas library, readable by a website or by any agent. Start here, read the rules, then index.json, then one file per dance.",
  "what_it_is_for": {
@@ -78,7 +78,7 @@
    "file": "manifest.json",
    "contract": "da_manifest_v1",
    "holds": "where to start: every file, its contract and the standing rules",
-   "bytes": 24919
+   "bytes": 24920
   },
   {
    "file": "index.json",
@@ -131,7 +131,7 @@
   {
    "file": "bundles.json",
    "contract": "da_bundles_v1",
-   "holds": "the dances that have a small file for a mentor to read first, at b/<slug>.json: how to open, the basic step, what goes wrong, moments to show, what to hear, where to go next; and under `grades`, subject by subject, what stands behind what the file states (two kinds of source say the same, a second kind says otherwise, one kind speaks)",
+   "holds": "the dances that have a small file for a mentor to read first, at b/<slug>.json: how to open, the basic step, what goes wrong, moments to show, what to hear, where to go next; and under `grades`, subject by subject, what stands behind what the file states (two kinds of source say the same specific thing, two agree in general words only, a second kind says otherwise, one kind speaks)",
    "bytes": 3916
   },
   {
@@ -156,7 +156,7 @@
    "file": "dossier.json",
    "contract": "da_dossier_v1",
    "holds": "the dossier, counted: for every published dance, which kinds of source say something about each of thirteen subjects (words, a lesson, a film, a measure, a catalogue of music), and on which subjects anything in the machine compares them; a subject two kinds speak of is not a subject they agree on; a film whose reader had been told what the profile says is written down and is no second kind",
-   "bytes": 1116033
+   "bytes": 1116850
   },
   {
    "file": "places.json",
@@ -192,7 +192,7 @@
    "file": "checklist.json",
    "contract": "da_checklist_v1",
    "holds": "the checklist: every element BDF and Dance Atlas depend on, as one tree of lines with their state; the product as the owner defined it and what each of its four parts rests on; the conditions of the launch gate; the ties between lines (those that hold with what made them hold, those that do not fit, the open ones); the questions nobody has answered; the forecasts; what exists and has no line; an AI asked for a status reads this first, all of it",
-   "bytes": 786366
+   "bytes": 792445
   },
   {
    "file": "watch.json",
@@ -204,7 +204,7 @@
    "file": "returns.json",
    "contract": "da_returns_v1",
    "holds": "what each automation gave back for what it spent, by rule from the machine's own records every night: one sentence a stage and a mark on the stages that ran without error and gave little (the writer's new candidates that were not dances, lessons found and not watched, dances asked for a film with the same search, recordings gathered and read by nothing); the mark says where to look and is not a measure of quality",
-   "bytes": 16029
+   "bytes": 16244
   },
   {
    "file": "fit.json",
@@ -294,7 +294,7 @@
   ]
  },
  "whole_library": {
-  "bytes_behind_this_door": 74818644,
+  "bytes_behind_this_door": 74825756,
   "copy": "A dated copy of the whole repository is published every month: https://github.com/DANCEATLAS/crawler/releases",
   "note": "Small enough to keep on a phone or to load into an agent that works without a connection."
  },

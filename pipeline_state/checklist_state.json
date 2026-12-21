@@ -97,10 +97,10 @@
    "day": "2026-12-20"
   },
   {
-   "lines": 1274,
+   "lines": 1276,
    "by_hand": 570,
    "by_the_machine": 7,
-   "questions": 691,
+   "questions": 705,
    "questions_by_the_machine": 67,
    "ties": 1093,
    "hold": 12,
@@ -595,7 +595,7 @@
   "X1.6": "paper",
   "X1.7": "paper",
   "X1.8": "partial",
-  "X1.9": "nothing",
+  "X1.9": "partial",
   "W.drill.where_it_belongs": "nightly",
   "W.drill.on_the_map": "partial",
   "W.drill.three_pictures": "partial",
@@ -1377,6 +1377,8 @@
   "N.open.53": "gap",
   "X1.9.2": "nothing",
   "N.hole.J39": "gap",
+  "N.hole.J40": "gap",
+  "N.hole.J41": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
@@ -4668,6 +4670,27 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-21",
+   "id": "X1.9",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-21",
+   "id": "N.hole.J40",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-21",
+   "id": "N.hole.J41",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

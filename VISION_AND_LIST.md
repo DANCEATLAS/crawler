@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 263 | 8 | 194 | 61 |
-| **L0.2** The widest knowledge | partial | 264 | 21 | 88 | 155 |
+| **L0.2** The widest knowledge | partial | 266 | 21 | 89 | 156 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 29 | 80 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -86,8 +86,8 @@ The weakest links: the lines where nothing exists that the most of the launch re
 - **T12** The examination: a bank of conversations that any future BDF must pass before it meets a person (6 parts of the launch rest on it)
 - **X1.3** A second source is found for the dances researched from one text: 465 published dances have nothing to be read against (6 parts of the launch rest on it)
 - **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English (6 parts of the launch rest on it)
-- **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the film's, the written steps beside a teacher's), with another dance's film among the pairs as its control (6 parts of the launch rest on it)
 - **X1.6.1** Every fact taken from a source keeps where, when, among whom and of which variant of the dance it is said (6 parts of the launch rest on it)
+- **X1.5.1** Every statement is traced to who first said or saw it: the earliest source that can be named, and the sources that only repeat it (6 parts of the launch rest on it)
 
 ## The road from crumbs to the agent
 
@@ -95,7 +95,7 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1434 published dances, 673 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3353 times, and nothing compares them 3269 times. Of 9589 statements in words, 40 are held by a second kind of source.
+3. The one body: of 1434 published dances, 673 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3353 times, and nothing compares them 3258 times. Of 9589 statements in words, 40 are held by a second kind of source.
 4. To the agent: 221 dances have a small ready file for an agent; 221 of those files say, subject by subject, what stands behind what they state, and in 78 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
@@ -111,7 +111,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 84, worse: 14, new: 291, gone: 9
+better: 85, worse: 14, new: 293, gone: 9
+- better: **X1.9** from nothing to partial (2026-12-21)
 - better: **X.chair.musician_of_the_style** from nothing to partial (2026-12-20)
 - better: **T.topic.adaptive_tutors** from nothing to partial (2026-12-20)
 - better: **T.topic.human_tutoring** from nothing to partial (2026-12-20)
@@ -121,17 +122,7 @@ better: 84, worse: 14, new: 291, gone: 9
 - better: **X1.9.1** from nothing to partial (2026-12-20)
 - better: **N.stage.outside** from partial to nightly (2026-12-20)
 - better: **X8.4.2** from nothing to partial (2026-12-20)
-- better: **T.topic.dancing_and_feeling_less_alone** from nothing to partial (2026-12-19)
-- better: **T.topic.one_habit_opens_the_door_to_others** from nothing to partial (2026-12-19)
-- better: **T.topic.speaking_without_pressure** from nothing to partial (2026-12-19)
-- better: **T.topic.moving_in_a_heavy_body** from nothing to partial (2026-12-19)
-- better: **T.topic.a_first_step_for_a_person_who_does_not_move** from nothing to partial (2026-12-19)
-- better: **N.stage.for_whom** from partial to nightly (2026-12-19)
-- better: **X.chair.keeper_of_a_tradition** from nothing to partial (2026-12-19)
-- worse: **O5** from kept to partial (2026-12-19)
-- better: **F.watch.machines_that_befriend** from nothing to partial (2026-12-19)
-- worse: **X8.4.1** from paper to nothing (2026-12-19)
-- better: **A19.4** from paper to partial (2026-12-19)
+- and 89 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -141,10 +132,9 @@ better: 84, worse: 14, new: 291, gone: 9
   - **T12.m2** A grading script that checks if the agent's replies violate any safety or medical advice rules.
   - **E5.m1** Recognizing a bored learner who has not yet walked away
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
-  - **X1.6.2.m1** A clear boundary between what is observed, what is interpreted, and what is conventional rule.
-  - **X1.6.2.m2** A standard tag for every piece of knowledge indicating its source type.
+  - and 2 more: `CHECKLIST.md` has each
 - Candidates of the red team waiting for a judgement: 9.
-- Lines never gone over by a session: 765.
+- Lines never gone over by a session: 767.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -154,7 +144,7 @@ better: 84, worse: 14, new: 291, gone: 9
 
 ## Every line kept by hand (570), by domain
 
-`[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole.
+`[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called.
 
 ### L. The launch: the stage at which we go to market (86 lines: 1 work, 13 in part, 72 do not)
 - [ ] **L0** The product, as the owner defined it on 13 December: the best teacher, with the widest knowledge, able to fit its behaviour to each person …
@@ -473,7 +463,7 @@ better: 84, worse: 14, new: 291, gone: 9
 - [ ] **R8** Progress that means something to the person
 - [ ] **R9** Being reminded, without being nagged
 
-### X. Truth (82 lines: 5 work, 33 in part, 44 do not)
+### X. Truth (82 lines: 5 work, 34 in part, 43 do not)
 - [~] **X1** Nothing is put before a person on one witness (rule 12)
   - [ ] **X1.1** Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source …
   - [~] **X1.2** The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's …
@@ -486,7 +476,7 @@ better: 84, worse: 14, new: 291, gone: 9
     - [ ] **X1.6.2** Every fact keeps its kind: something seen, a reading of what was seen, a claim about the past, or a convention of teaching
   - [ ] **X1.7** How a full picture is built from crumbs and made sure of is itself studied: what the field knows, what our own runs and measures show, and …
   - [~] **X1.8** A second kind of witness had not read the first: the reader of a film or of a lesson is not told what the profile says before it writes …
-  - [ ] **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the …
+  - [~] **X1.9** What two kinds of source say of one subject of a dance is set side by side by a reader, slot by slot (the written formation beside the …
     - [~] **X1.9.1** A hundred pairs with known answers, judged by eye first: the reader of pairs is measured on them before it runs on the rest
     - [ ] **X1.9.2** A 'same' is worth what it is above the control: how often the reader says 'same' of one dance's text beside another dance's, by subject
   - [ ] **X1.10** A source that says otherwise is told apart: a mistake, a copy gone wrong, or another community's way of the same dance
@@ -497,10 +487,7 @@ better: 84, worse: 14, new: 291, gone: 9
   - [~] **X10.2** The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a …
   - [~] **X10.3** The list knows by itself what rose and what fell since the last count
   - [ ] **X10.4** What only a session can do, and what becomes of it in half a year with no session
-    - [x] **X10.4.1** The state of a line written by hand is changed only by a session
-    - [x] **X10.4.2** What made a tie hold is written only by a session
-    - [x] **X10.4.3** The machine's lines are adopted or thrown out only by a session
-    - [x] **X10.4.4** A first real run is read by eye only by a session
+    - [x] **X10.4.1** **X10.4.2** **X10.4.3** **X10.4.4** (4 lines that work; `CHECKLIST.md` has each)
   - [~] **X10.5** The weakest links are read every night: the lines where nothing exists that the most of the launch rests on; the list's own nightly work …
   - [~] **X10.6** What only the owner can decide is kept as a list of its own, by age: put to him or never put
   - [ ] **X10.7** The level desired is written: a measure of 'good enough' on every part of the product and every condition of the gate
@@ -585,28 +572,7 @@ better: 84, worse: 14, new: 291, gone: 9
 - [x] **O12** No payment, trial, membership, referral, sign-in or e-mail on the site
 - [~] **O13** Tokens are saved on every platform
 - [x] **O14** The owner's standing limits on security and spending
-  - [x] **O14.1** No password, passkey, key or token is typed anywhere; signing in is the owner's step
-  - [x] **O14.2** Secrets live in the workflow's own store and are never printed
-  - [x] **O14.3** The window's platform is never joined to the repository in both directions without his yes
-  - [x] **O14.4** Nothing that costs money to run; free tiers only; no billing is attached anywhere
-  - [x] **O14.5** No purchase, no subscription, no change of plan
-  - [x] **O14.6** No launch and no promotion
-  - [x] **O14.7** Credits of the window's platform are spent only through prepared, complete batches
-  - [x] **O14.8** His e-mail addresses appear in no file and no log
-  - [x] **O14.9** Nothing is deleted for good without his yes; the old tables' rows stay
-  - [x] **O14.10** No CAPTCHA is solved; nothing is scraped against a platform's terms; a site the reader declines is not read another way
-  - [x] **O14.11** A source's text is not copied
-  - [x] **O14.12** Nobody is approached about rights or permissions; no people who know dances are asked for
-  - [x] **O14.13** Never a remake of a named song; never a real singer's voice
-  - [x] **O14.14** Nothing is asked of a maker of music and nothing is spent without his written go
-  - [x] **O14.15** No click-to-learn features on the site
-  - [x] **O14.16** He is told in the chat of any run that failed
-  - [x] **O14.17** Nothing is scheduled without his yes: one check of the web a month, by his yes of 17 December, and nothing else
-  - [x] **O14.18** Truth over volume: what a search brings is read before it is shown or counted
-  - [x] **O14.19** What is sacred or restricted is never taught
-  - [x] **O14.20** Teaching rules are never written by hand
-  - [x] **O14.21** No prototype is shown to him
-  - [x] **O14.22** The owner's other project on the window's platform costs nothing: its jobs stay paused
+  - [x] **O14.1** **O14.2** **O14.3** **O14.4** **O14.5** **O14.6** **O14.7** **O14.8** **O14.9** **O14.10** **O14.11** **O14.12** **O14.13** **O14.14** **O14.15** **O14.16** **O14.17** **O14.18** **O14.19** **O14.20** **O14.21** **O14.22** (22 lines that work; `CHECKLIST.md` has each)
   - [ ] **O14.23** Before an action that cannot be undone, it is certain that nothing breaks as a result (the owner, 17 November)
 - [ ] **O15** So complete that nobody thinks it is easy to copy (30 November)
 - [ ] **O16** A lean company that works by small means and large quantities
@@ -760,12 +726,12 @@ better: 84, worse: 14, new: 291, gone: 9
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (697), by kind
+## The lines the machine counts (699), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 144 lines: 0 work, 128 in part, 16 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
-- `hole`: 102 lines: 0 work, 0 in part, 102 do not
+- `hole`: 104 lines: 0 work, 0 in part, 104 do not
 - `ledger`: 84 lines: 0 work, 0 in part, 84 do not
 - `stage`: 47 lines: 29 work, 14 in part, 4 do not
 - `need`: 44 lines: 0 work, 17 in part, 27 do not
@@ -776,4 +742,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 8 in part, 6 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 78586 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 75898 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

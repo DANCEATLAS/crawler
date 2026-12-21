@@ -232,7 +232,7 @@
   "clock_started": "2026-12-02"
  },
  "grades": {
-  "what_this_is": "What stands behind what this file states, subject by subject. One kind of grade only: whether a second kind of source says the same of the dance. It does not say that a statement teaches well, may be taught, or is safe for a body, and no person who dances has confirmed anything. held: two kinds of source say the same. otherwise: a second kind says otherwise (a flag to look at: another community's way, a stage version, another dance, or a mistake). read: two kinds were set side by side and neither confirms the other. not_compared: two kinds speak and nothing has compared them yet. one: one kind of source speaks.",
+  "what_this_is": "What stands behind what this file states, subject by subject. One kind of grade only: whether a second kind of source says the same of the dance. It does not say that a statement teaches well, may be taught, or is safe for a body, and no person who dances has confirmed anything. held: two kinds of source say the same specific thing, one that would not be true of most dances. general: two kinds agree, in words that fit many dances (upright, soft knees, steps to the side): it does not tell this dance from another. otherwise: a second kind says otherwise (a flag to look at: another community's way, a stage version, another dance, or a mistake). read: two kinds were set side by side and neither confirms the other. not_compared: two kinds speak and nothing has compared them yet. one: one kind of source speaks.",
   "subjects": {
    "where_and_when": {
     "grade": "one",
@@ -280,11 +280,15 @@
     }
    },
    "posture": {
-    "grade": "read",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "walking",
+     "second": "Torso upright"
+    }
    },
    "arms": {
     "grade": "one",
@@ -293,7 +297,7 @@
     ]
    },
    "steps": {
-    "grade": "held",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
@@ -332,8 +336,8 @@
      "film"
     ],
     "in_their_words": {
-     "first": "bandoneon, violin, piano",
-     "second": "piano, bandoneon"
+     "first": "bandoneon",
+     "second": "bandoneon"
     }
    },
    "songs": {
@@ -354,9 +358,10 @@
    }
   },
   "counts": {
-   "held": 4,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 3,
+   "read": 2,
    "not_compared": 0,
    "one": 6
   }

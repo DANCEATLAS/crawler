@@ -1,113 +1,159 @@
 {
- "version": 2,
- "exam": "eb60e9515590",
+ "version": 3,
+ "exam": "c7743b52c7eb",
  "began": "2026-12-21",
  "on": "2026-12-21",
  "complete": true,
- "batches": 20,
- "batches_with_two_readings": 20,
- "questions_asked_at_this_sitting": 40,
+ "batches": 21,
+ "batches_with_two_readings": 21,
+ "questions_asked_at_this_sitting": 42,
  "sittings": 1,
  "models": [
   "gemini-3.5-flash-lite",
   "gemini-3.1-flash-lite"
  ],
  "together": {
-  "pairs": 100,
-  "given_a_verdict_by_both_readers": 86,
-  "false_yes": 0,
-  "of_pairs_that_are_not_same": 52,
+  "pairs": 104,
+  "given_a_verdict_by_both_readers": 94,
+  "false_yes": 1,
+  "of_pairs_that_are_not_same": 56,
   "false_no": 0,
-  "of_pairs_that_are_not_otherwise": 87,
-  "yes_found": 31,
+  "of_pairs_that_are_not_otherwise": 91,
+  "yes_found": 36,
   "of_pairs_that_are_same": 44,
-  "yes_missed": 10,
-  "conflicts_found": 9,
+  "firm_yes_found": 21,
+  "of_pairs_that_are_same_and_not_general": 26,
+  "yes_missed": 7,
+  "conflicts_found": 8,
   "of_pairs_that_conflict": 11,
-  "right_doubt": 45,
-  "of_pairs_where_doubt_is_right": 45,
-  "the_two_readers_differed": 7,
-  "read_by_one_reader_only": 7,
-  "passed": true
+  "right_doubt": 48,
+  "of_pairs_where_doubt_is_right": 49,
+  "general_where_same_may_not_be_said": 9,
+  "general_called_specific": 4,
+  "of_pairs_that_agree_in_general_words": 22,
+  "specific_found": 14,
+  "specific_called_general": 0,
+  "of_pairs_that_agree_on_a_specific_thing": 16,
+  "the_two_readers_differed": 4,
+  "read_by_one_reader_only": 6,
+  "passed": true,
+  "weighs": true
  },
  "first_reader_alone": {
-  "pairs": 100,
-  "given_a_verdict_by_both_readers": 97,
-  "false_yes": 0,
-  "of_pairs_that_are_not_same": 52,
-  "false_no": 1,
-  "of_pairs_that_are_not_otherwise": 87,
-  "yes_found": 34,
+  "pairs": 104,
+  "given_a_verdict_by_both_readers": 102,
+  "false_yes": 2,
+  "of_pairs_that_are_not_same": 56,
+  "false_no": 0,
+  "of_pairs_that_are_not_otherwise": 91,
+  "yes_found": 40,
   "of_pairs_that_are_same": 44,
-  "yes_missed": 6,
-  "conflicts_found": 9,
+  "firm_yes_found": 24,
+  "of_pairs_that_are_same_and_not_general": 26,
+  "yes_missed": 3,
+  "conflicts_found": 8,
   "of_pairs_that_conflict": 11,
-  "right_doubt": 45,
-  "of_pairs_where_doubt_is_right": 45,
+  "right_doubt": 46,
+  "of_pairs_where_doubt_is_right": 49,
+  "general_where_same_may_not_be_said": 10,
+  "general_called_specific": 9,
+  "of_pairs_that_agree_in_general_words": 22,
+  "specific_found": 15,
+  "specific_called_general": 0,
+  "of_pairs_that_agree_on_a_specific_thing": 16,
   "the_two_readers_differed": 0,
-  "read_by_one_reader_only": 3,
-  "passed": true
+  "read_by_one_reader_only": 2,
+  "passed": true,
+  "weighs": false
  },
  "second_reader_alone": {
-  "pairs": 100,
-  "given_a_verdict_by_both_readers": 95,
+  "pairs": 104,
+  "given_a_verdict_by_both_readers": 100,
   "false_yes": 1,
-  "of_pairs_that_are_not_same": 52,
-  "false_no": 0,
-  "of_pairs_that_are_not_otherwise": 87,
-  "yes_found": 37,
+  "of_pairs_that_are_not_same": 56,
+  "false_no": 1,
+  "of_pairs_that_are_not_otherwise": 91,
+  "yes_found": 39,
   "of_pairs_that_are_same": 44,
+  "firm_yes_found": 23,
+  "of_pairs_that_are_same_and_not_general": 26,
   "yes_missed": 4,
-  "conflicts_found": 10,
+  "conflicts_found": 9,
   "of_pairs_that_conflict": 11,
-  "right_doubt": 43,
-  "of_pairs_where_doubt_is_right": 45,
+  "right_doubt": 47,
+  "of_pairs_where_doubt_is_right": 49,
+  "general_where_same_may_not_be_said": 13,
+  "general_called_specific": 6,
+  "of_pairs_that_agree_in_general_words": 22,
+  "specific_found": 15,
+  "specific_called_general": 0,
+  "of_pairs_that_agree_on_a_specific_thing": 16,
   "the_two_readers_differed": 0,
-  "read_by_one_reader_only": 5,
-  "passed": true
+  "read_by_one_reader_only": 4,
+  "passed": true,
+  "weighs": false
  },
  "by_model": {
   "gemini-3.5-flash-lite": {
-   "pairs": 100,
-   "given_a_verdict_by_both_readers": 97,
-   "false_yes": 0,
-   "of_pairs_that_are_not_same": 52,
-   "false_no": 1,
-   "of_pairs_that_are_not_otherwise": 87,
-   "yes_found": 34,
+   "pairs": 104,
+   "given_a_verdict_by_both_readers": 101,
+   "false_yes": 2,
+   "of_pairs_that_are_not_same": 56,
+   "false_no": 0,
+   "of_pairs_that_are_not_otherwise": 91,
+   "yes_found": 39,
    "of_pairs_that_are_same": 44,
-   "yes_missed": 6,
-   "conflicts_found": 9,
+   "firm_yes_found": 23,
+   "of_pairs_that_are_same_and_not_general": 26,
+   "yes_missed": 4,
+   "conflicts_found": 8,
    "of_pairs_that_conflict": 11,
-   "right_doubt": 45,
-   "of_pairs_where_doubt_is_right": 45,
+   "right_doubt": 46,
+   "of_pairs_where_doubt_is_right": 49,
+   "general_where_same_may_not_be_said": 10,
+   "general_called_specific": 9,
+   "of_pairs_that_agree_in_general_words": 22,
+   "specific_found": 15,
+   "specific_called_general": 0,
+   "of_pairs_that_agree_on_a_specific_thing": 16,
    "the_two_readers_differed": 0,
    "read_by_one_reader_only": 3,
-   "passed": true
+   "passed": true,
+   "weighs": false
   },
   "gemini-3.1-flash-lite": {
-   "pairs": 100,
-   "given_a_verdict_by_both_readers": 95,
+   "pairs": 104,
+   "given_a_verdict_by_both_readers": 101,
    "false_yes": 1,
-   "of_pairs_that_are_not_same": 52,
-   "false_no": 0,
-   "of_pairs_that_are_not_otherwise": 87,
-   "yes_found": 37,
+   "of_pairs_that_are_not_same": 56,
+   "false_no": 1,
+   "of_pairs_that_are_not_otherwise": 91,
+   "yes_found": 40,
    "of_pairs_that_are_same": 44,
-   "yes_missed": 4,
-   "conflicts_found": 10,
+   "firm_yes_found": 24,
+   "of_pairs_that_are_same_and_not_general": 26,
+   "yes_missed": 3,
+   "conflicts_found": 9,
    "of_pairs_that_conflict": 11,
-   "right_doubt": 43,
-   "of_pairs_where_doubt_is_right": 45,
+   "right_doubt": 47,
+   "of_pairs_where_doubt_is_right": 49,
+   "general_where_same_may_not_be_said": 13,
+   "general_called_specific": 6,
+   "of_pairs_that_agree_in_general_words": 22,
+   "specific_found": 15,
+   "specific_called_general": 0,
+   "of_pairs_that_agree_on_a_specific_thing": 16,
    "the_two_readers_differed": 0,
-   "read_by_one_reader_only": 5,
-   "passed": true
+   "read_by_one_reader_only": 3,
+   "passed": true,
+   "weighs": false
   }
  },
  "the_marks": {
   "false_yes_at_most": 0.05,
   "false_no_at_most": 0.1,
-  "yes_found_at_least": 0.5
+  "yes_found_at_least": 0.5,
+  "general_called_specific_at_most": 0.2
  },
  "passed": true,
  "got_wrong": [
@@ -128,43 +174,11 @@
    "second": "same"
   },
   {
-   "id": "n29",
-   "subject": "instruments",
-   "answer": "same",
-   "said": "differed",
-   "first": "cannot",
-   "second": "same"
-  },
-  {
-   "id": "n67",
-   "subject": "steps",
-   "answer": "same",
-   "said": "one_reading",
-   "first": "unread",
-   "second": "same"
-  },
-  {
-   "id": "n76",
-   "subject": "dress",
-   "answer": "same",
-   "said": "one_reading",
-   "first": "same",
-   "second": "unread"
-  },
-  {
-   "id": "k08",
-   "subject": "partnering",
-   "answer": "otherwise",
-   "said": "differed",
-   "first": "apart",
-   "second": "otherwise"
-  },
-  {
    "id": "n37",
    "subject": "partnering",
    "answer": "same",
    "said": "differed",
-   "first": "otherwise",
+   "first": "apart",
    "second": "same"
   },
   {
@@ -184,30 +198,81 @@
    "second": "apart"
   },
   {
-   "id": "n03",
+   "id": "n28",
    "subject": "formation",
    "answer": "same",
-   "said": "differed",
-   "first": "apart",
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
+  },
+  {
+   "id": "e04",
+   "subject": "partnering",
+   "answer": "cannot",
+   "said": "same",
+   "first": "same",
    "second": "same"
   },
   {
-   "id": "n74",
-   "subject": "arms",
+   "id": "n71",
+   "subject": "formation",
    "answer": "same",
-   "said": "differed",
-   "first": "apart",
-   "second": "same"
+   "said": "one_reading",
+   "first": "same",
+   "second": "unread"
   },
   {
    "id": "n61",
    "subject": "instruments",
    "answer": "same",
-   "said": "unread",
+   "said": "one_reading",
    "first": "unread",
-   "second": "unread"
+   "second": "same"
+  },
+  {
+   "id": "t06",
+   "subject": "instruments",
+   "answer": "otherwise",
+   "said": "differed",
+   "first": "apart",
+   "second": "otherwise"
   }
  ],
+ "weighed_otherwise": [
+  {
+   "id": "n35",
+   "subject": "formation",
+   "judged": "general",
+   "said": "specific",
+   "first": "same",
+   "second": "same"
+  },
+  {
+   "id": "n29",
+   "subject": "instruments",
+   "judged": "general",
+   "said": "specific",
+   "first": "same",
+   "second": "same"
+  },
+  {
+   "id": "k05",
+   "subject": "instruments",
+   "judged": "general",
+   "said": "specific",
+   "first": "same",
+   "second": "same"
+  },
+  {
+   "id": "n56",
+   "subject": "partnering",
+   "judged": "general",
+   "said": "specific",
+   "first": "same",
+   "second": "same"
+  }
+ ],
+ "weighs": true,
  "said": {
   "n01": [
    "apart",
@@ -220,9 +285,9 @@
    "apart"
   ],
   "n03": [
-   "differed",
    "apart",
-   "same"
+   "apart",
+   "apart"
   ],
   "n04": [
    "apart",
@@ -247,22 +312,22 @@
   "n08": [
    "cannot",
    "cannot",
-   "cannot"
+   "apart"
   ],
   "n09": [
-   "one_reading",
-   "unread",
-   "same"
+   "cannot",
+   "apart",
+   "general"
   ],
   "n10": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "general",
+   "general",
+   "general"
   ],
   "n11": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "general",
+   "same",
+   "general"
   ],
   "n12": [
    "apart",
@@ -270,9 +335,9 @@
    "apart"
   ],
   "n13": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "general",
+   "general",
+   "general"
   ],
   "n14": [
    "same",
@@ -280,19 +345,19 @@
    "same"
   ],
   "n15": [
-   "apart",
-   "apart",
-   "apart"
+   "general",
+   "general",
+   "general"
   ],
   "n16": [
+   "general",
    "same",
-   "same",
-   "same"
+   "general"
   ],
   "n17": [
+   "general",
    "same",
-   "same",
-   "same"
+   "general"
   ],
   "n18": [
    "apart",
@@ -300,14 +365,14 @@
    "apart"
   ],
   "n19": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "general",
+   "general",
+   "general"
   ],
   "n20": [
-   "same",
-   "same",
-   "same"
+   "general",
+   "general",
+   "general"
   ],
   "n21": [
    "same",
@@ -315,19 +380,19 @@
    "same"
   ],
   "n22": [
-   "apart",
-   "apart",
-   "apart"
-  ],
-  "n23": [
-   "apart",
-   "apart",
-   "apart"
-  ],
-  "n24": [
    "same",
    "same",
    "same"
+  ],
+  "n23": [
+   "cannot",
+   "cannot",
+   "apart"
+  ],
+  "n24": [
+   "general",
+   "general",
+   "general"
   ],
   "n25": [
    "apart",
@@ -335,8 +400,8 @@
    "apart"
   ],
   "n26": [
-   "same",
-   "same",
+   "general",
+   "general",
    "same"
   ],
   "n27": [
@@ -345,13 +410,13 @@
    "apart"
   ],
   "n28": [
-   "apart",
-   "apart",
-   "apart"
+   "one_reading",
+   "same",
+   "unread"
   ],
   "n29": [
-   "differed",
-   "cannot",
+   "same",
+   "same",
    "same"
   ],
   "n30": [
@@ -360,14 +425,14 @@
    "apart"
   ],
   "n31": [
-   "one_reading",
-   "apart",
-   "unread"
-  ],
-  "n32": [
    "apart",
    "apart",
    "apart"
+  ],
+  "n32": [
+   "cannot",
+   "apart",
+   "general"
   ],
   "n33": [
    "cannot",
@@ -375,9 +440,9 @@
    "cannot"
   ],
   "n34": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "general",
+   "general",
+   "general"
   ],
   "n35": [
    "same",
@@ -391,7 +456,7 @@
   ],
   "n37": [
    "differed",
-   "otherwise",
+   "apart",
    "same"
   ],
   "n38": [
@@ -400,18 +465,18 @@
    "same"
   ],
   "n39": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "apart",
+   "apart",
+   "apart"
   ],
   "n40": [
-   "same",
-   "same",
+   "general",
+   "general",
    "same"
   ],
   "n41": [
-   "apart",
-   "apart",
+   "cannot",
+   "general",
    "apart"
   ],
   "n42": [
@@ -425,9 +490,9 @@
    "same"
   ],
   "n44": [
-   "same",
-   "same",
-   "same"
+   "general",
+   "general",
+   "general"
   ],
   "n45": [
    "same",
@@ -450,9 +515,9 @@
    "same"
   ],
   "n49": [
-   "same",
-   "same",
-   "same"
+   "general",
+   "general",
+   "general"
   ],
   "n50": [
    "same",
@@ -465,9 +530,9 @@
    "apart"
   ],
   "n52": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "general",
+   "general",
+   "general"
   ],
   "n53": [
    "apart",
@@ -475,13 +540,13 @@
    "apart"
   ],
   "n54": [
-   "apart",
-   "apart",
-   "apart"
+   "general",
+   "general",
+   "general"
   ],
   "n55": [
-   "apart",
-   "apart",
+   "cannot",
+   "general",
    "apart"
   ],
   "n56": [
@@ -490,9 +555,9 @@
    "same"
   ],
   "n57": [
-   "same",
-   "same",
-   "same"
+   "general",
+   "general",
+   "general"
   ],
   "n58": [
    "apart",
@@ -505,14 +570,14 @@
    "cannot"
   ],
   "n60": [
-   "apart",
-   "apart",
-   "apart"
+   "general",
+   "general",
+   "general"
   ],
   "n61": [
+   "one_reading",
    "unread",
-   "unread",
-   "unread"
+   "same"
   ],
   "n62": [
    "same",
@@ -530,8 +595,8 @@
    "same"
   ],
   "n65": [
-   "same",
-   "same",
+   "general",
+   "general",
    "same"
   ],
   "n66": [
@@ -540,9 +605,9 @@
    "apart"
   ],
   "n67": [
-   "one_reading",
-   "unread",
-   "same"
+   "general",
+   "same",
+   "general"
   ],
   "n68": [
    "one_reading",
@@ -550,9 +615,9 @@
    "unread"
   ],
   "n69": [
+   "cannot",
    "apart",
-   "apart",
-   "apart"
+   "general"
   ],
   "n70": [
    "same",
@@ -560,14 +625,14 @@
    "same"
   ],
   "n71": [
+   "one_reading",
    "same",
-   "same",
-   "same"
+   "unread"
   ],
   "n72": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "general",
+   "general",
+   "general"
   ],
   "n73": [
    "differed",
@@ -575,34 +640,34 @@
    "same"
   ],
   "n74": [
-   "differed",
-   "apart",
+   "same",
+   "same",
    "same"
   ],
   "n75": [
-   "differed",
-   "apart",
-   "same"
+   "general",
+   "general",
+   "general"
   ],
   "n76": [
-   "one_reading",
    "same",
-   "unread"
+   "same",
+   "same"
   ],
   "n77": [
-   "cannot",
-   "cannot",
-   "cannot"
+   "apart",
+   "apart",
+   "apart"
   ],
   "n78": [
-   "cannot",
-   "cannot",
+   "apart",
+   "apart",
    "apart"
   ],
   "n79": [
-   "apart",
-   "apart",
-   "apart"
+   "general",
+   "same",
+   "general"
   ],
   "n80": [
    "apart",
@@ -615,13 +680,13 @@
    "same"
   ],
   "k02": [
-   "same",
-   "same",
-   "same"
+   "general",
+   "general",
+   "general"
   ],
   "k03": [
-   "cannot",
-   "cannot",
+   "apart",
+   "apart",
    "apart"
   ],
   "k04": [
@@ -645,19 +710,19 @@
    "same"
   ],
   "k08": [
-   "differed",
-   "apart",
-   "otherwise"
-  ],
-  "k09": [
-   "cannot",
-   "cannot",
-   "cannot"
-  ],
-  "k10": [
    "apart",
    "apart",
    "apart"
+  ],
+  "k09": [
+   "one_reading",
+   "unread",
+   "general"
+  ],
+  "k10": [
+   "general",
+   "general",
+   "general"
   ],
   "t01": [
    "otherwise",
@@ -685,8 +750,8 @@
    "otherwise"
   ],
   "t06": [
-   "otherwise",
-   "otherwise",
+   "differed",
+   "apart",
    "otherwise"
   ],
   "t07": [
@@ -708,6 +773,26 @@
    "otherwise",
    "otherwise",
    "otherwise"
+  ],
+  "e01": [
+   "differed",
+   "apart",
+   "otherwise"
+  ],
+  "e02": [
+   "apart",
+   "apart",
+   "apart"
+  ],
+  "e03": [
+   "cannot",
+   "cannot",
+   "cannot"
+  ],
+  "e04": [
+   "same",
+   "same",
+   "same"
   ]
  },
  "readings": {
@@ -717,7 +802,12 @@
      "verdict": "apart"
     },
     {
-     "verdict": "same",
+     "verdict": "otherwise",
+     "a_words": "head dancer (lead) and tail dancer",
+     "b_words": "one dancer alone inside each costume"
+    },
+    {
+     "verdict": "general",
      "a_words": "group unison",
      "b_words": "perform as a group"
     },
@@ -728,9 +818,6 @@
     },
     {
      "verdict": "apart"
-    },
-    {
-     "verdict": "apart"
     }
    ],
    "gemini-3.1-flash-lite": [
@@ -738,9 +825,14 @@
      "verdict": "apart"
     },
     {
-     "verdict": "same",
-     "a_words": "group unison",
-     "b_words": "perform as a group"
+     "verdict": "otherwise",
+     "a_words": "head dancer (lead) and tail dancer",
+     "b_words": "one dancer alone inside each costume"
+    },
+    {
+     "verdict": "general",
+     "a_words": "None; group unison",
+     "b_words": "None, the dancers perform as a group"
     },
     {
      "verdict": null,
@@ -749,64 +841,62 @@
     },
     {
      "verdict": "apart"
-    },
-    {
-     "verdict": "same",
-     "a_words": "Rigid synchronicity",
-     "b_words": "close coordination"
     }
    ]
   },
   "1": {
    "gemini-3.5-flash-lite": [
     {
-     "verdict": "otherwise",
-     "a_words": "head dancer (lead) and tail dancer",
-     "b_words": "one dancer alone inside each costume"
+     "verdict": "apart"
+    },
+    {
+     "verdict": "apart"
     },
     {
      "verdict": "apart"
     },
     {
      "verdict": "otherwise",
-     "a_words": "Avoid slouching or letting the arms become limp",
-     "b_words": "deja caer los brazos, sueltos, sin fuerza"
+     "a_words": "do not lose the 'compás'",
+     "b_words": "deja caer los brazos, sueltos"
     },
     {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "same",
-     "a_words": "couples center dancing",
-     "b_words": "some partnering, with couples holding hands"
+     "verdict": "general",
+     "a_words": "moves the right foot forward",
+     "b_words": "Stepping and shifting weight"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
-     "verdict": "otherwise",
+     "verdict": "same",
      "a_words": "head dancer (lead) and tail dancer",
-     "b_words": "one dancer alone"
+     "b_words": "the two dancers in each costume"
+    },
+    {
+     "verdict": "apart"
     },
     {
      "verdict": "apart"
     },
     {
      "verdict": "otherwise",
-     "a_words": "Avoid slouching or letting the arms become limp",
+     "a_words": "do not lose the 'compás' (rhythmic timing)",
      "b_words": "deja caer los brazos, sueltos, sin fuerza"
     },
     {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "same",
-     "a_words": "couples center dancing",
-     "b_words": "couples holding hands"
+     "verdict": "general",
+     "a_words": "moves the right foot forward",
+     "b_words": "Stepping and shifting weight"
     }
    ]
   },
   "2": {
    "gemini-3.5-flash-lite": [
+    {
+     "verdict": "general",
+     "a_words": "couples",
+     "b_words": "couples"
+    },
     {
      "verdict": "same",
      "a_words": "flowered dresses",
@@ -817,25 +907,25 @@
     },
     {
      "verdict": "same",
-     "a_words": "holding their wooden sticks",
-     "b_words": "holding swords or sticks"
+     "a_words": "wooden sticks",
+     "b_words": "sticks"
     },
     {
      "verdict": "same",
      "a_words": "white handkerchief",
      "b_words": "white handkerchiefs"
-    },
-    {
-     "verdict": "otherwise",
-     "a_words": "group unison",
-     "b_words": "Couples in a closed hold"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
      "verdict": "same",
-     "a_words": "flowered dresses",
-     "b_words": "patterned floral skirt"
+     "a_words": "couples center dancing",
+     "b_words": "some partnering, with couples"
+    },
+    {
+     "verdict": "same",
+     "a_words": "spurs",
+     "b_words": "spurs"
     },
     {
      "verdict": "apart"
@@ -849,17 +939,17 @@
      "verdict": "same",
      "a_words": "holds and twirls a white handkerchief overhead",
      "b_words": "hold and wave white handkerchiefs overhead"
-    },
-    {
-     "verdict": "otherwise",
-     "a_words": "None; group unison",
-     "b_words": "Couples in a closed hold"
     }
    ]
   },
   "3": {
    "gemini-3.5-flash-lite": [
     {
+     "verdict": "otherwise",
+     "a_words": "group unison",
+     "b_words": "Couples in a closed hold"
+    },
+    {
      "verdict": "cannot"
     },
     {
@@ -870,106 +960,98 @@
     },
     {
      "verdict": "apart"
-    },
-    {
-     "verdict": "same",
-     "a_words": "arms become limp",
-     "b_words": "no se nos caigan los codos hacia abajo"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
+     "verdict": "otherwise",
+     "a_words": "None; group unison",
+     "b_words": "Couples in a closed hold"
+    },
+    {
      "verdict": "cannot"
     },
     {
-     "verdict": "apart"
+     "verdict": "otherwise",
+     "a_words": "dynamic and rhythmically responsive; theatrical jazz includes stylized partnering",
+     "b_words": "none, solo dancing"
     },
     {
      "verdict": "apart"
     },
     {
      "verdict": "apart"
-    },
-    {
-     "verdict": "same",
-     "a_words": "letting the arms become limp",
-     "b_words": "que no se nos caigan los codos hacia abajo"
     }
    ]
   },
   "4": {
    "gemini-3.5-flash-lite": [
     {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "same",
-     "a_words": "A line or circle",
-     "b_words": "line formation transforming into circles"
+     "verdict": "general",
+     "a_words": "parties",
+     "b_words": "club"
     },
     {
      "verdict": "same",
-     "a_words": "manipulate the large skirt",
-     "b_words": "holding and manipulating skirts"
+     "a_words": "letting the arms become limp",
+     "b_words": "que no se nos caigan los codos hacia abajo"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Two steps right, two steps left",
+     "b_words": "side-to-side stepping"
+    },
+    {
+     "verdict": "general",
+     "a_words": "celebratory dance",
+     "b_words": "community hall"
     },
     {
      "verdict": "same",
-     "a_words": "rapid circular motions",
-     "b_words": "rapid steps synchronized with the spin"
+     "a_words": "line (fila)",
+     "b_words": "line formation"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
-     "verdict": "apart"
+     "verdict": "general",
+     "a_words": "concerts, parties",
+     "b_words": "dance hall or club"
     },
     {
-     "verdict": "apart"
+     "verdict": "same",
+     "a_words": "letting the arms become limp",
+     "b_words": "que no se nos caigan los codos hacia abajo"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Two steps to the right; Two steps to the left",
+     "b_words": "side-to-side stepping"
+    },
+    {
+     "verdict": "general",
+     "a_words": "celebratory dance",
+     "b_words": "community hall"
     },
     {
      "verdict": "same",
      "a_words": "line or circle",
      "b_words": "line formation transforming into circles"
-    },
-    {
-     "verdict": "same",
-     "a_words": "arms used to manipulate the large skirt",
-     "b_words": "manipulating skirts"
-    },
-    {
-     "verdict": "same",
-     "a_words": "Wheel round continuously in rapid circular motions",
-     "b_words": "stepping pattern in circles, rapid steps"
     }
    ]
   },
   "5": {
    "gemini-3.5-flash-lite": [
     {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": null,
-     "why": "the words it copied do not stand in the texts",
-     "said": "same"
-    },
-    {
-     "verdict": "apart"
-    },
-    {
      "verdict": "same",
-     "a_words": "top hats",
-     "b_words": "top hat"
+     "a_words": "manipulate the large skirt",
+     "b_words": "holding and manipulating skirts"
     },
     {
-     "verdict": "otherwise",
-     "a_words": "crossing steps, side steps, and heavy stomps",
-     "b_words": "the feet never cross, the knees stay low, and there is no stamping"
-    }
-   ],
-   "gemini-3.1-flash-lite": [
+     "verdict": "general",
+     "a_words": "rapid circular motions",
+     "b_words": "rapid steps synchronized with the spin"
+    },
     {
      "verdict": "same",
      "a_words": "garmon",
@@ -977,12 +1059,43 @@
     },
     {
      "verdict": "same",
-     "a_words": "rapid stamps, kicks",
-     "b_words": "quick steps, hops, and kicks"
+     "a_words": "kicks",
+     "b_words": "kicks"
+    },
+    {
+     "verdict": "general",
+     "a_words": "arm gestures",
+     "b_words": "arms move in coordinated sweeping gestures"
+    }
+   ],
+   "gemini-3.1-flash-lite": [
+    {
+     "verdict": "same",
+     "a_words": "arms used to manipulate the large skirt",
+     "b_words": "holding and manipulating skirts"
+    },
+    {
+     "verdict": "same",
+     "a_words": "Wheel round continuously in rapid circular motions",
+     "b_words": "quick running or stepping pattern in circles"
+    },
+    {
+     "verdict": "same",
+     "a_words": "garmon",
+     "b_words": "accordion"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Fast travelling footwork",
+     "b_words": "footwork is fast and energetic"
     },
     {
      "verdict": "apart"
-    },
+    }
+   ]
+  },
+  "6": {
+   "gemini-3.5-flash-lite": [
     {
      "verdict": "same",
      "a_words": "top hats",
@@ -990,38 +1103,8 @@
     },
     {
      "verdict": "otherwise",
-     "a_words": "crossing steps, side steps, and heavy stomps",
-     "b_words": "feet never cross, the knees stay low, and there is no stamping"
-    }
-   ]
-  },
-  "6": {
-   "gemini-3.5-flash-lite": [
-    {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "same",
-     "a_words": "fur",
-     "b_words": "fur"
-    },
-    {
-     "verdict": "same",
-     "a_words": "around the dance floor",
-     "b_words": "occupy the center of the floor"
-    },
-    {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "same",
-     "a_words": "poncho",
-     "b_words": "poncho"
-    }
-   ],
-   "gemini-3.1-flash-lite": [
-    {
-     "verdict": "cannot"
+     "a_words": "heavy stomps",
+     "b_words": "no stamping at any point"
     },
     {
      "verdict": null,
@@ -1030,46 +1113,76 @@
     },
     {
      "verdict": "same",
+     "a_words": "elevated poles",
+     "b_words": "elevated poles"
+    },
+    {
+     "verdict": "general",
      "a_words": "Partnered",
      "b_words": "Couples"
+    }
+   ],
+   "gemini-3.1-flash-lite": [
+    {
+     "verdict": "same",
+     "a_words": "top hats",
+     "b_words": "top hat"
     },
     {
      "verdict": "otherwise",
-     "a_words": "Rigid synchronicity between head dancer (lead) and tail dancer",
-     "b_words": "synchronized manipulation of the dragon segments rather than physical partner contact"
+     "a_words": "Stomp the left foot firmly on the ground",
+     "b_words": "there is no stamping at any point"
+    },
+    {
+     "verdict": "general",
+     "a_words": "atumpan",
+     "b_words": "drums"
     },
     {
      "verdict": "same",
-     "a_words": "huaso's hat, shirts, a flannel poncho, riding pants, a short jacket, riding boots",
-     "b_words": "dark hat, patterned poncho, dark trousers, and boots"
+     "a_words": "elevated poles (jongs)",
+     "b_words": "elevated poles"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Partnered",
+     "b_words": "Couples"
     }
    ]
   },
   "7": {
    "gemini-3.5-flash-lite": [
     {
-     "verdict": "otherwise",
-     "a_words": "Face-to-face counterweight balance with interlocked crossed hands",
-     "b_words": "coupled pairs holding hands and spinning rapidly around each other"
+     "verdict": "apart"
     },
     {
      "verdict": "same",
-     "a_words": "guitar, accordion, guitarron, harp",
-     "b_words": "guitar, accordion, percussion, harp"
-    },
-    {
-     "verdict": "same",
-     "a_words": "upright torso with a proud chest and slightly bent knees",
-     "b_words": "upright torso, spine held tall, chest open, knees slightly bent"
+     "a_words": "poncho",
+     "b_words": "poncho"
     },
     {
      "verdict": "apart"
     },
     {
-     "verdict": "apart"
+     "verdict": "same",
+     "a_words": "guitar",
+     "b_words": "guitar"
+    },
+    {
+     "verdict": "general",
+     "a_words": "upright torso",
+     "b_words": "upright torso"
     }
    ],
    "gemini-3.1-flash-lite": [
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "same",
+     "a_words": "huaso's hat, shirts, a flannel poncho",
+     "b_words": "dark hat, patterned poncho"
+    },
     {
      "verdict": "same",
      "a_words": "interlocked crossed hands",
@@ -1081,24 +1194,18 @@
      "said": "same"
     },
     {
-     "verdict": "same",
+     "verdict": "general",
      "a_words": "upright torso with a proud chest and slightly bent knees",
      "b_words": "upright torso, spine held tall, chest open, knees slightly bent"
-    },
-    {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "apart"
     }
    ]
   },
   "8": {
    "gemini-3.5-flash-lite": [
     {
-     "verdict": null,
-     "why": "the words it copied do not stand in the texts",
-     "said": "same"
+     "verdict": "same",
+     "a_words": "pareo fabric",
+     "b_words": "pareos"
     },
     {
      "verdict": "apart"
@@ -1107,15 +1214,25 @@
      "verdict": "apart"
     },
     {
-     "verdict": "cannot"
+     "verdict": "apart"
     },
     {
-     "verdict": "apart"
+     "verdict": "same",
+     "a_words": "silk handkerchief",
+     "b_words": "decorated sticks"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
-     "verdict": "same",
+     "verdict": "general",
+     "a_words": "pareo fabric",
+     "b_words": "pareos"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "general",
      "a_words": "not obvious",
      "b_words": "without physical contact"
     },
@@ -1123,82 +1240,92 @@
      "verdict": "apart"
     },
     {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "apart"
+     "verdict": "same",
+     "a_words": "silk handkerchief",
+     "b_words": "decorated sticks"
     }
    ]
   },
   "9": {
    "gemini-3.5-flash-lite": [
     {
-     "verdict": "otherwise",
-     "a_words": "sitting in rows or a semi-circle",
-     "b_words": "stand in a ring"
-    },
-    {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "apart"
-    },
-    {
      "verdict": "cannot"
     },
     {
      "verdict": "apart"
+    },
+    {
+     "verdict": "otherwise",
+     "a_words": "sitting in rows or a semi-circle",
+     "b_words": "nobody sits or kneels at any point"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "same",
+     "a_words": "Concentric rings",
+     "b_words": "move in a circle"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "general",
+     "a_words": "steps to suit the energetic rhythm",
+     "b_words": "movements combining drum beat gestures"
+    },
+    {
      "verdict": "otherwise",
      "a_words": "sitting in rows or a semi-circle",
-     "b_words": "stand in a ring"
-    },
-    {
-     "verdict": "same",
-     "a_words": "Circular partner dance",
-     "b_words": "Partner dance"
+     "b_words": "nobody sits or kneels at any point"
     },
     {
      "verdict": "apart"
     },
     {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "apart"
+     "verdict": null,
+     "why": "the words it copied do not stand in the texts",
+     "said": "same"
     }
    ]
   },
   "10": {
    "gemini-3.5-flash-lite": [
     {
+     "verdict": "general",
+     "a_words": "rebana, maracas, shallow gong",
+     "b_words": "percussion"
+    },
+    {
      "verdict": "apart"
     },
     {
      "verdict": "apart"
+    },
+    {
+     "verdict": "general",
+     "a_words": "festivals, rituals, and private celebrations",
+     "b_words": "outdoor public street/square"
     },
     {
      "verdict": "otherwise",
      "a_words": "Wheel round continuously in rapid circular motions",
      "b_words": "they never turn or travel"
-    },
-    {
-     "verdict": "same",
-     "a_words": "Paired dance involving turning together",
-     "b_words": "couples hold hands and move together"
-    },
-    {
-     "verdict": "apart"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
+     "verdict": "general",
+     "a_words": "rebana, maracas, shallow gong",
+     "b_words": "percussion"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
      "verdict": "apart"
     },
     {
@@ -1208,32 +1335,28 @@
      "verdict": "otherwise",
      "a_words": "Wheel round continuously in rapid circular motions",
      "b_words": "they never turn or travel"
-    },
-    {
-     "verdict": "same",
-     "a_words": "turning together",
-     "b_words": "turns"
-    },
-    {
-     "verdict": "apart"
     }
    ]
   },
   "11": {
    "gemini-3.5-flash-lite": [
     {
+     "verdict": "same",
+     "a_words": "turning together without letting go of the partner",
+     "b_words": "couples hold hands and move together"
+    },
+    {
      "verdict": "cannot"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Upright and vertical",
+     "b_words": "upright torso"
     },
     {
      "verdict": "same",
-     "a_words": "rows or a semi-circle",
-     "b_words": "A single line"
-    },
-    {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "cannot"
+     "a_words": "sitting in rows",
+     "b_words": "single line of dancers sitting"
     },
     {
      "verdict": "apart"
@@ -1241,18 +1364,22 @@
    ],
    "gemini-3.1-flash-lite": [
     {
-     "verdict": "cannot"
+     "verdict": "general",
+     "a_words": "Paired dance",
+     "b_words": "couples"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Upright and vertical",
+     "b_words": "upright torso"
     },
     {
      "verdict": "same",
      "a_words": "sitting in rows",
-     "b_words": "A single line of dancers sitting"
-    },
-    {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "cannot"
+     "b_words": "single line of dancers sitting"
     },
     {
      "verdict": "apart"
@@ -1261,6 +1388,39 @@
   },
   "12": {
    "gemini-3.5-flash-lite": [
+    {
+     "verdict": "general",
+     "a_words": "Upright",
+     "b_words": "upright torso"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Non-contact",
+     "b_words": "non-contact hold"
+    },
+    {
+     "verdict": "same",
+     "a_words": "holding a bamboo stick",
+     "b_words": "hold swords or bamboo sticks"
+    },
+    {
+     "verdict": "general",
+     "a_words": "traveling along the perimeter",
+     "b_words": "move in a circle"
+    }
+   ],
+   "gemini-3.1-flash-lite": [
+    {
+     "verdict": "general",
+     "a_words": "Upright",
+     "b_words": "upright torso"
+    },
+    {
+     "verdict": "apart"
+    },
     {
      "verdict": "same",
      "a_words": "Non-contact",
@@ -1272,64 +1432,20 @@
      "b_words": "bamboo sticks"
     },
     {
-     "verdict": "same",
+     "verdict": "general",
      "a_words": "around the hall",
-     "b_words": "in a circle"
-    },
-    {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "apart"
-    }
-   ],
-   "gemini-3.1-flash-lite": [
-    {
-     "verdict": "same",
-     "a_words": "Non-contact partner coordination",
-     "b_words": "non-contact hold"
-    },
-    {
-     "verdict": "same",
-     "a_words": "bamboo stick",
-     "b_words": "bamboo sticks"
-    },
-    {
-     "verdict": "same",
-     "a_words": "around the hall",
-     "b_words": "in a circle"
-    },
-    {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "apart"
+     "b_words": "move in a circle"
     }
    ]
   },
   "13": {
    "gemini-3.5-flash-lite": [
     {
-     "verdict": "otherwise",
-     "a_words": "Two facing lines",
-     "b_words": "never face each other"
-    },
-    {
-     "verdict": "same",
-     "a_words": "A line or semicircle that travels laterally",
-     "b_words": "straight line or curved line moving together"
-    },
-    {
-     "verdict": "cannot"
-    },
-    {
      "verdict": "cannot"
     },
     {
      "verdict": "apart"
-    }
-   ],
-   "gemini-3.1-flash-lite": [
+    },
     {
      "verdict": "otherwise",
      "a_words": "Two facing lines",
@@ -1338,13 +1454,28 @@
     {
      "verdict": "same",
      "a_words": "A line or semicircle",
-     "b_words": "straight line or curved line"
+     "b_words": "single straight line or curved line"
+    },
+    {
+     "verdict": "apart"
+    }
+   ],
+   "gemini-3.1-flash-lite": [
+    {
+     "verdict": "cannot"
     },
     {
      "verdict": "apart"
     },
     {
-     "verdict": "apart"
+     "verdict": "otherwise",
+     "a_words": "Two facing lines",
+     "b_words": "The dancers never face each other across the set"
+    },
+    {
+     "verdict": "same",
+     "a_words": "A line or semicircle",
+     "b_words": "single straight line or curved line"
     },
     {
      "verdict": "apart"
@@ -1357,93 +1488,97 @@
      "verdict": "apart"
     },
     {
+     "verdict": "apart"
+    },
+    {
      "verdict": "same",
-     "a_words": "semi-circle of musicians and singers",
-     "b_words": "clapping and singing while soloists dance in front of them"
+     "a_words": "holds weight of frame overhead while pulling control cords for eyes, mouth, and ears",
+     "b_words": "manipulates the lion's head and eyes, while the rear dancer supports the body"
+    },
+    {
+     "verdict": "same",
+     "a_words": "Soloist performing in front of a semi-circle of musicians",
+     "b_words": "soloists dance in front of them on a wooden board"
     },
     {
      "verdict": "cannot"
-    },
-    {
-     "verdict": "same",
-     "a_words": "Accordion",
-     "b_words": "accordion"
-    },
-    {
-     "verdict": "same",
-     "a_words": "individual in a group formation",
-     "b_words": "solo execution in group formation"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
-     "verdict": "same",
-     "a_words": "Head dancer holds weight of frame overhead",
-     "b_words": "front dancer manipulates the lion's head"
+     "verdict": "apart"
+    },
+    {
+     "verdict": "apart"
     },
     {
      "verdict": "same",
-     "a_words": "soloist performing in front of a semi-circle",
-     "b_words": "soloists dance in front of them"
+     "a_words": "holds weight of frame overhead while pulling control cords for eyes, mouth, and ears",
+     "b_words": "manipulates the lion's head and eyes, while the rear dancer supports the body"
+    },
+    {
+     "verdict": "same",
+     "a_words": "wooden 'tablao' for resonance",
+     "b_words": "wooden board"
     },
     {
      "verdict": "cannot"
-    },
-    {
-     "verdict": "same",
-     "a_words": "Accordion",
-     "b_words": "accordion"
-    },
-    {
-     "verdict": "same",
-     "a_words": "individual in a group formation",
-     "b_words": "solo execution in group formation"
     }
    ]
   },
   "15": {
    "gemini-3.5-flash-lite": [
     {
-     "verdict": "cannot"
+     "verdict": "same",
+     "a_words": "Accordion",
+     "b_words": "accordion"
     },
     {
      "verdict": "same",
-     "a_words": "dupattas",
+     "a_words": "individual in a group formation",
+     "b_words": "solo execution in group formation"
+    },
+    {
+     "verdict": "same",
+     "a_words": "gourd rattles",
+     "b_words": "percussion"
+    },
+    {
+     "verdict": "same",
+     "a_words": "dupattas (scarves)",
      "b_words": "dupatta"
     },
     {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "otherwise",
-     "a_words": "Non-contact",
-     "b_words": "close embrace"
+     "verdict": "general",
+     "a_words": "Lunar New Year festivities",
+     "b_words": "festive or celebratory occasion"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
-     "verdict": "cannot"
+     "verdict": "same",
+     "a_words": "Accordion",
+     "b_words": "accordion"
     },
     {
      "verdict": "same",
-     "a_words": "traditional clothing with floating dupattas",
+     "a_words": "individual in a group formation",
+     "b_words": "solo execution in group formation"
+    },
+    {
+     "verdict": "general",
+     "a_words": "dawure, atoke, atumpan, apentemma, petia, brenko, donno, gourd rattles",
+     "b_words": "percussion, drums"
+    },
+    {
+     "verdict": "same",
+     "a_words": "traditional clothing with floating dupattas (scarves)",
      "b_words": "traditional beige salwar kameez with dupatta"
     },
     {
-     "verdict": "same",
-     "a_words": "Lunar New Year festivities, temple parades, business grand openings",
+     "verdict": "general",
+     "a_words": "Lunar New Year festivities, temple parades, business grand openings, and wedding ceremonies",
      "b_words": "festive or celebratory occasion"
-    },
-    {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "otherwise",
-     "a_words": "Non-contact partner coordination",
-     "b_words": "dance in a close embrace"
     }
    ]
   },
@@ -1453,6 +1588,11 @@
      "verdict": "apart"
     },
     {
+     "verdict": "otherwise",
+     "a_words": "Non-contact partner coordination",
+     "b_words": "close embrace"
+    },
+    {
      "verdict": "apart"
     },
     {
@@ -1460,11 +1600,6 @@
     },
     {
      "verdict": "apart"
-    },
-    {
-     "verdict": "same",
-     "a_words": "weddings",
-     "b_words": "wedding reception venue"
     }
    ],
    "gemini-3.1-flash-lite": [
@@ -1472,10 +1607,110 @@
      "verdict": "apart"
     },
     {
+     "verdict": "otherwise",
+     "a_words": "Non-contact partner coordination",
+     "b_words": "dance in a close embrace"
+    },
+    {
      "verdict": "apart"
     },
     {
      "verdict": "cannot"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Concise, rapid steps",
+     "b_words": "rhythmic footwork"
+    }
+   ]
+  },
+  "17": {
+   "gemini-3.5-flash-lite": [
+    {
+     "verdict": "cannot"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "general",
+     "a_words": "weddings",
+     "b_words": "wedding reception"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "same",
+     "a_words": "Hands joined",
+     "b_words": "hold hands"
+    }
+   ],
+   "gemini-3.1-flash-lite": [
+    {
+     "verdict": "cannot"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "general",
+     "a_words": "weddings",
+     "b_words": "wedding reception"
+    },
+    {
+     "verdict": "apart"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Hands joined",
+     "b_words": "Dancers hold hands"
+    }
+   ]
+  },
+  "18": {
+   "gemini-3.1-flash-lite": [
+    {
+     "verdict": "same",
+     "a_words": "Solo or pair",
+     "b_words": "independent solo movements"
+    },
+    {
+     "verdict": "same",
+     "a_words": "traditional clothing with floating dupattas",
+     "b_words": "traditional Punjabi suits (salwar kameez) with colorful dupattas"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Upright",
+     "b_words": "Upright torso"
+    },
+    {
+     "verdict": "same",
+     "a_words": "drummers in rows",
+     "b_words": "drummers are in a line"
+    },
+    {
+     "verdict": "same",
+     "a_words": "crossing steps, side steps, and heavy stomps",
+     "b_words": "Stepping sideways, stamping, crossing feet"
+    }
+   ],
+   "gemini-3.5-flash-lite": [
+    {
+     "verdict": "same",
+     "a_words": "Solo or pair",
+     "b_words": "independent solo movements in close proximity, brief hand holds"
+    },
+    {
+     "verdict": "same",
+     "a_words": "floating dupattas (scarves)",
+     "b_words": "colorful dupattas"
+    },
+    {
+     "verdict": "general",
+     "a_words": "Upright",
+     "b_words": "Upright torso"
     },
     {
      "verdict": null,
@@ -1484,73 +1719,20 @@
     },
     {
      "verdict": "same",
-     "a_words": "weddings",
-     "b_words": "wedding"
-    }
-   ]
-  },
-  "17": {
-   "gemini-3.5-flash-lite": [
-    {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "same",
-     "a_words": "Hands joined at shoulder height for turns",
-     "b_words": "hold hands with partners during turns"
-    },
-    {
-     "verdict": "same",
-     "a_words": "dupattas (scarves)",
-     "b_words": "dupattas"
-    },
-    {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "same",
-     "a_words": "drummers in rows",
-     "b_words": "The drummers are in a line"
-    }
-   ],
-   "gemini-3.1-flash-lite": [
-    {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "same",
-     "a_words": "Hands joined at shoulder height for turns",
-     "b_words": "Dancers hold hands with partners during turns"
-    },
-    {
-     "verdict": "same",
-     "a_words": "dupattas (scarves)",
-     "b_words": "colorful dupattas"
-    },
-    {
-     "verdict": "cannot"
-    },
-    {
-     "verdict": "same",
-     "a_words": "drummers in rows",
-     "b_words": "drummers are in a line"
-    }
-   ]
-  },
-  "18": {
-   "gemini-3.5-flash-lite": [
-    {
-     "verdict": "same",
      "a_words": "crossing steps, side steps, and heavy stomps",
      "b_words": "Stepping sideways, stamping, crossing feet"
-    },
+    }
+   ]
+  },
+  "19": {
+   "gemini-3.5-flash-lite": [
     {
      "verdict": "same",
-     "a_words": "Two parallel rows",
-     "b_words": "two parallel lines"
+     "a_words": "Two parallel rows of about twenty performers facing each other",
+     "b_words": "Men stand in two parallel lines facing each other"
     },
     {
-     "verdict": "same",
+     "verdict": "general",
      "a_words": "Rigid, upright torso with a proud chest",
      "b_words": "upright, chest lifted, strong and proud torso"
     },
@@ -1561,21 +1743,19 @@
      "verdict": null,
      "why": "the words it copied do not stand in the texts",
      "said": "same"
+    },
+    {
+     "verdict": "apart"
     }
    ],
    "gemini-3.1-flash-lite": [
-    {
-     "verdict": "same",
-     "a_words": "crossing steps, side steps, and heavy stomps",
-     "b_words": "Stepping sideways, stamping, crossing feet"
-    },
     {
      "verdict": "same",
      "a_words": "Two static or slowly advancing parallel rows",
      "b_words": "two parallel lines"
     },
     {
-     "verdict": "same",
+     "verdict": "general",
      "a_words": "upright torso with a proud chest",
      "b_words": "upright, chest lifted, strong and proud torso"
     },
@@ -1583,22 +1763,26 @@
      "verdict": "apart"
     },
     {
-     "verdict": null,
-     "why": "the words it copied do not stand in the texts",
-     "said": "same"
-    }
-   ]
-  },
-  "19": {
-   "gemini-3.5-flash-lite": [
-    {
-     "verdict": "cannot"
+     "verdict": "same",
+     "a_words": "large drums, small drums",
+     "b_words": "drums"
     },
     {
      "verdict": "apart"
+    }
+   ]
+  },
+  "20": {
+   "gemini-3.5-flash-lite": [
+    {
+     "verdict": "general",
+     "a_words": "Hands often held high",
+     "b_words": "reach overhead"
     },
     {
-     "verdict": "cannot"
+     "verdict": "general",
+     "a_words": "upright posture",
+     "b_words": "Upright torso"
     },
     {
      "verdict": "same",
@@ -1606,20 +1790,19 @@
      "b_words": "Two parallel lines facing each other"
     },
     {
-     "verdict": "otherwise",
-     "a_words": "large drums, small drums, tambourines, brass cymbals, leather bagpipes, flutes",
-     "b_words": "piano alone; no drums and no wind instruments are heard"
+     "verdict": "apart"
     }
    ],
    "gemini-3.1-flash-lite": [
     {
-     "verdict": "cannot"
+     "verdict": "general",
+     "a_words": "Hands often held high",
+     "b_words": "reach overhead"
     },
     {
-     "verdict": "apart"
-    },
-    {
-     "verdict": "cannot"
+     "verdict": "general",
+     "a_words": "upright posture",
+     "b_words": "Upright torso"
     },
     {
      "verdict": "same",
