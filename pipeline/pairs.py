@@ -87,6 +87,14 @@ VERSION = 3                       # of the question: a new question is a new rea
 VERDICTS = ("same", "otherwise", "apart", "cannot")
 READINGS = VERDICTS + ("general",)          # what one reader's answer comes to for one pair: a 'same' whose weight is not 'specific' is 'general'
 WEIGHTS = ("specific", "general")
+# The rules that settle a reading are not the question: when one changes, the examination is counted again from the readings that are
+# kept, and nothing is asked.
+# 1: the words a reader copies stand in the two texts.
+# 2 (21 December 2026): a 'same' is specific only when the two phrases the reader copied share a word. The third version's first reading
+#   of the library, read by eye: of 9 pairs both models called 'same' and specific, 3 set side by side phrases that do not say one
+#   thing ("rapidly flex and release the knees" beside "Oscillating hips alternating sides"). No phrase pair that shared a word was wrong.
+#   Counted again on the examination from its kept readings: 20 of 26 found (21 before), 3 of 22 general pairs called specific (4 before).
+RULES = 2
 SUBJECTS = {"occasion": "when and where it is danced", "dress": "what is worn and held", "formation": "the formation and the use of space",
             "partnering": "who dances with whom, and the hold", "posture": "posture", "arms": "arms and hands", "steps": "what the feet do",
             "instruments": "the instruments", "mistakes": "what goes wrong, and what to avoid"}
@@ -296,6 +304,54 @@ def stands(words, text):
     return 1 <= len(w.split()) <= 14 and (" " + w + " ") in t
 
 
+_NO_WORD = frozenset("""with that this from their them they each other another while into onto over under about around between during through both same
+very more most some such than then also only just when where which whose there here have has having been being were was are the and for not but all any one
+two three four his her its our your who what how why can may will would should could must does did done make made makes dance dances dancer dancers dancing
+danced move moves moving movement movements perform performs performed performing performance style styles often usually typically traditionally sometimes
+basic step steps stepping""".split())
+# a phrase in another language shares no word with one in English and may say the same thing: no rule here can compare the two
+_OTHER_TONGUE = frozenset("de la el los las que con para del al lo le en una por sin les du et une der das und mit il gli della uma nao y".split())
+
+
+def _words(phrase):
+    out = set()
+    for w in re.split(r"[^0-9A-Za-z\u00c0-\u024f]+", str(phrase or "")):
+        w = "".join(c for c in unicodedata.normalize("NFKD", w.lower()) if not unicodedata.combining(c))
+        if len(w) >= 3 and w not in _NO_WORD:
+            out.add(w)
+    return out
+
+
+def _one_word(x, y):
+    """Are two words one word, a plural or an ending aside? (hat, hats; simple, simples; manipulate, manipulating)"""
+    if x == y or x.rstrip("s") == y.rstrip("s"):
+        return True
+    n = 0
+    while n < min(len(x), len(y)) and x[n] == y[n]:
+        n += 1
+    return n >= 4 and len(x) - n <= 3 and len(y) - n <= 3
+
+
+def share_a_word(a, b):
+    return any(_one_word(x, y) for x in _words(a) for y in _words(b))
+
+
+def another_language(phrase):
+    p = str(phrase or "")
+    return any(ord(c) > 127 and c.isalpha() for c in p) or any(w in _OTHER_TONGUE for w in re.split(r"[^a-z]+", p.lower()))
+
+
+def verdict_of(r):
+    """What one reading comes to under the rules: its verdict, and `general` for a `same` whose two copied phrases share
+    no word (unless one of them is in another language, which no rule here can compare). None for no reading."""
+    v = (r or {}).get("verdict")
+    if v == "same":
+        a, b = r.get("a_words") or "", r.get("b_words") or ""
+        if not (share_a_word(a, b) or another_language(a) or another_language(b)):
+            return "general"
+    return v
+
+
 def reading(jd, batch):
     """What one model said of a batch: [{verdict, a_words, b_words} or None], one for each pair, in order. A verdict that
     is not one of the four is no reading; a `same` or an `otherwise` whose words do not stand in the two texts is no reading.
@@ -311,7 +367,9 @@ def reading(jd, batch):
         if v in ("same", "otherwise"):
             aw, bw = str(item.get("a_words") or "").strip(), str(item.get("b_words") or "").strip()
             if not (stands(aw, batch[n]["a"]) and stands(bw, batch[n]["b"])):
-                out[n] = {"verdict": None, "why": "the words it copied do not stand in the texts", "said": v}
+                # kept with the words it copied, for a session to read: on 21 December three of five such losses in the examination
+                # were lists of instruments, and nothing said what the reader had written
+                out[n] = {"verdict": None, "why": "the words it copied do not stand in the texts", "said": v, "a_words": aw[:160], "b_words": bw[:160]}
                 continue
             if v == "same" and str(item.get("weight") or "").strip().lower() != "specific":
                 v = "general"
@@ -323,7 +381,7 @@ def reading(jd, batch):
 
 def settle(first, second):
     """One pair, two readings (each a dict from `reading`, or None). The verdict that stands, and why when none does."""
-    v1, v2 = ((r or {}).get("verdict") for r in (first, second))
+    v1, v2 = (verdict_of(r) for r in (first, second))
     if v1 is None and v2 is None:
         return "unread"
     if v1 is None or v2 is None:
@@ -466,6 +524,13 @@ def _days(a, b):
         return None
 
 
+def may_be_counted_again(examined, exam):
+    """A finished examination of this question and these texts, settled under an older rule: its readings are kept, and it
+    is counted again without asking anything."""
+    return bool(examined) and examined.get("version") == VERSION and examined.get("exam") == fingerprint(exam) and bool(examined.get("complete")) \
+        and not examined.get("retake") and isinstance(examined.get("readings"), dict) and int(examined.get("rules") or 1) != RULES
+
+
 def resumable(examined, day, exam):
     """May the readings of an earlier sitting be kept? The same question, the same texts, not finished, and begun
     within UNFINISHED_DAYS."""
@@ -514,7 +579,7 @@ def examine(llm, exam, day, before=None):
                 models.append(m)
         for k, x in enumerate(b):
             i = str(x["id"])
-            each = [((r[k] or {}).get("verdict") or "unread") if k < len(r) else "unread" for _, r in two] + ["unread", "unread"]
+            each = [(verdict_of(r[k]) or "unread") if k < len(r) else "unread" for _, r in two] + ["unread", "unread"]
             alone[0][i], alone[1][i] = each[0], each[1]
             said[i] = settle(*[r[k] if k < len(r) else None for _, r in two]) if len(two) == 2 else ("one_reading" if two else "unread")
             for (m, _), v in zip(two, each):
@@ -527,7 +592,7 @@ def examine(llm, exam, day, before=None):
                 weighed.append({"id": i, "subject": x["subject"], "judged": x["weight"], "said": "specific" if said[i] == "same" else "general", "first": each[0], "second": each[1]})
     done = sum(1 for n in range(len(bs)) if len(readings[str(n)]) >= 2)
     together = score(items, said)
-    out = {"version": VERSION, "exam": fingerprint(exam), "began": (before or {}).get("began") or day, "on": day,
+    out = {"version": VERSION, "rules": RULES, "exam": fingerprint(exam), "began": (before or {}).get("began") or day, "on": day,
            "complete": done == len(bs), "batches": len(bs), "batches_with_two_readings": done, "questions_asked_at_this_sitting": asked,
            "sittings": int((before or {}).get("sittings") or 0) + 1, "models": models,
            "together": together, "first_reader_alone": score(items, alone[0]), "second_reader_alone": score(items, alone[1]),
@@ -556,6 +621,8 @@ def due_for_examination(examined, day, exam=None):
         return "the day of the last examination cannot be read"
     if examined.get("retake"):
         return "a model that had not taken the examination answered on %s" % examined["retake"]
+    if examined.get("complete") and int(examined.get("rules") or 1) != RULES:
+        return "the rules that settle a reading changed: it is counted again from the readings that are kept"
     if not examined.get("complete"):
         return "the examination is not finished: %s of %s batches have two readings" % (examined.get("batches_with_two_readings", 0), examined.get("batches", "its"))
     if age > EXAM_DAYS or age < 0:
@@ -762,7 +829,7 @@ def night(llm, lib, state, exam, examined, day, budget, deadline=None):
             if v in ("same", "general", "otherwise"):
                 e.update(a_words=r1["a_words"], b_words=r1["b_words"])
             elif v == "differed":
-                e["said"] = [r1.get("verdict"), r2.get("verdict")]
+                e["said"] = [verdict_of(r1), verdict_of(r2)]
             if v not in STANDING:
                 e["tries"] = (int(old.get("tries") or 0) + 1) if old.get("sha") == x["sha"] and old.get("version") == VERSION else 1
             dances.setdefault(x["_slug"], {})[x["key"]] = e
@@ -787,13 +854,19 @@ def run(root=".", llm=None, budget=None, minutes=None):
     state = jload(os.path.join(root, STATE), {}) or {}
     state.pop("updated", None)                                                        # the day `save_if_changed` writes: not part of what the file says
     if state.get("version") != VERSION:
-        state = {"version": VERSION, "dances": {}, "controls": {}, "known": {"asked": 0, "right": 0, "batches_thrown_away": 0}, "nights": []}
+        state = {"version": VERSION, "rules": RULES, "dances": {}, "controls": {}, "known": {"asked": 0, "right": 0, "batches_thrown_away": 0}, "nights": []}
     for slug in [s for s in state["dances"] if s not in lib]:                         # a dance no longer shown, or with nothing side by side
         del state["dances"][slug]
     for slug, entries in state["dances"].items():                                     # a pair whose texts changed is no longer a reading of them
         now = {p["key"]: p["sha"] for p in lib[slug]["pairs"]}
         for key in [k for k, e in entries.items() if now.get(k) != e.get("sha")]:
             del entries[key]
+    if int(state.get("rules") or 1) != RULES:                                         # readings settled under an older rule are settled again, from the words kept
+        for entries in state["dances"].values():
+            for e in entries.values():
+                if e.get("verdict") == "same" and verdict_of(e) == "general":
+                    e.update(verdict="general", by_rule="the two phrases share no word")
+        state["rules"] = RULES
     examined = jload(os.path.join(root, EXAMINED), {}) or {}
     llm = llm or LLM()
     # The stage sits twice in a night (at its start, and before the dossier is counted): what one sitting could not ask, because a
@@ -812,7 +885,10 @@ def run(root=".", llm=None, budget=None, minutes=None):
     else:
         if why:
             rep.note("the examination is taken: " + why)
-            examined = examine(llm, exam, day, examined if resumable(examined, day, exam) else None)
+            again, was = may_be_counted_again(examined, exam), examined.get("on")
+            examined = examine(llm, exam, day, examined if (again or resumable(examined, day, exam)) else None)
+            if again:
+                examined["on"] = was                      # counted again, not taken again: its day stays the day its last reading was given
             jsave(os.path.join(root, EXAMINED), examined)
             rep.inc("examination_sittings", 1)
             rep.inc("examination_questions_asked", examined["questions_asked_at_this_sitting"])
