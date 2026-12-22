@@ -18,6 +18,20 @@ profile does not count.
 A reading holds for the text it read. A profile that is written again is read again; "restricted" stands meanwhile.
 A person's verdict, written into the state file under "person", outranks the readers'.
 The writer's own verdict (is_sacred) and the original catalogue's are not touched: those dances stay withheld.
+
+One dance, one ruling (22 December 2026). A second reader of the library found the rule contradicting itself: fourteen
+dances stood in the atlas twice, withheld under one entry and taught or being prepared under the other (Kathak, Chhau,
+the Dragon dance, Adumu ...), and 109 entries the catalogue itself files under "ritual and sacred" were taught or being
+prepared, eleven of them counted as ready. The rulings above are each made for one entry alone, so nothing compared
+them. holds() does, for the whole catalogue at once, and every later stage reads its answer from the entry itself
+(the field "teaching_held", written when the catalogue is built):
+  own        - the entry earned it alone: the writer, the original catalogue, a reading, or a person said so.
+  unread     - marked by keywords and not yet read as open: held back until it is read, as the module always said.
+  family     - filed under "ritual and sacred": not taught until the dance has been read against what its own
+               community has published. No reading of that kind exists yet, so today only a person's verdict opens it.
+  same_dance - another entry of the same dance (one Wikidata item, or one name) is held: the withholding wins.
+Careful side: this holds back dances that are in truth open (a social dance a classifier filed under "ritual and
+sacred"). A dance held back keeps its story; a dance taught against its community's wish cannot be taken back.
 """
 import hashlib
 import json
@@ -32,6 +46,13 @@ STATE = "restriction_readings.json"
 VERSION = 1
 SETTLED = ("restricted", "open", "unclear")
 AGAIN_HOURS = 6
+FAMILY = "ritual-sacred"          # the family the catalogue files ritual and sacred dances under (pipeline/taxonomy.py)
+HELD = "teaching_held"            # the field an entry of the catalogue carries while its teaching is withheld
+ORDER = ("own", "unread", "family", "same_dance")
+NOTES = {"own": "Sacred or restricted: the story is told, the dance is not taught.",
+         "unread": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
+         "family": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+         "same_dance": "Another entry of this dance in the atlas is withheld as sacred or restricted ({other}): the story is told, the dance is not taught under any of its entries."}
 SYSTEM = (
     "You read one researched profile of a dance for a library that teaches dances to the general public. Answer one "
     "question from the profile's own words only: may this dance be taught to anybody today, or do the profile's words "
@@ -168,6 +189,122 @@ def standing(rec, entry):
     if not rec.get("sacred_cue_flag"):
         return "open"
     return "open" if v == "open" else "unread"
+
+
+def name_key(name):
+    """One spelling of a dance's name, for telling that two entries are one dance: no accents, nothing in brackets, no
+    word "dance". A key under four letters joins nothing (too many short names are shared by different dances)."""
+    from .common import norm
+    words = [w for w in norm(re.sub(r"\(.*?\)", " ", str(name or ""))).split() if w not in ("dance", "dances", "dancing", "the")]
+    key = "".join(words)
+    return key if len(key) >= 4 else ""
+
+
+def one_dance(styles):
+    """slug -> a mark shared by the entries held to be one dance: they share a Wikidata item, or they share a name.
+    Wider than the audit's rule for merging two entries, on purpose: to merge, two entries must be the same dance; to
+    carry a withholding it is enough that they may be."""
+    parent = {s: s for s in styles}
+
+    def top(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    first = {}
+    for slug in sorted(styles):
+        st = styles[slug] or {}
+        item = str(st.get("wikidata_qid") or "").strip()
+        keys = (["item:" + item] if re.fullmatch(r"Q\d+", item) else []) + (["name:" + name_key(st.get("name"))] if name_key(st.get("name")) else [])
+        for key in keys:
+            if key in first:
+                a, b = top(slug), top(first[key])
+                if a != b:
+                    parent[max(a, b)] = min(a, b)
+            else:
+                first[key] = slug
+    return {s: top(s) for s in styles}
+
+
+def person_says(entry):
+    """A person's verdict on one entry, "restricted" or "open", or None."""
+    person = entry.get("person") if isinstance(entry, dict) else None
+    return person.get("verdict") if isinstance(person, dict) and person.get("verdict") in ("restricted", "open") else None
+
+
+def own_ruling(style, rec, q, reading):
+    """What one entry earns alone: "own" (the writer, the original catalogue, a reading or a person found it sacred or
+    restricted), "unread" (marked by keywords and not yet read as open), or None. `rec` is the research record, `q` the
+    entry of the judging stage's index; an entry with no finished research has only the catalogue's marks."""
+    style, q = style or {}, q or {}
+    said = person_says(reading)
+    if said:
+        return "own" if said == "restricted" else None
+    if isinstance(rec, dict) and rec.get("status") == "researched":
+        p = rec.get("profile") or {}
+        if p.get("is_sacred") or q.get("restriction") == "restricted" or verdict(reading, rec) == "restricted":
+            return "own"
+        if style.get("_is_sacred") and style.get("origin") != "pipeline":
+            return "own"
+        return "unread" if standing(rec, reading) == "unread" else None
+    return "own" if (style.get("is_sacred") or style.get("_is_sacred")) else None
+
+
+def holds(styles, own, readings=None):
+    """Every entry whose teaching is withheld, and why: {slug: {"why": one of ORDER, "with": the entry that carries it,
+    for same_dance}}. `own` is {slug: own_ruling(...)}. A person's verdict "open" on an entry frees that entry from the
+    family's hold and from another entry's: a person read it. Nothing else does."""
+    readings = readings or {}
+    held = {s: {"why": w} for s, w in own.items() if w in ("own", "unread") and s in styles}
+    freed = {s for s in styles if person_says(readings.get(s)) == "open"}
+    for slug, st in styles.items():
+        if slug not in held and slug not in freed and (st or {}).get("family") == FAMILY:
+            held[slug] = {"why": "family"}
+    mark = one_dance(styles)
+    carrier = {}
+    for slug in sorted(held, key=lambda s: (ORDER.index(held[s]["why"]), s)):
+        carrier.setdefault(mark[slug], slug)
+    for slug in styles:
+        if slug not in held and slug not in freed and mark[slug] in carrier:
+            held[slug] = {"why": "same_dance", "with": carrier[mark[slug]]}
+    return held
+
+
+def withheld(style, state=None):
+    """Is the teaching of this entry withheld, as every published file must say it? One function for the open door and
+    for the older file of states, so that two public files cannot give two answers. `state` is the starting line's
+    state for the entry, when it has one."""
+    style = style or {}
+    if style.get(HELD) or state in ("story_ready_teaching_withheld", "teaching_withheld"):
+        return True
+    if state in ("active_ready", "building"):
+        return False
+    return bool(style.get("is_sacred") or style.get("_is_sacred"))
+
+
+def note(hold, names=None):
+    """The sentence a reader of the atlas is given for a withheld dance."""
+    hold = hold if isinstance(hold, dict) else {}
+    other = hold.get("with")
+    return NOTES.get(hold.get("why"), NOTES["own"]).format(other=(names or {}).get(other) or other or "another entry")
+
+
+def contradictions(index, freed=()):
+    """What must never be true of the published list, counted on the list itself (index = {slug: {state, is_sacred,
+    family, wikidata_qid, name}}): entries of one dance of which one is withheld and another is not, and entries filed
+    under ritual and sacred that are not withheld. `freed` are the entries a person read as open. The night looks at
+    what it has just published with this (pipeline/door.py), so a slip in any stage before the door is seen the same
+    night and not by a reader of the library months later."""
+    def held(e):
+        return bool((e or {}).get("is_sacred")) or (e or {}).get("state") in ("story_ready_teaching_withheld", "teaching_withheld")
+    mark, groups = one_dance(index), {}
+    for slug in index:
+        if slug not in freed:
+            groups.setdefault(mark[slug], []).append(slug)
+    split = sorted(sorted(g) for g in groups.values() if any(held(index[s]) for s in g) and not all(held(index[s]) for s in g))
+    family = sorted(s for s, e in index.items() if s not in freed and (e or {}).get("family") == FAMILY and not held(e))
+    return {"one_dance_two_rulings": split, "ritual_and_sacred_not_withheld": family}
 
 
 def targets(budget, only=None, results_dir="research_results"):

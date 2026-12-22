@@ -19,7 +19,7 @@
   python -m pipeline.run pictures     # a licensed picture for the profiles that have none: found near the dance on Wikimedia or in Openverse, read before it is kept (pipeline/pictures.py)
   python -m pipeline.run daily        # bootstrap → health → audit → discover → research → qc → hero_qc → build → teaching → pedagogy → footage → pictures → episodes → translate → activation → readiness → door → sync → report
   python -m pipeline.run selftest     # offline checks, no network
-  python -m pipeline.run build,episodes,activation,readiness,door   # several stages in one run, in the order given: it stops at the first that fails
+  python -m pipeline.run build,episodes,readiness,activation,door   # several stages in one run, in the order given: it stops at the first that fails
 """
 import sys, os, argparse, json, traceback
 
@@ -29,14 +29,14 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "witness", "crossref", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "moves", "witness", "crossref", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
 BY_HAND = ("deepwatch",)      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
 
 
 def stages_of(stage):
     """What one run does. "daily" is the whole night. One name is one stage. Several names with commas are run in the order given, in one run:
-    after a stage was run alone by hand, build,episodes,activation,readiness,door brings the open files up to date in one run instead of five
+    after a stage was run alone by hand, build,episodes,readiness,activation,door brings the open files up to date in one run instead of five
     (the workflows share one waiting place: a second waiting run replaces the first, so a chain of runs by hand has to be watched).
     None when a name is not a stage: nothing at all is run then, so a slip of the hand cannot run half a chain."""
     if stage == "daily":

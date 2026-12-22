@@ -172,7 +172,8 @@ class Run(Base):
     def test_a_page_too_long_to_be_read_in_full_is_said(self):
         # the rule that the list is read first, all of it, stood from 13 December while CHECKLIST.md grew to 325,000 characters (X15.21)
         # (19 December 2026: a long line is given on the page by its first 170 characters, so it takes more lines than before to pass the limit)
-        doc = source([line("L0", "L")] + [line("T%d" % n, "T", "nothing", "a line of the mentor " + "that is long " * 40) for n in range(1, 600)])
+        # (22 December 2026: lines of which nothing exists are given together by their first words, so the lines here are on paper: those are written out)
+        doc = source([line("L0", "L")] + [line("T%d" % n, "T", "paper", "a line of the mentor " + "that is long " * 40) for n in range(1, 600)])
         root = self.folder(**{"pipeline_state/checklist.json": doc})
         rec = C.run(root)
         self.assertGreater(rec["counters"]["page_read_in_full_characters"], C.WHOLE_LIMIT)
@@ -266,6 +267,26 @@ class TheRealList(Base):
         long = "The beat for a learner who does not hear " * 8
         self.assertEqual((C.headline("A short line"), len(C.headline(long)) <= C.LINE_ON_THE_PAGE + 2, C.headline(long).endswith(" …"), C.headline(long)[:-2] in long), ("A short line", True, True, True))
         self.assertTrue(all("**%s** " % i in page for i, l in self.lines.items() if not l.get("bound") and not l.get("machine")))
+
+    def test_lines_of_which_nothing_exists_are_given_together_by_their_first_words_and_none_is_lost(self):
+        # 22 December 2026: the page stood at 79,056 of 80,000 characters and the day's lines did not fit. What stands on the page changed, not the limit.
+        page = C.whole(self.doc, self.lines, self.pic, self.detail, "2026-12-22")
+        rows = [r for r in page.split("\n") if "lines of which nothing exists or is known; `CHECKLIST.md` has each" in r]
+        self.assertGreater(len(rows), 15)
+        for r in rows:
+            self.assertTrue(r.strip().startswith("- [ ] **"))
+            self.assertGreaterEqual(r.count("**") // 2, C.FOLD_FROM)
+        parents = {l.get("parent") for l in self.lines.values() if not l.get("bound") and not l.get("machine")}        # beneath it among the lines kept by hand, as the page counts
+        given = {i for i, l in self.lines.items() if not l.get("bound") and not l.get("machine") and any("**%s** " % i in r for r in rows)}
+        self.assertTrue(given)
+        for i in given:                                                                  # only a line with no line kept by hand beneath it, and only one of which nothing exists or is known
+            self.assertIn(self.lines[i]["state"], C.NOT_MADE, i)
+            self.assertNotIn(i, parents, i)
+        # a line that exists on paper or works in part is written out, as before
+        some = next(l for l in self.lines.values() if l["state"] == "partial" and not l.get("bound") and not l.get("machine"))
+        self.assertIn("**%s** %s" % (some["id"], C.headline(some["text"])), page)
+        self.assertEqual((C.first_words("A short line."), C.first_words("The beat for a learner who does not hear the beat at all")), ("A short line", "The beat for a learner who does …"))
+        self.assertIn("read the domain in `CHECKLIST.md`, in full, before working in it", page)
 
     def test_everything_the_owner_said_is_carried_by_a_line_and_the_protocol_is_there(self):
         self.assertGreaterEqual(len(self.doc["the_owner_said"]), 100)

@@ -112,7 +112,7 @@ def build_pack(rec, qc, st, patterns):
     secs, teach = p.get("sections") or {}, p.get("teaching") or {}
     mp, mv, eb = p.get("music_profile") or {}, p.get("movement_profile") or {}, p.get("episode_brief") or {}
     # the sources' verdict, or a restriction read in the profile's own words (pipeline/restriction.py); QC's cue flag alone only asks for a sacred note
-    sacred = bool(p.get("is_sacred")) or (qc or {}).get("restriction") == "restricted"
+    sacred = bool(p.get("is_sacred")) or (qc or {}).get("restriction") == "restricted" or bool((st or {}).get("teaching_held"))   # or the catalogue holds the entry back (22 December 2026, pipeline/restriction.py)
     images = [i for i in (rec.get("images") or []) if isinstance(i, dict) and i.get("url")]
     footage = [f for f in (rec.get("footage") or []) if isinstance(f, dict) and f.get("url")]
     albums = [a for a in (rec.get("albums") or []) if isinstance(a, dict)]
@@ -430,6 +430,8 @@ def input_fingerprint(rec, qc, style, patterns):
         "hero_qc": {k: (style.get("hero_qc") or {}).get(k) for k in ("verdict", "soft_fail")},
         "teaching": patterns,
     }
+    if style.get("teaching_held"):       # only when present: a pack is built again the night its dance is held back, and no other pack moves
+        inputs["teaching_held"] = style["teaching_held"]
     return hashlib.sha256(json.dumps(inputs, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")).hexdigest()
 
 def run(polish_budget=0, only=None):

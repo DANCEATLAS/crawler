@@ -8,7 +8,7 @@
 
 ## The idea: a profile has two floors
 
-- **The page** is what a visitor reads. The starting line (AR-1, `pipeline/readiness.py`) asks fifteen things of it: published, story, living or historical, steps with counts, posture, arms, formation, signature moves, rhythm, sound, a lesson plan, mistakes, a checked hero video, a studied video, a licensed picture.
+- **The page** is what a visitor reads. The starting line (AR-1 until 22 December 2026, AR-2 since: the writer's steps count only where the sources describe the footwork, and the studied video is a lesson; `pipeline/readiness.py`) asks fifteen things of it: published, story, living or historical, steps with counts, posture, arms, formation, signature moves, rhythm, sound, a lesson plan, mistakes, a checked hero video, a studied video, a licensed picture.
 - **The dossier** is everything known about the dance, kept whether or not the page shows it: one chip per fact, each with what it says, where it came from, in which language, on what date, under what licence, and how it was checked. The page is written from the best-supported chips. The mentor (BDF) reads the whole dossier: a mentor in conversation needs ten times what a page shows.
 - The chips of today exist but lie apart: `research_results/`, `pedagogy/videos/`, `pedagogy/performances/`, `tutorial_results.json`, `native_names.json`, `picture_finds.json`, `footage_checks.json`, the identity, restriction and tradition readings. Nothing counts them per dance.
 - **The measure changes with it.** Not "does the page have the item" but "how many independent kinds of evidence stand behind this dance", the way the mentor's DNA already counts kinds of evidence behind a practice.

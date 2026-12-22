@@ -169,8 +169,8 @@ class VideoServiceTests(unittest.TestCase):
             with net:
                 with self.assertRaises(LookupError):
                     crawler.api("commentThreads", {"videoId": "x"}, keys)
-                self.assertEqual(crawler.comments("x", keys), [])
-            self.assertEqual((asked, keys.dead, keys.cur()), (["k1", "k1"], set(), "k1"), reason)
+                self.assertEqual(crawler.comments("x", keys), [])                          # closed on 22 December 2026: the crawl asks for no comment at all
+            self.assertEqual((asked, keys.dead, keys.cur()), (["k1"], set(), "k1"), reason)
 
     def test_a_spent_key_is_retired_and_the_next_one_is_asked(self):
         keys = crawler.Keys(["k1", "k2"]); net, asked = self.service({"k1": "quotaExceeded", "k2": {"items": [{"id": "v"}]}})

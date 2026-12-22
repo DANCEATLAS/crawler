@@ -822,17 +822,11 @@ def ytdlp_search(q, n=15):
     return []
 
 def fetch_comments(yid, n=60):
-    """The public comments under a lesson (YouTube Data API, one quota unit). Text only: no author is read or kept."""
-    try:
-        from .hero_qc import _api, YT_KEYS
-        if not YT_KEYS:
-            return []
-        j = _api("commentThreads", {"part": "snippet", "videoId": yid, "order": "relevance", "maxResults": "100", "textFormat": "plainText"})
-        out = [re.sub(r"\s+", " ", (((it.get("snippet") or {}).get("topLevelComment") or {}).get("snippet") or {}).get("textDisplay") or "")[:240] for it in j.get("items") or []]
-        return [c for c in out if len(c) > 15][:n]
-    except Exception as e:
-        warn("comments", yid, type(e).__name__)
-        return []
+    """22 December 2026: closed (pipeline/closed.py). Until this day: the public comments under a lesson (one quota unit),
+    text only, given to the model that studies a teacher's method so that it wrote what learners find hard. The video
+    service's rules for developers let nothing new be derived from what its interface gives. No comment is asked for: a
+    method is studied from the film alone, and its "learner_voice" comes back empty."""
+    return []
 
 def video_facts(ids, talk=False):
     """Title, channel, length, views and comment count for up to 50 videos (one quota unit). Music videos and films are left out.

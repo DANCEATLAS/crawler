@@ -1,5 +1,9 @@
 # crawler.py — quality v2 (HD + engagement-health gates across heroes/tutorials/viral; zero extra quota)
 import os, re, sys, glob, json, time, unicodedata, urllib.parse, urllib.request, urllib.error
+try:
+    from pipeline.closed import no_contact     # a title is kept without a telephone number or an address for mail (22 December 2026)
+except Exception:                              # run from another folder: the build takes it out the same night (pipeline/closed.py, sweep)
+    def no_contact(t): return t
 MODE=os.environ.get("MODE","all").lower()
 YT_KEYS=[k.strip() for k in os.environ.get("YT_API_KEYS","").split(",") if k.strip()]
 OPENAI_KEY=os.environ.get("OPENAI_API_KEY","").strip()
@@ -179,17 +183,12 @@ def videos(ids,keys):
     return api("videos",{"part":"snippet,statistics,contentDetails,status","id":",".join(ids)},keys).get("items",[])
 
 def comments(vid,keys,n=100):
-    out=[]; tok=None
-    while len(out)<n:
-        p={"part":"snippet","videoId":vid,"order":"relevance","maxResults":str(min(100,n-len(out))),"textFormat":"plainText"}
-        if tok: p["pageToken"]=tok
-        try: j=api("commentThreads",p,keys)
-        except Exception: break
-        for it in j.get("items",[]):
-            out.append((it.get("snippet",{}).get("topLevelComment",{}).get("snippet",{}).get("textDisplay","") or "")[:300])
-        tok=j.get("nextPageToken")
-        if not tok: break
-    return out
+    """22 December 2026: closed. Until this day the crawl asked the video service for the comments under a lesson, counted
+    words of praise and of complaint in them and kept up to three of the sentences beside the lesson, in a public file.
+    The service's rules for developers let nothing new be derived from what its interface gives, and a learner's sentence
+    was never the library's to publish. No comment is asked for; a lesson comes in by what its own title says, and the
+    study that watches the film decides whether it teaches the dance (pipeline/closed.py)."""
+    return []
 
 SMALL_LIKES=5   # a film whose own title names the dance and that few people have seen: this many likes are enough to be looked at (14 December 2026)
 def evaluate(ids,names,keys,left=None):
@@ -270,8 +269,8 @@ def pick_hero(dance,keys,native=None):
         if verify(name,comments(c["id"],keys,20)):
             status="crowd_wisdom_small" if c.get("small") else ("crowd_wisdom_confident" if c["own"] else "crowd_wisdom_weak")
             stack=[c]+[x for x in cands if x["id"]!=c["id"]]
-            video_stack=[{"youtube_id":s["id"],"role":("hero" if i==0 else "rendition"),"title":s["title"][:140],"channel":s["channel"],"hd":s.get("hd",False)} for i,s in enumerate(stack[:4])]
-            return dict({"status":status,"hero_video_youtube_id":c["id"],"title":c["title"],"channel":c["channel"],"crowd_score":round(c["score"]),"video_stack":video_stack,"challengers":[x["id"] for x in cands if x["id"]!=c["id"]][:2]},
+            video_stack=[{"youtube_id":s["id"],"role":("hero" if i==0 else "rendition"),"title":no_contact(s["title"])[:140],"channel":s["channel"],"hd":s.get("hd",False)} for i,s in enumerate(stack[:4])]
+            return dict({"status":status,"hero_video_youtube_id":c["id"],"title":no_contact(c["title"]),"channel":c["channel"],"crowd_score":round(c["score"]),"video_stack":video_stack,"challengers":[x["id"] for x in cands if x["id"]!=c["id"]][:2]},
                         **({"own_language_names":list(dict.fromkeys(native.values()))[:6]} if native else {}))   # the check that looks at the film reads its title against these too (pipeline/hero_qc.py)
     return {"status":"blank","reason":"failed" if cands else "all_filtered","left_out":left,"asked":asked[:6]}
 
@@ -322,16 +321,15 @@ def lesson_eval(dance,keys,skip=(),native=None):
         for nm,rx in LEVELS:
             if rx.search(c["title"].lower()): lvl=nm; break
         if pos>=2 and ratio>1.0:
-            ev=[c2[:160] for c2 in cs if any(s in c2.lower() for s in TUT_POS)][:3]
-            lessons.append({"youtube_id":c["id"],"title":c["title"][:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":round(ratio,2),"evidence":ev,"lesson_status":"in_review"})
+            lessons.append({"youtube_id":c["id"],"title":no_contact(c["title"])[:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":round(ratio,2),"lesson_status":"in_review"})
         elif c.get("strong") and neg<=pos+1 and sum(1 for l in lessons if l["lesson_status"]=="candidate")<2:
             # no praise in the listed (English) phrases, but the title names the dance and a lesson, and viewers engage:
             # a candidate. The video-study stage watches it and keeps it only when it really teaches this dance.
-            lessons.append({"youtube_id":c["id"],"title":c["title"][:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":0.5,"evidence":[],"lesson_status":"candidate"})
+            lessons.append({"youtube_id":c["id"],"title":no_contact(c["title"])[:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":0.5,"lesson_status":"candidate"})
         elif c.get("titled") and neg<=pos and sum(1 for l in lessons if l["lesson_status"]=="candidate")<2:
             # a small teacher of a small dance: nobody praised it in the listed phrases and few watched, but its title names
             # the dance and a lesson. A candidate, last in line: the video study decides whether it teaches this dance.
-            lessons.append({"youtube_id":c["id"],"title":c["title"][:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":0.25,"evidence":[],"lesson_status":"candidate"})
+            lessons.append({"youtube_id":c["id"],"title":no_contact(c["title"])[:140],"channel":c["channel"],"level":lvl,"pos":pos,"neg":neg,"ratio":0.25,"lesson_status":"candidate"})
         if len(lessons)>=3: break
     lessons.sort(key=lambda l:-l["ratio"])
     return lessons
@@ -359,7 +357,7 @@ def viral_eval(seed,keys):
     if not cands: return None
     top=cands[0]
     return {"hero_video_youtube_id":top["id"],"hero_brief":top["title"],"channel":top["channel"],"views":top["views"],
-            "video_stack":[{"youtube_id":c["id"],"role":("hero" if i==0 else "rendition"),"title":c["title"],"channel":c["channel"],"views":c["views"]} for i,c in enumerate(cands[:4])],
+            "video_stack":[{"youtube_id":c["id"],"role":("hero" if i==0 else "rendition"),"title":no_contact(c["title"]),"channel":c["channel"],"views":c["views"]} for i,c in enumerate(cands[:4])],
             "status":"crawled"}
 
 def jload(p,d):

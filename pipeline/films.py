@@ -188,33 +188,10 @@ def check(films, ids, ask, day, rep, budget=40, comments=250):
             rep.inc("asked")
     todo = sorted((i for i in ids if ids[i]["lesson"] and (films.get(i) or {}).get("there") and old(films[i], "comments_read_on", "comments_rules")),
                   key=lambda i: (not ids[i]["ready"], films[i].get("comments_read_on") or "", i))
-    silent = 0
-    for i in todo[:comments]:
-        try:
-            j = ask("commentThreads", {"part": "snippet", "videoId": i, "maxResults": "100", "order": "relevance", "textFormat": "plainText"})
-        except Exception as e:
-            why = refused(e)
-            if why in ("closed", "no_film"):
-                for k in ("stuck", "clicked", "words", "moments"):
-                    films[i].pop(k, None)
-                films[i].update({"comments_read_on": day, "comments_rules": RULES, "comments": why})
-                rep.inc("comments_" + why)
-                silent = 0
-                continue
-            rep.inc("the_service_did_not_answer")
-            if why == "quota":
-                rep.note("the day's free units are used up: the comments not read wait for another night")
-                break
-            silent += 1
-            if silent >= 3:
-                rep.note("the video service did not answer three times in a row: nothing was marked for the comments not read")
-                break
-            continue
-        silent = 0
-        rep.inc("requests")
-        texts = [str((((it.get("snippet") or {}).get("topLevelComment") or {}).get("snippet") or {}).get("textDisplay") or "") for it in (j or {}).get("items") or []]
-        films[i].update(counted(texts, films[i].get("seconds") or 0), comments_read_on=day, comments_rules=RULES)
-        rep.inc("comments_read_for")
+    # 22 December 2026: closed (pipeline/closed.py). The comments under a lesson were read here and counted by fixed words.
+    # The video service's rules for developers let nothing new be derived from what its interface gives, so no comment is
+    # asked for. What was counted before stands until the owner says whether it is taken out; nothing is added to it.
+    rep.inc("lessons_whose_comments_wait_unread", len(todo))
     for gone in [i for i in films if i not in ids]:
         del films[gone]                                            # the door no longer holds it: its copy is not kept
     known = [films[i] for i in ids if i in films]
