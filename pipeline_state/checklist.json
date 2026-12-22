@@ -14,7 +14,8 @@
   "Before answering, run the watch of platforms by search (rule 16 of the ledger): write each reading against the lines L1.1.1 to L1.1.11 with where it comes from and its day, score any forecast whose event is found, and say whether it is time to call the owner to try.",
   "Asked how the research or the library is doing: read pipeline_state/returns.json first (rule 17 of the ledger). A stage that ran is not a stage that gave something; the answer is made of what each automation gave back for what it spent, the weakest first.",
   "Before answering, read the shield at the top of CHECKLIST.md (rule 18 of the ledger): the weakest links, what he said that stands on lines where nothing exists (the oldest first), what only he can decide and waits, where the night goes. The answer names the weakest link that work can begin on now. Every new message of his is entered in the_chat on the day it is said, before any work, with the entries that carry it. A state written by hand is raised only with shown_by.",
-  "At the start of every session, before anything else: read VISION_AND_LIST.md in full (rule 19 of the ledger; the owner, 16 December 2026). It holds what the product is for, in his words, and every line kept by hand with its state, on one page. Then say, unasked, what brings the product closer to the vision, and begin on the weakest place that work can begin on. The owner is not asked what is missing; he is asked only what is his alone to decide. What he says about the vision is added to it in his words on the day he says it."
+  "At the start of every session, before anything else: read VISION_AND_LIST.md in full (rule 19 of the ledger; the owner, 16 December 2026). It holds what the product is for, in his words, and every line kept by hand with its state, on one page. Then say, unasked, what brings the product closer to the vision, and begin on the weakest place that work can begin on. The owner is not asked what is missing; he is asked only what is his alone to decide. What he says about the vision is added to it in his words on the day he says it.",
+  "The page read in full gives every line kept by hand. A line of which nothing exists or nothing is known, standing beside others like it under one line, is named there by its first words (22 December 2026: the page had reached its limit). Before working in a domain, read that domain in CHECKLIST.md, in full: the whole sentence of every line, and what is not understood about it."
  ],
  "states": {
   "unknown": "nobody has examined it",
@@ -2647,6 +2648,22 @@
     "C11"
    ],
    "says": "In both video and music, you find me the best"
+  },
+  {
+   "id": "W178",
+   "on": "2026-12-22",
+   "lines": [
+    "C7.1",
+    "O14.19",
+    "O14.10",
+    "O14.24",
+    "A5.1",
+    "A20",
+    "T1",
+    "A11.18",
+    "M6"
+   ],
+   "says": "I need you to solve all the issues of these critical matters"
   }
  ],
  "items": [
@@ -3039,7 +3056,8 @@
     "X1",
     "A2",
     "A3",
-    "X14"
+    "X14",
+    "A20"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13",
@@ -3631,10 +3649,23 @@
    "text": "The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found",
    "state": "partial",
    "added": "2026-12-13",
-   "examined": "2026-12-13",
+   "examined": "2026-12-22",
    "with": [
     "R10"
+   ],
+   "not_understood": [
+    "22 December (J50, J52): 'crowd wisdom' was built on learners' comments taken through the video service's interface: a lesson came in when learners praised it, teachers were put in order by praise, and a model wrote from the comments what learners find hard. The service's rules for developers (read again that morning: III.E.4.d, III.E.4.h, III.E.2) let data of the interface be kept thirty days, let nothing new be derived from it, and do not let what belongs to different owners be combined. No comment is asked for from this day, in any of the three places that asked. What was derived before still stands in the mentor's research: taking it out removes knowledge that cannot lawfully be gathered again, so it was put to the owner (Q11). What may take its place: what teachers say on film about what learners get wrong (read by the service's own model), published studies, and one day the product's own learners."
    ]
+  },
+  {
+   "id": "T1.1",
+   "parent": "T1",
+   "state": "paper",
+   "text": "The learner's voice without the video service's comments: what teachers say on film, studies, our own learners",
+   "not_understood": [
+    "22 December: the three sources are named and none is built as a replacement. The lesson reader already keeps 'common mistakes' as the teacher says them; the shelf of studies exists; the product has no learners yet. Until the owner answers Q11 the themes written from comments stand in the research, and nothing is added to them."
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "T2",
@@ -3797,13 +3828,14 @@
    "state": "nothing",
    "not_understood": [
     "Which syntax do the makers of motion take? One paper names its own; not read in full.",
-    "21 December (J49): nothing in the library writes a step count by count from what a film shows. A trial by hand (pipeline/deepwatch.py) asks two readers for exactly that, foot and direction on each count, at one frame a second and at eight, and counts where they agree. Research read that day: such readers break down on which part of the body does what."
+    "21 December (J49): nothing in the library writes a step count by count from what a film shows. A trial by hand (pipeline/deepwatch.py) asks two readers for exactly that, foot and direction on each count, at one frame a second and at eight, and counts where they agree. Research read that day: such readers break down on which part of the body does what.",
+    "22 December: the first trial of close watching, counted fairly (two readings set side by side by the count each reader named, not by its place in the list; pipeline/deepwatch.py, agree). At one frame a second the two readers named the same foot on 9 of 16 counts; at eight frames a second and full detail, on 12 of 17. Bachata: 3 of 6 far, 8 of 8 close, and both readers wrote the taps without weight on four and eight, which the teacher never says aloud. Salsa: 6 of 6 and 4 of 4 (the teacher says the feet). Cumbia, the dancer facing the camera: 0 of 3 and 0 of 4, mirrored. Five windows are a first look, not a measure, and nobody set a reading beside the film."
    ],
    "with": [
     "B2"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-21"
+   "examined": "2026-12-22"
   },
   {
    "id": "V4",
@@ -4559,6 +4591,17 @@
    "examined": "2026-12-21"
   },
   {
+   "id": "D5.2",
+   "parent": "D5",
+   "state": "partial",
+   "text": "The night looks at what it published: the door counts what must never be true of the open files and fails the run",
+   "not_understood": [
+    "22 December: five counts, each zero on a rehearsed copy: one dance with two rulings; ritual and sacred, not withheld; a film's title with a contact; a film's row with something from comments; a film with a score. They are counted on the files as written, whatever the stages before did. What it does not look at: a page as a visitor sees it (D5.1), the working records outside the catalogue, and anything nobody thought to count."
+   ],
+   "added": "2026-12-22",
+   "shown_by": "pipeline/door.py (run: the counters one_dance_two_rulings, ritual_and_sacred_not_withheld, titles_with_a_contact, rows_with_something_from_comments, films_with_a_score; 'error' when one is not zero); tests in pipeline/test_one_ruling.py and pipeline/test_closed.py."
+  },
+  {
    "id": "D6",
    "parent": "D",
    "text": "Each device's rules for an app: submission, review, age rating",
@@ -5046,12 +5089,14 @@
    "id": "X11",
    "parent": "X",
    "text": "One meaning for each word of state across all files: held, ready, published, may be taught",
-   "state": "nothing",
+   "state": "partial",
    "not_understood": [
-    "The words are used in six files; nobody has compared their meanings."
+    "The words are used in six files; nobody has compared their meanings.",
+    "22 December: one word of the four has one meaning now: withheld. Until this day the older file of states said it of 754 entries and the door of 348. 'Ready' was given a second, stricter meaning the same day (AR-2); 'published' and 'may be taught' are still said by more than one file in more than one way, and nothing compares them."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-22",
+   "shown_by": "restriction.withheld(): one function gives 'is this entry's teaching withheld' to the open door and to the older file of states (pipeline/activation.py); a test builds a small library and reads both. Rehearsed on the library of 22 December: the same 579 entries in both."
   },
   {
    "id": "C1",
@@ -5145,17 +5190,29 @@
   {
    "id": "C7.1",
    "parent": "C7",
-   "state": "nothing",
+   "state": "partial",
    "text": "A ruling belongs to a context and rests on the community's own published words; among entries of one dance, withheld wins",
    "not_understood": [
-    "21 December (J44): the ruling is made by a list of words and two small models reading an encyclopedia's article restated. 14 dances are withheld under one entry and taught under a twin; 98 entries filed under 'ritual and sacred' are being built for teaching and 11 are ready, one with a children's game the writer made up. Not mended."
+    "21 December (J44): the ruling is made by a list of words and two small models reading an encyclopedia's article restated. 14 dances are withheld under one entry and taught under a twin; 98 entries filed under 'ritual and sacred' are being built for teaching and 11 are ready, one with a children's game the writer made up. Not mended.",
+    "22 December: 'withheld wins among the entries of one dance' is built: one Wikidata item or one name is enough to carry a withholding. The other half is not: no ruling rests on a community's own published words. 108 entries are held only because the catalogue files them under ritual and sacred, 65 because a twin is held, 18 because a keyword marked them and nobody read them. Kathak, Bhangra and Soleá are held this way, and each is taught in open classes in many countries: the rule errs on the careful side and says so in the dance's own file."
    ],
    "with": [
     "X3.2",
     "O14.19"
    ],
    "added": "2026-12-21",
-   "examined": "2026-12-21"
+   "examined": "2026-12-22",
+   "shown_by": "pipeline/restriction.py (holds, withheld), written on each entry by the build and read by the starting line, the older file of states, the episode packs and the door; pipeline/test_one_ruling.py, 28 tests. Rehearsed on a copy of the library of 22 December: 579 entries withheld in both public files, none in one only; no dance withheld under one entry and open under another."
+  },
+  {
+   "id": "C7.2",
+   "parent": "C7",
+   "state": "nothing",
+   "text": "A dance held back is opened by a reading against what its own community published; no such reading exists",
+   "not_understood": [
+    "22 December: 191 entries are held for a reason that is not their own (family, twin, unread) and only a person's verdict opens them; nobody is asked (the owner, 2 December: automation only). Words a community published do exist for some: a nomination to the UNESCO lists is written with the community and says who may take part and what custom limits access; 46 entries carry such a reference. Nothing reads them for this. A lesson published by a teacher of the tradition is also a community's word that the dance is taught in the open, and the machine does not know who a teacher is."
+   ],
+   "added": "2026-12-22"
   },
   {
    "id": "C8",
@@ -5465,7 +5522,7 @@
    "parent": "N10",
    "text": "One page made to be read in full at the start of every session: what the product is for, and every line of this list kept by hand with its state (the owner, 16 December: 'every time we talk you go back there, read it in full')",
    "state": "partial",
-   "shown_by": "VISION_AND_LIST.md, written by the stage checklist every night (pull request 93). Built in the workspace from the list of 16 December: 64,000 characters for 498 lines kept by hand, against 325,000 characters of CHECKLIST.md. The session that made it had read every line kept by hand in one sitting that day",
+   "shown_by": "VISION_AND_LIST.md, written by the stage checklist every night (pull request 93). Built in the workspace from the list of 16 December: 64,000 characters for 498 lines kept by hand, against 325,000 characters of CHECKLIST.md. The session that made it had read every line kept by hand in one sitting that day 22 December: 79,056 characters, and the day's lines did not fit. What stands on the page changed, not the limit: lines of which nothing exists or nothing is known, side by side under one line with nothing beneath them, are given together, each by its first words (136 lines in 33 rows; 72,276 characters). The rule that goes with it: a session reads in CHECKLIST.md, in full, the domain it is about to work in.",
    "not_understood": [
     "'The list is read first, all of it' was the rule from 13 December (rule 14). CHECKLIST.md grew to 325,000 characters and what a session read before an answer was its top. On 16 December every line kept by hand was read in one sitting, by one session, and the page was made from that.",
     "The page leaves out what is not understood about each line (CHECKLIST.md keeps it) and gives the lines the machine counts as counts. A session reads the longer copy for the part it works on. Whether that is enough to see what does not fit together is not known.",
@@ -5474,7 +5531,8 @@
     "19 December: the page passed its limit twice in one day. A line is given by its first 140 characters. At about twenty lines a session it will pass again within a few sessions: what stands on the page has to change, not the length of a line.",
     "21 December: the limit was held by a test the night runs before anything else, and two parts of the page grew every night by the machine's own hand: a few more proposed lines would have stopped every night (J40). Those parts are bounded now and lines that work side by side are given on one line: 76,070 characters. Only a session's own lines make the page longer. At about twenty lines a session it is at its limit again in a few sessions.",
     "21 December, noon: 77,417 characters after the eleven lines his second message of that day brought. What the page holds has to be decided again before the next such day.",
-    "21 December, the second reader: 'the records have outgrown every reader, including the one they are written for', and a list that grows within itself has no way to die back. Its proposal: for the owner ten questions that only experience answers, for a session two pages, the long records to an archive. Not decided. After this day's lines the page stands at 79,168 characters of 80,000: the next session's lines do not fit, and the decision cannot be put off again."
+    "21 December, the second reader: 'the records have outgrown every reader, including the one they are written for', and a list that grows within itself has no way to die back. Its proposal: for the owner ten questions that only experience answers, for a session two pages, the long records to an archive. Not decided. After this day's lines the page stands at 79,168 characters of 80,000: the next session's lines do not fit, and the decision cannot be put off again.",
+    "22 December: the decision put off three times was taken. The page still gives every line kept by hand, and the vision in full. What it no longer gives is the whole sentence of a line of which nothing exists: its first words stand for it. At about twenty lines a session this holds for some six sessions; after that the lines on paper (71) can be given the same way, and after that the page has to become a map of the domains."
    ],
    "with": [
     "O7",
@@ -5483,7 +5541,7 @@
     "N11.3"
    ],
    "added": "2026-12-16",
-   "examined": "2026-12-21"
+   "examined": "2026-12-22"
   },
   {
    "id": "N12",
@@ -5916,7 +5974,21 @@
    "text": "Dances on the starting line",
    "state": "partial",
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-22",
+   "not_understood": [
+    "22 December: the count fell from 228 to 199 on a rehearsed copy, and it is truer. 22 dances left because their teaching is withheld by the one ruling (11 filed under ritual and sacred, 11 twins of a withheld entry). 7 left under AR-2: the writer's list of steps no longer counts where the profile's own movement section says the footwork is not described (it had filled the lesson-plan item of 25 ready dances; most of them have a lesson that fills it), and 'video to learn from' is a lesson, not a performance (6 ready dances had no lesson watched). Counted once, the 199 are 193 dances: 7 dances stand ready under two entries."
+   ]
+  },
+  {
+   "id": "A5.1",
+   "parent": "A5",
+   "state": "partial",
+   "text": "Ready says only what is true (AR-2): the writer's steps count where sources describe the footwork; a lesson was watched",
+   "not_understood": [
+    "22 December: two of the faults the second reader named in 'ready' (J45) are mended; the others are not. A lesson still holds a few steps from its first eight minutes; the profile still restates one encyclopedia; the adaptations (a seated version, a version for children) are still the writer's own where the footwork is not described, and they are still published."
+   ],
+   "added": "2026-12-22",
+   "shown_by": "pipeline/readiness.py (STANDARD AR-2), pipeline/build_catalog.py (honest_steps); pipeline/test_ready_is_true.py, 13 tests. Rehearsed: 290 deep profiles no longer show a list of steps their own sources do not carry; ready 206 to 199."
   },
   {
    "id": "A13",
@@ -9376,13 +9448,14 @@
    "state": "partial",
    "not_understood": [
     "Made for an agent nobody has seen. Its shape is a guess.",
-    "19 December: none of the 208 small files carries a grade on what it states (X7), and no agent was ever given the door: the fourth link of the road, counted every night (A19.4)."
+    "19 December: none of the 208 small files carries a grade on what it states (X7), and no agent was ever given the door: the fourth link of the road, counted every night (A19.4).",
+    "22 December: the small ready file is made only for a dance on the starting line, so the 29 dances that left it lose theirs the same night (rehearsed: 29 removed, 199 kept). Its line 'care: taught true' was true by construction and false in fact for 11 dances filed under ritual and sacred; it is true again because those dances are no longer ready."
    ],
    "with": [
     "D3"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-19"
+   "examined": "2026-12-22"
   },
   {
    "id": "A11",
@@ -9736,10 +9809,11 @@
    "state": "unknown",
    "not_understood": [
     "A row of the plan of 30 November; not re-read against what was built since.",
-    "21 December (J49): a lesson's reader was shown the first eight minutes at one frame a second and low detail: 1,005 of 1,007 lessons from second 0 to 480, 2,847 steps, a name and a line each. What it wrote of the feet came mostly from what the teacher says."
+    "21 December (J49): a lesson's reader was shown the first eight minutes at one frame a second and low detail: 1,005 of 1,007 lessons from second 0 to 480, 2,847 steps, a name and a line each. What it wrote of the feet came mostly from what the teacher says.",
+    "22 December: see V3. Close watching reads the feet where the teacher does not say them (bachata); it does not help where the dancer faces the camera until the reader is told whose left is meant. The next trial: about thirty windows, the fair count, a rule for a dancer who faces the camera, and a look by eye at five of them."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-21"
+   "examined": "2026-12-22"
   },
   {
    "id": "A11.3",
@@ -13468,9 +13542,10 @@
    "state": "partial",
    "added": "2026-12-13",
    "not_understood": [
-    "21 December (J42): his address stood in a public handoff file and is the author of 312 of 431 changes in a session's copy of the history. Out of the file that day; a test reads the records for an address at the night's first step; with his yes the account now keeps its address private. The history keeps what was written."
+    "21 December (J42): his address stood in a public handoff file and is the author of 312 of 431 changes in a session's copy of the history. Out of the file that day; a test reads the records for an address at the night's first step; with his yes the account now keeps its address private. The history keeps what was written.",
+    "22 December: the other address of J42, a stranger's, with a telephone number, stood in a film's title in three files. It is taken out of every stored title by the build, and a film's row with such a title fails the door's own count (pipeline/closed.py). The history of the repository keeps what was written before."
    ],
-   "examined": "2026-12-21"
+   "examined": "2026-12-22"
   },
   {
    "id": "O14.9",
@@ -13487,9 +13562,10 @@
    "added": "2026-12-13",
    "not_understood": [
     "21 December (J43): this stood as 'kept' while the machine searched YouTube with an outside downloader in three places, every night. Found by a second reader. Closed the same day, with a test at the night's first step. What was gathered that way, and 940 learners' comments kept word for word, still stand in public files.",
-    "21 December, afternoon (J50): the rank of teachers made from learners' comments is a second way this limit is broken; not mended."
+    "21 December, afternoon (J50): the rank of teachers made from learners' comments is a second way this limit is broken; not mended.",
+    "22 December: the second half of J43 and the first part of J50. No sentence a learner wrote stands in a stored file after the next build (870 sentences beside 492 lessons, in one working file and 205 public files: searched for by their own words on a rehearsed copy, none found in 16,115 files). No comment is asked for. A film's title is kept without a telephone number or an address (the stranger's contact of J42, and 10 more titles of the same kind). The scores made of likes and views left the catalogue. Still standing: the counts of praise in the working file of the lesson search and the order of teachers made from them, and the themes written from comments (Q11); a score of the hero search (crowd_score) and view counts of viral films in two working files."
    ],
-   "examined": "2026-12-21"
+   "examined": "2026-12-22"
   },
   {
    "id": "O14.11",
@@ -13559,9 +13635,10 @@
    "state": "partial",
    "added": "2026-12-13",
    "not_understood": [
-    "21 December (J44): this stood as 'kept' while 14 dances were withheld under one entry and taught under a twin, and 11 dances the machine files under 'ritual and sacred' were ready. Not mended."
+    "21 December (J44): this stood as 'kept' while 14 dances were withheld under one entry and taught under a twin, and 11 dances the machine files under 'ritual and sacred' were ready. Not mended.",
+    "22 December (J44, J51): this stood as 'kept in part' while three things were true. A dance was withheld under one entry and taught under another (17 groups by item or name). Eleven entries filed under ritual and sacred were counted ready. And the older single file of deep profiles, in the same public folder, listed the steps of 324 of the 356 dances whose teaching the door withheld. All three are mended in the build, and the door counts each of them every night on what it published and fails the run if one is found. Not mended: the writer still writes steps for a dance it calls sacred, and they stand in the working record (research_results/), which is in the public repository."
    ],
-   "examined": "2026-12-21"
+   "examined": "2026-12-22"
   },
   {
    "id": "O14.20",
@@ -14264,6 +14341,17 @@
    ],
    "added": "2026-12-14",
    "examined": "2026-12-14"
+  },
+  {
+   "id": "O14.24",
+   "parent": "O14",
+   "state": "partial",
+   "text": "No public file holds a learner's sentence, a contact from a film's title or a score; no comment is asked for",
+   "not_understood": [
+    "22 December: built and rehearsed, not yet run by the night. What 'partial' leaves out is in O14.10: counts of praise and the themes written from comments still stand in the mentor's research, and wait for the owner (Q11)."
+   ],
+   "added": "2026-12-22",
+   "shown_by": "pipeline/closed.py; the build cleans the stored files and the cards, the door is the last gate and counts what it wrote; pipeline/test_closed.py, 16 tests. A rehearsed copy of the library was searched for 870 learners' sentences by their own words: none in 16,115 files."
   },
   {
    "id": "T21",
@@ -15757,7 +15845,8 @@
    "state": "paper",
    "not_understood": [
     "Found on 16 December, when the owner asked that the vision and the list be read in full every time: it was his own rule of 13 December. For three days what was read before each answer was the top of a page of 325,000 characters.",
-    "Guarded since that day by a page made to be read in full, with its length counted every night (N10.1). Which other rules of the ledger are kept in name only is not known: nobody checks the rules one by one (N14)."
+    "Guarded since that day by a page made to be read in full, with its length counted every night (N10.1). Which other rules of the ledger are kept in name only is not known: nobody checks the rules one by one (N14).",
+    "22 December: the same fault, mended the same way a second time. 'Read in full' is kept true by changing what the page holds. What is given up is said on the page itself: the not-made lines are named by their first words."
    ],
    "with": [
     "N10.1",
@@ -15765,7 +15854,7 @@
     "X15.14"
    ],
    "added": "2026-12-16",
-   "examined": "2026-12-16"
+   "examined": "2026-12-22"
   },
   {
    "id": "X15.22",
@@ -17023,6 +17112,27 @@
    "examined": "2026-12-19"
   },
   {
+   "id": "A20",
+   "parent": "A",
+   "state": "partial",
+   "text": "A dance is counted once: the entries of one dance are told apart from two dances, and the door counts dances",
+   "not_understood": [
+    "22 December: the list held 1,857 entries and 1,637 dances (193 groups, 220 entries too many, by the audit's own rule for a merge). The door now marks every entry that repeats a dance (same_as) and gives the count without them. Nothing is merged: the audit that merges looks at the bundled catalogue only, and a merge today would lose what the second entry holds, because lessons, films, music and pictures are kept by the entry's own name. The site still lists every entry."
+   ],
+   "added": "2026-12-22",
+   "shown_by": "pipeline/audit.py (twins), pipeline/door.py (counted_once); pipeline/test_counted_once.py, 10 tests. Rehearsed: 1,637 dances, 220 entries that repeat one; 199 ready entries are 193 dances."
+  },
+  {
+   "id": "A20.1",
+   "parent": "A20",
+   "state": "nothing",
+   "text": "The merge itself: what a second entry holds (lessons, films, music, pictures) is carried to the entry kept",
+   "not_understood": [
+    "22 December: not designed. Every stage keeps its work by the entry's name; a merge needs one map from a retired name to the name kept, read by every stage that gathers by name, and a rule for two research records of one dance (the fuller one, or both read as two witnesses)."
+   ],
+   "added": "2026-12-22"
+  },
+  {
    "id": "N.open.52",
    "parent": "N12",
    "bound": {
@@ -17177,6 +17287,24 @@
     "ref": "J50"
    },
    "added": "2026-12-21"
+  },
+  {
+   "id": "N.hole.J51",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J51"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "id": "N.hole.J52",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J52"
+   },
+   "added": "2026-12-22"
   },
   {
    "id": "X1.13",
@@ -17342,6 +17470,15 @@
     "ref": "open 56"
    },
    "added": "2026-12-21"
+  },
+  {
+   "id": "N.open.57",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 57"
+   },
+   "added": "2026-12-22"
   }
  ],
  "how_it_grows_by_itself": [
@@ -18211,6 +18348,22 @@
    ],
    "compared_on": "2026-12-21",
    "gist": "14:26. Yes, go (to the two things put to him at 14:00). Make sure videos are learned deeply: most of the dancing insight is from analysing movement or mimicking, and developing this capacity is key; can it happen now, or do we just save different videos by the crowd-wisdom analysis. Solve the music rights and the music researched. In both, find the best. He needs to know the teaching has hacked this limit, and the music limit too"
+  },
+  {
+   "n": 163,
+   "on": "2026-12-22",
+   "kind": "step",
+   "gist": "the browser is open"
+  },
+  {
+   "n": 164,
+   "on": "2026-12-22",
+   "kind": "says",
+   "carried_by": [
+    "W178"
+   ],
+   "compared_on": "2026-12-22",
+   "gist": "08:59. 'i need you to solve all the issues of these critical matters': what the second reader found, and the two limits he asked about the day before (films, music), are to be solved, not reported"
   }
  ],
  "asked_of_the_owner": [
@@ -18325,6 +18478,18 @@
    ],
    "asks": "May the assistant turn on, in his account of the repository's service, the setting that keeps his address private, and send the window the repair of the dance page that falls, from free credit only?",
    "answered": "21 December, 14:26: 'yes ok - go'. Asked at 14:00 as one word for two prepared things. Both were done by 14:40: the service confirmed the address is private; the repair cost one credit of the day's free five and the page no longer falls"
+  },
+  {
+   "id": "Q11",
+   "on": "2026-12-22",
+   "put_to_him": "2026-12-22",
+   "lines": [
+    "T1",
+    "T1.1",
+    "O14.10"
+   ],
+   "asks": "May the assistant take out of the mentor's research what was counted and written from learners' comments on the video service (the counts of praise and the order of teachers made from them; the themes 'what learners say'), which cannot lawfully be gathered again?",
+   "answered": null
   }
  ]
 }
