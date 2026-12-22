@@ -13,7 +13,15 @@ does on each count, and do they agree more than at one frame a second? Research 
 follow what happens in a film in general and break down on which part of the body does what. So the trial measures, and
 its answer may be no.
 
-It is not a stage of the night: `python -m pipeline.run deepwatch` runs it once, on the lessons of SLUGS, and writes
+The second trial (22 December 2026). The first read five windows both ways by two readers. Counted fairly it said: the
+same foot on 9 of 16 counts far and 12 of 17 close; close watching read a step the teacher never says aloud (bachata,
+8 of 8 against 3 of 6), and both ways failed, mirrored, where the dancer faces the camera (cumbia). Five windows are a
+first look, so the second trial reads WINDOWS of them, chosen family by family. And it no longer rests on a reader
+turning the picture round in its head: besides the dancer's own foot, each reader writes on which side OF THE PICTURE
+the moving foot is, which needs no turning, and the dancer's foot is then worked out by rule from the way the dancer
+faces. The trial compares all three: the foot as said, the side of the picture, and the foot by rule.
+
+It is not a stage of the night: `python -m pipeline.run deepwatch` runs it once, on the lessons of chosen(), and writes
 pipeline_state/deepwatch_trial.json. A reader is not given the dance's name. Nothing it writes enters a profile, and what a
 reader wrote is a candidate that nobody has checked against the screen.
 """
@@ -24,20 +32,27 @@ import time
 from .common import Report, jload, jsave, today
 
 FILE = os.path.join("pipeline_state", "deepwatch_trial.json")
-SLUGS = ("salsa", "bachata", "cumbia", "merengue", "cha-cha-cha", "lindy-hop", "kizomba", "waltz")
+SLUGS = ("salsa", "bachata", "cumbia", "merengue", "cha-cha-cha", "lindy-hop", "kizomba", "waltz")     # the dances of the first trial: read again first, to set the two trials side by side
+WINDOWS = 30         # windows of the second trial: four questions each, a third of the free questions the night leaves in a day
+TRIAL = 2
 CLOSE = 8            # frames a second in the close watching; the service's default is 1
 SHORTEST, LONGEST = 12, 24    # seconds of one window: long enough for the pattern to be shown once, short enough for every frame to fit
 PACE = 20.0          # seconds between two questions: a close window is some fifty thousand tokens, and the free lane counts tokens by the minute
 NOT_TOLD = "cannot tell"
 FEET = ("left", "right", "both", "none", NOT_TOLD)
+FACING = ("front", "back", "side", NOT_TOLD)
 WHERE = ("forward", "back", "left", "right", "in place", NOT_TOLD)
 SYSTEM = (
     "You are shown a short part of a dance lesson in which a teacher shows a step. Write down the FIRST complete pattern of the step as the film "
     "shows it, count by count, at most 12 counts. Write only what this film shows. You are not told which dance it is, and what you know about "
     "any dance must not be used: a count you cannot see is written \"cannot tell\".\n"
-    "Left and right are the DANCER's own left and right, also when the dancer faces the camera.\n"
+    "For every count write two things about the foot that moves. \"screen\": on which side OF THE PICTURE that foot is, as you look at the "
+    "picture: this needs no thought about the dancer, only where in the picture the foot is. \"foot\": the DANCER's own left or right foot; when "
+    "the dancer faces the camera, the dancer's left foot is on the right of the picture.\n"
+    "\"facing\": \"front\" when the dancer faces the camera, \"back\" when you see the dancer's back, \"side\" otherwise.\n"
     "Return one JSON object: {\"feet_seen\": \"yes\" | \"partly\" | \"no\", \"facing\": \"front\" | \"back\" | \"side\" | \"cannot tell\", "
     "\"counts\": [{\"count\": \"<the count as the teacher says it, or its number>\", "
+    "\"screen\": \"left\" | \"right\" | \"both\" | \"none\" | \"cannot tell\", "
     "\"foot\": \"left\" | \"right\" | \"both\" | \"none\" | \"cannot tell\", "
     "\"does\": \"steps\" | \"touches\" | \"closes\" | \"holds\" | \"kicks\" | \"turns\" | \"cannot tell\", "
     "\"where\": \"forward\" | \"back\" | \"left\" | \"right\" | \"in place\" | \"cannot tell\", "
@@ -67,8 +82,9 @@ def tidy(jd):
     for c in jd["counts"][:12]:
         if not isinstance(c, dict):
             continue
-        foot, where = str(c.get("foot") or "").strip().lower(), str(c.get("where") or "").strip().lower()
-        counts.append({"count": str(c.get("count") or "")[:12], "foot": foot if foot in FEET else NOT_TOLD, "does": str(c.get("does") or NOT_TOLD)[:12].lower(),
+        foot, where, screen = str(c.get("foot") or "").strip().lower(), str(c.get("where") or "").strip().lower(), str(c.get("screen") or "").strip().lower()
+        counts.append({"count": str(c.get("count") or "")[:12], "foot": foot if foot in FEET else NOT_TOLD, "screen": screen if screen in FEET else NOT_TOLD,
+                       "does": str(c.get("does") or NOT_TOLD)[:12].lower(),
                        "where": where if where in WHERE else NOT_TOLD, "weight": str(c.get("weight") or NOT_TOLD)[:12].lower()})
     return {"feet_seen": str(jd.get("feet_seen") or NOT_TOLD)[:12].lower(), "facing": str(jd.get("facing") or NOT_TOLD)[:12].lower(), "counts": counts,
             "said": [str(s)[:80] for s in (jd.get("said") or [])[:3] if isinstance(s, str)], "times_shown": jd.get("times_shown") if isinstance(jd.get("times_shown"), int) else None}
@@ -100,6 +116,19 @@ def by_label(counts):
     return out
 
 
+def by_rule(reading, c):
+    """The dancer's own foot worked out by rule from where the foot is in the picture and the way the dancer faces, as
+    this reading itself says them: seen from the back the sides are the dancer's own, seen from the front they are
+    swapped. "both" and "none" need no turning. None when the reading does not say enough (the dancer seen from the
+    side, the foot not seen)."""
+    side, facing = (c or {}).get("screen"), (reading or {}).get("facing")
+    if side in ("both", "none"):
+        return side
+    if side not in MIRROR or facing not in ("front", "back"):
+        return None
+    return side if facing == "back" else MIRROR[side]
+
+
 def agree(one, two):
     """Two readings of one window set side by side by the count each reader named: "3" beside "3", whatever place it has
     in the list. Until 22 December 2026 they were set side by side by their place, so a reader that began one count later,
@@ -107,11 +136,14 @@ def agree(one, two):
     that way, said the two readers agreed on the foot on 6 of 16 counts at one frame a second where they agreed on 9.
     A reading that names no count at all is compared by place, as before.
     compared: counts on which both name a foot. same_foot, same_where: of those. mirrored: same_foot if one reader's left
-    is the other's right throughout, which is what a dancer facing the camera does to a reader that forgets whose left is meant."""
+    is the other's right throughout, which is what a dancer facing the camera does to a reader that forgets whose left is meant.
+    Since the second trial: screen_compared / same_screen, the side of the picture the foot is on, which a reader sees
+    without turning anything round; and rule_compared / same_by_rule, the dancer's foot worked out from it by rule."""
     a, b = (one or {}).get("counts") or [], (two or {}).get("counts") or []
     la, lb = by_label(a), by_label(b)
     pairs = [(la[k], lb[k]) for k in la if k in lb] if la and lb else list(zip(a, b))
-    out = {"counts": [len(a), len(b)], "set_side_by_side": len(pairs), "compared": 0, "same_foot": 0, "mirrored": 0, "where_compared": 0, "same_where": 0}
+    out = {"counts": [len(a), len(b)], "set_side_by_side": len(pairs), "compared": 0, "same_foot": 0, "mirrored": 0, "where_compared": 0, "same_where": 0,
+           "screen_compared": 0, "same_screen": 0, "rule_compared": 0, "same_by_rule": 0}
     for x, y in pairs:
         if x["foot"] != NOT_TOLD and y["foot"] != NOT_TOLD:
             out["compared"] += 1
@@ -120,13 +152,34 @@ def agree(one, two):
         if x["where"] != NOT_TOLD and y["where"] != NOT_TOLD:
             out["where_compared"] += 1
             out["same_where"] += x["where"] == y["where"]
+        if x.get("screen", NOT_TOLD) != NOT_TOLD and y.get("screen", NOT_TOLD) != NOT_TOLD:
+            out["screen_compared"] += 1
+            out["same_screen"] += x["screen"] == y["screen"]
+        fx, fy = by_rule(one, x), by_rule(two, y)
+        if fx and fy:
+            out["rule_compared"] += 1
+            out["same_by_rule"] += fx == fy
     return out
+
+
+def own_turning(reading):
+    """Does a reader turn the picture round rightly by itself? (counts on which it gives both the side of the picture and
+    a way of facing that settles the foot, counts of those on which the foot it says is the foot the rule gives)."""
+    told = right = 0
+    for c in (reading or {}).get("counts") or []:
+        f = by_rule(reading, c)
+        if f in MIRROR and c.get("foot") in MIRROR:
+            told += 1
+            right += f == c["foot"]
+    return told, right
 
 def summary(windows):
     """What the trial shows, added up over the windows that two readers read both ways."""
     out = {"windows": len(windows), "read_both_ways_by_two": 0}
     for way in ("far", "close"):
-        out[way] = {"counts_written": 0, "counts_with_a_foot_named": 0, "compared": 0, "same_foot": 0, "mirrored": 0, "where_compared": 0, "same_where": 0}
+        out[way] = {"counts_written": 0, "counts_with_a_foot_named": 0, "compared": 0, "same_foot": 0, "mirrored": 0, "where_compared": 0, "same_where": 0,
+                    "screen_compared": 0, "same_screen": 0, "rule_compared": 0, "same_by_rule": 0, "turned_by_the_reader": 0, "turned_rightly": 0,
+                    "windows_seen_from_the_front": 0, "front_compared": 0, "front_same_foot": 0, "front_same_by_rule": 0}
     for w in windows:
         r = w.get("readings") or {}
         if any(len(r.get(way) or {}) < 2 for way in ("far", "close")):
@@ -138,9 +191,17 @@ def summary(windows):
                 n, named = told(reading)
                 out[way]["counts_written"] += n
                 out[way]["counts_with_a_foot_named"] += named
+                turned, right = own_turning(reading)
+                out[way]["turned_by_the_reader"] += turned
+                out[way]["turned_rightly"] += right
             got = agree(one, two)
-            for k in ("compared", "same_foot", "mirrored", "where_compared", "same_where"):
+            for k in ("compared", "same_foot", "mirrored", "where_compared", "same_where", "screen_compared", "same_screen", "rule_compared", "same_by_rule"):
                 out[way][k] += got[k]
+            if (one or {}).get("facing") == "front" and (two or {}).get("facing") == "front":      # where the first trial failed: the dancer faces the camera
+                out[way]["windows_seen_from_the_front"] += 1
+                out[way]["front_compared"] += got["compared"]
+                out[way]["front_same_foot"] += got["same_foot"]
+                out[way]["front_same_by_rule"] += got["same_by_rule"]
     return out
 
 
@@ -150,7 +211,41 @@ def says(s):
             "on %d of %d (%d if one reader's left is the other's right). At %d frames a second and full detail: a foot on %d of %d counts, the same foot on %d of %d (%d mirrored); "
             "the same direction on %d of %d against %d of %d" % (s["read_both_ways_by_two"], f["counts_with_a_foot_named"], f["counts_written"], f["same_foot"], f["compared"],
                                                              f["mirrored"], CLOSE, c["counts_with_a_foot_named"], c["counts_written"], c["same_foot"], c["compared"], c["mirrored"],
-                                                             c["same_where"], c["where_compared"], f["same_where"], f["where_compared"]))
+                                                             c["same_where"], c["where_compared"], f["same_where"], f["where_compared"])
+            + ". The side of the picture the foot is on: the same on %d of %d far and %d of %d close. The dancer's foot worked out by rule from it: the same on %d of %d far and %d of %d close. "
+              "A reader's own foot was the rule's foot on %d of %d counts far and %d of %d close. Windows both readers saw from the front: %d far, %d close; in those, the same foot as said on %d of %d close"
+              % (f["same_screen"], f["screen_compared"], c["same_screen"], c["screen_compared"], f["same_by_rule"], f["rule_compared"], c["same_by_rule"], c["rule_compared"],
+                 f["turned_rightly"], f["turned_by_the_reader"], c["turned_rightly"], c["turned_by_the_reader"], f["windows_seen_from_the_front"], c["windows_seen_from_the_front"],
+                 c["front_same_foot"], c["front_compared"]))
+
+
+def chosen(root=".", limit=None):
+    """The dances the trial reads: the first trial's dances that still have a lesson with a marked moment of movement,
+    then dances on the starting line that have one, taken family by family in turn so that no kind of dance fills the
+    trial (half the ready dances are folk and circle dances). By rule and in a fixed order: the same library gives the same trial."""
+    import glob
+    limit = WINDOWS if limit is None else limit
+    first, taken = [], set()
+    for s in SLUGS:
+        doc = jload(os.path.join(root, "public", "catalog", "d", s + ".json"), None)
+        if window_of(doc):
+            first.append(s)
+            taken.update((s, doc.get("same_as") or s))                # a dance that stands in the list twice is read once
+    by_family = {}
+    for path in sorted(glob.glob(os.path.join(root, "public", "catalog", "d", "*.json"))):
+        doc = jload(path, None) or {}
+        slug = doc.get("slug") or os.path.basename(path)[:-5]
+        if slug in taken or doc.get("state") != "active_ready" or doc.get("same_as") or not window_of(doc):
+            continue
+        by_family.setdefault(str((doc.get("card") or {}).get("family") or "none"), []).append(slug)
+    out, turn = list(first), 0
+    while len(out) < limit and any(by_family.values()):
+        for family in sorted(by_family):
+            if by_family[family] and len(out) < limit:
+                rows = by_family[family]
+                out.append(rows.pop((turn * 7) % len(rows)))          # not the first of the alphabet every time
+        turn += 1
+    return out[:limit]
 
 
 def watch(llm, yid, start, end, close, only):
@@ -173,15 +268,19 @@ def run(root=".", llm=None, pace=None):
     pace = PACE if pace is None else pace
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
     readers = list(llm.askable(video=True, avoid=writers))[:2]
+    before = jload(os.path.join(root, FILE), None) or {}
+    earlier = list(before.get("earlier") or [])
+    if before.get("summary") and before.get("on") and (before.get("trial"), before.get("on")) != (TRIAL, day):
+        earlier.append({"trial": before.get("trial") or 1, "on": before["on"], "summary": before["summary"]})      # what an earlier trial said is kept beside this one
     out = {"what_this_is": "A trial run by hand: the window of a lesson in which the teacher shows the step, read by two models at the service's one frame a second and low detail "
                            "(far) and at %d frames a second and full detail (close). Readers are not told the dance. Candidates: nobody checked a reading against the screen." % CLOSE,
-           "on": day, "close_frames_a_second": CLOSE, "readers": readers, "windows": []}
+           "trial": TRIAL, "on": day, "close_frames_a_second": CLOSE, "readers": readers, "windows": [], "earlier": earlier}
     if len(readers) < 2:
         rep.note("two readers that watch film are needed and %d can be asked now: nothing was asked" % len(readers))
         out["summary"] = summary([])
         jsave(os.path.join(root, FILE), out)
         return rep.finish()
-    only = [s.strip() for s in os.environ.get("DEEPWATCH_SLUGS", "").split(",") if s.strip()] or list(SLUGS)
+    only = [s.strip() for s in os.environ.get("DEEPWATCH_SLUGS", "").split(",") if s.strip()] or chosen(root)
     last = 0.0
     for slug in only:
         rec = jload(os.path.join(root, "public", "catalog", "d", slug + ".json"), None)
