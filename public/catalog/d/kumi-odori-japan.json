@@ -345,18 +345,21 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -406,6 +409,6 @@
   "polished": false,
   "file": "episodes/kumi-odori-japan.json"
  },
- "fingerprint": "7195f1bf7e5001ba",
- "updated": "2026-12-17"
+ "fingerprint": "19647599f85f8919",
+ "updated": "2026-12-22"
 }

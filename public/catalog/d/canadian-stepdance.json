@@ -233,8 +233,8 @@
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -250,13 +250,14 @@
     "label": "ordered basic steps or a lesson ladder"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -307,6 +308,6 @@
   "polished": false,
   "file": "episodes/canadian-stepdance.json"
  },
- "fingerprint": "9b351e36c3e6ecb0",
- "updated": "2026-12-16"
+ "fingerprint": "fd994f692c4d3cf9",
+ "updated": "2026-12-22"
 }

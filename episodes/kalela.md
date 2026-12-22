@@ -1,14 +1,14 @@
 # Kalela — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; lineage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A cultural historian or a local Zambian dance practitioner.
 **Say it:** Kalela, Kalela
 
-## Episode 1 · Meet Kalela · 9 min
+## Episode 1 · Meet Kalela · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Satirical Pulse of the Copperbelt
@@ -67,14 +67,10 @@ ON SCREEN: Connections — MISSING
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form two or three lines.
-NARRATION: Step forward in unison to the drumbeat.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Kalela is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Zambian mine workers turned a rhythmic drill into a powerful tool for social commentary.
@@ -82,207 +78,7 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the forward and backward line movement. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the forward and backward line movement..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cultural historian or a local Zambian dance practitioner.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
-MUSIC: silence
-NEEDS: posture
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form two or three lines.
-NARRATION: Step 2: Step forward in unison to the drumbeat.
-NARRATION: Footwork from the sources: Forwards and backwards movement in lines.
-NARRATION: Drill: Walking in a straight line to a steady 4/4 beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step backward in unison to the drumbeat.
-NARRATION: Step 4: Lead dancers move around the central drums.
-NARRATION: Drill: Coordinating forward steps with the group.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating backward steps with the group.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and vocal parts while seated. · For children: A follow-the-leader game where children move in lines mimicking the lead dancer.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and vocal parts while seated. · For children: A follow-the-leader game where children move in lines mimicking the lead dancer. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the forward and backward line movement..
-NARRATION: Kalela is performed at traditional ceremonies, funerals, harvest celebrations, weddings, and public or state functions.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — the building the dance of Kalela · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kalela.
-NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cultural historian or a local Zambian dance practitioner.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
-MUSIC: silence
-NEEDS: posture
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form two or three lines.
-NARRATION: Step 2: Step forward in unison to the drumbeat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step backward in unison to the drumbeat.
-NARRATION: Step 4: Lead dancers move around the central drums.
-NARRATION: Line Drill: Coordinated forward and backward movement in two or three lines.
-NARRATION: Drum Circle: Lead dancers circling the central drums.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and vocal parts while seated. · For children: A follow-the-leader game where children move in lines mimicking the lead dancer.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and vocal parts while seated. · For children: A follow-the-leader game where children move in lines mimicking the lead dancer. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Two or three lines moving in a drill formation around central drums.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Kalela.
-NARRATION: J. Clyde Mitchell (anthropologist who documented the dance in the 1950s).
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — the dancing it fully of Kalela · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kalela.
-NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A cultural historian or a local Zambian dance practitioner.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
-MUSIC: silence
-NEEDS: posture
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step backward in unison to the drumbeat.
-NARRATION: Step 2: Lead dancers move around the central drums.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Line Drill: Coordinated forward and backward movement in two or three lines.
-NARRATION: Drum Circle: Lead dancers circling the central drums.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and vocal parts while seated. · For children: A follow-the-leader game where children move in lines mimicking the lead dancer.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and vocal parts while seated. · For children: A follow-the-leader game where children move in lines mimicking the lead dancer. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Two or three lines moving in a drill formation around central drums.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Kalela.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

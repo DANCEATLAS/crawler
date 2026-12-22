@@ -95,10 +95,6 @@
     "title": "10 Pasos basicos de SAYA",
     "channel": "Zadanza Estudio",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -106,10 +102,6 @@
     "title": "Aprende a bailar Saya en una clase - Ballet Paso a Paso Bolivia",
     "channel": "Ballet Paso a Paso",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -131,14 +123,10 @@
    "lineage": "Rooted in historical African traditions adapted in the Bolivian Yungas, Saya served as the direct inspiration for the urban mestizo dance Caporales, created in 1969 by the Estrada brothers based on the hacienda overseer character."
   },
   "teaching": {
-   "basic_steps": [
-    "Stepping in time with the continuous drum rhythm",
-    "Swaying hips and torso laterally",
-    "Executing fluid arm and hand movements"
-   ],
    "rhythm": "Mix of 4/4 and 12/8 time signature",
    "formation": "Troupe formation led by a tambor mayor and male/female guides",
-   "level_notes": "Beginner friendly basic rhythm, focusing on posture and flowing arm motions"
+   "level_notes": "Beginner friendly basic rhythm, focusing on posture and flowing arm motions",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -250,35 +238,6 @@
     "The 1982 student-led revival in Coroico and MOCUSABOL",
     "Participating in a community festival dance circle"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Learn the basic body rhythm and posture",
-     "drills": [
-      "Practice the 4/4 and 12/8 drum rhythm feel",
-      "Gentle hip swaying to the percussion",
-      "Fluid arm and hand placements"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Incorporate troupe formations and guiding movements",
-     "drills": [
-      "Walking in a troupe formation behind the guide",
-      "Practicing call-and-response vocal cues",
-      "Managing arm positioning with gloves or props"
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "Express the cultural narrative and regional variants",
-     "drills": [
-      "Executing regional style differences from Tocaña",
-      "Expressing identity through movement dynamics",
-      "Maintaining rhythm while singing coplas"
-     ]
-    }
-   ],
    "visual_motifs": [
     "White polleras with colorful embroidered strips",
     "Barrel drums and coancha scrapers",
@@ -336,7 +295,7 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -347,6 +306,7 @@
   ],
   "via": {
    "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -619,6 +579,6 @@
   "polished": false,
   "file": "episodes/saya.json"
  },
- "fingerprint": "e4b38a8361352b18",
- "updated": "2026-12-13"
+ "fingerprint": "585cd6400173d137",
+ "updated": "2026-12-22"
 }

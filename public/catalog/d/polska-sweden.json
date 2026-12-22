@@ -4,6 +4,7 @@
  "name": "Polska (Sweden)",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "polska",
  "countries": [
   "SE"
  ],
@@ -302,7 +303,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 12,
   "of": 15,
   "missing": [
@@ -312,7 +313,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -329,6 +330,6 @@
   "polished": false,
   "file": "episodes/polska-sweden.json"
  },
- "fingerprint": "894b8b2851bc6500",
- "updated": "2026-12-21"
+ "fingerprint": "3a0c4daec7441211",
+ "updated": "2026-12-22"
 }

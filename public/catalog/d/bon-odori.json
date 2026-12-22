@@ -4,6 +4,7 @@
  "name": "Bon Odori",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "bon-odori-japan",
  "countries": [
   "JP"
  ],
@@ -53,8 +54,7 @@
     "youtube_id": "i4BhRpA4584",
     "role": "hero",
     "title": "Fukushima Ondo (福島音頭)",
-    "channel": "warubozu047",
-    "viral_score": 0
+    "channel": "warubozu047"
    }
   ],
   "image_significance": {
@@ -622,7 +622,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 12,
   "of": 15,
   "missing": [
@@ -636,7 +636,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "ritual_context": true
@@ -650,6 +650,6 @@
   "polished": false,
   "file": "episodes/bon-odori.json"
  },
- "fingerprint": "a78bb6a5c912746a",
- "updated": "2026-12-13"
+ "fingerprint": "4ee61eaa15d05bfa",
+ "updated": "2026-12-22"
 }

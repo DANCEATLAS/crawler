@@ -4,6 +4,7 @@
  "name": "Charleston",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "charleston-stroll",
  "countries": [
   "US"
  ],
@@ -141,14 +142,6 @@
     "title": "Learn the CHARLESTON Step-by-Step | Authentic 1920s Jazz Dance",
     "channel": "Secrets of Solo",
     "level": "general",
-    "pos": 12,
-    "neg": 1,
-    "ratio": 6.0,
-    "evidence": [
-     "Great dancer, and great teacher, but the best thing about your videos is whatever that happy song in your heart is.",
-     "Wow! Your teaching instruction is so clear that I feel even I can do the Charleston—with some practice! Maybe I can emerge from quarantine with some new dance s",
-     "Can you recommend some songs that are especially good for learning the Charleston? By the way I love your channel (just discovered it). You demonstrate the step"
-    ],
     "lesson_status": "in_review"
    },
    {
@@ -156,14 +149,6 @@
     "title": "How to dance The Charleston from the 1920s",
     "channel": "Sharon Davis",
     "level": "general",
-    "pos": 8,
-    "neg": 1,
-    "ratio": 4.0,
-    "evidence": [
-     "THANK YOU SO MUCH FOR THIS I'M SO UNCOORDINATED BUT I CAN ACTUALLY DO THE CHARLESTON NOW !!!!!!",
-     "i actually learned how to charleston for this thank you so much!!!!",
-     "Oh my god- Thank you so much for making this look so effortless! This is the one instruction video that hasn’t completely scared me away yet. I’m gonna be doing"
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -468,18 +453,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -557,6 +543,6 @@
   "polished": false,
   "file": "episodes/charleston-usa.json"
  },
- "fingerprint": "68bc2030d1f36082",
- "updated": "2026-12-04"
+ "fingerprint": "e8517332a207ef4e",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "firkal-dance",
  "name": "Firkal dance",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -72,6 +72,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -89,16 +92,6 @@
    "notable_figures": "Kalamandir—The Celluloid Chapter Art Foundation (TCCAF) is the primary organization credited with the revival and promotion of Firkal.",
    "regional_variants": "Firkal is considered a variation of Kirpan Susun, a traditional dance form among the Bhumij tribes of Chhotanagpur.",
    "lineage": "The dance evolved from a martial art and ritualistic demonstration of courage into a recreational exercise."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Bagh Taal",
-    "Birsa Munda Taal",
-    "Pahalbani Taal"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -172,32 +165,6 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "Bagh Taal",
-     "description": "A specific dance step used in Firkal."
-    },
-    {
-     "name": "Birsa Munda Taal",
-     "description": "A specific dance step used in Firkal."
-    },
-    {
-     "name": "Pahalbani Taal",
-     "description": "A specific dance step used in Firkal."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Warrior Dance of Janumdih",
    "logline": "Discover the ancient martial art of the Bhumij tribe that transformed from a survival ritual into a living folk dance.",
@@ -209,13 +176,11 @@
     "The preservation efforts by the TCCAF in the village of Janumdih.",
     "The current state of the dance among the 25 remaining families."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Swords and shields",
     "Bhumij tribal attire",
     "Rural landscape of Janumdih"
    ],
-   "instructor_persona": "A cultural historian or a representative from the Kalamandir foundation.",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -233,107 +198,31 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-11T17:42:53Z",
   "qc_score": 8.75
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "qsAp7bwMA-E",
-   "url": "https://www.youtube.com/watch?v=qsAp7bwMA-E",
-   "analysed_on": "2026-11-21",
-   "observation": {
-    "setting": "Open-air dirt ground at night under a decorated canopy with fabric drapes and lights, with an audience seated in the background.",
-    "dancers": "A group of around 10-12 adult men, performing as a synchronized ensemble.",
-    "formation_and_space": "Initially formed in a straight horizontal line facing the audience/musicians, later spreading out into small groups, moving in circular paths and dynamic formations across the performance area.",
-    "posture": "Athletic and upright with slightly bent knees and weight shifting dynamically between feet.",
-    "footwork": "Rhythmic stepping, high knee-lifts (marching in place or while travelling), and hopping on one foot synchronized to the percussion beats.",
-    "arms_and_hands": "Arms move actively; dancers hold a small round shield in one hand and a curved sword or stick in the other, raising and brandishing them.",
-    "hips_and_torso": "Torso remains relatively stable and upright with occasional slight leans or twists during turns and lunges.",
-    "partnering": "None; dancers perform coordinated group choreography with occasional mock-combat gestures facing each other.",
-    "levels_jumps_turns": "Includes high knee raises, low squatting/lunging motions, and agile turns.",
-    "costume_and_props": "Sleeveless patterned vests featuring a sun emblem, white pants with colored drapes/sashes, green headbands, and anklets. Holding round shields and swords/sticks as props.",
-    "cannot_infer": "Exact foot-to-ground contact details are obscured by darkness and low-resolution video sampling.",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "percussion"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 5,
-      "end_s": 12,
-      "what": "Dancers enter the stage running in a line while high-stepping and holding up swords and shields."
-     },
-     {
-      "start_s": 112,
-      "end_s": 125,
-      "what": "Dancers stand in a line doing rhythmic high knee lifts while brandishing swords and shields overhead."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 7,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/firkal-dance.json"
  },
- "fingerprint": "e667301244ee4e4d",
- "updated": "2026-11-21"
+ "fingerprint": "75e79abae9204ef6",
+ "updated": "2026-12-22"
 }

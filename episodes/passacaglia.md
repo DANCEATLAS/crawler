@@ -1,6 +1,6 @@
 # passacaglia — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
 

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pandanggo",
  "name": "Pandanggo",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PH"
@@ -75,36 +75,16 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "pandanggo-sa-ilaw"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-11T18:45:20Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "1-b5pd3ZbK0",
-    "title": "Philippine Folk Dance | Pandango Sa Ilaw (Tutorial Video)",
-    "channel": "Jaycee Jasmin",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "O6O-HA5M1rY",
-    "title": "Pandanggo sa Ilaw Dance Tutorial with FCPC Baliktanaw | Foreigners Trying Pandanggo sa Ilaw",
-    "channel": "Seff Zamora",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "fandango",
    "carinosa",
@@ -122,18 +102,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Pandanggo sa Ilaw (Mindoro/Lubang Island) involves balancing lights. Oasioas is another popular performing art version. Pandangguhan sa Pasig and Sayaw sa Obando are religious variants.",
    "lineage": "Derived from the Spanish Fandango. It serves as the 'base dance' for the Cariñosa. Unlike the Spanish Fandango which led to Flamenco, the Philippine version remained a folk and ritual tradition."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Step in a lively 3/4 rhythm with sprightly figures",
-    "Incorporate rhythmic clapping or castanet clicking",
-    "For Pandanggo sa Ilaw, balance an object on the head",
-    "Balance objects on the back of each hand while moving",
-    "Increase tempo progressively as the music accelerates"
-   ],
-   "rhythm": "Lively 3/4 time, increasing in speed",
-   "formation": "Couples in succession or group processions",
-   "level_notes": "Basic Pandanggo is accessible for social dancing; Pandanggo sa Ilaw requires advanced balance skills."
   },
   "claims": [
    {
@@ -224,24 +192,6 @@
    "reference_recordings": [],
    "sound_description": "A sprightly triple-meter melody characterized by the sharp clicking of castanets and rhythmic hand clapping. The music is designed to be continuous, building in intensity and speed to challenge the dancers' endurance."
   },
-  "movement_profile": {
-   "posture": "Upright and balanced, especially in 'sa Ilaw' variants",
-   "footwork": "Sprightly and gay figures; specific steps not detailed in sources",
-   "arms_and_hands": "Used for clapping or playing castanets; in 'sa Ilaw', hands are held steady to balance lamps on the back of the hands",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Couples taking turns in a social space or moving in a religious procession",
-   "partnering": "Couples dance together, then are replaced by another couple when tired",
-   "tempo_feel": "Accelerando; the dance becomes increasingly frantic as the music speeds up",
-   "signature_moves": [
-    {
-     "name": "Balancing the Tinghoy",
-     "description": "Maintaining three lit oil lamps on the head and the backs of both hands while dancing."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "Avoid dropping the balanced lamps; avoid stopping before the music ends in social relay versions."
-  },
   "episode_brief": {
    "title_hook": "The Dance of the Fireflies",
    "logline": "Discover how a Spanish court dance transformed into a daring Philippine test of balance and a sacred ritual for the hopeful.",
@@ -253,42 +203,12 @@
     "A scene of the Obando fertility dance, showing the religious weight of the movement.",
     "The final 'exhaustion' phase where the music reaches its peak tempo."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the 3/4 sprightly step",
-     "drills": [
-      "Basic triple-step in place",
-      "Coordinated clapping on the beat",
-      "Walking in a circle with upright posture"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Introduction to balance",
-     "drills": [
-      "Dancing while balancing a flat book on the head",
-      "Maintaining hand position with palms down",
-      "Practicing the accelerando (speeding up) steps"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Pandanggo sa Ilaw technique",
-     "drills": [
-      "Balancing three objects simultaneously",
-      "Turning while maintaining balance",
-      "Executing sprightly figures under the weight of the lamps"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Flickering oil lamps in the dark",
     "Rapidly moving feet in dust or on wooden floors",
     "Hands clapping in unison",
     "Religious icons in processions"
    ],
-   "instructor_persona": "A seasoned community elder from Mindoro who emphasizes both the joy of the rhythm and the discipline of the flame.",
    "music_cue": "A traditional Pandanggo melody that starts with a clear 3/4 pulse and gradually doubles in tempo."
   },
   "connections": [
@@ -311,376 +231,29 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'.",
-    "standing_version": "Dance at a constant, slow tempo without the accelerando; use a chair for balance instead of oil lamps.",
-    "tempo_and_range": "Keep a steady 3/4 beat; avoid the 'faster and faster' musicians' cue.",
-    "counts": "Standard 1-2-3 pulse.",
-    "avoid": [
-     "Rapid accelerations",
-     "Balancing heavy or lit objects",
-     "Prolonged dancing to exhaustion"
-    ]
-   },
-   "children": {
-    "game_version": "A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps.",
-    "duration_minutes": "3",
-    "counts": "Simple 1-2-3 clapping counts.",
-    "avoid": [
-     "Lit oil lamps (use plastic cups or beanbags)",
-     "Extreme exhaustion",
-     "Sharp castanets"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-17T17:12:46Z",
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
- },
- "lessons": [
-  {
-   "youtube_id": "1-b5pd3ZbK0",
-   "url": "https://www.youtube.com/watch?v=1-b5pd3ZbK0",
-   "title": "Philippine Folk Dance | Pandango Sa Ilaw (Tutorial Video)",
-   "channel": "Jaycee Jasmin",
-   "analysed_on": "2026-12-18",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:24",
-     "seconds": 24,
-     "segment": "intro",
-     "note": "The teacher introduces herself and the dance."
-    },
-    {
-     "t": "0:38",
-     "seconds": 38,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the waltz step."
-    },
-    {
-     "t": "1:03",
-     "seconds": 63,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the waltz with hand sway."
-    },
-    {
-     "t": "1:23",
-     "seconds": 83,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates kneeling to pick up the candles."
-    },
-    {
-     "t": "1:30",
-     "seconds": 90,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the waltz with hand sway while holding the candles."
-    },
-    {
-     "t": "2:02",
-     "seconds": 122,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the cross step with spin."
-    },
-    {
-     "t": "2:35",
-     "seconds": 155,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the point turning wrist step."
-    },
-    {
-     "t": "3:23",
-     "seconds": 203,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the sliding and turning wrist step."
-    },
-    {
-     "t": "3:55",
-     "seconds": 235,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the kneel and turn candle step."
-    },
-    {
-     "t": "4:15",
-     "seconds": 255,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the waltz with turn step."
-    },
-    {
-     "t": "4:31",
-     "seconds": 271,
-     "segment": "recap",
-     "note": "The teacher concludes the tutorial and encourages the viewer to practice."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Waltz",
-     "counts": "1-8",
-     "description": "A basic waltz step moving front, side, and back."
-    },
-    {
-     "name": "Waltz with hand sway",
-     "counts": "1-3",
-     "description": "Waltz step combined with a swaying hand motion."
-    },
-    {
-     "name": "Cross step with spin",
-     "counts": "1-8",
-     "description": "Eight cross steps followed by two waltz steps with a spin."
-    },
-    {
-     "name": "Point turning wrist",
-     "counts": "1-4",
-     "description": "A step involving pointing and turning the wrist while holding a candle."
-    },
-    {
-     "name": "Sliding and turning wrist",
-     "counts": "1-4",
-     "description": "A step involving sliding and turning the wrist while holding a candle."
-    },
-    {
-     "name": "Kneel and turn candle",
-     "counts": "1-2",
-     "description": "A kneeling step with a turning motion while holding a candle."
-    },
-    {
-     "name": "Waltz with turn",
-     "counts": "1-4",
-     "description": "A waltz step with a turn and sway."
-    }
-   ],
-   "cues": [
-    "1-2-3-4-5-6-7-8",
-    "1-2-3-4-5-6-7-8 and turn",
-    "1-2-3-4-5-6-7-8 and spin"
-   ],
-   "images": [
-    "swaying our hands like this",
-    "wiggle our candles"
-   ],
-   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement. She demonstrates the steps from the front, often repeating them to ensure the viewer can follow along.",
-   "distinctive_method": "The teacher uses a step-by-step breakdown method, focusing on each movement individually before moving on to the next.",
-   "what_works": [
-    "The teacher breaks down the dance into small, manageable steps.",
-    "The teacher provides clear, verbal cues for each step."
-   ],
-   "what_hinders": [
-    "The video lacks a slow-motion demonstration of the steps.",
-    "The video does not provide a full, continuous demonstration of the dance."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in front of the camera and explains the steps.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 38,
-     "end_s": 48,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the waltz step.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 103,
-     "end_s": 113,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the waltz with hand sway.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 202,
-     "end_s": 212,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the cross step with spin.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 235,
-     "end_s": 245,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the point turning wrist step.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 323,
-     "end_s": 333,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the sliding and turning wrist step.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "O6O-HA5M1rY",
-   "url": "https://www.youtube.com/watch?v=O6O-HA5M1rY",
-   "title": "Pandanggo sa Ilaw Dance Tutorial with FCPC Baliktanaw | Foreigners Trying Pandanggo sa Ilaw",
-   "channel": "Seff Zamora",
-   "analysed_on": "2026-12-19",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
-   "parts": [
-    {
-     "t": "0:10",
-     "seconds": 10,
-     "segment": "intro",
-     "note": "Teacher introduces the dance workshop for Pandanggo sa Ilaw"
-    },
-    {
-     "t": "0:16",
-     "seconds": 16,
-     "segment": "full_demo",
-     "note": "Full demonstration of Pandanggo sa Ilaw with live acoustic music"
-    },
-    {
-     "t": "3:22",
-     "seconds": 202,
-     "segment": "breakdown",
-     "note": "Teacher instructs participants to remove footwear and lines up the group"
-    },
-    {
-     "t": "3:39",
-     "seconds": 219,
-     "segment": "slow_practice",
-     "note": "Step-by-step practice of basic footwork with counting"
-    },
-    {
-     "t": "3:53",
-     "seconds": 233,
-     "segment": "music_practice",
-     "note": "Practicing footwork with music accompaniment"
-    },
-    {
-     "t": "4:20",
-     "seconds": 260,
-     "segment": "breakdown",
-     "note": "Teaching arm movements and circular motion"
-    },
-    {
-     "t": "5:38",
-     "seconds": 338,
-     "segment": "music_practice",
-     "note": "Combining footwork and arm movements with music while moving forward"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic Footwork",
-     "counts": "1 to 8",
-     "description": "Stepping alternating right and left feet"
-    },
-    {
-     "name": "Arm Movement",
-     "counts": "1 to 8",
-     "description": "Circular motion of arms from chest outward"
-    }
-   ],
-   "cues": [
-    "Good job",
-    "Right and left",
-    "Make a circle"
-   ],
-   "safety": [
-    "remove your sandals and shoes so you can move freely"
-   ],
-   "teacher_style": "The teacher leads a group workshop in a conference room, breaking down footwork and arm movements step-by-step with live music. He uses energetic verbal counts and encourages participants through group practice.",
-   "distinctive_method": "Teaching a traditional folk dance in a large workshop setting accompanied by live acoustic musicians playing guitars and banduria.",
-   "what_works": [
-    "breaking down footwork and arms separately before combining",
-    "live music accompaniment during practice"
-   ],
-   "what_hinders": [
-    "crowded space in the room"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 15,
-     "topic": "teaching",
-     "observation": "Teacher speaking into a microphone to workshop attendees",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "audio details from silent inspection",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 16,
-     "end_s": 35,
-     "topic": "movement",
-     "observation": "Couple demonstrating folk dance with props while musicians play",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact footwork details due to distance",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 339,
-     "end_s": 352,
-     "topic": "movement",
-     "observation": "Group practicing step touches following instructors",
-     "viewpoint": "back, unmirrored",
-     "cannot_infer": "precise weight transfer for individuals in the back",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 424,
-     "end_s": 439,
-     "topic": "movement",
-     "observation": "Instructor demonstrating circular arm movements facing the group",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact muscle tension",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
   }
- ],
+ },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Pandanggo sa Ilaw): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 5,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/pandanggo.json"
  },
- "fingerprint": "15ac2d6db430f5c8",
- "updated": "2026-12-20"
+ "fingerprint": "eb5a892b33580075",
+ "updated": "2026-12-22"
 }

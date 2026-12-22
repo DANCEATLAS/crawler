@@ -76,12 +76,10 @@
    "lineage": "Derived directly from Ernst van Brakel's 1990 Dutch Crossing via Joseph Pimentel's 2004 American contra choreography."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "4-by-4 square formation of 8 couples (16 dancers) arranged in corner pairs",
-   "level_notes": "Taught in extended workshop sessions lasting an hour or more due to extreme spatial complexity."
+   "level_notes": "Taught in extended workshop sessions lasting an hour or more due to extreme spatial complexity.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -190,35 +188,6 @@
     "Show a square disintegrating mid-rotation into laughter as paths intersect incorrectly.",
     "Conclude with a successful run through all four 90-degree rotations to reach the final resolution."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Corner Anchoring",
-     "goal": "Master corner neighbor orientation and the initial minor part interaction",
-     "drills": [
-      "Establish home corners and neighbor couple eye contact",
-      "Execute minor part interaction with the designated adjacent corner foursome",
-      "Reset to home corner base"
-     ]
-    },
-    {
-     "level": "The Perimeter Ring (O Team)",
-     "goal": "Navigate the outer grand right and left without drifting into the interior",
-     "drills": [
-      "Walk the outer perimeter pathway with hands free",
-      "Add right-and-left passing rhythm with the eight outer dancers",
-      "Time corner interactions with incoming diagonal dancers"
-     ]
-    },
-    {
-     "level": "The Diagonal Traverse (X Team)",
-     "goal": "Cross center diagonals cleanly and execute the full four-part rotation",
-     "drills": [
-      "Track diagonal pathway from corner to corner and back",
-      "Coordinate the center intersection pass with the opposite diagonal group",
-      "Cycle through all four 90-degree rotational changes"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Overhead bird's-eye view diagramming the 'X' interior paths and circular 'O' perimeter",
     "Floor grid tape showing corner foursomes and center crossing intersection",
@@ -262,8 +231,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
+  "standard": "AR-2",
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -283,12 +252,16 @@
     "label": "the instruments and what the music sounds like"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -301,6 +274,6 @@
   "polished": false,
   "file": "episodes/yankee-dutch-crossing.json"
  },
- "fingerprint": "6df61eddefb74346",
- "updated": "2026-12-14"
+ "fingerprint": "af956b9b6255f78c",
+ "updated": "2026-12-22"
 }

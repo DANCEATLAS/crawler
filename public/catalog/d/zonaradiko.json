@@ -124,15 +124,10 @@
    "lineage": "Directly related to the broader Balkan family of Pravo line dances found across Bulgaria and Greece."
   },
   "teaching": {
-   "basic_steps": [
-    "Maintain a constant bend in both knees throughout all steps.",
-    "Grasp the cloth belt (zonari) of the dancer on your left and right.",
-    "Execute the basic 8-step sequence spread over 12 counts while moving in an open circle.",
-    "When transitioning to tsestos, maintain the belt grip while accelerating footwork or stepping into an inner circle."
-   ],
    "rhythm": "12 counts (8 steps in basic form)",
    "formation": "Open circle or line holding adjacent dancers' belts (zonaria), led from the right.",
-   "level_notes": "Beginners must maintain bent knees and a firm belt grip while keeping tempo with the open-circle movement."
+   "level_notes": "Beginners must maintain bent knees and a firm belt grip while keeping tempo with the open-circle movement.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -187,8 +182,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -200,8 +195,16 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -213,8 +216,7 @@
    "arms": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -278,6 +280,6 @@
   "polished": false,
   "file": "episodes/zonaradiko.json"
  },
- "fingerprint": "6bb6463afc4aa1c5",
- "updated": "2026-11-21"
+ "fingerprint": "71dfc654a40df6c1",
+ "updated": "2026-12-22"
 }

@@ -2,13 +2,13 @@
  "slug": "siva-afi",
  "name": "Siva Afi",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:57Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-11-20T19:23:47Z",
  "qc_score": 8.5,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -180,19 +180,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Twirling the implement",
-     "Throwing the implement",
-     "Count it: 1-2-3-4-5.",
-     "Chapter 1 takes it slowly from here."
+     "Siva Afi is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -208,439 +204,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "the first steps of Siva Afi",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: the first steps of Siva Afi.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A practitioner of the traditional ailao style."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
-     ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4-5.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Twirling the implement",
-      "Step 2: Throwing the implement"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Catching the implement"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.",
-      "Teachers of this dance warn against: catching with blade facing down instead of up"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4-5.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the first steps of Siva Afi.",
-      "Originally a warrior's exhibition, it is now a central feature of Polynesian luaus and the annual World Fireknife Championship.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "the building the dance of Siva Afi",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Siva Afi.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A practitioner of the traditional ailao style."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
-     ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4-5.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Twirling the implement",
-      "Step 2: Throwing the implement"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Catching the implement",
-      "Ailao: Flashy demonstration of a Samoan warrior's battle prowess through artful twirling, throwing and catching."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.",
-      "Teachers of this dance warn against: catching with blade facing down instead of up"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4-5.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the building the dance of Siva Afi.",
-      "Tavita Vaoifi, who revived the tradition in 1946; Malietoa Tanumafili II, who bestowed a High Chief title upon Vaoifi.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "the dancing it fully of Siva Afi",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Siva Afi.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A practitioner of the traditional ailao style."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
-     ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4-5.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Throwing the implement",
-      "Step 2: Catching the implement"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Ailao: Flashy demonstration of a Samoan warrior's battle prowess through artful twirling, throwing and catching."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.",
-      "Teachers of this dance warn against: catching with blade facing down instead of up"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4-5.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the dancing it fully of Siva Afi.",
-      "Directly descended from the ancient 'ailao' battle exhibition.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -693,9 +259,9 @@
    "title": null
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "The implement is a machete or pole wrapped in towels or palm fronds, which are set on fire. Modern performers may use aluminum or wooden poles.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AFire_dancer.JPG"
@@ -800,7 +366,6 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "posture, arms and hands",
   "the music & instruments section",
   "two or more connections"
  ],
@@ -811,6 +376,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d82fb7fbda6f892b003e42b4fa13abc579671aa72f022fea8cccfab710844867",
+ "input_fingerprint": "9d3646a889da04aa784dbf81ae4e7a7831dc73335368496cb487f93739c12f5c",
  "hero_checked": "pass"
 }

@@ -1,6 +1,6 @@
 # Kolbastı — episode pack
 
-*Status: draft · built 2026-12-18 · judge 8.15 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 8.15 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out
 

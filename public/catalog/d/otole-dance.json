@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "otole-dance",
  "name": "Otole dance",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "UG"
@@ -72,6 +72,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
    "verdict": "pass",
@@ -96,16 +99,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "Associated with other Acholi dances such as Bwola and Larakaraka."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Kigila: A vocal ululation initiated by the lead woman.",
-    "Owoc: A mock fight movement initiated by the lead man.",
-    "Procession: Women form a line flanked by men."
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Women form a procession flanked by men.",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -162,28 +155,6 @@
    "reference_recordings": [],
    "sound_description": "The music is characterized by the sound of drums accompanying vocal war songs, yelling, and high-pitched ululations."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Men carry horns, shields, and spears; women carry small wooden axes or unsharpened sticks.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Women form a procession flanked by men.",
-   "partnering": "not described in sources",
-   "tempo_feel": "Vigorous.",
-   "signature_moves": [
-    {
-     "name": "Kigila",
-     "description": "Ululations performed by the lead woman to initiate the dance."
-    },
-    {
-     "name": "Owoc",
-     "description": "A mock fight movement performed by the lead man."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The War Dance of the Acholi",
    "logline": "Explore the Otole, a traditional Acholi dance that transformed from a martial training tool into a powerful symbol of community heritage.",
@@ -196,14 +167,12 @@
     "Transition to contemporary practice: the dance in cultural festivals.",
     "Reflecting on the dance as a living link to historical memory."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Leopard skins",
     "Ostrich feathers",
     "Spears and shields",
     "Wooden axes"
    ],
-   "instructor_persona": "A cultural historian or Acholi community elder.",
    "music_cue": "Drums and rhythmic war chants."
   },
   "connections": [
@@ -221,38 +190,14 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-20T19:36:40Z",
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -260,69 +205,19 @@
   ],
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "hlEOvkDY_Zk",
-   "url": "https://www.youtube.com/watch?v=hlEOvkDY_Zk",
-   "analysed_on": "2026-12-15",
-   "observation": {
-    "setting": "indoor hall with a green gym floor and audience seated on chairs on the sides",
-    "dancers": "group of mixed men and women",
-    "formation_and_space": "group forming parallel lines and moving in processed paths across the gym floor",
-    "posture": "upright torso with soft knees and slight bounces",
-    "footwork": "rhythmic stepping and shuffling matching the drum beats, impossible to see exact weight transfer due to camera angle and distance",
-    "arms_and_hands": "arms active, holding props like sticks, spears, and shields",
-    "hips_and_torso": "subtle torso bounces and hip movement matching the step",
-    "partnering": "none",
-    "levels_jumps_turns": "mostly upright stepping, brief dips and forward bends",
-    "costume_and_props": "men wear blue sleeveless tops, yellow-orange skirts or wraps, large white feather headdresses, and carry shields and spears; women wear purple and blue striped skirts and tops with white hair accessories and carry short sticks",
-    "cannot_infer": "exact foot placement and precise weight shifts due to wide camera angles and movement",
-    "music_heard": {
-     "instruments": [
-      "drum"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 150,
-      "end_s": 160,
-      "what": "women leading a processional line while ululating and stepping rhythmically"
-     },
-     {
-      "start_s": 195,
-      "end_s": 210,
-      "what": "men holding shields and spears moving forward in mock combat formation"
-     },
-     {
-      "start_s": 235,
-      "end_s": 255,
-      "what": "women stepping in a line with upper body bounces and small turns"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 7,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/otole-dance.json"
  },
- "fingerprint": "bc1270047ea65554",
- "updated": "2026-12-15"
+ "fingerprint": "4db79211054c7f09",
+ "updated": "2026-12-22"
 }

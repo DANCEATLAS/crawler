@@ -98,14 +98,10 @@
    "lineage": "Descended from the 18th-century cotillion and the 19th-century quadrille; serves as the precursor to modern Western square dance."
   },
   "teaching": {
-   "basic_steps": [
-    "Join hands in a square or circle formation with other couples",
-    "Execute basic movements such as 'ladies chain' or 'right and left' upon hearing the call",
-    "Walk through dance figures step-by-step prior to dancing to live music"
-   ],
    "rhythm": "6/8 time for jigs and 2/4 time for reels",
    "formation": "Four-couple square formation or a large circle containing any number of couples",
-   "level_notes": "Learned through assimilation and caller walkthroughs rather than formal series of lessons."
+   "level_notes": "Learned through assimilation and caller walkthroughs rather than formal series of lessons.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -222,17 +218,6 @@
     "An inside look at a community survival dance event inside a local hall.",
     "Comparison with revival dances and public fun nights."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Join a square set and walk through basic regional calls",
-     "drills": [
-      "Form a four-couple square formation on the floor",
-      "Walk through basic Northeastern figures without music",
-      "Practice listening to the caller's pre-determined sequence"
-     ]
-    }
-   ],
    "visual_motifs": [
     "A fiddler drawing a bow across strings under warm hall lighting",
     "Four couples forming a square on wooden floorboards",
@@ -335,8 +320,8 @@
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -344,13 +329,20 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "posture": "performance",
-   "study_video": "performance"
+   "posture": "performance"
   }
  },
  "performances": [
@@ -413,6 +405,6 @@
   "polished": false,
   "file": "episodes/traditional-square-dance.json"
  },
- "fingerprint": "289a63233cec3ee7",
- "updated": "2026-12-21"
+ "fingerprint": "813e9130ecc6a9e2",
+ "updated": "2026-12-22"
 }

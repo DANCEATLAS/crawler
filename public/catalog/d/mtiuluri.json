@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mtiuluri",
  "name": "Mtiuluri",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GE"
@@ -144,6 +144,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "khanjluri"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -169,16 +173,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "It is closely related to other mountain dances like Khevsuruli and Kazbeguri.",
    "lineage": "It belongs to the family of Georgian mountain folk dances."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Competitive group movement sequences",
-    "Women's dance segment",
-    "Individual male acrobatic tricks on knees and toes"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Group competition followed by a communal finale.",
-   "level_notes": "Requires high technical skill for the male solo tricks."
   },
   "claims": [
    {
@@ -342,24 +336,6 @@
    "reference_recordings": [],
    "sound_description": "The music is characterized by traditional Georgian polyphonic singing combined with rhythmic percussion, creating a festive and energetic atmosphere."
   },
-  "movement_profile": {
-   "posture": "Upright and vigorous for men.",
-   "footwork": "Includes complex movements and acrobatic tricks on the knees and toes.",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Groups of men competing, followed by a communal finale.",
-   "partnering": "not described in sources",
-   "tempo_feel": "Energetic and competitive.",
-   "signature_moves": [
-    {
-     "name": "Knee and toe tricks",
-     "description": "Acrobatic movements performed on the knees and toes by a solo male dancer."
-    }
-   ],
-   "levels_and_jumps": "Includes floor-level work on knees.",
-   "difficulty": "advanced",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Mountain Challenge: Mtiuluri",
    "logline": "Discover the high-altitude competitive dance of Georgia's Mtiuleti region.",
@@ -371,23 +347,11 @@
     "The technical mastery of the solo male 'tricks'.",
     "The communal finale as a festival celebration."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the rhythm and group formation.",
-     "drills": [
-      "Basic rhythmic stepping",
-      "Group spatial awareness",
-      "Posture alignment"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Mountain landscapes",
     "Chokha costumes",
     "Dynamic group formations"
    ],
-   "instructor_persona": "A professional Georgian folk dancer with experience in mountain styles.",
    "music_cue": "Traditional polyphonic song with doli percussion."
   },
   "connections": [
@@ -400,99 +364,28 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Not derivable yet",
-    "standing_version": "Not derivable yet",
-    "tempo_and_range": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "Not derivable yet",
-    "duration_minutes": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-22T19:44:46Z",
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "hcaqed_usIo",
-   "url": "https://www.youtube.com/watch?v=hcaqed_usIo",
-   "analysed_on": "2026-11-22",
-   "observation": {
-    "setting": "indoor stage with dark background, performance lighting",
-    "dancers": "mixed group of men and women, several couples",
-    "formation_and_space": "group arranged in a staggered formation across the stage",
-    "posture": "upright and proud torso, knees slightly bent, weight centered or shifting dynamically",
-    "footwork": "rapid steps, shuffling or bounding patterns synchronized with the heavy rhythm; exact foot placement occluded by long garments",
-    "arms_and_hands": "arms held out to the sides at shoulder height with elbows bent, hands posed with fingers slightly curved; men have arms extended or framing the torso",
-    "hips_and_torso": "torso held upright and still with slight upper body turns and expressive framing",
-    "partnering": "none in physical contact, dancers perform in proximity as an ensemble",
-    "levels_jumps_turns": "upright standing level with dynamic turns and leaps executed by individual dancers",
-    "costume_and_props": "traditional Georgian long red coats with cartridge loops (chokha) for men and women, head coverings for women, belts at the waist",
-    "cannot_infer": "exact footwork details and weight transfers are obscured by long traditional costumes and fast camera action",
-    "music_heard": {
-     "instruments": [
-      "accordion",
-      "drum"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "dancers hold poses with arms extended sideways and heads turned sharply, holding striking postures while the music drives the rhythm"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Khanjluri): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 7,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/mtiuluri.json"
  },
- "fingerprint": "a4be00e5f33c5232",
- "updated": "2026-12-13"
+ "fingerprint": "3708d53c7cda2ec6",
+ "updated": "2026-12-22"
 }

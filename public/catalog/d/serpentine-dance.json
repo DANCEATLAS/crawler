@@ -116,15 +116,10 @@
    "lineage": "Evolved directly from the nineteenth-century skirt dance, which itself reacted against academic ballet. In turn, it influenced twentieth-century 'dance libre', early abstract cinema, and modern performance art as well as inspiring props like the modern 'Isis-Wings'."
   },
   "teaching": {
-   "basic_steps": [
-    "Standing base posture with fabric secured to shoulders or head",
-    "Holding concealed rods in each hand",
-    "Executing wide circular arm sweeps to billow silk",
-    "Creating spiral and wave patterns overhead and outward"
-   ],
    "rhythm": "not described in sources",
    "formation": "solo stage performance",
-   "level_notes": "Focus entirely on upper-body fabric control and lighting interaction rather than footwork."
+   "level_notes": "Focus entirely on upper-body fabric control and lighting interaction rather than footwork.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -340,8 +335,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -349,15 +344,22 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -419,6 +421,6 @@
   "polished": false,
   "file": "episodes/serpentine-dance.json"
  },
- "fingerprint": "04e759d21d43c1db",
- "updated": "2026-12-21"
+ "fingerprint": "6bafd5e8086b524e",
+ "updated": "2026-12-22"
 }

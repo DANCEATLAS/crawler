@@ -2,13 +2,13 @@
  "slug": "round-dance-ballroom",
  "name": "Round dance (ballroom)",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:55Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-12-11T02:53:56Z",
  "qc_score": 9.3,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -183,17 +183,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
-    "narration": [],
-    "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Round dance (ballroom) is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
-    "music": "lesson_slow",
-    "needs": [
-     "teaching steps"
-    ]
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -209,451 +207,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "React to spoken cues delivered ahead of the beat",
-   "level": "Level 1: Audio Timing",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: React to spoken cues delivered ahead of the beat.",
-      "Level: Level 1: Audio Timing. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
-     ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Drill: Listen to rhythmic counts and identify the advance prompt before bar one"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Drill: Step on beat one upon hearing the prompt cue"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walk forward along the counter-clockwise line in time with called timing"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Do not confuse with circle dancing where dancers connect in a circular chain; avoid improvising unannounced figures out of sync with the cue sheet."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: React to spoken cues delivered ahead of the beat.",
-      "Round dancing functions primarily as an organised social dance activity.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Maintain room alignment in counter-clockwise travel",
-   "level": "Level 2: Directional Flow",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Maintain room alignment in counter-clockwise travel.",
-      "Level: Level 2: Directional Flow. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
-     ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Drill: Travel along the outer perimeter maintaining couple spacing"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Rising and stretching figure: A step executed when the music swells and pauses briefly to extend body line with the melody.",
-      "Syncopated step: A quick step inserted to align with syncopated moments in the musical arrangement.",
-      "Drill: Execute smooth directional shifts on command"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Halt cleanly on called pauses"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Do not confuse with circle dancing where dancers connect in a circular chain; avoid improvising unannounced figures out of sync with the cue sheet."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Circular counter-clockwise progression around the ballroom floor"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Maintain room alignment in counter-clockwise travel.",
-      "The discipline is guided by cuers and choreographers who map figures to music, with standardisation overseen by organisations such as Roundalab (the International Association of Round Dance Teachers, Inc.).",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Link varied figures across rhythm changes",
-   "level": "Level 3: Cue Sheet Execution",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Link varied figures across rhythm changes.",
-      "Level: Level 3: Cue Sheet Execution. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
-     ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Drill: Transition between smooth rise-and-fall and quick syncopations"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Rising and stretching figure: A step executed when the music swells and pauses briefly to extend body line with the melody.",
-      "Syncopated step: A quick step inserted to align with syncopated moments in the musical arrangement.",
-      "Drill: Dance a continuous three-figure sequence from a cue sheet"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain partner coordination through an unannounced phase progression"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Do not confuse with circle dancing where dancers connect in a circular chain; avoid improvising unannounced figures out of sync with the cue sheet."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Circular counter-clockwise progression around the ballroom floor"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Link varied figures across rhythm changes.",
-      "Round dancing stems from social and ballroom dance lineages, distinct from folk circle dancing where dancers connect hand-to-hand in a circular chain.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -711,9 +267,9 @@
    "title": "What is Choreographed Ballroom Dance?"
   },
   "wardrobe": {
-   "policy": "neutral dress: the sources do not describe the costume yet",
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
-   "restricted_attire": false,
+   "restricted_attire": true,
    "from_sources": null,
    "reference_images": [],
    "care": [
@@ -793,9 +349,7 @@
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
-  "posture, arms and hands",
-  "the costume & setting section",
-  "teaching steps written out"
+  "the costume & setting section"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Round_dance",
@@ -804,6 +358,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b848b405278b62e4884b53dcc925cd433cd4a7cde7ae7b3d1a46a61d30d63137",
+ "input_fingerprint": "4d5a15c3abe8b2013195b6ea7fb0dbe2637f784f3e5f0df45c855149b9530c80",
  "hero_checked": "fail"
 }

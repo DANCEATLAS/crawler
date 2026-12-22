@@ -1,6 +1,6 @@
 # Dollu Kunitha — episode pack
 
-*Status: withheld-chapters · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; notable figures; two or more connections
 
@@ -98,7 +98,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'W2ci_cStID8', 'checked_by_vision_model': True, 'title': 'dollu kunitha in bangalore  9884436365  #trending'}
+Hero video: {'youtube_id': 'W2ci_cStID8', 'checked_by_vision_model': True, 'title': 'dollu kunitha in bangalore #trending'}
 Images: 3 licensed — Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Jackerhack at en.wikipedia / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5); Navaneeth Krishnan S / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:Dollu Kunitha - Karnataka Folk Art.webm — https://upload.wikimedia.org/wikipedia/commons/7/7c/Dollu_Kunitha_-_Karnataka_Folk_Art.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Dollu Kunitha - Karnataka Folk Art1.webm — https://upload.wikimedia.org/wikipedia/commons/2/25/Dollu_Kunitha_-_Karnataka_Folk_Art1.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Dollu Kunitha - Karnataka Folk Art3.webm — https://upload.wikimedia.org/wikipedia/commons/3/3f/Dollu_Kunitha_-_Karnataka_Folk_Art3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Dollu Kunitha - Karnataka Folk Art4.webm — https://upload.wikimedia.org/wikipedia/commons/f/fd/Dollu_Kunitha_-_Karnataka_Folk_Art4.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Dollu Kunitha 5.webm — https://upload.wikimedia.org/wikipedia/commons/1/1e/Dollu_Kunitha_5.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Dollu Kunitha 6.webm — https://upload.wikimedia.org/wikipedia/commons/0/02/Dollu_Kunitha_6.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Dollu Kunitha: Drum Dance — https://archive.org/details/dni.ncaa.ICCR-2280-VHS
 Motifs: Suspended drum hanging in temple ceiling, Black sheet-rug bound over dhooti, Cymbal player in the centre of a semi-circle of drummers

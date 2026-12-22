@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "capoeira",
  "name": "Capoeira",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -52,22 +52,19 @@
     "youtube_id": "MGRcvUrYDng",
     "role": "hero",
     "title": "Que energia 💪🏾",
-    "channel": "Capoeira Movies",
-    "viral_score": 214387
+    "channel": "Capoeira Movies"
    },
    {
     "youtube_id": "Bq-6gXrZ84s",
     "role": "challenger",
     "title": "#ABC2015 CM Barrãozinho Axé Capoeira",
-    "channel": "Axé Capoeira",
-    "viral_score": 0
+    "channel": "Axé Capoeira"
    },
    {
     "youtube_id": "zWM_auwI-Xw",
     "role": "challenger",
     "title": "La Capoeira au Festival des Arts Martiaux Nord-Europe 2015",
-    "channel": "Karaté Bushido Officiel",
-    "viral_score": 0
+    "channel": "Karaté Bushido Officiel"
    }
   ],
   "image_significance": {
@@ -249,6 +246,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -273,18 +273,6 @@
    "notable_figures": "Mestre Bimba (1899-1974) is the father of Capoeira Regional and established the first formal school. Mestre Pastinha (1889-1981) founded the Capoeira Angola school to preserve traditional roots. Besouro Mangangá was a legendary fighter of the early 20th century known for his supposed mystical abilities.",
    "regional_variants": "The two main styles are Capoeira Angola, which is slower, lower to the ground, and emphasizes ritual; and Capoeira Regional, which is faster, more athletic, and focuses on martial efficiency. 'Capoeira Contemporânea' is a modern trend that seeks to integrate elements of both styles.",
    "lineage": "Capoeira is part of a broader family of Afro-diasporic martial arts, including 'moring' in Madagascar and Reunion, 'ladja' in Martinique, and 'maní' in Cuba. It is directly linked to the 'engolo' of Angola."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Ginga (the fundamental rhythmic sidestep)",
-    "Cadeira (low parallel stance)",
-    "Aú (cartwheel used for movement or evasion)",
-    "Meia lua de frente (front crescent kick)",
-    "Cocorinha (squatting defense)"
-   ],
-   "rhythm": "Binary or syncopated, dictated by the berimbau.",
-   "formation": "Roda (circle) with two players in the center.",
-   "level_notes": "Beginners focus on the ginga and basic evasions (esquivas) before moving to kicks and acrobatics."
   },
   "claims": [
    {
@@ -451,32 +439,6 @@
    ],
    "sound_description": "A metallic, percussive drone from the berimbau provides the foundation, punctuated by sharp atabaque beats and rhythmic hand-clapping."
   },
-  "movement_profile": {
-   "posture": "Low-centered, fluid, and constantly moving; never static.",
-   "footwork": "The ginga involves stepping one foot back into a lunge and returning to a parallel stance in a triangular pattern.",
-   "arms_and_hands": "Used for balance, protection of the face, and as support for ground-based maneuvers.",
-   "hips_and_torso": "Highly flexible; used to feint (negativa) and generate power for kicks.",
-   "formation_and_space": "Circular space (roda); players move in a dialogue, circling each other.",
-   "partnering": "Non-contact or limited contact 'game' of questions and answers.",
-   "tempo_feel": "Varies from slow and deceptive (Angola) to fast and explosive (Regional).",
-   "signature_moves": [
-    {
-     "name": "Ginga",
-     "description": "The fundamental triangular footwork that maintains momentum."
-    },
-    {
-     "name": "Meia lua de compasso",
-     "description": "A spinning heel kick with one or two hands on the ground."
-    },
-    {
-     "name": "Rasteira",
-     "description": "A sweeping move intended to unbalance the opponent."
-    }
-   ],
-   "levels_and_jumps": "Frequent transitions between standing, squatting, and inverted (handstand) positions.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition."
-  },
   "episode_brief": {
    "title_hook": "The Dance of the Razor",
    "logline": "Discover how enslaved Africans transformed a forbidden fight into a rhythmic game of survival that conquered the world.",
@@ -488,42 +450,12 @@
     "The Music's Command: How the berimbau's rhythm changes the players' strategy.",
     "Global Roda: A montage of capoeira practiced from Brazil to Tokyo."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the Ginga",
-     "drills": [
-      "Triangular footwork in 4 counts",
-      "Hand positioning for face protection",
-      "Cocorinha (basic squat defense)"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Basic Attacks and Evasions",
-     "drills": [
-      "Meia lua de frente (front crescent)",
-      "Esquiva lateral (side dodge)",
-      "Negativa (low ground transition)"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "The Flow",
-     "drills": [
-      "Combining ginga with aú (cartwheel)",
-      "Meia lua de compasso from a low stance",
-      "Responding to rhythm changes"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The single wire of the berimbau vibrating",
     "Dust rising from a dirt floor roda",
     "The white uniforms (abadás) in motion",
     "Hands pressing into the earth"
    ],
-   "instructor_persona": "A seasoned Mestre who speaks of 'malícia' and history with every movement.",
    "music_cue": "A slow 'Angola' toque that gradually accelerates into a high-energy 'São Bento Grande'."
   },
   "connections": [
@@ -541,29 +473,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the arm movements and torso sways of the ginga while seated, focusing on upper body coordination.",
-    "standing_version": "Ginga with a reduced stride and hand support on a chair; avoid deep lunges.",
-    "tempo_and_range": "Slow tempo; limit kicks to below waist height.",
-    "counts": "4-count ginga for stability.",
-    "avoid": [
-     "Inversions",
-     "Jumps",
-     "Rapid weight shifts"
-    ]
-   },
-   "children": {
-    "game_version": "Animal-themed movements: 'Aú' like a monkey, 'Cocorinha' like a frog.",
-    "duration_minutes": "20",
-    "counts": "Simple 1-2-3-4 rhythm.",
-    "avoid": [
-     "High-impact kicks",
-     "Complex inversions without mats"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Capoeira no terreiro de jesus.webm",
@@ -650,81 +559,20 @@
   "qc_score": 9.5
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
-  "via": {
-   "study_video": "performance"
-  },
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
- "performances": [
-  {
-   "youtube_id": "Bq-6gXrZ84s",
-   "url": "https://www.youtube.com/watch?v=Bq-6gXrZ84s",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "outdoor public street festival, on a stage and in front of it",
-    "dancers": "mixed group of men, women, and children; two men perform in the center while others form a circle",
-    "formation_and_space": "a circle (roda) with two dancers in the center",
-    "posture": "low, athletic, with knees bent and torso leaning forward or sideways",
-    "footwork": "constant, rhythmic stepping (ginga) with weight shifting; fast, complex footwork cannot be seen clearly due to camera movement",
-    "arms_and_hands": "arms move rhythmically to maintain balance and protect the face; hands are open",
-    "hips_and_torso": "fluid, continuous movement with torso rotation and hip shifts",
-    "partnering": "non-contact, interactive, with lead and follow dynamics",
-    "levels_jumps_turns": "frequent use of low-level movements, handstands, cartwheels, and spinning kicks",
-    "costume_and_props": "white pants and white t-shirts with a logo; some wear white belts",
-    "cannot_infer": "exact weight transfer and fast footwork are difficult to see due to camera cuts and low-resolution video",
-    "music_heard": {
-     "instruments": [
-      "berimbau",
-      "atabaque",
-      "pandeiro"
-     ],
-     "vocals": "call and response",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 9,
-      "end_s": 15,
-      "what": "a child performs a series of cartwheels and handstands"
-     },
-     {
-      "start_s": 39,
-      "end_s": 44,
-      "what": "a man performs a one-handed handstand"
-     },
-     {
-      "start_s": 110,
-      "end_s": 115,
-      "what": "a child and an adult perform synchronized cartwheels and kicks"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 1,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/capoeira.json"
  },
- "fingerprint": "985089ff030c49d2",
- "updated": "2026-12-12"
+ "fingerprint": "0e4b054871dcc930",
+ "updated": "2026-12-22"
 }

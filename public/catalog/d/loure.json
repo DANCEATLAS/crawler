@@ -272,8 +272,8 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -289,6 +289,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -296,8 +300,7 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -378,6 +381,6 @@
   "polished": false,
   "file": "episodes/loure.json"
  },
- "fingerprint": "3eae0dab124d5993",
- "updated": "2026-12-14"
+ "fingerprint": "d1981f9655135816",
+ "updated": "2026-12-22"
 }

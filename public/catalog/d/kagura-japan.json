@@ -4,6 +4,7 @@
  "name": "Kagura",
  "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "kagura",
  "countries": [
   "JP"
  ],
@@ -126,6 +127,9 @@
   "sacred_note": "Kagura is a Shinto ritual; performances are often tied to specific shrine rites and should be approached with reverence. Outsiders should observe local shrine protocols regarding photography and participation.",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -329,7 +333,7 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 6,
   "of": 6
  },
@@ -343,6 +347,6 @@
   "polished": false,
   "file": "episodes/kagura-japan.json"
  },
- "fingerprint": "db088759f00a91bc",
- "updated": "2026-12-17"
+ "fingerprint": "3b022e2fd02edcac",
+ "updated": "2026-12-22"
 }

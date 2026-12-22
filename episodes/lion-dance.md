@@ -1,6 +1,6 @@
 # Lion Dance — episode pack
 
-*Status: draft · built 2026-12-17 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -8,7 +8,7 @@
 **Instructor:** A seasoned martial arts master and lion dance head performer demonstrating structural precision.
 **Say it:** Lion Dance, Wushi, 舞獅, Shishi, Múa Lân
 
-## Episode 1 · Meet Lion Dance · 9 min
+## Episode 1 · Meet Lion Dance · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Awakening the Golden Lion
@@ -77,14 +77,10 @@ NARRATION: Lion Dance is variant of Qilin Dance: Related Chinese masked mythical
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Head manipulator adopts low kung fu stance while supporting lion head structure
-NARRATION: Tail dancer hinges forward at waist, gripping lead dancer's belt or hips
-NARRATION: Count it: 1-2-3-4-5 / dun-da-da-dun.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Lion Dance is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Step inside the bamboo and papier-mâché frame of the Chinese Lion Dance, where kung fu stances and percussive drumbeats bring an ancient guardian beast to life.
@@ -92,225 +88,7 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master fundamental martial stance alignment for lion work · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master fundamental martial stance alignment for lion work.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned martial arts master and lion dance head performer demonstrating structural precision.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low martial arts stances (kung fu postures) for head dancer; bent-over forward hinge for tail dancer.
-NARRATION: Lead dancer holds head frame overhead or at chest, manipulating string controls for eyes and ears.
-NARRATION: Hinged spine and strong core alignment between front and rear partners.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5 / dun-da-da-dun. The meter is unpitched percussive meter.
-NARRATION: Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Head manipulator adopts low kung fu stance while supporting lion head structure
-NARRATION: Step 2: Tail dancer hinges forward at waist, gripping lead dancer's belt or hips
-NARRATION: Footwork from the sources: Deep martial stances, low stepping, balancing on elevated platforms, high-wire steps, and jumping between jongs.
-NARRATION: Drill: Practice static low horse stances holding weight overhead
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat
-NARRATION: Step 4: Pair steps in coordinated low stances to simulate stepping and searching motion
-NARRATION: Drill: Synchronize stepping in tandem with a partner behind you
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.
-NARRATION: Teachers of this dance warn against: being out of sync and falling
-NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
-NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5 / dun-da-da-dun.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master fundamental martial stance alignment for lion work.
-NARRATION: The lion dance is performed primarily during Lunar New Year celebrations, business grand openings, weddings, and traditional religious festivals to invite good fortune and expel malevolent spirits.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — the building the dance of Lion Dance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lion Dance.
-NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned martial arts master and lion dance head performer demonstrating structural precision.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low martial arts stances (kung fu postures) for head dancer; bent-over forward hinge for tail dancer.
-NARRATION: Lead dancer holds head frame overhead or at chest, manipulating string controls for eyes and ears.
-NARRATION: Hinged spine and strong core alignment between front and rear partners.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5 / dun-da-da-dun. The meter is unpitched percussive meter.
-NARRATION: Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Head manipulator adopts low kung fu stance while supporting lion head structure
-NARRATION: Step 2: Tail dancer hinges forward at waist, gripping lead dancer's belt or hips
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat
-NARRATION: Step 4: Pair steps in coordinated low stances to simulate stepping and searching motion
-NARRATION: Choy Chang: Approaching, evaluating, eating, and scattering lettuce greens to secure a red envelope.
-NARRATION: Head and Ear Twitches: Pulling internal strings to blink eyes and twitch ears to mimic a curious animal.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.
-NARRATION: Teachers of this dance warn against: being out of sync and falling
-NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
-NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5 / dun-da-da-dun.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Two-person single-entity alignment moving through streets, business entrances, or elevated platforms.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Lion Dance.
-NARRATION: Key historical figures include Feng Gengzhang, the founder of the Hok San style who redesigned the lion head and movements to mimic a cat, and Li Yi Sheng, who brought Hok San to Singapore in the 1920s.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — the dancing it fully of Lion Dance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lion Dance.
-NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned martial arts master and lion dance head performer demonstrating structural precision.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low martial arts stances (kung fu postures) for head dancer; bent-over forward hinge for tail dancer.
-NARRATION: Lead dancer holds head frame overhead or at chest, manipulating string controls for eyes and ears.
-NARRATION: Hinged spine and strong core alignment between front and rear partners.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5 / dun-da-da-dun. The meter is unpitched percussive meter.
-NARRATION: Rhythm pattern: dynamic percussive cues driving martial stances and cat-like expressions.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat
-NARRATION: Step 2: Pair steps in coordinated low stances to simulate stepping and searching motion
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Choy Chang: Approaching, evaluating, eating, and scattering lettuce greens to secure a red envelope.
-NARRATION: Head and Ear Twitches: Pulling internal strings to blink eyes and twitch ears to mimic a curious animal.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 / dun-da-da-dun · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure.
-NARRATION: Teachers of this dance warn against: being out of sync and falling
-NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
-NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5 / dun-da-da-dun.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Two-person single-entity alignment moving through streets, business entrances, or elevated platforms.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Lion Dance.
-NARRATION: Originating from masked ancient exorcism rites and Silk Road animal imports, the dance developed into formal Tang court spectacles (Taiping yue) before splitting into Northern acrobatic forms and Southern Guangdong traditions, subsequently carried globally by the Chinese diaspora.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

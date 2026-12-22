@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "peacock-dance-china",
  "name": "Peacock Dance (Dai)",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "merak-dance",
  "countries": [
   "CN"
  ],
@@ -138,6 +139,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "peacock-dance"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -146,30 +151,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "1YC_jIuTVo0",
-    "title": "CHINESE DANCE TUTORIAL: 孔雀舞 (傣族舞) PART1 S2 -ONLINE DANCE CLASS BDDS",
-    "channel": "Butterflydreamdancer",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "UtxJhiNceX4",
-    "title": "CHINESE DANCE TUTORIAL: 孔雀舞 (傣族舞) PART5 S2 -ONLINE DANCE CLASS BDDS",
-    "channel": "Butterflydreamdancer",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "merak-dance",
    "peacock-dance"
@@ -185,18 +166,6 @@
    "notable_figures": "While the sources mention the dance is a folk tradition, modern stage versions are famously associated with the dancer Yang Liping (though not explicitly detailed in the sources, she is the primary figure linked to its global fame).",
    "regional_variants": "Variants exist across different prefectures in Yunnan, including Dehong (Ruili, Luxi) and Xishuangbanna. The Dehong style is specifically noted for its long history and inclusion in national heritage lists.",
    "lineage": "The dance is a traditional folk form of the Dai people. It shares thematic similarities with peacock dances in Myanmar, Cambodia, India, and Indonesia, though the Dai version is distinct in its use of the elephant-foot drum and specific 'three-bends' posture."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Assume the 'three-bends' posture by flexing the knees and tilting the torso.",
-    "Step forward with a slight bounce, mimicking a bird's gait.",
-    "Articulate the fingers to form a 'peacock head' shape.",
-    "Rotate the wrists to simulate the movement of a bird's neck.",
-    "If using a frame, lean forward to spread the 'tail' feathers."
-   ],
-   "rhythm": "Steady percussive pulse led by the elephant-foot drum.",
-   "formation": "Solo or small group, often in a village square setting.",
-   "level_notes": "The unarmed version is accessible to beginners, but the heavy-stand version requires significant core strength."
   },
   "claims": [
    {
@@ -348,28 +317,6 @@
    "reference_recordings": [],
    "sound_description": "The sound is dominated by the deep, resonant thud of the elephant-foot drum, punctuated by the sharp, metallic clashing of gongs and cymbals, creating a driving percussive atmosphere."
   },
-  "movement_profile": {
-   "posture": "Three-bends posture (knees, waist, elbows).",
-   "footwork": "Mimetic bird-like walking and stepping.",
-   "arms_and_hands": "Fluid wrist and finger articulation to represent the bird's head and crest.",
-   "hips_and_torso": "Bending at the waist to create the 'three-bends' silhouette.",
-   "formation_and_space": "Open-air performance, often in a circle or square.",
-   "partnering": "none",
-   "tempo_feel": "Fluid yet punctuated by percussive accents.",
-   "signature_moves": [
-    {
-     "name": "Three-bends",
-     "description": "A posture where the body is curved at the knees, waist, and elbows."
-    },
-    {
-     "name": "Stretching feathers",
-     "description": "A movement involving the manipulation of a heavy bamboo and silk tail frame."
-    }
-   ],
-   "levels_and_jumps": "Low-level knee flexions; no major jumps described.",
-   "difficulty": "intermediate",
-   "what_to_avoid": "Avoid stiff posture; the 'three-bends' must remain fluid."
-  },
   "episode_brief": {
    "title_hook": "The 20-Kilo Tail",
    "logline": "Discover the physical endurance and spiritual grace required to dance as the sacred peacock of the Dai people.",
@@ -381,41 +328,11 @@
     "The dancer mimics the peacock drinking water and spreading its tail.",
     "The community joins in the celebration as the sun sets."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the Three-Bends",
-     "drills": [
-      "Practice the knee flexion and waist tilt.",
-      "Coordinate elbow bends with the lower body.",
-      "Hold the posture while walking slowly."
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Avian Articulation",
-     "drills": [
-      "Isolate finger movements to create the 'peacock head'.",
-      "Practice wrist rotations to mimic neck movement.",
-      "Combine hand gestures with the three-bends walk."
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "The Heavy Frame",
-     "drills": [
-      "Simulate the weight of the tail frame with weighted vests.",
-      "Practice the 'feather spreading' lean.",
-      "Maintain fluidity while carrying significant weight."
-     ]
-    }
-   ],
    "visual_motifs": [
     "The iridescent silk of the peacock tail.",
     "The carved wood of the elephant-foot drum.",
     "The 'three-bends' silhouette against the horizon."
    ],
-   "instructor_persona": "A village elder from Dehong who emphasizes the spiritual connection to the bird.",
    "music_cue": "A solo elephant-foot drum intro that builds into a full percussive ensemble."
   },
   "connections": [
@@ -433,258 +350,29 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures.",
-    "standing_version": "Perform the 'three-bends' posture with reduced knee flexion, using a chair for balance.",
-    "tempo_and_range": "Slow the tempo of the elephant-foot drum; limit the range of waist bends.",
-    "counts": "Simple 4-count steps.",
-    "avoid": [
-     "Deep knee bends",
-     "Heavy tail frames",
-     "Rapid torso twisting"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying).",
-    "duration_minutes": "10",
-    "counts": "Simple 1-2-3-4 rhythm.",
-    "avoid": [
-     "Heavy frames",
-     "Complex 'three-bends' posture for long periods"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-17T16:43:54Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
- },
- "lessons": [
-  {
-   "youtube_id": "1YC_jIuTVo0",
-   "url": "https://www.youtube.com/watch?v=1YC_jIuTVo0",
-   "title": "CHINESE DANCE TUTORIAL: 孔雀舞 (傣族舞) PART1 S2 -ONLINE DANCE CLASS BDDS",
-   "channel": "Butterflydreamdancer",
-   "analysed_on": "2026-12-18",
-   "level": "beginner",
-   "language": "Indonesian",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:36",
-     "seconds": 36,
-     "segment": "intro",
-     "note": "The teacher introduces the Dai ethnic dance."
-    },
-    {
-     "t": "0:57",
-     "seconds": 57,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the hand patterns."
-    },
-    {
-     "t": "2:07",
-     "seconds": 127,
-     "segment": "breakdown",
-     "note": "The teacher explains the footwork."
-    },
-    {
-     "t": "3:30",
-     "seconds": 210,
-     "segment": "context",
-     "note": "The teacher compares the Dai dance with the Tibetan dance."
-    },
-    {
-     "t": "5:36",
-     "seconds": 336,
-     "segment": "breakdown",
-     "note": "The teacher starts the first part of the dance."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Hand Pattern 1",
-     "counts": "1-8",
-     "description": "Four fingers closed, thumb at 45 degrees facing up."
-    },
-    {
-     "name": "Hand Pattern 2",
-     "counts": "1-8",
-     "description": "Thumb and index finger joined, three fingers open."
-    },
-    {
-     "name": "Footwork",
-     "counts": "1-8",
-     "description": "Heel-toe movement with knee flexion."
-    }
-   ],
-   "cues": [
-    "tangan seperti ini",
-    "kaki naik ke atas",
-    "kepala lihat ke atas"
-   ],
-   "images": [
-    "seperti kepala burung merak",
-    "seperti kita bawa barang di belakang"
-   ],
-   "common_mistakes": [
-    "the teacher corrects the posture of the back and the position of the arms"
-   ],
-   "safety": [
-    "the teacher advises to keep the body straight and the knees bent"
-   ],
-   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on hand and body positioning. He frequently demonstrates the movements from different angles to ensure the student understands the nuances of the dance.",
-   "distinctive_method": "The teacher uses a comparative approach, contrasting the Dai dance with the Tibetan dance to highlight the differences in posture and movement.",
-   "what_works": [
-    "the teacher breaks down the movements into small, manageable parts",
-    "the teacher uses clear verbal cues and visual demonstrations"
-   ],
-   "what_hinders": [
-    "the video is a bit long and the teacher repeats the same movements multiple times"
-   ],
-   "evidence": [
-    {
-     "start_s": 57,
-     "end_s": 120,
-     "topic": "teaching",
-     "observation": "The teacher demonstrates the hand patterns by showing them close to the camera.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 207,
-     "end_s": 250,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the footwork by showing the heel-toe movement.",
-     "viewpoint": "back, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 330,
-     "end_s": 400,
-     "topic": "teaching",
-     "observation": "The teacher compares the posture of the Dai dance with the Tibetan dance.",
-     "viewpoint": "side, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "UtxJhiNceX4",
-   "url": "https://www.youtube.com/watch?v=UtxJhiNceX4",
-   "title": "CHINESE DANCE TUTORIAL: 孔雀舞 (傣族舞) PART5 S2 -ONLINE DANCE CLASS BDDS",
-   "channel": "Butterflydreamdancer",
-   "analysed_on": "2026-12-19",
-   "level": "intermediate",
-   "language": "Indonesian",
-   "counting_scheme": "5-6-7-8 and 1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "1:50",
-     "seconds": 110,
-     "segment": "intro",
-     "note": "Greeting and introduction to part 5"
-    },
-    {
-     "t": "1:53",
-     "seconds": 113,
-     "segment": "breakdown",
-     "note": "Demonstrating and explaining the arm and foot positions with counts"
-    },
-    {
-     "t": "3:04",
-     "seconds": 184,
-     "segment": "breakdown",
-     "note": "Repeating the sequence from the back view"
-    },
-    {
-     "t": "6:39",
-     "seconds": 399,
-     "segment": "breakdown",
-     "note": "Demonstrating the second variation with foot crosses and turns"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Peacock arm and foot combination",
-     "counts": "5-6-7-8 1-2-3-4",
-     "description": "Three-bends posture with arm extension and toe point"
-    }
-   ],
-   "cues": [
-    "seperti ini",
-    "kemudian",
-    "buka ke kanan",
-    "mundur"
-   ],
-   "images": [
-    "seperti membuka jendela",
-    "seperti membuka tirai"
-   ],
-   "teacher_style": "The instructor demonstrates combinations facing forward while breaking down the count sequences step by step. He provides spoken guidance and counts aloud while executing the movements.",
-   "distinctive_method": "Combining verbal explanation in Indonesian with traditional Chinese Dai dance vocabulary and counting",
-   "what_works": [
-    "Clear counts and verbal explanations",
-    "Multiple viewing angles from front and back"
-   ],
-   "what_hinders": [
-    "Fast transitions between sequences"
-   ],
-   "evidence": [
-    {
-     "start_s": 153,
-     "end_s": 158,
-     "topic": "teaching",
-     "observation": "Teacher demonstrates hand and arm posture while counting aloud",
-     "viewpoint": "front",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 220,
-     "end_s": 227,
-     "topic": "movement",
-     "observation": "Teacher demonstrates sequence facing the back with arm arches",
-     "viewpoint": "back",
-     "cannot_infer": "facial expression",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
   }
- ],
+ },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Peacock dance): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/peacock-dance-china.json"
  },
- "fingerprint": "6e324d15603492d0",
- "updated": "2026-12-20"
+ "fingerprint": "8bbb2f376e896a61",
+ "updated": "2026-12-22"
 }

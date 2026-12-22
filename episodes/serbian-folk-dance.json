@@ -2,13 +2,13 @@
  "slug": "serbian-folk-dance",
  "name": "Serbian folk dance",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:55Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-11-13T17:36:12Z",
  "qc_score": 9.85,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -184,19 +184,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Connect hands with neighbors in a V or W formation.",
-     "Move to the right using a triple step pattern.",
-     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
+     "Serbian folk dance is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -212,447 +208,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Master the basic lateral step.",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Master the basic lateral step..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A member of a local Cultural Artistic Society."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright with hands connected in V or W formation.",
-      "Hands connected and hanging by the body or under the arms; Vojvodina grip used in some variants."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 7/8, 7/16.",
-      "Rhythm pattern: Lively, often involving 8-measure phrasing that matches the dance steps..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Connect hands with neighbors in a V or W formation.",
-      "Step 2: Move to the right using a triple step pattern.",
-      "Footwork from the sources: Lateral steps, triple steps, and hops.",
-      "Drill: Side-step right, side-step left."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Hop in place while maintaining the bounce.",
-      "Step 4: Repeat the movement pattern to the left.",
-      "Drill: Adding the hop on the third beat."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Linking hands with a partner."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master the basic lateral step..",
-      "Kolo is a social dance used to celebrate community events.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "the building the dance of Serbian folk dance",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Serbian folk dance.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A member of a local Cultural Artistic Society."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright with hands connected in V or W formation.",
-      "Hands connected and hanging by the body or under the arms; Vojvodina grip used in some variants."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 7/8, 7/16.",
-      "Rhythm pattern: Lively, often involving 8-measure phrasing that matches the dance steps..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Connect hands with neighbors in a V or W formation.",
-      "Step 2: Move to the right using a triple step pattern."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Hop in place while maintaining the bounce.",
-      "Step 4: Repeat the movement pattern to the left.",
-      "Triple step: A basic movement motif used in the Kolo in three steps.",
-      "Hop: A rhythmic hop performed in place."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
-      "Full tempo, the whole sequence, twice. Formation: Closed or open circle, moving laterally."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the building the dance of Serbian folk dance.",
-      "Milija Spasojević, an accordionist who composed the melody for Užičko kolo in 1962.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "the dancing it fully of Serbian folk dance",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Serbian folk dance.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A member of a local Cultural Artistic Society."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright with hands connected in V or W formation.",
-      "Hands connected and hanging by the body or under the arms; Vojvodina grip used in some variants."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 7/8, 7/16.",
-      "Rhythm pattern: Lively, often involving 8-measure phrasing that matches the dance steps..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Hop in place while maintaining the bounce.",
-      "Step 2: Repeat the movement pattern to the left."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Triple step: A basic movement motif used in the Kolo in three steps.",
-      "Hop: A rhythmic hop performed in place."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
-      "Full tempo, the whole sequence, twice. Formation: Closed or open circle, moving laterally."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the dancing it fully of Serbian folk dance.",
-      "The tradition is part of the broader Slavic folk dance family, with influences from regional interactions and historical legacies.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -712,9 +270,9 @@
    "title": "Serbian Folk Dance | The Tamburitzans"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Dancers often wear full traditional costumes when performing on stage. The dance occurs at weddings, festivals, and social gatherings in both urban and rural settings.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AGKUD_Serbian.jpg",
@@ -852,8 +410,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Serbian_dances",
@@ -863,6 +420,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "bfef72558cf519943a32dfdb9d57e75a170f022410072958bb6564f8d2af783a",
+ "input_fingerprint": "4b91bfe04c09a281ae2f529b97eee1273ebbf14ee82b7f8fec0c967df673666d",
  "hero_checked": "pass"
 }

@@ -1,6 +1,6 @@
 # Aerial dance — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; two or more connections
 
@@ -19,8 +19,8 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Aerial modern dance was first recognized in the United States in the 1970s.
-NARRATION: Trisha Brown pioneered suspended movement with her 'equipment pieces' between 1968 and 1971, placing pedestrian dancers on vertical walls.
-NARRATION: In the San Francisco Bay Area, Terry Sendgraff developed single-point trapeze dance in the early 1970s, establishing the 'motivity' trapeze before retiring in 2005.
+NARRATION: Trisha Brown pioneered suspended movement with her equipment pieces between 1968 and 1971, placing pedestrian dancers on vertical walls.
+NARRATION: In the San Francisco Bay Area, Terry Sendgraff developed single-point trapeze dance in the early 1970s, establishing the motivity trapeze before retiring in 2005.
 ON SCREEN: Map: United States · Global
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Performers interact with suspended apparatuses such as low-flying trapezes, vertical ropes, or aerial silks.
-NARRATION: Dancers engage low-stretch fabrics (often 40 denier nylon measuring 153 to 250 cm wide) using manual grips, foot locks, and torso wraps.
+NARRATION: Dancers engage low-stretch fabrics, often 40 denier nylon measuring 153 to 250 cm wide, using manual grips, foot locks, and torso wraps.
 NARRATION: In vertical dance, dancers wear harnesses attached to ropes, rebounding off walls or executing contemporary extensions while suspended.
 NARRATION: Watch for Motivity trapeze spin, Vertical rebound.
 ON SCREEN: Hero video full screen, 30–45 s (gLt_4CBdqlA)
@@ -60,9 +60,9 @@ ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key pioneers include Trisha Brown, Terry Sendgraff, Wanda Moretti, Joanna Haigood (Zaccho Dance Theatre), Amelia Rudolph (Project Bandaloop), and Sally Jacques (Blue Lapis Light).
-NARRATION: Variants include vertical dance (building and cliff harness dance), aerial silks (telas acrobáticas), site-specific architectural dance, and single-point low-flying trapeze.
-NARRATION: Evolved from modern dance experimentalism (Trisha Brown, Terry Sendgraff) and European circus arts (French rope and trapeze traditions).
+NARRATION: Key pioneers include Trisha Brown, Terry Sendgraff, Wanda Moretti, Joanna Haigood of Zaccho Dance Theatre, Amelia Rudolph of Project Bandaloop, and Sally Jacques of Blue Lapis Light.
+NARRATION: Variants include vertical dance, building and cliff harness dance, aerial silks or telas acrobáticas, site-specific architectural dance, and single-point low-flying trapeze.
+NARRATION: It evolved from modern dance experimentalism by Trisha Brown and Terry Sendgraff, and European circus arts including French rope and trapeze traditions.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
@@ -163,7 +163,7 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Aerial dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Aerial dance.
+NARRATION: Chapter 2 — Building the dance. Today: building the dance of Aerial dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
@@ -236,7 +236,7 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Aerial dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Aerial dance.
+NARRATION: Chapter 3 — Dancing it fully. Today: dancing it fully of Aerial dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 NARRATION: Your instructor: An experienced aerial choreographer emphasizing safety, core engagement, and spatial awareness.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn

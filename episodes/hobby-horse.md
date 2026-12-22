@@ -1,6 +1,6 @@
 # Hobby horse — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; notable figures
 
@@ -8,7 +8,7 @@
 **Instructor:** An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
 **Say it:** Hobby horse, 'Obby 'Oss, Mari Lwyd, Hooden Horse, Poor Old Horse
 
-## Episode 1 · Meet Hobby horse · 9 min
+## Episode 1 · Meet Hobby horse · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Beasts of May and Midwinter: The Snapping Jaw of the Hobby Horse
@@ -76,14 +76,10 @@ NARRATION: Hobby horse is variant of Abbots Bromley Horn Dance: Features a tourn
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stomping processional step holding frame steady
-NARRATION: Spinning turn guided by teaser
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Hobby horse is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the vibrant history, giant frames, and snapping wooden jaw designs of Britain's ancient processional horse customs.
@@ -91,225 +87,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic processional weight transfer and frame balance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic processional weight transfer and frame balance.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright while supporting shoulder frames, or bent forward/crouched when operating mast poles under sheets
-NARRATION: Hands hold interior frame bars or operate jaw strings on mast sticks
-NARRATION: Torso rotates to swing broad circular frames; back flexes to dip head low
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 processional march.
-NARRATION: Rhythm pattern: Driving processional pulse with accents matching jaw snaps and lunges.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stomping processional step holding frame steady
-NARRATION: Step 2: Spinning turn guided by teaser
-NARRATION: Footwork from the sources: Heavy processional marching steps, quick pivot spins, short chasing sprints, and grounding weight transfers
-NARRATION: Drill: Rhythmic marching step in place keeping shoulders level
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Low lunge and skirt sweep
-NARRATION: Step 4: Jaw snap mechanism pulling string on beats
-NARRATION: Drill: 180-degree pivot turns maintaining forward torso control
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid losing control of wide wooden frames in tight crowds or dropping the mast stick while crouching.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic processional weight transfer and frame balance.
-NARRATION: Hobby horse observances mark key points in the seasonal calendar, split primarily between spring fertility rites and midwinter luck-bringing rituals.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Integrate teaser interaction and jaw snapping · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate teaser interaction and jaw snapping.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright while supporting shoulder frames, or bent forward/crouched when operating mast poles under sheets
-NARRATION: Hands hold interior frame bars or operate jaw strings on mast sticks
-NARRATION: Torso rotates to swing broad circular frames; back flexes to dip head low
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 processional march.
-NARRATION: Rhythm pattern: Driving processional pulse with accents matching jaw snaps and lunges.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stomping processional step holding frame steady
-NARRATION: Step 2: Spinning turn guided by teaser
-NARRATION: Drill: Pulling jaw string on count 1 of processional steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Low lunge and skirt sweep
-NARRATION: Step 4: Jaw snap mechanism pulling string on beats
-NARRATION: Skirt Swoop: The dancer swoops low, spreading the circular frame skirt to trap an onlooker beneath.
-NARRATION: Jaw Snap: Operating a interior string to snap hinged wooden jaws in time with musical phrases.
-NARRATION: Drill: Following a teaser's club movements with low lunges
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid losing control of wide wooden frames in tight crowds or dropping the mast stick while crouching.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Linear processional path down narrow town streets or door-to-door house entries
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate teaser interaction and jaw snapping.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Execute full processional performance with frame spins and swoops · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute full processional performance with frame spins and swoops.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright while supporting shoulder frames, or bent forward/crouched when operating mast poles under sheets
-NARRATION: Hands hold interior frame bars or operate jaw strings on mast sticks
-NARRATION: Torso rotates to swing broad circular frames; back flexes to dip head low
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 processional march.
-NARRATION: Rhythm pattern: Driving processional pulse with accents matching jaw snaps and lunges.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Low lunge and skirt sweep
-NARRATION: Step 2: Jaw snap mechanism pulling string on beats
-NARRATION: Drill: Continuous 360-degree frame spinning while marching
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Skirt Swoop: The dancer swoops low, spreading the circular frame skirt to trap an onlooker beneath.
-NARRATION: Jaw Snap: Operating a interior string to snap hinged wooden jaws in time with musical phrases.
-NARRATION: Drill: Executing low skirt swoops safely around static targets
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid losing control of wide wooden frames in tight crowds or dropping the mast stick while crouching.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Linear processional path down narrow town streets or door-to-door house entries
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full processional performance with frame spins and swoops.
-NARRATION: Historical connection to English Morris dance recorded in 16th- and 17th-century iconography, including the Betley Hall window and Cambridge Fitzwilliam painting, alongside mummers' play customs.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

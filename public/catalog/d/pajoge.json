@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pajoge",
  "name": "Pajoge",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -165,10 +165,6 @@
     "title": "BELAJAR TARI PAJOGE'",
     "channel": "B-one Tv",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -176,10 +172,6 @@
     "title": "BELAJAR TARI PAJOGE' part 2",
     "channel": "B-one Tv",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -200,23 +192,10 @@
    "lineage": "It is classified as an Indonesian folk dance."
   },
   "teaching": {
-   "basic_steps": [
-    "Tettong mabborong: Standing and gathering together",
-    "Mappakaraja: Performing a gesture of respect",
-    "Mappasompe: Giving a gift to a partner",
-    "Ballung: Reclining near an audience member",
-    "Mappacanda: Expressing rejoicing",
-    "Matteka: Crossing steps",
-    "Massessere: Surrounding the space",
-    "Majjulekkalebba: Stepping wide",
-    "Mattappo: Spreading out",
-    "Maggalio: Bending the body",
-    "Mappaleppa: Clapping hands",
-    "Massimang: Performing a goodbye gesture"
-   ],
    "rhythm": "not described in sources",
    "formation": "A circle formation where the audience surrounds the dancers.",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -389,17 +368,6 @@
     "The transition of the dance from palace to public wedding.",
     "The distinction between Makkunrai and Angkong styles."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn the basic gathering and respect gestures.",
-     "drills": [
-      "Tettong mabborong practice",
-      "Mappakaraja gesture",
-      "Massimang goodbye gesture"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The triangular jungge crown",
     "The fan (papi)",
@@ -443,9 +411,15 @@
   "qc_score": 8.95
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
+  "standard": "AR-2",
+  "have": 14,
   "of": 15,
+  "missing": [
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   }
+  ],
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
@@ -712,6 +686,6 @@
   "polished": false,
   "file": "episodes/pajoge.json"
  },
- "fingerprint": "21ce93fa954ededd",
- "updated": "2026-12-16"
+ "fingerprint": "d02450e3fbdc4763",
+ "updated": "2026-12-22"
 }

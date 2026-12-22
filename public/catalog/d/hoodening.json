@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hoodening",
  "name": "Hoodening",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -126,6 +126,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "revived",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
    "verdict": "pass",
@@ -147,17 +150,6 @@
    "notable_figures": "Key historical figures in the documentation of the custom include Samuel Pegge, who made the earliest written record (1731–1751); Percy Maylam, who published the foundational study The Hooden Horse in 1909; and John Brazier of Lower Hardres, who led one of the last traditional nineteenth-century troupes until 1892.",
    "regional_variants": "Historical records identify 33 distinct instances of traditional hoodening in East Kent, all clustered east of Godmersham along the northern and eastern coasts. The custom was historically unknown in West Kent, though mid-twentieth-century revivals spread the horse figure into neighbouring areas. Related British hooded animal customs include the Mari Lwyd in South Wales, the Broad in the Cotswolds, the Old Tup in Derbyshire and Yorkshire, and the Old Horse in northern England.",
    "lineage": "Part of the broader British hooded animal family of customs originating alongside sixteenth- and seventeenth-century hobby horse crazes; documented continuously in East Kent from the mid-eighteenth century; declared largely extinct after World War I; revived during the mid-twentieth century as part of modern English folk and Morris revivals."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Processional walking step in team formation",
-    "Prancing step by horse carrier while snapping jaw with string",
-    "Mounting step by the Jockey attempting to climb the horse pole",
-    "Sweeping and chasing step by the Mollie using a broom"
-   ],
-   "rhythm": "Duple or triple simple metre accompanying carols and hand-bell ringing",
-   "formation": "Improvised troupe procession, shifting into semi-circular or open interactive floor space indoors",
-   "level_notes": "Beginners learn basic character roles and spatial interplay rather than strict footwork patterns."
   },
   "claims": [
    {
@@ -291,28 +283,6 @@
    "reference_recordings": [],
    "sound_description": "A festive outdoor and indoor sound featuring unison vocal singing and carolling accompanied by the metallic ringing of hand-bells and the rhythmic wooden clatter of a snapping jaw."
   },
-  "movement_profile": {
-   "posture": "Bent over for the horse bearer beneath a dark cloth; upright comic drama posture for character actors",
-   "footwork": "prancing and stepping",
-   "arms_and_hands": "Horse bearer operates four-foot pole and jaw string; Driver holds whip and bridle; Mollie holds broom",
-   "hips_and_torso": "Dynamic bending and swaying under heavy cloth to give life to the wooden head",
-   "formation_and_space": "Door-to-door processional entry expanding into living rooms or pub interiors",
-   "partnering": "Interactive theatrical comic play between Jockey, Horse, Waggoner, and Mollie",
-   "tempo_feel": "lively",
-   "signature_moves": [
-    {
-     "name": "Jaw Snapping",
-     "description": "Pulling an attached cord to slam the wooden hinged jaw shut with a loud clatter"
-    },
-    {
-     "name": "Broom Sweeping",
-     "description": "Mollie sweeping the floor while playfully chasing girls or onlookers"
-    }
-   ],
-   "levels_and_jumps": "Prancing steps and low attempts by the Jockey to mount the wooden head/pole",
-   "difficulty": "beginner",
-   "what_to_avoid": "Avoid modern theatrical exaggerations that obscure the specific character roles recorded in Kentish parish accounts."
-  },
   "episode_brief": {
    "title_hook": "The Wooden Horse of East Kent",
    "logline": "Step inside a 19th-century Kentish Christmas Eve to discover how farm labourers brought wooden horses, hand-bells, and comic drama to life.",
@@ -323,22 +293,11 @@
     "The Mollie sweeps the floor while the Jockey tries to mount the horse",
     "Receiving traditional gifts of cake, beer, or coin before stepping to the next hall"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Orientation",
-     "goal": "Understand character roles and prop mechanics",
-     "drills": [
-      "Operating a hinged wooden jaw with cord control",
-      "Walking with a four-foot pole under draped cloth"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Carved wooden horse head with glass eyes and horse-cloth",
     "Mollie character carrying broom",
     "Hand-bells ringing at twilight on a village road"
    ],
-   "instructor_persona": "A traditional English folklore historian and mummer guiding viewers through regional masking customs.",
    "music_cue": "Unison festive carols accompanied by hand-bells and wooden jaw clacking."
   },
   "connections": [
@@ -361,98 +320,27 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "revived",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Participants operate small hand-held jaw snapping props and ring hand-bells while seated.",
-    "standing_version": "Gentle processional walking while ringing hand-bells without heavy head pole carrying.",
-    "tempo_and_range": "Slow processional tempo with minimal torso bending.",
-    "counts": "Simple 2/4 walking cadence.",
-    "avoid": [
-     "Jumping, heavy carrying under heavy cloths, sudden mounting movements."
-    ]
-   },
-   "children": {
-    "game_version": "A door-visiting game where children take turns operating cardboard horse heads and sweeping floors.",
-    "duration_minutes": "15",
-    "counts": "Basic step-together marching counts.",
-    "avoid": [
-     "Heavy poles, restrictive heavy fabrics overhead."
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-04T18:47:26Z",
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "Db_U3zYVT2Y",
-   "url": "https://www.youtube.com/watch?v=Db_U3zYVT2Y",
-   "analysed_on": "2026-12-16",
-   "observation": {
-    "setting": "Indoors in a community hall or room with wooden floors, chairs, and tables where people are seated as an audience.",
-    "dancers": "Four adult men performing specific roles: one playing an accordion, one dressed as Mollie in a red dress and white headscarf, one as the horse under a black cloth, and one as the jockey in a top hat and tailcoat.",
-    "formation_and_space": "Dancers move around an open wooden floor area, interacting in pairs and solos while the musician stands to the side.",
-    "posture": "Upright posture with slight bending when moving or interacting with the horse.",
-    "footwork": "Walking steps, prancing steps, and heavy steps matching the rhythm of the accordion music; precise weight transfers not fully visible due to wide clothing and low frame rate.",
-    "arms_and_hands": "Arms swing naturally, use props such as a whip or brush, and operate the horse head's snapping jaw.",
-    "hips_and_torso": "Minimal torso isolation; occasional bowing or bending forward.",
-    "partnering": "Non-contact character interaction between the jockey, Mollie, and the hobby horse.",
-    "levels_jumps_turns": "Walking at normal standing level with occasional playful prancing of the horse figure.",
-    "costume_and_props": "Hobby horse under a black cloth with a wooden head and snapping jaw, top hat and tailcoat for the jockey, red patterned dress and white headscarf for Mollie, accordion for the musician.",
-    "cannot_infer": "Exact footwork details are obscured by long garments and the loose fit of the horse costume.",
-    "music_heard": {
-     "instruments": [
-      "accordion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 102,
-      "end_s": 106,
-      "what": "The hobby horse enters the center of the room prancing forward under a dark cloth while its wooden jaw snaps shut."
-     },
-     {
-      "start_s": 230,
-      "end_s": 244,
-      "what": "The hobby horse performs stepping movements in place, lifting its feet while the accordion plays a traditional tune."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/hoodening.json"
  },
- "fingerprint": "24eda691071c6896",
- "updated": "2026-12-16"
+ "fingerprint": "3108fda19153adc4",
+ "updated": "2026-12-22"
 }

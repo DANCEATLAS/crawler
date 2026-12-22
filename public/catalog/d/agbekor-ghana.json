@@ -4,6 +4,7 @@
  "name": "Agbekor",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "agbekor",
  "countries": [
   "GH"
  ],
@@ -65,10 +66,6 @@
     "title": "Agbekor Class Dance SMC",
     "channel": "MOre MEDIA",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -88,15 +85,10 @@
    "lineage": "Agbekor is a subclass of Ewe music and African dance, descending from the ancient Atamga tradition."
   },
   "teaching": {
-   "basic_steps": [
-    "Listen for the lead drummer's call to turn",
-    "Execute the slow section movements in response to specific drum patterns",
-    "Transition to the fast section upon the drummer's cue",
-    "Perform hatsiatsia interlude songs between drumming cycles"
-   ],
    "rhythm": "Highly polyrhythmic",
    "formation": "Group of dancers led by a lead drummer",
-   "level_notes": "Requires high rhythmic intelligence to decode drum 'calls'."
+   "level_notes": "Requires high rhythmic intelligence to decode drum 'calls'.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -185,35 +177,6 @@
     "The Fast Section: The tempo accelerates into a display of high-energy polyrhythmic response.",
     "Closing: The final 'call to turn' ends the performance."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Recognize the Call to Turn",
-     "drills": [
-      "Listen to the specific rhythm of the lead drum signal",
-      "Practice the physical turn associated with the signal",
-      "Maintain steady pulse against a simple bell pattern"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Slow Section Response",
-     "drills": [
-      "Identify the drum call for the first slow movement",
-      "Execute the movement in time with the polyrhythmic base",
-      "Transition back to the turn signal"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Tempo Transition",
-     "drills": [
-      "Practice the shift from slow to fast drumming cues",
-      "Maintain form during the increased speed of the fast section",
-      "Integrate hatsiatsia singing while walking the rhythm"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The hands of the lead drummer on the atsimevu",
     "The dust rising from the feet of the Dzogadze dancers",
@@ -277,13 +240,21 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -293,8 +264,7 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   },
   "ritual_context": true
  },
@@ -358,6 +328,6 @@
   "polished": false,
   "file": "episodes/agbekor-ghana.json"
  },
- "fingerprint": "3928d4ae784b4256",
- "updated": "2026-12-19"
+ "fingerprint": "e4a9f602928278c0",
+ "updated": "2026-12-22"
 }

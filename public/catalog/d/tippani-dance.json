@@ -4,6 +4,7 @@
  "name": "Tippani Dance",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "tippani",
  "countries": [
   "IN"
  ],
@@ -110,16 +111,10 @@
    "lineage": "Tippani is a subclass of Indian folk dance and is closely tied to the occupational traditions of the Koli community."
   },
   "teaching": {
-   "basic_steps": [
-    "Grip the 175cm wooden pole with both hands",
-    "Stand in one of two facing rows",
-    "Lift the tippani mallet off the floor on the upbeat",
-    "Strike the floor firmly with the garbo block on the downbeat",
-    "Coordinate the strike with the person directly opposite in the other row"
-   ],
    "rhythm": "Steady percussive beat driven by the impact of wood on floor",
    "formation": "Two opposite rows",
-   "level_notes": "Requires significant upper body strength to manage the 175cm pole and consistent rhythmic timing."
+   "level_notes": "Requires significant upper body strength to manage the 175cm pole and consistent rhythmic timing.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -231,35 +226,6 @@
     "A modern festival performance where the labor tool is now a celebrated instrument.",
     "Final shot of the dust rising from the floor as the rhythm reaches its peak."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the grip and lift",
-     "drills": [
-      "Practice the two-handed grip on a long pole",
-      "Lift the pole vertically without tilting",
-      "Controlled downward drop to tap the floor"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Rhythmic synchronization",
-     "drills": [
-      "Strike the floor on a 4-count beat",
-      "Coordinate strikes with a partner facing you",
-      "Incorporate the 'thali' beat into the strike timing"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Performance stamina",
-     "drills": [
-      "Maintain the strike rhythm while singing a folk melody",
-      "Execute the two-row formation movement",
-      "Increase tempo gradually over a 2-minute cycle"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The 175cm wooden poles",
     "Dust rising from the floor impact",
@@ -307,19 +273,26 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -387,6 +360,6 @@
   "polished": false,
   "file": "episodes/tippani-dance.json"
  },
- "fingerprint": "f7fda8d957d01645",
- "updated": "2026-11-24"
+ "fingerprint": "0ca7e9c6a81a3571",
+ "updated": "2026-12-22"
 }

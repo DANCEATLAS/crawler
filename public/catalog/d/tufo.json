@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tufo",
  "name": "Tufo",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MZ"
@@ -59,6 +59,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -82,15 +85,6 @@
    "notable_figures": "Yussuf, a tradesman from Kilwa who brought the dance to Mozambique.",
    "regional_variants": "Found in Maputo, the provinces of Cabo Delgado and Nampula, and the Island of Mozambique.",
    "lineage": "Influenced by Arab culture and the matrilineal Makhuwa culture."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Kneeling on the ground while rhythmically moving the upper body",
-    "Standing up and moving the whole body with choreography"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Groups of 15 to 20 women accompanied by four drummers",
-   "level_notes": "Traditional execution requires kneeling posture with upper-body isolation; modern evolution permits full standing movement."
   },
   "claims": [
    {
@@ -159,19 +153,6 @@
    "reference_recordings": [],
    "sound_description": "Accompanied by songs and flat tambourine-like drums, the music carries oral compositions in Emakhuwa, Arabic, or Portuguese."
   },
-  "movement_profile": {
-   "posture": "Traditionally kneeling down, moving the top halves of their bodies; more recently standing and moving whole bodies",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "rhythmically moving the top halves of their bodies",
-   "formation_and_space": "Groups comprise 15-20 women",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "Traditionally kneeling, more recently standing",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Tambourines of Kilwa",
    "logline": "Discover Tufo, a vibrant Mozambican women's dance of Arab origin accompanied by flat tambourines.",
@@ -182,144 +163,39 @@
     "The traditional kneeling posture and the modern evolution to standing choreography",
     "The vibrant requirement of matching scarves and brand-new capulana sarongs"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master traditional upper-body rhythmic movement from a kneeling position",
-     "drills": [
-      "Establish stable kneeling posture",
-      "Upper-body isolation and swaying drills",
-      "Syncing upper-body movement with vocal rhythm"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Brightly coloured printed capulanas",
     "Flat tambourine-like drums",
     "Matching scarves"
    ],
-   "instructor_persona": "A knowledgeable community dance leader from Northern Mozambique",
    "music_cue": "Steady beat of flat tambourines with call-and-response group vocals"
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform upper body rhythmic movements while seated comfortably in a chair",
-    "standing_version": "Stand with stable support, omitting deep kneeling positions",
-    "tempo_and_range": "Reduced range of upper body movement at a comfortable tempo",
-    "counts": "not described in sources",
-    "avoid": [
-     "deep kneeling",
-     "sudden torso twists"
-    ]
-   },
-   "children": {
-    "game_version": "A simplified group movement activity copying the leader's upper-body rhythms",
-    "duration_minutes": "5",
-    "counts": "not described in sources",
-    "avoid": [
-     "prolonged kneeling on hard surfaces"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-06T19:24:31Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
-  },
-  "ritual_context": true
- },
- "performances": [
-  {
-   "youtube_id": "VF5wbGJ83MU",
-   "url": "https://www.youtube.com/watch?v=VF5wbGJ83MU",
-   "analysed_on": "2026-12-08",
-   "observation": {
-    "setting": "outdoor, dirt ground, in front of a house, during a social gathering",
-    "dancers": "6 women",
-    "formation_and_space": "initially a line, then moving in a loose group, traveling in a circle",
-    "posture": "upright torso, knees bent, weight shifts between feet",
-    "footwork": "rhythmic stepping, small jumps, and kneeling",
-    "arms_and_hands": "arms extended, hands moving rhythmically, one dancer holds a rope",
-    "hips_and_torso": "rhythmic torso movement, hip swaying",
-    "partnering": "none",
-    "levels_jumps_turns": "standing, kneeling, small jumps",
-    "costume_and_props": "matching black tops and orange patterned capulanas, headwraps, one rope",
-    "cannot_infer": "exact footwork details due to camera angle and distance",
-    "music_heard": {
-     "instruments": [
-      "tambourines",
-      "marimba",
-      "drums"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "dancers in a line, stepping rhythmically with arms extended"
-     },
-     {
-      "start_s": 50,
-      "end_s": 55,
-      "what": "dancers transition from standing to kneeling on the ground"
-     },
-     {
-      "start_s": 110,
-      "end_s": 115,
-      "what": "dancers kneeling and moving their upper bodies rhythmically"
-     },
-     {
-      "start_s": 245,
-      "end_s": 250,
-      "what": "a dancer holding a rope while others move around her"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
+   "rhythm": "performance"
   }
- ],
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 9,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/tufo.json"
  },
- "fingerprint": "406a78da91f02fab",
- "updated": "2026-12-08"
+ "fingerprint": "945a6b939d597adc",
+ "updated": "2026-12-22"
 }

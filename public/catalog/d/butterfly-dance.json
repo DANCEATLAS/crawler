@@ -26,6 +26,9 @@
   "pipeline_version": "v3.3",
   "is_sacred": true,
   "needs_eyes_on": true,
+  "teaching_held": {
+   "why": "unread"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -34,38 +37,21 @@
   }
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 4,
+  "of": 6,
   "missing": [
    {
     "key": "published",
     "label": "passed every quality gate and the independent judge"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "ritual_context": true
+  ]
  },
- "teaching_withheld": "Sacred or restricted: the story is told, the dance is not taught.",
- "fingerprint": "23258e8c99b6865d",
- "updated": "2026-12-08"
+ "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
+ "fingerprint": "bbe6aa569e4fae77",
+ "updated": "2026-12-22"
 }

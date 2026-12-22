@@ -4,6 +4,7 @@
  "name": "Nantgarw Dances",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "welsh-dance",
  "countries": [
   "GB"
  ],
@@ -153,12 +154,10 @@
    "lineage": "Welsh folk dance."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "Eight dancers in four pairs.",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -388,7 +387,7 @@
   "qc_score": 9.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 4,
   "of": 15,
   "missing": [
@@ -434,7 +433,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -447,6 +446,6 @@
   "polished": false,
   "file": "episodes/nantgarw-dances.json"
  },
- "fingerprint": "6d965c3967f94890",
- "updated": "2026-11-21"
+ "fingerprint": "8909df2c029debf2",
+ "updated": "2026-12-22"
 }

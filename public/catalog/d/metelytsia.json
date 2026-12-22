@@ -112,15 +112,10 @@
    "lineage": "Metelytsia is a subclass of East-Slavic folk dance and retains the character of the ancient Khorovod."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a closed circle with the group",
-    "Begin choral singing or wait for the violin cue",
-    "Execute rapid spinning movements while maintaining the circle",
-    "Transition swiftly between choreographed figures to mimic wind patterns"
-   ],
    "rhythm": "Swift and driving, matching the spinning nature of the figures",
    "formation": "Circle (Khorovod character)",
-   "level_notes": "Requires high coordination for group transitions at speed."
+   "level_notes": "Requires high coordination for group transitions at speed.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -228,32 +223,6 @@
     "Close-up on the 'spinning figures' showing the coordination required to keep the circle intact.",
     "A montage of the dance in Belarus (Miacielica) and Russia (Metelitsa) showing the shared heritage."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the Circle",
-     "drills": [
-      "Walking the Khorovod circle in unison",
-      "Maintaining equal spacing while moving"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "The Spin",
-     "drills": [
-      "Individual spinning while moving along the circle's path",
-      "Coordinating the start and stop of a spin with a vocal cue"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "The Blizzard",
-     "drills": [
-      "Executing 'swift changes' of figures without breaking the formation",
-      "Increasing tempo to match a violin accompaniment"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Swirling snow",
     "The interlocking hands of the circle",
@@ -300,8 +269,8 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -313,15 +282,22 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -373,6 +349,6 @@
   "polished": false,
   "file": "episodes/metelytsia.json"
  },
- "fingerprint": "f612579a4096363f",
- "updated": "2026-12-19"
+ "fingerprint": "41a703dbb836d4a3",
+ "updated": "2026-12-22"
 }

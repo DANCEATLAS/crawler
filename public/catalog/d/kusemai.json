@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kusemai",
  "name": "Kusemai",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -78,6 +78,9 @@
   "profile_long": "Kusemai, or 'peculiar dance,' emerged as a distinct performance tradition in medieval Japan, gaining significant popularity during the Nanboku and Muromachi periods (CE 1336–1573). Unlike forms that prioritized melodic flow, kusemai is defined by a strong, irregular beat, where the rhythmic pulse takes precedence over the melody. The performance structure involves a narrative tale recited by the dancer, who simultaneously performs physical movements to music provided by separate musicians. The origins of the form remain debated, with some scholars suggesting a lineage linked to the earlier shirabyōshi tradition due to similarities in costume and musical accompaniment, as evidenced in the 15th-century illustration 'Shichijuuichi-ban shokunin utaawase'.\n\nThe physical performance of kusemai was historically executed by men or young boys (chigo). The costume for young boys featured the suikan, a style of garment originating in the Heian period, paired with an ōguchi—a long, pleated, loose-fitting skirt—and a tall eboshi cap. Adult male performers adopted the warrior-class hitatare garment. A folding fan served as the essential performance prop, used to punctuate the narrative and the irregular rhythmic structure. While the term 'kusemai' is written with the kanji 曲舞, historical records also reveal variants such as 久世舞 and 九世舞, as well as the alternative names 'maimai' and 'kuzenomai'.\n\nBeyond the standard male-led performances, there existed a tradition known as 'onna no kusemai' or 'jokyokumai,' in which women performed the art while wearing the traditional male attire. The influence of kusemai was profound, particularly in its contribution to the dance elements of kōwakamai. Certain pieces, such as 'Yamauba' and 'Hyakuman,' are cited as the oldest transmitted performances of the genre. Today, kusemai is largely understood through its historical documentation and its legacy within later Japanese theatrical forms, as the specific techniques of the dance itself are not described in detail in the sources. The art form represents a significant intersection of narrative storytelling and rhythmic physical expression that defined the cultural landscape of medieval Kyoto and Nara.",
   "movie_ready": false,
   "tradition_status": "historical",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
@@ -98,14 +101,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Onna no kusemai (jokyokumai) is a variant where women perform in male attire. Kōwakamai is sometimes considered a style of kusemai.",
    "lineage": "Kusemai is considered a root of the dance-element of kōwakamai and may have evolved from the earlier shirabyōshi tradition."
-  },
-  "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
-   "rhythm": "strong irregular beat",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -157,19 +152,6 @@
    "reference_recordings": [],
    "sound_description": "The music is defined by a strong, irregular beat that prioritizes percussive emphasis over melodic development."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Irregular Beat of Medieval Japan",
    "logline": "Explore the rhythmic world of kusemai, the medieval dance that broke the rules of melody.",
@@ -181,13 +163,11 @@
     "The role of the folding fan in rhythmic punctuation.",
     "The connection to kōwakamai."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "folding fan",
     "suikan garments",
     "eboshi cap"
    ],
-   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -205,73 +185,21 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "historical",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-24T21:13:50Z",
   "qc_score": 9.25
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 3,
-  "of": 15,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -279,15 +207,16 @@
    }
   ]
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 13,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 10,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/kusemai.json"
  },
- "fingerprint": "8e251579b624bd14",
- "updated": "2026-12-17"
+ "fingerprint": "75c4bc8da8091cf9",
+ "updated": "2026-12-22"
 }

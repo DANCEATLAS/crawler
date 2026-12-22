@@ -56,8 +56,8 @@
   ]
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -71,6 +71,10 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
@@ -79,8 +83,7 @@
    "formation": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -128,6 +131,6 @@
    }
   }
  ],
- "fingerprint": "e6af360fcc67a5d1",
- "updated": "2026-12-04"
+ "fingerprint": "c12fc7c43efac325",
+ "updated": "2026-12-22"
 }

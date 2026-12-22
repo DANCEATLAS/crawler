@@ -1,14 +1,14 @@
 # Loyalty dance — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A historical researcher specializing in 20th-century Asian cultural history.
 **Say it:** Loyalty dance, Zhongzi wu, Zhōngzì wǔ
 
-## Episode 1 · Meet Loyalty dance · 9 min
+## Episode 1 · Meet Loyalty dance · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dance of Total Devotion
@@ -72,14 +72,10 @@ ON SCREEN: Connections — MISSING
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Place hand or hands over the heart.
-NARRATION: Extend arms outward from the heart toward a portrait of Mao.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Loyalty dance is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how simple movements adapted from Xinjiang folk traditions became a mandatory daily mass dance across Cultural Revolution-era China.
@@ -87,207 +83,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the chest-to-portrait arm extension. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the chest-to-portrait arm extension..
-NARRATION: Level: Basic Gesture. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A historical researcher specializing in 20th-century Asian cultural history.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, facing public portraits or the sky.
-NARRATION: Stretching arms from the heart outward toward Mao's portrait and reaching up toward the sky.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Place hand or hands over the heart.
-NARRATION: Step 2: Extend arms outward from the heart toward a portrait of Mao.
-NARRATION: Drill: Practice bringing hands to chest.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Reach arms and gestures upward toward the sky to display respect.
-NARRATION: Drill: Extend arms smoothly outward at shoulder height.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm extensions from the heart outward and skyward while seated upright in a chair. · For children: Follow-the-leader group game mirroring symmetrical arm extensions in a circle.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm extensions from the heart outward and skyward while seated upright in a chair. · For children: Follow-the-leader group game mirroring symmetrical arm extensions in a circle. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the chest-to-portrait arm extension..
-NARRATION: The dance was an everyday fixture of life in the late 1960s, practiced to display lifelong devotion to Mao Zedong and exercise total discipline.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — the building the dance of Loyalty dance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Loyalty dance.
-NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A historical researcher specializing in 20th-century Asian cultural history.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, facing public portraits or the sky.
-NARRATION: Stretching arms from the heart outward toward Mao's portrait and reaching up toward the sky.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Place hand or hands over the heart.
-NARRATION: Step 2: Extend arms outward from the heart toward a portrait of Mao.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Reach arms and gestures upward toward the sky to display respect.
-NARRATION: Heart to portrait extension: Stretching one's arms outward from the heart toward Mao's portrait.
-NARRATION: Skyward reach: Directing arm movements toward the sky to symbolize respect.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm extensions from the heart outward and skyward while seated upright in a chair. · For children: Follow-the-leader group game mirroring symmetrical arm extensions in a circle.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm extensions from the heart outward and skyward while seated upright in a chair. · For children: Follow-the-leader group game mirroring symmetrical arm extensions in a circle. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Collective mass performance in open plazas, public squares, and parades.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Loyalty dance.
-NARRATION: The central figure inspiring the dance was Chairman Mao Zedong, whose portrait served as the visual focal point for the physical gestures of the dancers.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — the dancing it fully of Loyalty dance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Loyalty dance.
-NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A historical researcher specializing in 20th-century Asian cultural history.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, facing public portraits or the sky.
-NARRATION: Stretching arms from the heart outward toward Mao's portrait and reaching up toward the sky.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Extend arms outward from the heart toward a portrait of Mao.
-NARRATION: Step 2: Reach arms and gestures upward toward the sky to display respect.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Heart to portrait extension: Stretching one's arms outward from the heart toward Mao's portrait.
-NARRATION: Skyward reach: Directing arm movements toward the sky to symbolize respect.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm extensions from the heart outward and skyward while seated upright in a chair. · For children: Follow-the-leader group game mirroring symmetrical arm extensions in a circle.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm extensions from the heart outward and skyward while seated upright in a chair. · For children: Follow-the-leader group game mirroring symmetrical arm extensions in a circle. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Collective mass performance in open plazas, public squares, and parades.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Loyalty dance.
-NARRATION: The movement technique originated from a folk dance popular in Xinjiang, adapted during the Cultural Revolution into a simplified collective mass dance.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -299,7 +95,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performances took place in everyday public settings including open plazas, public squares, and street parades. Performers wore standard daily clothing, as participation encompassed ordinary citizens from all walks of life, including industrial miners, office workers, young children, and elderly women.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'XqPBFcp4hpg', 'checked_by_vision_model': True, 'title': '[HD-CC] Red Guard perform loyalty dance: "Revolutionary Rebellion" 革命造反歌 (from The Last Emperor)'}

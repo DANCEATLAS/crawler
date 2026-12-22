@@ -245,8 +245,8 @@
   "qc_score": 9.1
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -258,6 +258,10 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -265,8 +269,7 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -319,6 +322,6 @@
   "polished": false,
   "file": "episodes/garadi.json"
  },
- "fingerprint": "20061dc20ec78aa7",
- "updated": "2026-12-02"
+ "fingerprint": "cd8835e218899058",
+ "updated": "2026-12-22"
 }

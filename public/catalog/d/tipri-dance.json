@@ -94,14 +94,10 @@
    "lineage": "not described in sources"
   },
   "teaching": {
-   "basic_steps": [
-    "Striking own sticks together",
-    "Striking sticks with a partner",
-    "Weaving ropes while moving in a circle"
-   ],
    "rhythm": "Rhythmic tapping of sticks",
    "formation": "Circle or pairs",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -183,15 +179,6 @@
     "Comparison of the different stick-striking techniques.",
     "Discussion on the decline of the dance and its current status."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic stick striking rhythm",
-     "drills": [
-      "Tap sticks together in 4/4 time"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Sticks",
     "Ropes",
@@ -240,8 +227,8 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -249,8 +236,16 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -259,8 +254,7 @@
   ],
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -324,6 +318,6 @@
   "polished": false,
   "file": "episodes/tipri-dance.json"
  },
- "fingerprint": "70239a2b6a894da5",
- "updated": "2026-11-21"
+ "fingerprint": "78f45b0a190be702",
+ "updated": "2026-12-22"
 }

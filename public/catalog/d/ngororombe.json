@@ -175,38 +175,6 @@
     "Scenes from marriage and ritual ceremonies featuring the dance",
     "Closing with a communal dance and celebration"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic circle formation and simple steps",
-     "drills": [
-      "Form a circle with peers",
-      "Practice stepping in place to a steady beat",
-      "Introduce simple hand claps or gestures",
-      "Coordinate movement with panpipe rhythm"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate basic footwork with arm movements",
-     "drills": [
-      "Step forward and backward in the circle",
-      "Add coordinated arm raises and lowers",
-      "Practice moving clockwise and counterclockwise",
-      "Sync movements with panpipe hocket patterns"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform full Ngororombe sequence with musical interaction",
-     "drills": [
-      "Master complex footwork sequences",
-      "Incorporate expressive hand and torso gestures",
-      "Respond dynamically to changes in panpipe music",
-      "Perform in community event simulations"
-     ]
-    }
-   ],
    "visual_motifs": [
     "panpipes",
     "circle dance",
@@ -261,8 +229,8 @@
   "qc_score": 7.5
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -270,8 +238,16 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -283,8 +259,7 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -348,6 +323,6 @@
   "polished": false,
   "file": "episodes/ngororombe.json"
  },
- "fingerprint": "dd0eda533040d4a9",
- "updated": "2026-12-15"
+ "fingerprint": "06d82bd078e8e0d8",
+ "updated": "2026-12-22"
 }

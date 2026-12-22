@@ -223,8 +223,8 @@
   "qc_score": 8.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -240,6 +240,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -249,8 +253,7 @@
    "arms": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -313,6 +316,6 @@
   "polished": false,
   "file": "episodes/bulba.json"
  },
- "fingerprint": "834d45f820d833f7",
- "updated": "2026-12-08"
+ "fingerprint": "0bef2ae9634f8cb0",
+ "updated": "2026-12-22"
 }

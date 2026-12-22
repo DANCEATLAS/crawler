@@ -1,6 +1,6 @@
 # Kuchipudi — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -8,7 +8,7 @@
 **Instructor:** A rigorous, expressive classical master focused on precision, rhythm, and storytelling depth.
 **Say it:** Kuchipudi, Bhagavata Mela, Kuchelapuram dance, Kuchipudi Natyam
 
-## Episode 1 · Meet Kuchipudi · 9 min
+## Episode 1 · Meet Kuchipudi · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dancing on the Edge: The Fiery Art of Kuchipudi
@@ -77,14 +77,10 @@ NARRATION: Kuchipudi is parent of Yakshagana: Traditional dance-drama form of Ka
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Ardhamandali half-sitting posture setup
-NARRATION: Chaukam basic stepping pattern
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Not a restricted sacred rite, though deeply rooted in Hindu religious narratives and Vaishnavite devotion.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a 17th-century village drama of rapid footwork, copper plates, and divine storytelling conquered global stages.
@@ -92,221 +88,7 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the foundational posture and basic footwork. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the foundational posture and basic footwork..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous, expressive classical master focused on precision, rhythm, and storytelling depth.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Ardhamandali (aramadi), a half-sitting partial squat with knees flexed outward.
-NARRATION: Intricate hand gestures (mudras) combined with expressive arm lines to convey narrative meaning.
-NARRATION: Supple, flexible torso movements with fluid upper-body flexibility distinguishing it from more geometric styles.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Carnatic talas.
-NARRATION: Rhythm pattern: Rhythmic syllables (jatis) and solfa passages set to South Indian percussion..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Ardhamandali half-sitting posture setup
-NARRATION: Step 2: Chaukam basic stepping pattern
-NARRATION: Footwork from the sources: Dynamic adavus including Chaukam, Katteranatu, Kuppi Adugu, Ontaduvu, Jaraduvu, and Pakkanatu.
-NARRATION: Drill: Hold the ardhamandali half-squat stance
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Katteranatu footwork unit
-NARRATION: Step 4: Kuppi Adugu movement
-NARRATION: Drill: Practice basic rhythm steps (Chaukam)
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: standing and lifting instead of maintaining the half-seated posture
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body mudra and facial expression practice performed in a stable chair. · For children: A rhythm-clapping and storytelling gesture game mimicking character introductions.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body mudra and facial expression practice performed in a stable chair. · For children: A rhythm-clapping and storytelling gesture game mimicking character introductions. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the foundational posture and basic footwork..
-NARRATION: Rooted in Hindu religious festivals and Vaishnavism, Kuchipudi serves as a medium for spiritual devotion.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Integrate hand gestures and expressive facial mime. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate hand gestures and expressive facial mime..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous, expressive classical master focused on precision, rhythm, and storytelling depth.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Ardhamandali (aramadi), a half-sitting partial squat with knees flexed outward.
-NARRATION: Intricate hand gestures (mudras) combined with expressive arm lines to convey narrative meaning.
-NARRATION: Supple, flexible torso movements with fluid upper-body flexibility distinguishing it from more geometric styles.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Carnatic talas.
-NARRATION: Rhythm pattern: Rhythmic syllables (jatis) and solfa passages set to South Indian percussion..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Tarangam brass plate balance progression
-NARRATION: Drill: Execute basic mudras with eye movements
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Tarangam: Dancing while balancing atop the raised rim of a brass plate, often while carrying a pot of water on the head.
-NARRATION: Drill: Perform a short daru character introduction sequence
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: standing and lifting instead of maintaining the half-seated posture
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body mudra and facial expression practice performed in a stable chair. · For children: A rhythm-clapping and storytelling gesture game mimicking character introductions.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body mudra and facial expression practice performed in a stable chair. · For children: A rhythm-clapping and storytelling gesture game mimicking character introductions. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Expansive stage movements with dynamic spatial patterns ranging from solo positioning to large theatrical ensembles.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate hand gestures and expressive facial mime..
-NARRATION: Key figures include Siddhendra Yogi, Tirtha Narayanayati, Vedantam Lakshminarayana Sastri, Vempati Venkatanarayana Sastri, Chinta Venkataramayya, Vempati Chinna Satyam, Indrani Rahman, Yamini Krishnamurthi, and Vedantam Satyanarayana Sharma.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Execute balancing feats and complex rhythm patterns. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute balancing feats and complex rhythm patterns..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous, expressive classical master focused on precision, rhythm, and storytelling depth.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Ardhamandali (aramadi), a half-sitting partial squat with knees flexed outward.
-NARRATION: Intricate hand gestures (mudras) combined with expressive arm lines to convey narrative meaning.
-NARRATION: Supple, flexible torso movements with fluid upper-body flexibility distinguishing it from more geometric styles.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Carnatic talas.
-NARRATION: Rhythm pattern: Rhythmic syllables (jatis) and solfa passages set to South Indian percussion..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Kuppi Adugu movement
-NARRATION: Step 2: Tarangam brass plate balance progression
-NARRATION: Drill: Step securely onto a brass plate balance setup
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Tarangam: Dancing while balancing atop the raised rim of a brass plate, often while carrying a pot of water on the head.
-NARRATION: Drill: Combine plate footwork with sustained upper body fluidity
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: standing and lifting instead of maintaining the half-seated posture
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body mudra and facial expression practice performed in a stable chair. · For children: A rhythm-clapping and storytelling gesture game mimicking character introductions.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body mudra and facial expression practice performed in a stable chair. · For children: A rhythm-clapping and storytelling gesture game mimicking character introductions. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Expansive stage movements with dynamic spatial patterns ranging from solo positioning to large theatrical ensembles.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute balancing feats and complex rhythm patterns..
-NARRATION: Derived from ancient temple and traveling bardic dance-dramas of Andhra Pradesh, linked structurally to the Natya Shastra, and sharing stylistic similarities with Bharatanatyam.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

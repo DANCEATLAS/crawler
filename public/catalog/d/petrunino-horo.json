@@ -64,10 +64,6 @@
     "title": "6. ПЕТРУНИНО ХОРО 1/ Petrunino horo 1- урок  по народни танци за 9мин ",
     "channel": "Bulgarian folk dancing  tutorial with Petya",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ]
@@ -84,16 +80,10 @@
    "lineage": "Petrunino horo belongs to the Shopluk regional dance tradition of middle-west Bulgaria and is closely related in meter structure to Eleno Mome."
   },
   "teaching": {
-   "basic_steps": [
-    "Step on count 1 (slow)",
-    "Step on count 2 (quick)",
-    "Step on count 3 (quick)",
-    "Step on count 4 (quick)",
-    "Step or lift on count 5 (medium)"
-   ],
    "rhythm": "12/16 meter (counted slow, quick, quick, quick, medium)",
    "formation": "Line or open circle (typical of Bulgarian horo, exact hold not described in sources)",
-   "level_notes": "Requires strong internal count for asymmetrical 12/16 meter."
+   "level_notes": "Requires strong internal count for asymmetrical 12/16 meter.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -172,31 +162,6 @@
     "Demonstrating line coordination to the 12/16 compilation tracks",
     "Professional folk troupe performance excerpt"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Clap and vocalize the 12/16 meter count",
-     "drills": [
-      "Count aloud 'slow, quick, quick, quick, medium' to a steady pulse",
-      "Clap on the primary beats of the 12/16 meter"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Step basic footwork matching the exact rhythmic weights",
-     "drills": [
-      "Weight transfer on the slow count followed by rapid steps on the three quick counts",
-      "Pause/hold stability on the medium count"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Execute full continuous line steps in performance tempo",
-     "drills": [
-      "Full sequence integration at full speed in chain formation"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Close-up on rhythmic footwork patterns",
     "Graphic breakdown of the 12/16 meter subdivisions",
@@ -235,7 +200,7 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 13,
   "of": 15,
   "missing": [
@@ -249,11 +214,13 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -431,6 +398,6 @@
   "polished": false,
   "file": "episodes/petrunino-horo.json"
  },
- "fingerprint": "f40c22ffaa03001f",
- "updated": "2026-11-24"
+ "fingerprint": "cfb9ea64eddae3f8",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kailao",
  "name": "Kailao",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TO"
@@ -108,6 +108,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -125,16 +128,6 @@
    "notable_figures": "King Tāufaʻāhau Tupou IV (composer of the 1994 Sipi Tau).",
    "regional_variants": "The Rotuman dance 'ka'loa' is a related tradition derived from the same 'Uvean original. The Sipi Tau is a sung Tongan variant used by rugby teams.",
    "lineage": "Derived from the 'Uvean war dance tradition."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Mock combat movements",
-    "Formation changes",
-    "Pate kailao club tricks"
-   ],
-   "rhythm": "Steady percussive beat set by a slit drum or metal tin.",
-   "formation": "Group formation with a lead dancer.",
-   "level_notes": "Requires high discipline and coordination with the lead dancer's vocal cues."
   },
   "claims": [
    {
@@ -259,28 +252,6 @@
    "reference_recordings": [],
    "sound_description": "A sharp, rhythmic percussive sound produced by striking a slit drum or metal tin, providing a steady pulse for the dancers."
   },
-  "movement_profile": {
-   "posture": "Fierce and aggressive",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Wielding pate kailao clubs",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Group formation with changes directed by a leader",
-   "partnering": "Mock combat between dancers",
-   "tempo_feel": "Combat-ready tempo",
-   "signature_moves": [
-    {
-     "name": "Mock combat",
-     "description": "Simulated fighting movements between dancers."
-    },
-    {
-     "name": "Pate kailao tricks",
-     "description": "Technical maneuvers involving the stylized wooden clubs."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Silent Strike",
    "logline": "Discover the discipline of the Kailao, where silence is a weapon and a wooden club tells the story of war.",
@@ -292,22 +263,11 @@
     "Demonstration of mock combat sequences",
     "The evolution into the modern Sipi Tau"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic percussive rhythm",
-     "drills": [
-      "Steady beat on a tin",
-      "Coordinating movement with the beat"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Stylized wooden clubs",
     "Slit drum",
     "Group formation"
    ],
-   "instructor_persona": "A Tongan cultural practitioner",
    "music_cue": "Rhythmic percussive striking of a slit drum"
   },
   "connections": [
@@ -325,27 +285,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform club movements while seated",
-    "standing_version": "Reduced intensity movements",
-    "tempo_and_range": "Slower tempo",
-    "counts": "Simplified counts",
-    "avoid": [
-     "high-impact jumps",
-     "rapid balance shifts"
-    ]
-   },
-   "children": {
-    "game_version": "Rhythm and coordination game with wooden sticks",
-    "duration_minutes": "2-3 minutes",
-    "counts": "Simplified 4-count rhythm",
-    "avoid": [
-     "aggressive combat contact"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Sipi Tau of ʻIkale Tahi.webm",
@@ -372,82 +311,24 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "Vwrq3xSbhAQ",
-   "url": "https://www.youtube.com/watch?v=Vwrq3xSbhAQ",
-   "analysed_on": "2026-11-21",
-   "observation": {
-    "setting": "outdoor stage under a large white tent at a festival or competition with a seated audience in front",
-    "dancers": "a large group of young men in uniform costumes, arranged in two rows with a lead dancer moving in front",
-    "formation_and_space": "two horizontal rows spanning the stage width, with a lead dancer moving independently in the center foreground",
-    "posture": "torso upright or leaning slightly forward, knees deeply bent in a wide squat position, weight shifting dynamically between feet",
-    "footwork": "stamping, stepping wide, and rapid foot lifting/tapping synchronized with the chant beats; exact weight transfers obscured by wide skirts and distance",
-    "arms_and_hands": "holding wooden clubs or paddles, thrusting them forward, upward, or horizontally, and striking them in rhythmic unison",
-    "hips_and_torso": "torso remains relatively stable with deep squatting and occasional bending from the waist",
-    "partnering": "none",
-    "levels_jumps_turns": "deep squats, low level maintained throughout, occasional leaping or jumping steps by the lead dancer and ensemble",
-    "costume_and_props": "tall elaborate patterned headpieces, leaf skirts over patterned wrap-around skirts, bare chests with necklaces or body ornamentation; wooden clubs held in hands",
-    "cannot_infer": "exact foot placement and weight transfer details are obscured by low video resolution and distance; specific instrumental accompaniment cannot be heard clearly over the loud choral chanting",
-    "music_heard": {
-     "instruments": [],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 22,
-      "end_s": 30,
-      "what": "The group drops into a wide squat while thrusting and tapping wooden clubs in unison."
-     },
-     {
-      "start_s": 154,
-      "end_s": 162,
-      "what": "The lead dancer steps forward vigorously while the background group stamps and chants in deep squat posture."
-     },
-     {
-      "start_s": 202,
-      "end_s": 213,
-      "what": "Dancers execute synchronized powerful leg lifts while holding clubs horizontally across their bodies."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 4,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/kailao.json"
  },
- "fingerprint": "e5a83002febadfa5",
- "updated": "2026-12-16"
+ "fingerprint": "710a96e1911849b2",
+ "updated": "2026-12-22"
 }

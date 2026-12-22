@@ -4,6 +4,7 @@
  "name": "Rigaudon",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "rigaudon",
  "countries": [
   "FR"
  ],
@@ -299,7 +300,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 12,
   "of": 15,
   "missing": [
@@ -313,7 +314,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -326,6 +327,6 @@
   "polished": false,
   "file": "episodes/rigaudon-france.json"
  },
- "fingerprint": "a8eb9b77e1fd8051",
- "updated": "2026-12-18"
+ "fingerprint": "d7e926421ae0f037",
+ "updated": "2026-12-22"
 }

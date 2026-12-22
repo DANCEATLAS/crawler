@@ -137,6 +137,15 @@
    "checked_at": "2026-10-31T16:44:41Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "jRi4ASsghXk",
+    "title": "Soran Bushi Tutorial, Video 3 Pt. 1",
+    "channel": "Your Classroom Dance Teacher",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "yosakoi",
    "bon-odori"
@@ -154,15 +163,10 @@
    "lineage": "Derived from traditional Hokkaido herring-fishing work songs (min'yo)."
   },
   "teaching": {
-   "basic_steps": [
-    "Mimicking ocean waves with arm movements",
-    "Dragging nets with sweeping arm and leg motions",
-    "Pulling ropes with rhythmic tension",
-    "Lifting luggage over the shoulders"
-   ],
    "rhythm": "Fast, rhythmic, punctuated by vocal calls",
    "formation": "not described in sources",
-   "level_notes": "Intermediate; requires physical coordination for mimetic movements."
+   "level_notes": "Intermediate; requires physical coordination for mimetic movements.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -268,24 +272,6 @@
     "The nationwide spread through the school curriculum",
     "Demonstration of the core mimetic movements"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn the basic rhythmic calls",
-     "drills": [
-      "Practice the 'Dokkoisho!' call",
-      "Practice the 'Soran!' call"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Master the mimetic arm movements",
-     "drills": [
-      "Practice the net-hauling motion",
-      "Practice the rope-pulling motion"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Ocean waves",
     "Fishing nets",
@@ -324,7 +310,7 @@
   "qc_score": 9.35
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
@@ -333,6 +319,7 @@
    "formation": "performance",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -547,6 +534,6 @@
   "polished": false,
   "file": "episodes/soran-bushi.json"
  },
- "fingerprint": "0903b1c2cc28f59d",
- "updated": "2026-12-21"
+ "fingerprint": "e669bb31c9677d2e",
+ "updated": "2026-12-22"
 }

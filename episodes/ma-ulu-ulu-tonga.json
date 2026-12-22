@@ -2,13 +2,13 @@
  "slug": "ma-ulu-ulu-tonga",
  "name": "Ma'ulu'ulu (Tonga)",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:55Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-12-19T16:42:19Z",
  "qc_score": 9.85,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -179,19 +179,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Cross-legged seating posture",
-     "Haka nounou short-armed close body gestures",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
+     "Ma'ulu'ulu (Tonga) is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -207,456 +203,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Sit cross-legged and learn close-body hand gestures",
-   "level": "beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Sit cross-legged and learn close-body hand gestures.",
-      "Level: beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Tongan dancemaster keeping rhythm with hand claps"
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "seated down in a row on the ground, crosslegged, usually the right leg over the left",
-      "haka nounou (short armed) performed close to the body, though Vavaʻu tradition allows wilder and wider arm movements"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: continuous beating of the drums.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Cross-legged seating posture",
-      "Step 2: Haka nounou short-armed close body gestures",
-      "Drill: Cross-legged seating posture drill"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Silent tafua gesture sequence execution",
-      "Drill: Basic haka nounou hand movements close to the body"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: already primarily a seated dance · For children: sit at the ends of the rows as practiced in community groups"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: already primarily a seated dance",
-      "For children: sit at the ends of the rows as practiced in community groups"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Sit cross-legged and learn close-body hand gestures.",
-      "Serves as a major community performance honoring special events and figures, fostering intense community participation and memorization over months.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "the building the dance of Ma'ulu'ulu (Tonga)",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Ma'ulu'ulu (Tonga).",
-      "Level: intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Tongan dancemaster keeping rhythm with hand claps"
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "seated down in a row on the ground, crosslegged, usually the right leg over the left",
-      "haka nounou (short armed) performed close to the body, though Vavaʻu tradition allows wilder and wider arm movements"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: continuous beating of the drums.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Cross-legged seating posture",
-      "Step 2: Haka nounou short-armed close body gestures"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Silent tafua gesture sequence execution",
-      "tafua: silent part of the performance performing all typical haka dance gestures before singing starts"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: already primarily a seated dance · For children: sit at the ends of the rows as practiced in community groups"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: already primarily a seated dance",
-      "For children: sit at the ends of the rows as practiced in community groups"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: staggered rows; front row on ground, second on low bench, next on higher bench, last row standing or on benches and tables"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the building the dance of Ma'ulu'ulu (Tonga).",
-      "The chief Malukava serves as a dancemaster who is traditionally allowed to stand in front.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "the dancing it fully of Ma'ulu'ulu (Tonga)",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ma'ulu'ulu (Tonga).",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A Tongan dancemaster keeping rhythm with hand claps"
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "seated down in a row on the ground, crosslegged, usually the right leg over the left",
-      "haka nounou (short armed) performed close to the body, though Vavaʻu tradition allows wilder and wider arm movements"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: continuous beating of the drums.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Haka nounou short-armed close body gestures",
-      "Step 2: Silent tafua gesture sequence execution"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "tafua: silent part of the performance performing all typical haka dance gestures before singing starts"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: already primarily a seated dance · For children: sit at the ends of the rows as practiced in community groups"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: already primarily a seated dance",
-      "For children: sit at the ends of the rows as practiced in community groups"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: staggered rows; front row on ground, second on low bench, next on higher bench, last row standing or on benches and tables"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the dancing it fully of Ma'ulu'ulu (Tonga).",
-      "Direct descendant of the ancient Tongan 'otuhaka combined with 19th-century imported Samoan Māuluulu.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -714,9 +263,9 @@
    "title": "Tongan Ma'ulu'ulu Drummers"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Performed on special occasions such as school jubilees, royal birthdays, and weddings, featuring fakapale (gifts) given by excited spectators.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AM%C4%81%CA%BBulu%CA%BBulu_lahi_taha.jpg"
@@ -799,8 +348,7 @@
   "meter",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "licensed reference footage",
-  "what to avoid / common mistakes"
+  "licensed reference footage"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/M%C4%81%CA%BBulu%CA%BBulu",
@@ -809,6 +357,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f13ce9ebe1a941b3b2b4d84863deb46f8304450adad5e7e8cabd57eb87917641",
+ "input_fingerprint": "11f06ba1fc9300f6f7e24bd9ff4736607d17b8ba39482a74b0850c89ae0bebda",
  "hero_checked": "pass"
 }

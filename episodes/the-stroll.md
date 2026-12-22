@@ -1,6 +1,6 @@
 # The Stroll — episode pack
 
-*Status: draft · built 2026-11-30 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 

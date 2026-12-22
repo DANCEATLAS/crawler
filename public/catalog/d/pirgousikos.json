@@ -74,14 +74,10 @@
    "lineage": "Pirgousikos belongs to the family of traditional Greek island folk dances originating specifically from the island of Chios."
   },
   "teaching": {
-   "basic_steps": [
-    "Arrange group into a trio of three dancers (typically two men and one woman)",
-    "Form a tight V shape formation",
-    "Step in synchronization to the 2/4 meter, following the violin melody"
-   ],
    "rhythm": "2/4 meter",
    "formation": "Trio in V formation",
-   "level_notes": "Beginners focus on maintaining the trio V formation and keeping step with the 2/4 time signature."
+   "level_notes": "Beginners focus on maintaining the trio V formation and keeping step with the 2/4 time signature.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -169,29 +165,6 @@
     "Contrast the historical sound of the tsampouna bagpipe with the modern lead violin playing the 2/4 rhythm.",
     "Demonstrate how the three dancers coordinate spatial movement while holding their V shape."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Formation",
-     "goal": "Establish spatial positioning",
-     "drills": [
-      "Position three dancers in a V formation with the central dancer slightly recessed or advanced."
-     ]
-    },
-    {
-     "level": "Level 2: Timing",
-     "goal": "Lock into the 2/4 meter",
-     "drills": [
-      "Step in place to the count of 1-2 following the 2/4 violin tempo."
-     ]
-    },
-    {
-     "level": "Level 3: Travelling in Trio",
-     "goal": "Move in unison while retaining the V shape",
-     "drills": [
-      "Travel forward and laterally as a trio in 2/4 time while holding exact formation distances."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Geometric V shape formed by three dancers",
     "Close-up of violin playing the 2/4 Aegean cadence",
@@ -230,13 +203,21 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -246,8 +227,7 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -305,6 +285,6 @@
   "polished": false,
   "file": "episodes/pirgousikos.json"
  },
- "fingerprint": "f3361a9f70833b2b",
- "updated": "2026-12-17"
+ "fingerprint": "c35e9cfb45ae3e8e",
+ "updated": "2026-12-22"
 }

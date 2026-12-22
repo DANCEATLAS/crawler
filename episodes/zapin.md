@@ -1,6 +1,6 @@
 # Zapin — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; the how-it-is-danced section
 
@@ -8,7 +8,7 @@
 **Instructor:** Majid bin Rawino, a seasoned cultural practitioner and custodian of Zapin Lenga tradition
 **Say it:** Zapin, Zapin dance
 
-## Episode 1 · Meet Zapin · 9 min
+## Episode 1 · Meet Zapin · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Zapin: The Dance of Arab-Malay Harmony
@@ -76,14 +76,10 @@ NARRATION: Zapin is shares region of Khon: Classical dance-drama from Southeast 
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Step One: Begin with feet together, step forward with right foot
-NARRATION: Step Two: Step backward with left foot
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Zapin is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how a 15th-century Yemeni lute melody sparked a vibrant Malay dance tradition still alive in Johor’s Kampung Lenga.
@@ -91,223 +87,7 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn six basic steps and kopak transition · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn six basic steps and kopak transition.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner to intermediate.
-NARRATION: Your instructor: Majid bin Rawino, a seasoned cultural practitioner and custodian of Zapin Lenga tradition
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Composed and upright with modest arm positioning
-NARRATION: Controlled, minimal ornamental movements emphasizing modesty
-NARRATION: Gentle swaying aligned with footwork rhythm
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
-NARRATION: Rhythm pattern: Interlocking drum rhythms with marwas and rebana; foot stomps on fourth beat.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step One: Begin with feet together, step forward with right foot
-NARRATION: Step 2: Step Two: Step backward with left foot
-NARRATION: Footwork from the sources: Swift, simple steps with knee bends and body sway; six primary steps connected by kopak transitions
-NARRATION: Drill: Step One to Step Six repetition
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step Three: Step sideways to right
-NARRATION: Step 4: Step Four: Step sideways to left
-NARRATION: Drill: Practice kopak rhythmic foot taps
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine steps with kopak in sequence
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid overly expressive or flamboyant movements that contradict modesty; avoid fast, high jumps
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn six basic steps and kopak transition.
-NARRATION: Zapin is performed during social and religious occasions including weddings, village feasts, baby hair-cutting rituals (cukur jambul), Quran recitation completion ceremonies (khatam al-Quran), and Islamic holidays such as Maulud Nabi and Hari Raya Puasa.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Synchronize movements with partner and music · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize movements with partner and music.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner to intermediate.
-NARRATION: Your instructor: Majid bin Rawino, a seasoned cultural practitioner and custodian of Zapin Lenga tradition
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Composed and upright with modest arm positioning
-NARRATION: Controlled, minimal ornamental movements emphasizing modesty
-NARRATION: Gentle swaying aligned with footwork rhythm
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
-NARRATION: Rhythm pattern: Interlocking drum rhythms with marwas and rebana; foot stomps on fourth beat.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step Five: Small hop or bounce on both feet
-NARRATION: Step 2: Step Six: Return to starting position
-NARRATION: Drill: Practice stepping in pairs facing each other
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Kopak: Transitional movement connecting steps with rhythmic foot taps
-NARRATION: Step 4: Wainab: Closing movement with graceful arm sweep and composed posture
-NARRATION: Kopak: Transitional rhythmic foot taps connecting main steps
-NARRATION: Wainab: Graceful closing movement with arm sweep symbolizing harmony
-NARRATION: Drill: Add arm and hand gestures with footwork
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain tempo with marwas drum rhythm
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid overly expressive or flamboyant movements that contradict modesty; avoid fast, high jumps
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in pairs or groups arranged in two rows or circles facing each other
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize movements with partner and music.
-NARRATION: In Johor, the late Rabu bin Haron (Wak Rabu) is credited as the founder of Zapin Lenga, a foundational style of the dance.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Express modesty and cultural values through movement · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Express modesty and cultural values through movement.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner to intermediate.
-NARRATION: Your instructor: Majid bin Rawino, a seasoned cultural practitioner and custodian of Zapin Lenga tradition
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Composed and upright with modest arm positioning
-NARRATION: Controlled, minimal ornamental movements emphasizing modesty
-NARRATION: Gentle swaying aligned with footwork rhythm
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
-NARRATION: Rhythm pattern: Interlocking drum rhythms with marwas and rebana; foot stomps on fourth beat.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Kopak: Transitional movement connecting steps with rhythmic foot taps
-NARRATION: Step 2: Wainab: Closing movement with graceful arm sweep and composed posture
-NARRATION: Drill: Refine timing and fluidity of transitions
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Kopak: Transitional rhythmic foot taps connecting main steps
-NARRATION: Wainab: Graceful closing movement with arm sweep symbolizing harmony
-NARRATION: Drill: Practice wainab closing movement with grace
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Interpret song lyrics through subtle expression
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid overly expressive or flamboyant movements that contradict modesty; avoid fast, high jumps
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in pairs or groups arranged in two rows or circles facing each other
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Express modesty and cultural values through movement.
-NARRATION: Zapin descends from Yemeni dance traditions brought by Hadrami traders and missionaries, blending Arab musical and dance elements with indigenous Malay culture.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

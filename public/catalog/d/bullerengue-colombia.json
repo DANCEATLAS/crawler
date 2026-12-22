@@ -4,6 +4,7 @@
  "name": "Bullerengue",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "bullerengue",
  "countries": [
   "CO"
  ],
@@ -100,10 +101,6 @@
     "title": "Tutorial Bullerengue",
     "channel": "Casa Taller El carajo",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -111,10 +108,6 @@
     "title": "Bullerengue paso a paso",
     "channel": "TOTUMO ENCANTADO",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -367,7 +360,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 13,
   "of": 15,
   "missing": [
@@ -377,7 +370,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "ritual_context": true
@@ -391,6 +384,6 @@
   "polished": false,
   "file": "episodes/bullerengue-colombia.json"
  },
- "fingerprint": "1dd87c79af1f33c3",
- "updated": "2026-12-20"
+ "fingerprint": "16347bec4a72ce78",
+ "updated": "2026-12-22"
 }

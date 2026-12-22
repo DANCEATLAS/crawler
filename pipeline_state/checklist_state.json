@@ -107,6 +107,18 @@
    "do_not_fit": 38,
    "the_owner_said": 177,
    "day": "2026-12-21"
+  },
+  {
+   "lines": 1318,
+   "by_hand": 595,
+   "by_the_machine": 9,
+   "questions": 782,
+   "questions_by_the_machine": 75,
+   "ties": 1122,
+   "hold": 12,
+   "do_not_fit": 38,
+   "the_owner_said": 178,
+   "day": "2026-12-22"
   }
  ],
  "states": {
@@ -177,6 +189,7 @@
   "P12": "nothing",
   "P13": "nothing",
   "T1": "partial",
+  "T1.1": "paper",
   "T2": "partial",
   "T3": "partial",
   "T4": "paper",
@@ -254,6 +267,7 @@
   "D4": "partial",
   "D5": "partial",
   "D5.1": "nothing",
+  "D5.2": "partial",
   "D6": "nothing",
   "D7": "nothing",
   "D9": "nothing",
@@ -293,7 +307,7 @@
   "X10.4.4": "kept",
   "O.board.list_works_on_itself": "partial",
   "N.hole.J10": "gap",
-  "X11": "nothing",
+  "X11": "partial",
   "C1": "nothing",
   "C2": "nothing",
   "C3": "nothing",
@@ -302,7 +316,8 @@
   "C5": "nothing",
   "C6": "partial",
   "C7": "partial",
-  "C7.1": "nothing",
+  "C7.1": "partial",
+  "C7.2": "nothing",
   "C8": "nothing",
   "C9": "paper",
   "C10": "nothing",
@@ -369,6 +384,7 @@
   "F.watch.machines_that_befriend": "partial",
   "F.watch.what_dancing_does": "partial",
   "A5": "partial",
+  "A5.1": "partial",
   "A13": "partial",
   "A14": "partial",
   "F5.1": "paper",
@@ -576,7 +592,7 @@
   "M.drill.a_playlist_exists": "nothing",
   "M.drill.teaching_music_could_be_asked_for": "partial",
   "M.drill.a_song_of_our_own": "nothing",
-  "V.drill.counted_steps": "partial",
+  "V.drill.counted_steps": "nightly",
   "V.drill.a_moment_to_show": "partial",
   "V.drill.a_lesson_map": "partial",
   "V.drill.a_score_of_the_step": "nothing",
@@ -585,7 +601,7 @@
   "V.drill.in_the_universal_map": "nothing",
   "B.drill.motion_a_figure_can_dance": "nothing",
   "E.drill.what_to_look_for_in_the_learner": "nothing",
-  "T.drill.what_teachers_say": "partial",
+  "T.drill.what_teachers_say": "nightly",
   "T.drill.what_goes_wrong": "partial",
   "T.drill.what_learners_say": "partial",
   "T.drill.words_on_the_count": "nothing",
@@ -759,7 +775,7 @@
   "N.stage.health": "nightly",
   "N.stage.audit": "nightly",
   "N.stage.discover": "nightly",
-  "N.stage.research": "partial",
+  "N.stage.research": "nightly",
   "N.stage.qc": "nightly",
   "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
@@ -1188,6 +1204,7 @@
   "A18": "nothing",
   "A16.9": "nothing",
   "O14.23": "paper",
+  "O14.24": "partial",
   "T21": "unknown",
   "T22": "nothing",
   "T23": "partial",
@@ -1380,6 +1397,8 @@
   "P2.5.1": "nothing",
   "E2.1": "nothing",
   "A19.6": "nothing",
+  "A20": "partial",
+  "A20.1": "nothing",
   "N.open.52": "gap",
   "N.stage.pairs": "partial",
   "N.open.53": "gap",
@@ -1396,6 +1415,8 @@
   "N.hole.J48": "gap",
   "N.hole.J49": "gap",
   "N.hole.J50": "gap",
+  "N.hole.J51": "gap",
+  "N.hole.J52": "gap",
   "X1.13": "paper",
   "X1.13.1": "paper",
   "X1.13.2": "nothing",
@@ -1409,6 +1430,7 @@
   "N.open.54": "gap",
   "N.open.55": "gap",
   "N.open.56": "gap",
+  "N.open.57": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
@@ -5017,6 +5039,111 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "T1.1",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "D5.2",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "X11",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "C7.1",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "C7.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "A5.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "V.drill.counted_steps",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "T.drill.what_teachers_say",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "N.stage.research",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "O14.24",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "A20",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "A20.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "N.hole.J51",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "N.hole.J52",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "N.open.57",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

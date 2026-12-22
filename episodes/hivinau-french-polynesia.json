@@ -2,13 +2,13 @@
  "slug": "hivinau-french-polynesia",
  "name": "Hivinau",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:55Z",
+ "built_at": "2026-12-22T02:52:32Z",
  "researched_at": "2026-12-17T17:23:46Z",
  "qc_score": 9.85,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -186,19 +186,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Rotate in concentric circles around a central point.",
-     "Turn to face a partner when meeting in the circle.",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
+     "Hivinau is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -214,452 +210,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Master the circle rotation and partner meeting gesture.",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Master the circle rotation and partner meeting gesture..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable practitioner of 'Ori Tahiti with a focus on historical context."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Knee or hip shakes performed when meeting a partner."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Rotate in concentric circles around a central point.",
-      "Step 2: Turn to face a partner when meeting in the circle.",
-      "Drill: Walking in a circle while maintaining spacing."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Perform knee or hip shakes upon meeting.",
-      "Step 4: Respond to the leader's vocal calls with 'Hiri, haʻa, haʻa'.",
-      "Drill: Practicing the turn to face a partner."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Learning the 'Hiri, haʻa, haʻa' vocal call."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the rotation by moving the upper body in a circle while seated. · For children: A circle game where children rotate and respond to a leader's call."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rotation by moving the upper body in a circle while seated.",
-      "For children: A circle game where children rotate and respond to a leader's call."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master the circle rotation and partner meeting gesture..",
-      "The hivinau is typically performed to open or close dance festivals or to transition between different dance segments.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "the building the dance of Hivinau",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Hivinau.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable practitioner of 'Ori Tahiti with a focus on historical context."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Knee or hip shakes performed when meeting a partner."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Rotate in concentric circles around a central point.",
-      "Step 2: Turn to face a partner when meeting in the circle."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Perform knee or hip shakes upon meeting.",
-      "Step 4: Respond to the leader's vocal calls with 'Hiri, haʻa, haʻa'.",
-      "Partner Meeting: Dancers turn to face each other, yell 'Hiri, haʻa, haʻa', and perform knee or hip shakes."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the rotation by moving the upper body in a circle while seated. · For children: A circle game where children rotate and respond to a leader's call."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rotation by moving the upper body in a circle while seated.",
-      "For children: A circle game where children rotate and respond to a leader's call."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Two concentric circles rotating around a central axis."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the building the dance of Hivinau.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "the dancing it fully of Hivinau",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Hivinau.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A knowledgeable practitioner of 'Ori Tahiti with a focus on historical context."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Knee or hip shakes performed when meeting a partner."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Perform knee or hip shakes upon meeting.",
-      "Step 2: Respond to the leader's vocal calls with 'Hiri, haʻa, haʻa'."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Partner Meeting: Dancers turn to face each other, yell 'Hiri, haʻa, haʻa', and perform knee or hip shakes."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the rotation by moving the upper body in a circle while seated. · For children: A circle game where children rotate and respond to a leader's call."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rotation by moving the upper body in a circle while seated.",
-      "For children: A circle game where children rotate and respond to a leader's call."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Two concentric circles rotating around a central axis."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the dancing it fully of Hivinau.",
-      "The hivinau is a type of Tahitian dance and is linked to the 'Ori Tahiti tradition.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -717,9 +270,9 @@
    "title": null
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Costumes are identical to those used in the 'ote'a. The dance is performed in a circular formation with the orchestra at the center.",
    "reference_images": [],
    "care": [
@@ -793,8 +346,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Hivinau",
@@ -804,6 +356,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0a5c19a1b08e18335810c2b4d1352bff5ee0c4b726912b7ec5bfabb7428b098b",
+ "input_fingerprint": "3a7412e2b892771db26d499c630958d84e265e89dbe01bb79396bce6d9a8b5e3",
  "hero_checked": "pass"
 }

@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "dragon-dance-china",
  "name": "Dragon Dance",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "dragon-dance",
  "countries": [
   "CN"
  ],
@@ -145,6 +146,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "dragon-dance"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -167,17 +172,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "More than 700 distinct regional forms of the dragon dance exist across China. In Zhanjiang, Guangdong province, the body of the dragon is formed entirely by a human chain of dozens to hundreds of performers without a puppet structure. In Pujiang County, Zhejiang province, the dragon body is constructed using interconnected wooden stools. Other regional traditions include the Fenghua Cloth Dragon in Zhejiang and the Tongliang dragon dance in Chongqing. Outside mainland China, the tradition is maintained across global Chinese communities and adapted into local festivals. In Nagasaki, Japan, the dragon dance is performed as Jya Odori (\"Snake Dance\") during the Nagasaki Kunchi festival, tracing back to Chinese residents in the Edo period. Tokyo's Sensō-ji temple has featured the Golden Dragon Dance (Kinryū no Mai) since 1958. In Vietnam, the dance is known as múa rồng and performed during Lunar New Year (Tết) and Mid-Autumn Festival (Tết Trung Thu). In Indonesia, it is known as liang liong.",
    "lineage": "not described in sources"
-  },
-  "teaching": {
-   "basic_steps": [
-    "Grasp pole firmly at chest height with both hands",
-    "Swing pole left and right in rhythmic coordination with adjacent team members",
-    "Follow lead pearl performer along an undulating path while maintaining uniform distance",
-    "Execute synchronized leaps over lower body sections during spiral movements"
-   ],
-   "rhythm": "Accented percussive beats on drum, gongs, and cymbals guiding undulating speed and pattern changes",
-   "formation": "Linear single-file team handling consecutive sections of a flexible dragon body on poles",
-   "level_notes": "Basic team waving moves are accessible, while high-speed competitive tricks, jumping over sections, and shoulder-stacking pyramids require advanced acrobatic athletic training."
   },
   "claims": [
    {
@@ -349,36 +343,6 @@
    "reference_recordings": [],
    "sound_description": "A boisterous percussion ensemble driven by a central drum that signals movement changes, accompanied by bright, resonant gongs and clashing cymbals to drive festive public parades."
   },
-  "movement_profile": {
-   "posture": "Upright, active athletic stance maintaining pole height control",
-   "footwork": "Running, leaping, and coordinated stepping to maneuver pole formations",
-   "arms_and_hands": "Two-handed grip on control poles, swinging in succession to produce continuous waves",
-   "hips_and_torso": "Dynamic side-to-side torso swinging aligned with pole section movements",
-   "formation_and_space": "Serpentine single file following a lead pearl, traveling in straight lines, loops, spirals, and circles",
-   "partnering": "Group coordination across pole handlers; acrobatic stacking of performers on shoulders/legs for height",
-   "tempo_feel": "Vibrant and continuous, ranging from steady parade marches to rapid competitive sprints",
-   "signature_moves": [
-    {
-     "name": "Dragon Chasing the Pearl",
-     "description": "The lead dragon head follows the motion of a spherical pearl object held on a pole."
-    },
-    {
-     "name": "Cloud Cave",
-     "description": "A choreographed pattern forming circular and looping pathways."
-    },
-    {
-     "name": "Whirlpool",
-     "description": "A spiral maneuver where the dragon body twists inward on itself."
-    },
-    {
-     "name": "Dragon Encircling the Pillar",
-     "description": "A coiled vertical or central formation wrapping around a point."
-    }
-   ],
-   "levels_and_jumps": "Low running footwork combined with jumps over lower dragon sections and high shoulder-standing pyramids",
-   "difficulty": "intermediate",
-   "what_to_avoid": "Avoid out-of-sync pole movements that break the smooth wave pattern or cause pole tangling."
-  },
   "episode_brief": {
    "title_hook": "Awakening the Serpentine Spirit",
    "logline": "Discover how teams of dancers bring massive dragon puppets to life through synchronized wave mechanics and dynamic percussive rhythms.",
@@ -389,40 +353,12 @@
     "Exploration of history from ancient Han dynasty rain rituals to Song dynasty candle-lit dragon lanterns.",
     "Showcase of modern competitive routines featuring rapid spiral running, leaps over sections, and shoulder stacking."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master synchronized single-pole wave timing in a 3-person line",
-     "drills": [
-      "Practice rhythmic side-to-side pole swinging matching a simple drum tempo",
-      "Stagger swing timing by one beat per person to form a continuous wave",
-      "Walk forward in single file while maintaining consistent wave height"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Execute turning and coiling formations as a team",
-     "drills": [
-      "Follow a lead pearl carrier in circular S-curve pathways",
-      "Practice tightening into a spiral Whirlpool formation without dropping pole height"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform jumping section-crossovers and elevated maneuvers",
-     "drills": [
-      "Time low section dips with adjacent dancers jumping over body poles",
-      "Practice rapid corkscrew rotation tricks while maintaining full dragon speed"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Glistening dragon scales illuminated by daylight or black light",
     "Dynamic wave curves flowing down a 34-meter fabric body",
     "A spherical pearl leading the giant open-mouthed dragon head",
     "Swirling clouds of smoke or pyrotechnic effects from the head frame"
    ],
-   "instructor_persona": "An energetic team captain emphasizing unity, precise timing, and athletic coordination.",
    "music_cue": "Fast, driving drum beat with accented gong strikes signaling continuous wave motion."
   },
   "connections": [
@@ -435,31 +371,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm.",
-    "standing_version": "Stationary side-to-side pole swaying in a short line without rapid running or jumping maneuvers.",
-    "tempo_and_range": "Slower percussive tempo with gentle upper-body arm reach.",
-    "counts": "Simple 4-count left-to-right wave motion.",
-    "avoid": [
-     "Jumps",
-     "Shoulder stacking",
-     "Rapid running spirals",
-     "Heavy head lifting"
-    ]
-   },
-   "children": {
-    "game_version": "A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths.",
-    "duration_minutes": "15",
-    "counts": "4-count wave steps matching a slow drum beat.",
-    "avoid": [
-     "Heavy wooden/metal head props",
-     "High acrobatic lifts",
-     "Leaping over tight section loops"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Go Jetters Series 3 25. Chinese New Year Dragon Dance Drama m000dw9c signed",
@@ -486,34 +397,20 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Dragon Dance): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 6,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/dragon-dance-china.json"
  },
- "fingerprint": "374e18ea8bccb16f",
- "updated": "2026-12-19"
+ "fingerprint": "786ab474365a7ef1",
+ "updated": "2026-12-22"
 }

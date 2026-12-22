@@ -92,12 +92,10 @@
    "lineage": "Rooted in Afro-Montevidean musical culture, the dance descended from the Montevidean milonga and habanera, sharing historical development with candombe and traditional Río de la Plata tango."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "Accompanying musical forms include tango, milonga, vals, and candombe.",
    "formation": "Partner embrace / social dance formation",
-   "level_notes": "Technique details not described in sources."
+   "level_notes": "Technique details not described in sources.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -237,8 +235,8 @@
   "qc_score": 9.1
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -252,6 +250,10 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
@@ -259,8 +261,7 @@
    "arms": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -319,6 +320,6 @@
   "polished": false,
   "file": "episodes/uruguayan-tango.json"
  },
- "fingerprint": "11a81f1b635d6965",
- "updated": "2026-12-17"
+ "fingerprint": "09ed6ead5b880977",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cachua",
  "name": "Cachua",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -68,6 +68,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -94,16 +97,6 @@
    "notable_figures": "Diego González Holguín, who documented the dance in 1608.",
    "regional_variants": "Found across the central and southern Andes of Peru, Bolivia, and Ecuador with differing local choreographies and instrumentations. Specific variants include the Qachwa de San Sebastián in Amantaní, Puno.",
    "lineage": "Directly descended from pre-Inca indigenous traditions, maintained through the Inca period, adapted into colonial baroque villancicos, and preserved today as a living Andean folk and circle dance."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Join hands in a circle formation",
-    "Step in rapid 2/4 time alternating quarter and eighth notes",
-    "Men strike with shoes while women spin on their axis"
-   ],
-   "rhythm": "Rapid unsyncopated 2/4 time",
-   "formation": "Circle dance with pairs",
-   "level_notes": "Beginner level circle formation based on historical and regional descriptions."
   },
   "claims": [
    {
@@ -181,28 +174,6 @@
    "reference_recordings": [],
    "sound_description": "Played in rapid unsyncopated two-four time with pentatonic melodies, featuring flutes like the quena and pan flute alongside drums, and sometimes charango or guitar."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "men strike with the shoes",
-   "arms_and_hands": "hold hands",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "circle dance with pairs",
-   "partnering": "pairs where the women spin on their own axis",
-   "tempo_feel": "rapid",
-   "signature_moves": [
-    {
-     "name": "shoe striking",
-     "description": "men strike with their shoes"
-    },
-    {
-     "name": "axis spin",
-     "description": "women spin around their own axis"
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Ancient Circle",
    "logline": "Discover the pre-Inca cachua, a rapid Andean circle dance preserved across centuries.",
@@ -213,23 +184,11 @@
     "Women spinning on their axis",
     "Celebrating Carnaval Chico in Amantaní"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Form a circle and grasp hands",
-     "drills": [
-      "Join hands in a circle",
-      "Walk in 2/4 time",
-      "Practice basic step alternation"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Andean mountains",
     "Traditional circle of dancers",
     "Quena flutes and drums"
    ],
-   "instructor_persona": "Andean folk dance researcher",
    "music_cue": "Rapid pentatonic flute melody in 2/4 time"
   },
   "connections": [
@@ -242,109 +201,29 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated hand-holding circle simulation with upper body sway",
-    "standing_version": "Supported standing circle walk without shoe strikes or fast spins",
-    "tempo_and_range": "Reduced tempo, restricted range of motion omitting rapid foot strikes and axis turns",
-    "counts": "Steady 2/4 counts at a moderate pace",
-    "avoid": [
-     "shoe strikes",
-     "fast spins",
-     "rapid turns"
-    ]
-   },
-   "children": {
-    "game_version": "Simplified hand-holding circle game focusing on walking to a 2/4 beat",
-    "duration_minutes": "3",
-    "counts": "Basic 1-2 counts matching the quarter-eighth note rhythm",
-    "avoid": [
-     "rapid spinning",
-     "forceful shoe strikes"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-27T20:09:37Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "formation": "performance",
-   "study_video": "performance"
-  },
-  "ritual_context": true
- },
- "performances": [
-  {
-   "youtube_id": "D-z-5_R9xS4",
-   "url": "https://www.youtube.com/watch?v=D-z-5_R9xS4",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "Inside a church with arched pillars, a choir and musicians standing in the background.",
-    "dancers": "One solo male dancer.",
-    "formation_and_space": "Solo performance moving across the open marble floor in front of the choir.",
-    "posture": "Torso upright, slight lean, knees slightly bent to facilitate stepping.",
-    "footwork": "Brisk stepping and tapping footwork coordinated with the musical beat.",
-    "arms_and_hands": "Arms held out to the sides, elbows bent, hands moving rhythmically.",
-    "hips_and_torso": "Torso upright with minimal movement, maintaining posture while stepping.",
-    "partnering": "None",
-    "levels_jumps_turns": "Stands upright, no jumps or floor work visible.",
-    "costume_and_props": "White shirt with ruffled sleeves, dark patterned vest, reddish sash, white breeches, white stockings, shoes with buckles, and a wide-brimmed hat decorated with feathers.",
-    "cannot_infer": "Exact footwork details and weight transfer are obscured by camera angle and distance.",
-    "music_heard": {
-     "instruments": [
-      "strings",
-      "brass"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 10,
-      "what": "The dancer steps side to side while holding arms out with elbows bent and hat on head."
-     },
-     {
-      "start_s": 24,
-      "end_s": 35,
-      "what": "The dancer turns in a circle while continuing rhythmic stepping as the choir sings."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
+   "formation": "performance"
   }
- ],
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 8,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/cachua.json"
  },
- "fingerprint": "9b59d6a3ba9ca5f6",
- "updated": "2026-12-01"
+ "fingerprint": "cf3ad7163708cc86",
+ "updated": "2026-12-22"
 }

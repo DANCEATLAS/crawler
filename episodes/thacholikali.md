@@ -1,14 +1,14 @@
 # Thacholikali — episode pack
 
-*Status: draft · built 2026-12-21 · judge 8.95 · 10/10 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 8.95 · 10/10 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An earnest cultural researcher and practitioner committed to documenting endangered traditional arts of Kerala.
 **Say it:** Thacholikali
 
-## Episode 1 · Meet Thacholikali · 9 min
+## Episode 1 · Meet Thacholikali · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Endangered Martial Circle of Malabar
@@ -74,14 +74,10 @@ NARRATION: Thacholikali is sibling of Thekkan Koladi: Thekkan Koladi is a parall
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a group circle while holding small sticks in hand.
-NARRATION: Execute steps keeping rhythm by striking sticks with adjacent dancers.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Thacholikali is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore Thacholikali, an endangered Kerala stick dance that preserves ancient Kalarippayattu combat steps in a hypnotic, accelerating circle.
@@ -89,204 +85,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic stick striking while holding a circular space. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic stick striking while holding a circular space..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An earnest cultural researcher and practitioner committed to documenting endangered traditional arts of Kerala.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Body postures taken directly from the martial art Kalarippayattu.
-NARRATION: Hands hold small sticks, striking them rhythmically during step sequences.
-NARRATION: Martial body postures adapted from Kalarippayattu training.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Rhythmic striking of small sticks in dynamic circle formation, steadily accelerating..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a group circle while holding small sticks in hand.
-NARRATION: Step 2: Execute steps keeping rhythm by striking sticks with adjacent dancers.
-NARRATION: Drill: Practice striking small sticks in time with a simple heartbeat rhythm.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Expand and contract the circle formation dynamically as tempo accelerates.
-NARRATION: Drill: Step in place maintaining stick impact posture.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-MUSIC: silence
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic stick striking while holding a circular space..
-NARRATION: Historically tied to the physical and artistic traditions of Malabar, Thacholikali served as a dramatic expression of rhythmic stick-striking built upon martial arts training.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — the building the dance of Thacholikali · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Thacholikali.
-NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An earnest cultural researcher and practitioner committed to documenting endangered traditional arts of Kerala.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Body postures taken directly from the martial art Kalarippayattu.
-NARRATION: Hands hold small sticks, striking them rhythmically during step sequences.
-NARRATION: Martial body postures adapted from Kalarippayattu training.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Rhythmic striking of small sticks in dynamic circle formation, steadily accelerating..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a group circle while holding small sticks in hand.
-NARRATION: Step 2: Execute steps keeping rhythm by striking sticks with adjacent dancers.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Expand and contract the circle formation dynamically as tempo accelerates.
-NARRATION: Circle expansion and contraction: The group moves inward and outward in a ring while maintaining continuous stick striking.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-MUSIC: silence
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation that expands and contracts as the group moves.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Thacholikali.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — the dancing it fully of Thacholikali · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Thacholikali.
-NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An earnest cultural researcher and practitioner committed to documenting endangered traditional arts of Kerala.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Body postures taken directly from the martial art Kalarippayattu.
-NARRATION: Hands hold small sticks, striking them rhythmically during step sequences.
-NARRATION: Martial body postures adapted from Kalarippayattu training.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Rhythmic striking of small sticks in dynamic circle formation, steadily accelerating..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute steps keeping rhythm by striking sticks with adjacent dancers.
-NARRATION: Step 2: Expand and contract the circle formation dynamically as tempo accelerates.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Circle expansion and contraction: The group moves inward and outward in a ring while maintaining continuous stick striking.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-MUSIC: silence
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation that expands and contracts as the group moves.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Thacholikali.
-NARRATION: Thacholikali descends directly from the movement principles of Kalarippayattu.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -298,7 +97,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'Dy39qU5esB8', 'checked_by_vision_model': True, 'title': 'THACHOLIKALI തച്ചോളികളി'}

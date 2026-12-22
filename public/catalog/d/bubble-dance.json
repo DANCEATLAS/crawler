@@ -133,12 +133,10 @@
    "lineage": "The bubble dance is classified as a type of erotic stage dance. It belongs to the broader lineage of 20th-century American solo stage performance and theatrical burlesque prop dancing."
   },
   "teaching": {
-   "basic_steps": [
-    "Technique not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "Solo stage performance positioned between prop and audience",
-   "level_notes": "requires advanced prop manipulation and audience perspective control"
+   "level_notes": "requires advanced prop manipulation and audience perspective control",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -356,8 +354,8 @@
   "qc_score": 7.9
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -371,6 +369,10 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
@@ -378,8 +380,7 @@
    "arms": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -442,6 +443,6 @@
   "polished": false,
   "file": "episodes/bubble-dance.json"
  },
- "fingerprint": "dbdaa53abaa70d01",
- "updated": "2026-12-02"
+ "fingerprint": "e037c1d23151fee3",
+ "updated": "2026-12-22"
 }

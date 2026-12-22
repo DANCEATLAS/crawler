@@ -1,6 +1,6 @@
 # Moreska — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section
 
@@ -8,7 +8,7 @@
 **Instructor:** A native Korčula veteran dancer proud of family heritage, carrying rigorous martial discipline and command.
 **Say it:** Moreska, Korcula sword dance, moreska mac dance
 
-## Episode 1 · Meet Moreska · 9 min
+## Episode 1 · Meet Moreska · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Two Swords, Seven Battles: The Secret War of Korčula
@@ -74,14 +74,10 @@ NARRATION: Moreska is parent of La Morisca de Gerri de la Sal: Traditional Catal
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Entry of Moro dragging the chained Bula
-NARRATION: Spoken taunts and confrontation between Moro and Osman
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Moreska is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: On an Adriatic island, native dancers wield two swords each in an explosive 17th-century mock battle over a captured maiden.
@@ -89,203 +85,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master dramatic stance and non-contact sword position · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master dramatic stance and non-contact sword position.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A native Korčula veteran dancer proud of family heritage, carrying rigorous martial discipline and command.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright martial stance supporting double-sword manipulation
-NARRATION: Each dancer holds and strikes two swords throughout combat
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Entry of Moro dragging the chained Bula
-NARRATION: Step 2: Spoken taunts and confrontation between Moro and Osman
-NARRATION: Drill: Practice dual grip posture with prop swords
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Single combat duel between the Black King and White King
-NARRATION: Step 4: Group battle across seven dances with two swords per soldier
-NARRATION: Drill: Rhythmic side-to-side stepping in opposed lines
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not execute uncoordinated weapon strikes that risk injury during fast two-sword engagement.
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master dramatic stance and non-contact sword position.
-NARRATION: Historically staged rarely on major occasions, especially on the July 29 Feast Day of Saint Theodore (Sveti Todor), Korčula's patron saint, where full presentations lasted up to two hours.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Synchronize basic two-blade striking patterns with a partner · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize basic two-blade striking patterns with a partner.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A native Korčula veteran dancer proud of family heritage, carrying rigorous martial discipline and command.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright martial stance supporting double-sword manipulation
-NARRATION: Each dancer holds and strikes two swords throughout combat
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Encircling and defeat of the Black army
-NARRATION: Step 2: Release and rescue of Bula by Osman
-NARRATION: Drill: Slow alternating sword clashes on count
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Double-sword clash: Rhythmic striking of two hand-held swords against an opponent's blades during mock combat.
-NARRATION: Drill: Four-wall movement in parallel battle lines
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not execute uncoordinated weapon strikes that risk injury during fast two-sword engagement.
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Two opposing groups (White vs Black) engaging in line clashes, encirclement, and narrative solos
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize basic two-blade striking patterns with a partner.
-NARRATION: Key named dramaturgical figures include Bula (the captured maiden), Moro (the Black King), Osman (the White King), and Otmanović (the Black King's father).
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform the seven-dance dynamic sequence at full tempo · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the seven-dance dynamic sequence at full tempo.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A native Korčula veteran dancer proud of family heritage, carrying rigorous martial discipline and command.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright martial stance supporting double-sword manipulation
-NARRATION: Each dancer holds and strikes two swords throughout combat
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Encircling and defeat of the Black army
-NARRATION: Step 2: Release and rescue of Bula by Osman
-NARRATION: Drill: Full-speed dual sword striking sequence
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Double-sword clash: Rhythmic striking of two hand-held swords against an opponent's blades during mock combat.
-NARRATION: Drill: Group encirclement and surrender staging
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not execute uncoordinated weapon strikes that risk injury during fast two-sword engagement.
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Two opposing groups (White vs Black) engaging in line clashes, encirclement, and narrative solos
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the seven-dance dynamic sequence at full tempo.
-NARRATION: The Moreška belongs to the broader European Moros y cristianos sword dance family, sharing roots with Catalan precedents like La Morisca de Gerri de la Sal and broader European and Spanish-influenced mock battle traditions.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -297,7 +97,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance features specific character attire: the Bula is a veiled maiden held in chains, Moro is the Black King, and Osman is the White King, who wears red garments. The Black soldiers wear dark attire. Modern performances take place weekly in summer outdoors in the town of Korčula for tourists, while historical performances occurred on special feast days.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '25tRUjXb4n8', 'checked_by_vision_model': True, 'title': None}

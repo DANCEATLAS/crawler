@@ -93,13 +93,10 @@
    "lineage": "Descended from 19th-century British Caribbean plantation migrants in the Dominican Republic, inheriting West African dance roots and British Caribbean dramatic lore."
   },
   "teaching": {
-   "basic_steps": [
-    "Processional street stepping (technique not described in sources)",
-    "Masquerade character mime (technique not described in sources)"
-   ],
    "rhythm": "African-derived syncopated street rhythms supported by scratch and string bands",
    "formation": "Street processional and open theatrical circle",
-   "level_notes": "Preserved primarily through community street performance; formal beginner curriculum is not described in sources."
+   "level_notes": "Preserved primarily through community street performance; formal beginner curriculum is not described in sources.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -213,16 +210,6 @@
     "The Moko-Yombi masquerade figure walking through crowd-lined streets",
     "Reflections on preserving the final remaining aging Cocolo troupe"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Understand the processional rhythm and character mime",
-     "drills": [
-      "Basic processional step to scratch band pulse",
-      "Character stance exploration"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Sugar plantation fields and coastal Dominican landscapes",
     "Scratch bands and acoustic string instruments",
@@ -254,8 +241,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -269,13 +256,16 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -336,6 +326,6 @@
   "polished": false,
   "file": "episodes/cocolo.json"
  },
- "fingerprint": "4bd7976765b72328",
- "updated": "2026-12-02"
+ "fingerprint": "cce74db6c4b9beff",
+ "updated": "2026-12-22"
 }

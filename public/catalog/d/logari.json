@@ -109,15 +109,10 @@
    "lineage": "A regional variant of the Attan, the national dance of Afghanistan."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a circle with other dancers.",
-    "Extend arms into the air.",
-    "Execute a full twist in place.",
-    "Bring hands together medially to clap once or twice in the center of the circle."
-   ],
    "rhythm": "The rhythm is dictated by the Dhol player, who adjusts the beat to the dancers' technique.",
    "formation": "Circular formation.",
-   "level_notes": "The dance starts slow and gradually increases in tempo."
+   "level_notes": "The dance starts slow and gradually increases in tempo.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -223,17 +218,6 @@
     "The transition from slow to fast tempo.",
     "The cultural significance of the dance at weddings and gatherings."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn the circular path and basic clap.",
-     "drills": [
-      "Walking in a circle.",
-      "Practicing the arm extension.",
-      "Timing the clap to the beat."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Circular movement",
     "Traditional turbans",
@@ -284,8 +268,8 @@
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -293,15 +277,22 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "formation": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -365,6 +356,6 @@
   "polished": false,
   "file": "episodes/logari.json"
  },
- "fingerprint": "297b35b777bd995c",
- "updated": "2026-12-10"
+ "fingerprint": "367023a47ab173a4",
+ "updated": "2026-12-22"
 }

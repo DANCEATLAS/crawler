@@ -117,14 +117,10 @@
    "lineage": "Bush dance descends from the traditional folk dances of the United Kingdom, Ireland, and central Europe, while sharing structural similarities in collective group execution and partner-swapping with American line and square dances."
   },
   "teaching": {
-   "basic_steps": [
-    "Positioning within designated floor formation (circle, line, or square)",
-    "Knee slap sequence (slapping own knees)",
-    "Hand clap sequence (slapping own hands then partner's hands)"
-   ],
    "rhythm": "Reel, jig, march, waltz, or hornpipe meters played by a live bush band",
    "formation": "Big circles, closed-couple holds, longways sets, Sicilian circles, trios, or four-couple quadrilles",
-   "level_notes": "Focus is on spatial orientation and group timing rather than technical footwork detail"
+   "level_notes": "Focus is on spatial orientation and group timing rather than technical footwork detail",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -265,16 +261,6 @@
     "Walkthrough of the Heel-Toe Polka partner slap sequence with children and beginners",
     "The playful game mechanics of The Drongo extra-dancer quadrille set"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master spatial positioning in a longways set or big circle",
-     "drills": [
-      "Practice moving to assigned spots on cue",
-      "Learn basic hand-clapping and knee-slapping patterns"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Rustic wooden woolshed interiors",
     "A bush band playing lagerphone, accordion, and fiddle",
@@ -330,18 +316,23 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -403,6 +394,6 @@
   "polished": false,
   "file": "episodes/bush-dance.json"
  },
- "fingerprint": "902661f244504192",
- "updated": "2026-12-20"
+ "fingerprint": "794961fad3603a6c",
+ "updated": "2026-12-22"
 }

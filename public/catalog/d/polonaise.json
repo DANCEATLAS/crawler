@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "polonaise",
  "name": "Polonaise",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PL"
@@ -156,25 +156,15 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-10-31T16:45:53Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "iJuZAITH4oc",
-    "title": "Урок танца. Полонез.",
-    "channel": "Нам подходит",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "mazurka",
    "hora",
@@ -191,16 +181,6 @@
    "notable_figures": "Key historical figures include Michał Kleofas Ogiński, composer of the 1794 polonaise 'Pożegnanie Ojczyzny', and Frédéric Chopin, who composed twenty polonaises that established the romantic piano repertoire. Princess Anna Maria of Saxony assembled a major historical collection of over 350 polonaise sheet music scores. Maria Szymanowska served as a vital piano pioneer preceding Chopin in the genre.",
    "regional_variants": "Regional variants include the traditional folk chodzony found in Mazovia, the northern Moravian starodavny sharing rhythmic and character traits, the Swedish semiquaver polska sharing common historical origins with early polonaises, and the regional polones performed at wedding receptions in Maluku and in the interior of Rio Grande do Sul in Brazil.",
    "lineage": "The polonaise developed from the 16th-century peasant chodzony walking dance into a 17th- and 18th-century courtly processional form. It shares roots with the Swedish polska and influenced various 18th- and 19th-century European classical dance movements and salon forms."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other",
-    "Promenade walk arm-in-arm with a partner following the lead pair's trajectory",
-    "Arch bridge formation where pairs raise joined hands for other participants to pass underneath"
-   ],
-   "rhythm": "Moderate 3/4 meter with characteristic rhythm featuring an accented opening note followed by shorter subdivisions",
-   "formation": "Pairs marching in a procession or circle following a trajectory proposed by the first pair",
-   "level_notes": "Participants with no prior experience can observe others and join in on the dance due to its moderate tempo"
   },
   "claims": [
    {
@@ -396,28 +376,6 @@
    ],
    "sound_description": "A majestic orchestral or keyboard texture in moderate triple meter anchored by an accented rhythmic opening and flowing processional pulse."
   },
-  "movement_profile": {
-   "posture": "Stolze Haltung (proud posture) with a majestic and dignified bearing",
-   "footwork": "The basic step involves bending one leg while taking a step forward with the other, followed by successive steps",
-   "arms_and_hands": "Partners walk arm-in-arm or with joined hands, occasionally raising hands to create bridges",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Pairs marching in a procession following a trajectory proposed by the first pair, executing figures such as promenades, alleys, parades, snails, and fountains",
-   "partnering": "Couples march together side by side, stopping to look at each other and bow periodically",
-   "tempo_feel": "A somewhat accelerated and flowing andante in moderate tempo",
-   "signature_moves": [
-    {
-     "name": "Die Promenade",
-     "description": "Couples march side by side in procession following the lead pair's path"
-    },
-    {
-     "name": "Die Fontaine / Bridge",
-     "description": "Pairs raise joined hands to create arches under which other participants pass"
-    }
-   ],
-   "levels_and_jumps": "Upright standing posture with smooth floor-level gliding steps and no jumps",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Royal Procession That Survived Partitions",
    "logline": "Step into the stately world of Poland's national polonaise, a processional dance of survival and celebration.",
@@ -430,42 +388,12 @@
     "Execution of spatial figures including processions, alleys, and overhead hand bridges.",
     "UNESCO recognition of the tradition as a symbol of cooperation and equality."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Master the basic processional posture and 3/4 walking step",
-     "drills": [
-      "Stand with proud posture and upright alignment",
-      "Practice the smooth 3/4 walking step with a subtle knee bend on the beat",
-      "Maintain steady pacing in a single-file line"
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Execute partner connections and promenade formations",
-     "drills": [
-      "Link arms with a partner while maintaining the glide step",
-      "Practice stopping, turning toward partner, and bowing on cue",
-      "Follow a designated leader in a winding floor pattern"
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Perform complex spatial figures including bridges and winding paths",
-     "drills": [
-      "Form overhead arches with joined hands while walking underneath",
-      "Execute serpentine 'snail' winding patterns in a group of pairs",
-      "Lead a multi-pair procession through dynamic spatial turns"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Formal evening wear and historic student prom attire",
     "Winding lines of pairs holding hands across a grand ballroom",
     "Raised arms forming arched bridges for dancers to pass through",
     "Dignified head bows between partners during pauses"
    ],
-   "instructor_persona": "A poised dance master with classical ballroom expertise and cultural knowledge of Polish traditions",
    "music_cue": "Moderate 3/4 orchestral strings playing an opening rhythmic polonaise flourish at 92 BPM"
   },
   "connections": [
@@ -493,29 +421,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated upper-body arm movements and gentle torso turns following the 3/4 meter",
-    "standing_version": "Supported walking step holding onto a stable barre or partner without knee bends",
-    "tempo_and_range": "Reduced tempo and shortened spatial range with elimination of rapid direction changes",
-    "counts": "Counted in steady 3/4 meter matching the moderate walking pulse",
-    "avoid": [
-     "deep knee bends",
-     "rapid turns",
-     "loss of balance during partner promenades"
-    ]
-   },
-   "children": {
-    "game_version": "A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels",
-    "duration_minutes": "3",
-    "counts": "Simplified 1-2-3 walking counts",
-    "avoid": [
-     "complex courtly bowing protocols",
-     "extended continuous walking without rest"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Sundays",
@@ -572,212 +477,24 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "iJuZAITH4oc",
-   "url": "https://www.youtube.com/watch?v=iJuZAITH4oc",
-   "title": "Урок танца. Полонез.",
-   "channel": "Нам подходит",
-   "analysed_on": "2026-12-16",
-   "level": "beginner",
-   "language": "Russian",
-   "counting_scheme": "1-2-3 / 1-2-3",
-   "parts": [
-    {
-     "t": "2:06",
-     "seconds": 126,
-     "segment": "intro",
-     "note": "The teacher introduces the Polonaise as a formal, dignified dance."
-    },
-    {
-     "t": "2:53",
-     "seconds": 173,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the basic step of the Polonaise."
-    },
-    {
-     "t": "3:14",
-     "seconds": 194,
-     "segment": "breakdown",
-     "note": "The teacher explains and demonstrates a figure involving changing places."
-    },
-    {
-     "t": "3:45",
-     "seconds": 225,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates a bowing gesture to greet other couples."
-    },
-    {
-     "t": "4:02",
-     "seconds": 242,
-     "segment": "recap",
-     "note": "The teacher concludes the lesson, encouraging viewers to practice."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic step",
-     "counts": "1-2-3",
-     "description": "A walking step with a slight knee bend on the supporting leg."
-    },
-    {
-     "name": "Changing places",
-     "counts": "1-2-3",
-     "description": "A figure where partners switch positions while moving in a circle."
-    },
-    {
-     "name": "Bowing",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "A formal gesture to greet other couples."
-    }
-   ],
-   "cues": [
-    "1-2-3",
-    "1-2-3"
-   ],
-   "teacher_style": "The teacher maintains a formal and dignified tone, emphasizing the elegance and historical significance of the dance. He provides clear, structured instructions while demonstrating the steps with a partner to illustrate the proper form and posture.",
-   "distinctive_method": "The teacher emphasizes the importance of posture and dignified movement over complex footwork, focusing on the overall presentation of the dance.",
-   "what_works": [
-    "The teacher uses a partner to demonstrate the steps clearly.",
-    "The instructions are broken down into simple, manageable segments."
-   ],
-   "what_hinders": [
-    "The video lacks close-up shots of the footwork, making it difficult to see the precise movements."
-   ],
-   "evidence": [
-    {
-     "start_s": 2,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "The teacher and his partner stand in a formal position, preparing to demonstrate the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 16,
-     "end_s": 25,
-     "topic": "movement",
-     "observation": "The couple performs a walking step, moving in a procession.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 125,
-     "end_s": 130,
-     "topic": "movement",
-     "observation": "The couple performs a figure where they raise their joined hands.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 144,
-     "end_s": 150,
-     "topic": "movement",
-     "observation": "The male dancer kneels while the female dancer moves around him.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 303,
-     "end_s": 307,
-     "topic": "teaching",
-     "observation": "The teacher demonstrates the basic step while counting aloud.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 326,
-     "end_s": 330,
-     "topic": "teaching",
-     "observation": "The teacher demonstrates a figure involving changing places with his partner.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "o3e1OH1BpjA",
-   "url": "https://www.youtube.com/watch?v=o3e1OH1BpjA",
-   "analysed_on": "2026-12-05",
-   "observation": {
-    "setting": "ballroom with polished wooden floor, high white columns, staged orchestra in the background, festive decorations",
-    "dancers": "large group of mixed couples, young adults",
-    "formation_and_space": "couples moving in a large circle around the ballroom, forming lines and processional columns",
-    "posture": "upright torso, erect and dignified carriage",
-    "footwork": "deliberate walking and stepping on the beat, moving in a continuous procession",
-    "arms_and_hands": "couples holding hands in promenade position, or single hand hold with partners extending free arms outward",
-    "hips_and_torso": "minimal torso movement, upright and still",
-    "partnering": "couples dancing together with hand connections, side-by-side procession",
-    "levels_jumps_turns": "gentle turns, couples dropping to one knee into a kneel in formation at 3:47",
-    "costume_and_props": "men in black tuxedos with white shirts and white gloves; women in formal ball gowns in pastel and white colors, holding single roses",
-    "cannot_infer": "exact footwork weight shifts are obscured by floor-length dresses and camera distance",
-    "music_heard": {
-     "instruments": [
-      "strings",
-      "brass",
-      "woodwinds",
-      "percussion"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "triple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 24,
-      "end_s": 35,
-      "what": "couples in a long line walking in unison in promenade step around the ballroom"
-     },
-     {
-      "start_s": 216,
-      "end_s": 230,
-      "what": "partners turning each other under raised arms while moving in a circle"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 1,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 0,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/polonaise.json"
  },
- "fingerprint": "a0ec10cf16ef9754",
- "updated": "2026-12-17"
+ "fingerprint": "9b598ec7bbf95672",
+ "updated": "2026-12-22"
 }

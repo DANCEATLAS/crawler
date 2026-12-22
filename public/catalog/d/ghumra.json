@@ -102,16 +102,10 @@
    "lineage": "The dance is considered a 'Veera Vadya' (war instrument) tradition that transitioned into a folk dance form."
   },
   "teaching": {
-   "basic_steps": [
-    "Circular movement",
-    "Semi-circular movement",
-    "Triangular formation movement",
-    "Rectangular formation movement",
-    "Square formation movement"
-   ],
    "rhythm": "not described in sources",
    "formation": "Circular, semi-circular, triangular, rectangular, and square formations.",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -240,16 +234,6 @@
     "Demonstration of geometric formations like the circular and square patterns.",
     "The competitive spirit of Badi-Ghumura and its role in social commentary."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the basic circular formation",
-     "drills": [
-      "Walking in a circle",
-      "Maintaining rhythm while moving"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Earthen ghumura drums",
     "Geometric dance formations",
@@ -288,8 +272,8 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -297,15 +281,22 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -369,6 +360,6 @@
   "polished": false,
   "file": "episodes/ghumra.json"
  },
- "fingerprint": "7c8670043e28a213",
- "updated": "2026-12-21"
+ "fingerprint": "3a06b1e2c3a9d737",
+ "updated": "2026-12-22"
 }

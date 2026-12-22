@@ -1,6 +1,6 @@
 # Niiko — episode pack
 
-*Status: draft · built 2026-12-21 · judge 7.8 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 7.8 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; two or more connections; teaching steps written out
 

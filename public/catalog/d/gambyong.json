@@ -156,10 +156,6 @@
     "title": "Tutorial Gambyong Pareanom",
     "channel": "Nunik Widiasih",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -167,10 +163,6 @@
     "title": "Tutorial Tari GAMBYONG PARIANOM 1 - 8 - Kreasi Seni Tari Tradisional Indonesia",
     "channel": "Emiliana Arijani SANGGAR SENI SEKAR WILIS",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -193,15 +185,10 @@
    "lineage": "Evolved from folk tledhek/tayub traditions into a refined court dance associated with Javanese dance and Topeng dance traditions."
   },
   "teaching": {
-   "basic_steps": [
-    "beginning (awal) movement",
-    "content (isi) movement",
-    "end (akhir) movement",
-    "hand movement following finger direction"
-   ],
    "rhythm": "Gendhing Pangkur rhythm with kendang patterns",
    "formation": "not described in sources",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -399,17 +386,6 @@
     "The opening music of gendhing Pangkur and the focus on legs, arms, body, and head.",
     "Modern performance as a welcoming dance for state guests and wedding receptions."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic head, arm, and hand coordination following finger directions.",
-     "drills": [
-      "Head and finger tracking drill",
-      "Basic arm positioning",
-      "Posture alignment"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Yellow and green costumes symbolizing prosperity",
     "Traditional hair bun",
@@ -464,7 +440,7 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -478,6 +454,7 @@
    "posture": "performance",
    "formation": "performance",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -783,6 +760,6 @@
   "polished": false,
   "file": "episodes/gambyong.json"
  },
- "fingerprint": "6c91851fb596a996",
- "updated": "2026-12-11"
+ "fingerprint": "a36781936647107a",
+ "updated": "2026-12-22"
 }

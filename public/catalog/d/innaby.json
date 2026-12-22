@@ -87,14 +87,10 @@
    "lineage": "Innaby is a subclass of Azerbaijani folk dance, sharing rhythmic and instrumental roots with other national dances of the Caucasus region."
   },
   "teaching": {
-   "basic_steps": [
-    "Maintain a slow and quiet upper body posture",
-    "Step in time with the 6/8 rhythm",
-    "Coordinate hand movements with the moderately lively pace of the tar"
-   ],
    "rhythm": "6/8 time",
    "formation": "not described in sources",
-   "level_notes": "The dance requires a balance between slow, graceful arm movements and a moderately fast musical tempo."
+   "level_notes": "The dance requires a balance between slow, graceful arm movements and a moderately fast musical tempo.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -176,16 +172,6 @@
     "The contrast between the lively music and the dancers' slow, deliberate motions.",
     "The community joining in the celebration."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the 6/8 pulse",
-     "drills": [
-      "Clap the 6/8 rhythm of the daf",
-      "Step on the 1 and 4 of the 6/8 count"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The intricate strings of the tar",
     "Traditional Azerbaijani festive attire",
@@ -229,13 +215,21 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -246,8 +240,7 @@
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -310,6 +303,6 @@
   "polished": false,
   "file": "episodes/innaby.json"
  },
- "fingerprint": "b34bb26a13315f82",
- "updated": "2026-12-19"
+ "fingerprint": "2645d808c09505e2",
+ "updated": "2026-12-22"
 }

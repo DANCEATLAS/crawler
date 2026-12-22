@@ -2,13 +2,13 @@
  "slug": "hula-auana",
  "name": "Hula ʻauana",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:56Z",
+ "built_at": "2026-12-22T02:52:32Z",
  "researched_at": "2026-12-18T17:20:15Z",
  "qc_score": 10.0,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -188,17 +188,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
-    "narration": [],
-    "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Hula ʻauana is generally considered secular and modern, unlike the religious hula kahiko."
     ],
-    "music": "lesson_slow",
-    "needs": [
-     "teaching steps"
-    ]
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -214,456 +212,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Master the basic kāholo step.",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Master the basic kāholo step..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A kumu hula who emphasizes the connection between the lyrics and the movement."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Standing (luna) or sitting (noho).",
-      "Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness)."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Footwork from the sources: Uses a library of steps including kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami.",
-      "Drill: Side-to-side weight transfer."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Drill: Maintaining a steady rhythm."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating arms with the step."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the dance using the noho (seated) style.",
-      "For children: Focus on hand gestures representing animals and nature."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master the basic kāholo step..",
-      "Hula ʻauana is used for storytelling, entertainment, and expressing contemporary human experiences.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "the building the dance of Hula ʻauana",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Hula ʻauana.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A kumu hula who emphasizes the connection between the lyrics and the movement."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Standing (luna) or sitting (noho).",
-      "Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness)."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4",
-     "repetitions": 3,
-     "needs": [
-      "signature moves"
-     ]
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the dance using the noho (seated) style.",
-      "For children: Focus on hand gestures representing animals and nature."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the building the dance of Hula ʻauana.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "the dancing it fully of Hula ʻauana",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Hula ʻauana.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A kumu hula who emphasizes the connection between the lyrics and the movement."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Standing (luna) or sitting (noho).",
-      "Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness)."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4",
-     "repetitions": 3,
-     "needs": [
-      "signature moves"
-     ]
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Perform the dance using the noho (seated) style. · For children: Focus on hand gestures representing animals and nature."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the dance using the noho (seated) style.",
-      "For children: Focus on hand gestures representing animals and nature."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the dancing it fully of Hula ʻauana.",
-      "Hula ʻauana evolved from the traditional hula kahiko, adapting to Western musical and moral influences.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -725,9 +276,9 @@
    "title": "2021 Miss Aloha Hula ʻAuana | Ashley Kilioulaninuiamamaohoʻopiʻiwahinekapualokeokalaniākea Lai"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Costumes are less revealing than traditional kahiko attire. Dancers typically wear lei (garlands) on the head, neck, and wrists. The setting is often a hālau (school) or a performance stage.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AKealii_Reichel_Hula_Halau_2005_01.jpg",
@@ -926,9 +477,7 @@
   "a verified recording to listen to",
   "signature moves",
   "notable figures",
-  "two or more connections",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Hula",
@@ -941,6 +490,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ae2be2b07627e95237f58885e9932560513abfc1cc5da80d1eba042ef8dbcbba",
+ "input_fingerprint": "2dccfc82c4e91ca2718ec60c1b0b8c2af8ee5f7705bee4c7d4b08a7faff5fcc2",
  "hero_checked": "pass"
 }

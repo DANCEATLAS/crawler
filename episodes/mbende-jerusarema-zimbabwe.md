@@ -1,6 +1,6 @@
 # Mbende Jerusarema — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -8,7 +8,7 @@
 **Instructor:** A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.
 **Say it:** Mbende Jerusarema, Jerusarema, Mbende, Jerusarema Mbende, Mbende Jerusarema dance
 
-## Episode 1 · Meet Mbende Jerusarema · 9 min
+## Episode 1 · Meet Mbende Jerusarema · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Mole Dance That Outsmarted Colonial Empire
@@ -76,14 +76,10 @@ ON SCREEN: Connections — MISSING
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Low crouch posture with torso leaned forward.
-NARRATION: Vigorous arm jerking paired with right-leg ground kick.
-NARRATION: Count it: count the Polyrhythmic bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Mbende Jerusarema is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how the Zezuru Shona disguised a banned pre-colonial fertility dance under the holy name of Jerusalem to preserve their ancestral identity.
@@ -91,226 +87,7 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the woodblock rhythm and basic low athletic crouch stance. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the woodblock rhythm and basic low athletic crouch stance..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low athletic crouch for men; upright yet fluid waist position for women.
-NARRATION: Jerking arm movements for men; rhythmic open arm positioning for women.
-NARRATION: Acrobatic waist-shaking and rapid hip oscillations culminating in pelvic thrusts.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.
-NARRATION: Rhythm pattern: Single master drum syncopation over steady hardwood clapper beat and hand-clapping..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Low crouch posture with torso leaned forward.
-NARRATION: Step 2: Vigorous arm jerking paired with right-leg ground kick.
-NARRATION: Footwork from the sources: Vigorous right-leg ground kicks imitating a burrowing mole; rapid darting steps without heavy foot stamping.
-NARRATION: Drill: Practice holding a steady 4-beat rhythm with hand-clapping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Acrobatic waist-shaking and rapid hip rotation for women.
-NARRATION: Step 4: Synchronized pairing turn and forward pelvic thrust.
-NARRATION: Drill: Hold a wide low crouch for 30 seconds while keeping balance.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not stamp heavy feet or use flat static postures.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the woodblock rhythm and basic low athletic crouch stance..
-NARRATION: Mbende Jerusarema is performed at weddings, memorial services, funerals, festive celebrations, recreational dance competitions, and political rallies.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Execute the right-leg mole kick and arm jerking motion. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the right-leg mole kick and arm jerking motion..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low athletic crouch for men; upright yet fluid waist position for women.
-NARRATION: Jerking arm movements for men; rhythmic open arm positioning for women.
-NARRATION: Acrobatic waist-shaking and rapid hip oscillations culminating in pelvic thrusts.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.
-NARRATION: Rhythm pattern: Single master drum syncopation over steady hardwood clapper beat and hand-clapping..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Low crouch posture with torso leaned forward.
-NARRATION: Step 2: Vigorous arm jerking paired with right-leg ground kick.
-NARRATION: Drill: Combine low stance with right leg backward soil kick.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Acrobatic waist-shaking and rapid hip rotation for women.
-NARRATION: Step 4: Synchronized pairing turn and forward pelvic thrust.
-NARRATION: Mole Kick: Deep crouch while jerking both arms and forcefully kicking the ground with the right leg.
-NARRATION: Acromatic Waist-Shake: Rapid sensual hip rotation and waist-shaking performed by female dancers.
-NARRATION: Drill: Synchronize arm jerks with right foot contact on the ground.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not stamp heavy feet or use flat static postures.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Linear musician line facing an open circle/stage where couples take alternating turns.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the right-leg mole kick and arm jerking motion..
-NARRATION: Douglas Vembe is recognized as a master drum maker and lead percussionist whose contributions supported the dance's inscription onto the UNESCO Intangible Cultural Heritage list.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform synchronized couple hip isolations and final pelvic thrust. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform synchronized couple hip isolations and final pelvic thrust..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, energetic culture-bearer from Mashonaland East who emphasizes dynamic rhythm, historical pride, and animal mimicry.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low athletic crouch for men; upright yet fluid waist position for women.
-NARRATION: Jerking arm movements for men; rhythmic open arm positioning for women.
-NARRATION: Acrobatic waist-shaking and rapid hip oscillations culminating in pelvic thrusts.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.
-NARRATION: Rhythm pattern: Single master drum syncopation over steady hardwood clapper beat and hand-clapping..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Acrobatic waist-shaking and rapid hip rotation for women.
-NARRATION: Step 2: Synchronized pairing turn and forward pelvic thrust.
-NARRATION: Drill: Isolate waist shaking while maintaining steady forward steps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Mole Kick: Deep crouch while jerking both arms and forcefully kicking the ground with the right leg.
-NARRATION: Acromatic Waist-Shake: Rapid sensual hip rotation and waist-shaking performed by female dancers.
-NARRATION: Drill: Partner timing drill closing distance into synchronized pelvic thrust.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not stamp heavy feet or use flat static postures.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Linear musician line facing an open circle/stage where couples take alternating turns.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform synchronized couple hip isolations and final pelvic thrust..
-NARRATION: Originating among the Zezuru Shona as an ancient pre-colonial ritual dance (Mbende), it evolved through colonial-era suppression into a sacred-syncretic form (Jerusarema) and is maintained today by regional dance clubs and community elders.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

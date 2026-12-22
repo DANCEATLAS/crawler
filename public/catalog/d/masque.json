@@ -99,16 +99,10 @@
    "lineage": "Derived from late medieval Burgundian pageants and folk masking traditions, the masque directly influenced the English semi-opera, baroque opera, and the development of theatrical ballet."
   },
   "teaching": {
-   "basic_steps": [
-    "Processional entry onto the stage area in character",
-    "Figured courtly group entry dance",
-    "Unmasking ritual to reveal performer identities",
-    "Main Dance social selection of partners from the audience",
-    "Final general dance with all court guests"
-   ],
    "rhythm": "Two sections in binary meter followed by a final section in ternary meter",
    "formation": "Processional lines and courtly ball pairings",
-   "level_notes": "Requires graceful court posture, spatial awareness for figure dancing, and formal partnering etiquette."
+   "level_notes": "Requires graceful court posture, spatial awareness for figure dancing, and formal partnering etiquette.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -198,17 +192,6 @@
     "Recreate the royal Main Dance partner selection and dramatic unmasking.",
     "Conclude with a unified final dance uniting performers and courtly guests."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master processional court entry and spatial awareness",
-     "drills": [
-      "Practice walking in upright court posture in processional lines",
-      "Execute basic binary step-timing in unison",
-      "Perform a simple bow and unmasking gesture"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Venetian masks and gold-trimmed doublets",
     "Torchbearers illuminating court banquets",
@@ -257,8 +240,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -270,12 +253,16 @@
     "label": "arms and hands"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -293,6 +280,6 @@
   "polished": false,
   "file": "episodes/masque.json"
  },
- "fingerprint": "126d029aa3ec41f2",
- "updated": "2026-12-16"
+ "fingerprint": "44eefc1ebcb05328",
+ "updated": "2026-12-22"
 }

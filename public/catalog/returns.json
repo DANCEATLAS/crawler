@@ -1,16 +1,16 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-21T22:43:57Z",
+ "updated": "2026-12-22T02:52:45Z",
  "stages": {
   "research": {
-   "says": "of 70 new candidates the writer researched in 7 days, 28 were published; 28 were not dances and 13 were second pages of listed dances; 0 candidates are queued; 88 listed dances were never researched",
-   "weak": true,
+   "says": "of 34 new candidates the writer researched in 7 days, 20 were published; 4 were not dances and 10 were second pages of listed dances; 0 candidates are queued; 88 listed dances were never researched",
+   "weak": false,
    "figures": {
-    "new_researched": 70,
-    "published": 28,
-    "not_dances": 28,
-    "listed_already": 13,
+    "new_researched": 34,
+    "published": 20,
+    "not_dances": 4,
+    "listed_already": 10,
     "queued": 0,
     "listed_never_researched": 88,
     "taken_out_before_the_writer": 0
@@ -104,11 +104,11 @@
    }
   },
   "episodes": {
-   "says": "10 of 1477 episode packs are complete",
+   "says": "9 of 1477 episode packs are complete",
    "weak": true,
    "figures": {
     "packs": 1477,
-    "complete": 10
+    "complete": 9
    }
   },
   "crossref": {
@@ -157,7 +157,7 @@
    }
   },
   "places": {
-   "says": "of 86 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 10; 9 are only checked, looked at or measured); 24 are free to read and not read, 8 wait for the owner, 19 are closed, 16 were never asked; 221 dances have a small file for an agent, 221 of those files carry a grade on what they state, and 0 agents were ever given the door",
+   "says": "of 86 places where knowledge about dances lives, the night reads 19 (what the place says is taken from 10; 9 are only checked, looked at or measured); 24 are free to read and not read, 8 wait for the owner, 19 are closed, 16 were never asked; 228 dances have a small file for an agent, 228 of those files carry a grade on what they state, and 0 agents were ever given the door",
    "weak": true,
    "figures": {
     "places_on_the_map": 86,
@@ -168,8 +168,8 @@
     "waiting_for_the_owner": 8,
     "closed": 19,
     "never_asked": 16,
-    "small_files": 221,
-    "small_files_with_a_grade": 221,
+    "small_files": 228,
+    "small_files_with_a_grade": 228,
     "agents_ever_given_the_door": 0
    }
   },
@@ -261,99 +261,99 @@
    }
   },
   "choices": {
-   "says": "of 64 choices a mentor can put before a person, 55 have a ready dance with a moment of a lesson to show, 55 one in which the dance is danced, and 9 have nothing to show; 60 of 165 places have a ready dance; of 228 ready dances 93 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (3 of 5 subjects of study read)",
+   "says": "of 64 choices a mentor can put before a person, 54 have a ready dance with a moment of a lesson to show, 54 one in which the dance is danced, and 10 have nothing to show; 52 of 165 places have a ready dance; of 199 ready dances 85 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (3 of 5 subjects of study read)",
    "weak": true,
    "figures": {
     "choices": 64,
-    "with_a_moment_to_show": 55,
-    "with_the_dance_danced": 55,
-    "with_nothing_to_show": 9,
+    "with_a_moment_to_show": 54,
+    "with_the_dance_danced": 54,
+    "with_nothing_to_show": 10,
     "places": 165,
-    "places_with_a_ready_dance": 60,
-    "ready_dances": 228,
-    "ready_with_the_dance_danced": 93
+    "places_with_a_ready_dance": 52,
+    "ready_dances": 199,
+    "ready_with_the_dance_danced": 85
    }
   },
   "experience": {
-   "says": "228 dances are ready and 885 are on the way; they lack most: footwork_counts 684, mistakes 387, picture 291; 276 lack one item only (footwork_counts 144, picture 48, mistakes 38)",
+   "says": "199 dances are ready and 749 are on the way; they lack most: footwork_counts 559, study_video 490, mistakes 305; 158 lack one item only (footwork_counts 42, picture 42, mistakes 29)",
    "weak": false,
    "figures": {
-    "ready": 228,
-    "on_the_way": 885,
+    "ready": 199,
+    "on_the_way": 749,
     "what_they_lack": {
-     "footwork_counts": 684,
-     "mistakes": 387,
-     "picture": 291,
-     "study_video": 271,
-     "hero_video": 225,
-     "signature_moves": 200,
-     "lesson_plan": 175,
-     "posture": 160,
-     "arms": 150,
-     "rhythm": 147,
-     "story": 126,
-     "sound": 105,
-     "formation": 68,
-     "status": 6
+     "footwork_counts": 559,
+     "study_video": 490,
+     "mistakes": 305,
+     "picture": 272,
+     "lesson_plan": 248,
+     "hero_video": 200,
+     "signature_moves": 164,
+     "posture": 134,
+     "arms": 125,
+     "story": 114,
+     "rhythm": 105,
+     "sound": 88,
+     "formation": 60,
+     "status": 5
     },
-    "one_item_short": 276,
+    "one_item_short": 158,
     "the_one_item": {
-     "footwork_counts": 144,
-     "picture": 48,
-     "mistakes": 38,
-     "hero_video": 30,
-     "story": 6,
-     "study_video": 5,
-     "sound": 3,
+     "footwork_counts": 42,
+     "picture": 42,
+     "mistakes": 29,
+     "hero_video": 27,
+     "study_video": 10,
+     "story": 5,
+     "sound": 1,
      "lesson_plan": 1,
      "arms": 1
     }
    }
   },
   "health": {
-   "says": "the night asked 565 questions of all kinds; about 1000 cheap ones are free each day; 36 lessons found wait to be watched",
+   "says": "the night asked 583 questions of all kinds; about 1000 cheap ones are free each day; 36 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 565,
+    "questions_asked_last_night": 583,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 36
    }
   }
  },
  "the_line": {
-  "ready": 228,
-  "on_the_way": 885,
+  "ready": 199,
+  "on_the_way": 749,
   "what_they_lack": {
-   "footwork_counts": 684,
-   "mistakes": 387,
-   "picture": 291,
-   "study_video": 271,
-   "hero_video": 225,
-   "signature_moves": 200,
-   "lesson_plan": 175,
-   "posture": 160,
-   "arms": 150,
-   "rhythm": 147,
-   "story": 126,
-   "sound": 105,
-   "formation": 68,
-   "status": 6
+   "footwork_counts": 559,
+   "study_video": 490,
+   "mistakes": 305,
+   "picture": 272,
+   "lesson_plan": 248,
+   "hero_video": 200,
+   "signature_moves": 164,
+   "posture": 134,
+   "arms": 125,
+   "story": 114,
+   "rhythm": 105,
+   "sound": 88,
+   "formation": 60,
+   "status": 5
   },
-  "one_item_short": 276,
+  "one_item_short": 158,
   "the_one_item": {
-   "footwork_counts": 144,
-   "picture": 48,
-   "mistakes": 38,
-   "hero_video": 30,
-   "story": 6,
-   "study_video": 5,
-   "sound": 3,
+   "footwork_counts": 42,
+   "picture": 42,
+   "mistakes": 29,
+   "hero_video": 27,
+   "study_video": 10,
+   "story": 5,
+   "sound": 1,
    "lesson_plan": 1,
    "arms": 1
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 565,
+  "questions_asked_last_night": 583,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 36
  },
@@ -531,6 +531,27 @@
    "ready": 228,
    "lessons_waiting": 36,
    "questions": 565,
+   "without_a_film": 224
+  },
+  {
+   "night": "2026-12-22",
+   "weak": [
+    "canon",
+    "choices",
+    "crossref",
+    "dossier",
+    "episodes",
+    "free_music",
+    "hero_qc",
+    "moves",
+    "pairs",
+    "places",
+    "tempo",
+    "witness"
+   ],
+   "ready": 199,
+   "lessons_waiting": 36,
+   "questions": 583,
    "without_a_film": 224
   }
  ]

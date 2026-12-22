@@ -85,10 +85,6 @@
     "title": "KOLBASTI NASIL OYNANIR - 5 Dakikada İzle Öğren",
     "channel": "Folklor Kültür ve Sanat",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -96,10 +92,6 @@
     "title": "Dance Fitness SIMPLE KOLBASTI TUTORIAL Turkey",
     "channel": "Coach Jan Green",
     "level": "general",
-    "pos": 1,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -122,12 +114,10 @@
    "lineage": "A street dance originating from local social history and police encounters in 1930s Trabzon, not linked to classical or court traditions."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "solo or group, mainly young men",
-   "level_notes": "Energetic and showy; beginners start by observing and mimicking basic moves; no detailed technique described"
+   "level_notes": "Energetic and showy; beginners start by observing and mimicking basic moves; no detailed technique described",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -233,35 +223,6 @@
     "Demonstration of basic energetic moves",
     "Closing with a group dance celebration"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic energetic moves and rhythm",
-     "drills": [
-      "Observe and mimic simple steps",
-      "Practice timing with music",
-      "Focus on posture and energy"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Add showy arm and body gestures",
-     "drills": [
-      "Combine footwork with arm movements",
-      "Increase tempo gradually",
-      "Practice group synchronization"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform full energetic routine with style",
-     "drills": [
-      "Master fast footwork",
-      "Add personal flair",
-      "Lead group formations"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Black Sea waves",
     "police siren lights",
@@ -328,7 +289,7 @@
   "qc_score": 8.15
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -344,6 +305,7 @@
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   },
@@ -621,6 +583,6 @@
   "polished": false,
   "file": "episodes/kolbasti.json"
  },
- "fingerprint": "8d6732de855e1e64",
- "updated": "2026-12-14"
+ "fingerprint": "97bc2d80451e021e",
+ "updated": "2026-12-22"
 }

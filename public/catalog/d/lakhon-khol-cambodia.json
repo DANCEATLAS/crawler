@@ -4,6 +4,7 @@
  "name": "Lakhon Khol",
  "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "lakhon-khol",
  "countries": [
   "KH"
  ],
@@ -76,6 +77,9 @@
   "sacred_note": "The dance is performed as a ritual for rainfall and peace at village pagodas.",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -210,7 +214,7 @@
   "qc_score": 8.7
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 6,
   "of": 6
  },
@@ -224,6 +228,6 @@
   "polished": false,
   "file": "episodes/lakhon-khol-cambodia.json"
  },
- "fingerprint": "5985cc26b081376a",
- "updated": "2026-12-15"
+ "fingerprint": "60fb12ce287aea32",
+ "updated": "2026-12-22"
 }

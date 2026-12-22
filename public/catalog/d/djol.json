@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "djol",
  "name": "Djolé",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "SL"
@@ -46,6 +46,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -63,12 +66,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "The dance is native to Sierra Leone and has been adapted for the djembe in Guinea.",
    "lineage": "not described in sources"
-  },
-  "teaching": {
-   "basic_steps": [],
-   "rhythm": "not described in sources",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -121,47 +118,16 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "not described in sources",
    "logline": "not described in sources",
    "beats": [],
-   "lesson_ladder": [],
    "visual_motifs": [],
-   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "West African Dance (1 of 4)",
@@ -208,22 +174,10 @@
   "qc_score": 8.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -235,74 +189,19 @@
    "formation": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "m-cszdKsE9M",
-   "url": "https://www.youtube.com/watch?v=m-cszdKsE9M",
-   "analysed_on": "2026-11-21",
-   "observation": {
-    "setting": "dance studio with wooden floors, white walls, and mirrors",
-    "dancers": "group of about 10-12 female dancers and one male instructor",
-    "formation_and_space": "group in loose rows facing mirrors, moving around the studio space",
-    "posture": "slightly forward-leaning torso with bent knees and grounded weight",
-    "footwork": "energetic bouncing stepping pattern with high knee lifts on the beat",
-    "arms_and_hands": "arms moving dynamically overhead and to the sides, hands open",
-    "hips_and_torso": "bouncing torso with subtle hip movements matching the rhythm",
-    "partnering": "none",
-    "levels_jumps_turns": "frequent high jumps, low squats, and traveling turns",
-    "costume_and_props": "casual dance attire including tank tops, leggings, shorts, and wrap skirts",
-    "cannot_infer": "exact percussion drum names other than djembe; acoustic details of room echo",
-    "music_heard": {
-     "instruments": [
-      "djembe"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 7,
-      "end_s": 15,
-      "what": "Dancers bounce on alternate feet while lifting knees high and swinging arms overhead."
-     },
-     {
-      "start_s": 42,
-      "end_s": 52,
-      "what": "Instructor leaps across the floor with high leg extensions and energetic arm sweeps."
-     },
-     {
-      "start_s": 108,
-      "end_s": 118,
-      "what": "Dancers travel diagonally while maintaining a high-energy high-knee bounce."
-     },
-     {
-      "start_s": 221,
-      "end_s": 230,
-      "what": "Instructor drops into a deep squat and rises rapidly into an explosive leap."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 12,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 9,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/djol.json"
  },
- "fingerprint": "de12c83bae824e7b",
- "updated": "2026-11-24"
+ "fingerprint": "3804c57a007a5df1",
+ "updated": "2026-12-22"
 }

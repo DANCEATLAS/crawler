@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "cajun-waltz",
  "name": "Cajun Waltz",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "cajun-music",
  "countries": [
   "US"
  ],
@@ -483,12 +484,15 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
+  "standard": "AR-2",
+  "have": 14,
   "of": 15,
-  "via": {
-   "study_video": "performance"
-  }
+  "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ]
  },
  "performances": [
   {
@@ -552,6 +556,6 @@
   "polished": false,
   "file": "episodes/cajun-waltz.json"
  },
- "fingerprint": "30bb06038fd7743a",
- "updated": "2026-12-14"
+ "fingerprint": "2fb4b1196f512978",
+ "updated": "2026-12-22"
 }

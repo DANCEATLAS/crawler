@@ -298,8 +298,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -311,6 +311,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -319,8 +323,7 @@
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -388,6 +391,6 @@
   "polished": false,
   "file": "episodes/boston.json"
  },
- "fingerprint": "c17bb5dbdc1cbb3d",
- "updated": "2026-12-14"
+ "fingerprint": "0f5674da2f1810de",
+ "updated": "2026-12-22"
 }

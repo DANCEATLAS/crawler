@@ -81,14 +81,6 @@
     "title": "How to Tahitian Dance With Leolani - Ori Tahiti 1 - The Tamau",
     "channel": "DanceWithLeolani",
     "level": "general",
-    "pos": 7,
-    "neg": 0,
-    "ratio": 7.0,
-    "evidence": [
-     "Thank you so much for the posture segment in the beginning this was so helpful. Your video is well done and easier to follow than others ❤",
-     "I'm really impressed with the style of teaching.  It's SO clear whcih makes it simple for anyone to follow.  LOVE IT.  Am now going to watch all the videos in t",
-     "Wow, it's so hard... I'm gonna trying again 😅❤❤❤ Thank You so much. Kisses from Peruvian❤"
-    ],
     "lesson_status": "in_review"
    },
    {
@@ -96,14 +88,6 @@
     "title": "TOP 4 Basics Steps / How to Tahitian Dance Tutorial/ Ori Tahiti Polynesian Dance/ Workout/ Training",
     "channel": "Tahiti Dance Fitness",
     "level": "beginner",
-    "pos": 7,
-    "neg": 0,
-    "ratio": 7.0,
-    "evidence": [
-     "Omg my hips are on FIRE I didn't even know I could work those muscles! Your directions were easy to follow I had no idea how gassed I was until the end.  So gla",
-     "Only 10 mins and I was sweating 🥵 ! Thank you so much!",
-     "I'm from South Korea. I love your tutorial video. Thank you so much! 🤙🌺💕"
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -360,18 +344,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
-  "via": {
-   "study_video": "performance"
-  },
   "ritual_context": true
  },
  "performances": [
@@ -435,6 +420,6 @@
   "polished": false,
   "file": "episodes/tamure.json"
  },
- "fingerprint": "2d4fd2e11e04af1e",
- "updated": "2026-12-17"
+ "fingerprint": "acfe563d63874536",
+ "updated": "2026-12-22"
 }

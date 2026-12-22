@@ -69,10 +69,6 @@
     "title": "ПОЛЬКА ТРОЙКА. Детский танец. Бальный танец. Урок.",
     "channel": "Наталия Колесниченко (Бабушка Ната Викторовна)",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -80,10 +76,6 @@
     "title": "\"Troika\" - 1º Período B APRENDIZ 2018",
     "channel": "FÁBIO SENA",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -91,10 +83,6 @@
     "title": "טרויקה • Troika • トロイカ • LEARN",
     "channel": "ריקודי עם • ניסים בן עמי • Nissim Ben-Ami • Dance",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -114,16 +102,10 @@
    "lineage": "Russian folk dance, specifically categorized as a Russian concert folk dance."
   },
   "teaching": {
-   "basic_steps": [
-    "Trotting in a circle while holding hands",
-    "Passing under the raised arms of the center dancer",
-    "Rotating in a round formation clockwise",
-    "Rotating in a round formation counter-clockwise",
-    "Transitioning the center dancer to the next trio"
-   ],
    "rhythm": "not described in sources",
    "formation": "Trios arranged in a circle.",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -203,16 +185,6 @@
     "Explanation of the 'ejection' transition",
     "Comparison with the Polish Trojak and Cajun variants"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn the circular formation",
-     "drills": [
-      "Walking in a circle in groups of three",
-      "Holding hands while moving"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Three-horse carriage imagery",
     "Circular patterns on the floor",
@@ -278,7 +250,7 @@
   "qc_score": 9.1
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -293,6 +265,7 @@
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -592,6 +565,6 @@
   "polished": false,
   "file": "episodes/troika.json"
  },
- "fingerprint": "23ab987ebe4eb2c5",
- "updated": "2026-12-04"
+ "fingerprint": "135b29b952cab54d",
+ "updated": "2026-12-22"
 }

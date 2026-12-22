@@ -1,6 +1,6 @@
 # Reel — episode pack
 
-*Status: draft · built 2026-12-19 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
 

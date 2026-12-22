@@ -112,15 +112,10 @@
    "lineage": "Mugo is a subclass of Korean court dance (jeongjae) and is closely related to Seungjeonmu."
   },
   "teaching": {
-   "basic_steps": [
-    "Approach the central drum in a circular path",
-    "Wonmu: Raise drumsticks in both hands to strike the drum head",
-    "Hyeopmu: Circle the wonmu while holding flower-shaped sticks",
-    "Rotate positions according to the cardinal directions (North, South, East, West)"
-   ],
    "rhythm": "Courtly and measured, synchronized with the central drum strikes",
    "formation": "Concentric circles around a central drum",
-   "level_notes": "Requires precise spatial awareness and synchronization between the inner and outer circles."
+   "level_notes": "Requires precise spatial awareness and synchronization between the inner and outer circles.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -231,32 +226,6 @@
     "The outer circle of hyeopmu dancers weaving with flower sticks",
     "A modern performance showing the integration into Seungjeonmu"
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Establish the formation",
-     "drills": [
-      "Identify the four cardinal directions on the floor",
-      "Walk the circular path around a central point"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Master the props",
-     "drills": [
-      "Wonmu: Practice rhythmic striking with two sticks",
-      "Hyeopmu: Practice holding and moving with the flower-shaped sticks"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Ensemble synchronization",
-     "drills": [
-      "Coordinate the inner and outer circles moving in opposite directions",
-      "Timing the drum strikes with the court music cues"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The large central drum",
     "The four colors: Black, Red, Blue, White",
@@ -307,8 +276,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -320,12 +289,16 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "ritual_context": true
@@ -339,6 +312,6 @@
   "polished": false,
   "file": "episodes/mugo.json"
  },
- "fingerprint": "ebca5f8b170be69d",
- "updated": "2026-12-20"
+ "fingerprint": "91e2ab7bf4f5ef1f",
+ "updated": "2026-12-22"
 }

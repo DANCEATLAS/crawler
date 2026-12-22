@@ -2,13 +2,13 @@
  "slug": "tandok-dance",
  "name": "Tandok dance",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-11-11T17:42:07Z",
  "qc_score": 9.45,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -179,19 +179,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Hand movements mimicking the gathering of rice into a container",
-     "Formation changes with the tandok placed in the center",
-     "Count it: the teacher does not use a verbal counting scheme, relying i.",
-     "Chapter 1 takes it slowly from here."
+     "Tandok dance is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -207,449 +203,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Learn the basic hand gestures of the harvest.",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Learn the basic hand gestures of the harvest..",
-      "Level: Beginner. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Batak cultural practitioner or dance educator."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Dominant hand movements mimicking the gathering of rice."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: the teacher does not use a verbal counting scheme, relying i.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Hand movements mimicking the gathering of rice into a container",
-      "Step 2: Formation changes with the tandok placed in the center",
-      "Drill: Mimic the scooping motion of gathering rice."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "the teacher does not use a verbal counting scheme, relying i",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Tor Tor style movements",
-      "Drill: Practice the rhythmic hand movements to a steady beat."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "the teacher does not use a verbal counting scheme, relying i",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Incorporate the tandok as a prop."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated.",
-      "For children: A game where children practice the 'gathering' motion to collect toy rice or props."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: the teacher does not use a verbal counting scheme, relying i.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Learn the basic hand gestures of the harvest..",
-      "The dance serves to depict the importance of family ties and the agrarian lifestyle of the Batak people, including their respect for nature and ancestors.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "the building the dance of Tandok dance",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: the building the dance of Tandok dance.",
-      "Level: intermediate. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Batak cultural practitioner or dance educator."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Dominant hand movements mimicking the gathering of rice."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: the teacher does not use a verbal counting scheme, relying i.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Hand movements mimicking the gathering of rice into a container",
-      "Step 2: Formation changes with the tandok placed in the center"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "the teacher does not use a verbal counting scheme, relying i",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Tor Tor style movements",
-      "Rice gathering gesture: Hand movements that illustrate the atmosphere of gathering rice into a container.",
-      "Tor Tor movement: Movements derived from the traditional Tor Tor dance performed during celebrations."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "the teacher does not use a verbal counting scheme, relying i",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated.",
-      "For children: A game where children practice the 'gathering' motion to collect toy rice or props."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: the teacher does not use a verbal counting scheme, relying i.",
-      "Full tempo, the whole sequence, twice. Formation: Dancers form a formation with the tandok in the middle."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the building the dance of Tandok dance.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "the dancing it fully of Tandok dance",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tandok dance.",
-      "Level: advanced. Difficulty of the dance overall: beginner.",
-      "Your instructor: A local Batak cultural practitioner or dance educator."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Dominant hand movements mimicking the gathering of rice."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: the teacher does not use a verbal counting scheme, relying i.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Formation changes with the tandok placed in the center",
-      "Step 2: Tor Tor style movements"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "the teacher does not use a verbal counting scheme, relying i",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Rice gathering gesture: Hand movements that illustrate the atmosphere of gathering rice into a container.",
-      "Tor Tor movement: Movements derived from the traditional Tor Tor dance performed during celebrations."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "the teacher does not use a verbal counting scheme, relying i",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Teachers of this dance warn against: the teacher corrects the students' hand movements to be stronger"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated. · For children: A game where children practice the 'gathering' motion to collect toy rice or props."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the hand and arm gestures of the rice-gathering motion while seated.",
-      "For children: A game where children practice the 'gathering' motion to collect toy rice or props."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: the teacher does not use a verbal counting scheme, relying i.",
-      "Full tempo, the whole sequence, twice. Formation: Dancers form a formation with the tandok in the middle."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: the dancing it fully of Tandok dance.",
-      "The dance shares movement characteristics with the Tor Tor dance.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -710,9 +266,9 @@
    "title": "Tari Tandok (Sumatra Utara)"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Dancers wear traditional Batak clothing dominated by black and red colors. Properties include the tandok (a rice container), ulos, and sarong.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
@@ -869,6 +425,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c98334bd13e81c4b75c21949e03f44cbbd8f5bcbff4637feca963703aa0eec22",
+ "input_fingerprint": "963eafd9b103fd7386450a3944b8af977d8fab0b4751a90f464e221dfee3f254",
  "hero_checked": "pass"
 }

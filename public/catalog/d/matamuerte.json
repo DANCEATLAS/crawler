@@ -56,13 +56,10 @@
    "lineage": "Matamuerte is rooted in Garinagu cultural traditions of Central America, sharing musical features such as drum-based rhythmic backgrounds with broader Garinagu dance traditions."
   },
   "teaching": {
-   "basic_steps": [
-    "Approach the prone dancer lying on the ground",
-    "Poke the body to check for signs of life or death"
-   ],
    "rhythm": "Rhythmic drum background",
    "formation": "not described in sources",
-   "level_notes": "technique not described in sources"
+   "level_notes": "technique not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -150,32 +147,6 @@
     "The performers reach down and poke the body to see if life remains.",
     "The comedic reactions of the group unfold in sync with the percussive drumming."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Establish basic rhythmic walking to drum beats",
-     "drills": [
-      "Step in time to continuous hand drumming",
-      "Practice approaching a focal point on the floor"
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Incorporate expressive poking gesture",
-     "drills": [
-      "Reach forward with targeted poking arm movements",
-      "Coordinate gestures with comedic facial expressions"
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Enact the beach encounter narrative",
-     "drills": [
-      "Combine group movement around the floor-bound dancer",
-      "Execute full narrative scene in time with Garinagu drum rhythms"
-     ]
-    }
-   ],
    "visual_motifs": [
     "A body lying motionless on a sandy beach",
     "Hand drums played in rhythmic unison",
@@ -218,8 +189,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 6,
+  "standard": "AR-2",
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -243,6 +214,10 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
@@ -252,7 +227,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -269,6 +244,6 @@
   "polished": false,
   "file": "episodes/matamuerte.json"
  },
- "fingerprint": "a08dcc7839129ecc",
- "updated": "2026-12-02"
+ "fingerprint": "c61efe20c922b494",
+ "updated": "2026-12-22"
 }

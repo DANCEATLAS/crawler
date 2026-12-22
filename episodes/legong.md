@@ -1,6 +1,6 @@
 # Legong — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -8,7 +8,7 @@
 **Instructor:** A master teacher from a village like Peliatan, emphasizing precision and grace.
 **Say it:** Legong, Legong Keraton, Tari Legong, Legong Kraton, Legong Lasem
 
-## Episode 1 · Meet Legong · 9 min
+## Episode 1 · Meet Legong · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dream of the Prince
@@ -78,14 +78,10 @@ NARRATION: Legong is influence of Kebyar: The rise of Kebyar in the early 20th c
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Agem: The fundamental low-centered posture with knees turned out
-NARRATION: Seledet: Rapid, rhythmic eye movements coordinated with the music
-NARRATION: Count it: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While it has roots in sacred trance rituals like Sanghyang Dedari, Legong is classified as balih-balihan (entertainment dance) performed outside temples.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the 'quintessence of femininity' in a dance born from a royal fever dream and perfected by five-year-old prodigies.
@@ -93,226 +89,7 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic Agem posture · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic Agem posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master teacher from a village like Peliatan, emphasizing precision and grace.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low-centered with knees deeply bent and turned out (agem), spine arched
-NARRATION: Intricate finger movements; arms held at shoulder level with sharp angles at the elbows
-NARRATION: Fluid torso shifts and subtle vibrations (ngeder)
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars. The meter is Colotomic structure (cyclical).
-NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Agem: The fundamental low-centered posture with knees turned out
-NARRATION: Step 2: Seledet: Rapid, rhythmic eye movements coordinated with the music
-NARRATION: Footwork from the sources: Complicated and rapid; involves shifting weight quickly while maintaining a low profile
-NARRATION: Drill: Holding the low-centered stance
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Ngeligig: Intricate, fast-paced footwork patterns
-NARRATION: Step 4: Ngepel: Specific finger positions and fan manipulation
-NARRATION: Drill: Basic arm positioning at shoulder height
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple side-to-side weight shifts
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid lack of facial expression; the eyes and face must be as active as the body.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated. · For children: A 'follow the leader' mirror game to practice synchronization.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated. · For children: A 'follow the leader' mirror game to practice synchronization. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic Agem posture.
-NARRATION: Originally a courtly entertainment for royalty, Legong is now performed at public festivals, private celebrations, and as a cultural showcase for tourists.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Introduce facial and finger isolation · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce facial and finger isolation.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master teacher from a village like Peliatan, emphasizing precision and grace.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low-centered with knees deeply bent and turned out (agem), spine arched
-NARRATION: Intricate finger movements; arms held at shoulder level with sharp angles at the elbows
-NARRATION: Fluid torso shifts and subtle vibrations (ngeder)
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars. The meter is Colotomic structure (cyclical).
-NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mirroring: Synchronized movement with a partner
-NARRATION: Drill: Seledet (eye movement) drills to counts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Seledet: Expressive, rapid darting of the eyes without moving the head
-NARRATION: Mirroring: Two dancers performing identical movements in perfect synchronicity
-NARRATION: Drill: Finger flicking and fan opening/closing
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating eye shifts with hand movements
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid lack of facial expression; the eyes and face must be as active as the body.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated. · For children: A 'follow the leader' mirror game to practice synchronization.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated. · For children: A 'follow the leader' mirror game to practice synchronization. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Linear and mirrored; dancers move in precise synchronization across the performance space
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce facial and finger isolation.
-NARRATION: Ni Reneng of Kedaton and I.G.A. Susilawati are noted as significant instructors in the preservation of the dance.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Synchronized choreography · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Synchronized choreography.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master teacher from a village like Peliatan, emphasizing precision and grace.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low-centered with knees deeply bent and turned out (agem), spine arched
-NARRATION: Intricate finger movements; arms held at shoulder level with sharp angles at the elbows
-NARRATION: Fluid torso shifts and subtle vibrations (ngeder)
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars. The meter is Colotomic structure (cyclical).
-NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Ngepel: Specific finger positions and fan manipulation
-NARRATION: Step 2: Mirroring: Synchronized movement with a partner
-NARRATION: Drill: Mirroring a partner's movements
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Seledet: Expressive, rapid darting of the eyes without moving the head
-NARRATION: Mirroring: Two dancers performing identical movements in perfect synchronicity
-NARRATION: Drill: Executing rapid footwork sequences (ngeligig)
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full narrative sequence of the Legong Lasem
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid lack of facial expression; the eyes and face must be as active as the body.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated. · For children: A 'follow the leader' mirror game to practice synchronization.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated. · For children: A 'follow the leader' mirror game to practice synchronization. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Linear and mirrored; dancers move in precise synchronization across the performance space
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronized choreography.
-NARRATION: Legong is believed to be a descendant of the Gambuh dance drama and the Sanghyang Dedari trance ritual.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

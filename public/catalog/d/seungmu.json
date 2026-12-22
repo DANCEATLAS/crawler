@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "seungmu",
  "name": "Seungmu",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KR"
@@ -102,6 +102,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -109,31 +112,7 @@
    "soft_fail": [
     "hd"
    ]
-  },
-  "tutorials": [
-   {
-    "youtube_id": "lC_U2ZRQoeE",
-    "title": "승무 북가락장단 따라배우기(이매방류) 손만희한국춤연구원 원장 2017.8.29",
-    "channel": "조성률 음악살롱 JS -STUDIO",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "ky2oJ8OR4X4",
-    "title": "🐦K-댄스 강좌🐦 (근데 이제 승무를 곁들인...)",
-    "channel": "삼제비 오지랖",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ]
+  }
  },
  "profile": {
   "sections": {
@@ -145,17 +124,6 @@
    "notable_figures": "Lee Mae Bang (deceased 2015), Kim Myo Seon, Kim Myung Ja, and Han Young-suk are noted as masters or master assistants of this tradition.",
    "regional_variants": "The dance was improvised in variegated forms in different regions until the 1930s when various styles were archived and choreographed.",
    "lineage": "The dance is a descendant of folk art traditions and shares commonalities with Buddhist ritual dances, though it is distinct from them."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Crouched start on the ground",
-    "Slow expansion of motion",
-    "Rhythmic sleeve movements",
-    "Drum-driven footwork transitions"
-   ],
-   "rhythm": "Eight cycles: yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo.",
-   "formation": "Solo dance.",
-   "level_notes": "The dance requires a high degree of control and emotional expression, transitioning between stillness and dynamic movement."
   },
   "claims": [
    {
@@ -236,24 +204,6 @@
    "reference_recordings": [],
    "sound_description": "The music is characterized by a progression of rhythmic cycles that shift from heavy, slow beats to faster, more sophisticated patterns, centered around the sound of the bubgo drum."
   },
-  "movement_profile": {
-   "posture": "Dignified and graceful, moving between stillness and sharp, dynamic motion.",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Long, white sleeves are used to create expressive shapes, mimicking the galaxy, blooming flowers, and wind.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Solo performance; utilizes space to represent the four azimuths.",
-   "partnering": "None (solo dance).",
-   "tempo_feel": "Starts slow and heavy, increasing in tempo toward a climax.",
-   "signature_moves": [
-    {
-     "name": "Sleeve expansion",
-     "description": "Using long white sleeves to trace shapes like the galaxy or blooming flowers."
-    }
-   ],
-   "levels_and_jumps": "Starts crouched on the ground and expands upward.",
-   "difficulty": "advanced",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Sleeves of the Universe",
    "logline": "Discover how a dance once linked to monks became a masterpiece of Korean folk art.",
@@ -265,22 +215,11 @@
     "Analysis of the aesthetic of stillness and motion.",
     "A look at the legacy of masters like Lee Mae Bang."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the posture and sleeve movement",
-     "drills": [
-      "Stillness practice",
-      "Basic sleeve extension"
-     ]
-    }
-   ],
    "visual_motifs": [
     "White sleeves against a dark background",
     "The bubgo drum",
     "Slow-motion captures of sleeve whirls"
    ],
-   "instructor_persona": "A formal, respectful practitioner of Korean traditional dance.",
    "music_cue": "Rhythmic drum beats transitioning from slow to fast."
   },
   "connections": [
@@ -293,342 +232,32 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Focus on upper body and sleeve movements while seated.",
-    "standing_version": "Reduced range of motion, focusing on arm gestures.",
-    "tempo_and_range": "Slower tempo, limited arm extension.",
-    "counts": "Simplified counts.",
-    "avoid": [
-     "Crouching",
-     "Rapid movements",
-     "Balance-heavy steps"
-    ]
-   },
-   "children": {
-    "game_version": "Sleeve-tracing game mimicking nature.",
-    "duration_minutes": "3-5 minutes",
-    "counts": "Simplified 4-beat counts.",
-    "avoid": [
-     "Complex rhythmic shifts"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-02T20:33:19Z",
   "qc_score": 9.5
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "ky2oJ8OR4X4",
-   "url": "https://www.youtube.com/watch?v=ky2oJ8OR4X4",
-   "title": "🐦K-댄스 강좌🐦 (근데 이제 승무를 곁들인...)",
-   "channel": "삼제비 오지랖",
-   "analysed_on": "2026-12-06",
-   "level": "beginner",
-   "language": "Korean",
-   "counting_scheme": "the teacher uses a rhythmic chant: \"ddong-ttak-go-mit-ttak-g",
-   "parts": [
-    {
-     "t": "0:06",
-     "seconds": 6,
-     "segment": "intro",
-     "note": "Teacher introduces the dance and explains the benefit of learning the arm movements separately."
-    },
-    {
-     "t": "0:21",
-     "seconds": 21,
-     "segment": "breakdown",
-     "note": "Teacher demonstrates the arm movements with a specific rhythmic chant."
-    },
-    {
-     "t": "0:53",
-     "seconds": 53,
-     "segment": "follow_along",
-     "note": "Teacher leads the student through the arm movements with the chant."
-    },
-    {
-     "t": "1:35",
-     "seconds": 95,
-     "segment": "breakdown",
-     "note": "Teacher adds the footwork and turning to the arm movements."
-    },
-    {
-     "t": "3:09",
-     "seconds": 189,
-     "segment": "music_practice",
-     "note": "Teacher and student perform the full sequence together with music."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Arm movement",
-     "counts": "4-count cycle",
-     "description": "A rhythmic arm movement involving extending and retracting the long sleeves."
-    },
-    {
-     "name": "Footwork",
-     "counts": "4-count cycle",
-     "description": "A basic step involving shifting weight and turning."
-    }
-   ],
-   "cues": [
-    "ddong-ttak-go-mit-ttak-go",
-    "ddong-ttak-go-an-jyeo-ra"
-   ],
-   "images": [
-    "The teacher compares the rhythmic cycle to the act of wiping after using the toilet to make the timing memorable."
-   ],
-   "common_mistakes": [
-    "Rolling the eyes instead of looking in the direction of the sleeve movement.",
-    "Moving the eyes too much instead of keeping a steady gaze."
-   ],
-   "teacher_style": "The teacher uses a humorous, informal, and slightly chaotic approach to break down complex traditional movements. She uses repetitive, silly verbal cues to help students memorize the rhythm and sequence of the dance.",
-   "distinctive_method": "The teacher uses a deliberately crude and humorous mnemonic device ('poop-wiping') to teach the rhythmic structure of a traditional, dignified dance, creating a stark contrast between the subject matter and the teaching method.",
-   "what_works": [
-    "The use of a repetitive, catchy chant makes the complex rhythm easy to remember.",
-    "Breaking the dance into arm movements and footwork separately simplifies the learning process."
-   ],
-   "what_hinders": [
-    "The teacher's humorous and chaotic teaching style might be distracting for some learners.",
-    "The lack of clear, formal technical instruction on body posture or sleeve handling technique."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "Teacher explains the structure of the lesson, emphasizing the separation of arm and foot movements.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 21,
-     "end_s": 30,
-     "topic": "movement",
-     "observation": "Teacher demonstrates the arm movements while chanting the rhythm.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 135,
-     "end_s": 145,
-     "topic": "movement",
-     "observation": "Teacher integrates the footwork and a turn into the arm movement sequence.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 313,
-     "end_s": 325,
-     "topic": "movement",
-     "observation": "Teacher and student perform the full sequence together in sync.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "lC_U2ZRQoeE",
-   "url": "https://www.youtube.com/watch?v=lC_U2ZRQoeE",
-   "title": "승무 북가락장단 따라배우기(이매방류) 손만희한국춤연구원 원장 2017.8.29",
-   "channel": "조성률 음악살롱 JS -STUDIO",
-   "analysed_on": "2026-12-04",
-   "level": "intermediate",
-   "language": "Korean",
-   "counting_scheme": "the teacher uses rhythmic vocalizations like 'dong-gi-dong' ",
-   "parts": [
-    {
-     "t": "0:03",
-     "seconds": 3,
-     "segment": "full_demo",
-     "note": "The teacher performs the drum sequence."
-    },
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the drum rhythm into smaller, repeatable segments."
-    },
-    {
-     "t": "4:06",
-     "seconds": 246,
-     "segment": "recap",
-     "note": "The teacher performs a final, concluding strike."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Drum rhythm sequence",
-     "counts": "various",
-     "description": "A series of rhythmic strikes on the drum using two sticks."
-    }
-   ],
-   "cues": [
-    "dong-gi-dong",
-    "dong-dong-dong",
-    "dong-ta-dong"
-   ],
-   "teacher_style": "The teacher demonstrates the drum rhythms with precise, rhythmic movements and minimal verbal instruction. She focuses on showing the sequence of strikes on the drum, allowing the student to follow her visual cues.",
-   "distinctive_method": "The teacher uses rhythmic vocalizations to teach the drum patterns, which is a common method in traditional Korean music and dance.",
-   "what_works": [
-    "The teacher's clear, rhythmic vocalizations help the student understand the timing of the drum strikes.",
-    "The repetitive nature of the drum sequences makes them easier to follow."
-   ],
-   "what_hinders": [
-    "The lack of verbal explanation for the specific hand movements or techniques might make it difficult for beginners to grasp the nuances of the dance."
-   ],
-   "evidence": [
-    {
-     "start_s": 3,
-     "end_s": 9,
-     "topic": "movement",
-     "observation": "The teacher strikes the drum with two sticks in a rhythmic pattern.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 10,
-     "end_s": 16,
-     "topic": "movement",
-     "observation": "The teacher repeats a specific drum rhythm sequence.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 40,
-     "end_s": 46,
-     "topic": "movement",
-     "observation": "The teacher demonstrates a different drum rhythm.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 120,
-     "end_s": 126,
-     "topic": "movement",
-     "observation": "The teacher performs a sequence of strikes on the drum.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 200,
-     "end_s": 206,
-     "topic": "movement",
-     "observation": "The teacher repeats a drum rhythm.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 400,
-     "end_s": 406,
-     "topic": "movement",
-     "observation": "The teacher performs a final drum rhythm sequence.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "cutUivfBScc",
-   "url": "https://www.youtube.com/watch?v=cutUivfBScc",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "stage with dark background and floor reflection, a drum on an ornate stand to the side",
-    "dancers": "one female solo dancer",
-    "formation_and_space": "solo dancer moving across the center stage and turning in place",
-    "posture": "upright torso, knees bending and straightening, weight shifting between feet",
-    "footwork": "small gliding steps, heel-toe weight shifts on the beat; exact footwork partially occluded by long gown and sleeves",
-    "arms_and_hands": "arms extended and raised, waving and flicking very long white sleeves through the air",
-    "hips_and_torso": "torso bends forward and sideways, subtle torso rolls and contractions",
-    "partnering": "none",
-    "levels_jumps_turns": "transitions from kneeling and sitting on the floor to standing; full turns and spins; graceful floor level expansions",
-    "costume_and_props": "white conical hood, white outer robe with extremely long white sleeves, red sash, teal and white undergarments; a standing barrel drum used in the later section",
-    "cannot_infer": "exact foot placement and weight transfer obscured by long garments and low video resolution",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "gong",
-      "drum"
-     ],
-     "vocals": "none",
-     "tempo_feel": "varied",
-     "meter_feel": "compound"
-    },
-    "signature_moments": [
-     {
-      "start_s": 30,
-      "end_s": 36,
-      "what": "dancer rises from a kneeling position while snapping both long white sleeves upward into the air"
-     },
-     {
-      "start_s": 53,
-      "end_s": 61,
-      "what": "kneeling on the floor, the dancer swings both long sleeves in wide circular arcs overhead"
-     },
-     {
-      "start_s": 105,
-      "end_s": 113,
-      "what": "standing spins with arms outstretched, sending waves of motion through the long white sleeves"
-     },
-     {
-      "start_s": 243,
-      "end_s": 250,
-      "what": "rapid spinning turn with arms held high, letting the long sleeves trail dramatically"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 6,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/seungmu.json"
  },
- "fingerprint": "66439bdfc974b276",
- "updated": "2026-12-08"
+ "fingerprint": "1df2dad518f2ceb5",
+ "updated": "2026-12-22"
 }

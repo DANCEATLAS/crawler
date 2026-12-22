@@ -1,6 +1,6 @@
 # Jacking — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections; teaching steps written out
 

@@ -2,13 +2,13 @@
  "slug": "tahtib",
  "name": "Tahtib (Tahteeb)",
  "pack_version": "e2",
- "built_at": "2026-12-17T19:25:49Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-12-06T19:28:01Z",
  "qc_score": 9.85,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -190,19 +190,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Flailing the four-foot stick (asa) in large figure-eight patterns across the body",
-     "Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
+     "Tahtib (Tahteeb) is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -218,470 +214,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Learn basic stick grip and figure-eight air displacement",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Learn basic stick grip and figure-eight air displacement.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A grounded martial arts practitioner and folk dance custodian from Upper Egypt who emphasizes mutual respect, control, and historical heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright, combat-ready stance with intense focus and structural control",
-      "Holding a four-foot wooden stick (asa, asaya, nabboot) with both hands, swinging and flailing in large figure-eight patterns",
-      "Upper body engaged in parrying, blocking, and maintaining defensive guards"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch).",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Flailing the four-foot stick (asa) in large figure-eight patterns across the body",
-      "Step 2: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
-      "Drill: Hold the four-foot asa stick securely with both hands"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Attacking or defending in alternate turns with precise control to avoid striking the partner",
-      "Drill: Practice slow figure-eight motions across the body"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Listen to the tabl rhythm to time stick movements"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)",
-      "Teachers of this dance warn against: incorrect grip on the stick",
-      "Teachers of this dance warn against: hand not positioned correctly in front"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane.",
-      "For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Learn basic stick grip and figure-eight air displacement.",
-      "Performed during weddings, village celebrations, festivals, and Ramadan.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Execute traditional greeting and alternating attack-defense turns",
-   "level": "Intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Execute traditional greeting and alternating attack-defense turns.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A grounded martial arts practitioner and folk dance custodian from Upper Egypt who emphasizes mutual respect, control, and historical heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright, combat-ready stance with intense focus and structural control",
-      "Holding a four-foot wooden stick (asa, asaya, nabboot) with both hands, swinging and flailing in large figure-eight patterns",
-      "Upper body engaged in parrying, blocking, and maintaining defensive guards"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch).",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Flailing the four-foot stick (asa) in large figure-eight patterns across the body",
-      "Step 2: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
-      "Drill: Perform the formal bow with the left hand to the forehead"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Attacking or defending in alternate turns with precise control to avoid striking the partner",
-      "Figure-eight swish: Flailing the four-foot stick in large figure-eight patterns across the body with high speed",
-      "Head protection guard: Guarding the fragile head area while reaching toward the opponent's target zone",
-      "Drill: Practice parrying and blocking imaginary strikes"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain safe distance from a partner without striking"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)",
-      "Teachers of this dance warn against: incorrect grip on the stick",
-      "Teachers of this dance warn against: hand not positioned correctly in front"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane.",
-      "For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Two opposing participants facing each other in open village spaces or festive performance circles"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Execute traditional greeting and alternating attack-defense turns.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Master modern codified tashkilas and precise target control",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Master modern codified tashkilas and precise target control.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A grounded martial arts practitioner and folk dance custodian from Upper Egypt who emphasizes mutual respect, control, and historical heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright, combat-ready stance with intense focus and structural control",
-      "Holding a four-foot wooden stick (asa, asaya, nabboot) with both hands, swinging and flailing in large figure-eight patterns",
-      "Upper body engaged in parrying, blocking, and maintaining defensive guards"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch).",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
-      "Step 2: Attacking or defending in alternate turns with precise control to avoid striking the partner",
-      "Drill: Drill head-protection guards against incoming stick motions"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Figure-eight swish: Flailing the four-foot stick in large figure-eight patterns across the body with high speed",
-      "Head protection guard: Guarding the fragile head area while reaching toward the opponent's target zone",
-      "Drill: Execute rapid-fire rhythmic striking sequences"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform mixed-group drills under modern sporting rules"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)",
-      "Teachers of this dance warn against: incorrect grip on the stick",
-      "Teachers of this dance warn against: hand not positioned correctly in front"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane.",
-      "For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Two opposing participants facing each other in open village spaces or festive performance circles"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master modern codified tashkilas and precise target control.",
-      "Rooted in pharaonic military training and ancestral to the women's ra's el assaya cane dance and regional stick games.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -741,9 +276,9 @@
    "title": null
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Traditional practitioners wear white trousers, galabiyyas, turbans with falling ends, and sandals or boots. Modern tahtib practitioners wear specific athletic gear and belts instead of the traditional galabiyya. Performances occur in Upper Egypt, rural celebrations, weddings, and tourist venues in Luxor and Aswan.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AEgypte_louvre_105.jpg",
@@ -856,6 +391,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "da4325ab3986c2ba27c36bd6eceb4bc353a19d176e298e46d752e16e492b608e",
+ "input_fingerprint": "7f46aa2250974908bbe4b02f32a916eb09233ce2802823de21a46c6f1d5b3a3e",
  "hero_checked": "pass"
 }

@@ -403,19 +403,22 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -474,6 +477,6 @@
   "polished": false,
   "file": "episodes/entogoro.json"
  },
- "fingerprint": "4140de0c2db491a0",
- "updated": "2026-12-02"
+ "fingerprint": "09ca70355ad3c0e3",
+ "updated": "2026-12-22"
 }

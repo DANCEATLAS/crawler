@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "anyeint",
  "name": "Anyeint",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MM"
@@ -68,6 +68,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -92,12 +95,6 @@
    "notable_figures": "Key figures include U Chit Phwe and Ma Sein Thone (founders of the first troupe), U Po Sein (costume innovator), Zarganar (comedian), and actresses like May Than Nu and Yadana Khin.",
    "regional_variants": "not described in sources",
    "lineage": "Anyeint is a form of pwe (traditional Burmese entertainment) and evolved from royal court dance traditions."
-  },
-  "teaching": {
-   "basic_steps": [],
-   "rhythm": "not described in sources",
-   "formation": "Solo dancer (minthami) with supporting comedians on stage.",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -172,19 +169,6 @@
    "reference_recordings": [],
    "sound_description": "A small all-male orchestra led by the xylophone, accompanying a lead singer/dancer with rhythmic instrumental music and vocal segments."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Lead actress performs on stage with comedians who enter and exit during costume changes.",
-   "partnering": "Interaction between the minthami and comedians involving improvised jokes and verbal rebuttals.",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Gentle Art of Burmese Comedy",
    "logline": "Explore the history and theatricality of Anyeint, a Burmese performance tradition that blends dance with sharp-witted satire.",
@@ -196,13 +180,11 @@
     "The history of political satire within the performance.",
     "Contemporary challenges and censorship in the modern era."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Marionette-style costumes",
     "Pattala xylophone",
     "Checkered Taungshay-style longyi"
    ],
-   "instructor_persona": "A cultural historian or traditional Burmese performing artist.",
    "music_cue": "Traditional Burmese instrumental music featuring the pattala."
   },
   "connections": [
@@ -215,127 +197,30 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Not derivable yet",
-    "standing_version": "Not derivable yet",
-    "tempo_and_range": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "Not derivable yet",
-    "duration_minutes": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-21T18:56:45Z",
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "5zgOfnlAeOw",
-   "url": "https://www.youtube.com/watch?v=5zgOfnlAeOw",
-   "analysed_on": "2026-12-19",
-   "observation": {
-    "setting": "outdoor stage at night, likely a festival or community event",
-    "dancers": "two women, solo performances in turn",
-    "formation_and_space": "solo performance on a stage",
-    "posture": "upright torso, knees bent, weight shifts between legs",
-    "footwork": "small, rhythmic steps, often on the balls of the feet, synchronized with the music's beat",
-    "arms_and_hands": "fluid, expressive movements, hands often held in specific gestures, arms extended or curved",
-    "hips_and_torso": "subtle hip movements, torso bends and sways",
-    "partnering": "none",
-    "levels_jumps_turns": "frequent transitions between standing and kneeling, graceful turns, no high jumps",
-    "costume_and_props": "traditional Burmese dance costumes, including long skirts (htamein) and fitted tops, ornate headpieces",
-    "cannot_infer": "the exact nature of the footwork is partially obscured by the long skirts and the camera angle",
-    "music_heard": {
-     "instruments": [
-      "traditional Burmese percussion",
-      "gongs",
-      "flute"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 15,
-      "end_s": 20,
-      "what": "dancer transitions from standing to a kneeling position while maintaining fluid arm movements"
-     },
-     {
-      "start_s": 36,
-      "end_s": 40,
-      "what": "dancer performs a series of graceful arm gestures while kneeling"
-     },
-     {
-      "start_s": 100,
-      "end_s": 105,
-      "what": "dancer performs a sequence of fluid arm and hand movements while standing, then transitions to a kneel"
-     },
-     {
-      "start_s": 120,
-      "end_s": 125,
-      "what": "dancer performs a series of rhythmic, fluid arm movements while kneeling"
-     },
-     {
-      "start_s": 202,
-      "end_s": 206,
-      "what": "dancer performs a graceful turn while standing, then transitions to a kneeling position"
-     },
-     {
-      "start_s": 240,
-      "end_s": 245,
-      "what": "dancer performs a series of fluid arm and hand movements while kneeling"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 10,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/anyeint.json"
  },
- "fingerprint": "cce62cb6bbd6ed2d",
- "updated": "2026-12-19"
+ "fingerprint": "969dafc3b9822a1b",
+ "updated": "2026-12-22"
 }

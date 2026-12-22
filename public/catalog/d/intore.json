@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "intore",
  "name": "Intore",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RW"
@@ -63,6 +63,9 @@
   "ich_ref": "2129",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -80,16 +83,6 @@
    "notable_figures": "The National Ballet of Rwanda (Urukerereza) is the primary institution for the dance. Filmmaker Eric Kabera featured the dance in his 2014 documentary 'Intore'.",
    "regional_variants": "While primarily associated with Rwanda, the dance is also performed in Burundi, sharing similar warrior-themed roots and drum-based accompaniment.",
    "lineage": "The dance is a direct descendant of the pre-colonial Itorero military training system."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Leaping with spear and shield",
-    "Defensive shielding movements",
-    "Spear-wielding gestures"
-   ],
-   "rhythm": "Strong, hypnotic drum-led rhythm",
-   "formation": "Lines representing ranks of warriors",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -159,24 +152,6 @@
    "reference_recordings": [],
    "sound_description": "A powerful, rhythmic foundation provided by a large drum ensemble, punctuated by the melodic, harp-like tones of the lulunga and occasional wind instrument flourishes."
   },
-  "movement_profile": {
-   "posture": "upright, warrior-like",
-   "footwork": "not described in sources",
-   "arms_and_hands": "wielding spear in right hand, shield in left",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "lines representing ranks of warriors",
-   "partnering": "not described in sources",
-   "tempo_feel": "vigorous",
-   "signature_moves": [
-    {
-     "name": "Gusimbuka",
-     "description": "A form of spectacular high jumping."
-    }
-   ],
-   "levels_and_jumps": "vigorous leaps",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Dance of Heroes: Rwanda's Warrior Legacy",
    "logline": "Explore the history and power of the Intore, a dance that transformed from a military training exercise into a symbol of national identity.",
@@ -188,118 +163,39 @@
     "Modern-day performance and the role of the National Ballet of Rwanda.",
     "The significance of the 2024 UNESCO inscription."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "The umugana mane",
     "Geometric shields",
     "Synchronized drum lines"
    ],
-   "instructor_persona": "A member of a traditional Rwandan dance troupe",
    "music_cue": "Rhythmic drum ensemble"
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-15T07:24:15Z",
   "qc_score": 9.35
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "C1bIp_W_4LM",
-   "url": "https://www.youtube.com/watch?v=C1bIp_W_4LM",
-   "analysed_on": "2026-11-22",
-   "observation": {
-    "setting": "outdoor, grassy field with trees and hills in the background, likely a cultural performance or festival",
-    "dancers": "group of men, all male",
-    "formation_and_space": "initially a line, then moving in a loose group, traveling across the field",
-    "posture": "torso upright, knees bent, weight shifted frequently",
-    "footwork": "rhythmic stomping and jumping, landing on the beat; precise footwork is difficult to see due to camera distance and motion",
-    "arms_and_hands": "arms extended, holding spears and small shields, moving dynamically with the torso",
-    "hips_and_torso": "torso moves with the rhythm, some slight swaying and twisting",
-    "partnering": "none, individual performance within a group",
-    "levels_jumps_turns": "frequent jumping, low-level crouches, no floor work or complex turns",
-    "costume_and_props": "traditional attire including skirts, beaded necklaces, and large, flowing white headpieces; holding spears and shields",
-    "cannot_infer": "exact footwork details due to camera distance and motion blur; specific cultural context or meaning of the dance",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "rattles"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "group jumping in unison while holding spears and shields"
-     },
-     {
-      "start_s": 13,
-      "end_s": 16,
-      "what": "crouching low while maintaining rhythmic movement"
-     },
-     {
-      "start_s": 25,
-      "end_s": 30,
-      "what": "dynamic arm extensions while jumping and moving across the field"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 7,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/intore.json"
  },
- "fingerprint": "6135c8c70dd08ed8",
- "updated": "2026-12-15"
+ "fingerprint": "c78064f4dae7ed0f",
+ "updated": "2026-12-22"
 }

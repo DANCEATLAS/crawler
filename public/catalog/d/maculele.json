@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "maculele",
  "name": "Maculelê",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -93,6 +93,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -102,19 +105,6 @@
     "camera_ok"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "3zfQ6lOeXOI",
-    "title": "Learn Simple Brazilian Warrior Dance Steps In 5 Min | Maculele | Cardio Dance",
-    "channel": "Hip Shake Fitness",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "capoeira",
    "roda",
@@ -131,17 +121,6 @@
    "notable_figures": "Mestre Popó (Paulino Aluísio de Andrade) is the central figure of the 20th-century revival. Emília Biancardi and the Viva Bahia group were instrumental in bringing the dance to international audiences.",
    "regional_variants": "Variants exist across Brazil, including connections to the Quilombola community of Monte Alegre and similarities to dances like Frevo, Moçambique, and Bate-pau.",
    "lineage": "It shares a historical and cultural lineage with capoeira, often practiced by the same communities and integrated into the same social events."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Stand in a circle",
-    "Hold one stick in each hand",
-    "Strike own sticks together on beats 1, 2, and 3",
-    "Strike partner's right-hand stick on beat 4"
-   ],
-   "rhythm": "4/4 time with a strong emphasis on the fourth beat",
-   "formation": "Roda (circle)",
-   "level_notes": "Beginners should focus on the four-beat rhythm with wooden sticks before attempting machetes."
   },
   "claims": [
    {
@@ -227,24 +206,6 @@
    "reference_recordings": [],
    "sound_description": "A driving, percussive sound dominated by the deep resonance of atabaque drums, punctuated by the sharp, rhythmic clacking of wooden sticks."
   },
-  "movement_profile": {
-   "posture": "Athletic and alert",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Arms move rhythmically to strike sticks",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Roda (circle)",
-   "partnering": "Pairs enter the circle to simulate combat",
-   "tempo_feel": "Rhythmic and energetic",
-   "signature_moves": [
-    {
-     "name": "Mock combat",
-     "description": "Striking partner's sticks on the fourth beat of the rhythm"
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "Machetes should only be used by very experienced practitioners due to danger."
-  },
   "episode_brief": {
    "title_hook": "The Rhythm of the Sticks",
    "logline": "Discover the Afro-Brazilian dance that turns combat into a rhythmic conversation.",
@@ -255,23 +216,11 @@
     "The role of the atabaque",
     "Advanced machete demonstration"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the 4-beat stick pattern",
-     "drills": [
-      "Rhythmic tapping",
-      "Partner coordination",
-      "Call-and-response practice"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Sisal skirts",
     "Wooden sticks (grimas)",
     "Atabaque drums"
    ],
-   "instructor_persona": "A capoeira practitioner with knowledge of Bahian folklore",
    "music_cue": "Atabaque percussion ensemble"
   },
   "connections": [
@@ -284,28 +233,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the stick-striking pattern while seated in a circle",
-    "standing_version": "Perform without jumps or rapid footwork",
-    "tempo_and_range": "Reduced tempo",
-    "counts": "4-beat cycle",
-    "avoid": [
-     "rapid balance shifts",
-     "machetes"
-    ]
-   },
-   "children": {
-    "game_version": "Use rhythm sticks to play the 4-beat pattern as a group game",
-    "duration_minutes": "10-15 minutes",
-    "counts": "4-beat cycle",
-    "avoid": [
-     "machetes",
-     "intense combat simulation"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Dance and Be Fit: Brazilian Body with Kimberly Miguel Mullen (2008) [DVD]",
@@ -322,259 +249,28 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
    "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "3zfQ6lOeXOI",
-   "url": "https://www.youtube.com/watch?v=3zfQ6lOeXOI",
-   "title": "Learn Simple Brazilian Warrior Dance Steps In 5 Min | Maculele | Cardio Dance",
-   "channel": "Hip Shake Fitness",
-   "analysed_on": "2026-12-17",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:04",
-     "seconds": 4,
-     "segment": "intro",
-     "note": "The teacher introduces herself and the dance style."
-    },
-    {
-     "t": "0:27",
-     "seconds": 27,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the basic Maculelê step."
-    },
-    {
-     "t": "0:38",
-     "seconds": 38,
-     "segment": "other",
-     "note": "The teacher and assistants turn around to show the back view."
-    },
-    {
-     "t": "0:44",
-     "seconds": 44,
-     "segment": "slow_practice",
-     "note": "The teacher practices the basic step slowly with the drummer."
-    },
-    {
-     "t": "1:37",
-     "seconds": 97,
-     "segment": "breakdown",
-     "note": "The teacher introduces the inside turn variation."
-    },
-    {
-     "t": "2:04",
-     "seconds": 124,
-     "segment": "follow_along",
-     "note": "The group practices the inside turn variation."
-    },
-    {
-     "t": "3:07",
-     "seconds": 187,
-     "segment": "breakdown",
-     "note": "The teacher introduces the around the world variation."
-    },
-    {
-     "t": "3:33",
-     "seconds": 213,
-     "segment": "follow_along",
-     "note": "The group practices the around the world variation."
-    },
-    {
-     "t": "4:39",
-     "seconds": 279,
-     "segment": "breakdown",
-     "note": "The teacher introduces the double strike variation."
-    },
-    {
-     "t": "5:01",
-     "seconds": 301,
-     "segment": "follow_along",
-     "note": "The group practices the double strike variation."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic Maculelê step",
-     "counts": "1-2",
-     "description": "Step forward with left, mark with right, then step back."
-    },
-    {
-     "name": "Inside turn",
-     "counts": "1-2",
-     "description": "Perform two basic steps forward, then hit to the left across the body, turn, and hit to the right."
-    },
-    {
-     "name": "Around the world",
-     "counts": "1-2",
-     "description": "Step forward, then move laterally while striking up, down, down, up, up, down, down."
-    },
-    {
-     "name": "Double strike",
-     "counts": "1-2",
-     "description": "Step forward, then strike forward, down, back, up, across."
-    }
-   ],
-   "cues": [
-    "Keep your knees bent",
-    "Your core engaged",
-    "A smile on your face",
-    "Keep the arms up"
-   ],
-   "images": [
-    "harnessing our inner warrior"
-   ],
-   "common_mistakes": [
-    "not bending knees enough"
-   ],
-   "safety": [
-    "consult your physician before starting",
-    "if you have a knee, shoulder or spinal injury you should not undertake this workout",
-    "if at any time during this workout you feel discomfort, light-headed or nauseous you should immediately stop exercising and consult a physician or dial 911"
-   ],
-   "teacher_style": "The teacher is energetic and encouraging, frequently reminding students to smile and maintain good posture. She breaks down movements into simple, repetitive segments, often demonstrating from both the front and back to ensure clarity.",
-   "distinctive_method": "The teacher uses a live drummer to provide the rhythm for the dance, which is a traditional element of Maculelê.",
-   "what_works": [
-    "The teacher uses clear, repetitive verbal cues and demonstrates each step from multiple angles.",
-    "The use of a live drummer helps students understand the rhythm."
-   ],
-   "what_hinders": [
-    "The fast pace of the music might be challenging for absolute beginners to keep up with initially."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher introduces herself and the dance style.",
-     "viewpoint": "front, not mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 27,
-     "end_s": 37,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the basic Maculelê step.",
-     "viewpoint": "front, not mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 38,
-     "end_s": 43,
-     "topic": "teaching",
-     "observation": "The teacher and assistants turn around to show the back view.",
-     "viewpoint": "back, not mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 44,
-     "end_s": 50,
-     "topic": "movement",
-     "observation": "The teacher practices the basic step slowly with the drummer.",
-     "viewpoint": "back, not mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 137,
-     "end_s": 145,
-     "topic": "teaching",
-     "observation": "The teacher introduces the inside turn variation.",
-     "viewpoint": "front, not mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 204,
-     "end_s": 210,
-     "topic": "movement",
-     "observation": "The group practices the inside turn variation.",
-     "viewpoint": "front, not mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "-mw5X0vCAFU",
-   "url": "https://www.youtube.com/watch?v=-mw5X0vCAFU",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "a public performance in a large hall with an audience",
-    "dancers": "a group of 7 dancers, 3 women and 4 men",
-    "formation_and_space": "the group enters in a line, then forms a circle, and finally a line facing the audience",
-    "posture": "upright torso, knees slightly bent, weight shifting from side to side",
-    "footwork": "a rhythmic stepping pattern with weight shifting from one foot to the other, often with a slight hop or skip",
-    "arms_and_hands": "each dancer holds two wooden sticks, which they strike together or against their partners' sticks in time with the music",
-    "hips_and_torso": "some hip and torso movement, but mostly still",
-    "partnering": "dancers strike their sticks against their partners' sticks in a coordinated manner",
-    "levels_jumps_turns": "some jumps and turns, and some floor work where dancers crouch or kneel",
-    "costume_and_props": "dancers wear grass skirts and some have body paint; they each hold two wooden sticks",
-    "cannot_infer": "the exact weight transfer and fast footwork are difficult to see due to the speed of the dance and the camera distance",
-    "music_heard": {
-     "instruments": [
-      "atabaque",
-      "agogo"
-     ],
-     "vocals": "call and response",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 33,
-      "end_s": 37,
-      "what": "dancers strike their sticks together in a coordinated rhythmic pattern while moving in a circle"
-     },
-     {
-      "start_s": 118,
-      "end_s": 122,
-      "what": "dancers perform a series of jumps and turns while striking their sticks together"
-     },
-     {
-      "start_s": 137,
-      "end_s": 141,
-      "what": "dancers form a line and perform a synchronized stepping pattern while striking their sticks together"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/maculele.json"
  },
- "fingerprint": "b26b94f1c5e8c371",
- "updated": "2026-12-18"
+ "fingerprint": "80e07b751b5c8235",
+ "updated": "2026-12-22"
 }

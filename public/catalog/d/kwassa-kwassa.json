@@ -45,8 +45,7 @@
     "youtube_id": "WpVTHiVUUZg",
     "role": "hero",
     "title": "Nostalgie - Leçon de danse kwasa kwasa",
-    "channel": "NalelaMiziki",
-    "viral_score": 0
+    "channel": "NalelaMiziki"
    }
   ],
   "lat": -4.32,
@@ -98,10 +97,6 @@
     "title": "FRANCE DELEGATION LEARNING KWASA KWASA DANCE IN NAMIBIA",
     "channel": "Hans Gariseb",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -109,10 +104,6 @@
     "title": "Kwassa Kwassa dance energizer before starting the class",
     "channel": "Ariel Casimero Grijaldo Jr.",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -134,15 +125,10 @@
    "lineage": "Kwassa kwassa is a descendant of Congolese rumba and a precursor to the more aggressive Ndombolo style that emerged in the 1990s."
   },
   "teaching": {
-   "basic_steps": [
-    "Establish a rhythmic back-and-forth sway in the hips",
-    "Bring hands up to waist level",
-    "Move hands in synchronization with the hip sway, following the pelvic motion",
-    "Increase tempo to match the soukous 'seben' (fast section)"
-   ],
    "rhythm": "Fast, jerky, and highly rhythmic",
    "formation": "Solo or synchronized group",
-   "level_notes": "Focus on the 'gearshift' mechanical feel of the hips."
+   "level_notes": "Focus on the 'gearshift' mechanical feel of the hips.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -252,32 +238,6 @@
     "The spread of the dance across Africa, breaking the 'one band, one dance' tradition.",
     "The linguistic shift: showing the rocking 'kwassa-kwassa' boats in the Comoros."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Isolate the hips",
-     "drills": [
-      "Practice a rhythmic back-and-forth pelvic tilt",
-      "Maintain a steady 4/4 pulse"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Add the hands",
-     "drills": [
-      "Place hands near the hips",
-      "Coordinate hand movement to track the hip sway exactly"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "The Gearshift Feel",
-     "drills": [
-      "Increase tempo to 'saccadée' (jerky) speed",
-      "Apply the movement to a fast soukous seben track"
-     ]
-    }
-   ],
    "visual_motifs": [
     "A manual car gearshift",
     "Brightly lit 1980s television sets",
@@ -334,8 +294,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -345,6 +305,10 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -561,6 +525,6 @@
   "polished": false,
   "file": "episodes/kwassa-kwassa.json"
  },
- "fingerprint": "fa6ab7f698d14c82",
- "updated": "2026-12-17"
+ "fingerprint": "6c48ca49606b0ae7",
+ "updated": "2026-12-22"
 }

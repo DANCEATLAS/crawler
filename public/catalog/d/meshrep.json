@@ -120,12 +120,10 @@
    "lineage": "Meshrep connects ancient agricultural celebrations and early shamanic ritual dances found in cave art to the broader classical Uyghur muqam heritage. In the late twentieth and early twenty-first centuries, the lineage fragmented into diaspora practices in Kazakhstan, grassroots informal courts, and state-organized performances aimed at tourists."
   },
   "teaching": {
-   "basic_steps": [
-    "technique not described in sources"
-   ],
    "rhythm": "Progressively accelerating tempo within Uyghur muqam melodies",
    "formation": "Whirling circle dance within a communal room or courtyard",
-   "level_notes": "Participants compete in endurance whirling; beginner technical breakdown is not described in sources."
+   "level_notes": "Participants compete in endurance whirling; beginner technical breakdown is not described in sources.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -251,35 +249,6 @@
     "The tempo accelerates: dancers step into the open center, launching into synchronized whirling circle figures.",
     "Dancers spin continuously as the dutar quickens, turning the floor into an endurance contest sustained into the late night."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Introduce communal circle alignment and listening to the dutar tempo",
-     "drills": [
-      "Establish circular orientation maintaining awareness of seated elders and musicians",
-      "Identify the accelerating pulse of live or recorded dutar muqam rhythms",
-      "Practice steady-pace walking around the circle following musical cues"
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Develop basic rotational spinning while maintaining balance",
-     "drills": [
-      "Execute rotational weight shifts on the spot without losing balance",
-      "Synchronize continuous rotation with progressive accelerations in meter",
-      "Transition smoothly between stationary listening and active entry into the spinning area"
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Sustain competitive endurance whirling within a communal setting",
-     "drills": [
-      "Execute sustained whirling for extended musical phrases without breaking circular path",
-      "Adapt spin speed dynamically to abrupt tempo increases from the dutar",
-      "Conclude the whirl cleanly on cue when the musical phrase completes"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Woven carpets spread out across courtyards with participants arranged by seniority",
     "Two-stringed wooden dutar being plucked with rapid finger movements",
@@ -318,8 +287,8 @@
   "qc_score": 9.15
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -327,16 +296,23 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -401,6 +377,6 @@
   "polished": false,
   "file": "episodes/meshrep.json"
  },
- "fingerprint": "668f325cc216dd50",
- "updated": "2026-12-18"
+ "fingerprint": "e020ba218efcae4c",
+ "updated": "2026-12-22"
 }

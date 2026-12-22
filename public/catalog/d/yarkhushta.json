@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yarkhushta",
  "name": "Yarkhushta",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AM"
@@ -45,8 +45,7 @@
     "youtube_id": "d45n1oh511c",
     "role": "hero",
     "title": "Մարաթուկ - Եարխուշտա",
-    "channel": "Էդգար Կարսեցի",
-    "viral_score": 0
+    "channel": "Էդգար Կարսեցի"
    }
   ],
   "image_significance": {
@@ -176,6 +175,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -184,19 +186,6 @@
     "not_talking_head"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "cZg93ZLGbAY",
-    "title": "YARKHUSHTA - ЯРХУШТА - ՅԱՐԽՈՒՇՏԱ (DANCE LESSON) [russian, english, french subtitles]",
-    "channel": "Tigran Madoyan",
-    "level": "general",
-    "pos": 1,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "kochari",
    "berd"
@@ -212,17 +201,6 @@
    "notable_figures": "Key figures in the documentation and preservation of Yarkhushta include ethnographer Srbuhi Lisitsian, who recorded it in Ashnak in 1932; choreographer Vahram Aristakesian, who staged it in 1957; Gevorg Emin, who wrote the 1975 poem 'Dance of Sassoun'; and Gagik Ginosyan, founder of the Karin Traditional Song and Dance Group, director of the 2004 documentary 'Yarkhushta', and initiator of the 2017 project to teach martial dances to the Armed Forces of Armenia.",
    "regional_variants": "Technique not described in sources.",
    "lineage": "Belongs to the broader category of Armenian clap dances (tsap-parer) and traditional martial dances of historical Sasun."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Form two equal facing rows of dancers.",
-    "Advance rapidly toward the opposite line in rhythmic cadence.",
-    "Vigorously clap open palms against the palms of the opposing dancer (one-handed or two-handed).",
-    "Retreat back to formation maintaining the drum beat."
-   ],
-   "rhythm": "Driven by loud double-headed bass drum strokes using stick and mallet.",
-   "formation": "Two opposing lines or facing pairs.",
-   "level_notes": "Requires physical coordination, explosive forward acceleration, and precise clapping contact."
   },
   "claims": [
    {
@@ -356,28 +334,6 @@
    "reference_recordings": [],
    "sound_description": "High-frequency dual hornpipes (zurna or pku) play sustained continuous lines over loud, deep, double-headed bass drums struck simultaneously with a mallet and stick."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "Rapid forward approach toward opposing dancers followed by coordinated retreat.",
-   "arms_and_hands": "One-handed or two-handed vigorous striking of open palms against opposing dancers' palms.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Two facing rows of dancers in paired alignment advancing and receding across a shared axis.",
-   "partnering": "Facing pairs engaging in mock combat hand striking.",
-   "tempo_feel": "Adrenaline-driven, energetic, and rhythmic.",
-   "signature_moves": [
-    {
-     "name": "One-handed clap",
-     "description": "One dancer advances as attacker striking one palm while the opposing dancer acts as defender."
-    },
-    {
-     "name": "Two-handed clap",
-     "description": "Both opposing dancers advance simultaneously to strike both palms together in mid-air."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "Clashing Palms of Sasun",
    "logline": "Explore Yarkhushta, the ancient Armenian warrior clap dance that transforms battle prep into high-energy rhythmic combat.",
@@ -388,38 +344,11 @@
     "Show how dancers coordinate rapid forward rushes to hit open palms without losing drum rhythm.",
     "Highlight the modern integration of Yarkhushta into military training and participatory folk festivals."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master facing alignment and static two-handed palm claps to drum cues.",
-     "drills": [
-      "Practice drum-synced palm striking with a partner.",
-      "Execute one-handed attack/defend palm contacts."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Coordinate forward advancing steps with dynamic palm strikes.",
-     "drills": [
-      "Practice rapid forward step-approach in two lines.",
-      "Time palm strikes on the accent of the bass drum stick-and-mallet hit."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform full line transitions maintaining continuous speed and energy.",
-     "drills": [
-      "Execute full sequence with live zurna and bass drum accompaniment.",
-      "Maintain high physical intensity and rapid line retreats."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Two rows of men charging forward with outstretched arms.",
     "Slow-motion impact of open palms meeting in mid-air.",
     "Close-up of double-headed bass drum being struck with mallet and stick simultaneously."
    ],
-   "instructor_persona": "Commanding, grounded, focused on rhythm, shared energy, and precision combat dynamic.",
    "music_cue": "Loud dual zurna melodies backed by heavy dual-stroke bass drum cadence."
   },
   "connections": [
@@ -432,237 +361,31 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Participants sit facing each other in two rows and execute one-handed and two-handed palm claps on drum beats without forward stepping.",
-    "standing_version": "Perform static step-touch in facing lines without rapid forward rushing, striking palms at close range.",
-    "tempo_and_range": "Reduce approach speed and palm impact force.",
-    "counts": "Clap on counts 1 and 3 of every 4-beat cycle.",
-    "avoid": [
-     "Rapid forward acceleration",
-     "Hard hand impacts",
-     "Sudden direction changes"
-    ]
-   },
-   "children": {
-    "game_version": "Organize into two teams acting as 'attackers' and 'defenders' taking turns advancing to touch palms on signal.",
-    "duration_minutes": "10",
-    "counts": "Advance 4 steps, clap on count 5, retreat 4 steps.",
-    "avoid": [
-     "Overly aggressive hand slaps",
-     "Colliding into partners during advance"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-17T16:04:36Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "cZg93ZLGbAY",
-   "url": "https://www.youtube.com/watch?v=cZg93ZLGbAY",
-   "title": "YARKHUSHTA - ЯРХУШТА - ՅԱՐԽՈՒՇՏԱ (DANCE LESSON) [russian, english, french subtitles]",
-   "channel": "Tigran Madoyan",
-   "analysed_on": "2026-12-17",
-   "level": "beginner",
-   "language": "Armenian",
-   "counting_scheme": "1-2-3-4",
-   "parts": [
-    {
-     "t": "0:07",
-     "seconds": 7,
-     "segment": "intro",
-     "note": "The teacher introduces the dance and its cultural significance."
-    },
-    {
-     "t": "0:28",
-     "seconds": 28,
-     "segment": "context",
-     "note": "The teacher explains the etymology of the word 'Yarkhushta'."
-    },
-    {
-     "t": "0:56",
-     "seconds": 56,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates the basic steps of the dance."
-    },
-    {
-     "t": "1:07",
-     "seconds": 67,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the first movement of the dance."
-    },
-    {
-     "t": "1:30",
-     "seconds": 90,
-     "segment": "breakdown",
-     "note": "The teacher explains the second movement of the dance."
-    },
-    {
-     "t": "4:21",
-     "seconds": 261,
-     "segment": "breakdown",
-     "note": "The teacher explains the second part of the dance."
-    },
-    {
-     "t": "6:17",
-     "seconds": 377,
-     "segment": "recap",
-     "note": "The teacher summarizes the steps taught in the lesson."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic step",
-     "counts": "1-2-3-4",
-     "description": "A simple step forward and back."
-    },
-    {
-     "name": "Clapping step",
-     "counts": "1-2-3-4",
-     "description": "A step forward with a clap."
-    }
-   ],
-   "cues": [
-    "Right foot up, left foot jump",
-    "Left foot jump, right foot forward",
-    "Right foot, left foot, right foot"
-   ],
-   "images": [
-    "The dance is like a conversation between two people.",
-    "The dance is like a battle between two people."
-   ],
-   "common_mistakes": [
-    "Not keeping the rhythm",
-    "Not keeping the correct posture"
-   ],
-   "safety": [
-    "Keep your back straight",
-    "Keep your knees slightly bent"
-   ],
-   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on the cultural context and the mechanics of the dance. He uses a combination of verbal explanations, demonstrations, and counting to guide the learner through the movements.",
-   "distinctive_method": "The teacher uses a combination of verbal explanations, demonstrations, and counting to guide the learner through the movements.",
-   "what_works": [
-    "The teacher's clear explanations and demonstrations.",
-    "The use of counting to guide the learner."
-   ],
-   "what_hinders": [
-    "The lack of music in the lesson."
-   ],
-   "evidence": [
-    {
-     "start_s": 1,
-     "end_s": 5,
-     "topic": "movement",
-     "observation": "Two men are dancing and clapping their hands.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 107,
-     "end_s": 115,
-     "topic": "teaching",
-     "observation": "The teacher is demonstrating the first step of the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 130,
-     "end_s": 135,
-     "topic": "teaching",
-     "observation": "The teacher is explaining the second step of the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 421,
-     "end_s": 425,
-     "topic": "teaching",
-     "observation": "The teacher is explaining the second part of the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "cZg93ZLGbAY",
-   "url": "https://www.youtube.com/watch?v=cZg93ZLGbAY",
-   "analysed_on": "2026-12-06",
-   "observation": {
-    "setting": "indoor studio with a plain white wall and light wood flooring, interspersed with short archival/illustration clips and outdoor mountainous landscape footage",
-    "dancers": "one adult male instructor seen demonstrating solo in the studio; archival footage shows groups of men dancing",
-    "formation_and_space": "solo demonstrator facing forward in a practice room; archival cuts show pairs facing each other outdoors",
-    "posture": "upright torso with slightly bent knees and weight shifting between feet",
-    "footwork": "stepping sequences involving hops, heel touches, and knee lifts on the beat, demonstrated step-by-step",
-    "arms_and_hands": "hands on hips, arms swinging naturally, or raised overhead with simulated claps in cutaways",
-    "hips_and_torso": "minimal torso movement, slight leaning and weight shifts accompanying footwork",
-    "partnering": "none in the solo demonstration; archival clips show pairs facing each other",
-    "levels_jumps_turns": "low-level hopping and stepping, no major floor work or complex turns",
-    "costume_and_props": "instructor wears a casual beige t-shirt, blue jeans, and dark shoes; archival figures wear traditional vests and headwear",
-    "cannot_infer": "exact synchronization of pair claps and full group formation dynamics as most of the video features a single instructor explaining steps",
-    "music_heard": {
-     "instruments": [
-      "zurna",
-      "davul"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 115,
-      "end_s": 127,
-      "what": "stepping sequence with alternating hops and heel touches while hands remain on hips"
-     },
-     {
-      "start_s": 236,
-      "end_s": 250,
-      "what": "rhythmic marching steps with alternating foot extensions and knee lifts"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 5,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/yarkhushta.json"
  },
- "fingerprint": "a610183752fec276",
- "updated": "2026-12-18"
+ "fingerprint": "5bbce4e8f257beee",
+ "updated": "2026-12-22"
 }

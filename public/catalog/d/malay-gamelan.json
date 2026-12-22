@@ -173,15 +173,10 @@
    "lineage": "It is a subclass of the wider Southeast Asian gamelan family and Malay classical music. It is directly descended from the court traditions of Johor-Riau and Riau-Lingga, with specific developments occurring in the Pahang and Terengganu royal lines."
   },
   "teaching": {
-   "basic_steps": [
-    "Controlled walking with slight knee flexion",
-    "Stylized hand positioning (not described in detail in sources)",
-    "Synchronized head movements following the gong strikes",
-    "Prop manipulation (fans or scarves) for specific repertoire pieces"
-   ],
    "rhythm": "Interlocking percussion patterns led by the keromong and anchored by the gong",
    "formation": "Group of female dancers, often in linear or geometric patterns within a palace hall",
-   "level_notes": "Requires high levels of control and grace; historically required years of palace training."
+   "level_notes": "Requires high levels of control and grace; historically required years of palace training.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -387,17 +382,6 @@
     "The 1960s rediscovery and the first public performance after the revival.",
     "A modern performance at a Malaysian university showing the tradition's survival."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the basic courtly posture",
-     "drills": [
-      "Standing with slight knee bend and upright spine",
-      "Slow, controlled walking to the beat of the gong",
-      "Basic hand placement at waist level"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Golden metallophones reflecting palace lights",
     "Intricate silk costumes and traditional headdresses",
@@ -450,18 +434,25 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -520,6 +511,6 @@
   "polished": false,
   "file": "episodes/malay-gamelan.json"
  },
- "fingerprint": "604dc5de421f89fa",
- "updated": "2026-12-16"
+ "fingerprint": "7469fdd172f08166",
+ "updated": "2026-12-22"
 }

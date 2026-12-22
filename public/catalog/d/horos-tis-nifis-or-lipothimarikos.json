@@ -262,8 +262,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -271,13 +271,14 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
-  "via": {
-   "study_video": "performance"
-  },
   "ritual_context": true
  },
  "performances": [
@@ -341,6 +342,6 @@
   "polished": false,
   "file": "episodes/horos-tis-nifis-or-lipothimarikos.json"
  },
- "fingerprint": "2c0ce652e4700898",
- "updated": "2026-12-16"
+ "fingerprint": "96736ed50ab5f715",
+ "updated": "2026-12-22"
 }

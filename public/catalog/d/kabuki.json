@@ -51,8 +51,7 @@
     "youtube_id": "EgzLYlKSBrE",
     "role": "hero",
     "title": "Faubion Bowers et al. on Kabuki",
-    "channel": "noochinator2",
-    "viral_score": 0
+    "channel": "noochinator2"
    }
   ],
   "image_significance": {
@@ -193,10 +192,6 @@
     "title": "【Geisha Dance】Tutorial An Actor acts Female role | Japanese classic Kabuki.Demon Slayer",
     "channel": "侍俳優 新井敬太",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -217,13 +212,10 @@
    "lineage": "Kabuki evolved from early dance dramas, influenced by Noh and Kyogen, and developed in parallel with Bunraku puppet theatre."
   },
   "teaching": {
-   "basic_steps": [
-    "Mie pose: striking a frozen, dramatic posture",
-    "Hanamichi walk: stylized movement along the footbridge"
-   ],
    "rhythm": "not described in sources",
    "formation": "Stage with hanamichi extending into the audience",
-   "level_notes": "Technique requires years of training in family-based schools."
+   "level_notes": "Technique requires years of training in family-based schools.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -412,16 +404,6 @@
     "The role of the hanamichi in connecting actors to the audience.",
     "Modern-day preservation and the role of onnagata."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the mie pose",
-     "drills": [
-      "Observation of historical mie prints",
-      "Mimicking basic hand gestures"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Kumadori makeup",
     "Hanamichi walkway",
@@ -492,7 +474,7 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 11,
   "of": 15,
   "missing": [
@@ -641,6 +623,6 @@
   "polished": false,
   "file": "episodes/kabuki.json"
  },
- "fingerprint": "e6ee4f1b2c08d7b6",
- "updated": "2026-12-17"
+ "fingerprint": "3c4f8b9a7913d332",
+ "updated": "2026-12-22"
 }

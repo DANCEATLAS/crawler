@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "najdi-ardah",
  "name": "Najdi Ardah",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "SA"
@@ -75,6 +75,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -101,17 +104,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "While Najdi Ardah is the most common, other distinct variants exist in the southern regions of Najran, Asir, and Jizan.",
    "lineage": "Part of the broader Arabian Peninsula 'ardah' tradition."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Stand in a row facing another row of participants.",
-    "Sway the body rhythmically from front to back.",
-    "Lift the sword from top to bottom in time with the rhythm.",
-    "Repeat the chanted verses as a refrain."
-   ],
-   "rhythm": "Drum-led rhythmic patterns with alternating large and small drum strikes.",
-   "formation": "Two opposing rows of men with an open space in the middle.",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -200,24 +192,6 @@
    "reference_recordings": [],
    "sound_description": "A combination of deep, resonant drum beats followed by higher-pitched percussion, overlaid with the rhythmic chanting of poetry."
   },
-  "movement_profile": {
-   "posture": "Upright, standing in rows.",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Swinging swords from top to bottom; only one hand is used to incline the sword.",
-   "hips_and_torso": "Swaying from front to back.",
-   "formation_and_space": "Two rows of men facing each other with an open space in the center.",
-   "partnering": "Group-based, not individual partnering.",
-   "tempo_feel": "Rhythmic and synchronized.",
-   "signature_moves": [
-    {
-     "name": "Sword lift",
-     "description": "Lifting the sword from top to bottom in rhythm."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Sword and the Verse: Saudi Arabia's Najdi Ardah",
    "logline": "Discover the history and movement of the Najdi Ardah, a dance that transformed from a battlefield ritual into a national symbol of unity.",
@@ -229,23 +203,12 @@
     "The formation of the two rows and the significance of the sword movements.",
     "The UNESCO recognition and the dance's role in modern Saudi society."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn the basic rhythmic sway.",
-     "drills": [
-      "Practice standing in a line.",
-      "Swaying forward and backward to a steady beat."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Traditional Saudi attire",
     "Light swords",
     "Two opposing rows of dancers",
     "Drums"
    ],
-   "instructor_persona": "A cultural historian or traditional practitioner.",
    "music_cue": "Rhythmic drumming and group chanting."
   },
   "connections": [
@@ -258,103 +221,27 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the rhythmic sway and arm movements while seated.",
-    "standing_version": "Perform the sway with support if needed.",
-    "tempo_and_range": "Reduced tempo to ensure comfort.",
-    "counts": "Simplified to a 4-count sway.",
-    "avoid": [
-     "Rapid movements",
-     "Heavy swords"
-    ]
-   },
-   "children": {
-    "game_version": "Use wooden sticks instead of swords to practice the rhythm.",
-    "duration_minutes": "5-10 minutes.",
-    "counts": "Simplified 4-count rhythm.",
-    "avoid": [
-     "Real swords"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-03T18:14:27Z",
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
-  },
-  "ritual_context": true
- },
- "performances": [
-  {
-   "youtube_id": "LbbNhRabztI",
-   "url": "https://www.youtube.com/watch?v=LbbNhRabztI",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "indoor cultural restaurant or heritage pavilion with decorated walls, tables, and patrons",
-    "dancers": "group of about 8 men, all wearing traditional Saudi dress",
-    "formation_and_space": "line or semi-circle facing outwards/forward",
-    "posture": "upright torso, knees slightly soft as they sway",
-    "footwork": "small side-to-side steps or shifting weight from foot to foot on the beat; lower body mostly obscured by tables and perspective",
-    "arms_and_hands": "holding swords and rifles upright or slanted, lifting and lowering them rhythmically",
-    "hips_and_torso": "slight swaying of the torso from front to back",
-    "partnering": "none",
-    "levels_jumps_turns": "standing level, no jumps or turns visible",
-    "costume_and_props": "white thobes, traditional headdresses, carrying swords and long rifles",
-    "cannot_infer": "footwork details below waist level are partially occluded by furniture and people",
-    "music_heard": {
-     "instruments": [
-      "drum"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 5,
-      "end_s": 15,
-      "what": "men holding swords and rifles vertical while swaying and chanting in unison"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
+   "rhythm": "performance"
   }
- ],
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 8,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/najdi-ardah.json"
  },
- "fingerprint": "a9a2764041a24a52",
- "updated": "2026-12-02"
+ "fingerprint": "d42a0a98fd51d1bb",
+ "updated": "2026-12-22"
 }

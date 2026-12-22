@@ -300,8 +300,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -311,11 +311,14 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "arms": "performance",
-   "study_video": "performance"
+   "arms": "performance"
   }
  },
  "performances": [
@@ -380,6 +383,6 @@
   "polished": false,
   "file": "episodes/barynya.json"
  },
- "fingerprint": "d00c7d489b92b30d",
- "updated": "2026-12-13"
+ "fingerprint": "ba1b9417b46c6e63",
+ "updated": "2026-12-22"
 }

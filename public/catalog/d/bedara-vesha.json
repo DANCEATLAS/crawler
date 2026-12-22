@@ -60,8 +60,8 @@
   ]
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -71,14 +71,21 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -133,6 +140,6 @@
    }
   }
  ],
- "fingerprint": "40fa319708d30eee",
- "updated": "2026-12-19"
+ "fingerprint": "1bc4dde69b57a39d",
+ "updated": "2026-12-22"
 }

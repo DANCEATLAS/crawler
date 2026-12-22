@@ -134,10 +134,6 @@
     "title": "Tutorial Tarian Likok Pulo Aceh STTC || Part I",
     "channel": "Ronald Zumar",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -145,10 +141,6 @@
     "title": "1/9 Tutorial Tari Likok Pulo - Saleum 1 & 2 (Mirror)",
     "channel": "Rampoe UGM",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -156,10 +148,6 @@
     "title": "Panduan Belajar Tari Aceh | Tari Likok Pulo",
     "channel": "Java Dwipantara",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -167,10 +155,6 @@
     "title": "7/9 Tutorial Tari Likok Pulo -  Hai Laot Sah (Mirror)",
     "channel": "Rampoe UGM",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -192,14 +176,10 @@
    "lineage": "Traditional dance originating from Aceh, Indonesia."
   },
   "teaching": {
-   "basic_steps": [
-    "Sitting cross-legged in a line shoulder to shoulder",
-    "Functioning hands together forwards, to the left or right side, up",
-    "Performing circular hand movements from front to back"
-   ],
    "rhythm": "tempo slow to fast",
    "formation": "sitting cross-legged, in line, or shoulder to shoulder with a Cèh in the middle and Rapa'i players on the back or sides",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -370,17 +350,6 @@
     "The integration of Rapa'i drum accompaniment",
     "Executing upper body and hand uniformity from slow to fast tempo"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Learn the seated cross-legged formation and basic hand movements",
-     "drills": [
-      "Sitting cross-legged in a straight line shoulder to shoulder",
-      "Practicing forward and backward hand extensions",
-      "Executing circular hand motions from front to back"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Seated line of performers shoulder to shoulder",
     "Central Cèh directing the ensemble",
@@ -419,7 +388,7 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -432,6 +401,7 @@
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -960,6 +930,6 @@
   "polished": false,
   "file": "episodes/likok-pulo.json"
  },
- "fingerprint": "9362733e5bfade06",
- "updated": "2026-12-12"
+ "fingerprint": "33bbf3e41be3c8d2",
+ "updated": "2026-12-22"
 }

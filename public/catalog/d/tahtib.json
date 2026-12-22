@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tahtib",
  "name": "Tahtib (Tahteeb)",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "EG"
@@ -84,6 +84,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -92,30 +95,6 @@
     "hd"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "BFxLhyfLrJ4",
-    "title": "تعلم لعب العصاية  او التحطيب والدفاع عن النفس",
-    "channel": "المزرعة رقم واحد Number one Farm",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "I_1hvGbcuEA",
-    "title": "تعلم لعب العصا والتحطيب ٢٠٢١والدفاع عن النفس والتحطيب  مع الحاج شعبان",
-    "channel": " الحاج شعبان البدرى ثابت ",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "saidi",
    "belly-dance"
@@ -131,16 +110,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Upper Egypt traditional festive tahtib, Modern Tahtib (codified, mixed-gender, athletic variant), and the women's ra's el assaya (cane dance) incorporated into cabaret and Raqs sharqi.",
    "lineage": "Rooted in pharaonic military training and ancestral to the women's ra's el assaya cane dance and regional stick games."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Flailing the four-foot stick (asa) in large figure-eight patterns across the body",
-    "Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
-    "Attacking or defending in alternate turns with precise control to avoid striking the partner"
-   ],
-   "rhythm": "Driven by the tabl drum's deep dum and staccato taks",
-   "formation": "Two opposing adversaries facing each other in an open arena",
-   "level_notes": "Requires high physical control and defensive mastery; modern tahtib adds graded technical tashkilas."
   },
   "claims": [
    {
@@ -228,28 +197,6 @@
    "reference_recordings": [],
    "sound_description": "The music is anchored by the tabl bass drum, where the right hand drives a deep dum heartbeat using a heavy hooked stick while the left hand taps rapid-fire staccato taks with a twig switch, accompanied by the piercing melody of the mizmar folk oboe."
   },
-  "movement_profile": {
-   "posture": "Upright, combat-ready stance with intense focus and structural control",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Holding a four-foot wooden stick (asa, asaya, nabboot) with both hands, swinging and flailing in large figure-eight patterns",
-   "hips_and_torso": "Upper body engaged in parrying, blocking, and maintaining defensive guards",
-   "formation_and_space": "Two opposing participants facing each other in open village spaces or festive performance circles",
-   "partnering": "Non-violent mock combat exchange where one partner attacks and the other defends in strict turn",
-   "tempo_feel": "Fast and percussive, characterized by audible air displacement from rapid stick swings",
-   "signature_moves": [
-    {
-     "name": "Figure-eight swish",
-     "description": "Flailing the four-foot stick in large figure-eight patterns across the body with high speed"
-    },
-    {
-     "name": "Head protection guard",
-     "description": "Guarding the fragile head area while reaching toward the opponent's target zone"
-    }
-   ],
-   "levels_and_jumps": "Standing level combat and performance",
-   "difficulty": "advanced",
-   "what_to_avoid": "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)"
-  },
   "episode_brief": {
    "title_hook": "The Way of the Stick: Inside Egypt's Ancient Tahtib",
    "logline": "Explore the millennial evolution of tahtib from Old Kingdom military training to a vibrant festive stick-fighting dance in Upper Egypt.",
@@ -260,41 +207,11 @@
     "Examine the transition to modern tahtib with its codified tashkilas and mixed-gender training.",
     "Witness the female adaptation, ra's el assaya, performed with a lightweight hooked cane."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic stick grip and figure-eight air displacement",
-     "drills": [
-      "Hold the four-foot asa stick securely with both hands",
-      "Practice slow figure-eight motions across the body",
-      "Listen to the tabl rhythm to time stick movements"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Execute traditional greeting and alternating attack-defense turns",
-     "drills": [
-      "Perform the formal bow with the left hand to the forehead",
-      "Practice parrying and blocking imaginary strikes",
-      "Maintain safe distance from a partner without striking"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Master modern codified tashkilas and precise target control",
-     "drills": [
-      "Drill head-protection guards against incoming stick motions",
-      "Execute rapid-fire rhythmic striking sequences",
-      "Perform mixed-group drills under modern sporting rules"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Four-foot wooden asa sticks carving figure-eight patterns in dusty sunlight",
     "White galabiyyas and turbans worn by Upper Egyptian practitioners",
     "Close-ups of the tabl bass drum struck with a heavy hooked stick and twig switch"
    ],
-   "instructor_persona": "A grounded martial arts practitioner and folk dance custodian from Upper Egypt who emphasizes mutual respect, control, and historical heritage.",
    "music_cue": "Deep percussive dum beats on the tabl drum accompanied by the piercing melody of the mizmar."
   },
   "connections": [
@@ -312,303 +229,29 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane.",
-    "standing_version": "Supported standing stance using a light cane for gentle range-of-motion arm sweeps without footwork displacement.",
-    "tempo_and_range": "Reduced tempo, shortened range of motion, gentle upper-body engagement.",
-    "counts": "4/4 steady percussive counts matched to slow drumbeats.",
-    "avoid": [
-     "rapid twisting",
-     "overhead swinging with heavy sticks",
-     "unsupported balance challenges",
-     "knee strain"
-    ]
-   },
-   "children": {
-    "game_version": "A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs.",
-    "duration_minutes": "5",
-    "counts": "Simple 1-2 counts matching the tabl drum's dum-tak rhythm.",
-    "avoid": [
-     "hard contact",
-     "heavy wooden sticks",
-     "aggressive striking",
-     "complex footwork rules"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-06T19:28:01Z",
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "rhythm": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "BFxLhyfLrJ4",
-   "url": "https://www.youtube.com/watch?v=BFxLhyfLrJ4",
-   "title": "تعلم لعب العصاية  او التحطيب والدفاع عن النفس",
-   "channel": "المزرعة رقم واحد Number one Farm",
-   "analysed_on": "2026-12-11",
-   "level": "intermediate",
-   "language": "Arabic",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "breakdown",
-     "note": "Two men demonstrate stick interaction and positioning outdoors"
-    },
-    {
-     "t": "1:15",
-     "seconds": 75,
-     "segment": "follow_along",
-     "note": "Instructor gives ongoing verbal directions while partners exchange moves"
-    },
-    {
-     "t": "3:00",
-     "seconds": 180,
-     "segment": "other",
-     "note": "Partners rotate roles and continue stick exchange practice"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Stick Exchange",
-     "description": "Exchanging coordinated stick blocks and air displacements between partners"
-    }
-   ],
-   "cues": [
-    "بص الوسعاية",
-    "تعال",
-    "اضرب"
-   ],
-   "teacher_style": "The instructor demonstrates stick-fighting movements outdoors in an informal setting while conversing and joking with participants. He guides partners through exchanges of stick blocks and swings with encouragement and lighthearted commentary.",
-   "distinctive_method": "Informal peer sparring outdoors combined with verbal banter and encouragement rather than formal instruction.",
-   "what_works": [
-    "Real-time partner demonstration in an open space"
-   ],
-   "what_hinders": [
-    "Lack of structured step-by-step breakdown or verbal counting"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "Two men in traditional galabeyas holding long wooden sticks facing each other in an outdoor dirt courtyard",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "exact footwork details",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "I_1hvGbcuEA",
-   "url": "https://www.youtube.com/watch?v=I_1hvGbcuEA",
-   "title": "تعلم لعب العصا والتحطيب ٢٠٢١والدفاع عن النفس والتحطيب  مع الحاج شعبان",
-   "channel": " الحاج شعبان البدرى ثابت ",
-   "analysed_on": "2026-12-10",
-   "level": "beginner",
-   "language": "Arabic",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "The teacher and student demonstrate a short sequence of Tahtib."
-    },
-    {
-     "t": "0:27",
-     "seconds": 27,
-     "segment": "intro",
-     "note": "The teacher introduces the lesson and the topic of learning how to hold the stick correctly."
-    },
-    {
-     "t": "0:43",
-     "seconds": 43,
-     "segment": "breakdown",
-     "note": "The teacher explains the proper way to hold the stick, emphasizing leaving 2 cm at the end."
-    },
-    {
-     "t": "0:56",
-     "seconds": 56,
-     "segment": "slow_practice",
-     "note": "The teacher and student practice the movements slowly, with the teacher providing guidance."
-    },
-    {
-     "t": "2:06",
-     "seconds": 126,
-     "segment": "breakdown",
-     "note": "The teacher reiterates the importance of the correct grip and hand positioning."
-    },
-    {
-     "t": "2:36",
-     "seconds": 156,
-     "segment": "slow_practice",
-     "note": "The teacher and student continue practicing the movements, focusing on the correct technique."
-    },
-    {
-     "t": "7:25",
-     "seconds": 445,
-     "segment": "recap",
-     "note": "The teacher and student perform a final, slow-motion recap of the movements."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic grip",
-     "description": "Holding the stick with 2 cm of space at the end."
-    },
-    {
-     "name": "Basic movement",
-     "description": "Moving the stick in a controlled manner while keeping the hand in front."
-    }
-   ],
-   "cues": [
-    "Keep your hand in front",
-    "Leave 2 cm at the end",
-    "Stay steady"
-   ],
-   "common_mistakes": [
-    "Incorrect grip on the stick",
-    "Hand not positioned correctly in front"
-   ],
-   "safety": [
-    "The teacher emphasizes the importance of not striking and maintaining control to avoid injury."
-   ],
-   "teacher_style": "The teacher demonstrates the movements with a student, providing verbal instructions and corrections. He emphasizes the importance of proper technique and safety during the practice.",
-   "distinctive_method": "The teacher uses a combination of demonstration and verbal instruction, focusing on the importance of proper technique and safety.",
-   "what_works": [
-    "The teacher demonstrates the movements clearly and provides verbal instructions."
-   ],
-   "what_hinders": [
-    "The lack of a clear structure or counting system might make it difficult for some learners to follow."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "The teacher and student are kneeling and performing a series of stick movements, including blocking and striking motions.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 43,
-     "end_s": 53,
-     "topic": "teaching",
-     "observation": "The teacher is holding the stick and demonstrating the correct grip, pointing to the end of the stick.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 206,
-     "end_s": 216,
-     "topic": "teaching",
-     "observation": "The teacher is explaining the importance of the grip and demonstrating the movement of the stick.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 236,
-     "end_s": 246,
-     "topic": "movement",
-     "observation": "The teacher and student are standing and practicing the movements, with the teacher guiding the student.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "OMVHFduY_Eo",
-   "url": "https://www.youtube.com/watch?v=OMVHFduY_Eo",
-   "analysed_on": "2026-12-08",
-   "observation": {
-    "setting": "rural outdoor setting near fields and palm trees in Egypt, with musicians standing to the side watching and playing",
-    "dancers": "two adult men as main dancers, with a group of male musicians and onlookers standing nearby",
-    "formation_and_space": "two dancers moving around each other in an open space, approaching and circling",
-    "posture": "upright torso, knees slightly bent, dynamic weight shifts during movement and sparring",
-    "footwork": "quick stepping, turning, and stepping while engaging in stick play; exact weight transfer details cannot be fully verified due to low resolution",
-    "arms_and_hands": "both hands gripping long wooden sticks, raising them overhead, swinging and blocking in coordinated patterns",
-    "hips_and_torso": "torso remains mostly upright with occasional twists and turns during stick maneuvers",
-    "partnering": "non-contact sparring and mock combat exchange with wooden sticks, maintaining respectful distance",
-    "levels_jumps_turns": "standing, turning, and one dancer dropping to kneeling positions while the other wields the stick above",
-    "costume_and_props": "long striped or white galabias, white turbans; long wooden sticks (asa)",
-    "cannot_infer": "exact footwork details, micro-weight transfers, and fast blade/stick contact mechanics are partially obscured by camera motion and low-resolution archive footage",
-    "music_heard": {
-     "instruments": [
-      "drum",
-      "wind instrument / mizmar"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 37,
-      "end_s": 42,
-      "what": "Dancers spin and swing long sticks in figure-eight patterns while circling each other"
-     },
-     {
-      "start_s": 127,
-      "end_s": 134,
-      "what": "One dancer kneels on the ground while the standing partner twirls and holds his stick above him"
-     },
-     {
-      "start_s": 242,
-      "end_s": 250,
-      "what": "Dancers alternate kneeling and standing postures while clashing or matching sticks above"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 6,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/tahtib.json"
  },
- "fingerprint": "80b7fb4f272c3479",
- "updated": "2026-12-12"
+ "fingerprint": "0dac1a3c96a95c0b",
+ "updated": "2026-12-22"
 }

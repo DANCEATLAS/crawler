@@ -48,7 +48,7 @@
    {
     "youtube_id": "kS91xP9ZZ8s",
     "role": "rendition",
-    "title": "CHARI FOLK DANCE || YASH 8233609074",
+    "title": "CHARI FOLK DANCE || YASH",
     "channel": "YASH SINGH SHDE",
     "hd": true
    },
@@ -120,10 +120,6 @@
     "title": "चरी नृत्य क्या है? | Rajasthan General Knowledge | Nisha Smart Classes",
     "channel": "Nisha_Smart_Classes",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -131,10 +127,6 @@
     "title": "Folk dance |chari |tutorial - seema mishra song",
     "channel": "vijaylaxmi ameta",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ]
@@ -151,14 +143,10 @@
    "lineage": "not described in sources"
   },
   "teaching": {
-   "basic_steps": [
-    "Balancing the chari pot on the head",
-    "Graceful limb movements",
-    "Deep knee swirls"
-   ],
    "rhythm": "not described in sources",
    "formation": "group dance",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -290,17 +278,6 @@
     "The performance of deep knee swirls and graceful movements",
     "The community celebration of birth and marriage"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Mastering posture and balance",
-     "drills": [
-      "Walking with a balanced object on the head",
-      "Maintaining upright posture",
-      "Graceful arm extensions"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Flaming pots in the dark",
     "Golden Rajasthani jewelry",
@@ -351,13 +328,17 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    }
   ],
   "via": {
@@ -556,6 +537,6 @@
   "polished": false,
   "file": "episodes/chari-dance.json"
  },
- "fingerprint": "d2a0a3855750e398",
- "updated": "2026-12-04"
+ "fingerprint": "433a08035ab44761",
+ "updated": "2026-12-22"
 }

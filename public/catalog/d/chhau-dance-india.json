@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chhau-dance-india",
  "name": "Chhau",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -146,25 +146,15 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-07T17:39:53Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "-x3Qqn3eEBo",
-    "title": "Basics of Chhau Dance - Reviving Indian classics | Episode-1 -Introduction & Exercises| 4K video",
-    "channel": "IM creates",
-    "level": "beginner",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "nacni",
    "paiki-dance"
@@ -180,17 +170,6 @@
    "notable_figures": "Ashutosh Bhattacharyya (1909–1984), a Bengali folklorist and scholar, played a crucial historical role in documenting and introducing Purulia Chhau to international audiences beginning in the 1960s. The regional royal families of Seraikela and Mayurbhanj historically acted as performers, choreographers, and patrons. Modern preservation is supported through institutions like the Sangeet Natak Akademi's National Centre for Chhau Dance at Baripada.",
    "regional_variants": "There are three primary recognized styles of Chhau: Seraikella Chhau from Jharkhand, developed under the Gajapati rule with symbolic masks and refined posture; Purulia Chhau from West Bengal, famous for dramatic full-face character masks and vigorous acrobatic battle scenes; and Mayurbhanj Chhau from Odisha, which is performed entirely without masks, relying on bare facial expressions alongside body gestures.",
    "lineage": "The transmission of Chhau dance, music, and mask-making was traditionally oral, passed down within traditional artist families and local village communities. Formal institutional lineages were established in the 20th century through state initiatives, including the Government Chhau Dance Centre in Seraikella (established 1960) and the Mayurbhanj Chhau Nritya Pratisthan in Baripada (established 1962)."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Khel (mock combat martial stances)",
-    "Chalis (stylized animal walking gaits)",
-    "Topkas (bird-inspired leaps and steps)",
-    "Uflis (gestural steps based on domestic village chores)"
-   ],
-   "rhythm": "Rhythmic folk patterns anchored by dhol and dhumsa drums",
-   "formation": "Open circular arena (akhada)",
-   "level_notes": "Requires high physical stamina, martial agility, and acrobatic flexibility."
   },
   "claims": [
    {
@@ -364,36 +343,6 @@
    "reference_recordings": [],
    "sound_description": "A high-decibel, dramatic sonic wall dominated by the deep, reverberating beats of the massive dhumsa kettle drum and driving dhol rhythms, crowned by the high-pitched piercing melodies of mohuri and shehnai reed pipes."
   },
-  "movement_profile": {
-   "posture": "Upright, dynamic stance blending virile martial readiness (Tandava) with fluid bodily curves (Lasya).",
-   "footwork": "Extensive ground gaits, wide martial stances, leaps, and animal-like walking steps.",
-   "arms_and_hands": "Stylized mock combat gestures holding weapons or symbolic poses depicting mythological characters.",
-   "hips_and_torso": "Highly active torso rotations supporting dramatic jumps, turns, and acrobatic combat maneuvers.",
-   "formation_and_space": "Performed in an open circular arena (akhada or asar).",
-   "partnering": "Mock combat pairings and group theatrical portrayals of epic scenes.",
-   "tempo_feel": "Energetic, rhythmic, dynamic acceleration during battle sequences.",
-   "signature_moves": [
-    {
-     "name": "Khel",
-     "description": "Mock combat techniques derived from traditional martial arts."
-    },
-    {
-     "name": "Chalis",
-     "description": "Stylized gaits imitating animal movements."
-    },
-    {
-     "name": "Topkas",
-     "description": "Stylized bird gaits and leaps."
-    },
-    {
-     "name": "Uflis",
-     "description": "Movements modeled on the daily domestic chores of village housewives."
-    }
-   ],
-   "levels_and_jumps": "High athletic leaps, acrobatic flips, and ground-level crouched combat postures.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid modern superficial footwork; maintain authentic martial stances and specific stylized gaits."
-  },
   "episode_brief": {
    "title_hook": "Masks, Martial Might, and Mythic Battles",
    "logline": "Discover Eastern India's Chhau dance—a high-energy fusion of martial combat, village folklore, and epic drama.",
@@ -404,39 +353,12 @@
     "Explosion of sound: entering the arena to the beating of dhumsa and dhol drums.",
     "Full dramatic enactment of a scene from the Mahabharata or Ramayana."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master foundational martial stances and basic chalis gaits.",
-     "drills": [
-      "Wide combat stance holding posture.",
-      "Basic stylized walking steps (chalis)."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate bird gaits (topkas) and domestic chore gestures (uflis).",
-     "drills": [
-      "Topka leap transitions.",
-      "Ufli gestural sequences."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform full mock-combat sequences (khel) while masked.",
-     "drills": [
-      "Masked spatial orientation drills.",
-      "Full acrobatic combat sequence execution."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Vibrant hand-painted clay masks decorated with white shola",
     "Dancers leaping in an open-air night akhada",
     "Artisans applying layers of paper and clay to moulds",
     "Musicians striking large dhumsa kettle drums"
    ],
-   "instructor_persona": "A commanding guru grounded in traditional martial techniques and storytelling.",
    "music_cue": "Thunderous dhumsa and dhol drumming leading into high-pitched mohuri reed melodies."
   },
   "connections": [
@@ -454,29 +376,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters.",
-    "standing_version": "Gentle standing stances omitting high jumps and acrobatic combat rolls.",
-    "tempo_and_range": "Reduced tempo with limited limb extension.",
-    "counts": "Slow 4-count rhythm matching simple drum patterns.",
-    "avoid": [
-     "Jumps",
-     "Acrobatic flips",
-     "Heavy full-face heavy masks restricting vision"
-    ]
-   },
-   "children": {
-    "game_version": "Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer).",
-    "duration_minutes": "15",
-    "counts": "Simple 4-count rhythmic steps",
-    "avoid": [
-     "Real weapon props",
-     "High-impact acrobatic landings"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Bharat Ek Khoj, Supplement 11",
@@ -493,201 +392,23 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "-x3Qqn3eEBo",
-   "url": "https://www.youtube.com/watch?v=-x3Qqn3eEBo",
-   "title": "Basics of Chhau Dance - Reviving Indian classics | Episode-1 -Introduction & Exercises| 4K video",
-   "channel": "IM creates",
-   "analysed_on": "2026-12-20",
-   "level": "beginner",
-   "language": "Hindi",
-   "parts": [
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "intro",
-     "note": "Demonstration with mask and props"
-    },
-    {
-     "t": "0:39",
-     "seconds": 39,
-     "segment": "context",
-     "note": "Historical introduction and voiceover in Hindi"
-    },
-    {
-     "t": "3:13",
-     "seconds": 193,
-     "segment": "breakdown",
-     "note": "Demonstration of fundamental exercises and body gestures"
-    },
-    {
-     "t": "4:08",
-     "seconds": 248,
-     "segment": "breakdown",
-     "note": "Step-by-step breakdown of Chowk variations"
-    },
-    {
-     "t": "5:50",
-     "seconds": 350,
-     "segment": "breakdown",
-     "note": "Body balance exercises"
-    },
-    {
-     "t": "7:10",
-     "seconds": 430,
-     "segment": "breakdown",
-     "note": "Dumka jumps and Sindoor Teeka steps"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Chowk",
-     "description": "Basic stance and fundamental posture variations"
-    },
-    {
-     "name": "Body Balance",
-     "description": "Leg extension and balance exercises"
-    },
-    {
-     "name": "Ghoda Dumka",
-     "description": "Jumping movement exercise"
-    },
-    {
-     "name": "Baagh Dumka",
-     "description": "Tiger-style jumping movement"
-    },
-    {
-     "name": "Sindoor Teeka",
-     "description": "Combination step involving leg kicks and lunges"
-    }
-   ],
-   "teacher_style": "The instructor demonstrates Chhau exercise routines and steps outdoors, accompanied by a voiceover introduction on history and style. The demonstrator performs movements cleanly and repeatedly for practice.",
-   "distinctive_method": "Structuring the tutorial with a formal historical narration followed by clear, labeled demonstrations of specific exercise components without spoken commentary during the physical execution.",
-   "what_works": [
-    "Clear title overlays for each exercise name",
-    "Demonstrations are performed in a natural outdoor setting"
-   ],
-   "what_hinders": [
-    "Lack of spoken breakdown or verbal instruction during the exercises",
-    "Absence of counting or slow tempo breakdown"
-   ],
-   "evidence": [
-    {
-     "start_s": 3,
-     "end_s": 9,
-     "topic": "movement",
-     "observation": "Performer demonstrating Chhau dance poses with mask and weapons",
-     "viewpoint": "front",
-     "cannot_infer": "exact footwork details",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 313,
-     "end_s": 321,
-     "topic": "teaching",
-     "observation": "Instructor performing introductory greetings and stances on grass",
-     "viewpoint": "front",
-     "cannot_infer": "breath control technique",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 408,
-     "end_s": 444,
-     "topic": "movement",
-     "observation": "Demonstration of Chowk variation under stone pavilion",
-     "viewpoint": "front",
-     "cannot_infer": "muscle engagement",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "Lxhn4vVeWLA",
-   "url": "https://www.youtube.com/watch?v=Lxhn4vVeWLA",
-   "analysed_on": "2026-12-19",
-   "observation": {
-    "setting": "open-air field or stadium with a large seated audience gathered around the perimeter, under daylight with palm trees visible in the background",
-    "dancers": "multiple dancers in various mythological character costumes, including solo performers and groups, appearing to be male and female masked performers",
-    "formation_and_space": "performers enter and move dynamically across the open field space, scattering and regrouping",
-    "posture": "upright with deep athletic knee bends, wide stances, and leaning upper body for leaps and spins",
-    "footwork": "fast-paced leaps, bounding steps, agile jumps, and rapid turns matched to the dynamic drum beats",
-    "arms_and_hands": "arms outstretched, holding props such as bows, tridents, and swords while making dramatic expressive gestures",
-    "hips_and_torso": "energetic spins and turns with dynamic core movement and abrupt changes in direction",
-    "partnering": "none; solo and ensemble movement without direct physical contact",
-    "levels_jumps_turns": "high leaps, airborne turns, deep low-level squatting lunges, and ground touches",
-    "costume_and_props": "elaborate character masks with dark flowing hair, ornate headpieces, metallic breastplates, vibrant colored garments (blue, pink, white), and long props including bows and tridents; also includes large furry lion/animal puppet costumes worn by dancers",
-    "cannot_infer": "exact footwork details and weight transfers are obscured by rapid camera motion, wide framing, and video compression artifacts",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "drums",
-      "cymbals"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 11,
-      "end_s": 16,
-      "what": "a dancer in a blue mask and costume leaps high into the air with arms extended, spinning before landing agilely on the ground"
-     },
-     {
-      "start_s": 35,
-      "end_s": 42,
-      "what": "a blue-masked dancer drops into a deep knee bend while holding a bow prop and moving rapidly from side to side"
-     },
-     {
-      "start_s": 104,
-      "end_s": 110,
-      "what": "a dancer wearing an elaborate gold headpiece and pink dress spins dynamically while holding a trident and bow"
-     },
-     {
-      "start_s": 144,
-      "end_s": 150,
-      "what": "multiple dancers in vibrant costumes leap and tumble across the grass field simultaneously"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 2,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/chhau-dance-india.json"
  },
- "fingerprint": "8363c448d046d01e",
- "updated": "2026-12-21"
+ "fingerprint": "11921008b1c276e1",
+ "updated": "2026-12-22"
 }

@@ -98,13 +98,10 @@
    "lineage": "Derived from traditional Scottish country dance reel traditions, modified in POW camps in 1940, transmitted to Scotland via coded letter, and later codified in Book 13 of the Royal Scottish Country Dance Society."
   },
   "teaching": {
-   "basic_steps": [
-    "Formation of set",
-    "Traversing the Saint Andrew's Cross pattern"
-   ],
    "rhythm": "Reel tempo (2/4 or 4/4 meter)",
    "formation": "Set of ten dancers forming a Saltire pattern",
-   "level_notes": "Non-standard movement structure published by RSCDS."
+   "level_notes": "Non-standard movement structure published by RSCDS.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -203,16 +200,6 @@
     "The letter home intercepted by German Abwehr agents who try to break the code.",
     "The premiere at Dössel on Halloween 1941 and its eventual worldwide popularity."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand set geometry",
-     "drills": [
-      "Walk through the ten-person set placement",
-      "Identify diagonal pathways forming the Saltire"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Laufen Castle stone rooftop against the skyline",
     "Diagram lines mapping out Saint Andrew's Cross on the floor",
@@ -251,8 +238,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -268,14 +255,17 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -342,6 +332,6 @@
   "polished": false,
   "file": "episodes/reel-of-the-51st-highlanders.json"
  },
- "fingerprint": "a3041b6646caab69",
- "updated": "2026-12-14"
+ "fingerprint": "8860c8f26dccc8be",
+ "updated": "2026-12-22"
 }

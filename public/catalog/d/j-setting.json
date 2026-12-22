@@ -325,18 +325,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -404,6 +405,6 @@
   "polished": false,
   "file": "episodes/j-setting.json"
  },
- "fingerprint": "8c3d92cb27101bd7",
- "updated": "2026-11-21"
+ "fingerprint": "fbc520a72d9a2cdc",
+ "updated": "2026-12-22"
 }

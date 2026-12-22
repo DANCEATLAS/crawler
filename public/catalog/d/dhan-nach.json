@@ -76,16 +76,10 @@
    "lineage": "Dhan Nach is a Limbu folk dance rooted in agricultural rituals and local mythology, passed down through generations in Limbuwan and neighboring regions."
   },
   "teaching": {
-   "basic_steps": [
-    "Hold hands with partners or group members",
-    "Form a straight line or circle",
-    "Step rhythmically in time with Palam song",
-    "Perform hand-holding movements over paddy",
-    "Repeat call 'Ha... Ha... Ha...' to mimic scaring birds"
-   ],
    "rhythm": "Rhythmic pattern matching the Palam folk song",
    "formation": "Pairs or groups in straight line or circular formation",
-   "level_notes": "Historically performed for seven days and nights; beginners start with holding hands and stepping in time"
+   "level_notes": "Historically performed for seven days and nights; beginners start with holding hands and stepping in time",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -193,35 +187,6 @@
     "Current challenges and preservation efforts",
     "Screening of short film 'Kheda' raising awareness"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic hand-holding and stepping",
-     "drills": [
-      "Practice holding hands in a circle",
-      "Step in rhythm with a simple 'Ha... Ha... Ha...' chant",
-      "Move hands rhythmically over an imaginary paddy"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Perform in pairs and lines",
-     "drills": [
-      "Form straight lines and circles",
-      "Coordinate stepping with partner",
-      "Sing basic Palam calls while dancing"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Sustain dance for extended time",
-     "drills": [
-      "Practice endurance stepping for longer periods",
-      "Lead Palam singing in groups",
-      "Explore variations in hand movements"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Paddy fields in Mangsir month",
     "Villagers holding hands in circle",
@@ -262,8 +227,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -275,8 +240,16 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -285,8 +258,7 @@
   ],
   "via": {
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -339,6 +311,6 @@
   "polished": false,
   "file": "episodes/dhan-nach.json"
  },
- "fingerprint": "e7572a9fbcf98124",
- "updated": "2026-11-21"
+ "fingerprint": "bfab9b99bc0cc49a",
+ "updated": "2026-12-22"
 }

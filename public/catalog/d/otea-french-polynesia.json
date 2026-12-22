@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "otea-french-polynesia",
  "name": "Otea",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -66,6 +66,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "ote-a"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -74,53 +78,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "3tMkYnbEV3w",
-    "title": "How to Tahitian Dance With Leolani - Ori Tahiti 1 - The Tamau",
-    "channel": "DanceWithLeolani",
-    "level": "general",
-    "pos": 7,
-    "neg": 0,
-    "ratio": 7.0,
-    "evidence": [
-     "Thank you so much for the posture segment in the beginning this was so helpful. Your video is well done and easier to follow than others ❤",
-     "I'm really impressed with the style of teaching.  It's SO clear whcih makes it simple for anyone to follow.  LOVE IT.  Am now going to watch all the videos in t",
-     "Wow, it's so hard... I'm gonna trying again 😅❤❤❤ Thank You so much. Kisses from Peruvian❤"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "Kn540JcIYo0",
-    "title": "❤ STEP BY STEP Tahitian Dance Workout for Beginners Tutorial  | Cardio Fitness❤",
-    "channel": "Tahiti Dance Fitness",
-    "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "Love these workouts including basic movements. Please continue thank you so much",
-     "ahhh thank you so much! I love these :)",
-     "You’re a great teacher"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "5lJMem05rSI",
-    "title": "How to Tahitian Dance with Matatini Mou - Fa'arapu Workshop",
-    "channel": "Dance in Paradise",
-    "level": "general",
-    "pos": 6,
-    "neg": 2,
-    "ratio": 2.0,
-    "evidence": [
-     "Thank you so much for your tips and advice on doing the moves correctly! I really liked the explanations of common problems and what the right way to do it was.",
-     "Wow thank you so much. Will add this to my workout routine. You are so beautiful ❤️❤️❤️",
-     "Thank you so much ,this is really helpful for me !!!"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "ori-tahiti",
    "aparima"
@@ -136,19 +93,6 @@
    "notable_figures": "Teuira Henry documented the dance in 1928, describing its historical character as a violent and saccadic war dance.",
    "regional_variants": "Practiced across Tahiti and French Polynesia in male (ōteʻa tāne), female (ōteʻa vahine), and mixed (ōteʻa ʻāmui) formations. Adopted variants appear in tourist shows and luaus across Hawaii and Pacific-rim resorts.",
    "lineage": "A foundational branch of Tahitian dance ('ori tahiti) and precursor or stylistic relative to forms like the tāmūrē."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Pa'oti (scissor leg movement for men)",
-    "Varu (hip movement for women)",
-    "Tamau",
-    "Otamu",
-    "Ami",
-    "Fa'arapu"
-   ],
-   "rhythm": "Fast percussion rhythm",
-   "formation": "Several rows of dancers standing together",
-   "level_notes": "Heiva competition rules limit male dancers to a lexically defined set of 23 steps."
   },
   "claims": [
    {
@@ -227,32 +171,6 @@
    "reference_recordings": [],
    "sound_description": "A rapid, driving wall of acoustic percussion featuring the sharp wooden strike of the slit-log tōʻere layered with the deep resonance of the shark-skin pahu and the brisk chatter of the faʻatētē."
   },
-  "movement_profile": {
-   "posture": "Standing upright with engaged core",
-   "footwork": "Scissor leg movement for men",
-   "arms_and_hands": "Identical arm and hand movements across the group, executing abstract or thematic gestures",
-   "hips_and_torso": "Rapid hip-shaking and swaying for women",
-   "formation_and_space": "Standing in several rows, executing choreographed figures and spatial layouts",
-   "partnering": "Solo or group formation without partner holding",
-   "tempo_feel": "Fast and driving",
-   "signature_moves": [
-    {
-     "name": "Pa'oti",
-     "description": "Scissor leg movement executed by male dancers"
-    },
-    {
-     "name": "Varu",
-     "description": "Hip movement executed by female dancers"
-    },
-    {
-     "name": "Fa'arapu",
-     "description": "Rapid hip-shaking motion"
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "advanced",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Thunder of the Slit Drum",
    "logline": "Explore the explosive percussion and rapid hip articulation of Tahiti's signature otea.",
@@ -263,38 +181,11 @@
     "Exploration of gestural storytelling depicting nature and daily life",
     "Examination of elaborate plant-fiber costumes and modern adaptations"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand basic posture and rhythm alignment",
-     "drills": [
-      "Maintain upright posture to drum beats",
-      "Practice synchronized group arm gestures"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Execute gender-specific foundational steps",
-     "drills": [
-      "Practice male scissor leg footwork",
-      "Practice female hip shaking and swaying"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Combine steps into choreographed figures with narrative gestures",
-     "drills": [
-      "Execute tamau and fa'arapu while maintaining upper body gestures",
-      "Perform group spatial formations"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Carved wooden tōʻere drums struck with sticks",
     "Plant fiber more skirts and tassel belts in motion",
     "Dancers arranged in clean rows executing synchronized arm movements"
    ],
-   "instructor_persona": "A knowledgeable Tahitian dance researcher and practitioner emphasizing rhythmic precision and cultural context.",
    "music_cue": "Unaccompanied rapid tōʻere and pahu drum ensemble driving at a high tempo."
   },
   "connections": [
@@ -312,29 +203,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated upper-body gesture and arm movement drill maintaining rhythm alignment.",
-    "standing_version": "Supported standing stance focusing on arm and hand gestures without rapid hip shaking or scissor footwork.",
-    "tempo_and_range": "Reduced tempo and limited range of motion focusing on upper body coordination.",
-    "counts": "not described in sources",
-    "avoid": [
-     "Rapid hip shaking",
-     "Scissor leg jumps or quick footwork",
-     "Straining knees and lower back"
-    ]
-   },
-   "children": {
-    "game_version": "A rhythm-following game mimicking simple hand gestures of nature such as a butterfly.",
-    "duration_minutes": "3",
-    "counts": "not described in sources",
-    "avoid": [
-     "High-impact rapid hip shaking",
-     "Complex multi-row spatial choreography"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Otea grupo - dance - 2013 Nov 3.webm",
@@ -351,9 +219,9 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
@@ -361,352 +229,16 @@
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "5lJMem05rSI",
-   "url": "https://www.youtube.com/watch?v=5lJMem05rSI",
-   "title": "How to Tahitian Dance with Matatini Mou - Fa'arapu Workshop",
-   "channel": "Dance in Paradise",
-   "analysed_on": "2026-12-17",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8 and 1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:05",
-     "seconds": 5,
-     "segment": "intro",
-     "note": "The teacher introduces herself as Matatini Mou, best dancer of Heiva i Tahiti 2019."
-    },
-    {
-     "t": "0:29",
-     "seconds": 29,
-     "segment": "breakdown",
-     "note": "Teacher breaks down the first step, 'a'iri tamo, starting with knee bends and counts."
-    },
-    {
-     "t": "1:15",
-     "seconds": 75,
-     "segment": "follow_along",
-     "note": "Practicing 'a'iri tamo with arms raised overhead."
-    },
-    {
-     "t": "2:12",
-     "seconds": 132,
-     "segment": "breakdown",
-     "note": "Teacher explains and breaks down the pa'ucha step with foot placement and knee bend."
-    },
-    {
-     "t": "3:06",
-     "seconds": 186,
-     "segment": "breakdown",
-     "note": "Teacher introduces the variation with arms crossed over the chest."
-    },
-    {
-     "t": "3:58",
-     "seconds": 238,
-     "segment": "breakdown",
-     "note": "Teacher explains the varu step with hip movement and foot positioning."
-    },
-    {
-     "t": "5:30",
-     "seconds": 330,
-     "segment": "breakdown",
-     "note": "Teacher combines varu with amaha arms for varu amaha."
-    }
-   ],
-   "steps": [
-    {
-     "name": "'a'iri tamo",
-     "counts": "5-6-7-8",
-     "description": "Knee bending and hip movements with arms at hips or overhead."
-    },
-    {
-     "name": "pa'ucha",
-     "counts": "5-6-7-8",
-     "description": "Stepping out to the side with bent knees and hip movement."
-    },
-    {
-     "name": "varu",
-     "counts": "5-6-7-8",
-     "description": "Feet moving inward with hip figure-eight rotations."
-    }
-   ],
-   "cues": [
-    "bent knees",
-    "push push push",
-    "keep going",
-    "control your upper house",
-    "breathe",
-    "turn"
-   ],
-   "images": [
-    "upper house"
-   ],
-   "common_mistakes": [
-    "letting one knee turn in or out during varu",
-    "not keeping knees bent",
-    "failing to control the upper body"
-   ],
-   "safety": [
-    "keep knees bent",
-    "breathe and relax"
-   ],
-   "teacher_style": "The teacher leads with two assistants outdoors, demonstrating steps from the front while providing detailed verbal instructions on knee bending and upper body control. She counts out loud consistently and encourages students to keep going during repetitions.",
-   "distinctive_method": "Using the metaphor 'upper house' to instruct students to keep their upper body stable while the lower body moves independently.",
-   "what_works": [
-    "Clear counts and verbal explanations of body alignment",
-    "Demonstration with two assistants providing visual references from multiple angles"
-   ],
-   "what_hinders": [
-    "Rapid transitions between steps without long pauses for practice"
-   ],
-   "evidence": [
-    {
-     "start_s": 30,
-     "end_s": 48,
-     "topic": "teaching",
-     "observation": "Teacher stands facing the camera with two assistants behind her, demonstrating knee bends while counting out loud.",
-     "viewpoint": "front view, unknown mirror status",
-     "cannot_infer": "exact weight distribution on feet",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 116,
-     "end_s": 136,
-     "topic": "movement",
-     "observation": "Performers execute hip movement with arms raised overhead while the teacher counts and claps.",
-     "viewpoint": "front view, unknown mirror status",
-     "cannot_infer": "upper body tension",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 222,
-     "end_s": 240,
-     "topic": "teaching",
-     "observation": "Teacher demonstrates foot placement and knee bend for pa'ucha while instructing verbal cues.",
-     "viewpoint": "front view, unknown mirror status",
-     "cannot_infer": "precise foot pressure",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 403,
-     "end_s": 425,
-     "topic": "movement",
-     "observation": "Teacher demonstrates varu step focusing on hip figure-eight movements with bent knees.",
-     "viewpoint": "front view, unknown mirror status",
-     "cannot_infer": "internal muscle engagement",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "Kn540JcIYo0",
-   "url": "https://www.youtube.com/watch?v=Kn540JcIYo0",
-   "title": "❤ STEP BY STEP Tahitian Dance Workout for Beginners Tutorial  | Cardio Fitness❤",
-   "channel": "Tahiti Dance Fitness",
-   "analysed_on": "2026-12-02",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2-3-4-5",
-   "parts": [
-    {
-     "t": "0:02",
-     "seconds": 2,
-     "segment": "intro",
-     "note": "Instructor introduces herself and today's workout"
-    },
-    {
-     "t": "0:21",
-     "seconds": 21,
-     "segment": "warmup",
-     "note": "Stretching arms and rotating neck and shoulders"
-    },
-    {
-     "t": "1:11",
-     "seconds": 71,
-     "segment": "breakdown",
-     "note": "Teaching hip sway basics"
-    },
-    {
-     "t": "3:07",
-     "seconds": 187,
-     "segment": "breakdown",
-     "note": "Teaching basic steps from the back angle"
-    },
-    {
-     "t": "6:53",
-     "seconds": 413,
-     "segment": "recap",
-     "note": "Closing remarks and encouragement"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Tamau front and back count",
-     "counts": "1-2-3-4-5",
-     "description": "facing away, weight shifting; arms back, hips moving on counts",
-     "t": "3:40",
-     "seconds": 220
-    },
-    {
-     "name": "Tamau",
-     "counts": "1-2-3-4-5",
-     "description": "Hip sway and push from side to side"
-    },
-    {
-     "name": "Varu",
-     "counts": "1-2-3-4-5",
-     "description": "Figure eight hip motion"
-    }
-   ],
-   "cues": [
-    "Keep your upper body still",
-    "Move those hips",
-    "There you go",
-    "You're doing great"
-   ],
-   "images": [
-    "Make a big circle with your hips",
-    "Figure eight with your hips"
-   ],
-   "common_mistakes": [
-    "Moving upper body while doing hip movements"
-   ],
-   "safety": [
-    "Keep your knees slightly bent and upper body still"
-   ],
-   "teacher_style": "The instructor guides students through warm-up and dance steps with an encouraging and positive tone. She breaks down movements systematically from upper body to hip variations.",
-   "distinctive_method": "Combining upper body warm-ups directly into rhythm-based hip isolation exercises before transitioning into full basic steps.",
-   "what_works": [
-    "Clear step-by-step breakdown from front and back views",
-    "Encouraging and positive tone"
-   ],
-   "what_hinders": [
-    "Lack of explicit verbal count naming throughout"
-   ],
-   "evidence": [
-    {
-     "start_s": 21,
-     "end_s": 37,
-     "topic": "movement",
-     "observation": "Instructor raising arms overhead and lowering them while standing facing front",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact breathing rhythm",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 111,
-     "end_s": 125,
-     "topic": "movement",
-     "observation": "Instructor demonstrating side-to-side hip sway with hands on hips",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "precise weight distribution on feet",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 312,
-     "end_s": 325,
-     "topic": "teaching",
-     "observation": "Instructor demonstrating steps facing away from camera to show back view",
-     "viewpoint": "back, unmirrored",
-     "cannot_infer": "facial expressions during turn",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 1.0,
-    "from_s": 51,
-    "to_s": 531,
-    "asked_on": "2026-12-02",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "hL4A4iKIXqk",
-   "url": "https://www.youtube.com/watch?v=hL4A4iKIXqk",
-   "analysed_on": "2026-12-01",
-   "observation": {
-    "setting": "A stage in a theater or auditorium, with a large screen backdrop showing a tropical beach scene, during a public performance event.",
-    "dancers": "A single female dancer.",
-    "formation_and_space": "Solo dancer moving across the stage.",
-    "posture": "Upright torso, knees bent, weight shifted between legs.",
-    "footwork": "Rapid, rhythmic stepping, often on the balls of the feet, synchronized with the drum beats.",
-    "arms_and_hands": "Arms are extended, moving in fluid, graceful gestures, sometimes held at shoulder height or above the head.",
-    "hips_and_torso": "Rapid, continuous hip shaking and swaying, with the torso remaining relatively stable.",
-    "partnering": "None.",
-    "levels_jumps_turns": "The dancer performs at different levels, including standing and crouching, with some turns.",
-    "costume_and_props": "The dancer wears a red bikini top and a red wrap skirt, a large, elaborate feathered headdress, and a beaded necklace.",
-    "cannot_infer": "The exact speed of the footwork and the nuances of weight transfer are difficult to determine due to the camera's distance and the rapid nature of the movements.",
-    "music_heard": {
-     "instruments": [
-      "slit-drums"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "Rapid hip shaking while standing with knees bent and arms extended."
-     },
-     {
-      "start_s": 12,
-      "end_s": 18,
-      "what": "Crouching down while continuing to shake hips rapidly."
-     },
-     {
-      "start_s": 35,
-      "end_s": 40,
-      "what": "Rapid hip shaking while performing a turn."
-     },
-     {
-      "start_s": 46,
-      "end_s": 50,
-      "what": "Deep crouch with rapid hip movement."
-     },
-     {
-      "start_s": 132,
-      "end_s": 136,
-      "what": "Floor work, sitting on the stage while shaking hips."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Ōte'a): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/otea-french-polynesia.json"
  },
- "fingerprint": "643b8b158579d863",
- "updated": "2026-12-17"
+ "fingerprint": "c14a418a42ead31f",
+ "updated": "2026-12-22"
 }

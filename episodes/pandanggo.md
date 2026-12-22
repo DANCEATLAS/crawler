@@ -1,6 +1,6 @@
 # Pandanggo — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -8,7 +8,7 @@
 **Instructor:** A seasoned community elder from Mindoro who emphasizes both the joy of the rhythm and the discipline of the flame.
 **Say it:** Pandanggo, pandanggo sa ilaw, oasiwas, pandango
 
-## Episode 1 · Meet Pandanggo · 9 min
+## Episode 1 · Meet Pandanggo · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance of the Fireflies
@@ -79,14 +79,10 @@ NARRATION: Pandanggo is sibling of Jota: Both were popular among the illustrados
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Step in a lively 3/4 rhythm with sprightly figures
-NARRATION: Incorporate rhythmic clapping or castanet clicking
-NARRATION: Count it: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While not strictly restricted, it is performed as a religious ritual in Pasig and Obando for specific spiritual purposes.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a Spanish court dance transformed into a daring Philippine test of balance and a sacred ritual for the hopeful.
@@ -94,220 +90,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 3/4 sprightly step · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 3/4 sprightly step.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned community elder from Mindoro who emphasizes both the joy of the rhythm and the discipline of the flame.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright and balanced, especially in 'sa Ilaw' variants
-NARRATION: Used for clapping or playing castanets; in 'sa Ilaw', hands are held steady to balance lamps on the back of the hands
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 3/4.
-NARRATION: Rhythm pattern: Triple meter with castanet accents and clapping.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step in a lively 3/4 rhythm with sprightly figures
-NARRATION: Step 2: Incorporate rhythmic clapping or castanet clicking
-NARRATION: Footwork from the sources: Sprightly and gay figures; specific steps not detailed in sources
-NARRATION: Drill: Basic triple-step in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: For Pandanggo sa Ilaw, balance an object on the head
-NARRATION: Step 4: Balance objects on the back of each hand while moving
-NARRATION: Drill: Coordinated clapping on the beat
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking in a circle with upright posture
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid dropping the balanced lamps; avoid stopping before the music ends in social relay versions.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 3/4 sprightly step.
-NARRATION: Pandanggo is used for social entertainment and religious devotion.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Introduction to balance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduction to balance.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned community elder from Mindoro who emphasizes both the joy of the rhythm and the discipline of the flame.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright and balanced, especially in 'sa Ilaw' variants
-NARRATION: Used for clapping or playing castanets; in 'sa Ilaw', hands are held steady to balance lamps on the back of the hands
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 3/4.
-NARRATION: Rhythm pattern: Triple meter with castanet accents and clapping.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Increase tempo progressively as the music accelerates
-NARRATION: Drill: Dancing while balancing a flat book on the head
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Balancing the Tinghoy: Maintaining three lit oil lamps on the head and the backs of both hands while dancing.
-NARRATION: Drill: Maintaining hand position with palms down
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the accelerando (speeding up) steps
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid dropping the balanced lamps; avoid stopping before the music ends in social relay versions.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Couples taking turns in a social space or moving in a religious procession
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to balance.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Pandanggo sa Ilaw technique · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Pandanggo sa Ilaw technique.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned community elder from Mindoro who emphasizes both the joy of the rhythm and the discipline of the flame.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright and balanced, especially in 'sa Ilaw' variants
-NARRATION: Used for clapping or playing castanets; in 'sa Ilaw', hands are held steady to balance lamps on the back of the hands
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 3/4.
-NARRATION: Rhythm pattern: Triple meter with castanet accents and clapping.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Balance objects on the back of each hand while moving
-NARRATION: Step 2: Increase tempo progressively as the music accelerates
-NARRATION: Drill: Balancing three objects simultaneously
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Balancing the Tinghoy: Maintaining three lit oil lamps on the head and the backs of both hands while dancing.
-NARRATION: Drill: Turning while maintaining balance
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing sprightly figures under the weight of the lamps
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid dropping the balanced lamps; avoid stopping before the music ends in social relay versions.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic clapping and arm movements while seated, focusing on the upper body 'sprightly figures'. · For children: A 'freeze dance' or relay where children must swap places when the music changes, using beanbags instead of lamps. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Couples taking turns in a social space or moving in a religious procession
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Pandanggo sa Ilaw technique.
-NARRATION: Derived from the Spanish Fandango.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

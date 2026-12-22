@@ -1,6 +1,6 @@
 # Talchum — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** A seasoned mask-maker and performer who balances technical precision with a mischievous, satirical wit.
 **Say it:** Talchum, Tal nori, Mask dance drama, Korean mask dance, Talnori
 
-## Episode 1 · Meet Talchum · 9 min
+## Episode 1 · Meet Talchum · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Behind the Mask: The Dance of Defiance
@@ -77,14 +77,10 @@ NARRATION: Talchum is parent of Cheoyongmu: An ancient court mask dance that inf
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Sangjwachum (Ritual purification dance)
-NARRATION: Hansam-nori (Flicking long sleeve extensions)
-NARRATION: Count it: 1-2-3-4.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While originating in shamanic rituals (gut), it is now primarily a folk entertainment and satirical drama.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how Korean villagers used masks and movement to turn sacred rituals into a bold weapon of social satire.
@@ -92,223 +88,7 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the Hansam · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the Hansam.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned mask-maker and performer who balances technical precision with a mischievous, satirical wit.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Varies by character; monks often have a stooped or rhythmic bounce, while yangban are caricatured.
-NARRATION: Extensive use of 'hansam' (long white sleeve bands) which are jerked or tossed.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
-NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Sangjwachum (Ritual purification dance)
-NARRATION: Step 2: Hansam-nori (Flicking long sleeve extensions)
-NARRATION: Footwork from the sources: Rhythmic stepping coordinated with drum beats; includes jumping in the lion dance.
-NARRATION: Drill: Basic sleeve flicking
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Mime-based character walks
-NARRATION: Step 4: Sajachum (Coordinated lion movement)
-NARRATION: Drill: Coordinating arm tosses with a steady beat
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid performing without the appropriate mask for the specific character role.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the Hansam.
-NARRATION: Traditionally performed on the First Full Moon, Buddha's Birthday, Dano, and Chuseok.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Character Walks · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Character Walks.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned mask-maker and performer who balances technical precision with a mischievous, satirical wit.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Varies by character; monks often have a stooped or rhythmic bounce, while yangban are caricatured.
-NARRATION: Extensive use of 'hansam' (long white sleeve bands) which are jerked or tossed.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
-NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Sangjwachum (Ritual purification dance)
-NARRATION: Step 2: Hansam-nori (Flicking long sleeve extensions)
-NARRATION: Drill: The 'Monk's bounce'
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Mime-based character walks
-NARRATION: Step 4: Sajachum (Coordinated lion movement)
-NARRATION: Hansam-nori: Rhythmic flicking and tossing of long sleeve extensions to emphasize gestures.
-NARRATION: Sajachum: A two-person lion dance mimicking the movements of a beast.
-NARRATION: Drill: The 'Aristocrat's exaggerated stride'
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid performing without the appropriate mask for the specific character role.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Flat floor or open field; audience surrounds the performers in a circle.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Character Walks.
-NARRATION: Historical figures include the Silla-era Cheoyong, whose face became a mask to ward off the smallpox spirit.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Ensemble Interaction · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Ensemble Interaction.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A seasoned mask-maker and performer who balances technical precision with a mischievous, satirical wit.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Varies by character; monks often have a stooped or rhythmic bounce, while yangban are caricatured.
-NARRATION: Extensive use of 'hansam' (long white sleeve bands) which are jerked or tossed.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4.
-NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Mime-based character walks
-NARRATION: Step 2: Sajachum (Coordinated lion movement)
-NARRATION: Drill: Call and response with an audience
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Hansam-nori: Rhythmic flicking and tossing of long sleeve extensions to emphasize gestures.
-NARRATION: Sajachum: A two-person lion dance mimicking the movements of a beast.
-NARRATION: Drill: Basic two-person lion coordination
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid performing without the appropriate mask for the specific character role.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Flat floor or open field; audience surrounds the performers in a circle.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Ensemble Interaction.
-NARRATION: The tradition descends from Silla-era mask plays and Goryeo court dramas.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

@@ -106,14 +106,10 @@
    "lineage": "Abayı belongs to the Azerbaijani folk dance tradition, originating as a traditional group dance in Shaki and Zaqatala before evolving into its present individual solo form."
   },
   "teaching": {
-   "basic_steps": [
-    "Adopt an exaggerated, humorous posture appropriate for portraying middle age.",
-    "Execute slow, deliberate steps matched to the measured tempo of the tar and daf.",
-    "Incorporate theatrical body gestures that exaggerate middle-aged movement mannerisms."
-   ],
    "rhythm": "Slow tempo",
    "formation": "Individual solo (formerly group formation)",
-   "level_notes": "Accessible to middle-aged adult beginners due to its slow tempo and emphasis on expressive comic gesture over technical jumps."
+   "level_notes": "Accessible to middle-aged adult beginners due to its slow tempo and emphasis on expressive comic gesture over technical jumps.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -205,31 +201,6 @@
     "Break down the slow, exaggerated physical gestures that create the dance's gentle humor.",
     "Highlight the physical health benefits of the slow movements, from joint flexibility to stress relief."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Tempo and Stance",
-     "goal": "Internalize the slow tempo and establish the comic middle-aged character posture.",
-     "drills": [
-      "Step in place to a slow daf beat.",
-      "Practice adopting exaggerated, relaxed upper-body postures."
-     ]
-    },
-    {
-     "level": "Level 2: Expressive Gestures",
-     "goal": "Add exaggerated arm and head gestures to convey humor.",
-     "drills": [
-      "Isolate slow arm gestures depicting everyday middle-aged actions.",
-      "Combine facial humor and body posture while stepping slowly."
-     ]
-    },
-    {
-     "level": "Level 3: Full Solo Performance",
-     "goal": "Combine footwork, posture, and gesture into a complete solo improvisation.",
-     "drills": [
-      "Perform a continuous solo sequence across the floor to live or recorded tar and kamancha music."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Close-ups of traditional Azerbaijani instruments (tar, kamancha, saz, daf).",
     "Exaggerated facial expressions and character gestures of middle-aged dancers.",
@@ -273,8 +244,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 7,
+  "standard": "AR-2",
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -298,12 +269,16 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -320,6 +295,6 @@
   "polished": true,
   "file": "episodes/abay.json"
  },
- "fingerprint": "d519b5ac7a9607af",
- "updated": "2026-12-16"
+ "fingerprint": "b8af9e1620cbfc41",
+ "updated": "2026-12-22"
 }

@@ -4,6 +4,7 @@
  "name": "Calenda (Kalinda)",
  "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "calinda",
  "countries": [
   "HT"
  ],
@@ -76,6 +77,9 @@
   "sacred_note": "In Haiti, the Calenda is performed during Voodoo ceremonies.",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -206,7 +210,7 @@
   "qc_score": 8.5
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 5,
   "of": 6,
   "missing": [
@@ -226,6 +230,6 @@
   "polished": false,
   "file": "episodes/calenda.json"
  },
- "fingerprint": "9ec5efa201a4c81c",
- "updated": "2026-12-02"
+ "fingerprint": "3cf4a7e1ec3bcb33",
+ "updated": "2026-12-22"
 }

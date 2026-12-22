@@ -1,6 +1,6 @@
 # Panjurli — episode pack
 
-*Status: withheld-chapters · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the music & instruments section
 

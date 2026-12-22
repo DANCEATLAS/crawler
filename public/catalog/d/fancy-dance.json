@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "fancy-dance",
  "name": "Fancy dance",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "mens-fancy-dance",
  "countries": [
   "US"
  ],
@@ -79,6 +80,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "fancy-shawl-dance"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -100,17 +105,6 @@
    "notable_figures": "Gus McDonald (Ponca) was the first World Champion; Elmer Sugar Brown added back flips in the 1940s; other pioneers include Chester Lefthand (Arapaho), Stephen Mopope (Kiowa), and Dennis Rough Face (Ponca).",
    "regional_variants": "While it began in the Southern Plains (Oklahoma), it has become a Pan-Indian style practiced across North America. The Kiowa incorporated it into their O-ho-mah Society, and the Gombey dancers of Bermuda are noted to share Algonquian-influenced war dance traits.",
    "lineage": "The dance is loosely based on the traditional war dance and the double-step of the grass dance. The women's fancy shawl dance is a later development from the 1960s and 70s, evolving from women who originally danced in the men's style in the 1930s."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Double step: Two steps on each foot in a rhythmic pattern",
-    "High kicks: Lifting the knees and feet rapidly to the beat",
-    "Spins: Rapid 360-degree rotations while maintaining the footwork",
-    "The Stop: Striking a frozen pose exactly on the final drum beat"
-   ],
-   "rhythm": "Fast-paced, matching the drum's war beat or ruffle",
-   "formation": "Solo freestyle within a circular arena",
-   "level_notes": "Requires extreme cardiovascular stamina and leg strength for the fast tempo and acrobatic finishes."
   },
   "claims": [
    {
@@ -195,28 +189,6 @@
    "reference_recordings": [],
    "sound_description": "The sound is dominated by a powerful, fast-paced drum pulse and the high-energy singing of the drum group. This is layered with the constant, rhythmic jingling of bells attached to the dancers' legs, creating a dense percussive texture that stops abruptly at the song's end."
   },
-  "movement_profile": {
-   "posture": "Upright but athletic, ready for rapid movement and leaps",
-   "footwork": "Based on the standard double step of grass dances, involving the ball of the foot on beat 1 and the whole foot on beat 2",
-   "arms_and_hands": "Often holding feathered fans or sticks, moving in coordination with the torso",
-   "hips_and_torso": "Highly active, twisting and bending to accommodate spins and acrobatic moves",
-   "formation_and_space": "Individual freestyle within a circular arena; dancers move across the floor to show stamina",
-   "partnering": "None; solo competition",
-   "tempo_feel": "Extremely fast and frantic, requiring high stamina",
-   "signature_moves": [
-    {
-     "name": "The Stop",
-     "description": "Striking a pose with both feet on the ground or in a split exactly when the drum stops"
-    },
-    {
-     "name": "Crow Hop",
-     "description": "A specific rhythmic hopping step matching the crow hop drum beat"
-    }
-   ],
-   "levels_and_jumps": "Includes mid-air stops, leaps, back flips, and splits",
-   "difficulty": "advanced",
-   "what_to_avoid": "Missing the final beat (overstepping the stop) is a primary deduction in competition."
-  },
   "episode_brief": {
    "title_hook": "The Fastest Feet in the Plains",
    "logline": "Discover how a dance born from colonial suppression became the most athletic and colorful competition in the modern powwow circuit.",
@@ -228,42 +200,12 @@
     "The 1940s Evolution: Elmer Sugar Brown introduces the backflip to the arena.",
     "The Butterfly Emerges: The transition to the Women's Fancy Shawl dance."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the basic double step",
-     "drills": [
-      "Ball-flat footwork on a slow drum beat",
-      "Maintaining posture while wearing bells",
-      "Basic knee lifts in time with the drum"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Incorporate speed and spins",
-     "drills": [
-      "Increasing the double step to a fast war beat",
-      "Executing a clean 360-degree spin without losing the beat",
-      "Practicing the 'stop' on a predictable 4-count"
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "Competition-ready freestyle",
-     "drills": [
-      "Reacting to 'confusion songs' with varying rhythms",
-      "Integrating a split or mid-air pose into the final stop",
-      "Sustaining high-intensity movement for a full 3-minute song"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Blur of colorful fringe in motion",
     "The vibration of eagle feathers on a roach rocker",
     "Dust rising from the arena floor during a fast beat",
     "The sudden, frozen silence of a dancer in a split"
    ],
-   "instructor_persona": "A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport.",
    "music_cue": "A fast-paced Southern Plains drum song that transitions into a ruffle beat."
   },
   "connections": [
@@ -281,30 +223,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Focus on rhythmic arm movements and hand-held fan gestures while seated.",
-    "standing_version": "Perform the double step at a walking pace without the jumps or spins.",
-    "tempo_and_range": "Reduce tempo by 50%; limit foot lifts to a few inches off the ground.",
-    "counts": "Standard 1-2, 1-2 walking counts.",
-    "avoid": [
-     "Spins",
-     "Splits",
-     "Jumps",
-     "Rapid direction changes"
-    ]
-   },
-   "children": {
-    "game_version": "Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops.",
-    "duration_minutes": "2",
-    "counts": "Simple 1-2 double steps.",
-    "avoid": [
-     "Back flips",
-     "Heavy regalia that might cause tripping"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Women's Fancy Special Simnasho Powwow 2017.webm",
@@ -331,75 +249,23 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
-  },
-  "ritual_context": true
- },
- "performances": [
-  {
-   "youtube_id": "iOhKEzmD25s",
-   "url": "https://www.youtube.com/watch?v=iOhKEzmD25s",
-   "analysed_on": "2026-11-26",
-   "observation": {
-    "setting": "Indoor or evening powwow arena with a wooden dance floor and a seated audience in the background under dim lighting, featuring a spotlight on the performer.",
-    "dancers": "Solo female dancer per performance segment (part of a competition / spotlight special).",
-    "formation_and_space": "Solo dancer moving dynamically across the spotlighted dance floor, making turns and traveling patterns.",
-    "posture": "Upright torso with slight forward inclination during high-energy jumping and turning sequences, knees bending dynamically with weight transfer.",
-    "footwork": "Rhythmic high-stepping, hopping, and leaping on each beat of the music; exact foot-to-ground articulation obscured by low frame-rate and costume movement.",
-    "arms_and_hands": "Arms held out to the sides or extended to flare a large fringed shawl, creating sweeping wing-like motions.",
-    "hips_and_torso": "Torso remains upright and aligned while turning and jumping; rotation driven by core and leg drive.",
-    "partnering": "None, solo performance.",
-    "levels_jumps_turns": "Frequent jumps, single-foot hops, and fast spinning turns while maintaining balance.",
-    "costume_and_props": "Elaborate regalia including a large fringed shawl with rainbow or multi-colored fringe, dress with geometric beadwork/applique, matching leggings/moccasins, and a headpiece featuring feathers; competitor number pin visible.",
-    "cannot_infer": "Exact foot placement and rapid micro-steps are occluded by the heavy fringe and low-resolution video sampling rate.",
-    "music_heard": {
-     "instruments": [
-      "drum",
-      "shaker / rattle"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 35,
-      "end_s": 42,
-      "what": "Fast spinning turn with arms extended wide, making the long shawl fringe fly outward"
-     },
-     {
-      "start_s": 51,
-      "end_s": 59,
-      "what": "Rhythmic high-leg hops in place while holding arms outstretched to display the shawl"
-     },
-     {
-      "start_s": 213,
-      "end_s": 221,
-      "what": "Rapid spinning pivot on one foot with the shawl flaring horizontally"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
+   "rhythm": "performance"
   }
- ],
+ },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Fancy Shawl Dance): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/fancy-dance.json"
  },
- "fingerprint": "a71a1904dff3a063",
- "updated": "2026-12-08"
+ "fingerprint": "f4f493795deeaf91",
+ "updated": "2026-12-22"
 }

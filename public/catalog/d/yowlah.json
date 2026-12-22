@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yowlah",
  "name": "Yowlah",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AE"
@@ -104,6 +104,9 @@
   "publish_gate": "publish",
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -126,17 +129,6 @@
    "notable_figures": "The lead performer is usually an inherited role responsible for training others.",
    "regional_variants": "Variations include the Razfah, Ardah, al-harbiyya, and al-wahabbiyya, the latter of which is found in rural and coastal areas of Ras Al Khayma and Fujairah.",
    "lineage": "Rooted in Bedouin martial traditions and tribal war rituals."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Stand in a row facing another row of performers.",
-    "Hop from one foot to the other in time with the drum rhythm.",
-    "Move head and stick/weapon in synchronization with the row.",
-    "Spin or throw the weapon (for advanced performers)."
-   ],
-   "rhythm": "Irregular seven-tone repeated pattern.",
-   "formation": "Two rows of men facing each other, with musicians in the center.",
-   "level_notes": "The lead performer role is inherited and involves training others."
   },
   "claims": [
    {
@@ -238,24 +230,6 @@
    "reference_recordings": [],
    "sound_description": "A rhythmic, percussive soundscape driven by drums and cymbals, layered with melodic flute or bagpipe lines and vocal chanting."
   },
-  "movement_profile": {
-   "posture": "Upright.",
-   "footwork": "Hopping from one foot to the other.",
-   "arms_and_hands": "Holding sticks, swords, or dummy rifles; spinning and throwing weapons.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Two rows of men facing each other; women stand at the front.",
-   "partnering": "not described in sources",
-   "tempo_feel": "Synchronous with drum rhythm.",
-   "signature_moves": [
-    {
-     "name": "Naash",
-     "description": "Women tossing their long hair from side to side."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Rhythm of the Blade: The Yowlah.",
    "logline": "Explore the Yowlah, a martial dance of the UAE that turns battle into a celebration of unity.",
@@ -267,30 +241,11 @@
     "The mechanics of the weapon dance and the naash ritual.",
     "Modern evolution: from tribal ritual to national competition."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic hop and row synchronization.",
-     "drills": [
-      "Rhythmic hopping in place.",
-      "Synchronizing head movement with a partner."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Incorporate stick handling.",
-     "drills": [
-      "Basic stick manipulation.",
-      "Maintaining rhythm while moving in a row."
-     ]
-    }
-   ],
    "visual_motifs": [
     "White dishdashas against desert landscapes",
     "The flash of spinning dummy rifles",
     "The rhythmic swaying of hair during the naash"
    ],
-   "instructor_persona": "An experienced Yowlah practitioner or heritage educator.",
    "music_cue": "Traditional drum-heavy Emirati ensemble music."
   },
   "connections": [
@@ -308,106 +263,28 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated rhythmic hopping and arm movements with sticks.",
-    "standing_version": "Reduced tempo and range of motion; focus on rhythmic swaying.",
-    "tempo_and_range": "Slower tempo, limited range for arms.",
-    "counts": "Simplified 4-count rhythm.",
-    "avoid": [
-     "Jumping",
-     "Rapid spinning of heavy weapons"
-    ]
-   },
-   "children": {
-    "game_version": "Simplified stick-passing game in a circle.",
-    "duration_minutes": "5",
-    "counts": "Basic 1-2-3-4 rhythm.",
-    "avoid": [
-     "Real weapons",
-     "High-intensity spinning"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-21T19:10:58Z",
   "qc_score": 7.75
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
-  },
-  "ritual_context": true
- },
- "performances": [
-  {
-   "youtube_id": "XP2dzjSuL6Q",
-   "url": "https://www.youtube.com/watch?v=XP2dzjSuL6Q",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "outdoor public plaza with many flag poles, large modern buildings, and spectators watching in the background",
-    "dancers": "group of adult men, numbering over ten, forming two facing lines and individuals performing solo movements",
-    "formation_and_space": "two parallel lines of men facing each other, with space between them where individual dancers move back and forth",
-    "posture": "upright torso, slight knee bend, weight shifting between feet",
-    "footwork": "stepping side to side or marching on the beat; exact foot placement details cannot be seen clearly due to long robes and video resolution",
-    "arms_and_hands": "holding sticks or dummy rifles horizontally or vertically, occasionally raising or waving them in the air",
-    "hips_and_torso": "minimal torso movement, slight leaning forward and backward during rhythmic bowing motions",
-    "partnering": "none",
-    "levels_jumps_turns": "some dancers perform bows or dips down toward the ground in unison while in line",
-    "costume_and_props": "traditional white kandura robes, white ghutrah headscarves with black igal cord, holding wooden sticks or dummy rifles",
-    "cannot_infer": "exact footwork details, weight distribution nuances, and subtle facial expressions are obscured by loose clothing and camera distance",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "drums"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 49,
-      "end_s": 59,
-      "what": "a solo dancer walks forward holding a stick horizontally with both hands, swaying it side to side while stepping to the rhythm"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
+   "rhythm": "performance"
   }
- ],
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 5,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/yowlah.json"
  },
- "fingerprint": "492d215d2adf8d23",
- "updated": "2026-12-02"
+ "fingerprint": "2c0f7e8728f1b40f",
+ "updated": "2026-12-22"
 }

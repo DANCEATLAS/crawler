@@ -92,14 +92,10 @@
    "lineage": "Gwoka developed during 17th-century slavery in Guadeloupe from West African drum and dance traditions (including Guinea Gulf and Congo roots) creolized with European influences. Woule specifically represents the triple-time waltz-influenced rhythm within the seven core gwoka patterns."
   },
   "teaching": {
-   "basic_steps": [
-    "Enter the lawonn circle responding to the lead soloist voice and boula triple pulse",
-    "Improvise foot movements in 3/4 rhythm while establishing eye and rhythmic contact with the makè drummer",
-    "Execute bodily shifts that prompt the makè drummer to respond with phrase-type accents"
-   ],
    "rhythm": "3/4 time (triple meter / 3 temps)",
    "formation": "Lawonn (open circle with soloist dancer in center)",
-   "level_notes": "Gwoka is an improvisational dance requiring active dialogic connection between dancer and makè drummer."
+   "level_notes": "Gwoka is an improvisational dance requiring active dialogic connection between dancer and makè drummer.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -197,16 +193,6 @@
     "Explore the 17th-century plantation origins where enslaved communities adapted European waltzes into percussive satire.",
     "Conclude with the UNESCO recognition of gwoka as a living symbol of Guadeloupean identity and resilience."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Internalize the 3/4 woule rhythm pulse",
-     "drills": [
-      "Clap along with the 3/4 boula drum cadence",
-      "Step rhythmically on beat 1 inside a small circle formation"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Hand-carved wooden ka drums with goat skins and wooden pegs",
     "A lawonn circle of spectators clapping and singing under evening lights",
@@ -255,8 +241,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -264,15 +250,22 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   },
   "ritual_context": true
  },
@@ -336,6 +329,6 @@
   "polished": false,
   "file": "episodes/woule.json"
  },
- "fingerprint": "cc159be5345bff68",
- "updated": "2026-12-17"
+ "fingerprint": "3a635ac1f3ee0a83",
+ "updated": "2026-12-22"
 }

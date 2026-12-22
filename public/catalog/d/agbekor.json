@@ -48,8 +48,7 @@
     "youtube_id": "7NUjDKOiyas",
     "role": "hero",
     "title": "Jason Aryeh Research Project. \"Agbekor\" ( War Dance from Volta Region,",
-    "channel": "Jason Aryeh",
-    "viral_score": 0
+    "channel": "Jason Aryeh"
    }
   ],
   "lat": 6.13,
@@ -85,10 +84,6 @@
     "title": "Agbekor Class Dance SMC",
     "channel": "MOre MEDIA",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -109,16 +104,10 @@
    "lineage": "Agbekor is a subclass of Ewe music and African dance, descending from the ancient Atamga tradition."
   },
   "teaching": {
-   "basic_steps": [
-    "Listen for the lead drummer's initial call",
-    "Execute the 'call to turn' transition",
-    "Perform the specific movement sequence dictated by the drum call",
-    "Execute the closing 'call to turn' to finish the sequence",
-    "Transition between slow and fast sections as signaled"
-   ],
    "rhythm": "Highly polyrhythmic",
    "formation": "Group ensemble responding to a lead drummer",
-   "level_notes": "Requires advanced rhythmic synchronization and knowledge of specific drum calls."
+   "level_notes": "Requires advanced rhythmic synchronization and knowledge of specific drum calls.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -206,32 +195,6 @@
     "The tempo shifts into the fast section, testing the endurance of the performers.",
     "A final 'call to turn' brings the ensemble to a synchronized halt."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Recognize the Call",
-     "drills": [
-      "Identify the specific rhythm of the 'call to turn'",
-      "Practice the basic stance while listening to the polyrhythms"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "The Turn",
-     "drills": [
-      "Execute the 'call to turn' movement in isolation",
-      "Sync the turn with a partner to ensure timing"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Sectional Transition",
-     "drills": [
-      "Transition from slow-tempo movement to the 'call to turn'",
-      "Respond to a surprise drum call for a new movement"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The lead drummer's hands",
     "Synchronized feet hitting the ground",
@@ -287,7 +250,7 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 9,
   "of": 15,
   "missing": [
@@ -318,6 +281,7 @@
   ],
   "via": {
    "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -461,6 +425,6 @@
   "polished": false,
   "file": "episodes/agbekor.json"
  },
- "fingerprint": "fed356b242bf97b3",
- "updated": "2026-12-18"
+ "fingerprint": "0eccd6e5d7286b51",
+ "updated": "2026-12-22"
 }

@@ -1,6 +1,6 @@
 # Taskiwin — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures; two or more connections
 
@@ -8,7 +8,7 @@
 **Instructor:** An elder High Atlas practitioner and master drum carver committed to cultural transmission.
 **Say it:** Taskiwin, Taskwin, High Atlas Berber dance, Tashelhit dance, Ahwash subgenre
 
-## Episode 1 · Meet Taskiwin · 9 min
+## Episode 1 · Meet Taskiwin · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Horns of the High Atlas: Morocco's Vanishing Martial Dance
@@ -78,14 +78,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form a wide circular boundary around the central flute and frame drum musicians
-NARRATION: Sound the opening astara rhythm on individual agwal clay drums to signal the community
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Taskiwin is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: High in the Western High Atlas mountains, Amazigh villagers perform Taskiwin—an endangered martial dance of shoulder vibrations and silver daggers aimed at restoring peace.
@@ -93,222 +89,7 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic stance and foot stomping · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic stance and foot stomping.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elder High Atlas practitioner and master drum carver committed to cultural transmission.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright posture carrying a white burnous and shoulder-mounted powder horn and dagger.
-NARRATION: Carrying and playing the agwal drum while keeping arms positioned to support shoulder movement.
-NARRATION: Rapid, isolated shaking and vibrating of the shoulders.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary structure).
-NARRATION: Rhythm pattern: Binary rhythm divided into two distinct sections matching choreographic figures..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form a wide circular boundary around the central flute and frame drum musicians
-NARRATION: Step 2: Sound the opening astara rhythm on individual agwal clay drums to signal the community
-NARRATION: Footwork from the sources: Rhythmic stomping of the feet matched to the frame drum cadence.
-NARRATION: Drill: Practice standing upright in relaxed shoulders
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Initiate precise rapid shoulder vibrations while holding the agwal goblet drum
-NARRATION: Step 4: Execute rhythmic foot stomping in synchronization with the binary frame drum meter
-NARRATION: Drill: Execute binary foot stomps to frame drum counts
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid aggressive or combative body language; weapons and movement are intended to attenuate warrior spirit and promote harmony.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic stance and foot stomping.
-NARRATION: Taskiwin serves as a social link providing identity, continuity, and cohesion for High Atlas communities.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Isolate shoulder vibrations while maintaining rhythm · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Isolate shoulder vibrations while maintaining rhythm.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elder High Atlas practitioner and master drum carver committed to cultural transmission.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright posture carrying a white burnous and shoulder-mounted powder horn and dagger.
-NARRATION: Carrying and playing the agwal drum while keeping arms positioned to support shoulder movement.
-NARRATION: Rapid, isolated shaking and vibrating of the shoulders.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary structure).
-NARRATION: Rhythm pattern: Binary rhythm divided into two distinct sections matching choreographic figures..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain shoulder vibration to strike the small bells on the left-shoulder Tiskt powder horn
-NARRATION: Drill: Isolate rapid shoulder shaking without moving lower torso
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Shoulder Shaking: Rapid vibration of the shoulders designed to sound the small bells hanging from the left-shoulder Tiskt horn.
-NARRATION: Foot Stomping: Rhythmic striking of the feet against the ground synchronized with the tallunt frame drums.
-NARRATION: Drill: Combine foot stomping with continuous shoulder vibration
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid aggressive or combative body language; weapons and movement are intended to attenuate warrior spirit and promote harmony.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation of roughly 20 dancers centered around musicians.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate shoulder vibrations while maintaining rhythm.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Full circle performance with agwal drum positioning · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full circle performance with agwal drum positioning.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An elder High Atlas practitioner and master drum carver committed to cultural transmission.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright posture carrying a white burnous and shoulder-mounted powder horn and dagger.
-NARRATION: Carrying and playing the agwal drum while keeping arms positioned to support shoulder movement.
-NARRATION: Rapid, isolated shaking and vibrating of the shoulders.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary structure).
-NARRATION: Rhythm pattern: Binary rhythm divided into two distinct sections matching choreographic figures..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute rhythmic foot stomping in synchronization with the binary frame drum meter
-NARRATION: Step 2: Maintain shoulder vibration to strike the small bells on the left-shoulder Tiskt powder horn
-NARRATION: Drill: Maintain agwal holding posture during shoulder work
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Shoulder Shaking: Rapid vibration of the shoulders designed to sound the small bells hanging from the left-shoulder Tiskt horn.
-NARRATION: Foot Stomping: Rhythmic striking of the feet against the ground synchronized with the tallunt frame drums.
-NARRATION: Drill: Execute dynamic changes between binary music sections within the circle formation
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid aggressive or combative body language; weapons and movement are intended to attenuate warrior spirit and promote harmony.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation of roughly 20 dancers centered around musicians.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full circle performance with agwal drum positioning.
-NARRATION: Taskiwin is a martial Amazigh dance tradition classified as a subgenre of Southern Moroccan Ahwash.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -320,7 +101,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear a white burnous and a white turban secured by an embroidered belt. Across the shoulder hangs a decorated silver scabbard containing a dagger. On the left shoulder, dancers wear the Tiskt, a decorated powder horn trimmed with dark burgundy fringes and small bells.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'hsaqPZwcM8o', 'checked_by_vision_model': True, 'title': 'Expo Dubai 2020 Morocco Pavilion–Ahwach Taskiwine: (1st Act)  أحواش تاسكيوين'}

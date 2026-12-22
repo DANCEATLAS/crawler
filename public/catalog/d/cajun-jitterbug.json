@@ -4,6 +4,7 @@
  "name": "Cajun Jitterbug",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "cajun-two-step",
  "countries": [
   "US"
  ],
@@ -257,8 +258,8 @@
   "qc_score": 9.25
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -270,13 +271,16 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -341,6 +345,6 @@
   "polished": false,
   "file": "episodes/cajun-jitterbug.json"
  },
- "fingerprint": "815d762fb04eb0ac",
- "updated": "2026-12-05"
+ "fingerprint": "f7e29dd57d040035",
+ "updated": "2026-12-22"
 }

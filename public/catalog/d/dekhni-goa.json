@@ -309,19 +309,22 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -382,6 +385,6 @@
   "polished": false,
   "file": "episodes/dekhni-goa.json"
  },
- "fingerprint": "1038c447323fcb0d",
- "updated": "2026-12-19"
+ "fingerprint": "ef3cd700c62398c4",
+ "updated": "2026-12-22"
 }

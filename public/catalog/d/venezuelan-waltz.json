@@ -99,12 +99,10 @@
  },
  "profile": {
   "teaching": {
-   "basic_steps": [
-    "Technique not described in sources"
-   ],
    "rhythm": "3/4 meter with syncopated silences, cross-rhythms, and 8-bar melodic phrasing",
    "formation": "Partner dance in salon settings; theatrical ballet formations in stage works",
-   "level_notes": "Technique not described in sources"
+   "level_notes": "Technique not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -259,8 +257,8 @@
   "qc_score": 9.25
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -280,6 +278,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -287,8 +289,7 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -360,6 +361,6 @@
   "polished": false,
   "file": "episodes/venezuelan-waltz.json"
  },
- "fingerprint": "3c69147c513402ac",
- "updated": "2026-12-17"
+ "fingerprint": "01ec21aec77938a1",
+ "updated": "2026-12-22"
 }

@@ -4,6 +4,7 @@
  "name": "Breaking (B-boying)",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "breaking-usa",
  "countries": [
   "US"
  ],
@@ -169,14 +170,6 @@
     "title": "Learn How To Backspin | Power Move Basics | Beginner Breaking Tutorial",
     "channel": "VincaniTV",
     "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "Im not a break dancer, but bc of you i've learn and improve new moves to add to  my dance, Thank you so much!!!!",
-     "Thank you so much. these videos are SUPER helpful!",
-     "I learned this in a week. Thank you so much"
-    ],
     "lesson_status": "in_review"
    },
    {
@@ -184,14 +177,6 @@
     "title": "How to Breakdance | Indian Step | Top Rock Basics",
     "channel": "VincaniTV",
     "level": "beginner",
-    "pos": 3,
-    "neg": 1,
-    "ratio": 1.5,
-    "evidence": [
-     "This is indeed one of the best tutorial of the Indian Step, you made it simple and easy for me to follow. I've learned this in just a few hours and I've incorpo",
-     "ohmygod, thank you so much. I know how to do it already after trying for 5mins.",
-     "@VincaniTV thank you so much ur my idol.\ncan you do a tutorial on hand hops? thanks again i love learning from you even though im 10"
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -547,18 +532,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -631,6 +617,6 @@
   "polished": false,
   "file": "episodes/breaking-bboying.json"
  },
- "fingerprint": "2493458de4c72deb",
- "updated": "2026-12-05"
+ "fingerprint": "d886bcaceae6136a",
+ "updated": "2026-12-22"
 }

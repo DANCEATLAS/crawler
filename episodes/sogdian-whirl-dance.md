@@ -1,6 +1,6 @@
 # Sogdian Whirl dance — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the music & instruments section; the costume & setting section; two or more connections
 

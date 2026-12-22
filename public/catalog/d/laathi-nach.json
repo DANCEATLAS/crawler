@@ -289,19 +289,22 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -365,6 +368,6 @@
   "polished": false,
   "file": "episodes/laathi-nach.json"
  },
- "fingerprint": "362460e1efed220c",
- "updated": "2026-12-16"
+ "fingerprint": "72ce939bd41edb8f",
+ "updated": "2026-12-22"
 }

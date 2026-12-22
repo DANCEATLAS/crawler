@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "serbian-folk-dance",
  "name": "Serbian folk dance",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RS"
@@ -156,6 +156,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "cacak"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -177,17 +181,6 @@
    "notable_figures": "Milija Spasojević, an accordionist who composed the melody for Užičko kolo in 1962. Saša Mutic, who composed the Robot Kolo in 1984.",
    "regional_variants": "Variants include the Šumadija-based Kolo in three steps, the northern Banat Malo Kolo, the eastern Serbian Rumenka Kolo, and the southeastern Čačak Kolo.",
    "lineage": "The tradition is part of the broader Slavic folk dance family, with influences from regional interactions and historical legacies."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Connect hands with neighbors in a V or W formation.",
-    "Move to the right using a triple step pattern.",
-    "Hop in place while maintaining the bounce.",
-    "Repeat the movement pattern to the left."
-   ],
-   "rhythm": "2/4 or 3/4 meter, with 8-measure phrasing.",
-   "formation": "Open or closed circle.",
-   "level_notes": "Beginners should focus on the lateral symmetry and maintaining the connection with the circle."
   },
   "claims": [
    {
@@ -327,28 +320,6 @@
    ],
    "sound_description": "Lively major-scale melodies often played on the accordion, characterized by rhythmic consistency that aligns with the 8-measure dance structure."
   },
-  "movement_profile": {
-   "posture": "Upright with hands connected in V or W formation.",
-   "footwork": "Lateral steps, triple steps, and hops.",
-   "arms_and_hands": "Hands connected and hanging by the body or under the arms; Vojvodina grip used in some variants.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Closed or open circle, moving laterally.",
-   "partnering": "Collective circle; in Malo Kolo, men and women alternate with specific shoulder/back grips.",
-   "tempo_feel": "Lively, with some dances starting slow and speeding up.",
-   "signature_moves": [
-    {
-     "name": "Triple step",
-     "description": "A basic movement motif used in the Kolo in three steps."
-    },
-    {
-     "name": "Hop",
-     "description": "A rhythmic hop performed in place."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Wheel of Serbia: Understanding the Kolo",
    "logline": "Discover the collective spirit of the Kolo, a dance that has united Serbian communities for generations.",
@@ -360,23 +331,11 @@
     "The significance of the UNESCO recognition.",
     "Participatory social dance in modern Serbia."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic lateral step.",
-     "drills": [
-      "Side-step right, side-step left.",
-      "Adding the hop on the third beat.",
-      "Linking hands with a partner."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Hands linked in a circle",
     "Traditional embroidered costumes",
     "Accordion player"
    ],
-   "instructor_persona": "A member of a local Cultural Artistic Society.",
    "music_cue": "Užičko kolo by Milija Spasojević"
   },
   "connections": [
@@ -389,22 +348,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Serbian Folk Dance (Balkan Folk Fest 2018) [WWW.ETOILE.APP]",
@@ -431,69 +374,20 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
- "performances": [
-  {
-   "youtube_id": "lup58Ftu4S0",
-   "url": "https://www.youtube.com/watch?v=lup58Ftu4S0",
-   "analysed_on": "2026-11-18",
-   "observation": {
-    "setting": "A stage in a theater, with a live band in the background.",
-    "dancers": "A group of mixed men and women.",
-    "formation_and_space": "The dancers form a line, holding hands, and move in a circle.",
-    "posture": "The dancers maintain an upright torso, with knees slightly bent.",
-    "footwork": "The dancers perform a series of quick, rhythmic steps, including hops and kicks, that are synchronized with the music.",
-    "arms_and_hands": "The dancers hold hands in a line, and sometimes raise their arms or use them to perform gestures.",
-    "hips_and_torso": "The dancers' torsos remain relatively still, with some slight movement to accommodate the footwork.",
-    "partnering": "The dancers are connected by holding hands in a line.",
-    "levels_jumps_turns": "The dancers perform jumps and kicks, and some dancers perform turns.",
-    "costume_and_props": "The dancers wear traditional Serbian folk costumes, including vests, skirts, and hats.",
-    "cannot_infer": "The video is a bit blurry, so it's hard to see the exact footwork.",
-    "music_heard": {
-     "instruments": [
-      "accordion",
-      "violin",
-      "guitar",
-      "bass",
-      "drum"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    }
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Cacak): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 4,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/serbian-folk-dance.json"
  },
- "fingerprint": "cc2639b7eb19ee2e",
- "updated": "2026-12-05"
+ "fingerprint": "97886eeb0168dde2",
+ "updated": "2026-12-22"
 }

@@ -74,12 +74,10 @@
    "lineage": "Subclass of sequence dance."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "Viennese Waltz Rhythm, Slow Foxtrot Rhythm, March Rhythm and Tango Rhythm",
    "formation": "not described in sources",
-   "level_notes": "New Vogue dances can be danced at different levels, with higher levels requiring more precise steps and the addition of arm and torso movement, known as styling."
+   "level_notes": "New Vogue dances can be danced at different levels, with higher levels requiring more precise steps and the addition of arm and torso movement, known as styling.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -186,8 +184,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -203,6 +201,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -212,8 +214,7 @@
    "formation": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -276,6 +277,6 @@
   "polished": false,
   "file": "episodes/new-vogue.json"
  },
- "fingerprint": "4d798c6b897d17d8",
- "updated": "2026-11-30"
+ "fingerprint": "1ba763554ddeb9ca",
+ "updated": "2026-12-22"
 }

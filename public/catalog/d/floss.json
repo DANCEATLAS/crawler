@@ -45,8 +45,7 @@
     "youtube_id": "KujchiodZEc",
     "role": "hero",
     "title": "Dancing on Live TV!! Meredith Vieira Show",
-    "channel": "JStu",
-    "viral_score": 0
+    "channel": "JStu"
    }
   ],
   "tier": "content_ready",
@@ -71,10 +70,6 @@
     "title": "How to Do The Backpack Kid Dance (THE FLOSS) | Deepak Tulsyan Dance Tutorial",
     "channel": "Deepak Tulsyan",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -82,10 +77,6 @@
     "title": "HOW TO DO THE FLOSS DANCE PART 2 | A Tutorial for EVERYONE",
     "channel": "Baby Gizmo",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -93,14 +84,6 @@
     "title": "FLOSS - Learn In 2 Minutes | Dance Moves In Minutes",
     "channel": "Jayden Rodrigues",
     "level": "general",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "Thank you so much sir...I want to learn this step from last one year...and I did it today...😊😊",
-     "Thank you so much Jayden....I really did learn it in 2 minutes🤗🙌",
-     "Thanks a lot ! That was easy to follow"
-    ],
     "lesson_status": "in_review"
    }
   ]
@@ -117,16 +100,10 @@
    "lineage": "not described in sources"
   },
   "teaching": {
-   "basic_steps": [
-    "Clench fists.",
-    "Swing arms from back to front on alternating sides.",
-    "Perform two swings in front of the body.",
-    "Perform one swing behind the body.",
-    "Coordinate with counter-hip movements."
-   ],
    "rhythm": "not described in sources",
    "formation": "not described in sources",
-   "level_notes": "Requires high speed and coordination of arms and hips."
+   "level_notes": "Requires high speed and coordination of arms and hips.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -204,24 +181,6 @@
     "The impact of Fortnite and the resulting copyright controversies.",
     "Cultural reception in schools and media."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the arm swing motion.",
-     "drills": [
-      "Practice clenching fists.",
-      "Swing arms side to side without hip movement."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate hip movement.",
-     "drills": [
-      "Add counter-hip swings to the arm motion.",
-      "Practice the 2-front, 1-back rhythm."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Split-screen comparisons of early YouTube videos and Fortnite emotes.",
     "Graphic overlays showing the arm trajectory."
@@ -279,7 +238,7 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 10,
   "of": 15,
   "missing": [
@@ -308,6 +267,7 @@
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -647,6 +607,6 @@
   "polished": false,
   "file": "episodes/floss.json"
  },
- "fingerprint": "c34668de07784ba7",
- "updated": "2026-12-16"
+ "fingerprint": "a2ec073d98579580",
+ "updated": "2026-12-22"
 }

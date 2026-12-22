@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "isicathamiya-south-africa",
  "name": "Isicathamiya",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZA"
@@ -74,6 +74,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -94,16 +97,6 @@
    "notable_figures": "Joseph Shabalala, founder of Ladysmith Black Mambazo, and Solomon Linda, composer of 'Mbube'.",
    "regional_variants": "not described in sources",
    "lineage": "Evolved from traditional Zulu music and American minstrel/vaudeville influences; related to the 'Mbube' style."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Semicircle formation with leader in front",
-    "Standing still in makwaya choral position",
-    "Executing synchronized 'i-steps' (leg dances)"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Semicircle",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -185,24 +178,6 @@
    ],
    "sound_description": "A cappella choral music featuring tight vocal harmonies, a tenor lead, and a distinct bass section, characterized by a blend of traditional Zulu polyphony and Western choral influence."
   },
-  "movement_profile": {
-   "posture": "Upright, alert",
-   "footwork": "Soft tip-toe steps and synchronized leg movements known as 'i-steps'",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Semicircle with leader in front",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "i-steps",
-     "description": "Synchronized leg dances performed to the rhythm of the song"
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Sound of the Night: Isicathamiya",
    "logline": "Discover the Zulu choral tradition that moved from the mining camps of South Africa to the global stage.",
@@ -215,22 +190,11 @@
     "The global impact of Ladysmith Black Mambazo",
     "A look at the all-night competition culture"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the vocal formation",
-     "drills": [
-      "Practice call-and-response",
-      "Learn the SATB roles"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Suits with white gloves",
     "Semicircle formation",
     "Shiny black shoes"
    ],
-   "instructor_persona": "A knowledgeable choir leader familiar with Zulu choral traditions.",
    "music_cue": "A capella choral harmony with a strong bass foundation."
   },
   "connections": [
@@ -248,127 +212,30 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Performers can remain seated while focusing on vocal harmony and upper body gestures.",
-    "standing_version": "Performers can stand with support, focusing on the vocal aspects rather than the leg-intensive i-steps.",
-    "tempo_and_range": "Reduced tempo to accommodate breathing and vocal endurance.",
-    "counts": "Simplified rhythmic patterns.",
-    "avoid": [
-     "Jumping",
-     "Rapid footwork",
-     "Prolonged standing"
-    ]
-   },
-   "children": {
-    "game_version": "A simplified call-and-response game focusing on vocal imitation and basic group movement.",
-    "duration_minutes": "10-15 minutes",
-    "counts": "Basic 4/4 timing for simplicity.",
-    "avoid": [
-     "Complex vocal polyphony",
-     "Intense leg movements"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-17T17:25:14Z",
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
-  },
-  "ritual_context": true
- },
- "performances": [
-  {
-   "youtube_id": "hWkIsSKWhWc",
-   "url": "https://www.youtube.com/watch?v=hWkIsSKWhWc",
-   "analysed_on": "2026-12-19",
-   "observation": {
-    "setting": "Basements of downtown men's hostels and a stage, South Africa",
-    "dancers": "Groups of men",
-    "formation_and_space": "Groups standing in lines or semi-circles, with one or more soloists moving in front of the group",
-    "posture": "Torso is upright or slightly bent forward, knees are bent and flexible",
-    "footwork": "Stomping, high-stepping, and rhythmic footwork that emphasizes the beat; exact weight transfer is difficult to see due to camera cuts and low resolution",
-    "arms_and_hands": "Arms are used for expressive gestures, often held out to the sides or in front of the body; hands are sometimes used to clap or make rhythmic motions",
-    "hips_and_torso": "Torso is used for rhythmic movement, with some slight swaying or bending",
-    "partnering": "None",
-    "levels_jumps_turns": "Jumps, squats, and some floor work are visible",
-    "costume_and_props": "Matching suits, bow ties, white gloves, and two-tone shoes",
-    "cannot_infer": "Low-resolution sampled frames do not establish exact weight transfer or fast footwork.",
-    "music_heard": {
-     "instruments": [],
-     "vocals": "Chorus with a lead singer",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 10,
-      "what": "A group of men in suits performing synchronized, rhythmic stomping and high-stepping movements while singing in a chorus."
-     },
-     {
-      "start_s": 30,
-      "end_s": 40,
-      "what": "A soloist in the center of a group performs a high-energy, rhythmic dance with stomping and arm gestures, while the group provides vocal accompaniment."
-     },
-     {
-      "start_s": 47,
-      "end_s": 55,
-      "what": "A group of men on stage in matching suits perform a synchronized, stylized dance with precise arm and leg movements."
-     },
-     {
-      "start_s": 115,
-      "end_s": 125,
-      "what": "A group of men in suits perform a synchronized, rhythmic dance with arm gestures and stomping, while singing in a chorus."
-     },
-     {
-      "start_s": 137,
-      "end_s": 145,
-      "what": "A soloist kneels on the floor and performs a dramatic, expressive movement while the group stands behind him and sings."
-     },
-     {
-      "start_s": 150,
-      "end_s": 160,
-      "what": "A group of men in suits perform a synchronized, rhythmic dance with high-stepping and arm gestures, while singing in a chorus."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
+   "rhythm": "performance"
   }
- ],
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 7,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/isicathamiya-south-africa.json"
  },
- "fingerprint": "84c100830a296820",
- "updated": "2026-12-19"
+ "fingerprint": "1501f2feb656eff6",
+ "updated": "2026-12-22"
 }

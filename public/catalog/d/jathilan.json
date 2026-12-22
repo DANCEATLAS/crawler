@@ -172,12 +172,10 @@
    "lineage": "Jathilan belongs to the broader Javanese hobbyhorse dance tradition and is specifically embedded within the Reog Ponorogo performance tradition of East Java."
   },
   "teaching": {
-   "basic_steps": [
-    "technique not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "Group of two to eight dancers in a cordoned-off performance area separated from the audience.",
-   "level_notes": "Performers mount flat woven bamboo horses and execute synchronized troop riding movements while wearing ankle bells."
+   "level_notes": "Performers mount flat woven bamboo horses and execute synchronized troop riding movements while wearing ankle bells.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -377,35 +375,6 @@
     "Detail the contrast between Reog Ponorogo's Jathil performers and trance-based Kuda Lumping traditions.",
     "Highlight the modern transition from gemblakan youth to female dancers carrying on the equestrian choreography."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Mount handling and stepping",
-     "drills": [
-      "Holding the woven bamboo horse steadily between the legs while maintaining balance.",
-      "Walking in unison to the rhythm of dog-dog drums and gongs.",
-      "Synchronizing ankle bell jingling with foot placement."
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Troop formation patterns",
-     "drills": [
-      "Practicing linear cavalry charges in lines of two to four riders.",
-      "Executing circular riding trajectories within a cordoned boundary.",
-      "Coordinating horse head turns and stylized arm gestures."
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Ensemble performance",
-     "drills": [
-      "Full simulated troop maneuvers with dynamic group pacing.",
-      "Seamless formation shifts matching tempo cues from the percussion.",
-      "Polished presentation combining costume presentation, horse handling, and percussion resonance."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Intricately painted woven bamboo horses with sequin trim.",
     "Small brass ankle bells ringing in rhythm with footwork.",
@@ -490,20 +459,27 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -576,6 +552,6 @@
   "polished": false,
   "file": "episodes/jathilan.json"
  },
- "fingerprint": "ad48ad805822bbdd",
- "updated": "2026-12-16"
+ "fingerprint": "ce41f60fab8cff01",
+ "updated": "2026-12-22"
 }

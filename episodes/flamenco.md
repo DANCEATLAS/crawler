@@ -1,6 +1,6 @@
 # Flamenco — episode pack
 
-*Status: complete · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection.

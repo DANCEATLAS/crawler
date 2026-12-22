@@ -282,18 +282,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -355,6 +356,6 @@
   "polished": false,
   "file": "episodes/lean-wit-it-rock-wit-it.json"
  },
- "fingerprint": "4b01d00cc51a9949",
- "updated": "2026-12-04"
+ "fingerprint": "53142ae8e2477381",
+ "updated": "2026-12-22"
 }

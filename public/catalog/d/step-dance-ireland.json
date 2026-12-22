@@ -4,6 +4,7 @@
  "name": "Irish stepdance",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "irish-step-dance",
  "countries": [
   "IE"
  ],
@@ -288,11 +289,63 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "VBGIGS Presents The Rhodes Academy of Irish Dance",
+    "url": "https://archive.org/details/covbva-VBGIGS_Presents_The_Rhodes_Academy_of_Irish_Dance",
+    "year": 2023,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Ireland is an island full of poetry, myth, music and motion. Stories of mystical creatures and folklore come to life through songs and dances of each Irish region. Fleet-footed dancers from the Rhodes Academy of Irish Dance, with their national championship fiddlers, Sean Heely and Colin McGlynn, pr",
+    "source": "archive"
+   },
+   {
+    "title": "PCN Kingston Resident in World Irish Dancing Championship",
+    "url": "https://archive.org/details/PCN_Kingston_Resident_in_World_Irish_Dancing_Championship",
+    "year": 2016,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "PCN PACTV Community News Kingston Resident in World Irish Dancing Championship If you haven’t seen River Dance or Lord of the Dance, you might not be able to appreciate just how much work is involved in getting those dancers to that level in the world of Irish step dancing. For the past two years, t",
+    "source": "archive"
+   },
+   {
+    "title": "PCN Irish Step Dancing Dunleavy Shaffer School of Irish Dance",
+    "url": "https://archive.org/details/PCN_Irish_Step_Dancing_Dunleavy_Shaffer_School_of_Irish_Dance",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "PCN PACTV Community News Irish Step Dancing Dunleavy Shaffer School of Irish Dance It seems everyone is Irish on St Patty's day. But here on the south shore many of us do in fact come from Irish heritage. So it's no wonder that within our 4 communities, we are home to world ranking Irish Step dancer",
+    "source": "archive"
+   },
+   {
+    "title": "Mayor Menino Hosts World Irish Step Dancing Champions",
+    "url": "https://archive.org/details/Mayor_Menino_Hosts_World_Irish_Step_Dancing_Champions",
+    "year": 2013,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Mayor Thomas M. Menino hosts 2012 Irish Step Dancing World Champion Malissa McCarthy , former world champion Ashley Smith, and Boston-based Irish dance instructor Rita O'Shea in advance of this weekend's World Irish Dancing Championships at the Hynes Convention Center.",
+    "source": "archive"
+   },
+   {
+    "title": "S4 - Ep 15: Dancing Beyond Boundaries: The Step Crew Is Ready to Ignite the Dublin Irish Festival",
+    "url": "https://archive.org/details/dubloh-S4_Ep_15_-_Dancing_Beyond_Boundaries_-_The_Step_Crew_Is_Ready_to_Ignite_the_Dublin_Irish_F",
+    "year": 2025,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "The magic of dance comes alive in this captivating conversation with The Step Crew, the innovative dance ensemble that blends Ottawa Valley step dancing, Irish step dancing, and elements of tap into a mesmerizing performance style all their own. Brothers Jon and Nathan Pilatzky join Cara Butler (Jon",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-21T20:29:55Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 12,
   "of": 15,
   "missing": [
@@ -306,7 +359,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -319,6 +372,6 @@
   "polished": false,
   "file": "episodes/step-dance-ireland.json"
  },
- "fingerprint": "0d528977288f19a6",
- "updated": "2026-12-21"
+ "fingerprint": "c007b3f2bb4a623b",
+ "updated": "2026-12-22"
 }

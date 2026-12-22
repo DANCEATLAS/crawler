@@ -96,16 +96,10 @@
    "lineage": "A descendant of the 18th and 19th-century quadrille."
   },
   "teaching": {
-   "basic_steps": [
-    "Forward and back",
-    "Right and left hand turns",
-    "Grand chain",
-    "Promenade",
-    "Bows and courtesies"
-   ],
    "rhythm": "not described in sources",
    "formation": "Four couples in a square",
-   "level_notes": "The figures increase in difficulty, with the fifth figure requiring the most precise timing."
+   "level_notes": "The figures increase in difficulty, with the fifth figure requiring the most precise timing.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -213,16 +207,6 @@
     "The role of the dance in modern school proms.",
     "Demonstration of the fifth figure's timing."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn the square formation",
-     "drills": [
-      "Positioning",
-      "Basic forward and back"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Formal ballroom",
     "High school prom setting"
@@ -272,8 +256,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 8,
+  "standard": "AR-2",
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -297,12 +281,16 @@
     "label": "the instruments and what the music sounds like"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -315,6 +303,6 @@
   "polished": false,
   "file": "episodes/les-lanciers.json"
  },
- "fingerprint": "4b62a0b0fd6424ca",
- "updated": "2026-12-21"
+ "fingerprint": "2df5d1b763c7c234",
+ "updated": "2026-12-22"
 }

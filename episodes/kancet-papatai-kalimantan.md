@@ -1,6 +1,6 @@
 # Kancet Papatai — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; lineage
 
@@ -8,7 +8,7 @@
 **Instructor:** An energetic cultural historian and traditional practitioner grounded in Dayak martial heritage and artistic history.
 **Say it:** Kancet Papatai, Kanjet Papatai, Kancet war dance, Dayak war dance
 
-## Episode 1 · Meet Kancet Papatai · 9 min
+## Episode 1 · Meet Kancet Papatai · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Warrior's Shield: Dayak Kenyah Kancet Papatai
@@ -74,14 +74,10 @@ NARRATION: Kancet Papatai is same region of Hudoq: Another traditional Dayak rit
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Low combat crouch holding kelembit shield forward
-NARRATION: Nimble leaping footwork shifting spatial direction
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: The dance incorporates an heirloom Dayak sword that is considered a sacred item containing supernatural powers.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Step into the rainforests of East Kalimantan to witness the high-agility Kancet Papatai, where Dayak Kenyah dancers wield carved wooden shields and ancestral swords to tell the story of a hero earning the title Ajai.
@@ -89,218 +85,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the dynamic combat crouch and balance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the dynamic combat crouch and balance.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic cultural historian and traditional practitioner grounded in Dayak martial heritage and artistic history.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, agile combat stance ready to spring or crouch instantly
-NARRATION: One hand grips the kelembit wooden shield for defense; the other hand manipulates the Dayak sword in striking and parrying motions
-NARRATION: Dynamic dynamic torso movements facilitating swift direction changes during simulated combat
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Plucked lute patterns from the sapeh accompanying Sak Paku songs.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Low combat crouch holding kelembit shield forward
-NARRATION: Step 2: Nimble leaping footwork shifting spatial direction
-NARRATION: Footwork from the sources: Nimble, energetic shifts, crouches, and fast footwork simulating battle engagement
-NARRATION: Drill: Practice holding a low crouch while maintaining forward spatial awareness
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Defensive shield block paired with forward sword thrust
-NARRATION: Step 4: Vocal cry execution during high-energy agility attack
-NARRATION: Drill: Basic weight shifts left to right in a defensive stance
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid careless handling of authentic props or treating the sacred heirloom mandau sword lightly.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements holding lightweight prop shield and upper-body defensive blocks while seated. · For children: Warrior Tag: Children practice crouching behind safe foam shields and stepping nimbly to the pluck of the sapeh.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements holding lightweight prop shield and upper-body defensive blocks while seated. · For children: Warrior Tag: Children practice crouching behind safe foam shields and stepping nimbly to the pluck of the sapeh. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the dynamic combat crouch and balance.
-NARRATION: The performance of Kancet Papatai acts as both a historical reenactment and a cultural assertion of heroism, strength, and community protection among the Dayak Kenyah.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Coordinate shield positioning with footwork shifts · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate shield positioning with footwork shifts.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic cultural historian and traditional practitioner grounded in Dayak martial heritage and artistic history.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, agile combat stance ready to spring or crouch instantly
-NARRATION: One hand grips the kelembit wooden shield for defense; the other hand manipulates the Dayak sword in striking and parrying motions
-NARRATION: Dynamic dynamic torso movements facilitating swift direction changes during simulated combat
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Plucked lute patterns from the sapeh accompanying Sak Paku songs.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Low combat crouch holding kelembit shield forward
-NARRATION: Step 2: Nimble leaping footwork shifting spatial direction
-NARRATION: Drill: Step and turn while holding shield position forward
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Defensive shield block paired with forward sword thrust
-NARRATION: Step 4: Vocal cry execution during high-energy agility attack
-NARRATION: Kelembit Shield Parry: Defensive forward positioning of the carved wooden shield while maneuvering footwork
-NARRATION: Ajai Combat Leap: Agile, nimble jump accompanied by a warrior vocal cry simulating an strike
-NARRATION: Drill: Integrate sharp directional springs from low to mid level
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid careless handling of authentic props or treating the sacred heirloom mandau sword lightly.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements holding lightweight prop shield and upper-body defensive blocks while seated. · For children: Warrior Tag: Children practice crouching behind safe foam shields and stepping nimbly to the pluck of the sapeh.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements holding lightweight prop shield and upper-body defensive blocks while seated. · For children: Warrior Tag: Children practice crouching behind safe foam shields and stepping nimbly to the pluck of the sapeh. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or dynamic paired combat path moving freely across the stage or ground
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate shield positioning with footwork shifts.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Execute high-agility leaps and sword work with vocal cries · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute high-agility leaps and sword work with vocal cries.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An energetic cultural historian and traditional practitioner grounded in Dayak martial heritage and artistic history.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, agile combat stance ready to spring or crouch instantly
-NARRATION: One hand grips the kelembit wooden shield for defense; the other hand manipulates the Dayak sword in striking and parrying motions
-NARRATION: Dynamic dynamic torso movements facilitating swift direction changes during simulated combat
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Plucked lute patterns from the sapeh accompanying Sak Paku songs.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Defensive shield block paired with forward sword thrust
-NARRATION: Step 2: Vocal cry execution during high-energy agility attack
-NARRATION: Drill: Full simulated combat sequence incorporating jumping bounds and vocal shouts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Kelembit Shield Parry: Defensive forward positioning of the carved wooden shield while maneuvering footwork
-NARRATION: Ajai Combat Leap: Agile, nimble jump accompanied by a warrior vocal cry simulating an strike
-NARRATION: Drill: Synchronizing rapid footwork precisely to sapeh lute rhythms
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid careless handling of authentic props or treating the sacred heirloom mandau sword lightly.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements holding lightweight prop shield and upper-body defensive blocks while seated. · For children: Warrior Tag: Children practice crouching behind safe foam shields and stepping nimbly to the pluck of the sapeh.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements holding lightweight prop shield and upper-body defensive blocks while seated. · For children: Warrior Tag: Children practice crouching behind safe foam shields and stepping nimbly to the pluck of the sapeh. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or dynamic paired combat path moving freely across the stage or ground
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute high-agility leaps and sword work with vocal cries.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

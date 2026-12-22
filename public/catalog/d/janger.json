@@ -176,10 +176,6 @@
     "title": "Ucapan HUT Kab. Badung ke 15 th dan Tutorial Tari Janger PAUD",
     "channel": "tk werdhi kumara",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -187,10 +183,6 @@
     "title": "Tutorial Tari Janger Mustika Nusantara",
     "channel": "the mulkans",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -211,17 +203,10 @@
    "lineage": "Janger arose in the 1920s from the vocal culture of horse drivers in North Bali, sharing ensemble roles with the kecak tradition and standing alongside other regional forms like Gandrung."
   },
   "teaching": {
-   "basic_steps": [
-    "Tableau vivant opening posture",
-    "Elaborate male kecak movement sequence",
-    "Two-row seated formation for male dancers",
-    "Slow female janger entrance with singing",
-    "Fluid, undulating arm movements",
-    "Perimeter seating forming theatrical playing boundary"
-   ],
    "rhythm": "not described in sources",
    "formation": "Two rows of six male dancers facing each other, female dancers entering and forming two rows of six within a perimeter boundary",
-   "level_notes": "Beginners start with static tableau alignment and the coordination of choral singing with fluid arm gestures."
+   "level_notes": "Beginners start with static tableau alignment and the coordination of choral singing with fluid arm gestures.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -425,35 +410,6 @@
     "Twelve female janger dancers step forward, singing regional folk melodies with undulating arms.",
     "The women arrange themselves in parallel rows within the male perimeter, setting the stage for a domestic drama."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Formation and Stillness",
-     "goal": "Master the spatial layout and opening tableau",
-     "drills": [
-      "Hold the static opening tableau vivant position for 30 seconds",
-      "Transition into two facing lines of six dancers",
-      "Maintain seated boundary posture while tracking center space"
-     ]
-    },
-    {
-     "level": "Level 2: Undulating Arms",
-     "goal": "Develop continuous fluid arm movements",
-     "drills": [
-      "Isolate wrist and elbow articulation in slow tempo",
-      "Coordinate continuous arm waves across horizontal planes",
-      "Execute fluid arm undulations while maintaining vocal breath support"
-     ]
-    },
-    {
-     "level": "Level 3: Song and Entrance Integration",
-     "goal": "Combine vocal delivery with coordinated group entrance",
-     "drills": [
-      "Sing the welcoming song while holding group alignment",
-      "Paced walking entrance into the interior lane",
-      "Synchronize the complete sequence from tableau to seated perimeter framing"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Parallel rows of six dancers creating geometric framing",
     "Undulating arms weaving through the visual field",
@@ -497,12 +453,13 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -808,6 +765,6 @@
   "polished": false,
   "file": "episodes/janger.json"
  },
- "fingerprint": "52f6916fb7dd71ea",
- "updated": "2026-12-14"
+ "fingerprint": "e560705d61031332",
+ "updated": "2026-12-22"
 }

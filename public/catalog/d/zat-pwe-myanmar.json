@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zat-pwe-myanmar",
  "name": "Zat Pwe",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MM"
@@ -62,6 +62,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "historical",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -85,14 +88,6 @@
    "notable_figures": "Notable figures include Mya Chay Gyin Ma Ngwe Myaing, a mother of Mandalay's third dramatic arts era, alongside her frequent partners Aung Si Bala, Sein Oak, Ba Lun, Ba Tun, Ba Hlaing, the Great Po Sein, and student Shwe Man Tin Maung.",
    "regional_variants": "Zat pwe is closely associated with cultural centers like Mandalay and Rangoon, with performers distinguishing their craft from contemporary forms such as anyeint.",
    "lineage": "The tradition is passed down through generations of performers and teachers, linking historical masters like Ma Htwe Lay and Ma Ngwe Myaing with subsequent students of Burmese dance."
-  },
-  "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -160,19 +155,6 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Emerald Anklet of Mandalay",
    "logline": "Explore the historic world of Burmese zat pwe through the life and legacy of master dancer Mya Chay Gyin Ma Ngwe Myaing.",
@@ -183,13 +165,11 @@
     "Collaborations with prominent artists like Ba Hlaing, Sein Beda, and the Great Po Sein.",
     "Signature stage plays, musical compositions, and teaching legacy including Shwe Man Tin Maung."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Archival photographs of traditional Burmese performers",
     "Historical streetscapes of Mandalay and Rangoon",
     "Traditional theatrical stage settings"
    ],
-   "instructor_persona": "A cultural historian specializing in twentieth-century Burmese performing arts.",
    "music_cue": "Traditional Burmese classical compositions by YMB Saya Tin or Nandawshe Saya Tin."
   },
   "connections": [
@@ -207,124 +187,32 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "historical",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "0",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-16T05:29:33Z",
   "qc_score": 8.95
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "EYAWwfAX3bY",
-   "url": "https://www.youtube.com/watch?v=EYAWwfAX3bY",
-   "analysed_on": "2026-12-17",
-   "observation": {
-    "setting": "a stage in a theater, with a traditional Burmese orchestra (saung gauk, drums, gongs) in the background",
-    "dancers": "mixed group of men and women; soloists and small groups",
-    "formation_and_space": "the dancers move across the stage, often in pairs or solo, with others sitting on the floor in the background",
-    "posture": "the torso is often held upright, but the dancers frequently bend their knees and lower their center of gravity, sometimes to a deep squat",
-    "footwork": "the footwork is intricate, with small, precise steps, often involving heel-toe movements and quick, rhythmic shifts of weight",
-    "arms_and_hands": "the arms and hands are very expressive, with fluid, graceful movements, often held in specific, stylized positions with fingers extended",
-    "hips_and_torso": "the torso is generally held with a slight, elegant curve, and there are subtle, controlled movements of the hips and shoulders",
-    "partnering": "there is some interaction between dancers, but it is not a traditional partner dance; they move in coordination with each other",
-    "levels_jumps_turns": "the dancers frequently change levels, from standing to deep squats, and perform small, controlled jumps and turns",
-    "costume_and_props": "the dancers wear traditional Burmese costumes, including long, flowing skirts (longyi), ornate jackets, and headpieces",
-    "cannot_infer": "the video is a compilation of different performances, so it is difficult to determine the exact context of each segment; the low resolution and fast-paced editing make it difficult to see the fine details of the footwork and hand movements",
-    "music_heard": {
-     "instruments": [
-      "saung gauk",
-      "drums",
-      "gongs"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "varied",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 10,
-      "what": "a dancer in a deep squat, with arms extended and hands in a stylized pose, moving with fluid, graceful motions"
-     },
-     {
-      "start_s": 15,
-      "end_s": 25,
-      "what": "a dancer performing a series of quick, precise steps, with arms and hands moving in a rhythmic, expressive pattern"
-     },
-     {
-      "start_s": 40,
-      "end_s": 50,
-      "what": "a dancer performing a graceful turn, with arms held in a specific, stylized position"
-     },
-     {
-      "start_s": 130,
-      "end_s": 140,
-      "what": "a dancer in a deep squat, with arms and hands moving in a fluid, expressive pattern, while another dancer moves around them"
-     },
-     {
-      "start_s": 230,
-      "end_s": 240,
-      "what": "a group of dancers performing a coordinated sequence of movements, with arms and hands moving in unison"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 10,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/zat-pwe-myanmar.json"
  },
- "fingerprint": "550c6c2170b9576a",
- "updated": "2026-12-17"
+ "fingerprint": "4b9c9b6cd0fb2e29",
+ "updated": "2026-12-22"
 }

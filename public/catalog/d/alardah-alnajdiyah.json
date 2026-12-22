@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "alardah-alnajdiyah",
  "name": "Alardah Alnajdiyah (Saudi Ardah)",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "najdi-ardah",
  "countries": [
   "SA"
  ],
@@ -100,6 +101,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -117,17 +121,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "While Najdi Ardah is the most common and televised form in Saudi Arabia, other variations exist throughout the Arabian Peninsula. Within Saudi Arabia, distinct regional versions are practiced in the southern provinces of Najran, Asir, and Jizan.",
    "lineage": "The dance is part of the broader tradition of Ardah found across the Arabian Peninsula, sharing thematic similarities with other regional performances like the Mizmar and Yowlah."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Form two parallel rows facing each other.",
-    "Step forward and backward in rhythm with the drums.",
-    "Raise and lower the sword or cane in time with the body movement.",
-    "Tilt the hand holding the sword to one side."
-   ],
-   "rhythm": "Rhythmic drumming with a sequence of large to small drums.",
-   "formation": "Two rows of men facing each other with an open space in the center.",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -216,19 +209,6 @@
    "reference_recordings": [],
    "sound_description": "The music is defined by the layered sound of large and small drums providing a steady beat for the rhythmic chanting of poetry."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "steps forward and backward",
-   "arms_and_hands": "raising and lowering swords or canes, tilting the hand to one side",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "two rows of men facing each other with a central space",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Sword and the Song: The Saudi Ardah",
    "logline": "Discover the history and movement of Saudi Arabia's most iconic national dance.",
@@ -241,13 +221,11 @@
     "The role of the poet and the chorus of participants.",
     "Closing on the dance's role in modern national celebrations."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Two rows of men in traditional dress",
     "Light swords held aloft",
     "The central flag-bearer"
    ],
-   "instructor_persona": "A cultural historian or traditional dance practitioner.",
    "music_cue": "Rhythmic drum beat followed by male vocal chanting."
   },
   "connections": [
@@ -265,98 +243,28 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-18T20:38:02Z",
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "lu01R77Pp9k",
-   "url": "https://www.youtube.com/watch?v=lu01R77Pp9k",
-   "analysed_on": "2026-11-24",
-   "observation": {
-    "setting": "outdoor public square, daytime, likely a cultural festival or celebration",
-    "dancers": "large group of men, standing in two parallel lines",
-    "formation_and_space": "two parallel lines facing each other, with dancers standing shoulder-to-shoulder",
-    "posture": "upright torso, knees slightly bent, weight distributed evenly on both feet",
-    "footwork": "rhythmic stepping, shifting weight from one foot to the other in time with the beat; precise footwork is obscured by the long robes",
-    "arms_and_hands": "arms held at the sides or slightly bent, some men hold swords in their right hands, pointing them upwards or resting them on their shoulders",
-    "hips_and_torso": "slight, rhythmic swaying of the torso in unison with the group",
-    "partnering": "none, the dance is performed as a collective group movement",
-    "levels_jumps_turns": "mostly standing, with occasional rhythmic knee bends",
-    "costume_and_props": "traditional Saudi attire: thobe (long white robe), bisht (cloak), and ghutra/shemagh (head covering); some men carry swords",
-    "cannot_infer": "the exact footwork is obscured by the long thobes, and the camera angle makes it difficult to see the full range of motion",
-    "music_heard": {
-     "instruments": [
-      "drums"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 20,
-      "end_s": 25,
-      "what": "the group sways in unison while holding swords, creating a synchronized, powerful visual effect"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 8,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/alardah-alnajdiyah.json"
  },
- "fingerprint": "ecfca14163d1c956",
- "updated": "2026-11-24"
+ "fingerprint": "f6b7e3523446d528",
+ "updated": "2026-12-22"
 }

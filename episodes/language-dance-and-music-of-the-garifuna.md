@@ -1,6 +1,6 @@
 # Language, dance and music of the Garifuna — episode pack
 
-*Status: withheld-chapters · built 2026-12-21 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 

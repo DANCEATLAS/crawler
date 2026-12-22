@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zapin",
  "name": "Zapin",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MY"
@@ -175,36 +175,16 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "zapin-malaysia"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-15T17:59:47Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "juQOrIFBw2w",
-    "title": "JOM BELAJAR : ASAS TARI GERAK ZAPIN",
-    "channel": "mysenibudaya JKKN",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "OB3OZ2fFJEo",
-    "title": "TUTORIAL ZAPIN MELAYU JOHOR | #zapin #ZapinJohor |  Cikgu Sany",
-    "channel": "Cikgu Sany",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "mak-yong",
    "khon",
@@ -222,21 +202,6 @@
    "notable_figures": "In Johor, the late Rabu bin Haron (Wak Rabu) is credited as the founder of Zapin Lenga, a foundational style of the dance. His legacy was passed to Haji Sukur bin Basir and is currently preserved by cultural practitioner Majid bin Rawino. Arab communities in Malaysia, especially in Johor, have played a significant role in maintaining and promoting Arab Zapin traditions.",
    "regional_variants": "Zapin exists in numerous regional variants across Malaysia, Indonesia, Brunei, and Singapore, each with distinct movement styles and musical accompaniments. Examples include Zapin Arab (energetic, Arab-influenced style), Zapin Melayu Johor (more controlled and refined), Zapin Lenga (Johor), Zapin Api (Riau), Zapin Jambi (Sumatra), and Zapin Singapura (Singapore). Variants differ in footwork complexity, tempo, instrumentation, and performance context.",
    "lineage": "Zapin descends from Yemeni dance traditions brought by Hadrami traders and missionaries, blending Arab musical and dance elements with indigenous Malay culture. The gambus lute and marwas drums reflect this heritage. Over centuries, Zapin incorporated influences from Indian and Western instruments and adapted to local Malay aesthetics and social functions, evolving into a living tradition across the Malay Archipelago."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Step One: Begin with feet together, step forward with right foot",
-    "Step Two: Step backward with left foot",
-    "Step Three: Step sideways to right",
-    "Step Four: Step sideways to left",
-    "Step Five: Small hop or bounce on both feet",
-    "Step Six: Return to starting position",
-    "Kopak: Transitional movement connecting steps with rhythmic foot taps",
-    "Wainab: Closing movement with graceful arm sweep and composed posture"
-   ],
-   "rhythm": "4/4 meter with marwas drums setting tempo; foot stomps accentuate fourth beat",
-   "formation": "Pairs or groups in two facing rows or circles",
-   "level_notes": "Beginners start with basic six steps and kopak transition; intermediate learners focus on synchrony and arm gestures; advanced dancers refine timing and expression"
   },
   "claims": [
    {
@@ -418,28 +383,6 @@
    "reference_recordings": [],
    "sound_description": ""
   },
-  "movement_profile": {
-   "posture": "Composed and upright with modest arm positioning",
-   "footwork": "Swift, simple steps with knee bends and body sway; six primary steps connected by kopak transitions",
-   "arms_and_hands": "Controlled, minimal ornamental movements emphasizing modesty",
-   "hips_and_torso": "Gentle swaying aligned with footwork rhythm",
-   "formation_and_space": "Performed in pairs or groups arranged in two rows or circles facing each other",
-   "partnering": "Dancers perform synchronously but no complex partnering",
-   "tempo_feel": "Moderate tempo set by marwas drums, with emphasis on rhythmic precision",
-   "signature_moves": [
-    {
-     "name": "Kopak",
-     "description": "Transitional rhythmic foot taps connecting main steps"
-    },
-    {
-     "name": "Wainab",
-     "description": "Graceful closing movement with arm sweep symbolizing harmony"
-    }
-   ],
-   "levels_and_jumps": "No jumps; levels involve knee bends and body sway",
-   "difficulty": "beginner to intermediate",
-   "what_to_avoid": "Avoid overly expressive or flamboyant movements that contradict modesty; avoid fast, high jumps"
-  },
   "episode_brief": {
    "title_hook": "Zapin: The Dance of Arab-Malay Harmony",
    "logline": "Explore how a 15th-century Yemeni lute melody sparked a vibrant Malay dance tradition still alive in Johor’s Kampung Lenga.",
@@ -453,35 +396,6 @@
     "Highlight lyrics conveying moral and Islamic teachings",
     "Closing wainab movement symbolizes cultural harmony"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn six basic steps and kopak transition",
-     "drills": [
-      "Step One to Step Six repetition",
-      "Practice kopak rhythmic foot taps",
-      "Combine steps with kopak in sequence"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Synchronize movements with partner and music",
-     "drills": [
-      "Practice stepping in pairs facing each other",
-      "Add arm and hand gestures with footwork",
-      "Maintain tempo with marwas drum rhythm"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Express modesty and cultural values through movement",
-     "drills": [
-      "Refine timing and fluidity of transitions",
-      "Practice wainab closing movement with grace",
-      "Interpret song lyrics through subtle expression"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Close-ups of gambus lute and marwas drums",
     "Pairs of dancers in traditional Malay attire",
@@ -489,7 +403,6 @@
     "Colorful songket fabrics and selendang shawls",
     "Village wedding and Quran ceremony settings"
    ],
-   "instructor_persona": "Majid bin Rawino, a seasoned cultural practitioner and custodian of Zapin Lenga tradition",
    "music_cue": "Start with gambus taqsim solo, transition to full ensemble with marwas and rebana"
   },
   "connections": [
@@ -527,449 +440,28 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "fast footwork",
-     "knee bends",
-     "rapid transitions"
-    ]
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "complex footwork",
-     "prolonged standing"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-09T21:04:53Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "OB3OZ2fFJEo",
-   "url": "https://www.youtube.com/watch?v=OB3OZ2fFJEo",
-   "title": "TUTORIAL ZAPIN MELAYU JOHOR | #zapin #ZapinJohor |  Cikgu Sany",
-   "channel": "Cikgu Sany",
-   "analysed_on": "2026-12-19",
-   "level": "beginner",
-   "language": "Malay",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Title and introduction of Cikgu Sany"
-    },
-    {
-     "t": "0:23",
-     "seconds": 23,
-     "segment": "context",
-     "note": "History and background of Zapin Melayu Johor"
-    },
-    {
-     "t": "1:13",
-     "seconds": 73,
-     "segment": "breakdown",
-     "note": "Structure of Zapin Melayu Johor"
-    },
-    {
-     "t": "1:35",
-     "seconds": 95,
-     "segment": "breakdown",
-     "note": "Gerak Taksim demonstration"
-    },
-    {
-     "t": "2:26",
-     "seconds": 146,
-     "segment": "breakdown",
-     "note": "Les demonstration"
-    },
-    {
-     "t": "2:53",
-     "seconds": 173,
-     "segment": "breakdown",
-     "note": "Gerak Asas"
-    },
-    {
-     "t": "3:22",
-     "seconds": 202,
-     "segment": "breakdown",
-     "note": "Gerak Tapak"
-    },
-    {
-     "t": "4:16",
-     "seconds": 256,
-     "segment": "breakdown",
-     "note": "Gerak Pusar Belanak Besar"
-    },
-    {
-     "t": "4:48",
-     "seconds": 288,
-     "segment": "breakdown",
-     "note": "Gerak Kopak"
-    },
-    {
-     "t": "5:14",
-     "seconds": 314,
-     "segment": "breakdown",
-     "note": "Gerak Wainab"
-    },
-    {
-     "t": "6:03",
-     "seconds": 363,
-     "segment": "music_practice",
-     "note": "Ulangkaji Gerakan with music accompaniment"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Gerak Taksim",
-     "counts": "1-8",
-     "description": "Introductory movement sequence"
-    },
-    {
-     "name": "Les",
-     "counts": "1-8",
-     "description": "Transition movement"
-    },
-    {
-     "name": "Gerak Asas",
-     "counts": "1-8",
-     "description": "Basic movement sequence"
-    },
-    {
-     "name": "Gerak Tapak",
-     "counts": "1-8",
-     "description": "Footwork movement"
-    },
-    {
-     "name": "Gerak Pusar Belanak Besar",
-     "counts": "1-8",
-     "description": "Turning movement sequence"
-    },
-    {
-     "name": "Gerak Kopak",
-     "counts": "1-8",
-     "description": "Kopak transition movement"
-    },
-    {
-     "name": "Gerak Wainab",
-     "counts": "1-8",
-     "description": "Closing wainab movement"
-    }
-   ],
-   "cues": [
-    "Sedia",
-    "Maju 1 x 8",
-    "Undur 1 x 8",
-    "Gerak Asas 1 x 8"
-   ],
-   "teacher_style": "The teacher breaks down the Zapin dance systematically by introducing historical context, structural parts, and specific movement sections. He demonstrates each step clearly using counts and visual overlays.",
-   "distinctive_method": "Using picture-in-picture foot position insets alongside the main demonstration to clarify foot placement during counts.",
-   "what_works": [
-    "Clear title screens for each section",
-    "Visual insets showing foot positions",
-    "Step-by-step count-based instruction"
-   ],
-   "what_hinders": [
-    "Lack of spoken audio instruction during movement"
-   ],
-   "evidence": [
-    {
-     "start_s": 137,
-     "end_s": 152,
-     "topic": "movement",
-     "observation": "Instructor performs Gerak Taksim facing front with numbered on-screen counts",
-     "viewpoint": "front",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 298,
-     "end_s": 312,
-     "topic": "teaching",
-     "observation": "Inset video showing close-up of foot position while full body is shown in back and front view",
-     "viewpoint": "front",
-     "cannot_infer": "subtle ankle adjustments",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "juQOrIFBw2w",
-   "url": "https://www.youtube.com/watch?v=juQOrIFBw2w",
-   "title": "JOM BELAJAR : ASAS TARI GERAK ZAPIN",
-   "channel": "mysenibudaya JKKN",
-   "analysed_on": "2026-12-02",
-   "level": "beginner",
-   "language": "Malay",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:05",
-     "seconds": 5,
-     "segment": "intro",
-     "note": "Instructor introduces herself and the topic of Zapin dance"
-    },
-    {
-     "t": "0:17",
-     "seconds": 17,
-     "segment": "context",
-     "note": "Instructor explains the origin, instruments, and traditional attire of Zapin"
-    },
-    {
-     "t": "0:54",
-     "seconds": 54,
-     "segment": "breakdown",
-     "note": "Demonstration of basic movements for women and men"
-    },
-    {
-     "t": "1:40",
-     "seconds": 100,
-     "segment": "breakdown",
-     "note": "Demonstration of circling variations (Ragam Melingkar)"
-    },
-    {
-     "t": "2:23",
-     "seconds": 143,
-     "segment": "breakdown",
-     "note": "Demonstration of camel variations (Ragam Unta)"
-    },
-    {
-     "t": "3:04",
-     "seconds": 184,
-     "segment": "breakdown",
-     "note": "Demonstration of clap variations (Ragam Tepuk)"
-    },
-    {
-     "t": "3:44",
-     "seconds": 224,
-     "segment": "breakdown",
-     "note": "Demonstration of scrubbing and kicking variations (Ragam Gesek-Gesek Tendang-Tendang)"
-    },
-    {
-     "t": "5:09",
-     "seconds": 309,
-     "segment": "recap",
-     "note": "Instructor summarizes the number of variations covered"
-    }
-   ],
-   "steps": [
-    {
-     "name": "gerak asas perempuan",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "steps in place, alternating feet; arms bent, elbows at the sides, fists clenched, moving forearms up and down slightly",
-     "t": "0:58",
-     "seconds": 58
-    },
-    {
-     "name": "gerak asas lelaki",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "steps in place, alternating feet; arms bent at shoulder height, fists clenched, elbows moving slightly",
-     "t": "1:21",
-     "seconds": 81
-    },
-    {
-     "name": "ragam melingkar perempuan",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "steps in a circle, crossing feet; arms bent, elbows at sides, body turning in a circle",
-     "t": "1:44",
-     "seconds": 104
-    },
-    {
-     "name": "ragam melingkar lelaki",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "steps in a circle, crossing feet; arms bent at shoulder height, turning in a circle",
-     "t": "2:05",
-     "seconds": 125
-    },
-    {
-     "name": "ragam unta perempuan",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "walking steps in a circle; arms bent at sides, moving in a circle",
-     "t": "2:25",
-     "seconds": 145
-    },
-    {
-     "name": "ragam unta lelaki",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "walking steps in a circle; arms bent at shoulder height, moving in a circle",
-     "t": "2:46",
-     "seconds": 166
-    },
-    {
-     "name": "ragam tepuk perempuan",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "stepping and turning; clapping hands on specific counts while moving in a circle",
-     "t": "3:07",
-     "seconds": 187
-    },
-    {
-     "name": "ragam tepuk lelaki",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "stepping and turning; clapping hands on specific counts while moving in a circle",
-     "t": "3:26",
-     "seconds": 206
-    },
-    {
-     "name": "ragam gesek-gesek tendang-tendang perempuan",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "brushing and kicking steps; arms bent, hand positioning near shoulder and waist",
-     "t": "3:50",
-     "seconds": 230
-    },
-    {
-     "name": "ragam gesek-gesek tendang-tendang lelaki",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "brushing and kicking steps; arms bent at shoulder height, moving in a circle",
-     "t": "4:31",
-     "seconds": 271
-    }
-   ],
-   "teacher_style": "The instructor provides a structured presentation of traditional Zapin dance movements, categorizing them into separate variations for women and men. She speaks clearly while demonstrating each step sequence sequentially from start to finish.",
-   "distinctive_method": "The instructor categorizes every dance variation into distinct versions for women (perempuan) and men (lelaki), demonstrating each sequentially with spoken counts.",
-   "what_works": [
-    "Clear visual demonstration of steps from both front and back views",
-    "Consistent numerical counting matching the movement tempo"
-   ],
-   "what_hinders": [
-    "Lack of verbal instruction during the movement demonstrations",
-    "Fast progression through multiple variations without breaking down individual footwork details"
-   ],
-   "evidence": [
-    {
-     "start_s": 5,
-     "end_s": 17,
-     "topic": "teaching",
-     "observation": "Instructor stands stationary facing forward while speaking to introduce the lesson.",
-     "viewpoint": "front, not mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 58,
-     "end_s": 77,
-     "topic": "movement",
-     "observation": "Instructor demonstrates basic steps while counting aloud from 1 to 8 repeatedly.",
-     "viewpoint": "front, not mirrored",
-     "cannot_infer": "weight transfer specifics",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 144,
-     "end_s": 159,
-     "topic": "movement",
-     "observation": "Instructor turns around to face backward while continuing the step demonstration.",
-     "viewpoint": "back, not mirrored",
-     "cannot_infer": "precise foot placement during turns",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 1.0,
-    "from_s": 34,
-    "to_s": 514,
-    "asked_on": "2026-12-02",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "GINseLXDLEI",
-   "url": "https://www.youtube.com/watch?v=GINseLXDLEI",
-   "analysed_on": "2026-12-01",
-   "observation": {
-    "setting": "outdoor rooftop or terrace with artificial turf flooring, featuring a scenic view of green hills and mountains under a cloudy sky",
-    "dancers": "six women, group",
-    "formation_and_space": "a single horizontal line facing the camera, moving in unison, shifting alignment and occasionally turning or forming a diagonal line",
-    "posture": "upright torso, slight knee bends, weight shifting between feet",
-    "footwork": "swift steps matching the beat with alternating feet, side steps, stepping forward and backward, light tapping on the ground",
-    "arms_and_hands": "arms held near torso with elbows bent, hands moving in graceful, flowing gestures, fingers occasionally fluttering or held together in gentle curves",
-    "hips_and_torso": "minimal torso sway and slight weight shifts, maintaining an overall composed posture",
-    "partnering": "none",
-    "levels_jumps_turns": "standing level throughout, gentle pivoting turns without jumps or floor work",
-    "costume_and_props": "matching long-sleeved white blouses, patterned sarongs/skirts, and greyish-purple headscarves (hijabs); bare feet; no props",
-    "cannot_infer": "exact foot pressure and micro-rhythms of feet cannot be determined due to fixed camera angles and framing.",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "keyboard",
-      "strings"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 2,
-      "end_s": 10,
-      "what": "dancers step in a line while holding hands together in front of the chest and gently swaying arms side to side"
-     },
-     {
-      "start_s": 30,
-      "end_s": 38,
-      "what": "dancers raise both arms with curved elbows and fluttering hands while stepping in place"
-     },
-     {
-      "start_s": 50,
-      "end_s": 58,
-      "what": "dancers pivot their upper bodies and step sideways with alternating arms extending outward"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Zapin): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/zapin.json"
  },
- "fingerprint": "f80452c40bc8a97e",
- "updated": "2026-12-20"
+ "fingerprint": "a9f2254a9d21bf56",
+ "updated": "2026-12-22"
 }

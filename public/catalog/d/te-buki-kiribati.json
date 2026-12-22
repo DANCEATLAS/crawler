@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "te-buki-kiribati",
  "name": "Te Buki (Kiribati dance)",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KI"
@@ -65,6 +65,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "te-buki"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -87,17 +91,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Originating on Butaritari and Makin atolls, Te Buki is now performed throughout all the islands of Kiribati as a regional style alongside other national forms like *Ruoia*, *Kaimatoa*, and *Tirere*.",
    "lineage": "Te Buki is one of eight main styles of Kiribati dance. It shares structural elements with the broader Pacific island dance traditions that emphasize hip movement (such as Tahitian *hura*) while maintaining the unique Kiribati markers of extended arm endurance, still torso isolation, and frigate-bird head turns."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Extend arms outward and hold them rigid for extended periods.",
-    "Isolate the upper torso and shoulders to remain completely still.",
-    "Initiate graceful hip movements resembling the flow of water while wearing the heavy skirt.",
-    "Execute sudden, birdlike head turns imitating the frigate bird."
-   ],
-   "rhythm": "Rhythmic vocal chorus accompaniment",
-   "formation": "Solo or group standing female performance",
-   "level_notes": "Requires high physical endurance in the arms and core strength to isolate hips while bearing up to 10 kg of coconut frond costuming."
   },
   "claims": [
    {
@@ -169,28 +162,6 @@
    "reference_recordings": [],
    "sound_description": "Vocal choral singing providing steady rhythmic backing for physical performance without percussive instruments."
   },
-  "movement_profile": {
-   "posture": "Upright standing position with shoulders and torso kept perfectly still, arms held extended outward.",
-   "footwork": "staggered standing movements",
-   "arms_and_hands": "Outstretched arms held motionless for extended durations.",
-   "hips_and_torso": "Complete isolation between torso and hips; upper body remains motionless while hips execute fluid, water-like movement.",
-   "formation_and_space": "Standing solo or line performance in front of a chorus.",
-   "partnering": "None; performed as solo or non-partnered female dance.",
-   "tempo_feel": "Fluid and effortless hip isolation against static upper body rigidity.",
-   "signature_moves": [
-    {
-     "name": "Frigate bird head movement",
-     "description": "Sudden birdlike turn of the head evoking the Frigate bird (Fregata minor)."
-    },
-    {
-     "name": "Te kakoko hip sway",
-     "description": "Graceful hip movement resembling water while wearing a 10 kg coconut leaf skirt."
-    }
-   ],
-   "levels_and_jumps": "Standing position, no jumps described.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid smiling (considered vulgar in Kiribati tradition); avoid moving the shoulders or upper torso during hip movements."
-  },
   "episode_brief": {
    "title_hook": "The Ten-Kilogram Skirt of Kiribati",
    "logline": "In the islands of Kiribati, female dancers perform an intense hip isolation dance wearing a heavy coconut-leaf skirt while keeping their upper body completely motionless.",
@@ -201,37 +172,11 @@
     "Show the characteristic extended arm endurance and sudden frigate-bird head movements.",
     "Explain the cultural rule against smiling during performance to preserve serious storytelling and tribute."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master upper body isolation and outstretched arm stance",
-     "drills": [
-      "Hold arms outstretched horizontally for 3 minutes without moving shoulders.",
-      "Practice sudden lateral head turns mimicking the frigate bird."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Separate hip movements from upper body stillness",
-     "drills": [
-      "Perform fluid hip sways while keeping a fixed upper torso.",
-      "Maintain a composure without facial smiling."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Execute full performance with weight load",
-     "drills": [
-      "Combine extended arm stance, frigate-bird head movements, and hip sways under physical resistance."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Heavy te kakoko coconut frond skirts swaying near the shins",
     "Outstretched arms against the Pacific coastline",
     "Sudden birdlike head turns reflecting the frigate bird symbol"
    ],
-   "instructor_persona": "Dignified, precise cultural practitioner focusing on physical endurance, proper anatomical isolation, and traditional protocol.",
    "music_cue": "Unaccompanied vocal choral chant establishing a steady rhythmic pace."
   },
   "connections": [
@@ -254,116 +199,28 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform extended arm holds and frigate-bird head turns while seated in a chair, eliminating the weight load of the heavy skirt.",
-    "standing_version": "Perform gentle hip movement with feet planted, without wearing the heavy 10 kg skirt.",
-    "tempo_and_range": "Reduce duration of arm holds to avoid shoulder fatigue.",
-    "counts": "1, 2, 3, 4 count rhythm for gentle hip sways.",
-    "avoid": [
-     "Avoid wearing heavy costuming.",
-     "Avoid prolonged static arm holds if experiencing shoulder strain."
-    ]
-   },
-   "children": {
-    "game_version": "Statue game: practice standing like a frigate bird with arms outstretched and making sudden head turns without smiling or moving the upper body.",
-    "duration_minutes": "5",
-    "counts": "4-count hip sways",
-    "avoid": [
-     "Avoid heavy 10 kg costuming."
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-18T16:37:44Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "zLB--nALuy4",
-   "url": "https://www.youtube.com/watch?v=zLB--nALuy4",
-   "analysed_on": "2026-12-19",
-   "observation": {
-    "setting": "Indoor stage performance with a lit backdrop and seated audience visible in foreground silhouettes.",
-    "dancers": "Group of women initially, followed by a group of men; dancers wear matching traditional outfits.",
-    "formation_and_space": "A straight horizontal line across the stage, occasionally shifting or turning.",
-    "posture": "Upright torso with slight knee bend and weight shifted dynamically.",
-    "footwork": "Shifting steps and weight transfers on the beat; intricate footwork cannot be clearly seen due to low resolution and long grass skirts.",
-    "arms_and_hands": "Arms extended out to the sides or overhead, making expressive sweeping gestures.",
-    "hips_and_torso": "Prominent hip movements and swaying synchronized with the rhythm.",
-    "partnering": "None; dancers perform in unison without physical contact.",
-    "levels_jumps_turns": "Standing level throughout with occasional pivots and turns.",
-    "costume_and_props": "Elaborate grass skirts, white tops, beaded necklaces, and feather-like white headbands.",
-    "cannot_infer": "Precise foot placement and subtle facial expressions are occluded by distance and low resolution.",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "vocals"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 22,
-      "end_s": 26,
-      "what": "Dancers extend arms sideways and sway hips in unison."
-     },
-     {
-      "start_s": 42,
-      "end_s": 46,
-      "what": "Dancers raise arms overhead while stepping side to side."
-     },
-     {
-      "start_s": 52,
-      "end_s": 56,
-      "what": "Dancers perform synchronized hip shifts with outstretched arms."
-     },
-     {
-      "start_s": 114,
-      "end_s": 118,
-      "what": "Dancers rapidly sway hips while keeping arms extended."
-     },
-     {
-      "start_s": 228,
-      "end_s": 234,
-      "what": "Dancers spin and pivot in a line while keeping arms outstretched."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Te Buki): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 7,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/te-buki-kiribati.json"
  },
- "fingerprint": "a64aac55f90f787b",
- "updated": "2026-12-19"
+ "fingerprint": "183afe6125af0d19",
+ "updated": "2026-12-22"
 }

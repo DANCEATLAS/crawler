@@ -260,13 +260,17 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -275,8 +279,7 @@
   ],
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -340,6 +343,6 @@
   "polished": false,
   "file": "episodes/ekikibi.json"
  },
- "fingerprint": "14e69dbe4df74368",
- "updated": "2026-12-02"
+ "fingerprint": "d5fe72fc023974bc",
+ "updated": "2026-12-22"
 }

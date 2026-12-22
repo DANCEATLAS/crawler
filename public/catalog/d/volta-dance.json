@@ -334,8 +334,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -345,11 +345,14 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -409,6 +412,6 @@
   "polished": false,
   "file": "episodes/volta-dance.json"
  },
- "fingerprint": "f26a64c2912ab164",
- "updated": "2026-12-19"
+ "fingerprint": "587b74c161c2a434",
+ "updated": "2026-12-22"
 }

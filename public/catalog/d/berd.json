@@ -100,15 +100,10 @@
    "lineage": "Berd evolved from the historical Armenian game Gmbetakhagh in Vaspurakan. It transitioned from a community endurance display into a theatrical folk piece standardized by Soviet-era ensembles and modern diaspora troupes."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a ground circle of dancers linking arms tightly",
-    "Mount upper-tier dancers onto the shoulders of the ground circle",
-    "Link upper-tier dancers tightly by arms to complete the second story",
-    "Rotate the entire double-layer circle steadily in synchronization"
-   ],
    "rhythm": "Strong martial rhythm provided by zurna and dhol",
    "formation": "Two-story human circle, with one ring standing on the shoulders of another, linked tightly by arms",
-   "level_notes": "Requires high strength, balance, and specialized training for safe execution of upper-tier mounting."
+   "level_notes": "Requires high strength, balance, and specialized training for safe execution of upper-tier mounting.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -237,32 +232,6 @@
     "Upper-tier dancers mounting onto the shoulders of the base circle using reinforced grips",
     "The complete two-story human fortress rotating steadily in performance"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Foundation",
-     "goal": "Master ground circle stability and tight arm interlocking",
-     "drills": [
-      "Practice locking arms tightly in a single circle",
-      "Step in synchronized rotation while maintaining circle rigidity"
-     ]
-    },
-    {
-     "level": "Weight Bearing",
-     "goal": "Develop shoulder support and mounting coordination",
-     "drills": [
-      "Practice shoulder-loading balance drills with safety partners",
-      "Practice stepping in place under static shoulder weight"
-     ]
-    },
-    {
-     "level": "Full Tower",
-     "goal": "Execute the rotating two-story human structure",
-     "drills": [
-      "Mount the full upper level onto the base circle",
-      "Rotate the double circle steadily to martial drum cadence"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Traditional taraz clothing patterns",
     "Interlocked arms forming structural rings",
@@ -310,8 +279,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -321,11 +290,18 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -378,6 +354,6 @@
   "polished": false,
   "file": "episodes/berd.json"
  },
- "fingerprint": "47d0418d0184f32c",
- "updated": "2026-12-17"
+ "fingerprint": "af19feaa81a11043",
+ "updated": "2026-12-22"
 }

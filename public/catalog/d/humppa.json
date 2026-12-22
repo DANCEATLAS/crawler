@@ -327,8 +327,8 @@
   "qc_score": 9.1
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -338,12 +338,15 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -407,6 +410,6 @@
   "polished": false,
   "file": "episodes/humppa.json"
  },
- "fingerprint": "ad1df8a338d5b895",
- "updated": "2026-12-15"
+ "fingerprint": "f679ed7748e38210",
+ "updated": "2026-12-22"
 }

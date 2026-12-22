@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "khattak-dance",
  "name": "Khattak Dance",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "khattak-dance-pashtun",
  "countries": [
   "PK"
  ],
@@ -48,8 +49,7 @@
     "youtube_id": "_q33U3Vpwa4",
     "role": "hero",
     "title": "Khattak Dance.mpg",
-    "channel": "FIFA",
-    "viral_score": 0
+    "channel": "FIFA"
    }
   ],
   "image_significance": {
@@ -111,6 +111,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "related_slugs": [
    "kathak",
    "dhamal-sufi",
@@ -129,18 +132,6 @@
    "notable_figures": "Malik Shahbaz Khan Khattak and Khushal Khan Khattak are historical figures associated with the dance's use as a war-preparation exercise.",
    "regional_variants": "Variants include 'Bangrai' (warm-up), 'Balbala' (fast, swordless), 'Qamar balbala' (balance exercise), 'Laila' (stunts in groups of four), and 'Braghoni' (advanced solo with three swords).",
    "lineage": "The Khattak dance is a form of the broader Pashtun 'Athan' or 'Attan' tradition."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Circular formation movement",
-    "Five-step routine with spins",
-    "Exaggerated forward and backward strides",
-    "Sword parries and air thrusts",
-    "Continuous toe-twirling"
-   ],
-   "rhythm": "Fast, accelerating tempo",
-   "formation": "Circular, often around a central bonfire or lantern",
-   "level_notes": "Requires high physical fitness and balance; advanced forms involve multiple swords."
   },
   "claims": [
    {
@@ -213,28 +204,6 @@
    "reference_recordings": [],
    "sound_description": "Uptempo, percussive music featuring the rhythmic beating of drums and the sound of pipes and clarions."
   },
-  "movement_profile": {
-   "posture": "Upright, athletic, and energetic",
-   "footwork": "Five-step routine, exaggerated forward and backward strides, toe-twirling",
-   "arms_and_hands": "Holding swords or handkerchiefs; swords may be crossed over backs or held out to sides",
-   "hips_and_torso": "Active, involved in spinning and balancing",
-   "formation_and_space": "Circular formation",
-   "partnering": "Group synchronization, alternating between solo and troupe performance",
-   "tempo_feel": "Fast and accelerating",
-   "signature_moves": [
-    {
-     "name": "Braghoni",
-     "description": "Solo performance with three swords, two in the air and one in the mouth."
-    },
-    {
-     "name": "Qamar balbala",
-     "description": "Exercise for balance using a sword while moving on uneven surfaces."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "advanced",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Warrior's Spin",
    "logline": "Discover the Khattak dance, a 17th-century martial tradition where Pashtun warriors master the art of the sword through high-speed endurance.",
@@ -246,41 +215,11 @@
     "Advanced techniques: The Braghoni three-sword spin.",
     "The role of the dance in modern Pashtun identity."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic circular step",
-     "drills": [
-      "Rhythmic walking in a circle",
-      "Basic posture alignment",
-      "Handkerchief manipulation"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Introduce sword handling and tempo changes",
-     "drills": [
-      "Holding a single sword safely",
-      "Half-spin technique",
-      "Synchronizing steps with drum beats"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Full speed and complex maneuvers",
-     "drills": [
-      "Full spin execution",
-      "Sword parry and thrust drills",
-      "Endurance training for continuous twirling"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Swords catching the light",
     "Circular motion around a bonfire",
     "Dust kicking up from fast footwork"
    ],
-   "instructor_persona": "A knowledgeable Pashtun cultural practitioner",
    "music_cue": "Accelerating dhol drum rhythm"
   },
   "connections": [
@@ -293,61 +232,30 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-08T00:16:09Z",
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 8,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/khattak-dance.json"
  },
- "fingerprint": "534d25a85bf55275",
- "updated": "2026-12-08"
+ "fingerprint": "6fc4d432b11af2f6",
+ "updated": "2026-12-22"
 }

@@ -1,6 +1,6 @@
 # Caporales — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -8,7 +8,7 @@
 **Instructor:** A seasoned 'Caporal Mayor' from a historic La Paz fraternity, demanding precision and pride.
 **Say it:** Caporales, Caporal, Saya Caporales, Caporales de Bolivia
 
-## Episode 1 · Meet Caporales · 9 min
+## Episode 1 · Meet Caporales · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sound of the Overseer's Bells
@@ -78,14 +78,10 @@ NARRATION: Caporales is influence of Tundiqui: A related Afro-Bolivian dance tha
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Marching step marking the beat with the heel to ring the bells
-NARRATION: High forward kick (men)
-NARRATION: Count it: 1-2-3-4.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While not a restricted ritual, it has a prominent religious aspect where dancers perform as a three-year promise to the Virgin of Socavón.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a 1960s creative spark transformed a colonial figure into South America's most explosive street dance.
@@ -93,223 +89,7 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic march and bell strike · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic march and bell strike.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned 'Caporal Mayor' from a historic La Paz fraternity, demanding precision and pride.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright and proud; men with chest out, women with slight forward lean during hip movements
-NARRATION: Men carry a hat in the left hand and sometimes a whip in the right; women hold the edges of their skirts
-NARRATION: Active hip swaying for women; torso contortions and twists for men during jumps
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 2/4.
-NARRATION: Rhythm pattern: Strong downbeat emphasized by drums and boot bells.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Marching step marking the beat with the heel to ring the bells
-NARRATION: Step 2: High forward kick (men)
-NARRATION: Footwork from the sources: Heavy heel strikes for men to activate bells; rhythmic stepping for women
-NARRATION: Drill: Heel-toe march in 2/4 time
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Lateral hip sway with skirt manipulation (women)
-NARRATION: Step 4: Acrobatic spin or jump (men)
-NARRATION: Drill: Synchronized hat wave
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic hip sway
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid confusing the rhythm with traditional Saya; ensure bells are securely fastened to avoid injury.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping. · For children: Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping. · For children: Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic march and bell strike.
-NARRATION: The dance has a strong religious component; participants often promise to dance for three years in honor of the Virgin of Socavón.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Incorporate the signature kicks · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate the signature kicks.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned 'Caporal Mayor' from a historic La Paz fraternity, demanding precision and pride.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright and proud; men with chest out, women with slight forward lean during hip movements
-NARRATION: Men carry a hat in the left hand and sometimes a whip in the right; women hold the edges of their skirts
-NARRATION: Active hip swaying for women; torso contortions and twists for men during jumps
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 2/4.
-NARRATION: Rhythm pattern: Strong downbeat emphasized by drums and boot bells.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Coordinated group turn
-NARRATION: Drill: Low forward kick with bell strike
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The Kick: A high, powerful forward kick performed by men to show strength
-NARRATION: The Bell Strike: Stamping the heel to create a synchronized rhythmic chime
-NARRATION: Drill: Pivot turns while holding the hat
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Skirt manipulation patterns
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid confusing the rhythm with traditional Saya; ensure bells are securely fastened to avoid injury.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping. · For children: Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping. · For children: Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Linear blocks moving forward through streets; large-scale synchronized patterns
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the signature kicks.
-NARRATION: The Estrada Pacheco brothers (Jorge and Ernesto) are credited as the creators.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Execute acrobatic jumps · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute acrobatic jumps.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A seasoned 'Caporal Mayor' from a historic La Paz fraternity, demanding precision and pride.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright and proud; men with chest out, women with slight forward lean during hip movements
-NARRATION: Men carry a hat in the left hand and sometimes a whip in the right; women hold the edges of their skirts
-NARRATION: Active hip swaying for women; torso contortions and twists for men during jumps
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 2/4.
-NARRATION: Rhythm pattern: Strong downbeat emphasized by drums and boot bells.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Acrobatic spin or jump (men)
-NARRATION: Step 2: Coordinated group turn
-NARRATION: Drill: The 'Caporal' jump-spin
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The Kick: A high, powerful forward kick performed by men to show strength
-NARRATION: The Bell Strike: Stamping the heel to create a synchronized rhythmic chime
-NARRATION: Drill: High air-kicks with landing into a march
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rapid-fire heel work
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid confusing the rhythm with traditional Saya; ensure bells are securely fastened to avoid injury.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping. · For children: Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping. · For children: Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Linear blocks moving forward through streets; large-scale synchronized patterns
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute acrobatic jumps.
-NARRATION: Caporales is a 'neo-folklore' dance derived from the Afro-Bolivian Saya and the 'Tundiqui' (or Negritos) dances.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -323,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Male dancers wear heeled boots with large bells (cascabeles), military-style trousers, a sash, a loose shirt, and a wide-brimmed hat. They often carry a whip. Women wear a minidress (an evolution of the longer pollera), skin-colored pantyhose, high-heeled shoes, and a round bowler-style hat pinned to their hair. Costumes are heavily decorated with sequins and embroidery, with colors specific to each fraternity.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'JLp4Ty-w-LQ', 'checked_by_vision_model': True, 'title': None}

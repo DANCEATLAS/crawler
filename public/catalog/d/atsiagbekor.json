@@ -44,8 +44,7 @@
     "youtube_id": "oak-Nnjawc8",
     "role": "hero",
     "title": "Atsiagbek) Dance from the Ewe Peoople of Volta Region, Ghana",
-    "channel": "FLAVOUR DANCE THEATRE",
-    "viral_score": 0
+    "channel": "FLAVOUR DANCE THEATRE"
    }
   ],
   "lat": 6.13,
@@ -80,10 +79,6 @@
     "title": "class Atsiagbekor 2010",
     "channel": "Rubba",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -104,15 +99,10 @@
    "lineage": "Atsiagbekor is a direct descendant of the Atamga war dance. It shares its rhythmic and cultural roots with other Ewe traditions like Agbekor."
   },
   "teaching": {
-   "basic_steps": [
-    "Slow section: Stealthy, deliberate movements representing reconnaissance",
-    "Fast section: High-intensity movements representing combat",
-    "Drum response: Executing specific gestures in response to Atimavu cues",
-    "Call-and-response: Participating in vocal chants with the leader"
-   ],
    "rhythm": "Polyrhythmic interplay led by the master drum",
    "formation": "Platoon formations",
-   "level_notes": "Requires high physical stamina for the fast section and rhythmic precision to follow the master drum."
+   "level_notes": "Requires high physical stamina for the fast section and rhythmic precision to follow the master drum.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -226,17 +216,6 @@
     "Close-up on the symbolism of red cloth and cowrie shells in the costume",
     "The Ghana Dance Ensemble performing on a modern stage, bridging tradition and contemporary art"
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Understanding the Drum Cue",
-     "drills": [
-      "Listen to the Atimavu call",
-      "Identify the change in tempo between slow and fast sections",
-      "Basic call-and-response vocal practice"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The Atimavu master drum",
     "Raffia and red cloth textures",
@@ -288,8 +267,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -303,6 +282,10 @@
    {
     "key": "arms",
     "label": "arms and hands"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -385,6 +368,6 @@
   "polished": false,
   "file": "episodes/atsiagbekor.json"
  },
- "fingerprint": "11140f52b356201c",
- "updated": "2026-12-16"
+ "fingerprint": "091c38996c1d367d",
+ "updated": "2026-12-22"
 }

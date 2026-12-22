@@ -1,6 +1,6 @@
 # Swing — episode pack
 
-*Status: draft · built 2026-12-18 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; teaching steps written out
 

@@ -257,8 +257,8 @@
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -270,6 +270,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -278,8 +282,7 @@
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -344,6 +347,6 @@
   "polished": false,
   "file": "episodes/mwinoghe.json"
  },
- "fingerprint": "4d376a2885c5da47",
- "updated": "2026-12-15"
+ "fingerprint": "b781a15e9792cf2f",
+ "updated": "2026-12-22"
 }

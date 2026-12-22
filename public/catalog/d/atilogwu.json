@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "atilogwu",
  "name": "Atilogwu",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NG"
@@ -62,25 +62,15 @@
   "publish_gate": "publish",
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-10-30T18:19:06Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "uFGPzC96OnE",
-    "title": "HOW TO DANCE IGBO CULTURAL DANCE |  ATILOGWU DANCE | EGWU OWERRE | EGWU UKWU | KELEKEDINMA",
-    "channel": "Lindaspace Media",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "bolojo",
    "fanga",
@@ -98,17 +88,6 @@
    "notable_figures": "Augustine Ene, a dancer who popularized the form in the 1950s, and the Nkpokiti dance group, which gained fame in 1970.",
    "regional_variants": "The Ile-Wonder Atilogwu of Umunede is a noted variant with specific techniques and sequences that have evolved over time.",
    "lineage": "Part of the broader Igbo dance tradition; some researchers have hypothesized links to other acrobatic traditions, though these remain unverified."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Measured foot taps in rhythm with the ogene",
-    "Waist shaking and arm swinging while moving in a row",
-    "Forward movement signaled by 'Iru nuo' chant",
-    "Backward movement signaled by 'Azu nuo' chant"
-   ],
-   "rhythm": "Rhythmic footwork following the beat of the drums and oja flute.",
-   "formation": "Group formation led by the 'Otu Ugo' in a row, often transitioning into acrobatic human towers.",
-   "level_notes": "Requires high physical fitness and stamina due to the intensity and duration of the performance."
   },
   "claims": [
    {
@@ -184,24 +163,6 @@
    "reference_recordings": [],
    "sound_description": "A high-energy, percussive sound dominated by the metallic ring of the ogene and the rhythmic, piercing melody of the oja flute, layered over the deep resonance of the ekwe slit-drum."
   },
-  "movement_profile": {
-   "posture": "Upright and energetic, requiring high physical fitness.",
-   "footwork": "Rhythmic foot stomps and measured taps accented by leg rattles.",
-   "arms_and_hands": "Swinging arms and use of hand fans or horsewhisks by leaders.",
-   "hips_and_torso": "Waist shaking and torso movement integrated into the dance sequence.",
-   "formation_and_space": "Row formation led by the 'Otu Ugo', transitioning into human towers.",
-   "partnering": "Human towers involve climbing and balancing on other dancers.",
-   "tempo_feel": "Fast-paced, matching the flute and drum cues.",
-   "signature_moves": [
-    {
-     "name": "Human Tower",
-     "description": "A formation where five or six dancers climb and balance on each other."
-    }
-   ],
-   "levels_and_jumps": "Includes high jumps, flips, and twists.",
-   "difficulty": "advanced",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "Atilogwu: The Magic of Igbo Acrobatics",
    "logline": "Discover the high-energy world of Atilogwu, where village youth defy gravity through rhythm and human towers.",
@@ -214,39 +175,12 @@
     "Historical context of the 1952 Nigerian Festival of Arts.",
     "Contemporary significance in modern Nigerian culture."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic rhythmic foot stomp.",
-     "drills": [
-      "Stomp to the beat of the ogene",
-      "Coordinate arm swings with foot taps"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Learn the directional cues.",
-     "drills": [
-      "Practice 'Iru nuo' forward movement",
-      "Practice 'Azu nuo' backward movement"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Understand formation transitions.",
-     "drills": [
-      "Group synchronization in a row",
-      "Safe transition into basic human formations"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Bright red, yellow, and green costumes",
     "Tall plumes on the leader's headdress",
     "The metallic glint of the ogene",
     "Human towers against a landscape background"
    ],
-   "instructor_persona": "An experienced Igbo dance practitioner with a focus on cultural history and physical safety.",
    "music_cue": "Fast-paced percussion ensemble with a prominent oja flute melody."
   },
   "connections": [
@@ -259,22 +193,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:ATỊLỌGWỤ DANCE.webm",
@@ -301,157 +219,25 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "signature_moves": "performance",
    "rhythm": "performance",
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "uFGPzC96OnE",
-   "url": "https://www.youtube.com/watch?v=uFGPzC96OnE",
-   "title": "HOW TO DANCE IGBO CULTURAL DANCE |  ATILOGWU DANCE | EGWU OWERRE | EGWU UKWU | KELEKEDINMA",
-   "channel": "Lindaspace Media",
-   "analysed_on": "2026-11-24",
-   "level": "beginner",
-   "language": "English",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Instructor dances in an outdoor paved area."
-    },
-    {
-     "t": "0:38",
-     "seconds": 38,
-     "segment": "context",
-     "note": "Instructor introduces herself and the Igbo cultural dance tutorial."
-    },
-    {
-     "t": "1:26",
-     "seconds": 86,
-     "segment": "full_demo",
-     "note": "Extended demonstration of dance movements."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Igbo cultural dance basic movement",
-     "description": "Footwork, shoulder movement, and waist shaking combined."
-    }
-   ],
-   "cues": [
-    "Work with your feet, shoulders & waist",
-    "Shake your waist freely"
-   ],
-   "images": [
-    "You need to think like an igbo lady to dance it perfectly"
-   ],
-   "teacher_style": "The instructor provides a demonstration of Igbo cultural dance movements in an outdoor setting. She speaks directly to the camera to introduce the cultural context and basic body coordination required.",
-   "distinctive_method": "Emphasizing cultural mindset and attitude rather than technical footwork counts.",
-   "what_works": [
-    "Clear full-body demonstrations from multiple angles"
-   ],
-   "what_hinders": [
-    "Lack of step-by-step breakdown counts"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "Instructor performs dance steps facing away from the camera on a concrete court.",
-     "viewpoint": "back, unknown",
-     "cannot_infer": "exact foot placement details due to distance",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 38,
-     "end_s": 50,
-     "topic": "teaching",
-     "observation": "Instructor stands and speaks to the camera, gesturing with her hands.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "Hdl7myUxXSI",
-   "url": "https://www.youtube.com/watch?v=Hdl7myUxXSI",
-   "analysed_on": "2026-11-24",
-   "observation": {
-    "setting": "indoor stage with draped blue and gold curtains and fairy lights, during a valedictory service cultural dance event",
-    "dancers": "group of female teenagers (around 15-20 dancers)",
-    "formation_and_space": "starts with two solo dancers entering and performing, then a large group enters in a single horizontal line across the stage, performing synchronized formations including bending, squatting, and moving in unison",
-    "posture": "torso leaned slightly forward with bent knees and low center of gravity throughout",
-    "footwork": "fast, rhythmic high-energy steps stamping on the beat, accompanied by ankle rattles; precise stepping details obscured by camera distance and stage lights",
-    "arms_and_hands": "arms held out to the sides or bent at elbows, holding white cloths/handkerchiefs that wave dynamically with the movement",
-    "hips_and_torso": "energetic hip bounces and torso shakes coordinated with the heavy percussion beats",
-    "partnering": "none, group choreography in unison",
-    "levels_jumps_turns": "frequent bending down into low squat positions and rapid turns; no high aerial jumps visible",
-    "costume_and_props": "matching sleeveless tops with colored trim, patterned skirts, beaded necklaces, headbands, ankle rattles, and white handkerchiefs held in hands",
-    "cannot_infer": "exact footwork details, weight distribution, and subtle ankle articulation due to stage lighting and wide camera angle.",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 22,
-      "end_s": 27,
-      "what": "two solo dancers drop down into a low squat while waving white cloths"
-     },
-     {
-      "start_s": 54,
-      "end_s": 65,
-      "what": "full group enters and lines up across the stage, stepping rapidly with bent knees and swaying handkerchiefs"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 6,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/atilogwu.json"
  },
- "fingerprint": "cd90df6036ed85b5",
- "updated": "2026-11-25"
+ "fingerprint": "fc9f9a4185f5a79a",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mapouka",
  "name": "Mapouka",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CI"
@@ -48,8 +48,7 @@
     "youtube_id": "7lI04chh4zM",
     "role": "hero",
     "title": "(Cote-d'ivoire) -- Youlé sabina",
-    "channel": "carine georges",
-    "viral_score": 0
+    "channel": "carine georges"
    }
   ],
   "tier": "content_ready",
@@ -74,19 +73,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
-  "tutorials": [
-   {
-    "youtube_id": "atMcYW6bBjE",
-    "title": "FLORY Z Florazalo donne DES COURS DE MAPOUKA DÉCALÉ",
-    "channel": "Flory Z ",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
+  "teaching_held": {
+   "why": "family"
+  },
   "related_slugs": [
    "dancehall",
    "adumu",
@@ -104,15 +93,6 @@
    "notable_figures": "The group Les Tueuses de Mapouka and the group Nigui Saff K are cited as key figures in the dance's history.",
    "regional_variants": "Known as Chura or Baikoko in Southern and East Africa; also referred to as macouka or mapaka.",
    "lineage": "Traditional Avikam dance -> 1980s revival attempts -> 1990s modernized performance style."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Torso bend: Lean forward at the waist.",
-    "Hip movement: Rhythmic side-to-side oscillation of the glutes."
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Solo or group, typically facing away from the audience.",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -166,24 +146,6 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
-  "movement_profile": {
-   "posture": "Bent forward at the waist.",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "Rhythmic, side-to-side hip movements.",
-   "formation_and_space": "Dancer faces away from the audience.",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "Hip shimmy",
-     "description": "Side-to-side rhythmic movement of the glutes."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Dance That Banned Itself",
    "logline": "Explore the history of Mapouka, a dance that moved from village reconciliation to international controversy.",
@@ -194,13 +156,11 @@
     "The 1998 government ban and its impact.",
     "The global spread of the dance despite controversy."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Village courtyard",
     "1990s Ivorian stage",
     "Modern urban dance floor"
    ],
-   "instructor_persona": "Cultural historian",
    "music_cue": "Youssoumba rhythm"
   },
   "connections": [
@@ -213,34 +173,14 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-15T07:06:43Z",
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 3,
+  "of": 6,
   "missing": [
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
@@ -263,133 +203,16 @@
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "atMcYW6bBjE",
-   "url": "https://www.youtube.com/watch?v=atMcYW6bBjE",
-   "title": "FLORY Z Florazalo donne DES COURS DE MAPOUKA DÉCALÉ",
-   "channel": "Flory Z ",
-   "analysed_on": "2026-12-16",
-   "level": "beginner",
-   "language": "French",
-   "counting_scheme": "1-2-3-4 / devant-derrière",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "breakdown",
-     "note": "Demonstrating first step with arm swings"
-    },
-    {
-     "t": "0:14",
-     "seconds": 14,
-     "segment": "music_practice",
-     "note": "Practicing first step with music playback"
-    },
-    {
-     "t": "1:15",
-     "seconds": 75,
-     "segment": "breakdown",
-     "note": "Introducing second step breakdown"
-    },
-    {
-     "t": "3:11",
-     "seconds": 191,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of base footwork"
-    },
-    {
-     "t": "4:04",
-     "seconds": 244,
-     "segment": "music_practice",
-     "note": "Practicing hip movements with music"
-    },
-    {
-     "t": "4:48",
-     "seconds": 288,
-     "segment": "breakdown",
-     "note": "Reviewing previous steps and introducing the third step"
-    },
-    {
-     "t": "5:12",
-     "seconds": 312,
-     "segment": "breakdown",
-     "note": "Demonstrating hip bounce from the back position"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Premier pas",
-     "counts": "devant derrière",
-     "description": "Step forward and back with arm swings and hip movement."
-    },
-    {
-     "name": "Deuxième pas",
-     "counts": "tac tac tac",
-     "description": "Side-to-side or rotating hip movement with foot articulation."
-    },
-    {
-     "name": "Pas de base débutante",
-     "counts": "devant derrière",
-     "description": "Basic stance with bent knees, wide legs, and hip bouncing."
-    }
-   ],
-   "cues": [
-    "en pas de base",
-    "devant derrière",
-    "rotation"
-   ],
-   "images": [
-    "comme si vous sautiez"
-   ],
-   "common_mistakes": [
-    "letting the legs move when they should stay still"
-   ],
-   "teacher_style": "The instructor breaks down Mapouka movements step-by-step with clear counting and verbal guidance. She demonstrates foundational footwork and hip rotations before combining them with music.",
-   "distinctive_method": "Breaking down traditional high-energy hip isolation dances into structured beginner steps with verbal positioning cues.",
-   "what_works": [
-    "breaking down the movement into slow repetitions",
-    "demonstrating from both front and back views"
-   ],
-   "what_hinders": [
-    "stopping to operate the music player manually"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 5,
-     "topic": "movement",
-     "observation": "Instructor demonstrates side hip movement facing forward with arm coordination",
-     "viewpoint": "front mirrored",
-     "cannot_infer": "exact weight distribution on feet",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 420,
-     "end_s": 430,
-     "topic": "movement",
-     "observation": "Instructor demonstrates hip bouncing facing away from the camera",
-     "viewpoint": "back unmirrored",
-     "cannot_infer": "precise muscle contraction in lower back",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 9,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 8,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/mapouka.json"
  },
- "fingerprint": "ce46bf8be6d9b31f",
- "updated": "2026-12-17"
+ "fingerprint": "33a2f4c00967e50b",
+ "updated": "2026-12-22"
 }

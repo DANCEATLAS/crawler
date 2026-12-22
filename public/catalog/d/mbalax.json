@@ -102,10 +102,6 @@
     "title": "Mbalax Documentaire class",
     "channel": "Babacar Top",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -113,10 +109,6 @@
     "title": "Sylvia Chant   Mbalax dance class at Amy's, The Gambia, July 2009",
     "channel": "Ralph Kinnear",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -136,16 +128,10 @@
    "lineage": "Mbalax descends directly from Wolof sabar dance and drumming traditions and Serer Njuup sacred music linked to the ndut rite. In turn, it has given rise to modern urban hybrids across West Africa, influencing Senegalese hip-hop (Senerap), Coupé-Décalé collaborations, and Afro-Cuban salsa mbalax."
   },
   "teaching": {
-   "basic_steps": [
-    "Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.",
-    "Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.",
-    "Moulaye chigin: coordinate rapid pelvic thrusts and knee pumps directly onto the drum break.",
-    "Jelkati arm swing: bend both arms at the elbows and sweep forearms in parallel from left to right.",
-    "Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks."
-   ],
    "rhythm": "Polyrhythmic sabar drumming anchored by the mbeng-mbeng accompaniment rhythm and punctuated by fast drum breaks.",
    "formation": "Solo dancers inside open social circles, nightclub floors, or facing live sabar drummers.",
-   "level_notes": "Beginners start with basic knee bounces and pelvic pulses before attempting explosive break isolations like moulaye chigin and jelkati."
+   "level_notes": "Beginners start with basic knee bounces and pelvic pulses before attempting explosive break isolations like moulaye chigin and jelkati.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -288,35 +274,6 @@
     "Show how dancers tip griot singers in modern nightclubs, keeping centuries-old patron customs alive.",
     "Close with a dynamic circle dance where learners apply the moulaye chigin isolation to a live sabar roll."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Foundations",
-     "goal": "Master the basic pelvic pulse and soft-knee bounce over mbalax tempo.",
-     "drills": [
-      "Practice rhythmic knee bouncing while maintaining an upright, relaxed spine.",
-      "Execute continuous circular pelvic pulses in time with basic percussion.",
-      "Coordinate parallel jelkati arm sweeps from left to right with bent elbows."
-     ]
-    },
-    {
-     "level": "Level 2: Dance Crazes",
-     "goal": "Incorporate signature urban moves into steady rhythmic walking.",
-     "drills": [
-      "Drill the ventilateur hip gyration while shifting weight between feet.",
-      "Execute the xaj bi leg lift on dynamic rhythmic accents.",
-      "Combine jelkati arm motions with synchronized side steps."
-     ]
-    },
-    {
-     "level": "Level 3: Sabar Breaks",
-     "goal": "Hit sudden percussion stops and breaks using moulaye chigin isolations.",
-     "drills": [
-      "Listen to spoken sabar mnemonics (tawran tej) and match foot taps to syllables.",
-      "Isolate sharp pelvic and knee accents into simulated drum breaks.",
-      "Chain three signature moves seamlessly inside an open circle format."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Carved wooden sabar drums and curved wooden drumsticks.",
     "Vibrant Dakar nightlife with colorful modern fashion and traditional boubous.",
@@ -378,11 +335,12 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
    "footwork_counts": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -594,6 +552,6 @@
   "polished": false,
   "file": "episodes/mbalax.json"
  },
- "fingerprint": "2d550c35a4cdfb41",
- "updated": "2026-12-15"
+ "fingerprint": "1afc0b927a664fcc",
+ "updated": "2026-12-22"
 }

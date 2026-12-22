@@ -1,6 +1,6 @@
 # Agbekor — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the costume & setting section
 

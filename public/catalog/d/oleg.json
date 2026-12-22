@@ -175,14 +175,6 @@
     "title": "Beginner's Guide: How To Swing Dance (No Experience Needed)",
     "channel": "Oleg Astakhov",
     "level": "beginner",
-    "pos": 17,
-    "neg": 0,
-    "ratio": 17.0,
-    "evidence": [
-     "WOW the best teacher :)",
-     "You are a great teacher❤️❤️👏👏",
-     "That is so sweet… I understood “one-two-fiddy-four” 😅… I had to listen to this a few time to figure out that Oleg that “three” … thank you so much ❤great job 👏 "
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -204,14 +196,10 @@
    "lineage": "Evolved from 1920s gamelan gong kebyar dance developments (kebyar duduk) and 1950s cross-cultural dialogue between Balinese masters and Western presenters."
   },
   "teaching": {
-   "basic_steps": [
-    "Oscillating torso tilt with sheer scarf lift simulating bee flight",
-    "Agile female garden nectar gathering movement sequence",
-    "Flirtatious male pursuit step with hand-fan gestures"
-   ],
    "rhythm": "Dynamic gamelan kebyar meter with sudden shifts in speed and accents",
    "formation": "Duet (male and female dancers in romantic chase and pairing)",
-   "level_notes": "Requires significant agility and upper-body control, especially for the female role."
+   "level_notes": "Requires significant agility and upper-body control, especially for the female role.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -401,32 +389,6 @@
     "Break down the flirtatious game of pursuit and acceptance between the two bumblebees.",
     "Highlight how this once-controversial work became a classic of modern Balinese repertoire."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the core Balinese swaying posture (oleg).",
-     "drills": [
-      "Practice rhythmic side-to-side torso swaying in a low Balinese stance.",
-      "Hold arms at shoulder height while keeping shoulders grounded."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Incorporate wing scarf motion and head turns.",
-     "drills": [
-      "Flick wrists to wave a lightweight scarf rhythmically.",
-      "Coordinate fast eye-gaze shifts with torso oscillations."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform the full duet pursuit narrative with partner coordination.",
-     "drills": [
-      "Practice female coy avoidance footwork paired with male fan chase patterns.",
-      "Execute dynamic gamelan kebyar tempo transitions in sync."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Gold prada fabric glistening under stage lights",
     "Sheer scarf fluttering like insect wings",
@@ -495,18 +457,25 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -564,6 +533,6 @@
   "polished": false,
   "file": "episodes/oleg.json"
  },
- "fingerprint": "6fb339cf42dd1484",
- "updated": "2026-12-08"
+ "fingerprint": "028bf5b94afbbd25",
+ "updated": "2026-12-22"
 }

@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "lion-dance",
  "name": "Lion Dance",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "malaysian-dance",
  "countries": [
   "CN"
  ],
@@ -53,22 +54,19 @@
     "youtube_id": "xSPc2UfneqU",
     "role": "hero",
     "title": "Underwater Lion Dance at Aquaria KLCC (CNY 2016)",
-    "channel": "BabySumo",
-    "viral_score": 0
+    "channel": "BabySumo"
    },
    {
     "youtube_id": "8-JGrwOtv-I",
     "role": "challenger",
     "title": "Underwater Lion Dance at Aquaria KLCC (CNY 2016)",
-    "channel": "BabySumo",
-    "viral_score": 0
+    "channel": "BabySumo"
    },
    {
     "youtube_id": "-jFzvtUmiKU",
     "role": "challenger",
     "title": "Underwater Lion Dance at Aquaria KLCC (CNY 2016)",
-    "channel": "BabySumo",
-    "viral_score": 0
+    "channel": "BabySumo"
    }
   ],
   "image_significance": {
@@ -239,41 +237,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "tutorials": [
-   {
-    "youtube_id": "NxgRXzNK_y8",
-    "title": "【十分鐘學戰鼓】舞獅戰鼓教學：進場節奏",
-    "channel": "老師什麼都得教",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "BIt5izcLtSI",
-    "title": "Traditional Lion Dance Drumming Lesson #1",
-    "channel": "Hawaii Lion Dance Association (HLDA)",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "F5dyW8eDCZQ",
-    "title": "How to do basic lion dance tricks",
-    "channel": "EHS Lion Dance",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
+  "teaching_held": {
+   "why": "family"
+  },
   "related_slugs": [
    "dragon-dance"
   ]
@@ -288,17 +254,6 @@
    "notable_figures": "Key historical figures include Feng Gengzhang, the founder of the Hok San style who redesigned the lion head and movements to mimic a cat, and Li Yi Sheng, who brought Hok San to Singapore in the 1920s. Martial arts master Gan De Yuan famously organized a symbolic Green Lion performance in Quanzhou after the fall of the Qing dynasty in 1912.",
    "regional_variants": "Major types include Northern Lion (Bei Shi) and Southern Lion (Nan Shi). Southern styles encompass Fut San, Hok San, Fut-Hok, and Jow Ga. Distinct regional forms exist across Asia, including the Green Lion (Qing Shi) of Hokkien/Taiwan, the Taiwanese Yutien Lion, Japanese Shishi-mai, and Vietnamese Múa Lân.",
    "lineage": "Originating from masked ancient exorcism rites and Silk Road animal imports, the dance developed into formal Tang court spectacles (Taiping yue) before splitting into Northern acrobatic forms and Southern Guangdong traditions, subsequently carried globally by the Chinese diaspora."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Head manipulator adopts low kung fu stance while supporting lion head structure",
-    "Tail dancer hinges forward at waist, gripping lead dancer's belt or hips",
-    "Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat",
-    "Pair steps in coordinated low stances to simulate stepping and searching motion"
-   ],
-   "rhythm": "Accentuating percussive drumbeats, gongs, and cymbals guiding civil and martial movements",
-   "formation": "Duet partnership inside a shared continuous animal costume",
-   "level_notes": "Requires strong foundation in martial arts stances and high physical stamina for head lifting and lifting partner."
   },
   "claims": [
    {
@@ -465,28 +420,6 @@
    "reference_recordings": [],
    "sound_description": "Vigorous, loud percussive ensembles featuring driving drumbeats punctuated by crashing brass cymbals and sharp gong strokes, creating an energetic sonic environment meant to ward off evil spirits."
   },
-  "movement_profile": {
-   "posture": "Low martial arts stances (kung fu postures) for head dancer; bent-over forward hinge for tail dancer.",
-   "footwork": "Deep martial stances, low stepping, balancing on elevated platforms, high-wire steps, and jumping between jongs.",
-   "arms_and_hands": "Lead dancer holds head frame overhead or at chest, manipulating string controls for eyes and ears.",
-   "hips_and_torso": "Hinged spine and strong core alignment between front and rear partners.",
-   "formation_and_space": "Two-person single-entity alignment moving through streets, business entrances, or elevated platforms.",
-   "partnering": "Front-and-rear pairing operating inside a shared costume with physical lifts and synchronized movement.",
-   "tempo_feel": "Energetic, dynamic, shifting between cautious animal observation and explosive acrobatic leaps.",
-   "signature_moves": [
-    {
-     "name": "Choy Chang",
-     "description": "Approaching, evaluating, eating, and scattering lettuce greens to secure a red envelope."
-    },
-    {
-     "name": "Head and Ear Twitches",
-     "description": "Pulling internal strings to blink eyes and twitch ears to mimic a curious animal."
-    }
-   ],
-   "levels_and_jumps": "Ranging from floor-level low stances to high lifts, high-wire acts, stool towers, and pole jumps.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure."
-  },
   "episode_brief": {
    "title_hook": "Awakening the Golden Lion",
    "logline": "Step inside the bamboo and papier-mâché frame of the Chinese Lion Dance, where kung fu stances and percussive drumbeats bring an ancient guardian beast to life.",
@@ -497,22 +430,11 @@
     "The Choy Chang ritual: lion cautiously inspecting and eating lettuce to claim the red envelope",
     "Acrobatic finale: Northern Lion balancing on a sphere or Southern Lion leaping between platforms"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master fundamental martial stance alignment for lion work",
-     "drills": [
-      "Practice static low horse stances holding weight overhead",
-      "Synchronize stepping in tandem with a partner behind you"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Blinking papier-mâché eyes and twitching fur ears",
     "Explosion of lettuce leaves during Choy Chang",
     "Vibrant red envelope hanging above a doorway"
    ],
-   "instructor_persona": "A seasoned martial arts master and lion dance head performer demonstrating structural precision.",
    "music_cue": "Thunderous Chinese drum roll opening into rhythmic gong and cymbal clashes."
   },
   "connections": [
@@ -530,22 +452,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "5",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Shinoro Lion Dance 2015.webm",
@@ -622,9 +528,9 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
    {
     "key": "hero_video",
@@ -634,343 +540,18 @@
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
- },
- "lessons": [
-  {
-   "youtube_id": "BIt5izcLtSI",
-   "url": "https://www.youtube.com/watch?v=BIt5izcLtSI",
-   "title": "Traditional Lion Dance Drumming Lesson #1",
-   "channel": "Hawaii Lion Dance Association (HLDA)",
-   "analysed_on": "2026-12-13",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2-3-4-5 / dun-da-da-dun",
-   "parts": [
-    {
-     "t": "0:01",
-     "seconds": 1,
-     "segment": "intro",
-     "note": "Teacher introduces playing three bowls"
-    },
-    {
-     "t": "0:21",
-     "seconds": 21,
-     "segment": "full_demo",
-     "note": "Demonstration of the drumming pattern"
-    },
-    {
-     "t": "1:18",
-     "seconds": 78,
-     "segment": "breakdown",
-     "note": "Explanation of the purpose of the video and breaking down sections"
-    },
-    {
-     "t": "2:10",
-     "seconds": 130,
-     "segment": "slow_practice",
-     "note": "Slow practice of the three bowls pattern"
-    },
-    {
-     "t": "3:03",
-     "seconds": 183,
-     "segment": "breakdown",
-     "note": "Explaining Hec (raising the lion) section"
-    },
-    {
-     "t": "5:16",
-     "seconds": 316,
-     "segment": "breakdown",
-     "note": "Explaining Sam Sing (three star) beat"
-    },
-    {
-     "t": "5:57",
-     "seconds": 357,
-     "segment": "breakdown",
-     "note": "Explaining five star beat"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Three Bowls",
-     "counts": "3",
-     "description": "Playing three sections with rim taps before each bowl"
-    },
-    {
-     "name": "Hec",
-     "counts": "varies",
-     "description": "Raising the lion section involving single beats and triplets"
-    },
-    {
-     "name": "Sam Sing",
-     "counts": "3",
-     "description": "Three star basic beat with variations"
-    },
-    {
-     "name": "Five Star",
-     "counts": "1-2-3-4-5",
-     "description": "Five star beat combined with triplets"
-    }
-   ],
-   "cues": [
-    "three bowls",
-    "Hec",
-    "Sam Sing",
-    "five star",
-    "triplets"
-   ],
-   "teacher_style": "The teacher demonstrates drumming patterns clearly on a large drum while explaining the breakdown of each section. He uses verbal repetition of rhythms and breaks down complex sections into smaller parts for students to follow.",
-   "distinctive_method": "Breaking down traditional lion dance percussion into named sections (Three Bowls, Hec, Sam Sing, Five Star) and isolating triplets for intensive practice.",
-   "what_works": [
-    "breaking down complex rhythms into sections",
-    "auditory demonstration on the drum"
-   ],
-   "what_hinders": [
-    "lack of visual sheet music or written notation"
-   ],
-   "evidence": [
-    {
-     "start_s": 21,
-     "end_s": 40,
-     "topic": "movement",
-     "observation": "Teacher strikes the drum face with two drumsticks while an assistant plays a gong next to him.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "exact wrist technique due to angle",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 210,
-     "end_s": 220,
-     "topic": "teaching",
-     "observation": "Teacher demonstrates slow rhythm for the three bowls pattern, hitting the rim and drum head alternately.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "student comprehension",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 318,
-     "end_s": 328,
-     "topic": "movement",
-     "observation": "Demonstrating the Hec drumming rhythm with steady alternating strikes.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "precise finger grip on sticks",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 403,
-     "end_s": 410,
-     "topic": "movement",
-     "observation": "Playing triplet rhythms on the drum edge and center.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "foot positioning",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "F5dyW8eDCZQ",
-   "url": "https://www.youtube.com/watch?v=F5dyW8eDCZQ",
-   "title": "How to do basic lion dance tricks",
-   "channel": "EHS Lion Dance",
-   "analysed_on": "2026-12-10",
-   "level": "beginner",
-   "language": "English",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Introduction to prep jumps"
-    },
-    {
-     "t": "0:08",
-     "seconds": 8,
-     "segment": "breakdown",
-     "note": "Prep jump breakdown"
-    },
-    {
-     "t": "0:43",
-     "seconds": 43,
-     "segment": "breakdown",
-     "note": "High jump breakdown"
-    },
-    {
-     "t": "5:04",
-     "seconds": 304,
-     "segment": "breakdown",
-     "note": "One-leg trick breakdown"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Prep Jump",
-     "description": "Small squat and jump together to prepare for larger lifts"
-    },
-    {
-     "name": "High Jump",
-     "description": "Jumping vertically straight up while tail pushes up from waist"
-    },
-    {
-     "name": "Two Leg",
-     "description": "Jump into the air with knees up like sitting in a chair"
-    },
-    {
-     "name": "One Leg",
-     "description": "Lift one leg up while in arrow stance and jump"
-    }
-   ],
-   "cues": [
-    "Prep jump is just a little jump",
-    "Straight up like a rocket",
-    "Make sure your legs are in sync"
-   ],
-   "images": [
-    "Straight up like a rocket",
-    "Like cannonballs into a pool",
-    "Sitting in a chair"
-   ],
-   "common_mistakes": [
-    "Being out of sync and falling",
-    "Pushing from the back or arms instead of legs",
-    "Keeping legs back and risking kicking the partner"
-   ],
-   "safety": [
-    "Have someone spot you",
-    "Practice on grass or mats",
-    "Do not just drop them down"
-   ],
-   "teacher_style": "Two young teachers demonstrate partner tricks outdoors, explaining mechanics and common mistakes together. They break down each lift step-by-step and show correct versus incorrect forms.",
-   "distinctive_method": "Using dual demonstrators to actively show correct form versus common mistakes simultaneously.",
-   "what_works": [
-    "Showing correct and incorrect variations side-by-side",
-    "Clear safety tips and spotting advice"
-   ],
-   "what_hinders": [
-    "Lack of formal counts or rhythm"
-   ],
-   "evidence": [
-    {
-     "start_s": 8,
-     "end_s": 26,
-     "topic": "movement",
-     "observation": "Two demonstrators show a small synchronized squat and jump holding onto each other's waist.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "NxgRXzNK_y8",
-   "url": "https://www.youtube.com/watch?v=NxgRXzNK_y8",
-   "title": "【十分鐘學戰鼓】舞獅戰鼓教學：進場節奏",
-   "channel": "老師什麼都得教",
-   "analysed_on": "2026-12-12",
-   "level": "beginner",
-   "language": "Chinese",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:03",
-     "seconds": 3,
-     "segment": "intro",
-     "note": "Introduction to lion dance entrance drumming rhythm"
-    },
-    {
-     "t": "1:37",
-     "seconds": 97,
-     "segment": "breakdown",
-     "note": "Detailed rhythm teaching starting with right-hand lead"
-    },
-    {
-     "t": "3:33",
-     "seconds": 213,
-     "segment": "breakdown",
-     "note": "Adding intro rhythm before the main rhythm"
-    },
-    {
-     "t": "6:00",
-     "seconds": 360,
-     "segment": "breakdown",
-     "note": "Adding ending rhythm"
-    },
-    {
-     "t": "7:14",
-     "seconds": 434,
-     "segment": "mistakes",
-     "note": "Common mistakes and correct drumstick grip technique"
-    }
-   ],
-   "steps": [
-    {
-     "name": "進場節奏",
-     "counts": "1-2-3-4",
-     "description": "Lion dance entrance drumming rhythm coordinating hand and foot steps"
-    }
-   ],
-   "cues": [
-    "1 2 3 4",
-    "R L R L R R L R L"
-   ],
-   "images": [
-    "跑步進場動作跟運動會的時候運動員進場的動作一樣"
-   ],
-   "common_mistakes": [
-    "鼓棒握法錯誤導致手很難整個舉起來"
-   ],
-   "teacher_style": "The instructor demonstrates drumming techniques and rhythms in a clear, step-by-step manner. He uses overhead and front camera angles to show hand placement, stick coordination, and footwork.",
-   "distinctive_method": "Integrating footstep timing directly with right-hand drum beats to ensure coordination between drummer and dancer.",
-   "what_works": [
-    "Clear visual overlays showing stick order (R and L)",
-    "Multi-angle demonstration including feet and drum surface"
-   ],
-   "evidence": [
-    {
-     "start_s": 31,
-     "end_s": 52,
-     "topic": "movement",
-     "observation": "Instructor demonstrates footwork alongside slow drumming on a large drum",
-     "viewpoint": "side, unknown",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 141,
-     "end_s": 150,
-     "topic": "teaching",
-     "observation": "Overhead view focusing on drumsticks held over the drum surface",
-     "viewpoint": "overhead, mirrored",
-     "cannot_infer": "wrist tension",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
   }
- ],
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 3,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/lion-dance.json"
  },
- "fingerprint": "3fd14d270a9db113",
- "updated": "2026-12-16"
+ "fingerprint": "e6dc6a8a60c39555",
+ "updated": "2026-12-22"
 }

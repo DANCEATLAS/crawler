@@ -185,10 +185,13 @@
     "title": "Tanko Bushi Bon Odori Dance Lesson",
     "channel": "Japan America Society of Greater Philadelphia",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "fZbGxJzXB8M",
+    "title": "Learn How To Dance Japanese Bon Dance “Tanko Bushi” (Coal mine folk song) Kobe Umi no Bon-Odori",
+    "channel": "海盆チャンネル",
+    "level": "general",
     "lesson_status": "candidate"
    }
   ],
@@ -211,14 +214,10 @@
    "lineage": "Directly descended from Buddhist Nenbutsu folk dances and ancient Japanese ancestral veneration rites, with historical links to the Chinese Ghost Festival and the Ullambana Sutra."
   },
   "teaching": {
-   "basic_steps": [
-    "Line up in a circle or line facing the central yagura scaffolding",
-    "Step rhythmically in unison with the group moving around the perimeter",
-    "Execute regional hand and arm gestures, such as mining or harvesting motions"
-   ],
    "rhythm": "not described in sources",
    "formation": "Concentric circles moving clockwise or counter-clockwise around a central yagura tower, or single straight lines through streets",
-   "level_notes": "Accessible to beginners of all ages and backgrounds, as anyone can join the circle."
+   "level_notes": "Accessible to beginners of all ages and backgrounds, as anyone can join the circle.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -419,17 +418,6 @@
     "Dancers uniting in yukata robes, moving in unison with towels, fans, and clappers",
     "Global diaspora celebrations from Brazil to North America keeping the circle alive"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Join the circle and move in unison",
-     "drills": [
-      "Find your place in the circle around the imaginary yagura",
-      "Practice rhythmic stepping in time with the group",
-      "Learn basic arm motions using a tenugui towel"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Red paper lanterns glowing at dusk",
     "Dancers in indigo yukata robes moving in concentric circles",
@@ -559,13 +547,17 @@
   "qc_score": 9.1
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "posture",
     "label": "posture"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -735,6 +727,6 @@
   "polished": false,
   "file": "episodes/bon-odori-japan.json"
  },
- "fingerprint": "5c5435a39b71f735",
- "updated": "2026-12-21"
+ "fingerprint": "5c5e30ac93e904e5",
+ "updated": "2026-12-22"
 }

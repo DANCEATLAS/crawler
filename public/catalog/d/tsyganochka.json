@@ -91,10 +91,6 @@
     "title": "Видео урок Цыганочка с выходом",
     "channel": "SergeyKuzovchikov",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -102,10 +98,6 @@
     "title": "Цыганочка для начинающих: выходка и проходка. Урок №1 | Gypsy dance begginers class N1: Introduction",
     "channel": "Corso Gitamo I Gypsy Dance",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ]
@@ -122,15 +114,10 @@
    "lineage": "Tsyganochka is a Russian folk dance influenced by Russian Roma musical traditions, evolving from a 19th-century melody without fixed choreography. It is subclassed as a type of Russian plyaska (folk dance)."
   },
   "teaching": {
-   "basic_steps": [
-    "Walk slowly into the dance area during the slow introduction",
-    "Show off with expressive but simple movements",
-    "Gradually increase tempo and intensity of movements",
-    "Perform solo with freedom of interpretation"
-   ],
    "rhythm": "4/4 time signature with a minor tonality",
    "formation": "Solo dance, performed individually",
-   "level_notes": "Beginners start with slow walking entrance and simple gestures, progressing to faster tempo and more expressive movements"
+   "level_notes": "Beginners start with slow walking entrance and simple gestures, progressing to faster tempo and more expressive movements",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -241,35 +228,6 @@
     "Discuss cultural impact including Vladimir Vysotsky's performances",
     "Showcase the dance's living tradition and solo performance style"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the slow entrance walk and simple expressive gestures",
-     "drills": [
-      "Practice slow walking with posture",
-      "Add arm movements to show off",
-      "Repeat the entrance with gradual tempo increase"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Increase movement intensity and tempo control",
-     "drills": [
-      "Practice accelerating footwork",
-      "Add expressive arm and hand gestures",
-      "Combine slow and fast tempo transitions"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Personalize the dance with expressive interpretation",
-     "drills": [
-      "Improvise movements within the tempo changes",
-      "Incorporate dynamic changes in posture and gestures",
-      "Perform full dance with musical phrasing"
-     ]
-    }
-   ],
    "visual_motifs": [
     "solo dancer entering stage",
     "guitar silhouette",
@@ -309,7 +267,7 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -321,6 +279,7 @@
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -621,6 +580,6 @@
   "polished": false,
   "file": "episodes/tsyganochka.json"
  },
- "fingerprint": "fcf26fa3165a7b87",
- "updated": "2026-12-06"
+ "fingerprint": "2eab8e34e6df4aa5",
+ "updated": "2026-12-22"
 }

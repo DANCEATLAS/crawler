@@ -249,8 +249,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -262,6 +262,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -270,8 +274,7 @@
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -329,6 +332,6 @@
   "polished": false,
   "file": "episodes/leventikos.json"
  },
- "fingerprint": "ec403db17197477a",
- "updated": "2026-11-26"
+ "fingerprint": "6693431a4663ffd7",
+ "updated": "2026-12-22"
 }

@@ -69,8 +69,8 @@
   ]
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
+  "standard": "AR-2",
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -96,6 +96,10 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
@@ -104,8 +108,7 @@
    "formation": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -159,6 +162,6 @@
    }
   }
  ],
- "fingerprint": "32c1424d3da29985",
- "updated": "2026-12-21"
+ "fingerprint": "d616cfa37c00f210",
+ "updated": "2026-12-22"
 }

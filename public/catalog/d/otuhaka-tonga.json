@@ -255,8 +255,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -268,13 +268,16 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -320,6 +323,6 @@
   "polished": false,
   "file": "episodes/otuhaka-tonga.json"
  },
- "fingerprint": "9050d3ee75e5dbe9",
- "updated": "2026-12-19"
+ "fingerprint": "3e0e907b0d4d5dce",
+ "updated": "2026-12-22"
 }

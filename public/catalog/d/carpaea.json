@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "carpaea",
  "name": "Carpaea",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -44,7 +44,10 @@
   "pipeline_version": "v3.3",
   "profile_long": "The Carpaea, also known as Karpaea, stands as a significant example of mimic military dance from the 5th century BC, documented primarily through the writings of the historian Xenophon. Originating among the Aenianians and Magnesians of Thessaly, and later observed among the Macedonians, the dance functioned as a stylized representation of the constant threat posed by raiders to rural agriculturalists. The performance required two male participants, each adopting a specific role that dictated their movement and interaction throughout the piece. The first dancer, representing a farmer, moved rhythmically while mimicking the labor of sowing seeds and driving a yoke of oxen. His movements were characterized by a sense of hyper-vigilance, as he frequently turned his head to scan the perimeter, embodying the anxiety of a man working in a vulnerable, isolated landscape. The second dancer entered the scene as a robber, approaching the farmer with stealthy, calculated movements. The tension of the dance escalated as the farmer, upon spotting the intruder, abandoned his agricultural tools to retrieve his weapons. The subsequent combat was not a chaotic brawl but a structured, rhythmic engagement performed in time with the music of the aulos, an ancient Greek wind instrument. The choreography of the fight reflected the stakes of the encounter, with the farmer attempting to defend his livestock from theft. The narrative outcome of the dance varied; in some accounts, the robber successfully bound the farmer and drove away the oxen, while in others, the farmer emerged victorious, capturing the robber and yoking him to the oxen as a prisoner. This mimicry served a dual purpose: it provided entertainment and functioned as a practical exercise to prepare rural populations for the reality of defending their property against incursions. The cultural significance of the Carpaea is further underscored by its mythological associations, with some interpretations linking the dance to the story of Mercury stealing the oxen of Admetus. By integrating the physical demands of combat with the rhythmic precision of dance, the Carpaea bridged the gap between daily labor and military readiness, offering a glimpse into the social anxieties and artistic expressions of Northern Greek communities in the classical period. The reliance on the aulos as the sole musical accompaniment highlights the importance of rhythmic structure in coordinating the complex, multi-part choreography of the two dancers. While the specific costume details remain largely undocumented, the presence of weapons and agricultural tools suggests a performance that prioritized realism and functional movement over elaborate theatrical dress. The Carpaea remains a testament to the integration of movement, music, and narrative in ancient Greek performance traditions, illustrating how dance was utilized to process and prepare for the harsh realities of life in the ancient world.",
   "movie_ready": false,
-  "tradition_status": "historical"
+  "tradition_status": "historical",
+  "teaching_held": {
+   "why": "family"
+  }
  },
  "profile": {
   "sections": {
@@ -56,17 +59,6 @@
    "notable_figures": "Xenophon, who documented the dance in his Anabasis.",
    "regional_variants": "Practiced by the Aenianians, Magnesians, and Macedonians. The Macedonians referred to it as 'karpea'.",
    "lineage": "A subclass of ancient Greek mimic military dance."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Farmer's walk: Rhythmic, cautious steps while mimicking sowing seeds.",
-    "Vigilance turn: A sharp, rhythmic turn of the head to scan the environment.",
-    "Weapon retrieval: A sudden shift from agricultural labor to a defensive stance.",
-    "Combat engagement: Rhythmic, stylized fighting movements coordinated with a partner."
-   ],
-   "rhythm": "Rhythmic, set to the tempo of an aulos.",
-   "formation": "Two-person interaction, involving a central space for the 'oxen' and 'field'.",
-   "level_notes": "Requires high coordination and rhythmic timing between two partners."
   },
   "claims": [
    {
@@ -122,24 +114,6 @@
    "reference_recordings": [],
    "sound_description": "The music is driven by the aulos, providing a steady, rhythmic pulse that dictates the pace of the agricultural pantomime and the subsequent combat."
   },
-  "movement_profile": {
-   "posture": "Alert and cautious for the farmer; stealthy for the robber.",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Includes gestures of sowing seeds and handling weapons.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Two-person interaction around a central area representing the field.",
-   "partnering": "High-interaction combat choreography.",
-   "tempo_feel": "Rhythmic and responsive to the flute.",
-   "signature_moves": [
-    {
-     "name": "The Sower's Scan",
-     "description": "A rhythmic turn of the head while walking to mimic looking for danger."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Farmer and the Thief: A 5th-Century Combat Dance",
    "logline": "Discover the Carpaea, an ancient Greek dance that turned the fear of rural raids into a rhythmic, high-stakes performance.",
@@ -152,78 +126,31 @@
     "The cultural function of the dance as military training.",
     "Conclusion on the legacy of mimic dance."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn the rhythmic walk and scan.",
-     "drills": [
-      "Walking in rhythm to a flute track.",
-      "Practicing the 'vigilance turn' on a specific beat."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Ancient Greek pottery depictions of rural life",
     "The aulos instrument",
     "Open fields of Thessaly"
    ],
-   "instructor_persona": "A dance historian specializing in ancient performance practices.",
    "music_cue": "A solo aulos melody, rhythmic and tense."
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "historical",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-10T17:48:14Z",
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 7,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 3,
+  "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -231,15 +158,16 @@
    }
   ]
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 9,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 8,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/carpaea.json"
  },
- "fingerprint": "79e37712ee7bc5cf",
- "updated": "2026-11-21"
+ "fingerprint": "bd918f9056605fe9",
+ "updated": "2026-12-22"
 }

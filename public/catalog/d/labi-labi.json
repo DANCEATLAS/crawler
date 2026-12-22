@@ -71,12 +71,10 @@
    "lineage": "The dance is a traditional Malay folk dance."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "not described in sources",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -159,17 +157,6 @@
     "The role of humor in community building.",
     "The spread of the dance to Kampung Pulau Rumput and Kampung Jambu."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Understand the concept of mimicry in dance.",
-     "drills": [
-      "Observe turtle movement",
-      "Exaggerate facial expressions",
-      "Practice comedic timing"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Rivers of Pahang",
     "Soft-shell turtles",
@@ -208,8 +195,8 @@
   "qc_score": 9.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -229,6 +216,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -238,8 +229,7 @@
    "arms": "performance",
    "formation": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -285,6 +275,6 @@
   "polished": false,
   "file": "episodes/labi-labi.json"
  },
- "fingerprint": "f6ab66fc92c3c847",
- "updated": "2026-11-21"
+ "fingerprint": "6b3d9c66e8a874f5",
+ "updated": "2026-12-22"
 }

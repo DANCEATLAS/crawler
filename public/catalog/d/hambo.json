@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hambo",
  "name": "Hambo",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "SE"
@@ -277,12 +277,15 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
+  "standard": "AR-2",
+  "have": 14,
   "of": 15,
-  "via": {
-   "study_video": "performance"
-  }
+  "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ]
  },
  "performances": [
   {
@@ -343,6 +346,6 @@
   "polished": false,
   "file": "episodes/hambo.json"
  },
- "fingerprint": "b02e0946748798c7",
- "updated": "2026-12-15"
+ "fingerprint": "b8acb779ca639461",
+ "updated": "2026-12-22"
 }

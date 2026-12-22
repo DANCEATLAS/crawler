@@ -294,18 +294,21 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "formation": "performance",
-   "study_video": "performance"
+   "formation": "performance"
   },
   "ritual_context": true
  },
@@ -365,6 +368,6 @@
   "polished": false,
   "file": "episodes/letkajenkka.json"
  },
- "fingerprint": "c211284a3f8ee8df",
- "updated": "2026-12-17"
+ "fingerprint": "450e9e4b37712a7b",
+ "updated": "2026-12-22"
 }

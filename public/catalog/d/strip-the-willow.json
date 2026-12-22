@@ -253,18 +253,21 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -327,6 +330,6 @@
   "polished": false,
   "file": "episodes/strip-the-willow.json"
  },
- "fingerprint": "069e70b972ecec12",
- "updated": "2026-12-16"
+ "fingerprint": "f1b1f63285512504",
+ "updated": "2026-12-22"
 }

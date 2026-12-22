@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mauluulu",
  "name": "Ma'ulu'ulu",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TO"
@@ -64,25 +64,16 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "ma-ulu-ulu-tonga"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-06T18:46:03Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "jWrViKDIFzM",
-    "title": "Mauluulu to learn for Sione 'Ate Vea & Faleata Fevaleaki Vea Maka Day December 2016",
-    "channel": "Hadassah V",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "hula",
    "haka",
@@ -100,16 +91,6 @@
    "notable_figures": "The chief Malukava is uniquely permitted by tradition to stand in front of the ensemble during a performance, unlike other dancemasters who stand behind or walk the perimeter.",
    "regional_variants": "In the ʻUiha tradition, women sit on the ground in the front rows while men stand behind them acting more like a lakalaka. The Vavaʻu tradition permits much wilder and wider arm movements compared to the standard close-bodied haka nounou.",
    "lineage": "Direct successor of the ancient Tongan ʻotuhaka, synthesized with the imported Samoan Māuluulu during the 19th century."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Sit crosslegged on the ground with the right leg over the left.",
-    "Execute close-armed hand gestures (haka nounou) synchronized with the upper body.",
-    "Transition from the silent tafua gestural sequence to the sung portion of the performance."
-   ],
-   "rhythm": "Continuous beating of the nafa drum maintaining the ensemble tempo.",
-   "formation": "Staggered rows ranging from seated on the ground in the front to standing on benches and tables in the back.",
-   "level_notes": "Front row reserved for highest status or best dancers; children occupy the ends of rows."
   },
   "claims": [
    {
@@ -179,24 +160,6 @@
    "reference_recordings": [],
    "sound_description": "The music opens with the heavy, resonant booming of iron-drum nafa percussion played with decorated sticks, transitioning into a sparse choral singing style using a limited set of traditional melodies that sound alike to the untrained ear."
   },
-  "movement_profile": {
-   "posture": "seated crosslegged on the ground, usually the right leg over the left, with upper body upright",
-   "footwork": "not described in sources",
-   "arms_and_hands": "haka nounou (short armed), performed close to the body, though Vavaʻu tradition allows wilder and wider arm movements",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "tiered rows with front row on the ground, subsequent rows on low and high benches, and back rows standing or on tables",
-   "partnering": "not applicable / collaborative group seated formation",
-   "tempo_feel": "increases feverishly as the performance progresses",
-   "signature_moves": [
-    {
-     "name": "Haka Nounou",
-     "description": "Short-armed symbolic hand and arm gestures performed close to the body during the silent tafua and sung sections."
-    }
-   ],
-   "levels_and_jumps": "tiered levels from ground sitting to standing on benches and tables; no jumps",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Tiered Throne of Hands: Inside Tonga's Ma'ulu'ulu",
    "logline": "Discover how up to five hundred Tongan dancers create a living tiered architecture of seated gesture, rhythm, and social hierarchy.",
@@ -207,38 +170,11 @@
     "The silent tafua phase where hand gestures tell the story before the vocals begin.",
     "The transition into singing and the feverish increase in tempo and public excitement."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the basic crosslegged sitting posture and alignment.",
-     "drills": [
-      "Sit crosslegged with right leg over left.",
-      "Maintain upright torso posture while seated on the ground."
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Learn close-bodied hand gestures (haka nounou).",
-     "drills": [
-      "Practice short-armed gestures close to the body.",
-      "Coordinate silent hand movements with drum cues."
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "Execute tiered spatial formations and tempo acceleration.",
-     "drills": [
-      "Transition smoothly between silent tafua and sung sequences.",
-      "Maintain synchronisation as tempo increases feverishly."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Iron fuel drum nafa beaten with decorated sticks",
     "Tiered rows of dancers rising from ground to benches",
     "Close-up of precise hand gestures near the chest"
    ],
-   "instructor_persona": "A knowledgeable Tongan cultural practitioner emphasizing collective discipline, spatial order, and precise gesture.",
    "music_cue": "Deep, resonant beats of the nafa drum opening into traditional choral singing."
   },
   "connections": [
@@ -261,153 +197,29 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-21T18:47:05Z",
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "signature_moves": "performance",
    "rhythm": "performance",
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "jWrViKDIFzM",
-   "url": "https://www.youtube.com/watch?v=jWrViKDIFzM",
-   "title": "Mauluulu to learn for Sione 'Ate Vea & Faleata Fevaleaki Vea Maka Day December 2016",
-   "channel": "Hadassah V",
-   "analysed_on": "2026-11-25",
-   "level": "mixed",
-   "language": "Tongan",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Group practice of the ma'ulu'ulu seated on the ground with singing and drumming."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Ma'ulu'ulu hand gestures",
-     "counts": "uncounted",
-     "description": "Seated rhythmic hand clapping and arm movements accompanying song."
-    }
-   ],
-   "teacher_style": "The instructor leads a group seated on the floor through singing and hand movements together. Practice is conducted collectively with musical accompaniment.",
-   "distinctive_method": "Group learning entirely through collective singing and motion without verbal instruction breakdown.",
-   "what_works": [
-    "Group practice with live singing and drumming helps keep rhythm."
-   ],
-   "what_hinders": [
-    "No verbal breakdown or step-by-step instruction is provided."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "Seated participants clap and move hands in unison to singing and drumming.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact footwork or leg positioning under clothing",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "THjLKkrD2fU",
-   "url": "https://www.youtube.com/watch?v=THjLKkrD2fU",
-   "analysed_on": "2026-11-19",
-   "observation": {
-    "setting": "outdoor stage under a tent at a festival or cultural competition, with seated audience in front",
-    "dancers": "large mixed group of young men and women in seated rows, with older leaders standing in the back row",
-    "formation_and_space": "multiple seated rows facing forward on a stage",
-    "posture": "seated cross-legged or kneeling upright on the stage floor with erect torsos",
-    "footwork": "seated posture; feet are not used for stepping as dancers perform sitting down",
-    "arms_and_hands": "synchronized upper body movements including clapping, extending arms forward and to the sides, and expressive hand gestures",
-    "hips_and_torso": "minimal hip movement; torsos remain upright with occasional gentle swaying or leaning synchronized with arm choreography",
-    "partnering": "none, all dancers perform individual synchronized movements within the group",
-    "levels_jumps_turns": "low level entirely seated; no jumps or turns visible",
-    "costume_and_props": "white tops with dark skirts or wrappers, decorative bead or shell necklaces, and white feather headdresses/hair ornaments",
-    "cannot_infer": "footwork and lower body movements are occluded by seated positioning",
-    "music_heard": {
-     "instruments": [
-      "choral singing"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 100,
-      "end_s": 112,
-      "what": "Dancers clapping rhythmically in unison with hands held in front of their chests"
-     },
-     {
-      "start_s": 198,
-      "end_s": 208,
-      "what": "Sweeping arm extensions moving from side to side in unison"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Ma'ulu'ulu (Tonga)): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 6,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/mauluulu.json"
  },
- "fingerprint": "c2e6a91c66995dc2",
- "updated": "2026-11-26"
+ "fingerprint": "c18bb857ad4d33c2",
+ "updated": "2026-12-22"
 }

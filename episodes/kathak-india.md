@@ -1,6 +1,6 @@
 # Kathak — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -8,7 +8,7 @@
 **Instructor:** A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.
 **Say it:** Kathak, Kathak Nritya, Katthak, Natwari Nritya
 
-## Episode 1 · Meet Kathak · 9 min
+## Episode 1 · Meet Kathak · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Mathematics of Motion
@@ -74,14 +74,10 @@ NARRATION: Kathak is variant of Bhavai: A rural folk theatre form in Gujarat and
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Uttaptti: Standing straight with feet in a 'V' shape, heels together, arms horizontal and bent at the elbow.
-NARRATION: Tatkar: Basic rhythmic footwork striking the floor with the flat of the foot.
-NARRATION: Count it: ta-thei-thei-tat / aa-thei-thei-tat.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While it has deep religious roots in Hindu temples and the Bhakti movement, it is currently performed as a classical stage art accessible to all.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how ancient storytellers transformed into courtly virtuosos, mastering the art of a hundred spins and a thousand bell-strikes.
@@ -89,226 +85,7 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the basic Tatkar · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the basic Tatkar.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Vertical and straight-backed; legs are kept straight during footwork.
-NARRATION: Fluid, circular movements starting from the wrist; use of mudras like 'arala' and 'pataka'.
-NARRATION: The torso remains largely static or moves with subtle, graceful bends; no heavy hip movement.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: ta-thei-thei-tat / aa-thei-thei-tat. The meter is Various talas (e.g., Teental of 16 beats).
-NARRATION: Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Uttaptti: Standing straight with feet in a 'V' shape, heels together, arms horizontal and bent at the elbow.
-NARRATION: Step 2: Tatkar: Basic rhythmic footwork striking the floor with the flat of the foot.
-NARRATION: Footwork from the sources: Flat-footed strikes (tatkar), heel spins (chakkars), and variations using the toe or side of the foot.
-NARRATION: Drill: Standing in Uttaptti posture
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Thàth: Slow, graceful movements of the wrists, neck, and eyebrows to begin the pure dance.
-NARRATION: Step 4: Chakkar: Rapid spins performed on the heel of the foot.
-NARRATION: Drill: Striking the flat foot to the 4-beat cycle (Ta-Thei-Thei-Tat)
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating neck movements with foot strikes
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid excessive hip swaying or bending the knees deeply (unlike Bharatanatyam).
-NARRATION: Teachers of this dance warn against: incorrect energy and pull during turns
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: ta-thei-thei-tat / aa-thei-thei-tat.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the basic Tatkar.
-NARRATION: Originally a temple ritual for storytelling, it became a courtly entertainment and is now a concert art.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Introduction to Chakkars · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduction to Chakkars.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Vertical and straight-backed; legs are kept straight during footwork.
-NARRATION: Fluid, circular movements starting from the wrist; use of mudras like 'arala' and 'pataka'.
-NARRATION: The torso remains largely static or moves with subtle, graceful bends; no heavy hip movement.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: ta-thei-thei-tat / aa-thei-thei-tat. The meter is Various talas (e.g., Teental of 16 beats).
-NARRATION: Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Sam: The final beat of a composition where the dancer arrives at a static, statuesque pose.
-NARRATION: Drill: Heel-based pivot drills
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Chakkar: A rapid spin on the heel, often performed in sets of 5, 9, or 15.
-NARRATION: Tatkar: The foundational footwork where the dancer produces distinct sounds from the ghungroo.
-NARRATION: Drill: Single spin ending on the 'sam'
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hand-eye coordination during the turn
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid excessive hip swaying or bending the knees deeply (unlike Bharatanatyam).
-NARRATION: Teachers of this dance warn against: incorrect energy and pull during turns
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: ta-thei-thei-tat / aa-thei-thei-tat.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions).
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to Chakkars.
-NARRATION: Wajid Ali Shah (Nawab of Awadh), Kalkaprasad Maharaj (revivalist), Menaka (Leila Sokhey, who founded the Khandala school in 1938), and Puru Dadheech (who established the first university syllabus).
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Complex Abhinaya and Speed · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complex Abhinaya and Speed.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Vertical and straight-backed; legs are kept straight during footwork.
-NARRATION: Fluid, circular movements starting from the wrist; use of mudras like 'arala' and 'pataka'.
-NARRATION: The torso remains largely static or moves with subtle, graceful bends; no heavy hip movement.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: ta-thei-thei-tat / aa-thei-thei-tat. The meter is Various talas (e.g., Teental of 16 beats).
-NARRATION: Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Chakkar: Rapid spins performed on the heel of the foot.
-NARRATION: Step 2: Sam: The final beat of a composition where the dancer arrives at a static, statuesque pose.
-NARRATION: Drill: Expressing a Thumri through facial gestures only
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Chakkar: A rapid spin on the heel, often performed in sets of 5, 9, or 15.
-NARRATION: Tatkar: The foundational footwork where the dancer produces distinct sounds from the ghungroo.
-NARRATION: Drill: Executing a 'chakkarwala tukra' (multiple spins)
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: ta-thei-thei-tat / aa-thei-thei-tat · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Jugalbandi (rhythmic dialogue) with the tabla
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid excessive hip swaying or bending the knees deeply (unlike Bharatanatyam).
-NARRATION: Teachers of this dance warn against: incorrect energy and pull during turns
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat.
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: ta-thei-thei-tat / aa-thei-thei-tat.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions).
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complex Abhinaya and Speed.
-NARRATION: The tradition is an oral one, passed through generations of the Kathak-Misra community and other hereditary families.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

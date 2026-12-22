@@ -138,14 +138,10 @@
    "lineage": "Singkil belongs to the broader family of Southeast Asian bamboo-stepping dances. It evolved from Maranao village and school bamboo movements into an internationally toured stage spectacle through mid-20th century theatrical adaptations by national dance companies."
   },
   "teaching": {
-   "basic_steps": [
-    "Step between parallel or crisscrossed bamboo poles in rhythm with the clacking beats",
-    "Execute wrist rotations fan manipulation using apir fans",
-    "Maintain upright regal posture while stepping quickly in and out of opening and closing poles"
-   ],
    "rhythm": "Syncopated bamboo clacking meter accompanied by melodic gong cycles",
    "formation": "Grid formation created by parallel or crisscrossed bamboo poles on the floor",
-   "level_notes": "Requires high spatial awareness, agile footwork, and precise timing to avoid moving bamboo poles."
+   "level_notes": "Requires high spatial awareness, agile footwork, and precise timing to avoid moving bamboo poles.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -320,18 +316,25 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -385,6 +388,6 @@
   "polished": false,
   "file": "episodes/singkil.json"
  },
- "fingerprint": "9cc1414b0c62e052",
- "updated": "2026-12-20"
+ "fingerprint": "bca5ae047de7d74e",
+ "updated": "2026-12-22"
 }

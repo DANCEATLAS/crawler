@@ -109,10 +109,6 @@
     "title": "LAS ORIHUELA - TUTORIAL CONTRADANZA",
     "channel": "Las Orihuela",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -135,15 +131,10 @@
    "lineage": "The contradanza is the direct progenitor of the danza, the habanera, the danzón, the mambo, and the cha-cha-cha. It also contributed musical motifs to Argentine tango, New Orleans second line music, and early jazz."
   },
   "teaching": {
-   "basic_steps": [
-    "paseo",
-    "cadena",
-    "sostenido",
-    "cedazo"
-   ],
    "rhythm": "2/4 time signature featuring tresillo and cinquillo cross-rhythms",
    "formation": "Couples arranged either in determined sets of four, eight, or twelve, or in two parallel lines facing each other",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -253,31 +244,6 @@
     "The instrumentation of the 19th-century orquesta típica featuring violins, clarinets, and güiro.",
     "The evolution of the habanera rhythm and its global spread into European opera and early jazz."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Understand the 2/4 habanera rhythm and its basic cross-rhythms.",
-     "drills": [
-      "Clap the 2/4 pulse and accent the upbeat.",
-      "Vocalize the tresillo pattern against a steady foot tap."
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Explore the historical formation and group geometry.",
-     "drills": [
-      "Practice two-line parallel formations.",
-      "Walk through alternating slow paseo and active cedazo pathways."
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Connect contradanza movement phrasing to its musical sections.",
-     "drills": [
-      "Transition movement speed between the A and B sections of a binary contradanza recording."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Sheet music of 'San Pascual Bailón' from 1803",
     "An orquesta típica performing with a güiro and contrabass",
@@ -348,7 +314,7 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -362,6 +328,7 @@
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -562,6 +529,6 @@
   "polished": false,
   "file": "episodes/contradanza.json"
  },
- "fingerprint": "d3442af3293d622f",
- "updated": "2026-12-20"
+ "fingerprint": "9e35190a7a53192a",
+ "updated": "2026-12-22"
 }

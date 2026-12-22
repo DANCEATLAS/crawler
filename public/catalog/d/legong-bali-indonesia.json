@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "legong-bali-indonesia",
  "name": "Legong",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -146,6 +146,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -154,19 +157,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "5jCdvzDVP2s",
-    "title": "Belajar Tari Condong Legong Keraton - Tutorial Tari Bali Bagian 1",
-    "channel": "Hana Syankhara",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "gambuh",
    "oleg"
@@ -182,18 +172,6 @@
    "notable_figures": "Ni Reneng of Kedaton, I.G.A. Susilawati, and Putu Evie Suyadnyani are noted practitioners and preservers of legong dance. Putu Evie Suyadnyani won a first-place island-wide Legong Condong competition at age 10 and co-founded the Mekar Bhuana Conservatory to protect rare Balinese classical music and dance.",
    "regional_variants": "Fifteen to eighteen types of legong developed primarily across southern Bali, including Gianyar regency (villages of Saba, Bedulu, Pejeng, Peliatan), Badung regency (Binoh, Kuta), Denpasar (Kelandis), and Tabanan regency (Tista). Specific variants include Legong Kraton, Legong Lasem, Legong Raja Cina, Legong Jebog, Legong Bapang Sabab, Legong Kuntir, Legong Semarandana, and Legong Sudasarna.",
    "lineage": "Legong developed from traditional precursors such as the ancient gambuh dance and the sanghyang dedari ritual. It shares close ties with other classical Balinese performance arts and influenced later developments in Balinese dance drama."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Condong solo opening entrance",
-    "Presentation of fans by the condong to the legong dancers",
-    "Synchronized mirror-image choreography performed by the two legong dancers",
-    "Expressive pantomime sequences with hand fan manipulation",
-    "Avian character portrayal movements by the condong"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Triangular or linear spatial formation featuring a solo attendant (condong) and two paired dancers performing in mirror symmetry.",
-   "level_notes": "The dance places very high technical demands on performers, involving intricate finger articulation and rapid eye movements; the condong role is noted as one of the most difficult of all Balinese female dances."
   },
   "claims": [
    {
@@ -373,28 +351,6 @@
    "reference_recordings": [],
    "sound_description": "An intricate percussive orchestration driven by multiple metallophones such as gendèr and saron, punctuated by hanging and smaller gongs (kempur, kemong, kajar) that match the rapid, micro-nuanced movements of the dancers."
   },
-  "movement_profile": {
-   "posture": "Low, bent-knee stance with torso engaged and precise carriage of the upper body.",
-   "footwork": "Complicated footwork closely tied to the percussive structure of the accompanying gamelan.",
-   "arms_and_hands": "Intricate, highly articulated finger movements combined with precise positioning of the hands and wrists, accompanied by the manipulation of colorful handheld fans.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Three dancers interacting in a shared performance space; two legong dancers perform in synchronized mirror formation while the condong moves between supporting and character roles.",
-   "partnering": "Synchronized mirror-image dancing between the two main legong performers; interaction with the condong as an attendant and later as an opposing character (raven).",
-   "tempo_feel": "Fast and lively for the condong introduction; intricate and tightly cued to percussive accents for the main dialogue.",
-   "signature_moves": [
-    {
-     "name": "Seledet",
-     "description": "Rapid, darting eye movements used to convey emotional shifts and narrative punctuation."
-    },
-    {
-     "name": "Mirror Technique",
-     "description": "Identical, perfectly synchronized movements performed simultaneously by the two twin legong dancers."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "advanced",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Palace Nymphs of Bali",
    "logline": "Explore the intricate finger gestures, rapid eye movements, and royal court origins of Bali's most exquisite classical dance.",
@@ -407,42 +363,12 @@
     "Scene 6: Narrative enactment of the tale of the king of Lasem and Princess Rangkesari.",
     "Scene 7: Contemporary transmission through community preservation and international cultural exchange."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master basic posture and hand positioning",
-     "drills": [
-      "Low stance holding with engaged core",
-      "Wrist rotation and basic finger articulation exercises",
-      "Stationary eye movement (seledet) drills"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Coordinate footwork with percussive gamelan cues",
-     "drills": [
-      "Complicated footwork steps aligned to slow beats",
-      "Fan handling and passing drills",
-      "Paired mirror synchronization practice"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform narrative pantomime and character excerpts",
-     "drills": [
-      "Condong introductory solo movement sequence",
-      "Expressive dramatic pantomime integration",
-      "Full dual-dancer mirror routine execution"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Golden headdresses adorned with frangipani flowers",
     "Richly patterned silk and prada costumes",
     "Colorful hand fans opening and closing in unison",
     "Intricate finger close-ups against temple backdrops"
    ],
-   "instructor_persona": "A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.",
    "music_cue": "Open with a lively gamelan pelegongan introduction featuring resonant metallophones and striking gongs."
   },
   "connections": [
@@ -470,31 +396,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated upper-body version focusing on wrist rotations, finger articulation, and seledet eye movements while sitting upright.",
-    "standing_version": "Supported standing version with a ballet barre or stable chair, utilizing a high stance and omitting deep knee bends.",
-    "tempo_and_range": "Reduced tempo to half-speed with a restricted range of motion for arms and neck.",
-    "counts": "Simplified 4-count or 8-count phrases matched to steady percussion.",
-    "avoid": [
-     "balance",
-     "knees",
-     "spine",
-     "jumps"
-    ]
-   },
-   "children": {
-    "game_version": "Interactive mirror-matching game where children mimic the hand fan movements and eye expressions of a partner.",
-    "duration_minutes": "5",
-    "counts": "Simple 4-count rhythms matching basic gamelan beats.",
-    "avoid": [
-     "rigorous physical training schedules",
-     "complex dramatic pantomime plots",
-     "heavy headdresses"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Legong Dancers [1928, Bali]",
@@ -521,34 +422,20 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 4,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/legong-bali-indonesia.json"
  },
- "fingerprint": "0db3df5dd84a911b",
- "updated": "2026-12-16"
+ "fingerprint": "2f538a41ef352484",
+ "updated": "2026-12-22"
 }

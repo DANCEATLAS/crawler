@@ -1,6 +1,6 @@
 # Yangko — episode pack
 
-*Status: draft · built 2026-12-21 · judge 8.9 · 6/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 8.9 · 6/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 

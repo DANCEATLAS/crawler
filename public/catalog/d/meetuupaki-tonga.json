@@ -261,8 +261,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -270,13 +270,14 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
-  "via": {
-   "study_video": "performance"
-  },
   "ritual_context": true
  },
  "performances": [
@@ -328,6 +329,6 @@
   "polished": false,
   "file": "episodes/meetuupaki-tonga.json"
  },
- "fingerprint": "a1d9fd2fcdfc2315",
- "updated": "2026-12-19"
+ "fingerprint": "3816cf13fdef75ef",
+ "updated": "2026-12-22"
 }

@@ -2,13 +2,13 @@
  "slug": "kuchipudi",
  "name": "Kuchipudi",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:55Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-12-21T20:21:37Z",
  "qc_score": 9.25,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -184,19 +184,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Katteranatu",
-     "Kuppi Adugu",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
+     "Kuchipudi is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -212,465 +208,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Master foundational posture and basic rhythmic aduvus.",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Master foundational posture and basic rhythmic aduvus..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A precise, knowledgeable classical dance master emphasizing physical alignment, storytelling clarity, and cultural heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Ardhamandali or Aramadi (half seating position or a partial squat, legs bent or knees flexed out)",
-      "Rhythmic hand gestures (mudras) and expressive sign language to convey stories and emotional states",
-      "Supple, fluid movements with more flexible torso carriage compared to geometric styles"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Katteranatu",
-      "Step 2: Kuppi Adugu",
-      "Footwork from the sources: Extensive stage movements and exacting footwork utilizing traditional aduvus including Chaukam, Katteranatu, Kuppi Adugu, Ontaduvu, Jaraduvu, and Pakkanatu",
-      "Drill: Hold the Ardhamandali half-squat position for balance."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Ontaduvu",
-      "Step 4: Jaraduvu",
-      "Drill: Practice basic foot stomping to steady counts."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Execute simple hand mudras with eye coordination."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated upper-body abhinaya (hand gestures and facial expressions) performed in a stable chair. · For children: A playful rhythm-copying game focusing on hand gestures and storytelling poses."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body abhinaya (hand gestures and facial expressions) performed in a stable chair.",
-      "For children: A playful rhythm-copying game focusing on hand gestures and storytelling poses."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master foundational posture and basic rhythmic aduvus..",
-      "Historically linked to religious festivals, temple rituals, and traveling bards spreading Vaishnava philosophy, Kuchipudi serves as a visual vehicle for spiritual devotion, specifically centered on the narratives and divine play of Lord Krishna and his interactions with devotees and queens like Satyabhama.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Integrate fluid torso movements with narrative abhinaya.",
-   "level": "Intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate fluid torso movements with narrative abhinaya..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A precise, knowledgeable classical dance master emphasizing physical alignment, storytelling clarity, and cultural heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Ardhamandali or Aramadi (half seating position or a partial squat, legs bent or knees flexed out)",
-      "Rhythmic hand gestures (mudras) and expressive sign language to convey stories and emotional states",
-      "Supple, fluid movements with more flexible torso carriage compared to geometric styles"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Pakkanatu",
-      "Drill: Combine torso bends with footwork sequences."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Tarangam: Dancing on the raised edges of a brass plate while balancing objects such as a water pot on the head or oil lamps in the hands",
-      "Daravu: An introductory song-and-dance composition where a character enters and establishes their identity",
-      "Drill: Practice expressive glances and transient emotional shifts (rasa)."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Rehearse a short daravu character entrance."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated upper-body abhinaya (hand gestures and facial expressions) performed in a stable chair. · For children: A playful rhythm-copying game focusing on hand gestures and storytelling poses."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body abhinaya (hand gestures and facial expressions) performed in a stable chair.",
-      "For children: A playful rhythm-copying game focusing on hand gestures and storytelling poses."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Dynamic stage navigation ranging from solo presentations to large synchronized group formations"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Integrate fluid torso movements with narrative abhinaya..",
-      "Key figures in the tradition include Siddhendra Yogi, Tirtha Narayanayati, Vedantam Lakshminarayana Sastri, Vempati Chinna Satyam, Chinta Venkataramayya, Vedantam Satyanarayana Sharma, Yamini Krishnamurthi, and Indrani Rahman.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Execute complex balance items like the tarangam.",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute complex balance items like the tarangam..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A precise, knowledgeable classical dance master emphasizing physical alignment, storytelling clarity, and cultural heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Ardhamandali or Aramadi (half seating position or a partial squat, legs bent or knees flexed out)",
-      "Rhythmic hand gestures (mudras) and expressive sign language to convey stories and emotional states",
-      "Supple, fluid movements with more flexible torso carriage compared to geometric styles"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Jaraduvu",
-      "Step 2: Pakkanatu",
-      "Drill: Step rhythmically onto the rim of a stable practice board."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Tarangam: Dancing on the raised edges of a brass plate while balancing objects such as a water pot on the head or oil lamps in the hands",
-      "Daravu: An introductory song-and-dance composition where a character enters and establishes their identity",
-      "Drill: Maintain posture while coordinating upper body arm movements."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Simulate plate balancing routines safely."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated upper-body abhinaya (hand gestures and facial expressions) performed in a stable chair. · For children: A playful rhythm-copying game focusing on hand gestures and storytelling poses."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body abhinaya (hand gestures and facial expressions) performed in a stable chair.",
-      "For children: A playful rhythm-copying game focusing on hand gestures and storytelling poses."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Dynamic stage navigation ranging from solo presentations to large synchronized group formations"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Execute complex balance items like the tarangam..",
-      "The lineage flows from ancient Natya Shastra traditions through 10th-century temple drama-dances, 17th-century systematization by Siddhendra Yogi and Tirtha Narayanayati within Brahmin lineages of Kuchipudi village, and its 20th-century renaissance into a global solo and ensemble art form.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -929,8 +469,7 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to",
-  "what to avoid / common mistakes"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Kuchipudi",
@@ -944,6 +483,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "8cd4301d5f54ae5961ae9246991ee6906655bbbb6c3213c59eaef109861165e0",
+ "input_fingerprint": "19e04574b29414304a9ce89cd94944aeda8880ad94f3f049531761793257c08d",
  "hero_checked": "pass"
 }

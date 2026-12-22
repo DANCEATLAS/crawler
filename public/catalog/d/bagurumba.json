@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bagurumba",
  "name": "Bagurumba",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -43,8 +43,7 @@
     "youtube_id": "XQF2Hf6AfDU",
     "role": "hero",
     "title": "Bagurumba Bodo Folk Dance | Assam |",
-    "channel": "Ministry of Culture Govt. of India",
-    "viral_score": 0
+    "channel": "Ministry of Culture Govt. of India"
    }
   ],
   "lat": 26.4,
@@ -73,6 +72,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "related_slugs": [
    "bihu-dance",
    "jhumair"
@@ -88,12 +90,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "It is a subclass of Indian folk dance practiced by the indigenous Boro people of Assam and North East India."
-  },
-  "teaching": {
-   "basic_steps": [],
-   "rhythm": "Provided by kham drum beats",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -174,19 +170,6 @@
    "reference_recordings": [],
    "sound_description": "The music features the low tones of a long five-hole bamboo sifung flute and the bowed serja, driven by the steady beats of a long cylindrical kham drum, forming melodies in the F Major Pentatonic Scale."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "gentle and poetic movements",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Butterfly Dance of the Boro",
    "logline": "Explore Bagurumba, an ancient thousand-year-old folk dance of Assam celebrating nature and community harmony.",
@@ -197,38 +180,16 @@
     "Examining the F Major Pentatonic Scale connecting to ancient Chinese music influences",
     "Participating in the festive celebration of life and togetherness"
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Colourful dokhna, jwmgra, and aronai textiles",
     "Long bamboo sifung flute",
     "Cylindrical kham drum"
    ],
-   "instructor_persona": "A Boro community cultural practitioner",
    "music_cue": "Sifung flute melody accompanied by kham drum beats"
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "0",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Bagurumba, Assam's butterfly dance in motion.webm",
@@ -255,62 +216,26 @@
   "qc_score": 9.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 5,
-  "of": 15,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ],
-  "ritual_context": true
+  ]
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 13,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 10,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/bagurumba.json"
  },
- "fingerprint": "7e216180579b81f7",
- "updated": "2026-12-04"
+ "fingerprint": "ad22e46f85798844",
+ "updated": "2026-12-22"
 }

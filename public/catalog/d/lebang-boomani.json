@@ -90,14 +90,10 @@
    "lineage": "Lebang Boomani is part of the broader folk dance tradition of the Tripuri ethnic group, alongside other seasonal and ritual dances such as Garia and Mamita."
   },
   "teaching": {
-   "basic_steps": [
-    "Men handle bamboo tokkas (clappers) in rhythmic cadence to set the tempo.",
-    "Women hold colorful scarves in hand and wave them rhythmically across body levels.",
-    "Women move across the space mimicking the gathering and catching of lebang insects."
-   ],
    "rhythm": "Set by the acoustic clack of bamboo tokkas along with khamb and pung percussion.",
    "formation": "Group formation featuring men providing percussive rhythm while women execute scarf-waving movements.",
-   "level_notes": "Suitable for folk dance beginners focused on spatial movement and basic prop handling."
+   "level_notes": "Suitable for folk dance beginners focused on spatial movement and basic prop handling.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -208,24 +204,6 @@
     "Introduce female dancers entering with colorful scarves and bronze and silver ornaments.",
     "Illustrate the synchronized scarf-waving movement depicting the capture of lebang insects."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Rhythm and Clappers",
-     "goal": "Master the basic steady strike of the bamboo tokka clapper pattern.",
-     "drills": [
-      "Practice single-strike timing on the tokka.",
-      "Maintain a steady rhythmic tempo in unison with group members."
-     ]
-    },
-    {
-     "level": "Level 2: Scarf Trajectory",
-     "goal": "Learn the sweeping hand and arm movements using colorful scarves.",
-     "drills": [
-      "Practice wide figure-eight scarf sweeps across the chest.",
-      "Coordinate spatial movement with the strike of the tokka."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Swarms of colorful lebang insects on green hill slopes.",
     "Handcrafted bamboo tokka clappers striking together.",
@@ -270,8 +248,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -279,14 +257,21 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -351,6 +336,6 @@
   "polished": false,
   "file": "episodes/lebang-boomani.json"
  },
- "fingerprint": "238578d60003f29d",
- "updated": "2026-12-15"
+ "fingerprint": "c94cdddaca727088",
+ "updated": "2026-12-22"
 }

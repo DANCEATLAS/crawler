@@ -254,19 +254,22 @@
   "qc_score": 9.25
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -326,6 +329,6 @@
   "polished": false,
   "file": "episodes/bugg.json"
  },
- "fingerprint": "c13b075c2683ded3",
- "updated": "2026-11-24"
+ "fingerprint": "b98a4490861c55cd",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sheethankan-thullal",
  "name": "Sheethankan Thullal",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -95,6 +95,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -116,14 +119,6 @@
    "notable_figures": "The form was discovered by the famous Malayalam poet Kunchan Nambiar.",
    "regional_variants": "The other two major Thullal forms are Ottan Thullal and Parayan Thullal.",
    "lineage": "The dance belongs to the Thullal family of performance arts in Kerala."
-  },
-  "teaching": {
-   "basic_steps": [
-    "technique not described in sources"
-   ],
-   "rhythm": "Kakali meter",
-   "formation": "Minimum of three persons: one performer and two musicians",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -224,19 +219,6 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Emphasis on gestures",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Staged performance with at least one performer and two musicians",
-   "partnering": "not described in sources",
-   "tempo_feel": "Very slow",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Slow Poetry of Ambalappuzha",
    "logline": "An exploration of Sheethankan Thullal, the deliberate and gesture-heavy dance form of Kerala.",
@@ -248,13 +230,11 @@
     "Focusing on the Kakali meter.",
     "Demonstrating the slow-tempo gesture language."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Yellow facial powder",
     "Coconut leaf costumes",
     "Midnight stage lighting"
    ],
-   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -272,73 +252,30 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-13T17:37:09Z",
   "qc_score": 8.65
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 7,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 7,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/sheethankan-thullal.json"
  },
- "fingerprint": "1814aae754c9df92",
- "updated": "2026-12-18"
+ "fingerprint": "e64531d630a34e07",
+ "updated": "2026-12-22"
 }

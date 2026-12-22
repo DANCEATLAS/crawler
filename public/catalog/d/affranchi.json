@@ -81,13 +81,10 @@
    "lineage": "Affranchi is a Haitian folk dance with roots in colonial free people of color culture, blending French formal dance figures with African improvisation, influencing diaspora dances like Cuba's tumba francesa."
   },
   "teaching": {
-   "basic_steps": [
-    "Perform French-style figures with a straight back and held torso in line or square formation",
-    "Transition to African-styled improvisation in the final set"
-   ],
    "rhythm": "not described in sources",
    "formation": "line and square formations",
-   "level_notes": "Beginners start with French-style figures before attempting improvisation; technique details not described."
+   "level_notes": "Beginners start with French-style figures before attempting improvisation; technique details not described.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -179,35 +176,6 @@
     "Revival by Haiti's National Troupe in the 1950s",
     "Contemporary performances at festivals and Vodou ceremonies"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Learn French-style figures",
-     "drills": [
-      "Practice straight-backed posture",
-      "Perform basic line formation steps",
-      "Hold torso steady during movements"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Add African improvisation",
-     "drills": [
-      "Explore freer torso and hip movements",
-      "Practice transitioning from figures to improvisation",
-      "Experiment with expressive arm gestures"
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "Combine formality and improvisation fluidly",
-     "drills": [
-      "Refine timing with music",
-      "Develop personal improvisational style",
-      "Perform in square formations"
-     ]
-    }
-   ],
    "visual_motifs": [
     "colonial-era costumes",
     "string and woodwind instruments",
@@ -246,8 +214,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -255,8 +223,16 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -265,8 +241,7 @@
   ],
   "via": {
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -323,9 +298,9 @@
   "scenes": 37,
   "gaps": 10,
   "runtime_min": 50,
-  "polished": false,
+  "polished": true,
   "file": "episodes/affranchi.json"
  },
- "fingerprint": "68aa5f086d9eb0af",
- "updated": "2026-12-19"
+ "fingerprint": "cc1f7450d247b1e6",
+ "updated": "2026-12-22"
 }

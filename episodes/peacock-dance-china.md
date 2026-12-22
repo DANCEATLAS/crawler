@@ -1,6 +1,6 @@
 # Peacock Dance (Dai) — episode pack
 
-*Status: draft · built 2026-12-20 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** A village elder from Dehong who emphasizes the spiritual connection to the bird.
 **Say it:** Peacock Dance (Dai), Kongque wu, Dai peacock dance, Galo dance, Peafowl dance
 
-## Episode 1 · Meet Peacock Dance (Dai) · 9 min
+## Episode 1 · Meet Peacock Dance (Dai) · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Traditional Dai performers may carry a bamboo and silk frame weighing up to 20 kilos to simulate the peacock's tail, though modern 'unarmed' versions now focus on fluid finger and wrist articulation.
@@ -76,14 +76,10 @@ NARRATION: Peacock Dance (Dai) is sibling of Mayilattam: The Indian peacock danc
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Assume the 'three-bends' posture by flexing the knees and tilting the torso.
-NARRATION: Step forward with a slight bounce, mimicking a bird's gait.
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While the peacock is a sacred totem and the dance is performed at religious festivals, the sources do not list the dance itself as a restricted or secret ritual.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the physical endurance and spiritual grace required to dance as the sacred peacock of the Dai people.
@@ -91,229 +87,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Three-Bends · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Three-Bends.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A village elder from Dehong who emphasizes the spiritual connection to the bird.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Three-bends posture (knees, waist, elbows).
-NARRATION: Fluid wrist and finger articulation to represent the bird's head and crest.
-NARRATION: Bending at the waist to create the 'three-bends' silhouette.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Assume the 'three-bends' posture by flexing the knees and tilting the torso.
-NARRATION: Step 2: Step forward with a slight bounce, mimicking a bird's gait.
-NARRATION: Footwork from the sources: Mimetic bird-like walking and stepping.
-NARRATION: Drill: Practice the knee flexion and waist tilt.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Articulate the fingers to form a 'peacock head' shape.
-NARRATION: Step 4: Rotate the wrists to simulate the movement of a bird's neck.
-NARRATION: Drill: Coordinate elbow bends with the lower body.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hold the posture while walking slowly.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff posture; the 'three-bends' must remain fluid.
-NARRATION: Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying).
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Three-Bends.
-NARRATION: It is performed during major celebrations to express joy and happiness.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Avian Articulation · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Avian Articulation.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A village elder from Dehong who emphasizes the spiritual connection to the bird.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Three-bends posture (knees, waist, elbows).
-NARRATION: Fluid wrist and finger articulation to represent the bird's head and crest.
-NARRATION: Bending at the waist to create the 'three-bends' silhouette.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: If using a frame, lean forward to spread the 'tail' feathers.
-NARRATION: Drill: Isolate finger movements to create the 'peacock head'.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Three-bends: A posture where the body is curved at the knees, waist, and elbows.
-NARRATION: Stretching feathers: A movement involving the manipulation of a heavy bamboo and silk tail frame.
-NARRATION: Drill: Practice wrist rotations to mimic neck movement.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine hand gestures with the three-bends walk.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff posture; the 'three-bends' must remain fluid.
-NARRATION: Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying).
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Open-air performance, often in a circle or square.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Avian Articulation.
-NARRATION: While the sources mention the dance is a folk tradition, modern stage versions are famously associated with the dancer Yang Liping (though not explicitly detailed in the sources, she is the primary figure linked to its global fame).
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — The Heavy Frame · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Heavy Frame.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A village elder from Dehong who emphasizes the spiritual connection to the bird.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Three-bends posture (knees, waist, elbows).
-NARRATION: Fluid wrist and finger articulation to represent the bird's head and crest.
-NARRATION: Bending at the waist to create the 'three-bends' silhouette.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Rotate the wrists to simulate the movement of a bird's neck.
-NARRATION: Step 2: If using a frame, lean forward to spread the 'tail' feathers.
-NARRATION: Drill: Simulate the weight of the tail frame with weighted vests.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Three-bends: A posture where the body is curved at the knees, waist, and elbows.
-NARRATION: Stretching feathers: A movement involving the manipulation of a heavy bamboo and silk tail frame.
-NARRATION: Drill: Practice the 'feather spreading' lean.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain fluidity while carrying significant weight.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff posture; the 'three-bends' must remain fluid.
-NARRATION: Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying).
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Open-air performance, often in a circle or square.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Heavy Frame.
-NARRATION: The dance is a traditional folk form of the Dai people.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -325,7 +99,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Traditional costumes include silk and bamboo frames that imitate peacock feathers. Performers often wear tight-fitting Dai ethnic clothing. The dance is typically performed in village squares or during community festivals in the Yunnan province.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'olIV-JDAQkg', 'checked_by_vision_model': True, 'title': 'Dai Peacock Dance'}

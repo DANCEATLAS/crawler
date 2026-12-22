@@ -211,14 +211,6 @@
     "title": "Danza Kuduro Tutorial",
     "channel": "MzJocieD",
     "level": "general",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "My Spanish class and I are dancing to this song tomorrow and you broke down the steps way better then señora did! Thank you so much this really helped me! Hopef",
-     "This is F'ing AWESOME!!!!! I am a ZUMBA instructor, may I borrow this? It's so much fun and easy to follow, your instruction vid was great!!!!!!! ",
-     "Hello ! thank you so much  from France for your amazing choreography ! i expect you will make others !"
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -534,18 +526,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -613,6 +606,6 @@
   "polished": false,
   "file": "episodes/kuduro.json"
  },
- "fingerprint": "d67d06d32dd79403",
- "updated": "2026-12-21"
+ "fingerprint": "d1e7f90654aad2ae",
+ "updated": "2026-12-22"
 }

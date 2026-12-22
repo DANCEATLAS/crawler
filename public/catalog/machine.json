@@ -1,14 +1,14 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-21T22:14:56Z",
+ "generated_at": "2026-12-22T02:52:36Z",
  "last_night": {
   "date": "2026-12-21",
   "started": "2026-12-21T19:10:05Z",
-  "finished": "2026-12-21T22:14:54Z",
-  "minutes": 185,
-  "questions": 440,
-  "unanswered": 11,
-  "stages": 20,
+  "finished": "2026-12-21T22:47:34Z",
+  "minutes": 217,
+  "questions": 579,
+  "unanswered": 12,
+  "stages": 44,
   "errors": [],
   "trouble": [
    "crawl: tut stop: five searches in a row broke or gave nothing; the rest wait for tomorrow",
@@ -75,9 +75,9 @@
   },
   {
    "date": "2026-12-21",
-   "minutes": 185,
-   "questions": 440,
-   "unanswered": 11,
+   "minutes": 217,
+   "questions": 579,
+   "unanswered": 12,
    "errors": 0
   }
  ],
@@ -85,11 +85,11 @@
   "listed": 1857,
   "researched": 1653,
   "published": 1469,
-  "active_ready": 228,
-  "one_short": 276,
-  "two_short": 174,
-  "three_to_five_short": 270,
-  "story_ready_teaching_withheld": 213,
+  "active_ready": 199,
+  "one_short": 158,
+  "two_short": 138,
+  "three_to_five_short": 294,
+  "story_ready_teaching_withheld": 330,
   "lessons_studied": 1141,
   "performances_observed": 1020
  },
@@ -390,86 +390,95 @@
    "active_ready": 228,
    "lessons_studied": 1141,
    "performances_observed": 1020
+  },
+  {
+   "date": "2026-12-22",
+   "listed": 1857,
+   "researched": 1653,
+   "published": 1469,
+   "active_ready": 199,
+   "lessons_studied": 1141,
+   "performances_observed": 1020
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 21.0,
-   "published": 34.4,
-   "active_ready": 6.3
+   "listed": 19.5,
+   "published": 31.9,
+   "active_ready": 3.8
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 684
+   "profiles": 559
+  },
+  {
+   "key": "study_video",
+   "label": "a lesson the machine studied, with timestamps",
+   "profiles": 490
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 387
+   "profiles": 305
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 291
-  },
-  {
-   "key": "study_video",
-   "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 271
-  },
-  {
-   "key": "hero_video",
-   "label": "a hero video that passed the vision check",
-   "profiles": 225
-  },
-  {
-   "key": "signature_moves",
-   "label": "two or more signature moves",
-   "profiles": 200
+   "profiles": 272
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 175
+   "profiles": 248
+  },
+  {
+   "key": "hero_video",
+   "label": "a hero video that passed the vision check",
+   "profiles": 200
+  },
+  {
+   "key": "signature_moves",
+   "label": "two or more signature moves",
+   "profiles": 164
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 160
+   "profiles": 134
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 150
-  },
-  {
-   "key": "rhythm",
-   "label": "tempo, meter or the teacher's count",
-   "profiles": 147
+   "profiles": 125
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 126
+   "profiles": 114
+  },
+  {
+   "key": "rhythm",
+   "label": "tempo, meter or the teacher's count",
+   "profiles": 105
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 105
+   "profiles": 88
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 68
+   "profiles": 60
   },
   {
    "key": "status",
    "label": "known to be living, revived or historical",
-   "profiles": 6
+   "profiles": 5
   }
  ],
  "closest": [
@@ -486,36 +495,6 @@
   {
    "slug": "agbadza-ghana",
    "name": "Agbadza",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "agwara",
-   "name": "Agwara",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "akdagmadeni-halay",
-   "name": "Akdağmadeni halay",
-   "needs": [
-    "a licensed picture or licensed footage"
-   ],
-   "need_keys": [
-    "picture"
-   ]
-  },
-  {
-   "slug": "al-ayyala",
-   "name": "Al-Ayyala",
    "needs": [
     "the steps with their counts"
    ],
@@ -541,26 +520,6 @@
    ],
    "need_keys": [
     "story"
-   ]
-  },
-  {
-   "slug": "apache",
-   "name": "Apache",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "assiko-cameroon",
-   "name": "Assiko",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
    ]
   },
   {
@@ -591,16 +550,6 @@
    ],
    "need_keys": [
     "hero_video"
-   ]
-  },
-  {
-   "slug": "ball-de-bastons",
-   "name": "ball de bastons",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
    ]
   },
   {
@@ -644,16 +593,6 @@
    ]
   },
   {
-   "slug": "belarusian-folk-dance",
-   "name": "Belarusian folk dance",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
    "slug": "bele",
    "name": "Bèlè",
    "needs": [
@@ -674,26 +613,6 @@
    ]
   },
   {
-   "slug": "bhavai-india",
-   "name": "Bhavai",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "biguine",
-   "name": "Biguine",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
    "slug": "bihu-dance",
    "name": "Bihu",
    "needs": [
@@ -701,6 +620,16 @@
    ],
    "need_keys": [
     "hero_video"
+   ]
+  },
+  {
+   "slug": "black-bottom-dance",
+   "name": "Black Bottom (dance)",
+   "needs": [
+    "a lesson the machine studied, with timestamps"
+   ],
+   "need_keys": [
+    "study_video"
    ]
   },
   {
@@ -744,16 +673,6 @@
    ]
   },
   {
-   "slug": "branle-france",
-   "name": "Branle",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
    "slug": "brazilian-zouk",
    "name": "Brazilian Zouk",
    "needs": [
@@ -761,46 +680,6 @@
    ],
    "need_keys": [
     "picture"
-   ]
-  },
-  {
-   "slug": "breaking-bboying",
-   "name": "Breaking (B-boying)",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "britannia-coconut-dancers",
-   "name": "Britannia Coconut Dancers",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "bugg",
-   "name": "Bugg",
-   "needs": [
-    "ordered basic steps or a lesson ladder"
-   ],
-   "need_keys": [
-    "lesson_plan"
-   ]
-  },
-  {
-   "slug": "bush-dance",
-   "name": "Bush dance",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
    ]
   },
   {
@@ -834,6 +713,16 @@
    ]
   },
   {
+   "slug": "cajun-waltz",
+   "name": "Cajun Waltz",
+   "needs": [
+    "a lesson the machine studied, with timestamps"
+   ],
+   "need_keys": [
+    "study_video"
+   ]
+  },
+  {
    "slug": "cakewalk",
    "name": "Cakewalk",
    "needs": [
@@ -857,20 +746,140 @@
    "slug": "candombe-uruguay",
    "name": "Candombe",
    "needs": [
-    "a lesson or performance the machine studied, with timestamps"
+    "a lesson the machine studied, with timestamps"
    ],
    "need_keys": [
     "study_video"
    ]
   },
   {
-   "slug": "capoeira",
-   "name": "Capoeira",
+   "slug": "carinosa",
+   "name": "Cariñosa",
+   "needs": [
+    "what to avoid: common mistakes or safety"
+   ],
+   "need_keys": [
+    "mistakes"
+   ]
+  },
+  {
+   "slug": "carolina-shag",
+   "name": "Carolina shag",
+   "needs": [
+    "a licensed picture or licensed footage"
+   ],
+   "need_keys": [
+    "picture"
+   ]
+  },
+  {
+   "slug": "ceracap-inai",
+   "name": "Ceracap Inai",
+   "needs": [
+    "a licensed picture or licensed footage"
+   ],
+   "need_keys": [
+    "picture"
+   ]
+  },
+  {
+   "slug": "charleston",
+   "name": "Charleston",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
+   "slug": "cheraw",
+   "name": "Cheraw (Bamboo dance)",
    "needs": [
     "the steps with their counts"
    ],
    "need_keys": [
     "footwork_counts"
+   ]
+  },
+  {
+   "slug": "cinta-sayang",
+   "name": "Cinta Sayang",
+   "needs": [
+    "a licensed picture or licensed footage"
+   ],
+   "need_keys": [
+    "picture"
+   ]
+  },
+  {
+   "slug": "classical-ballet",
+   "name": "Classical Ballet",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
+   "slug": "classical-persian-dance",
+   "name": "Classical Persian Dance",
+   "needs": [
+    "a licensed picture or licensed footage"
+   ],
+   "need_keys": [
+    "picture"
+   ]
+  },
+  {
+   "slug": "conga-line",
+   "name": "Conga line",
+   "needs": [
+    "a lesson the machine studied, with timestamps"
+   ],
+   "need_keys": [
+    "study_video"
+   ]
+  },
+  {
+   "slug": "contact-improvisation",
+   "name": "Contact Improvisation",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
+   "slug": "contradanza",
+   "name": "Contradanza",
+   "needs": [
+    "what to avoid: common mistakes or safety"
+   ],
+   "need_keys": [
+    "mistakes"
+   ]
+  },
+  {
+   "slug": "corridinho-portugal",
+   "name": "Corridinho",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
+   "slug": "cotillion-france",
+   "name": "Cotillion",
+   "needs": [
+    "what to avoid: common mistakes or safety"
+   ],
+   "need_keys": [
+    "mistakes"
    ]
   }
  ],

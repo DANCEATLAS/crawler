@@ -190,8 +190,8 @@
   "qc_score": 8.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -211,6 +211,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -221,8 +225,7 @@
    "formation": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -280,6 +283,6 @@
   "polished": false,
   "file": "episodes/awki-awki.json"
  },
- "fingerprint": "a279227e7181833e",
- "updated": "2026-11-21"
+ "fingerprint": "3e5744c3828f39c7",
+ "updated": "2026-12-22"
 }

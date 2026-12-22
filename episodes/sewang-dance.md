@@ -1,6 +1,6 @@
 # Pendet dance — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the music & instruments section
 
@@ -8,7 +8,7 @@
 **Instructor:** A patient Balinese dance teacher experienced in temple rituals and tourism performances.
 **Say it:** Pendet dance, Pendet dance
 
-## Episode 1 · Meet Pendet dance · 9 min
+## Episode 1 · Meet Pendet dance · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Pendet: Bali’s Dance of Floral Welcome
@@ -71,14 +71,10 @@ NARRATION: Pendet dance is parent of Indonesian dance: Pendet is part of the Ind
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Hold a small silver bowl decorated with young palm leaves in the right hand.
-NARRATION: Walk gracefully from one shrine to another within the temple yard.
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Pendet is not a sacred dance but has religious significance as a welcoming ritual; it is accessible to all performers without restriction.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how young Balinese girls use petals and grace to invite gods and guests into their sacred temples.
@@ -86,220 +82,7 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn to hold the bowl and basic petal sprinkle. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn to hold the bowl and basic petal sprinkle..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A patient Balinese dance teacher experienced in temple rituals and tourism performances.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Graceful, upright posture with gentle head and eye movements.
-NARRATION: Right hand holds the bowl; fingers gently sprinkle petals; arm movements are soft and flowing.
-NARRATION: Subtle torso movements aligned with the flow of the dance; hips move gently with steps.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Hold a small silver bowl decorated with young palm leaves in the right hand.
-NARRATION: Step 2: Walk gracefully from one shrine to another within the temple yard.
-NARRATION: Drill: Practice holding the bowl steadily in the right hand.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: At intervals, sprinkle flower petals into the air from the bowl.
-NARRATION: Step 4: Use simple hand and arm gestures to present offerings.
-NARRATION: Drill: Simulate sprinkling petals with gentle finger movements.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walk slowly with upright posture.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid abrupt or harsh movements; maintain respectfulness in gestures.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Practice arm and hand movements while seated, holding a bowl with petals. · For children: Pretend to hold bowls and sprinkle petals while walking in a circle.
-MUSIC: silence
-OPTIONS: Seated or supported option: Practice arm and hand movements while seated, holding a bowl with petals. · For children: Pretend to hold bowls and sprinkle petals while walking in a circle. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn to hold the bowl and basic petal sprinkle..
-NARRATION: Pendet is performed during temple ceremonies (piodalan), social events, and tourism shows.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Perform procession movements and basic arm gestures. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Perform procession movements and basic arm gestures..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A patient Balinese dance teacher experienced in temple rituals and tourism performances.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Graceful, upright posture with gentle head and eye movements.
-NARRATION: Right hand holds the bowl; fingers gently sprinkle petals; arm movements are soft and flowing.
-NARRATION: Subtle torso movements aligned with the flow of the dance; hips move gently with steps.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Maintain gentle eye contact and smile to welcome guests and spirits.
-NARRATION: Drill: Walk in a small group maintaining spacing.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Petal Sprinkle: Casting flower petals into the air from the bowl to welcome guests and gods.
-NARRATION: Drill: Practice moving from one spot to another smoothly.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add subtle torso and hip movements.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid abrupt or harsh movements; maintain respectfulness in gestures.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Practice arm and hand movements while seated, holding a bowl with petals. · For children: Pretend to hold bowls and sprinkle petals while walking in a circle.
-MUSIC: silence
-OPTIONS: Seated or supported option: Practice arm and hand movements while seated, holding a bowl with petals. · For children: Pretend to hold bowls and sprinkle petals while walking in a circle. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move in procession from shrine to shrine within temple yards, maintaining close spacing.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform procession movements and basic arm gestures..
-NARRATION: I Wayan Rindi and Ni Ketut Reneng codified the dance in the 1950s.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform full Pendet dance with grace and expression. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full Pendet dance with grace and expression..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A patient Balinese dance teacher experienced in temple rituals and tourism performances.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Graceful, upright posture with gentle head and eye movements.
-NARRATION: Right hand holds the bowl; fingers gently sprinkle petals; arm movements are soft and flowing.
-NARRATION: Subtle torso movements aligned with the flow of the dance; hips move gently with steps.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Use simple hand and arm gestures to present offerings.
-NARRATION: Step 2: Maintain gentle eye contact and smile to welcome guests and spirits.
-NARRATION: Drill: Combine all movements fluidly.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Petal Sprinkle: Casting flower petals into the air from the bowl to welcome guests and gods.
-NARRATION: Drill: Practice transitions between shrines.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Enhance facial expressions and eye contact.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid abrupt or harsh movements; maintain respectfulness in gestures.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Practice arm and hand movements while seated, holding a bowl with petals. · For children: Pretend to hold bowls and sprinkle petals while walking in a circle.
-MUSIC: silence
-OPTIONS: Seated or supported option: Practice arm and hand movements while seated, holding a bowl with petals. · For children: Pretend to hold bowls and sprinkle petals while walking in a circle. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move in procession from shrine to shrine within temple yards, maintaining close spacing.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full Pendet dance with grace and expression..
-NARRATION: Pendet is a Balinese dance and part of Indonesian traditional dance forms, classified as Bebalihan (entertainment dance) distinct from sacred Wali dances.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

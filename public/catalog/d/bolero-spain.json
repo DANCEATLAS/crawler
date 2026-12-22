@@ -83,10 +83,6 @@
     "title": "¡Bailemos! Pasos básicos para aprender a bailar Bolero",
     "channel": "TD Mas",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -94,10 +90,6 @@
     "title": "Pasos básicos para aprender a bailar bolero en parejas",
     "channel": "TD Mas",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -119,15 +111,10 @@
    "lineage": "Evolved from the seguidilla; influenced the development of modern flamenco and the escuela bolera."
   },
   "teaching": {
-   "basic_steps": [
-    "Maintain upright, elegant posture.",
-    "Execute the copla or mudanza sequence in 3/4 time.",
-    "Incorporate castanet clicking on the beat.",
-    "Conclude the sequence with the bien parado static pose."
-   ],
    "rhythm": "3/4 time, 80-108 bpm",
    "formation": "Solo, couple, or multiple couples.",
-   "level_notes": "Requires high technical precision and control for the bien parado pose."
+   "level_notes": "Requires high technical precision and control for the bien parado pose.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -248,17 +235,6 @@
     "Mastering the bien parado pose.",
     "The legacy of the bolero in classical music and ballet."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the 3/4 rhythm and basic posture.",
-     "drills": [
-      "Clapping the 3/4 ternary beat.",
-      "Practicing upright carriage.",
-      "Learning the bien parado pose."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Castanets in motion",
     "The sudden stillness of the bien parado",
@@ -307,8 +283,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
+  "standard": "AR-2",
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -324,6 +300,10 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
@@ -333,7 +313,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -346,6 +326,6 @@
   "polished": false,
   "file": "episodes/bolero-spain.json"
  },
- "fingerprint": "4066a88933cd8741",
- "updated": "2026-12-19"
+ "fingerprint": "01b8aec316e229f2",
+ "updated": "2026-12-22"
 }

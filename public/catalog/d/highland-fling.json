@@ -304,22 +304,35 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Dances of Scotland",
+    "url": "https://archive.org/details/dancesofscotland",
+    "year": 1981,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Part 1: The Highland fling. Part 2: The Sword dance. Part 3: Seann Truibhas and Strathspeyand. Half reel of Tulloch Producer and project director, Nadia C. Nahunck This is a set of films in three parts depicting several Scottish Folk Dances. The dance is performed as it should be, followed by step-b",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-21T19:43:31Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -380,6 +393,6 @@
   "polished": false,
   "file": "episodes/highland-fling.json"
  },
- "fingerprint": "7ac3cb34e335e3c9",
- "updated": "2026-12-21"
+ "fingerprint": "30327f8eb85d09a0",
+ "updated": "2026-12-22"
 }

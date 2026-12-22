@@ -97,18 +97,10 @@
    "lineage": "Byzantine dance is a direct descendant of ancient Greek dance traditions, transformed by Christian reinterpretation during the Byzantine Empire. It influenced and shares characteristics with modern Greek dance forms. The dance tradition blends pagan Greek elements with Christian ritual and imperial ceremonial practices."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a circle with men and women separated",
-    "Raise hands high or wave them side to side",
-    "Hold cymbals or kerchiefs if available",
-    "Follow the leader who initiates the song",
-    "Sing or repeat verses in unison or refrain",
-    "Maintain the circle formation throughout",
-    "At the end, face the dancer opposite you"
-   ],
    "rhythm": "not described in sources",
    "formation": "Circle or procession with gender separation",
-   "level_notes": "Beginners start by learning to maintain circle formation and follow hand gestures; singing along is encouraged."
+   "level_notes": "Beginners start by learning to maintain circle formation and follow hand gestures; singing along is encouraged.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -231,35 +223,6 @@
     "Visuals of frescoes and manuscripts depicting dance scenes",
     "Closing with modern Greek dancers showing continuity from Byzantine forms"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Form and maintain circle formation with basic hand gestures",
-     "drills": [
-      "Practice walking in a circle maintaining equal spacing",
-      "Raise and wave hands in time with simple rhythm",
-      "Follow leader’s call and repeat simple song phrases"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Incorporate kerchief or cymbal use and coordinated footwork",
-     "drills": [
-      "Hold and wave kerchiefs or cymbals while maintaining circle",
-      "Practice basic footwork emphasizing agility",
-      "Sing in unison and respond to leader’s cues"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform a full dance sequence including facing partner movements",
-     "drills": [
-      "Transition from circle to facing partner formation",
-      "Coordinate hand and foot movements with group",
-      "Improvise simple verses within traditional style"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Long flowing sleeves waving",
     "Colorful court garments with gold bands",
@@ -305,8 +268,8 @@
   "qc_score": 8.95
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -318,12 +281,16 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "ritual_context": true
@@ -337,6 +304,6 @@
   "polished": false,
   "file": "episodes/byzantine-dance.json"
  },
- "fingerprint": "aa20349b674cb600",
- "updated": "2026-12-17"
+ "fingerprint": "52fb7f40476af986",
+ "updated": "2026-12-22"
 }

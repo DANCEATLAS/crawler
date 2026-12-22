@@ -59,18 +59,21 @@
   ]
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "published",
     "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   },
   "ritual_context": true
  },
@@ -125,6 +128,6 @@
    }
   }
  ],
- "fingerprint": "a558f9180cccf9ed",
- "updated": "2026-12-15"
+ "fingerprint": "fea7878a28d79afc",
+ "updated": "2026-12-22"
 }

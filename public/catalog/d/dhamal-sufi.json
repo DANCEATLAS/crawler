@@ -69,16 +69,10 @@
    "lineage": "Dhamail is part of the Bengali folk music and dance tradition, with historical references from the 14th century and development influenced by regional poets and composers in Bengal."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a circle with other dancers.",
-    "Begin clapping hands rhythmically in time with the music.",
-    "Follow the lead singer's vocal cues.",
-    "Increase movement speed as tempo accelerates.",
-    "Step out when unable to keep pace as dancers are removed."
-   ],
    "rhythm": "Progressively accelerating rhythm driven by mirdanga and kartals.",
    "formation": "Circle formation with participants facing inward.",
-   "level_notes": "Beginners start with steady clapping and simple circular movement; intermediate dancers increase speed and endurance; advanced dancers maintain pace as tempo peaks."
+   "level_notes": "Beginners start with steady clapping and simple circular movement; intermediate dancers increase speed and endurance; advanced dancers maintain pace as tempo peaks.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -187,35 +181,6 @@
     "Tempo accelerates; dancers removed one by one in a musical chairs style.",
     "Break for paan, areca nut, and tea; reflection on the dance's symbolism."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic circle formation and hand clapping rhythm.",
-     "drills": [
-      "Practice standing in a circle facing inward.",
-      "Clap hands steadily to a slow beat.",
-      "Follow a lead vocal cue with simple call and response."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Increase tempo and maintain rhythm while moving.",
-     "drills": [
-      "Clap hands at a faster tempo.",
-      "Step lightly in a circle while clapping.",
-      "Practice stepping out safely when unable to keep pace."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Sustain fast tempo and coordinate group dynamics.",
-     "drills": [
-      "Maintain clapping and foot movement at peak tempo.",
-      "React quickly to tempo changes and removal cues.",
-      "Support other dancers and maintain group cohesion."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Circle of women clapping",
     "Mirdanga drum and kartals",
@@ -250,8 +215,8 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
+  "standard": "AR-2",
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -271,8 +236,12 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -290,6 +259,6 @@
   "polished": false,
   "file": "episodes/dhamal-sufi.json"
  },
- "fingerprint": "23eb6bafa628730c",
- "updated": "2026-12-03"
+ "fingerprint": "0c2b11d07f8e9652",
+ "updated": "2026-12-22"
 }

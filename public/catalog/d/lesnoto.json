@@ -268,10 +268,14 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -279,8 +283,7 @@
   ],
   "via": {
    "signature_moves": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -339,6 +342,6 @@
   "polished": false,
   "file": "episodes/lesnoto.json"
  },
- "fingerprint": "fa78b72581454c8b",
- "updated": "2026-12-16"
+ "fingerprint": "41260dd7650a495f",
+ "updated": "2026-12-22"
 }

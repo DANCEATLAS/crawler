@@ -1,6 +1,6 @@
 # Biyelgee — episode pack
 
-*Status: draft · built 2026-12-20 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
@@ -8,7 +8,7 @@
 **Instructor:** A traditional Mongolian dance transmitter grounded in regional heritage.
 **Say it:** Biyelgee, Mongolian Biyelgee, Биелгээ, Mongolian body dance, Mongolian folk dance
 
-## Episode 1 · Meet Biyelgee · 9 min
+## Episode 1 · Meet Biyelgee · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dancing on the Steppe Without Moving Your Feet
@@ -68,14 +68,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Half-sitting or cross-legged posture near the hearth space
-NARRATION: Hand and shoulder movements expressing household labor
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Biyelgee is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore Biyelgee, the Mongolian nomadic dance performed entirely from the upper body inside a ger.
@@ -83,221 +79,7 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic upper-body posture and hand gestures · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic upper-body posture and hand gestures.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A traditional Mongolian dance transmitter grounded in regional heritage.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: half-sitting or cross-legged, upper body inclined forward in certain variants
-NARRATION: hand and shoulder movements expressing everyday lifestyle, milking cows, cooking, hunting
-NARRATION: upper part of the body used for rhythmic movements expressing identity
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Half-sitting or cross-legged posture near the hearth space
-NARRATION: Step 2: Hand and shoulder movements expressing household labor
-NARRATION: Footwork from the sources: practically no use of feet due to the limited space before the hearth inside a ger
-NARRATION: Drill: Half-sitting posture hold
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Knee movements outwards in the Bayid style
-NARRATION: Step 4: Squatting with the body inclined forward in the Zakhchin style
-NARRATION: Drill: Shoulder and hand milking gestures
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Torso rhythm isolation
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving body too much instead of isolating upper body and arms
-NARRATION: Teachers of this dance warn against: not keeping a stable squat posture
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions. · For children: A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions. · For children: A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic upper-body posture and hand gestures.
-NARRATION: Biyelgee is performed during family and community events such as feasts, celebrations, weddings, and labor practices, expressing ethnic identity and promoting community unity.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — the building the dance of Biyelgee · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Biyelgee.
-NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A traditional Mongolian dance transmitter grounded in regional heritage.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: half-sitting or cross-legged, upper body inclined forward in certain variants
-NARRATION: hand and shoulder movements expressing everyday lifestyle, milking cows, cooking, hunting
-NARRATION: upper part of the body used for rhythmic movements expressing identity
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Half-sitting or cross-legged posture near the hearth space
-NARRATION: Step 2: Hand and shoulder movements expressing household labor
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Knee movements outwards in the Bayid style
-NARRATION: Step 4: Squatting with the body inclined forward in the Zakhchin style
-NARRATION: Bayid knee balancing: dancing with knees bent outwards, balancing mugs filled with sour mare-milk
-NARRATION: Dörvöd mug balancing: balancing mugs filled with airag on heads and hands
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving body too much instead of isolating upper body and arms
-NARRATION: Teachers of this dance warn against: not keeping a stable squat posture
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions. · For children: A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions. · For children: A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: performed on the rather limited space before the hearth inside a nomadic ger
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Biyelgee.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — the dancing it fully of Biyelgee · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Biyelgee.
-NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A traditional Mongolian dance transmitter grounded in regional heritage.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: half-sitting or cross-legged, upper body inclined forward in certain variants
-NARRATION: hand and shoulder movements expressing everyday lifestyle, milking cows, cooking, hunting
-NARRATION: upper part of the body used for rhythmic movements expressing identity
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Knee movements outwards in the Bayid style
-NARRATION: Step 2: Squatting with the body inclined forward in the Zakhchin style
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Zakhchin squat: squatting while dancing with the body inclined forward
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: moving body too much instead of isolating upper body and arms
-NARRATION: Teachers of this dance warn against: not keeping a stable squat posture
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions. · For children: A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions. · For children: A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: performed on the rather limited space before the hearth inside a nomadic ger
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Biyelgee.
-NARRATION: Regarded as the original forebear of Mongolian national dances, originating directly from nomadic pastoral life.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -309,7 +91,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear ethnic-specific clothing and accessories featuring embroidery, knitting, quilting, leather techniques, and gold and silver jewelry, set inside the confined interior of a nomadic ger.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'xM5l11Mct9s', 'checked_by_vision_model': True, 'title': None}

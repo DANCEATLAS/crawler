@@ -354,18 +354,19 @@
   "qc_score": 9.5
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
-  "via": {
-   "study_video": "performance"
-  },
   "ritual_context": true
  },
  "performances": [
@@ -428,6 +429,6 @@
   "polished": false,
   "file": "episodes/parichamuttukali.json"
  },
- "fingerprint": "7e7b1ec29de60690",
- "updated": "2026-12-01"
+ "fingerprint": "5fa8f3d3b3ad5207",
+ "updated": "2026-12-22"
 }

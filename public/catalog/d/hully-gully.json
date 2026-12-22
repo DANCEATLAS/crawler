@@ -114,10 +114,6 @@
     "title": "Hully Gully Tutorial",
     "channel": "seccubana",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -125,10 +121,6 @@
     "title": "Learn the Hully Gully",
     "channel": "Paulette Brockington",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -150,14 +142,10 @@
    "lineage": "It is classified as a line dance."
   },
   "teaching": {
-   "basic_steps": [
-    "Stand in a line facing the front",
-    "Listen for the MC to call out a step",
-    "Execute the step quickly to match the tempo"
-   ],
    "rhythm": "not described in sources",
    "formation": "Line dance",
-   "level_notes": "Technique not described in sources"
+   "level_notes": "Technique not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -306,7 +294,7 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
@@ -316,6 +304,7 @@
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -640,6 +629,6 @@
   "polished": false,
   "file": "episodes/hully-gully.json"
  },
- "fingerprint": "4c5a2f9b211e60d7",
- "updated": "2026-11-27"
+ "fingerprint": "f94c76c906860070",
+ "updated": "2026-12-22"
 }

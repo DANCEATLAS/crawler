@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "ghoomar-india",
  "name": "Ghoomar",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "ghoomar",
  "countries": [
   "IN"
  ],
@@ -104,6 +105,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "ghoomar"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -112,19 +117,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "tqR6OeF4KVM",
-    "title": "GHOOMAR / SIMPLE EASY STEPS/ GHOOMAR FOR SHADI/ WEDDING SANGEET/ RITU'S DANCE STUDIO SURAT.",
-    "channel": "RITU'S DANCE WORLD",
-    "level": "beginner",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "kalbelia",
    "garba"
@@ -140,15 +132,6 @@
    "notable_figures": "Maharani Rajmata Goverdhan Kumari of Santrampur established the Gangaur Ghoomar Dance Academy in 1986 and received the Padma Shri in 2007 for her preservation efforts.",
    "regional_variants": "Tribal Ghoomar involves both men and women, whereas non-tribal Ghoomar features only women. Regional styles vary: areas near Gujarat use faster beats and garba-style steps, while Dhaulpur, Karauli, and Braj kshetra use slower beats. Udaipur, Kota, and Bundi also show distinct stylistic differences.",
    "lineage": "Rooted in Bhil tribal traditions and subsequently developed through adoption by Rajput royal courts in Rajasthan."
-  },
-  "teaching": {
-   "basic_steps": [
-    "pirouetting while moving in and out of a wide circle",
-    "fast turns where pleated skirts take the shape of rotating umbrellas"
-   ],
-   "rhythm": "faster beats in areas adjoining Gujarat; slower beats in Dhaulpur Karauli Braj kshetra",
-   "formation": "wide circle",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -267,24 +250,6 @@
    ],
    "sound_description": "Accompanied by percussion instruments including dhol, dholak, and nagara, idiophones like jhalar, wind instruments like shehnai and algoza, and harmonium, accompanied by the singing voices of the dancers."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "steps similar to garba style in areas adjoining Gujarat; turning and circular movement form the core",
-   "arms_and_hands": "circular hand movements",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "moving in and out of a wide circle",
-   "partnering": "not described in sources",
-   "tempo_feel": "faster beats near Gujarat, slower beats in Dhaulpur Karauli Braj kshetra",
-   "signature_moves": [
-    {
-     "name": "Twirling Pirouette",
-     "description": "Performers pirouette while moving in and out of a wide circle, causing pleated long skirts to flare into rotating umbrellas."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Swirling Splendor of Ghoomar",
    "logline": "Explore the royal and tribal roots of Rajasthan's iconic twirling dance.",
@@ -295,23 +260,11 @@
     "Musical accompaniment featuring dhol, nagara, and shehnai",
     "Regional variations across Rajasthan and Gujarat borders"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn circular movement and basic twirling",
-     "drills": [
-      "Moving in and out of a circle",
-      "Basic circular hand gestures",
-      "Slow pirouette practice"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Flowing ghaghara skirts forming rotating umbrellas",
     "Ghoonghat veils covering the face",
     "Traditional instruments like the nagara and dhol"
    ],
-   "instructor_persona": "A knowledgeable Rajasthani folk dance custodian",
    "music_cue": "Traditional folk song featuring dholak and shehnai"
   },
   "connections": [
@@ -324,22 +277,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "0",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Ghoomar Dance by Rajmata Govardhan Kumari and Troupe",
@@ -356,54 +293,20 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 7,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Ghoomar): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 6,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/ghoomar-india.json"
  },
- "fingerprint": "3586216f30ccdf7c",
- "updated": "2026-12-20"
+ "fingerprint": "da0a47bf46852df4",
+ "updated": "2026-12-22"
 }

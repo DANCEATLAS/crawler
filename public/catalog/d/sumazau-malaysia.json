@@ -4,6 +4,7 @@
  "name": "Sumazau",
  "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "sumazau",
  "countries": [
   "MY"
  ],
@@ -89,6 +90,9 @@
   "sacred_note": "Historically performed in sacred rites such as magang after headhunting, rituals for spirits inhabiting skull collections (bangkavan), moginum ceremonies, and to honour the rice spirit during Kaamatan.",
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -285,7 +289,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 6,
   "of": 6
  },
@@ -299,6 +303,6 @@
   "polished": false,
   "file": "episodes/sumazau-malaysia.json"
  },
- "fingerprint": "eed4e84539b3a563",
- "updated": "2026-12-20"
+ "fingerprint": "cf8907deef400789",
+ "updated": "2026-12-22"
 }

@@ -2,13 +2,13 @@
  "slug": "peacock-dance-china",
  "name": "Peacock Dance (Dai)",
  "pack_version": "e2",
- "built_at": "2026-12-20T17:43:29Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-12-17T16:43:54Z",
  "qc_score": 10.0,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -186,19 +186,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Assume the 'three-bends' posture by flexing the knees and tilting the torso.",
-     "Step forward with a slight bounce, mimicking a bird's gait.",
-     "Count it: 1-2-3-4-5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
+     "While the peacock is a sacred totem and the dance is performed at religious festivals, the sources do not list the dance itself as a restricted or secret ritual."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -214,468 +210,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Master the Three-Bends",
-   "level": "1",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Master the Three-Bends.",
-      "Level: 1. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder from Dehong who emphasizes the spiritual connection to the bird."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Three-bends posture (knees, waist, elbows).",
-      "Fluid wrist and finger articulation to represent the bird's head and crest.",
-      "Bending at the waist to create the 'three-bends' silhouette."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4-5-6-7-8.",
-      "Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Assume the 'three-bends' posture by flexing the knees and tilting the torso.",
-      "Step 2: Step forward with a slight bounce, mimicking a bird's gait.",
-      "Footwork from the sources: Mimetic bird-like walking and stepping.",
-      "Drill: Practice the knee flexion and waist tilt."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Articulate the fingers to form a 'peacock head' shape.",
-      "Step 4: Rotate the wrists to simulate the movement of a bird's neck.",
-      "Drill: Coordinate elbow bends with the lower body."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Hold the posture while walking slowly."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid stiff posture; the 'three-bends' must remain fluid.",
-      "Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying)."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures.",
-      "For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying)."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4-5-6-7-8.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master the Three-Bends.",
-      "It is performed during major celebrations to express joy and happiness.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Avian Articulation",
-   "level": "2",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Avian Articulation.",
-      "Level: 2. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder from Dehong who emphasizes the spiritual connection to the bird."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Three-bends posture (knees, waist, elbows).",
-      "Fluid wrist and finger articulation to represent the bird's head and crest.",
-      "Bending at the waist to create the 'three-bends' silhouette."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4-5-6-7-8.",
-      "Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: If using a frame, lean forward to spread the 'tail' feathers.",
-      "Drill: Isolate finger movements to create the 'peacock head'."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Three-bends: A posture where the body is curved at the knees, waist, and elbows.",
-      "Stretching feathers: A movement involving the manipulation of a heavy bamboo and silk tail frame.",
-      "Drill: Practice wrist rotations to mimic neck movement."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine hand gestures with the three-bends walk."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid stiff posture; the 'three-bends' must remain fluid.",
-      "Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying)."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures.",
-      "For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying)."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4-5-6-7-8.",
-      "Full tempo, the whole sequence, twice. Formation: Open-air performance, often in a circle or square."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Avian Articulation.",
-      "While the sources mention the dance is a folk tradition, modern stage versions are famously associated with the dancer Yang Liping (though not explicitly detailed in the sources, she is the primary figure linked to its global fame).",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "The Heavy Frame",
-   "level": "3",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Heavy Frame.",
-      "Level: 3. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A village elder from Dehong who emphasizes the spiritual connection to the bird."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Three-bends posture (knees, waist, elbows).",
-      "Fluid wrist and finger articulation to represent the bird's head and crest.",
-      "Bending at the waist to create the 'three-bends' silhouette."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4-5-6-7-8.",
-      "Rhythm pattern: Rhythmic pulse dictated by the elephant-foot drum..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Rotate the wrists to simulate the movement of a bird's neck.",
-      "Step 2: If using a frame, lean forward to spread the 'tail' feathers.",
-      "Drill: Simulate the weight of the tail frame with weighted vests."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Three-bends: A posture where the body is curved at the knees, waist, and elbows.",
-      "Stretching feathers: A movement involving the manipulation of a heavy bamboo and silk tail frame.",
-      "Drill: Practice the 'feather spreading' lean."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain fluidity while carrying significant weight."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid stiff posture; the 'three-bends' must remain fluid.",
-      "Teachers of this dance warn against: the teacher corrects the posture of the back and the position of the arms"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures. · For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying)."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the finger and wrist articulations while seated, focusing on the 'peacock head' gestures.",
-      "For children: A 'follow the leader' game where children mimic different bird behaviors (drinking, bathing, flying)."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4-5-6-7-8.",
-      "Full tempo, the whole sequence, twice. Formation: Open-air performance, often in a circle or square."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: The Heavy Frame.",
-      "The dance is a traditional folk form of the Dai people.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -737,9 +274,9 @@
    "title": "Dai Peacock Dance"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Traditional costumes include silk and bamboo frames that imitate peacock feathers. Performers often wear tight-fitting Dai ethnic clothing. The dance is typically performed in village squares or during community festivals in the Yunnan province.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AShan_peacock_dance.jpg",
@@ -893,6 +430,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4ce7f33872540d4dcc9f29608d954bc43149b15cb24f2693ca2437512119d0b7",
+ "input_fingerprint": "164afa04d7b9bcf677297a7a62c1742250f53b82b568dff2c40d57c9aab4ee9d",
  "hero_checked": "pass"
 }

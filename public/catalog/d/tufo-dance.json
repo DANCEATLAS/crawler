@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "tufo-dance",
  "name": "Tufo",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "tufo",
  "countries": [
   "MZ"
  ],
@@ -87,6 +88,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "tufo"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -104,18 +109,6 @@
    "notable_figures": "Yussuf, a trader from Kilwa, is credited with bringing the dance to Mozambique in the 1930s. The groups often feature a lead singer and a group poet who composes the oral literature of the songs.",
    "regional_variants": "While centered in Nampula and the Island of Mozambique, the dance is also found in Cabo Delgado and Maputo. Variants include the traditional kneeling style and the more contemporary standing style.",
    "lineage": "Tufo is a product of Arab-Islamic influence merged with the matrilineal Makhuwa culture of Northern Mozambique."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Kneel on the ground with a straight back",
-    "Sway the upper torso rhythmically from side to side",
-    "Incorporate head tilts synchronized with the torso movement",
-    "Sing in call-and-response while maintaining the torso rhythm",
-    "Transition to standing (modern variant) while maintaining upper body undulation"
-   ],
-   "rhythm": "Steady, driven by four flat tambourine drums",
-   "formation": "Group of 15-20 women, often in lines or a semi-circle",
-   "level_notes": "Beginners start with the kneeling upper-body movements to master the isolation of the torso from the hips."
   },
   "claims": [
    {
@@ -191,24 +184,6 @@
    "reference_recordings": [],
    "sound_description": "The sound is dominated by the collective voices of 15-20 women singing in harmony or call-and-response, punctuated by the sharp, rhythmic striking of four flat tambourines."
   },
-  "movement_profile": {
-   "posture": "Traditionally kneeling; modern versions involve standing with an upright but fluid upper body",
-   "footwork": "Traditionally none (kneeling); modern versions involve moving the whole body",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "Rhythmic movement of the top halves of the body; torso undulation",
-   "formation_and_space": "Groups of 15-20 women in a collective formation",
-   "partnering": "None; group synchronization",
-   "tempo_feel": "Rhythmic and steady",
-   "signature_moves": [
-    {
-     "name": "Kneeling Torso Sway",
-     "description": "The traditional method of dancing while kneeling, moving only the upper half of the body."
-    }
-   ],
-   "levels_and_jumps": "Primarily low level (kneeling) or ground-level standing; no jumps described",
-   "difficulty": "intermediate",
-   "what_to_avoid": "Moving the lower body during the traditional kneeling sections"
-  },
   "episode_brief": {
    "title_hook": "The Rhythm of the Capulana",
    "logline": "Discover how a 7th-century welcome for a prophet transformed into a vibrant, matrilineal dance tradition on the shores of Mozambique.",
@@ -221,42 +196,12 @@
     "The Modern Shift: Dancers rising from the ground to incorporate full-body movement.",
     "The Message: Translating the Emakhuwa lyrics that speak of modern politics and social life."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Foundation",
-     "goal": "Master the kneeling posture",
-     "drills": [
-      "Maintain a stable kneeling position for 3 minutes",
-      "Isolate the ribcage for side-to-side movement",
-      "Synchronize head tilts with torso sways"
-     ]
-    },
-    {
-     "level": "The Pulse",
-     "goal": "Coordinate singing and movement",
-     "drills": [
-      "Clap the basic tambourine rhythm while kneeling",
-      "Practice call-and-response vocalizing while swaying",
-      "Maintain torso rhythm while changing vocal volume"
-     ]
-    },
-    {
-     "level": "The Evolution",
-     "goal": "Transition to standing movement",
-     "drills": [
-      "Rise from kneeling to standing without breaking the torso rhythm",
-      "Incorporate subtle weight shifts in the feet while standing",
-      "Execute a group formation change while maintaining the upper body undulation"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Brightly colored printed capulana fabrics",
     "Flat wooden tambourines (ad-duff)",
     "The contrast between the still lower body and moving upper body",
     "The coastal landscape of the Island of Mozambique"
    ],
-   "instructor_persona": "A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana.",
    "music_cue": "A sudden burst of four tambourines followed by a powerful female choral entry in Emakhuwa."
   },
   "connections": [
@@ -269,68 +214,24 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways.",
-    "standing_version": "Focus on the upper body movements while keeping feet planted for stability.",
-    "tempo_and_range": "Reduce the range of the torso sway to maintain balance.",
-    "counts": "Simple 1-2 side-to-side sways.",
-    "avoid": [
-     "Rapid head movements",
-     "Deep kneeling if knee issues exist (use chairs)"
-    ]
-   },
-   "children": {
-    "game_version": "A 'statue' game where children must move only their top half when the drums play and freeze when they stop.",
-    "duration_minutes": "10",
-    "counts": "4-count sways",
-    "avoid": [
-     "Complex Emakhuwa lyrics (use simplified sounds)",
-     "Long periods of kneeling on hard surfaces"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-02T03:45:53Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Tufo): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 6,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/tufo-dance.json"
  },
- "fingerprint": "cccc9072662c548a",
- "updated": "2026-12-08"
+ "fingerprint": "ea575385fbc662a4",
+ "updated": "2026-12-22"
 }

@@ -307,18 +307,21 @@
   "qc_score": 9.65
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
-   "arms": "performance",
-   "study_video": "performance"
+   "arms": "performance"
   }
  },
  "performances": [
@@ -371,6 +374,6 @@
   "polished": false,
   "file": "episodes/tourdion.json"
  },
- "fingerprint": "616027fbb99ad4a0",
- "updated": "2026-12-17"
+ "fingerprint": "9bc4c017ea6e5537",
+ "updated": "2026-12-22"
 }

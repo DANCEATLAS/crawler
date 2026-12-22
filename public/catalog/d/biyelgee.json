@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "biyelgee",
  "name": "Biyelgee",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MN"
@@ -85,51 +85,16 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "mongol-biyelgee"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-10-28T06:40:34Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "QnrwXUSxbpE",
-    "title": "Mongolian folk dance lesson",
-    "channel": "TsoLmoN",
-    "level": "general",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "Greetings from Germany! This is so beautiful, thank you so much! I love to get the opportunity to learn these moves :)",
-     "Thank you so much for this❤❤❤❤",
-     "Good day what is the title of the song of this Traditional Sounds thank you so much"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "pSutQSfsQ9U",
-    "title": "Mongolian #biyelgee dance challenge #uuhai - flashmob tutorial for Naadam festival",
-    "channel": "UYANGA - MothersQueendom",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "JgK_DFYyEBo",
-    "title": "Mongolian Traditional Dance - Bayad Biyelgee (Beginner Lesson)",
-    "channel": "Hachapuri",
-    "level": "beginner",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "mongolian-tsam",
    "mongol-biyelgee",
@@ -147,17 +112,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Different ethnic groups exhibit distinct styles: Dörvöd and Torguud accompany dances with songs; Bayid dance with knees bent outwards balancing airag mugs; Dörvöd balance airag mugs on heads and hands; Zakhchin squat with bodies inclined forward; Buryats dance in sun-wise circles.",
    "lineage": "Regarded as the original forebear of Mongolian national dances, originating directly from nomadic pastoral life."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Half-sitting or cross-legged posture near the hearth space",
-    "Hand and shoulder movements expressing household labor",
-    "Knee movements outwards in the Bayid style",
-    "Squatting with the body inclined forward in the Zakhchin style"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "confined to the small space inside the ger or before the hearth",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -225,32 +179,6 @@
    "reference_recordings": [],
    "sound_description": "Accompanied by traditional strings such as the tovshuur, morin khuur, and ikhel, or exclusively by human voice."
   },
-  "movement_profile": {
-   "posture": "half-sitting or cross-legged, upper body inclined forward in certain variants",
-   "footwork": "practically no use of feet due to the limited space before the hearth inside a ger",
-   "arms_and_hands": "hand and shoulder movements expressing everyday lifestyle, milking cows, cooking, hunting",
-   "hips_and_torso": "upper part of the body used for rhythmic movements expressing identity",
-   "formation_and_space": "performed on the rather limited space before the hearth inside a nomadic ger",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "Bayid knee balancing",
-     "description": "dancing with knees bent outwards, balancing mugs filled with sour mare-milk"
-    },
-    {
-     "name": "Dörvöd mug balancing",
-     "description": "balancing mugs filled with airag on heads and hands"
-    },
-    {
-     "name": "Zakhchin squat",
-     "description": "squatting while dancing with the body inclined forward"
-    }
-   ],
-   "levels_and_jumps": "low levels (half-sitting, cross-legged, squatting)",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "Dancing on the Steppe Without Moving Your Feet",
    "logline": "Explore Biyelgee, the Mongolian nomadic dance performed entirely from the upper body inside a ger.",
@@ -261,24 +189,12 @@
     "Exploring regional variants like the Dörvöd and Bayid styles",
     "Musical accompaniment by the tovshuur and morin khuur"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic upper-body posture and hand gestures",
-     "drills": [
-      "Half-sitting posture hold",
-      "Shoulder and hand milking gestures",
-      "Torso rhythm isolation"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Interior of a nomadic ger",
     "Tovshuur and morin khuur instruments",
     "Intricate ethnic embroidery on clothing",
     "Airag mugs balanced on hands"
    ],
-   "instructor_persona": "A traditional Mongolian dance transmitter grounded in regional heritage.",
    "music_cue": "Traditional tovshuur and morin khuur melody."
   },
   "connections": [
@@ -291,344 +207,30 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions.",
-    "standing_version": "Perform upper-body movements while standing with a stable support, avoiding floor sitting or squatting.",
-    "tempo_and_range": "Reduced range of motion for shoulders and hands, slower tempo.",
-    "counts": "not described in sources",
-    "avoid": [
-     "deep squatting",
-     "cross-legged floor sitting",
-     "balancing heavy mugs"
-    ]
-   },
-   "children": {
-    "game_version": "A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores.",
-    "duration_minutes": "5",
-    "counts": "not described in sources",
-    "avoid": [
-     "balancing liquid-filled mugs",
-     "prolonged cross-legged sitting"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-29T19:33:05Z",
   "qc_score": 9.5
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "JgK_DFYyEBo",
-   "url": "https://www.youtube.com/watch?v=JgK_DFYyEBo",
-   "title": "Mongolian Traditional Dance - Bayad Biyelgee (Beginner Lesson)",
-   "channel": "Hachapuri",
-   "analysed_on": "2026-11-29",
-   "level": "beginner",
-   "language": "Mongolian",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Demonstration with a partner wearing traditional dress."
-    },
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "intro",
-     "note": "Introduction to Bayad Biyelgee dance."
-    },
-    {
-     "t": "0:13",
-     "seconds": 13,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of the posture and arm movements."
-    },
-    {
-     "t": "0:56",
-     "seconds": 56,
-     "segment": "other",
-     "note": "Explanation of the bowls used in the dance."
-    },
-    {
-     "t": "1:35",
-     "seconds": 95,
-     "segment": "breakdown",
-     "note": "Practicing with bowls on knees and arms moving."
-    },
-    {
-     "t": "3:15",
-     "seconds": 195,
-     "segment": "other",
-     "note": "Partner demonstration of errors and correct form."
-    },
-    {
-     "t": "6:07",
-     "seconds": 367,
-     "segment": "recap",
-     "note": "Final review of the posture and movements."
-    },
-    {
-     "t": "7:03",
-     "seconds": 423,
-     "segment": "music_practice",
-     "note": "Practicing the dance to traditional music."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Bayad Biyelgee upper body and arm movement",
-     "counts": "1-8",
-     "description": "Squatting posture while moving arms and head side to side"
-    }
-   ],
-   "cues": [
-    "Мөр толгой гар",
-    "Нэг хоёр гурав дөрвөөр"
-   ],
-   "common_mistakes": [
-    "Moving body too much instead of isolating upper body and arms",
-    "Not keeping a stable squat posture"
-   ],
-   "safety": [
-    "Do not move your body too much; keep the lower body stable"
-   ],
-   "teacher_style": "The teacher breaks down traditional Biyelgee movements with clear verbal explanations and physical demonstrations. He uses a mix of solo instruction and guidance with a partner to illustrate common errors.",
-   "distinctive_method": "Using bowls placed on knees or held to emphasize posture and stability during the dance.",
-   "what_works": [
-    "Clear step-by-step breakdown of posture and arm movement",
-    "Demonstrations with a partner showing correct vs incorrect form"
-   ],
-   "what_hinders": [
-    "Fast speaking pace without visual captions for non-native speakers"
-   ],
-   "evidence": [
-    {
-     "start_s": 13,
-     "end_s": 25,
-     "topic": "movement",
-     "observation": "Teacher demonstrates squatting posture with subtle arm waves and head tilting from side to side.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact weight distribution on feet",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "QnrwXUSxbpE",
-   "url": "https://www.youtube.com/watch?v=QnrwXUSxbpE",
-   "title": "Mongolian folk dance lesson",
-   "channel": "TsoLmoN",
-   "analysed_on": "2026-12-02",
-   "level": "beginner",
-   "language": "Mongolian",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "The teacher stands in front of the class."
-    },
-    {
-     "t": "0:27",
-     "seconds": 27,
-     "segment": "full_demo",
-     "note": "The teacher and students perform the dance routine to music."
-    },
-    {
-     "t": "2:09",
-     "seconds": 129,
-     "segment": "recap",
-     "note": "The group resets and performs the dance routine again."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic Biyelgee step",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "Feet shoulder-width apart, knees slightly bent, shifting weight from side to side; Arms extended out to sides, hands fluttering; torso twists from side to side",
-     "t": "0:27",
-     "seconds": 27
-    },
-    {
-     "name": "Stepping variation",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "Stepping forward and back with alternating feet, bending knees; Arms raised overhead with hand movements, torso flexing",
-     "t": "2:17",
-     "seconds": 137
-    },
-    {
-     "name": "Cross-step variation",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "Crossing feet over in a low stance, moving sideways; Arms held in front or extended, continuing shoulder and wrist movements",
-     "t": "3:08",
-     "seconds": 188
-    }
-   ],
-   "teacher_style": "The teacher leads the class face-to-face in a studio with children mirroring her movements. She counts along to the music and demonstrates the traditional choreography continuously.",
-   "distinctive_method": "Teaching primarily through simultaneous group demonstration and musical accompaniment without verbal breakdowns.",
-   "what_works": [
-    "Clear demonstration by the instructor"
-   ],
-   "what_hinders": [
-    "No verbal breakdown of steps"
-   ],
-   "evidence": [
-    {
-     "start_s": 27,
-     "end_s": 45,
-     "topic": "movement",
-     "observation": "Instructor and students dancing in unison in a studio",
-     "viewpoint": "front, mirror visible",
-     "cannot_infer": "exact footwork details due to wide shot",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 1.0,
-    "from_s": 0,
-    "to_s": 480,
-    "asked_on": "2026-12-02",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "pSutQSfsQ9U",
-   "url": "https://www.youtube.com/watch?v=pSutQSfsQ9U",
-   "title": "Mongolian #biyelgee dance challenge #uuhai - flashmob tutorial for Naadam festival",
-   "channel": "UYANGA - MothersQueendom",
-   "analysed_on": "2026-12-19",
-   "level": "beginner",
-   "language": "mongolian",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Two dancers perform the Biyelgee choreography from the back angle on an outdoor court."
-    }
-   ],
-   "teacher_style": "The teacher leads by performing the choreography synchronously with another dancer outdoors without speaking. There is no verbal instruction or breakdown, relying purely on visual demonstration to music.",
-   "distinctive_method": "Silent, visual-only full-performance demonstration without verbal breakdown.",
-   "what_works": [
-    "Clear view of the full body from behind."
-   ],
-   "what_hinders": [
-    "No verbal breakdown or explanation of movements.",
-    "Only one full demo shown without step-by-step instruction."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 15,
-     "topic": "movement",
-     "observation": "Two dancers facing away from the camera perform upper body and shoulder movements with arms akimbo.",
-     "viewpoint": "back",
-     "cannot_infer": "exact footwork details due to wide shot and angle",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 23,
-     "end_s": 45,
-     "topic": "movement",
-     "observation": "Dancers extend arms outward and make expressive hand gestures while stepping lightly.",
-     "viewpoint": "back",
-     "cannot_infer": "subtle finger positioning",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "xM5l11Mct9s",
-   "url": "https://www.youtube.com/watch?v=xM5l11Mct9s",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "an outdoor courtyard with traditional Chinese architecture visible in the background",
-    "dancers": "one female solo dancer",
-    "formation_and_space": "solo stationary performance in an open paved area",
-    "posture": "upright torso, erect posture with slight knee bends during arm movements",
-    "footwork": "feet are mostly obscured by the long robe, making exact stepping patterns invisible",
-    "arms_and_hands": "expressive arm movements with rounded elbows, hands fluidly curving and extending outward and upward, mimicking traditional gestures",
-    "hips_and_torso": "minimal hip movement with torso held upright and relatively still",
-    "partnering": "none",
-    "levels_jumps_turns": "no jumps, turns, or floor work visible; movements stay at a single standing level",
-    "costume_and_props": "wearing a long black traditional robe with a green belt and gold embroidered panels, long dangling earrings, and hair tied back",
-    "cannot_infer": "footwork and lower body movement are completely occluded by the long costume garment",
-    "music_heard": {
-     "instruments": [
-      "synthesizer",
-      "electronic beat"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 1,
-      "end_s": 5,
-      "what": "dancer raises both arms overhead in a sweeping, circular motion with wrists relaxed"
-     },
-     {
-      "start_s": 5,
-      "end_s": 10,
-      "what": "arms extend outward horizontally while making smooth, wave-like hand gestures"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Mongol Biyelgee): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 7,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/biyelgee.json"
  },
- "fingerprint": "44522a9df8dd26ec",
- "updated": "2026-12-20"
+ "fingerprint": "5e65f525c39c1fbe",
+ "updated": "2026-12-22"
 }

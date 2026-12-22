@@ -174,12 +174,10 @@
    "lineage": "Welsh dance shares regional stylistic roots with Cornish, English, and Irish traditional dancing, while retaining unique athletic characteristics. The Llangadfan repertoire preserved late seventeenth-century social dances, while nineteenth-century reconstructions at Llanover House created a distinct court-patronized lineage. In the twentieth century, the Welsh National Folk Dance Society formally organized and published notations gathered from community memories like those of Nantgarw."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "Jig, hornpipe, and traditional Welsh folk dance meters",
    "formation": "Eight dancers in four pairs (Nantgarw sets), circle and line country dance sets, and solo step dance displays",
-   "level_notes": "Reputed for rapid twists, turns, and athletic endurance; hornpipe and solo step tricks demand high agility."
+   "level_notes": "Reputed for rapid twists, turns, and athletic endurance; hornpipe and solo step tricks demand high agility.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -383,35 +381,6 @@
     "A 1930s collaboration: Ceinwen Thomas sits down with her mother and Doris Freeman to notate forgotten figures before they vanish.",
     "A modern competitive clash at the National Eisteddfod where dancers execute toby stepping and intricate stick patterns."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the spatial geometry and group pacing of an eight-dancer set.",
-     "drills": [
-      "Walk the four-pair rectangular grid maintaining equal spacing across the set.",
-      "Coordinate basic progression crossings with a partner.",
-      "Incorporate hand movements holding handkerchiefs on basic traveling steps."
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Integrate stick rhythmic strikes and sharper turns into set choreography.",
-     "drills": [
-      "Execute synchronized overhead stick taps with partner across the set.",
-      "Practice rapid two-beat changes of direction without losing team alignment.",
-      "Drill hornpipe traveling footwork at increasing tempos."
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "Execute traditional solo step tricks with control and agility.",
-     "drills": [
-      "Perform controlled squat balances to condition for low kicks.",
-      "Drill toby stepping repetitions alternating kicking legs from a squat.",
-      "Practice vertical elevation leaps aiming for light, precise foot placements."
-     ]
-    }
-   ],
    "visual_motifs": [
     "White handkerchiefs fluttering in four-pair symmetry",
     "Carved wooden sticks clicking together in rapid cadence",
@@ -520,19 +489,26 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
-   "arms": "performance",
-   "study_video": "performance"
+   "arms": "performance"
   }
  },
  "performances": [
@@ -589,6 +565,6 @@
   "polished": false,
   "file": "episodes/welsh-dance.json"
  },
- "fingerprint": "223e31e27bcf3c9f",
- "updated": "2026-12-19"
+ "fingerprint": "cc67974059dbef84",
+ "updated": "2026-12-22"
 }

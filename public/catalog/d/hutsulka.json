@@ -114,15 +114,10 @@
    "lineage": "The hutsulka forms part of the broader Ukrainian folk dance family and Carpathian heritage. It is a direct offshoot and variant of the kolomyika genre, infused with elements of the kozachok. Its influence extends across state borders into Romanian folk dance, while also shaping contemporary diasporic Ukrainian dance traditions."
   },
   "teaching": {
-   "basic_steps": [
-    "Begin in a circle or couple holding position during the slow lyrical intro (6/8 or 3/4 meter).",
-    "Transition into the 'Rivna' phase with a steady two-step travelling movement in a circle to a 2/4 kolomyika rhythm.",
-    "Accelerate speed and energy upon reaching the 'Do hory' section, executing energetic foot insertions (bătută style or kozachok steps).",
-    "Conclude during the fast 'Pivtorak' coda with rapid circular turns."
-   ],
    "rhythm": "Transitions from a 6/8 or 3/4 lyrical introduction into a fast 2/4 syncopated meter.",
    "formation": "Circle dance (Kreistanz) or danced in pairs/couples.",
-   "level_notes": "Beginners focus on maintaining circle direction and keeping tempo through the transition from the slow intro to the fast 2/4 main section."
+   "level_notes": "Beginners focus on maintaining circle direction and keeping tempo through the transition from the slow intro to the fast 2/4 main section.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -243,24 +238,6 @@
     "Experiencing the Do hory acceleration as the tempo surges into a fast kozachok rhythm.",
     "Final festive wedding circle performance showcasing full ensemble accompaniment."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the circle formation and basic 2/4 rhythm sync.",
-     "drills": [
-      "Side-stepping in circle formation to a steady 2/4 pulse.",
-      "Recognizing the transition from slow 6/8 intro to 2/4 Rivna."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Execute the tempo acceleration during the Do hory section.",
-     "drills": [
-      "Increasing step speed seamlessly as tempo rises.",
-      "Dancing the basic progression in partner couples."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Carpathian mountain scenery and traditional embroidery",
     "Tsymbaly hammer strikes close-ups",
@@ -309,18 +286,25 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "arms": "performance",
-   "study_video": "performance"
+   "arms": "performance"
   }
  },
  "performances": [
@@ -390,6 +374,6 @@
   "polished": false,
   "file": "episodes/hutsulka.json"
  },
- "fingerprint": "6c30c74bca1b7a73",
- "updated": "2026-12-19"
+ "fingerprint": "c7988a2ba40dc5f0",
+ "updated": "2026-12-22"
 }

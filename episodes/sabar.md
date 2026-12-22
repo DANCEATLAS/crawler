@@ -1,6 +1,6 @@
 # Sabar — episode pack
 
-*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** A charismatic Wolof griot who emphasizes the 'conversation' between drum and body
 **Say it:** Sabar, Wolof Sabar, Tannber, Mbalax (dance context)
 
-## Episode 1 · Meet Sabar · 9 min
+## Episode 1 · Meet Sabar · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drum That Speaks
@@ -77,14 +77,10 @@ NARRATION: Sabar is variant of Simb: The 'fake lion' ritual which uses specific 
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand facing the drummers to establish the connection
-NARRATION: Listen for the 'bakk' (rhythmic phrase) to initiate movement
-NARRATION: Count it: 5-6-7-go.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While primarily a festive dance, specific variants like the Khine are used for spiritual purposes by the Baye Fall, and the Ndëpp is used for therapeutic rituals.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how the Wolof people of Senegal turn percussion into a conversation through the high-octane world of Sabar.
@@ -92,221 +88,7 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Basic Pulse · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Basic Pulse.
-NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but flexible, ready for explosive vertical movement
-NARRATION: Used for balance during jumps and to accentuate hip movements
-NARRATION: Fluid and sensual hip movements are central to the female style
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-go. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
-NARRATION: Rhythm pattern: Interlocking parts between seven different drums using hand and stick.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand facing the drummers to establish the connection
-NARRATION: Step 2: Listen for the 'bakk' (rhythmic phrase) to initiate movement
-NARRATION: Footwork from the sources: Rapid, percussive steps and high-reaching leg extensions
-NARRATION: Drill: Identify the sound of the galan stick
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-go · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute high leg extensions or jumps in sync with the stick strikes
-NARRATION: Step 4: Incorporate rhythmic hip movements (sensual style)
-NARRATION: Drill: Basic weight shift to the main beat
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 5-6-7-go · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple arm movements for balance
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific rhythmic phrases
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-go.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic Pulse.
-NARRATION: Beyond celebrations, Sabar is essential to the Simb (lion ritual), traditional Senegalese wrestling matches, and the Ndëpp therapeutic rituals of the Lébou people.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Rhythmic Response · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Rhythmic Response.
-NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but flexible, ready for explosive vertical movement
-NARRATION: Used for balance during jumps and to accentuate hip movements
-NARRATION: Fluid and sensual hip movements are central to the female style
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-go. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
-NARRATION: Rhythm pattern: Interlocking parts between seven different drums using hand and stick.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Exit the circle to allow the next dancer to enter
-NARRATION: Drill: Matching a simple foot strike to a drum accent
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-go · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack
-NARRATION: Drill: Introduction to hip rotations
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-go · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the 'entry' into the circle
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific rhythmic phrases
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-go.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Soloists perform inside a community circle
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Rhythmic Response.
-NARRATION: Doudou N'Diaye Rose is the most famous virtuoso and innovator of the Sabar.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — The Dialogue · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Dialogue.
-NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but flexible, ready for explosive vertical movement
-NARRATION: Used for balance during jumps and to accentuate hip movements
-NARRATION: Fluid and sensual hip movements are central to the female style
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-go. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
-NARRATION: Rhythm pattern: Interlocking parts between seven different drums using hand and stick.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Incorporate rhythmic hip movements (sensual style)
-NARRATION: Step 2: Exit the circle to allow the next dancer to enter
-NARRATION: Drill: High leg extensions on the off-beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-go · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack
-NARRATION: Drill: Improvising to a lead drummer's solo
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-go · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing a full 'bakk' sequence
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific rhythmic phrases
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet
-MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-go.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Soloists perform inside a community circle
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Dialogue.
-NARRATION: The tradition is passed down through the griot (gewel) caste.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

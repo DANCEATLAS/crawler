@@ -104,10 +104,6 @@
     "title": "¡Nuestras paraguayitas de #VLT aprende la danza de la botella! 🇵🇾😍",
     "channel": "Vive La Tarde Paraguay",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -130,14 +126,10 @@
    "lineage": "Derived from the galopa folk dance."
   },
   "teaching": {
-   "basic_steps": [
-    "balancing glass bottles on the head",
-    "holding skirt ruffles with outstretched arms",
-    "improvised movement"
-   ],
    "rhythm": "not described in sources",
    "formation": "individuals, pairs, or groups",
-   "level_notes": "advanced dancers can balance ten or more bottles"
+   "level_notes": "advanced dancers can balance ten or more bottles",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -230,16 +222,6 @@
     "Improvising basic moves with outstretched arms holding skirt ruffles",
     "Advanced stacking of ten or more specially designed bottles"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic posture and skirt holding",
-     "drills": [
-      "Hold skirt ruffles with outstretched arms",
-      "Practice basic posture without bottles"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Bottles decorated with tricolored ribbons or flowers",
     "Stacked glass bottles on female dancers' heads",
@@ -282,8 +264,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -293,6 +275,10 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    }
   ],
   "via": {
@@ -434,6 +420,6 @@
   "polished": false,
   "file": "episodes/danza-de-la-botella.json"
  },
- "fingerprint": "883c4796b9994fc5",
- "updated": "2026-12-03"
+ "fingerprint": "ef3a99176e816d9d",
+ "updated": "2026-12-22"
 }

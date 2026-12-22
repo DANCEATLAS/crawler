@@ -83,10 +83,6 @@
     "title": "국가무형문화재 고성오광대 할미춤 배우기",
     "channel": "고성이바구TV",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -94,10 +90,6 @@
     "title": "고성오광대 양반춤 배우기 봉천놀이마당 #봉천놀이마당 #고성오광대 #탈춤 #양반춤",
     "channel": "탈꾼 봉천이",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -118,16 +110,10 @@
    "lineage": "The tradition is preserved by the Goseong Ogwangdae Preservation Association and has influenced modern performing groups like 'The Gwangdae' and 'Cheonha Jeiltal,' which perform mask dance dramas nationally."
   },
   "teaching": {
-   "basic_steps": [
-    "Enter the performance space with a rhythmic, grounded walk",
-    "Perform character-specific gestures (e.g., the aristocrat's swagger)",
-    "Execute the 'Youngnam' style fluid arm movements",
-    "Deliver dramatic lines while maintaining dance posture",
-    "Exit following the completion of the act's story"
-   ],
    "rhythm": "Traditional Korean folk rhythms (Jangdan)",
    "formation": "Open-air dramatic circle",
-   "level_notes": "Requires both acting ability and the 'natural' dance style associated with rural labor."
+   "level_notes": "Requires both acting ability and the 'natural' dance style associated with rural labor.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -216,17 +202,6 @@
     "The climax of the five stories as the community gathers to laugh",
     "The modern legacy: Young performers bringing Goseong ogwangdae to Seoul"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Understand character through mask",
-     "drills": [
-      "Walking in the posture of a commoner",
-      "Basic arm extensions in the Youngnam style",
-      "Coordinating breath with simple percussion beats"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The weathered hands of a farmer",
     "Exaggerated wooden masks",
@@ -272,7 +247,7 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -285,6 +260,7 @@
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -584,6 +560,6 @@
   "polished": false,
   "file": "episodes/goseong-ogwangdae.json"
  },
- "fingerprint": "3b9f6c1377a2fc5a",
- "updated": "2026-12-16"
+ "fingerprint": "fe59e7cf78ea42a4",
+ "updated": "2026-12-22"
 }

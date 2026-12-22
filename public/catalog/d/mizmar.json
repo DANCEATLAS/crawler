@@ -74,10 +74,6 @@
     "title": "مزمار يمني روعه مراقصه صنعاء لتعليم رقصه المزمار شاهد الفيديو",
     "channel": "Koora Magical",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -99,15 +95,10 @@
    "lineage": "not described in sources"
   },
   "teaching": {
-   "basic_steps": [
-    "Stand in one of two facing rows.",
-    "Twirl the bamboo cane in coordination with the rhythm.",
-    "Clap hands to the beat of the drums.",
-    "Respond to the chants led by the row leaders."
-   ],
    "rhythm": "not described in sources",
    "formation": "Two facing rows of 15 to 100 men.",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -232,13 +223,17 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -410,6 +405,6 @@
   "polished": false,
   "file": "episodes/mizmar.json"
  },
- "fingerprint": "63123051015603f4",
- "updated": "2026-12-19"
+ "fingerprint": "cb7565c2cda1932b",
+ "updated": "2026-12-22"
 }

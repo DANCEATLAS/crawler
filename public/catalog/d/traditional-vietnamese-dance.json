@@ -141,10 +141,6 @@
     "title": "Dạy Múa Chi Tiết MANG CHỦNG - BẠCH LÃO SƯ - Dạy múa cổ trang tại HÀ NỘI",
     "channel": "Thầy Shane Dạy Nhảy Múa",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -152,10 +148,6 @@
     "title": "[HQMD] Hướng dẫn múa Một Vòng Việt Nam | Ca Sỹ Tùng Dương | Biên đạo: Bà Giáo Hoạ Y | Phần 2",
     "channel": "Hoạ Y Tư Hạ",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ]
@@ -172,12 +164,10 @@
    "lineage": "Court traditions descend from royal ceremonies of the Trần dynasty (1225–1400) through the Nguyễn dynasty (1802–1945). The lion dance shares historical roots with Chinese lion dance imports, developing a distinct Vietnamese style over successive generations."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "Court ensemble formations, festival street processions, or operatic stage groupings depending on genre.",
-   "level_notes": "Court dances require great technical skill and balance with heavy props; theatrical dances are performed in a liberal manner without set rules."
+   "level_notes": "Court dances require great technical skill and balance with heavy props; theatrical dances are performed in a liberal manner without set rules.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -347,35 +337,6 @@
     "Move to the vibrant outdoor chaos of Tết, where martial artists bring the múa lân lion dance to life to chase away evil spirits.",
     "Close with a master artisan demonstrating how silk lotus flowers and decorative platters are balanced in contemporary festival displays."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Foundations",
-     "goal": "Introduce hand fan manipulation and gentle stage posture.",
-     "drills": [
-      "Practice rhythmic opening and closing of a Vietnamese dance fan",
-      "Basic ceremonial walking step in synchronized ensemble timing",
-      "Static fan framing around the face and torso"
-     ]
-    },
-    {
-     "level": "Level 2: Prop Integration",
-     "goal": "Handle dual props and coordinate group formations.",
-     "drills": [
-      "Two-handed fan patterns moving from low to high positions",
-      "Balancing mock decorative platters while maintaining steady footwork",
-      "Spatial alignment drills imitating lotus dance geometry"
-     ]
-    },
-    {
-     "level": "Level 3: Performance Flow",
-     "goal": "Execute a basic phrase of court-style prop presentation.",
-     "drills": [
-      "Integrated fan and lantern presentation routine",
-      "Smooth transitions between floor formations to elegant music counts",
-      "Expressive theatrical gesture sequence based on classical opera styles"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Elaborate silk imperial costumes",
     "Illuminated floral lantern props",
@@ -439,13 +400,14 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -712,6 +674,6 @@
   "polished": false,
   "file": "episodes/traditional-vietnamese-dance.json"
  },
- "fingerprint": "686fbe0b9ede7c68",
- "updated": "2026-12-20"
+ "fingerprint": "2b9767ab7f32e930",
+ "updated": "2026-12-22"
 }

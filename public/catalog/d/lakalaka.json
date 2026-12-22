@@ -376,18 +376,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -446,6 +447,6 @@
   "polished": false,
   "file": "episodes/lakalaka.json"
  },
- "fingerprint": "744743783f1f0962",
- "updated": "2026-12-14"
+ "fingerprint": "20945d0a7193988d",
+ "updated": "2026-12-22"
 }

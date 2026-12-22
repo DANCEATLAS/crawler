@@ -1,14 +1,14 @@
 # Khattak Dance — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A traditional Khattak practitioner emphasizing physical fitness, discipline, and martial heritage
 **Say it:** Khattak Dance, Khattak Attan, Braghoni, Khattak sword dance
 
-## Episode 1 · Meet Khattak Dance · 9 min
+## Episode 1 · Meet Khattak Dance · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Fierce Frontier Warriors of Pakistan
@@ -75,14 +75,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. 5-step routine with half and full spins
-NARRATION: Exaggerated backward and forward strides
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Khattak Dance is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Witness the swift martial Khattak dance where men wield up to three heavy swords in a breathless circle around the fire.
@@ -90,214 +86,7 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic circular footwork and posture · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic circular footwork and posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A traditional Khattak practitioner emphasizing physical fitness, discipline, and martial heritage
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Performed with the zeal of a hero, displaying physical fitness through upright, agile body movements
-NARRATION: Holding one, two, or three swords with elbows outward, swords crossed over backs or held out to the sides
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Slow and irregular drum beating transitioning into a rapid, accelerating uptempo pulse.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: 5-step routine with half and full spins
-NARRATION: Step 2: Exaggerated backward and forward strides
-NARRATION: Footwork from the sources: 5-step routine involving spins, exaggerated backward and forward strides, and rapid toe-twirling
-NARRATION: Drill: Circle formation walking
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Air thrusts and parries with swords
-NARRATION: Step 4: Continuous toe-twirling in a circle
-NARRATION: Drill: Posture alignment with elbows outward
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Slow forward and backward strides
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated arm and torso circles mimicking sword holds without weapons · For children: Circle game using handkerchiefs instead of swords to mimic rhythmic movement
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm and torso circles mimicking sword holds without weapons · For children: Circle game using handkerchiefs instead of swords to mimic rhythmic movement (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic circular footwork and posture.
-NARRATION: Originally a martial war-preparation ritual for warriors, the dance is deeply intertwined with the Pashtunwali code and collective Pashtun identity.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — the building the dance of Khattak Dance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Khattak Dance.
-NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A traditional Khattak practitioner emphasizing physical fitness, discipline, and martial heritage
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Performed with the zeal of a hero, displaying physical fitness through upright, agile body movements
-NARRATION: Holding one, two, or three swords with elbows outward, swords crossed over backs or held out to the sides
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Slow and irregular drum beating transitioning into a rapid, accelerating uptempo pulse.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: 5-step routine with half and full spins
-NARRATION: Step 2: Exaggerated backward and forward strides
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Air thrusts and parries with swords
-NARRATION: Step 4: Continuous toe-twirling in a circle
-NARRATION: Braghoni: A single dancer performs with three swords, swinging two in the air while holding the third in his mouth.
-NARRATION: Laila: A group of four performers holding two swords each execute stunts while moving in a circle.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated arm and torso circles mimicking sword holds without weapons · For children: Circle game using handkerchiefs instead of swords to mimic rhythmic movement
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm and torso circles mimicking sword holds without weapons · For children: Circle game using handkerchiefs instead of swords to mimic rhythmic movement (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circles around lanterns, bonfires, or musicians, moving across open terrain or hillsides
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Khattak Dance.
-NARRATION: Malik Shahbaz Khan Khattak, Khushal Khan Khattak, and Amanullah Ghilzai are key historical and theoretical figures associated with the tradition.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — the dancing it fully of Khattak Dance · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Khattak Dance.
-NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A traditional Khattak practitioner emphasizing physical fitness, discipline, and martial heritage
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Performed with the zeal of a hero, displaying physical fitness through upright, agile body movements
-NARRATION: Holding one, two, or three swords with elbows outward, swords crossed over backs or held out to the sides
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Slow and irregular drum beating transitioning into a rapid, accelerating uptempo pulse.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Air thrusts and parries with swords
-NARRATION: Step 2: Continuous toe-twirling in a circle
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Braghoni: A single dancer performs with three swords, swinging two in the air while holding the third in his mouth.
-NARRATION: Laila: A group of four performers holding two swords each execute stunts while moving in a circle.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated arm and torso circles mimicking sword holds without weapons · For children: Circle game using handkerchiefs instead of swords to mimic rhythmic movement
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm and torso circles mimicking sword holds without weapons · For children: Circle game using handkerchiefs instead of swords to mimic rhythmic movement (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circles around lanterns, bonfires, or musicians, moving across open terrain or hillsides
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Khattak Dance.
-NARRATION: A martial variant and early-preserved form of the Attan dance, classified under Asian sword dances.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

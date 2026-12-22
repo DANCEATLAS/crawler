@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ramayana-ballet",
  "name": "Ramayana Ballet",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -162,6 +162,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -183,12 +186,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Variants include the Javanese Wayang Wong, the Balinese Sendratari and Kecak, the Thai Ramakien, and the Cambodian Reamker.",
    "lineage": "Derived from the Indian Ramayana epic and influenced by regional dharmic traditions."
-  },
-  "teaching": {
-   "basic_steps": [],
-   "rhythm": "not described in sources",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -347,19 +344,6 @@
    "reference_recordings": [],
    "sound_description": "The music is provided by an intricate gamelan orchestra, which accompanies the dance and drama."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Silent Epic: Ramayana Ballet",
    "logline": "Discover how the ancient Indian epic Ramayana is brought to life through the silent, stylized movements of Indonesian dance-drama.",
@@ -371,13 +355,11 @@
     "The role of the gamelan orchestra in providing the musical narrative.",
     "Summary of the regional spread of the Ramayana dance tradition across Southeast Asia."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Prambanan temple architecture",
     "Gamelan orchestra instruments",
     "Stylized dance costumes"
    ],
-   "instructor_persona": "Cultural historian or dance ethnologist",
    "music_cue": "Gamelan orchestra performance"
   },
   "connections": [
@@ -395,22 +377,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Dance Drama by the Ramayana Ballet Troupe",
@@ -427,93 +393,27 @@
   "qc_score": 9.15
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "s8QFBnF2Kd0",
-   "url": "https://www.youtube.com/watch?v=s8QFBnF2Kd0",
-   "analysed_on": "2026-11-21",
-   "observation": {
-    "setting": "outdoor and indoor stages and courtyards, night and evening performances",
-    "dancers": "mixed groups of men and women, including soloists and large ensembles of men",
-    "formation_and_space": "circles of seated men, pairs, and groups moving across a stage",
-    "posture": "deep low stances with bent knees, upright torso, or dynamic martial poses",
-    "footwork": "stamping, shifting weight in low squatting steps, and quick articulated foot placements",
-    "arms_and_hands": "expressive hand gestures with hyper-extended fingers, arms held at shoulder or chest height, holding fans or props",
-    "hips_and_torso": "isolated upper body shifts, deep side-to-side torso sways, and controlled hip alignment",
-    "partnering": "solo dancing, character interactions, and coordinated ensemble lifts",
-    "levels_jumps_turns": "low floor crouching, leaps, elevated group lifts, and spins",
-    "costume_and_props": "elaborate gilded crowns, ornate patterned sarongs, face paint, masks, fabric sashes, and lit torches",
-    "cannot_infer": "exact weight transfer and fast footwork details due to wide camera angles and rapid cuts",
-    "music_heard": {
-     "instruments": [
-      "gamelan percussion",
-      "drums",
-      "cymbals"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "varied",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 16,
-      "end_s": 19,
-      "what": "Dancers in traditional attire performing low crouching movements while holding flaming torches"
-     },
-     {
-      "start_s": 204,
-      "end_s": 212,
-      "what": "A large circle of bare-chested men chanting and raising their arms rapidly in unison"
-     },
-     {
-      "start_s": 239,
-      "end_s": 248,
-      "what": "Ensemble members lifting a central performer overhead while keeping hands raised"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 9,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/ramayana-ballet.json"
  },
- "fingerprint": "6f6881c8ca277941",
- "updated": "2026-12-19"
+ "fingerprint": "ada2f0df388b6f3c",
+ "updated": "2026-12-22"
 }

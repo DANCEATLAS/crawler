@@ -103,10 +103,6 @@
     "title": "Tutorial Tabuh Joged Bumbung | Rindik Bali",
     "channel": "Restu Pinatih",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ]
@@ -123,12 +119,10 @@
    "lineage": "Joged bumbung is a style of Balinese gamelan music and dance, related to other gamelan forms such as jegog and gamelan gong kebyar. It is a secular folk tradition distinct from sacred gamelan styles."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "not described in sources",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -271,35 +265,6 @@
     "Showcase of modern ensembles blending bronze instruments",
     "Closing scene of a tourist hotel performance"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand basic bamboo instrument sounds and simple rhythmic patterns",
-     "drills": [
-      "Listening to grantang tones",
-      "Clapping basic rhythm",
-      "Simple hand mallet strikes on bamboo keys"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Play basic melody and simple kotekan patterns on grantang",
-     "drills": [
-      "Left hand melody practice",
-      "Right hand elaboration practice",
-      "Coordinated interlocking exercises"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform full ensemble parts with accompanying instruments",
-     "drills": [
-      "Integrating suling and kendang rhythms",
-      "Dynamic control of tempo",
-      "Ensemble synchronization"
-     ]
-    }
-   ],
    "visual_motifs": [
     "bamboo instruments close-ups",
     "hands striking keys",
@@ -345,7 +310,7 @@
   "qc_score": 9.15
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 10,
   "of": 15,
   "missing": [
@@ -374,6 +339,7 @@
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -482,6 +448,6 @@
   "polished": false,
   "file": "episodes/gamelan-joged-bumbung.json"
  },
- "fingerprint": "ab415967609efebc",
- "updated": "2026-12-15"
+ "fingerprint": "a4bcfd6e0c410e8e",
+ "updated": "2026-12-22"
 }

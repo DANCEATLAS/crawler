@@ -230,8 +230,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -243,14 +243,17 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -328,6 +331,6 @@
   "polished": false,
   "file": "episodes/algorithm-march.json"
  },
- "fingerprint": "6eaebeafbbe378ab",
- "updated": "2026-12-04"
+ "fingerprint": "46d619374955849b",
+ "updated": "2026-12-22"
 }

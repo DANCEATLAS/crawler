@@ -168,10 +168,6 @@
     "title": "Tutorial de \"El Wititi\"",
     "channel": "Cultura PUCP",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -179,10 +175,6 @@
     "title": "Como bailar Wititi de forma fácil | La danza del amor | Grupo de Danza 🔥\"Fuego Latino\"🔥",
     "channel": "Yohan Hilpa Pérez",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -205,14 +197,10 @@
    "lineage": "not described in sources"
   },
   "teaching": {
-   "basic_steps": [
-    "Form rows of male and female couples.",
-    "Perform steps in synchronization with the band's beat.",
-    "Engage in courtship-style movements."
-   ],
    "rhythm": "not described in sources",
    "formation": "Troupes with rows of male and female couples.",
-   "level_notes": "Learned through direct observation by youth and children."
+   "level_notes": "Learned through direct observation by youth and children.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -398,17 +386,6 @@
     "Community competition and the pride of the troupes.",
     "The intergenerational learning process in schools and families."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the formation and basic rhythm.",
-     "drills": [
-      "Practice walking in rows.",
-      "Listen to the band's beat.",
-      "Observe the couple-based movement."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Colorful embroidery",
     "Distinctive hats",
@@ -452,7 +429,7 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
@@ -462,6 +439,7 @@
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   },
@@ -779,6 +757,6 @@
   "polished": false,
   "file": "episodes/wititi.json"
  },
- "fingerprint": "8c0fb840813bbc48",
- "updated": "2026-12-20"
+ "fingerprint": "551d592bbdbd5751",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bhangra-india",
  "name": "Bhangra",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -110,6 +110,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "bhangra"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -118,53 +122,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "uZW5Sfk_MZE",
-    "title": "LESSON 1 - BEGINNER BHANGRA SERIES | Fundamentals & Bhangra Footwork | BFUNK Dance Tutorials",
-    "channel": "BFunk",
-    "level": "beginner",
-    "pos": 6,
-    "neg": 0,
-    "ratio": 6.0,
-    "evidence": [
-     "You guys are the best. Have seen many videos for beginners but this is the most easy most well explained and motivating. 👍🏻",
-     "Thank you so much",
-     "Thank you SO much Shivani and Chaya!! It’s 1 am est and am binge watching while dancing in my heart!!  😆🤟🏼💃"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "Ax3LF-EPvKU",
-    "title": "Easy Bhangra Dance Tutorial || Candlelight || Top 3 Beginner Bhangra Steps || BHANGRAlicious",
-    "channel": "BHANGRAlicious",
-    "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "I have never in my life been able to do any type of dance whatsoever. But your tutorials are so easy to follow that even I could do it and it felt amazing!! Tha",
-     "Thank you so much for this video ❤",
-     "So happy i found your channel today! You’re such a great teacher and dancer!"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "uMhW--Rov_M",
-    "title": "Learn how to do bhangra",
-    "channel": "Gulf News",
-    "level": "general",
-    "pos": 4,
-    "neg": 1,
-    "ratio": 2.0,
-    "evidence": [
-     "Hi! Im From The NorthEast interested In Bhangra dancing this tutorial helped me a lot .Thank You So Much",
-     "Just loved your way of teaching . Thank you so much",
-     "You're such a great teacher. I usually find it difficult to get into a video teaching, but yours was perfect. Thank you!"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "giddha",
    "jhumair",
@@ -181,18 +138,6 @@
    "notable_figures": "Key figures include the Deepak family of Sunam (Manohar, Avtar, and Gurbachan) and dhol player Bhana Ram Sunami, who pioneered staged bhangra in the 1950s, as well as freestyle skater Janvi Jindal, who innovated 'Bhangra on Skates'.",
    "regional_variants": "Staged bhangra incorporates movements from Luddi, Jhummar, Dhamaal, and Gham Luddi. Contemporary variants include competitive diaspora troupes and 'Bhangra on Skates' performed in Chandigarh.",
    "lineage": "Bhangra traces its roots to Punjabi agricultural celebrations and martial practices linked to dances like the bagha, and has heavily influenced modern global popular music and hip-hop fusions."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Vigorous leg kicks",
-    "Leaps and explosive jumps",
-    "Body bends with torso action",
-    "Upraised and thrusting arm movements",
-    "Shoulder shrugging and thrusting"
-   ],
-   "rhythm": "Syncopated, swinging dhol rhythm with accents on weak beats",
-   "formation": "Circle in traditional village settings; linear rows in modern stage competitions",
-   "level_notes": "Requires high cardiovascular endurance, leg strength, and precise coordination with drum accents."
   },
   "claims": [
    {
@@ -321,28 +266,6 @@
    "reference_recordings": [],
    "sound_description": "A heavy double-headed dhol drum struck with a blunt stick and fingers, generating a syncopated, swinging pulse punctuated by sharp vocal shouts and short folk couplets."
   },
-  "movement_profile": {
-   "posture": "Upright with slightly bent knees, engaging the core for explosive movement",
-   "footwork": "Vigorous kicks, leaps, and dynamic stepping patterns synchronized to drum beats",
-   "arms_and_hands": "Upraised, thrusting arm movements and dynamic shoulder actions",
-   "hips_and_torso": "Active bends and powerful torso twists",
-   "formation_and_space": "Traditional open circle in village spaces; organized lines or formations on stage",
-   "partnering": "Solo or group formation without closed-couple partner holds",
-   "tempo_feel": "Fast and enlivening",
-   "signature_moves": [
-    {
-     "name": "Vigorous Kicks and Leaps",
-     "description": "Explosive leg extensions and high jumps paired with upward arm thrusts"
-    },
-    {
-     "name": "Shoulder Thrusts",
-     "description": "Rhythmic shrugging and thrusting of the shoulders to the beat of the dhol"
-    }
-   ],
-   "levels_and_jumps": "High-energy aerial jumps paired with low torso bends",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Drum That Made a Harvest Roar",
    "logline": "Explore how farmers' field celebrations in Punjab evolved into a global dance phenomenon driven by the syncopated beat of the dhol.",
@@ -354,41 +277,11 @@
     "The 1953 Patiala staging and the integration of regional forms like Luddi and Jhummar.",
     "Modern global competitions and the expansion of bhangra across international stages."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Foundation",
-     "goal": "Master the basic posture and shoulder thrusts to a syncopated rhythm.",
-     "drills": [
-      "Soft knee bounce maintaining a steady pulse",
-      "Single shoulder shrugging on the beat",
-      "Arm raise and thrust coordination"
-     ]
-    },
-    {
-     "level": "Development",
-     "goal": "Integrate vigorous leg kicks and forward bends.",
-     "drills": [
-      "Controlled low leg extensions",
-      "Torso bends paired with arm swings",
-      "combining shoulder action with stepping"
-     ]
-    },
-    {
-     "level": "Performance",
-     "goal": "Execute high-energy leaps and vocal refrains.",
-     "drills": [
-      "Small explosive jumps in place",
-      "Adding shouted refrains of Bale-Bale",
-      "Full circle choreography drill"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The double-headed dhol drum",
     "Colorful turbans and waistcoats",
     "Dust rising from village earth during energetic leaps"
    ],
-   "instructor_persona": "A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.",
    "music_cue": "A sharp downbeat on the dhol followed by a swinging syncopated rhythm and the shout of Bale-Bale."
   },
   "connections": [
@@ -411,29 +304,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm",
-    "standing_version": "Supported stepping without deep knee bends or high leaps",
-    "tempo_and_range": "Reduced tempo with a controlled range of motion",
-    "counts": "4-count syncopated pulse matching the dhol beat",
-    "avoid": [
-     "deep knee bends",
-     "high leaps",
-     "balance challenges"
-    ]
-   },
-   "children": {
-    "game_version": "Call-and-response shouting of refrains like Bale-Bale with rhythmic marching",
-    "duration_minutes": "3",
-    "counts": "Simple 4/4 syncopated beat",
-    "avoid": [
-     "acrobatic jumps",
-     "overexertion"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Punjabi Dance Performance at Cultural Fest, Himachal Pradesh University, Shimla.webm",
@@ -470,9 +340,9 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
@@ -480,250 +350,16 @@
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "Ax3LF-EPvKU",
-   "url": "https://www.youtube.com/watch?v=Ax3LF-EPvKU",
-   "title": "Easy Bhangra Dance Tutorial || Candlelight || Top 3 Beginner Bhangra Steps || BHANGRAlicious",
-   "channel": "BHANGRAlicious",
-   "analysed_on": "2026-12-02",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:06",
-     "seconds": 6,
-     "segment": "intro",
-     "note": "Instructor introduces herself and the tutorial topic"
-    },
-    {
-     "t": "0:37",
-     "seconds": 37,
-     "segment": "breakdown",
-     "note": "Step 1: Dhamaal legs breakdown"
-    },
-    {
-     "t": "1:52",
-     "seconds": 112,
-     "segment": "breakdown",
-     "note": "Step 1: Dhamaal upper body breakdown"
-    },
-    {
-     "t": "2:27",
-     "seconds": 147,
-     "segment": "slow_practice",
-     "note": "Step 1: Dhamaal 8-count practice"
-    },
-    {
-     "t": "2:42",
-     "seconds": 162,
-     "segment": "music_practice",
-     "note": "Step 1: Dhamaal with music"
-    },
-    {
-     "t": "3:05",
-     "seconds": 185,
-     "segment": "breakdown",
-     "note": "Step 2: Bedi legs breakdown"
-    },
-    {
-     "t": "4:15",
-     "seconds": 255,
-     "segment": "slow_practice",
-     "note": "Step 2: Bedi 8-count practice"
-    },
-    {
-     "t": "4:28",
-     "seconds": 268,
-     "segment": "breakdown",
-     "note": "Step 2: Bedi upper body breakdown"
-    },
-    {
-     "t": "5:30",
-     "seconds": 330,
-     "segment": "music_practice",
-     "note": "Step 2: Bedi with music"
-    },
-    {
-     "t": "5:48",
-     "seconds": 348,
-     "segment": "breakdown",
-     "note": "Step 3: Punjab legs breakdown"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Dhamaal",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "Hop on one foot while lifting the other knee to waist height, alternating legs.; Arms raised above head with elbows slightly bent, index finger touching thumb, shoulders bouncing.",
-     "t": "0:39",
-     "seconds": 39
-    },
-    {
-     "name": "Bedi",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "Side-to-side tap step, hopping on the supporting leg while tapping the other foot in the middle.; Arms move in a circular motion from chest, palms facing each other, with a light clapping motion.",
-     "t": "3:08",
-     "seconds": 188
-    },
-    {
-     "name": "Punjab",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "Hop on both feet, bringing one leg up and over the other, tapping in front.; Arms raised above head with elbows slightly bent, index finger touching thumb, shoulders bouncing.",
-     "t": "5:53",
-     "seconds": 353
-    }
-   ],
-   "cues": [
-    "Keep your feet shoulder-width apart",
-    "Keep your knees bent",
-    "Don't lock your knees",
-    "Keep your spine relatively straight"
-   ],
-   "images": [
-    "party in the shoulders",
-    "feels a bit like cat walk"
-   ],
-   "common_mistakes": [
-    "Slouching while doing Bhangra",
-    "Not keeping knees bent"
-   ],
-   "safety": [
-    "Do not lock your knees"
-   ],
-   "teacher_style": "The instructor breaks down beginner Bhangra steps clearly by separating lower body footwork from upper body movements before combining them. She uses encouraging language and demonstrates each step slowly before practicing with music.",
-   "distinctive_method": "Breaking down each step into separate lower body and upper body components before combining them with music.",
-   "what_works": [
-    "Clear separation of lower body and upper body instruction",
-    "Repetition of counts with music practice"
-   ],
-   "what_hinders": [
-    "None noted"
-   ],
-   "evidence": [
-    {
-     "start_s": 37,
-     "end_s": 56,
-     "topic": "teaching",
-     "observation": "Instructor stands facing front and demonstrates foot placement and knee bend for Dhamaal step",
-     "viewpoint": "front",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 98,
-     "end_s": 117,
-     "topic": "movement",
-     "observation": "Instructor lifts alternate legs high while maintaining a bounce",
-     "viewpoint": "front",
-     "cannot_infer": "exact muscle engagement",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 140,
-     "end_s": 148,
-     "topic": "movement",
-     "observation": "Instructor turns to the side to show posture and spine alignment",
-     "viewpoint": "side",
-     "cannot_infer": "hidden footwork details",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 333,
-     "end_s": 351,
-     "topic": "movement",
-     "observation": "Instructor demonstrates side-to-side tapping for Bedi step",
-     "viewpoint": "front",
-     "cannot_infer": "precise foot pressure",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 1.0,
-    "from_s": 17,
-    "to_s": 497,
-    "asked_on": "2026-12-02",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "pTHfk-HRr7k",
-   "url": "https://www.youtube.com/watch?v=pTHfk-HRr7k",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "Dance studio with red brick walls and wooden floor, people watching and clapping in the background.",
-    "dancers": "Mixed group of men and women, appearing in duos and solos with backup dancers.",
-    "formation_and_space": "Dancers perform facing forward in the center of the room with an audience forming a semi-circle behind them.",
-    "posture": "Upright torso with energetic knee bends, bounces, and deep pliés.",
-    "footwork": "Vigorous stepping, hopping, kicking, and high knee lifts on the beat; exact contact of feet cannot be fully determined due to video compression.",
-    "arms_and_hands": "Arms held up and out, making sweeping gestures, finger snapping, and thrusting motions overhead.",
-    "hips_and_torso": "Bending sideways, twisting, and bouncing on beats with torso flexes.",
-    "partnering": "None, dancers perform parallel choreography without physical contact.",
-    "levels_jumps_turns": "Frequent high leaps, low squat jumps, spins, and turns.",
-    "costume_and_props": "Casual athletic wear including hoodies, joggers, t-shirts, and a blue turban on one male dancer.",
-    "cannot_infer": "Precise foot contact and weight transfer details are obscured by fast camera cuts and movement speed.",
-    "music_heard": {
-     "instruments": [
-      "dhol",
-      "synthesizer",
-      "electronic beats"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 27,
-      "end_s": 35,
-      "what": "Dancers hop and kick high with arms raised and fingers pointing, bouncing vigorously on the beat."
-     },
-     {
-      "start_s": 57,
-      "end_s": 63,
-      "what": "High knee skips with arms thrust upward and waving overhead."
-     },
-     {
-      "start_s": 153,
-      "end_s": 162,
-      "what": "A solo dancer leaps high into the air with bent knees, landing smoothly into a bouncy step."
-     },
-     {
-      "start_s": 224,
-      "end_s": 231,
-      "what": "A solo dancer performs high kicks with one leg while spinning and gesturing with both arms."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Bhangra): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 3,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/bhangra-india.json"
  },
- "fingerprint": "9558545cf06b68aa",
- "updated": "2026-12-02"
+ "fingerprint": "74fcccf38beb1062",
+ "updated": "2026-12-22"
 }

@@ -154,12 +154,10 @@
    "lineage": "A blend of classical Surakarta-style court dance and Prajuritan folk martial dance."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "Solo, pairs, or group formations.",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -366,8 +364,8 @@
   "qc_score": 9.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -381,14 +379,17 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -450,6 +451,6 @@
   "polished": false,
   "file": "episodes/jurit-ampil-kridha-warastra-dance.json"
  },
- "fingerprint": "74c949ed06684726",
- "updated": "2026-11-24"
+ "fingerprint": "2d5823340d687f97",
+ "updated": "2026-12-22"
 }

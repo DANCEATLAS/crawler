@@ -4,6 +4,7 @@
  "name": "Foxtrot",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "foxtrot-usa",
  "countries": [
   "US"
  ],
@@ -56,22 +57,19 @@
     "youtube_id": "LQCDkaDaMjI",
     "role": "hero",
     "title": "How to Do Basic Foxtrot Steps | Ballroom Dance",
-    "channel": "Howcast",
-    "viral_score": 19038
+    "channel": "Howcast"
    },
    {
     "youtube_id": "Oo9nLGzw5hQ",
     "role": "challenger",
     "title": "Charli D'Amelio and Mark Ballas The Foxtrot (Week 6) | Dancing With The Stars on Disney+",
-    "channel": "charli d'amelio",
-    "viral_score": 0
+    "channel": "charli d'amelio"
    },
    {
     "youtube_id": "FVGTLEK69I4",
     "role": "challenger",
     "title": "Foxtrot: LOVE",
-    "channel": "007marshallm",
-    "viral_score": 0
+    "channel": "007marshallm"
    }
   ],
   "image_significance": {
@@ -147,14 +145,6 @@
     "title": "Learn 7 Foxtrot Steps for Beginners",
     "channel": "Social Dance Online",
     "level": "beginner",
-    "pos": 5,
-    "neg": 0,
-    "ratio": 5.0,
-    "evidence": [
-     "Thank you so much.  Just 4 minutes in the video and you are super teachers.   Love, love, love the method and the way you explain is the best!  You are so cute ",
-     "Stunning! You guys have made this so user friendly. It's not overwhelming and so clearly laid out. Thank you!",
-     "Fantastic teaching and video. Thank you so much 🥰"
-    ],
     "lesson_status": "in_review"
    },
    {
@@ -162,14 +152,6 @@
     "title": "Foxtrot Basic Steps for Beginners | Ballroom Dance Lesson",
     "channel": "Egils Smagris",
     "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "I had a dance lesson today where nothing was explained and I was really frustrated. Came here and after 8 minutes everything was clear. Thank you so much!",
-     "Very useful in our class for Physical Education Thank you so much sir. ❤️😍",
-     "Great lesson! Easy to follow, clear explanation and cool demonstration! Thank you."
-    ],
     "lesson_status": "in_review"
    },
    {
@@ -177,13 +159,6 @@
     "title": "Foxtrot dance steps - Ballroom dance for beginners",
     "channel": "Passion4dancing",
     "level": "beginner",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Hi Leon and Kim I enjoy learning the fox trot from both of you on line as your steps are so easy to follow.",
-     "Very well explained, thank you"
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -458,7 +433,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 12,
   "of": 15,
   "missing": [
@@ -472,7 +447,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -485,6 +460,6 @@
   "polished": false,
   "file": "episodes/foxtrot.json"
  },
- "fingerprint": "95bbc03ba13cb1c1",
- "updated": "2026-12-02"
+ "fingerprint": "8a303d76a313674b",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "caporales",
  "name": "Caporales",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BO"
@@ -107,6 +107,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "caporales-bolivia"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -115,30 +119,6 @@
     "not_vertical"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "F-8POZXpKdc",
-    "title": "Tutorial Caporales",
-    "channel": "Emprendedoras Latinas Indiana",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "ffQ237bNZeY",
-    "title": "Aprende desde casa: Caporales, parte I",
-    "channel": "Linaje Peruano",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "diablada",
    "tinku",
@@ -155,18 +135,6 @@
    "notable_figures": "The Estrada Pacheco brothers (Jorge and Ernesto) are credited as the creators. The group 'Los Uros del Gran Poder' was the first to perform it at the Gran Poder festival in 1972. The musical group 'Los Kjarkas' is central to the dance's musical evolution and international popularity.",
    "regional_variants": "Sociologists identify three main stages: the Paceño style (original 1969), the Orureño style (1974), and the Cochabambino style (1979-present). While originating in Bolivia, it is now widely practiced in Peru (Puno, Juliaca), Chile (La Tirana), and Argentina, leading to international debates over its cultural heritage.",
    "lineage": "Caporales is a 'neo-folklore' dance derived from the Afro-Bolivian Saya and the 'Tundiqui' (or Negritos) dances. It incorporates modern influences, including elements of the American twist, distinguishing it from the traditional communal Saya."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Marching step marking the beat with the heel to ring the bells",
-    "High forward kick (men)",
-    "Lateral hip sway with skirt manipulation (women)",
-    "Acrobatic spin or jump (men)",
-    "Coordinated group turn"
-   ],
-   "rhythm": "2/4 martial rhythm",
-   "formation": "Progressive march in separate gender blocks",
-   "level_notes": "Requires high cardiovascular fitness and leg strength for jumps and kicks."
   },
   "claims": [
    {
@@ -243,28 +211,6 @@
    ],
    "sound_description": "A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits."
   },
-  "movement_profile": {
-   "posture": "Upright and proud; men with chest out, women with slight forward lean during hip movements",
-   "footwork": "Heavy heel strikes for men to activate bells; rhythmic stepping for women",
-   "arms_and_hands": "Men carry a hat in the left hand and sometimes a whip in the right; women hold the edges of their skirts",
-   "hips_and_torso": "Active hip swaying for women; torso contortions and twists for men during jumps",
-   "formation_and_space": "Linear blocks moving forward through streets; large-scale synchronized patterns",
-   "partnering": "None; dancers perform in gender-segregated rows",
-   "tempo_feel": "Driving and athletic",
-   "signature_moves": [
-    {
-     "name": "The Kick",
-     "description": "A high, powerful forward kick performed by men to show strength"
-    },
-    {
-     "name": "The Bell Strike",
-     "description": "Stamping the heel to create a synchronized rhythmic chime"
-    }
-   ],
-   "levels_and_jumps": "Frequent high jumps and floor-level contortions for men",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid confusing the rhythm with traditional Saya; ensure bells are securely fastened to avoid injury."
-  },
   "episode_brief": {
    "title_hook": "The Sound of the Overseer's Bells",
    "logline": "Discover how a 1960s creative spark transformed a colonial figure into South America's most explosive street dance.",
@@ -276,42 +222,12 @@
     "The Promise: A dancer explains their three-year vow to the Virgin of Socavón.",
     "The Global Stage: Caporales flash mobs in Madrid and Virginia."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic march and bell strike",
-     "drills": [
-      "Heel-toe march in 2/4 time",
-      "Synchronized hat wave",
-      "Basic hip sway"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Incorporate the signature kicks",
-     "drills": [
-      "Low forward kick with bell strike",
-      "Pivot turns while holding the hat",
-      "Skirt manipulation patterns"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Execute acrobatic jumps",
-     "drills": [
-      "The 'Caporal' jump-spin",
-      "High air-kicks with landing into a march",
-      "Rapid-fire heel work"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Glittering sequins in slow motion",
     "Dust rising from heavy boot strikes",
     "The spinning silhouettes of bowler hats",
     "The contrast of the whip against the bright costumes"
    ],
-   "instructor_persona": "A seasoned 'Caporal Mayor' from a historic La Paz fraternity, demanding precision and pride.",
    "music_cue": "A sudden brass fanfare followed by a heavy, rhythmic drum beat."
   },
   "connections": [
@@ -329,30 +245,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping.",
-    "standing_version": "March in place with reduced knee height; use a chair for balance during kicks.",
-    "tempo_and_range": "Reduce tempo by 20%; limit kicks to below knee height.",
-    "counts": "Focus on the 1-2 downbeat march.",
-    "avoid": [
-     "Jumps",
-     "Rapid spins",
-     "Deep contortions"
-    ]
-   },
-   "children": {
-    "game_version": "Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn.",
-    "duration_minutes": "15",
-    "counts": "Simplified 1-2, 1-2-3 counts.",
-    "avoid": [
-     "Heavy boots (use light shoes)",
-     "Whips",
-     "High-heeled shoes"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "fantastic Arlington parade",
@@ -379,301 +271,24 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "F-8POZXpKdc",
-   "url": "https://www.youtube.com/watch?v=F-8POZXpKdc",
-   "title": "Tutorial Caporales",
-   "channel": "Emprendedoras Latinas Indiana",
-   "analysed_on": "2026-11-30",
-   "level": "beginner",
-   "language": "Spanish",
-   "counting_scheme": "1-2-3-4",
-   "parts": [
-    {
-     "t": "0:05",
-     "seconds": 5,
-     "segment": "intro",
-     "note": "greeting and introducing the dance caporales"
-    },
-    {
-     "t": "0:32",
-     "seconds": 32,
-     "segment": "breakdown",
-     "note": "breaking down the basic step and bounce"
-    },
-    {
-     "t": "1:27",
-     "seconds": 87,
-     "segment": "layering",
-     "note": "adding arm movements and gender variations"
-    },
-    {
-     "t": "2:36",
-     "seconds": 156,
-     "segment": "breakdown",
-     "note": "teaching sequence counting in fours and triangle step"
-    },
-    {
-     "t": "3:33",
-     "seconds": 213,
-     "segment": "breakdown",
-     "note": "teaching step with turning and coordination"
-    },
-    {
-     "t": "4:47",
-     "seconds": 287,
-     "segment": "music_practice",
-     "note": "practicing the full sequence with music"
-    },
-    {
-     "t": "6:03",
-     "seconds": 363,
-     "segment": "recap",
-     "note": "closing remarks and call to action"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Paso básico",
-     "counts": "1-2",
-     "description": "basic bouncing step starting on the left foot"
-    },
-    {
-     "name": "Triángulo",
-     "counts": "1-2-3-4",
-     "description": "stepping in a triangular pattern with ankle and arm coordination"
-    }
-   ],
-   "cues": [
-    "puntero",
-    "abajo sol",
-    "arriba sol"
-   ],
-   "images": [
-    "imaginar que tengo dos resortes en los talones",
-    "como un pincel"
-   ],
-   "teacher_style": "The teacher is energetic and encouraging, guiding students through steps with cheerful enthusiasm. She breaks down movements clearly by contrasting female and male variations.",
-   "distinctive_method": "contrastive teaching of female and male styling for the same fundamental footwork",
-   "what_works": [
-    "breaking down steps into counts of four",
-    "showing differences between female and male styles"
-   ],
-   "what_hinders": [
-    "rapid transitions between steps without long pauses"
-   ],
-   "evidence": [
-    {
-     "start_s": 59,
-     "end_s": 65,
-     "topic": "movement",
-     "observation": "teacher demonstrates basic step on tiles facing front",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact foot weight distribution due to shoe style",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "ffQ237bNZeY",
-   "url": "https://www.youtube.com/watch?v=ffQ237bNZeY",
-   "title": "Aprende desde casa: Caporales, parte I",
-   "channel": "Linaje Peruano",
-   "analysed_on": "2026-12-16",
-   "level": "beginner",
-   "language": "Spanish",
-   "counting_scheme": "1-2-3-4",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Demonstration of the caporales basic step"
-    },
-    {
-     "t": "0:10",
-     "seconds": 10,
-     "segment": "intro",
-     "note": "Instructor introduces herself and the lesson topic"
-    },
-    {
-     "t": "0:20",
-     "seconds": 20,
-     "segment": "context",
-     "note": "Explanation of the origin and evolution of the dance"
-    },
-    {
-     "t": "0:38",
-     "seconds": 38,
-     "segment": "breakdown",
-     "note": "Breaking down the basic step with footwork"
-    },
-    {
-     "t": "1:01",
-     "seconds": 61,
-     "segment": "breakdown",
-     "note": "Repeating the basic step facing backward"
-    },
-    {
-     "t": "1:13",
-     "seconds": 73,
-     "segment": "layering",
-     "note": "Adding arm movements to the basic step"
-    },
-    {
-     "t": "1:37",
-     "seconds": 97,
-     "segment": "breakdown",
-     "note": "Practicing arms and footwork facing backward"
-    },
-    {
-     "t": "1:56",
-     "seconds": 116,
-     "segment": "recap",
-     "note": "Closing remarks and encouragement"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Paso básico de los Caporales",
-     "counts": "1-2-3-4",
-     "description": "Basic step with rebound on half-points alternating feet"
-    }
-   ],
-   "cues": [
-    "Siempre reboto en ambos pies",
-    "Siempre tus rodillas",
-    "Siempre sonriendo, siempre coqueta"
-   ],
-   "teacher_style": "The instructor explains the cultural background and context of the dance before breaking down steps clearly with counts. She demonstrates variations including footwork alone and with arm coordination, turning between repetitions.",
-   "distinctive_method": "Breaking down the dance into lower body footwork first, then layering upper body arm coordination in a separate progression.",
-   "what_works": [
-    "Clear breakdown separating footwork from arm movements",
-    "Turning around to show the back angle"
-   ],
-   "what_hinders": [
-    "No slow-motion demonstration of footwork"
-   ],
-   "evidence": [
-    {
-     "start_s": 38,
-     "end_s": 59,
-     "topic": "movement",
-     "observation": "Instructor demonstrates footwork bouncing on toes facing forward",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact weight distribution between feet",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 61,
-     "end_s": 73,
-     "topic": "movement",
-     "observation": "Instructor demonstrates footwork facing backward",
-     "viewpoint": "back, unmirrored",
-     "cannot_infer": "exact foot placement from behind",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 108,
-     "end_s": 113,
-     "topic": "movement",
-     "observation": "Close-up of feet showing bouncing movement on toes",
-     "viewpoint": "side, unmirrored",
-     "cannot_infer": "upper body posture",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "JLp4Ty-w-LQ",
-   "url": "https://www.youtube.com/watch?v=JLp4Ty-w-LQ",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "indoor studio with green walls, likely a dance class or fitness video",
-    "dancers": "3 women",
-    "formation_and_space": "line formation, moving in unison",
-    "posture": "upright torso, knees bent, weight shifts between feet",
-    "footwork": "rhythmic stepping, including side-to-side steps, kicks, and hops; precise footwork is difficult to see due to camera cuts and video speed",
-    "arms_and_hands": "arms move in coordinated patterns, often raised or extended; hands are sometimes held in fists or open, occasionally wearing white gloves",
-    "hips_and_torso": "some hip movement and torso swaying, but mostly controlled",
-    "partnering": "none",
-    "levels_jumps_turns": "includes jumps, squats, and turns",
-    "costume_and_props": "two sets of costumes: one casual (tank tops and leggings) and one traditional (ornate, colorful dresses with hats and white gloves)",
-    "cannot_infer": "exact weight transfer and fast footwork are difficult to see due to camera cuts and video speed",
-    "music_heard": {
-     "instruments": [
-      "brass",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 11,
-      "end_s": 13,
-      "what": "dancers in traditional costume perform a coordinated turn with arms raised"
-     },
-     {
-      "start_s": 20,
-      "end_s": 22,
-      "what": "dancers in traditional costume perform a synchronized squat with arms extended"
-     },
-     {
-      "start_s": 32,
-      "end_s": 34,
-      "what": "dancers in traditional costume perform a series of hops with alternating leg kicks"
-     },
-     {
-      "start_s": 46,
-      "end_s": 48,
-      "what": "dancers in traditional costume perform a spin with arms extended, showing the skirt movement"
-     },
-     {
-      "start_s": 151,
-      "end_s": 153,
-      "what": "dancers in traditional costume link arms and perform a synchronized side-step"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Caporales): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 2,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/caporales.json"
  },
- "fingerprint": "c8dc41a8f31b8eb4",
- "updated": "2026-12-17"
+ "fingerprint": "f2b10de7cf6fbb74",
+ "updated": "2026-12-22"
 }

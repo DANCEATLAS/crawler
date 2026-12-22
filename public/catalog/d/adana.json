@@ -33,8 +33,7 @@
     "youtube_id": "BtIkXCTVM70",
     "role": "hero",
     "title": "Zoran Dzorlev - DMBUC: oro Adana",
-    "channel": "Dzorlev - TV Shows",
-    "viral_score": 0
+    "channel": "Dzorlev - TV Shows"
    }
   ],
   "tier": "content_ready",
@@ -67,10 +66,6 @@
     "title": "Los Mo Dance Class (Adana)",
     "channel": "Chas Konopka",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ]
@@ -87,14 +82,10 @@
    "lineage": "It is a subclass of the Macedonian Oro."
   },
   "teaching": {
-   "basic_steps": [
-    "Balancing in a half-circle formation while holding shoulders.",
-    "Transitioning to holding hands as the tempo increases.",
-    "Executing jumps, kneeling, and turning movements."
-   ],
    "rhythm": "2/4",
    "formation": "Half circle",
-   "level_notes": "Intermediate, due to the requirement of jumping and kneeling."
+   "level_notes": "Intermediate, due to the requirement of jumping and kneeling.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -187,35 +178,6 @@
     "Mastering the jumps, turns, and kneeling movements.",
     "Putting the sequence together in a 2/4 rhythm."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Establish the half-circle formation and shoulder-hold balance.",
-     "drills": [
-      "Formation practice",
-      "Shoulder-hold connection",
-      "Basic balancing rhythm"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Transition to hand-holding and increase tempo.",
-     "drills": [
-      "Hand-hold transition",
-      "Tempo acceleration",
-      "Basic jump technique"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Integrate kneeling and turning into the full sequence.",
-     "drills": [
-      "Kneeling mechanics",
-      "Turning technique",
-      "Full sequence flow"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Half-circle formation",
     "Shoulder-to-hand transition",
@@ -261,7 +223,7 @@
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 8,
   "of": 15,
   "missing": [
@@ -296,6 +258,7 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -425,6 +388,6 @@
   "polished": true,
   "file": "episodes/adana.json"
  },
- "fingerprint": "27972223f187c434",
- "updated": "2026-12-11"
+ "fingerprint": "8f712f631d808be5",
+ "updated": "2026-12-22"
 }

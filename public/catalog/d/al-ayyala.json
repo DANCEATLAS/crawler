@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "al-ayyala",
  "name": "Al-Ayyala",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "ayyalah",
  "countries": [
   "AE",
   "OM"
@@ -89,6 +90,10 @@
   "publish_gate": "publish",
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "al-razfa"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -108,18 +113,6 @@
    "notable_figures": "The Dubai Department of Tourism and Commerce Marketing established the Shaikh Hamdan bin Mohammed bin Rashid Al Maktoum Championship in 2002, incorporating a competitive Yowlah Championship. On 26 November 2010, Fujairah set a Guinness World Record for the largest yowlah performance, featuring 285 participants from three tribes performing in front of the Crown Prince of Fujairah.",
    "regional_variants": "Several distinct regional styles and related forms exist under the broader banner of weapon dances in the Gulf. In Oman, dancers in the two facing rows step forward and sway back and forth to imitate the steady movement of a camel's head. In the al-harbiyya variation, chanted poetic vocals directly regulate the speed and timing of the dancers without heavy percussion. The al-wahabbiyya variant, common in rural and coastal areas of Ras Al Khaimah and Fujairah, features armed men moving strictly to drum beats at a slower tempo without female hair-tossing participation. Modern media format adaptations, such as the televised Al Meydan competition on Sama Dubai, have introduced competitive weapons-spinning showcases to broader television audiences.",
    "lineage": "Al-Ayyala belongs to the broader family of Arabian Peninsula weapon and battle performance traditions. It shares historical roots and structural similarities with the Ardah sword dance, Al-Razfah, Al-Harbiyya, and Al-Wahabbiyya, maintaining continuity from Bedouin warfare rituals to contemporary state pageantry."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Stand in line shoulder-to-shoulder, holding a thin bamboo stick vertically in one hand.",
-    "Step hopping from foot to foot in place or with small forward-backward shifts.",
-    "Tilt and nod the head synchronously up and down to the drum rhythm.",
-    "Raise and lower the bamboo stick in cadence with the head movement and chanted drum count.",
-    "For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash)."
-   ],
-   "rhythm": "Irregular repeated pattern based on a seven-tone melody with heavy drum accents.",
-   "formation": "Two parallel rows of about twenty performers facing each other, with musicians in the middle and solo tricksters/women in the surrounding space.",
-   "level_notes": "Beginners join the outer ends of the row focusing on synchronized stick tilting and foot-hopping, while advanced dancers perform solo weapon spinning in the center."
   },
   "claims": [
    {
@@ -229,36 +222,6 @@
    "reference_recordings": [],
    "sound_description": "Resonant, deep drum rhythms punctuated by sharp brass cymbals and high flutes or bagpipe melodies, supporting unison male chant recitations in seven-tone cycles."
   },
-  "movement_profile": {
-   "posture": "Upright, heroic stance in white dishdasha, holding stick or placing hands around partner's waist",
-   "footwork": "Hopping rhythmically from one foot to the other (saltellano da un piede all'altro); in Oman, swaying steps moving forward and back.",
-   "arms_and_hands": "One hand holding a bamboo stick elevated and nodding up and down; secondary performers spin, throw, and catch rifles or swords.",
-   "hips_and_torso": "Controlled torso posture for men; torso swaying and rapid head-turning for female hair-tossing (al-naash).",
-   "formation_and_space": "Two static or slowly advancing parallel rows of ~20 men facing each other across an open arena floor.",
-   "partnering": "Non-contact alignment in line; in UAE, men place hands around each other's waist within the row.",
-   "tempo_feel": "Steady martial cadence with explosive athletic bursts from central solo weapon spinners.",
-   "signature_moves": [
-    {
-     "name": "Bamboo Stick Nodding",
-     "description": "Synchronized up-and-down tilting of thin bamboo sticks matched exactly to head movements and drum beats."
-    },
-    {
-     "name": "Al-Naash (Hair Tossing)",
-     "description": "Side-to-side rhythmic whipping of long hair by women standing at the front of the line."
-    },
-    {
-     "name": "Camel Head Sway",
-     "description": "Forward-and-backward rock step in Omani tradition simulating the gait of a moving camel."
-    },
-    {
-     "name": "Weapon Twirling",
-     "description": "Solo performance in the center aisle involving throwing and catching dummy or real rifles and swords."
-    }
-   ],
-   "levels_and_jumps": "Ground-level rhythmic hopping and stepping; vertical high throws of prop rifles.",
-   "difficulty": "intermediate",
-   "what_to_avoid": "Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians."
-  },
   "episode_brief": {
    "title_hook": "The Battle Lines of Bamboo and Drum",
    "logline": "Step into the desert arena where facing rows of dancers turn tribal battle tactics into a soaring spectacle of poetry, drums, and hair-tossing grace.",
@@ -270,41 +233,12 @@
     "A solo performer leaps into the center, spinning a dummy rifle high into the air and catching it clean.",
     "Close up on elders leading vocal chants of Bedouin poetry passed down through generations."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master row alignment and basic foot hopping",
-     "drills": [
-      "Practice alternating weight from foot to foot in place.",
-      "Hold a light wooden dowel vertically at shoulder height.",
-      "Coordinate soft head nods with every downbeat."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Synchronize bamboo tilting and chanted poetry rhythm",
-     "drills": [
-      "Combine foot-hopping with rhythmic stick elevation.",
-      "Practice call-and-response chant cadence while maintaining posture.",
-      "Execute the Omani camel-sway forward and backward shift."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform central weapon trickery or al-naash dynamics",
-     "drills": [
-      "Practice vertical prop throws and hand-catches while stepping.",
-      "Master head-sweeping dynamics for al-naash hair tossing without losing balance."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Crisp white dishdashas aligned in neat parallel rows",
     "Thin bamboo sticks tilting in unison against the sky",
     "Swirling long hair moving side to side in al-naash",
     "Rifles turning in mid-air above beating drums"
    ],
-   "instructor_persona": "Dignified, precise cultural master emphasizing group unity, martial pride, and rhythmic synchronization.",
    "music_cue": "Heavy driving drum cadence with brass cymbals opening into a seven-tone melodic chant."
   },
   "connections": [
@@ -332,106 +266,24 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts.",
-    "standing_version": "Stand in line with support from a chair back or rail, performing gentle foot taps and low stick tilts.",
-    "tempo_and_range": "Reduce stick movement elevation to chest height; maintain a slow, steady pulse.",
-    "counts": "Count 1-2 up-nod, 3-4 down-nod.",
-    "avoid": [
-     "Rapid head shaking or forceful hair whipping",
-     "Weapon throwing",
-     "Sudden jumping between feet"
-    ]
-   },
-   "children": {
-    "game_version": "'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement.",
-    "duration_minutes": "15",
-    "counts": "Simple 4-count drum beat: 1-2 stick up, 3-4 stick down.",
-    "avoid": [
-     "Metal or heavy wooden props (use safe light foam/bamboo dowels)",
-     "Over-rotation of neck during hair tossing"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-16T20:17:04Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
- "performances": [
-  {
-   "youtube_id": "6O5GQjvpsOk",
-   "url": "https://www.youtube.com/watch?v=6O5GQjvpsOk",
-   "analysed_on": "2026-11-24",
-   "observation": {
-    "setting": "Public outdoor and indoor ceremonial spaces, likely official or festive events.",
-    "dancers": "Mixed group; men in lines, women in front of the men.",
-    "formation_and_space": "Men stand in two parallel lines facing each other; women stand in a line in front of the men.",
-    "posture": "Men stand upright with torso held straight; women stand upright with torso slightly leaning forward during hair flips.",
-    "footwork": "Men perform rhythmic, synchronized stepping in place or moving slightly forward; women's footwork is minimal or stationary.",
-    "arms_and_hands": "Men hold swords or bamboo sticks vertically or horizontally; women hold their hair or let it hang loose to flip it.",
-    "hips_and_torso": "Men's torsos are relatively still; women perform vigorous torso and head movements to flip their hair.",
-    "partnering": "None; the groups perform in parallel lines.",
-    "levels_jumps_turns": "Mostly standing level; no jumps or floor work observed.",
-    "costume_and_props": "Men wear traditional white thobes and headgear, holding swords or sticks; women wear traditional dresses and have long hair.",
-    "cannot_infer": "Specific footwork details are obscured by the long garments and camera angles; exact rhythmic precision is difficult to determine due to video editing.",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "flute"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "Men in two lines holding swords and moving in unison."
-     },
-     {
-      "start_s": 8,
-      "end_s": 13,
-      "what": "Women in front of the men performing synchronized hair flips."
-     },
-     {
-      "start_s": 18,
-      "end_s": 20,
-      "what": "Close-up of women flipping their hair to the beat."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Al-Razfa): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 3,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/al-ayyala.json"
  },
- "fingerprint": "7396200b7e73dae5",
- "updated": "2026-12-16"
+ "fingerprint": "48e8b6e93fd126a7",
+ "updated": "2026-12-22"
 }

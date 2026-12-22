@@ -1,6 +1,6 @@
 # Dhemsa — episode pack
 
-*Status: draft · built 2026-12-21 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the costume & setting section; two or more connections; teaching steps written out
 
@@ -297,7 +297,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'rm2uw5nGG0M', 'checked_by_vision_model': True, 'title': 'Dhemsa dance 2023 //gadhipabli Ganesh Puja visarjan//Maa thakurani band party ph-7008412892'}
+Hero video: {'youtube_id': 'rm2uw5nGG0M', 'checked_by_vision_model': True, 'title': 'Dhemsa dance 2023 //gadhipabli Ganesh Puja visarjan//Maa thakurani band party'}
 Images: 1 licensed — Government of Odisha / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: MISSING
 Motifs: Interlocked hands gripping waists and shoulders in continuous lines, Close-ups of the mahuri wind instrument played by the Mohuria, Traditional drums: dhol, tamak', and changu being struck in night light

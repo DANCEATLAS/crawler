@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ta-me",
  "name": "Tā Mē",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NU"
@@ -77,6 +77,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -99,16 +102,6 @@
    "notable_figures": "Not described in sources as specific to the dance, though many Niuean artists (e.g., Fuata Muta, Malakava Sisters) are noted for their contributions to Niuean music.",
    "regional_variants": "not described in sources",
    "lineage": "Part of the music and dance traditions of Polynesia, specifically Niue."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Seated posture for women facing the audience",
-    "Standing posture for men positioned behind the women",
-    "Gestural movements choreographed to match song lyrics"
-   ],
-   "rhythm": "Provided by the palau or nafa drum.",
-   "formation": "Group formation with women seated in front and men standing behind.",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -185,19 +178,6 @@
    "reference_recordings": [],
    "sound_description": "The music is characterized by group singing accompanied by the rhythmic beat of a wooden drum (palau) or modern stringed instruments like the guitar and ukulele."
   },
-  "movement_profile": {
-   "posture": "Women are seated; men are standing.",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Gestures are choreographed to match the words of the songs.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Women seated facing the audience, men standing behind them.",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "Two levels: seated (women) and standing (men).",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Seated Rhythm of Niue",
    "logline": "Discover Tā Mē, the Niuean song-dance that brings a community together through synchronized movement and song.",
@@ -209,123 +189,37 @@
     "How choreography mirrors the lyrics of the songs.",
     "The significance of the dance in modern Niuean life."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the formation and basic posture.",
-     "drills": [
-      "Practice seated posture while maintaining focus on the audience.",
-      "Practice standing posture behind a seated partner.",
-      "Learn the basic rhythmic beat of the palau."
-     ]
-    }
-   ],
    "visual_motifs": [
     "The selie tree wood used for the palau drum",
     "The seated formation of women",
     "The standing formation of men behind the women"
    ],
-   "instructor_persona": "A Niuean cultural practitioner or community leader.",
    "music_cue": "Traditional Niuean song with palau drum accompaniment."
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "The dance is already performed seated for women, making it accessible.",
-    "standing_version": "Not derivable yet.",
-    "tempo_and_range": "Not derivable yet.",
-    "counts": "Not derivable yet.",
-    "avoid": [
-     "Not derivable yet"
-    ]
-   },
-   "children": {
-    "game_version": "Not derivable yet.",
-    "duration_minutes": "Not derivable yet.",
-    "counts": "Not derivable yet.",
-    "avoid": [
-     "Not derivable yet"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-24T21:29:38Z",
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "MRkxkmk2mc0",
-   "url": "https://www.youtube.com/watch?v=MRkxkmk2mc0",
-   "analysed_on": "2026-12-15",
-   "observation": {
-    "setting": "stage performance in a theater with red curtains and backdrop",
-    "dancers": "large mixed group of adults, youth, and children, both men and women",
-    "formation_and_space": "tiered rows with women and children seated in front rows and men standing in rows behind them",
-    "posture": "seated upright or kneeling on the floor for women/children; standing upright with bent knees for men on the sides",
-    "footwork": "seated dancers do not use footwork; standing men on sides step and stamp in place",
-    "arms_and_hands": "synchronized hand and arm gestures, sweeping motions, clapping, and raising fists",
-    "hips_and_torso": "minimal torso movement, upper body sway with arm gestures",
-    "partnering": "none",
-    "levels_jumps_turns": "seated level, floor level, and standing level; occasional lower stance for men",
-    "costume_and_props": "matching patterned black-and-white tops and dresses, leaf skirts, leaf head garlands, and flower hair ornaments",
-    "cannot_infer": "exact footwork details of standing dancers due to camera angles and framing",
-    "music_heard": {
-     "instruments": [
-      "acoustic guitar"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 139,
-      "end_s": 142,
-      "what": "seated and standing dancers sweep arms outward in unison to the side with open palms"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 10,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 9,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/ta-me.json"
  },
- "fingerprint": "5fd36cc5272bc2c1",
- "updated": "2026-12-15"
+ "fingerprint": "3c3a6eb39ffb4fcf",
+ "updated": "2026-12-22"
 }

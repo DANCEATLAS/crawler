@@ -93,15 +93,10 @@
    "lineage": "The tende is a descendant of the domestic grain-crushing culture of the Tuareg. It exists alongside the imzad (one-string fiddle) tradition, though it occupies a different social niche, being more communal and less specialized."
   },
   "teaching": {
-   "basic_steps": [
-    "Gather in a communal circle around the female tende players",
-    "Engage in rhythmic hand-clapping to match the mortar-drum beat",
-    "Participate in call-and-response singing led by the lead woman",
-    "For camel riders, guide the animal in a slow, rhythmic circle around the musicians"
-   ],
    "rhythm": "Steady, percussive pulse driven by the mortar-drum",
    "formation": "Communal circle or gathering",
-   "level_notes": "Accessible to all; no specialized skill or professional training required."
+   "level_notes": "Accessible to all; no specialized skill or professional training required.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -194,17 +189,6 @@
     "The arrival of the camels: riders guiding their animals to 'dance' around the circle.",
     "A wide shot of a camel festival in the Aïr Mountains under the evening sun."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Pulse",
-     "goal": "Master the basic rhythmic clap",
-     "drills": [
-      "Listen to the tende beat",
-      "Syncopated hand-clapping with the group",
-      "Maintaining the rhythm during vocal responses"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The wooden mortar and pestles",
     "Water being splashed on goatskin",
@@ -250,8 +234,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 7,
+  "standard": "AR-2",
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -275,12 +259,16 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -297,6 +285,6 @@
   "polished": false,
   "file": "episodes/tende-niger.json"
  },
- "fingerprint": "86337904bcd6f048",
- "updated": "2026-12-21"
+ "fingerprint": "6b1d5ac298d07e26",
+ "updated": "2026-12-22"
 }

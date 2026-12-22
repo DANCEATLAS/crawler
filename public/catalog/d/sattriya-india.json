@@ -4,6 +4,7 @@
  "name": "Sattriya",
  "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "sattriya",
  "countries": [
   "IN"
  ],
@@ -104,6 +105,9 @@
   "sacred_note": "Historically maintained as a monastic devotional ritual of the Ekasarana Dharma; in traditional sattra prayer halls (namghar), it is danced exclusively facing the sacred Bhagavata Purana manuscript housed in the eastern Manikut chamber, rather than facing an idol.",
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -343,7 +347,7 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 6,
   "of": 6
  },
@@ -357,6 +361,6 @@
   "polished": false,
   "file": "episodes/sattriya-india.json"
  },
- "fingerprint": "d9a31dabeb66b64b",
- "updated": "2026-12-19"
+ "fingerprint": "a6d5fae50f89db38",
+ "updated": "2026-12-22"
 }

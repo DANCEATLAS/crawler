@@ -4,6 +4,7 @@
  "name": "Plena",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "plena",
  "countries": [
   "PR"
  ],
@@ -130,12 +131,10 @@
    "lineage": "Plena shares Afro-Puerto Rican roots with bomba, but diverged into couple dance and portable hand-drum ensembles that integrated Spanish melodic traits, Caribbean calypso-like rhythms, and Cuban musical textures. In the mid-twentieth century, Mon Rivera, Rafael Cortijo, and later Willie Colón fused plena structures with jazz-tinged brass, trombones, and modern salsa orchestration, influencing commercial Latin music and reggaeton collaborations."
   },
   "teaching": {
-   "basic_steps": [
-    "technique not described in sources"
-   ],
    "rhythm": "2/4 meter played on hand frame drums (panderetas) and güiro",
    "formation": "Couples dancing socially; historically dancing without holding onto one another, surrounded by singing and clapping observers",
-   "level_notes": "Social partner dance emphasizing synchronization with the 2/4 beat and responding to call-and-response vocal choruses"
+   "level_notes": "Social partner dance emphasizing synchronization with the 2/4 beat and responding to call-and-response vocal choruses",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -291,35 +290,6 @@
     "The migration to San Juan and the recording studios of the 1930s where Manuel Jiménez 'El Canario' brought the sung newspaper to the airwaves.",
     "A modern holiday street gathering or civic demonstration where couples dance freely to the interlocking rhythms of the three panderetas."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Rhythmic Grounding",
-     "goal": "Internalize the 2/4 meter and identify the three pandereta drum voices alongside the güiro",
-     "drills": [
-      "Clap on the accented beats of the 2/4 frame drum rhythm",
-      "Distinguish the steady low thud of the seguidor from the high accents of the requinto",
-      "Sing call-and-response refrains while maintaining a steady two-count step"
-     ]
-    },
-    {
-     "level": "Partner Spatial Awareness",
-     "goal": "Execute couple placement in open spacing without physical contact as historically performed",
-     "drills": [
-      "Face partner across open floor maintaining visual connection in 2/4 time",
-      "Coordinate step-and-touch transitions across simple forward and backward orientations",
-      "Incorporate spontaneous partner rotation while matching the antiphonal chorus"
-     ]
-    },
-    {
-     "level": "Communal Integration",
-     "goal": "Participate in an open-circle plena gathering with handclapping and responsive dancing",
-     "drills": [
-      "Step into and out of an interactive dance circle following chorus cues",
-      "Execute syncopated weight changes responding to requinto improvisations without breaking partner alignment",
-      "Lead a social chorus line responding to an improvising soloist"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Trio of goatskin panderetas showing different diameters held in hand without jingles",
     "Notched wooden güiro scraped with a metal or wood pick",
@@ -374,12 +344,24 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Gyrlsense - Bomba y Plena with Brendaliz Cepeda",
+    "url": "https://archive.org/details/Gyrlsense_-_Bomba_y_Plena_with_Brendaliz_Cepeda",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "on this episode we dive into the vibrant culture and history of the dance Bomba y Plena as explained by Brendaliz Cepeda and her husband.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-21T19:50:35Z",
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -399,8 +381,12 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -413,6 +399,6 @@
   "polished": false,
   "file": "episodes/plena-pr.json"
  },
- "fingerprint": "97da51acc60a26e5",
- "updated": "2026-12-21"
+ "fingerprint": "84f13afebba97fac",
+ "updated": "2026-12-22"
 }

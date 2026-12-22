@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "jig-ireland",
  "name": "Jig",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "jig",
  "countries": [
   "IE"
  ],
@@ -109,14 +110,6 @@
     "title": "BEGINNER SOFT SHOE JIG: Tyler Teaches STEP 1 〡 Learn Irish Dance Tricks & Steps",
     "channel": "Tyler Schwartz Dance",
     "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "I've never thought I could dance anything like this. Thank you, Tyler, you're a great teacher!",
-     "Hi Tyler, i came across this video because I really want to try Irish dance ( again) but in my own pace. I stopped my lessons because I was getting pain in my S",
-     "Thank you for your tutorial!! My friend and I learned so much"
-    ],
     "lesson_status": "in_review"
    },
    {
@@ -124,13 +117,6 @@
     "title": "Learn Your First Irish Dance Jig: START HERE!",
     "channel": "Tyler Schwartz Dance",
     "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Thank you so much. This is a great tutorial video for an absolute beginner/ novice. ❤️",
-     "Thank you so much!"
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -373,12 +359,15 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
+  "standard": "AR-2",
+  "have": 14,
   "of": 15,
-  "via": {
-   "study_video": "performance"
-  }
+  "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ]
  },
  "performances": [
   {
@@ -445,6 +434,6 @@
   "polished": false,
   "file": "episodes/jig-ireland.json"
  },
- "fingerprint": "d8cf149159e90675",
- "updated": "2026-12-19"
+ "fingerprint": "b6cd88ddb84c24b4",
+ "updated": "2026-12-22"
 }

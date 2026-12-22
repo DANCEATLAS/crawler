@@ -49,14 +49,14 @@
    {
     "youtube_id": "hwPkTJfP53E",
     "role": "rendition",
-    "title": "பறை எங்கள் உயிர்மூச்சு #folk#dance #thappattam #9488031835",
+    "title": "பறை எங்கள் உயிர்மூச்சு #folk#dance #thappattam #",
     "channel": "Athirvugal Channel",
     "hd": true
    },
    {
     "youtube_id": "ZE0e0XesTF0",
     "role": "rendition",
-    "title": "#மரண அடி மாஸ் #தப்பாட்டம் #thappattam #dance #steps ☎️9443293223 #drums #tamil #culture #paraiyattam",
+    "title": "#மரண அடி மாஸ் #தப்பாட்டம் #thappattam #dance #steps #drums #tamil #culture #paraiyattam",
     "channel": "Tamilnadu & Puducherry Cultural Academy",
     "hd": true
    },
@@ -409,18 +409,21 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -488,6 +491,6 @@
   "polished": false,
   "file": "episodes/parai-attam.json"
  },
- "fingerprint": "36ca359c0dcb627c",
- "updated": "2026-12-15"
+ "fingerprint": "d4813abc462c72d1",
+ "updated": "2026-12-22"
 }

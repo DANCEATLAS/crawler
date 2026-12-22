@@ -1,6 +1,6 @@
 # Chhau — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -8,7 +8,7 @@
 **Instructor:** A commanding guru grounded in traditional martial techniques and storytelling.
 **Say it:** Chhau, Chhou, Chho, Chhaau, Chau
 
-## Episode 1 · Meet Chhau · 9 min
+## Episode 1 · Meet Chhau · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Masks, Martial Might, and Mythic Battles
@@ -78,14 +78,10 @@ NARRATION: Chhau is parent of Paika: Paika martial practices served as historica
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Khel (mock combat martial stances)
-NARRATION: Chalis (stylized animal walking gaits)
-NARRATION: Count it: count the rhythmic folk meter bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Chhau is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover Eastern India's Chhau dance—a high-energy fusion of martial combat, village folklore, and epic drama.
@@ -93,226 +89,7 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master foundational martial stances and basic chalis gaits. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master foundational martial stances and basic chalis gaits..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A commanding guru grounded in traditional martial techniques and storytelling.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, dynamic stance blending virile martial readiness (Tandava) with fluid bodily curves (Lasya).
-NARRATION: Stylized mock combat gestures holding weapons or symbolic poses depicting mythological characters.
-NARRATION: Highly active torso rotations supporting dramatic jumps, turns, and acrobatic combat maneuvers.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the rhythmic folk meter bar out loud, then in pairs of bars. The meter is rhythmic folk meter.
-NARRATION: Rhythm pattern: Driving drum rhythms punctuated by kettle drum strikes.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Khel (mock combat martial stances)
-NARRATION: Step 2: Chalis (stylized animal walking gaits)
-NARRATION: Footwork from the sources: Extensive ground gaits, wide martial stances, leaps, and animal-like walking steps.
-NARRATION: Drill: Wide combat stance holding posture.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Topkas (bird-inspired leaps and steps)
-NARRATION: Step 4: Uflis (gestural steps based on domestic village chores)
-NARRATION: Drill: Basic stylized walking steps (chalis).
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid modern superficial footwork; maintain authentic martial stances and specific stylized gaits.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer).
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the rhythmic folk meter bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master foundational martial stances and basic chalis gaits..
-NARRATION: Chhau is performed as a central feature of regional spring celebrations, notably the Chaitra Parva festival held around mid-March to mark the end of the old agricultural cycle and the start of the new one.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Integrate bird gaits (topkas) and domestic chore gestures (uflis). · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate bird gaits (topkas) and domestic chore gestures (uflis)..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A commanding guru grounded in traditional martial techniques and storytelling.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, dynamic stance blending virile martial readiness (Tandava) with fluid bodily curves (Lasya).
-NARRATION: Stylized mock combat gestures holding weapons or symbolic poses depicting mythological characters.
-NARRATION: Highly active torso rotations supporting dramatic jumps, turns, and acrobatic combat maneuvers.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the rhythmic folk meter bar out loud, then in pairs of bars. The meter is rhythmic folk meter.
-NARRATION: Rhythm pattern: Driving drum rhythms punctuated by kettle drum strikes.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Khel (mock combat martial stances)
-NARRATION: Step 2: Chalis (stylized animal walking gaits)
-NARRATION: Drill: Topka leap transitions.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Topkas (bird-inspired leaps and steps)
-NARRATION: Step 4: Uflis (gestural steps based on domestic village chores)
-NARRATION: Khel: Mock combat techniques derived from traditional martial arts.
-NARRATION: Chalis: Stylized gaits imitating animal movements.
-NARRATION: Drill: Ufli gestural sequences.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid modern superficial footwork; maintain authentic martial stances and specific stylized gaits.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer).
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the rhythmic folk meter bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in an open circular arena (akhada or asar).
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate bird gaits (topkas) and domestic chore gestures (uflis)..
-NARRATION: Ashutosh Bhattacharyya (1909–1984), a Bengali folklorist and scholar, played a crucial historical role in documenting and introducing Purulia Chhau to international audiences beginning in the 1960s.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform full mock-combat sequences (khel) while masked. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full mock-combat sequences (khel) while masked..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A commanding guru grounded in traditional martial techniques and storytelling.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, dynamic stance blending virile martial readiness (Tandava) with fluid bodily curves (Lasya).
-NARRATION: Stylized mock combat gestures holding weapons or symbolic poses depicting mythological characters.
-NARRATION: Highly active torso rotations supporting dramatic jumps, turns, and acrobatic combat maneuvers.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the rhythmic folk meter bar out loud, then in pairs of bars. The meter is rhythmic folk meter.
-NARRATION: Rhythm pattern: Driving drum rhythms punctuated by kettle drum strikes.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Topkas (bird-inspired leaps and steps)
-NARRATION: Step 2: Uflis (gestural steps based on domestic village chores)
-NARRATION: Drill: Masked spatial orientation drills.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Topkas: Stylized bird gaits and leaps.
-NARRATION: Uflis: Movements modeled on the daily domestic chores of village housewives.
-NARRATION: Drill: Full acrobatic combat sequence execution.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the rhythmic folk meter bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid modern superficial footwork; maintain authentic martial stances and specific stylized gaits.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer).
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters. · For children: Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer). (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the rhythmic folk meter bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in an open circular arena (akhada or asar).
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full mock-combat sequences (khel) while masked..
-NARRATION: The transmission of Chhau dance, music, and mask-making was traditionally oral, passed down within traditional artist families and local village communities.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

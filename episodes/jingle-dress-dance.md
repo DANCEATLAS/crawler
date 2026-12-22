@@ -1,6 +1,6 @@
 # Jingle Dress Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-21 · judge 9.6 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.6 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; two or more connections
 

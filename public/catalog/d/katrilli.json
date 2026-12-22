@@ -296,8 +296,8 @@
   "qc_score": 9.5
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -305,13 +305,14 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -373,6 +374,6 @@
   "polished": false,
   "file": "episodes/katrilli.json"
  },
- "fingerprint": "fbbf6565fa064445",
- "updated": "2026-12-21"
+ "fingerprint": "fe04bc230be4367b",
+ "updated": "2026-12-22"
 }

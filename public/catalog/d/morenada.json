@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "morenada",
  "name": "Morenada",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BO"
@@ -112,36 +112,15 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-10T19:15:14Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "TaJu-6r8a2s",
-    "title": "TEMA: DANZA MORENADA PASOS BÁSICOS 1. 2 Y 3",
-    "channel": "alex chuquivilca",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "vgXxCLErxec",
-    "title": "Tutorial de Morenada",
-    "channel": "Jose H Caritas M",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "samba",
    "bossa-nova",
@@ -150,16 +129,6 @@
   ]
  },
  "profile": {
-  "teaching": {
-   "basic_steps": [
-    "Processional heavy step forward",
-    "Synchronized turn of the wooden matraca ratchet",
-    "Rhythmic swaying of barrel skirt costume"
-   ],
-   "rhythm": "Heavy, slow duple processional march rhythm",
-   "formation": "Linear rows in large processional fraternities (comparsas)",
-   "level_notes": "Requires physical endurance to carry heavy decorative costumes while maintaining rhythmic march tempo."
-  },
   "claims": [
    {
     "text": "The Morenada was declared Cultural Heritage of Bolivia in 2011 through Law No. 135.",
@@ -282,24 +251,6 @@
    "reference_recordings": [],
    "sound_description": "A booming Andean brass band playing a slow 2/4 march rhythm under continuous, sharp clacking from hundreds of wooden matracas spun by dancers."
   },
-  "movement_profile": {
-   "posture": "Upright, rigid torso carrying heavy shoulder and chest costumes.",
-   "footwork": "Slow, heavy cadenced stepping, shuffling forward in marching cadence.",
-   "arms_and_hands": "One or both hands holding and rhythmically spinning a wooden matraca.",
-   "hips_and_torso": "Swaying from side to side under heavy barrel-shaped skirts.",
-   "formation_and_space": "Massive parallel lines moving along designated urban parade routes.",
-   "partnering": "Non-partnered processional group formation.",
-   "tempo_feel": "Deliberate, heavy, grounded march feel.",
-   "signature_moves": [
-    {
-     "name": "Matraca spin",
-     "description": "Rhythmic mechanical rotation of a wooden hand-held ratchet synchronized with the brass bass drum beat."
-    }
-   ],
-   "levels_and_jumps": "Strictly grounded level without jumps due to costume weight.",
-   "difficulty": "intermediate",
-   "what_to_avoid": "Avoid rapid turnarounds or sudden stops that could cause loss of balance under heavy costume weight."
-  },
   "episode_brief": {
    "title_hook": "Rattles, Brass, and Silver: The Heavy March of the Morenada",
    "logline": "Discover how colonial history, Afro-Andean memory, and vibrant devotion meet in one of South America's most iconic processional dances.",
@@ -310,30 +261,11 @@
     "Exploring the regional spread across La Paz, Puno, and global diaspora cities.",
     "Closing with thousands of dancers marching in unison for National Morenada Day."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic processional march step",
-     "drills": [
-      "Counted duple step forward",
-      "Side-to-side torso weight transfer"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate hand matraca rotation with footwork",
-     "drills": [
-      "Matraca spin on beat 1",
-      "Synchronized march and ratchet turn in line"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Intricately carved wooden matracas turning",
     "Glittering sequin capes and dark masks with protruding tongues",
     "Massive processional blocks moving through city streets"
    ],
-   "instructor_persona": "A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano.",
    "music_cue": "A resonant brass band fanfare leading into a steady 2/4 Morenada processional beat."
   },
   "connections": [
@@ -346,28 +278,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo.",
-    "standing_version": "Perform gentle slow march steps without heavy costume weight.",
-    "tempo_and_range": "Slower march tempo with small steps.",
-    "counts": "1, 2, step, step",
-    "avoid": [
-     "Carrying heavy costumes",
-     "Abrupt turns"
-    ]
-   },
-   "children": {
-    "game_version": "Follow-the-leader processional march where children spin lightweight toy ratchets in beat.",
-    "duration_minutes": "15",
-    "counts": "1, 2, march, march",
-    "avoid": [
-     "Heavy masks",
-     "Long parade routes"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:MORENADA ORURO.webm",
@@ -394,9 +304,9 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
    {
     "key": "story",
@@ -409,303 +319,16 @@
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "TaJu-6r8a2s",
-   "url": "https://www.youtube.com/watch?v=TaJu-6r8a2s",
-   "title": "TEMA: DANZA MORENADA PASOS BÁSICOS 1. 2 Y 3",
-   "channel": "alex chuquivilca",
-   "analysed_on": "2026-12-14",
-   "level": "beginner",
-   "language": "Spanish",
-   "counting_scheme": "1-2-3-4 / 1-2-3-4-5-6",
-   "parts": [
-    {
-     "t": "1:03",
-     "seconds": 63,
-     "segment": "intro",
-     "note": "Teacher greets students and introduces the dance class for 4th year secondary."
-    },
-    {
-     "t": "1:27",
-     "seconds": 87,
-     "segment": "warmup",
-     "note": "Teacher advises on warming up for 5 to 10 minutes before dancing."
-    },
-    {
-     "t": "1:52",
-     "seconds": 112,
-     "segment": "breakdown",
-     "note": "Teacher introduces and breaks down step 1 with counts and turns."
-    },
-    {
-     "t": "3:38",
-     "seconds": 218,
-     "segment": "breakdown",
-     "note": "Teacher introduces and breaks down step 2 with crossing and backing movements."
-    },
-    {
-     "t": "7:07",
-     "seconds": 427,
-     "segment": "breakdown",
-     "note": "Teacher introduces and breaks down step 3 with front, middle, and back movements."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Paso 1",
-     "counts": "1-2-3-4",
-     "description": "Lateral steps and turns."
-    },
-    {
-     "name": "Paso 2",
-     "counts": "1-2-3-4-5-6",
-     "description": "Crossing steps forward and backward."
-    },
-    {
-     "name": "Paso 3",
-     "counts": "1-2-3",
-     "description": "Steps moving forward, to the middle, and backward."
-    }
-   ],
-   "cues": [
-    "¡Preparados!",
-    "Vuelta",
-    "Adelante, al medio, atnás"
-   ],
-   "safety": [
-    "Do a warm-up of 5 to 10 minutes before doing any physical exertion."
-   ],
-   "teacher_style": "The teacher instructs in a classroom setting using spoken explanations and counts while demonstrating the movements. He breaks down the dance into specific numbered steps for men and women.",
-   "distinctive_method": "Separates the practice instructions and gender roles for men and women within the same basic steps.",
-   "what_works": [
-    "Clear step-by-step numbering and repetition of counts"
-   ],
-   "what_hinders": [
-    "Limited camera angles and occluded footwork during turns"
-   ],
-   "evidence": [
-    {
-     "start_s": 150,
-     "end_s": 170,
-     "topic": "teaching",
-     "observation": "Teacher stands in front of the camera talking and gesturing to introduce step 1",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact foot placement",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "vgXxCLErxec",
-   "url": "https://www.youtube.com/watch?v=vgXxCLErxec",
-   "title": "Tutorial de Morenada",
-   "channel": "Jose H Caritas M",
-   "analysed_on": "2026-12-15",
-   "level": "beginner",
-   "language": "Spanish",
-   "counting_scheme": "the teacher does not use a standard count, but rather descri",
-   "parts": [
-    {
-     "t": "0:17",
-     "seconds": 17,
-     "segment": "breakdown",
-     "note": "Paso 1: Paso Basico"
-    },
-    {
-     "t": "1:16",
-     "seconds": 76,
-     "segment": "breakdown",
-     "note": "Paso 2: Laterales"
-    },
-    {
-     "t": "2:24",
-     "seconds": 144,
-     "segment": "breakdown",
-     "note": "Paso 3: Huevito"
-    },
-    {
-     "t": "3:52",
-     "seconds": 232,
-     "segment": "breakdown",
-     "note": "Paso 4: Patadas Laterales"
-    },
-    {
-     "t": "4:51",
-     "seconds": 291,
-     "segment": "breakdown",
-     "note": "Paso 5: Quebrado Lateral"
-    },
-    {
-     "t": "6:57",
-     "seconds": 417,
-     "segment": "music_practice",
-     "note": "Primera Secuencia"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Paso Basico",
-     "description": "Levantamientos de derecha e izquierda con un pequeño balanceo del cuerpo."
-    },
-    {
-     "name": "Laterales",
-     "description": "Balanceo con un pequeño giro cambiando de posicion."
-    },
-    {
-     "name": "Huevito",
-     "description": "Cruce con el pie derecho sobre el izquierdo y viceversa."
-    },
-    {
-     "name": "Patadas Laterales",
-     "description": "Cruce por delante, avance y patada lateral."
-    },
-    {
-     "name": "Quebrado Lateral",
-     "description": "Quebro con la pierna derecha, paso, abro y cierro con la izquierda."
-    }
-   ],
-   "cues": [
-    "derecha izquierda",
-    "derecha izquierda derecha izquierda",
-    "cruce con el pie derecho",
-    "pie izquierdo cruza por delante",
-    "pie derecho pasa a la posicion de atras",
-    "pie izquierdo en paralelo del derecho"
-   ],
-   "images": [
-    "pequeño balanceo del cuerpo",
-    "pequeño giro"
-   ],
-   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement. He demonstrates the steps from both front and back angles to ensure the viewer can follow along easily.",
-   "distinctive_method": "The teacher uses a sequence-based approach, where he teaches individual steps first and then combines them into a full sequence.",
-   "what_works": [
-    "The teacher breaks down each step clearly and demonstrates it from multiple angles.",
-    "The use of visual aids and clear verbal instructions makes the steps easy to follow."
-   ],
-   "what_hinders": [
-    "The lack of a standard counting scheme might make it difficult for some learners to keep time with the music."
-   ],
-   "evidence": [
-    {
-     "start_s": 17,
-     "end_s": 25,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the basic step by lifting his feet and swaying his body.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 116,
-     "end_s": 125,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the lateral step by swaying and turning.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 224,
-     "end_s": 235,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the 'huevito' step by crossing his feet.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 352,
-     "end_s": 365,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the lateral kick step.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 451,
-     "end_s": 465,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the 'quebrado lateral' step.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "i0ZmI6qmbBI",
-   "url": "https://www.youtube.com/watch?v=i0ZmI6qmbBI",
-   "analysed_on": "2026-11-30",
-   "observation": {
-    "setting": "indoor stage or hall with a live band and lighting rigs in the background",
-    "dancers": "one male dancer and four female dancers in the foreground",
-    "formation_and_space": "group formation with the male dancer in the center and female dancers moving in a semi-circle or line around him",
-    "posture": "upright torso with soft knees, stepping dynamically on the beats",
-    "footwork": "lively stepping and marching pattern matching the rhythm, rapid steps that cannot be fully detailed due to frame rate",
-    "arms_and_hands": "arms bent at the elbows, holding objects or moving gracefully with the body rhythm",
-    "hips_and_torso": "minimal torso isolation, maintaining upright carriage while shifting weight",
-    "partnering": "solo and group choreography without direct physical partnering or holds",
-    "levels_jumps_turns": "upright level throughout with rhythmic steps and occasional turns",
-    "costume_and_props": "male dancer wears a poncho, hat, and a large barrel-like costume piece; female dancers wear colourful dresses with ruffled skirts, hats with feathers, and boots",
-    "cannot_infer": "fast footwork details and exact weight transfer subtleties are obscured by resolution and camera motion",
-    "music_heard": {
-     "instruments": [
-      "brass",
-      "percussion",
-      "drums"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 50,
-      "end_s": 65,
-      "what": "Dancers enter the stage from the sides, stepping lively in formation with skirts flaring"
-     },
-     {
-      "start_s": 105,
-      "end_s": 120,
-      "what": "Male dancer in barrel costume leads the center while female dancers circle around him"
-     },
-     {
-      "start_s": 210,
-      "end_s": 225,
-      "what": "Dancers execute synchronized steps with feather-headdress performers entering the scene"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 9,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/morenada.json"
  },
- "fingerprint": "310577318a23d3b8",
- "updated": "2026-12-15"
+ "fingerprint": "13ff1b383a54004e",
+ "updated": "2026-12-22"
 }

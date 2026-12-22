@@ -192,8 +192,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -209,6 +209,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -218,8 +222,7 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -282,6 +285,6 @@
   "polished": false,
   "file": "episodes/vikivaki.json"
  },
- "fingerprint": "e5c79ce65278568e",
- "updated": "2026-11-29"
+ "fingerprint": "1720843fa8f63711",
+ "updated": "2026-12-22"
 }

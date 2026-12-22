@@ -110,14 +110,10 @@
    "lineage": "Subclass of Korean dance and a type of jeongjae court dance."
   },
   "teaching": {
-   "basic_steps": [
-    "Move in two groups around the central vase of peonies",
-    "Pick a peony from the vase one by one",
-    "Execute calm movements"
-   ],
    "rhythm": "not described in sources",
    "formation": "Two divided groups moving around a central vase",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -206,32 +202,6 @@
     "Witness the individual plucking of peonies in calm, measured movements.",
     "Incorporate the vocal verses of the Changsa accompanying song."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Walk in two groups around a central marker",
-     "drills": [
-      "Form two groups",
-      "Circle a central point calmly"
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Practice the gesture of picking a flower",
-     "drills": [
-      "Reach and gently grasp a prop flower",
-      "Transition into a calm movement sequence"
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Integrate group movement with song accompaniment",
-     "drills": [
-      "Move in sync with Changsa vocal verses",
-      "Maintain calm courtly posture"
-     ]
-    }
-   ],
    "visual_motifs": [
     "A large vase of peonies",
     "Two groups of dancers in court formation",
@@ -279,8 +249,8 @@
   "qc_score": 8.8
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -292,15 +262,22 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -358,6 +335,6 @@
   "polished": false,
   "file": "episodes/gainjeonmokdan.json"
  },
- "fingerprint": "90cb9ec80cbe3782",
- "updated": "2026-12-17"
+ "fingerprint": "535c7c152e5b45a2",
+ "updated": "2026-12-22"
 }

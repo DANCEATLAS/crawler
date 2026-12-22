@@ -285,20 +285,23 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -357,6 +360,6 @@
   "polished": false,
   "file": "episodes/chunaengjeon.json"
  },
- "fingerprint": "efd4ab8e8570dc05",
- "updated": "2026-12-11"
+ "fingerprint": "ed42eb6c6b20b50f",
+ "updated": "2026-12-22"
 }

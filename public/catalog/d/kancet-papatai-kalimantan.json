@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "kancet-papatai-kalimantan",
  "name": "Kancet Papatai",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "kancet-papatai",
  "countries": [
   "ID"
  ],
@@ -109,6 +110,9 @@
   "sacred_note": "The dance incorporates an heirloom Dayak sword that is considered a sacred item containing supernatural powers.",
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "unread"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -131,17 +135,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "not described in sources"
-  },
-  "teaching": {
-   "basic_steps": [
-    "Low combat crouch holding kelembit shield forward",
-    "Nimble leaping footwork shifting spatial direction",
-    "Defensive shield block paired with forward sword thrust",
-    "Vocal cry execution during high-energy agility attack"
-   ],
-   "rhythm": "Plucked rhythmic melodic cycles from the sapeh lute",
-   "formation": "Solo male dancer (or paired combatants), often juxtaposed with female dancers performing Kancet Ledo or Kancet Lasan",
-   "level_notes": "Requires physical agility, core balance, and coordination while carrying combat props."
   },
   "claims": [
    {
@@ -268,28 +261,6 @@
    "reference_recordings": [],
    "sound_description": "The acoustic signature consists exclusively of the plucked notes of the sapeh traditional lute, over which Sak Paku songs and sharp vocal cries from the warrior dancer echo."
   },
-  "movement_profile": {
-   "posture": "Low, agile combat stance ready to spring or crouch instantly",
-   "footwork": "Nimble, energetic shifts, crouches, and fast footwork simulating battle engagement",
-   "arms_and_hands": "One hand grips the kelembit wooden shield for defense; the other hand manipulates the Dayak sword in striking and parrying motions",
-   "hips_and_torso": "Dynamic dynamic torso movements facilitating swift direction changes during simulated combat",
-   "formation_and_space": "Solo or dynamic paired combat path moving freely across the stage or ground",
-   "partnering": "Simulated combat duel or solo demonstration, often accompanied alongside Kancet Ledo or Kancet Lasan female dancers",
-   "tempo_feel": "Fast, nimble, and dynamic",
-   "signature_moves": [
-    {
-     "name": "Kelembit Shield Parry",
-     "description": "Defensive forward positioning of the carved wooden shield while maneuvering footwork"
-    },
-    {
-     "name": "Ajai Combat Leap",
-     "description": "Agile, nimble jump accompanied by a warrior vocal cry simulating an strike"
-    }
-   ],
-   "levels_and_jumps": "Frequent changes between low crouching postures and high agile bounds",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid careless handling of authentic props or treating the sacred heirloom mandau sword lightly."
-  },
   "episode_brief": {
    "title_hook": "The Warrior's Shield: Dayak Kenyah Kancet Papatai",
    "logline": "Step into the rainforests of East Kalimantan to witness the high-agility Kancet Papatai, where Dayak Kenyah dancers wield carved wooden shields and ancestral swords to tell the story of a hero earning the title Ajai.",
@@ -300,39 +271,12 @@
     "A demonstration of defensive parries with the kelembit shield matched against mandau sword strikes.",
     "Contrast shot introducing the gentle, hornbill-inspired movements of the accompanying female Kancet Ledo dance."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the dynamic combat crouch and balance",
-     "drills": [
-      "Practice holding a low crouch while maintaining forward spatial awareness",
-      "Basic weight shifts left to right in a defensive stance"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Coordinate shield positioning with footwork shifts",
-     "drills": [
-      "Step and turn while holding shield position forward",
-      "Integrate sharp directional springs from low to mid level"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Execute high-agility leaps and sword work with vocal cries",
-     "drills": [
-      "Full simulated combat sequence incorporating jumping bounds and vocal shouts",
-      "Synchronizing rapid footwork precisely to sapeh lute rhythms"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Carved wooden kelembit shield featuring classic Dayak artwork",
     "Bark armor and traditional warrior tattoo designs",
     "Plucked strings of the wooden sapeh lute",
     "High, energetic bounds and combat crouches"
    ],
-   "instructor_persona": "An energetic cultural historian and traditional practitioner grounded in Dayak martial heritage and artistic history.",
    "music_cue": "Plucked single-instrument sapeh lute melody with vocal Sak Paku calls."
   },
   "connections": [
@@ -355,61 +299,24 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform arm movements holding lightweight prop shield and upper-body defensive blocks while seated.",
-    "standing_version": "Execute gentle foot taps and low stance shifts without fast jumping or deep crouching.",
-    "tempo_and_range": "Slower tempo, focusing on upper-body shield position and sword arm gestures within comfortable range.",
-    "counts": "1-2 shield block, 3-4 gentle arm strike, repeating in steady tempo",
-    "avoid": [
-     "Jumping bounds",
-     "Deep crouching squats",
-     "Rapid direction changes"
-    ]
-   },
-   "children": {
-    "game_version": "Warrior Tag: Children practice crouching behind safe foam shields and stepping nimbly to the pluck of the sapeh.",
-    "duration_minutes": "15",
-    "counts": "1-2 crouch, 3-4 jump forward, 5-6 shield up, 7-8 shout cry",
-    "avoid": [
-     "Using real or heavy wooden props",
-     "Sharp movements that risk tripping"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-18T17:01:19Z",
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 6,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/kancet-papatai-kalimantan.json"
  },
- "fingerprint": "c85af70f9208b36e",
- "updated": "2026-12-18"
+ "fingerprint": "91ac2043d5a6a836",
+ "updated": "2026-12-22"
 }

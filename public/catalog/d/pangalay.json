@@ -117,10 +117,6 @@
     "title": "PANGALAY DANCE TUTORIAL ",
     "channel": "Lheanne Genilan",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -128,10 +124,6 @@
     "title": "Pangalay Tanay West Senior High 10 16, 2017 I Pangalay Step Tutorial I P.E. 12 I DARWIN RAMOS VLOGS",
     "channel": "DARWIN RAMOS VLOGS",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -139,10 +131,6 @@
     "title": "Pangalay Steps Tutorial I DARWIN RAMOS VLOGS",
     "channel": "DARWIN RAMOS VLOGS",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -150,10 +138,6 @@
     "title": "Pangalay Dance tutorial",
     "channel": "DARWIN RAMOS VLOGS 2.0",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -175,16 +159,10 @@
    "lineage": "Pangalay is part of the Philippine folk dance tradition, related to the Sama-Bajau dances Umaral/Igal and influenced by pre-Islamic and Buddhist cultural concepts. It shares movement similarities with classical Balinese and Thai dances and Malay martial arts (silat)."
   },
   "teaching": {
-   "basic_steps": [
-    "Attach brass fingernail extensions (janggay) to fingers",
-    "Stand with relaxed shoulders and arms at sides",
-    "Begin slow, fluid shoulder and elbow movements",
-    "Articulate wrists and fingers with fluttering motions",
-    "Incorporate sideways hip swaying for Pakiring variant"
-   ],
    "rhythm": "Not described in sources",
    "formation": "Performed solo or in groups; male and female dancers may perform separately or together (Pangiluk)",
-   "level_notes": "Requires dexterity and flexibility in shoulders, elbows, wrists; beginners should focus on slow, controlled arm and hand movements"
+   "level_notes": "Requires dexterity and flexibility in shoulders, elbows, wrists; beginners should focus on slow, controlled arm and hand movements",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -357,35 +335,6 @@
     "Interview with a cultural expert or dancer from the Tambuli Cultural Dance Troupe",
     "Closing with a festive wedding performance"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master basic arm and hand movements with janggay",
-     "drills": [
-      "Practice slow wrist rotations",
-      "Flutter fingers with brass extensions",
-      "Coordinate shoulder rolls with elbow bends"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate fluid transitions and hip swaying (Pakiring)",
-     "drills": [
-      "Combine shoulder waves with finger fluttering",
-      "Add sideways hip sway (kiring-kiring)",
-      "Practice sequences with slow tempo changes"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform Pangiluk with partner and incorporate martial-inspired movements",
-     "drills": [
-      "Synchronize movements with partner",
-      "Add Pangasik martial arm gestures",
-      "Maintain fluidity under faster tempos"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Close-ups of brass fingernails",
     "Flowing arm waves",
@@ -435,12 +384,13 @@
   "qc_score": 9.35
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -811,6 +761,6 @@
   "polished": false,
   "file": "episodes/pangalay.json"
  },
- "fingerprint": "5468e7c560130f84",
- "updated": "2026-12-20"
+ "fingerprint": "0cd4b36d18598ddc",
+ "updated": "2026-12-22"
 }

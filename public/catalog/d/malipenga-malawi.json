@@ -4,6 +4,7 @@
  "name": "Malipenga",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "malipenga",
  "countries": [
   "MW"
  ],
@@ -90,14 +91,10 @@
    "lineage": "The dance is a direct descendant of British military parade traditions introduced during the First World War, adapted by the Tonga people of Malawi."
   },
   "teaching": {
-   "basic_steps": [
-    "Formation of the boma (marching group)",
-    "Synchronized military-style marching",
-    "Rhythmic movement in response to the lipenga horns"
-   ],
    "rhythm": "Marching meter (likely 2/4 or 4/4)",
    "formation": "Military-style ranks and files",
-   "level_notes": "Requires high group synchronization and the ability to maintain rhythm while marching."
+   "level_notes": "Requires high group synchronization and the ability to maintain rhythm while marching.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -200,35 +197,6 @@
     "The competition: Two bomas face off at the August festival, trying to out-march and out-play each other.",
     "The soundscape: A breakdown of how the drums and horns lock together to create the marching rhythm."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the basic march",
-     "drills": [
-      "Maintain upright military posture while standing",
-      "Step in time to a steady drum pulse",
-      "Execute a basic forward march in a straight line"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Group synchronization",
-     "drills": [
-      "March in a rank of four, keeping shoulders aligned",
-      "Perform a synchronized turn on a drum cue",
-      "Maintain spacing while moving across the boma"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Musical integration",
-     "drills": [
-      "Coordinate marching steps with the melody of the lipenga",
-      "Execute a 'halt' and 'salute' formation",
-      "Lead a formation change as a 'boma officer'"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The handmade singing horns",
     "Dust rising from synchronized marching feet",
@@ -285,8 +253,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
+  "standard": "AR-2",
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -310,8 +278,12 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -324,6 +296,6 @@
   "polished": false,
   "file": "episodes/malipenga-malawi.json"
  },
- "fingerprint": "9d0cf969e07ce749",
- "updated": "2026-12-20"
+ "fingerprint": "74c370564944034c",
+ "updated": "2026-12-22"
 }

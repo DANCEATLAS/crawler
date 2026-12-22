@@ -1,6 +1,6 @@
 # Adana — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-22 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
 
@@ -67,8 +67,8 @@ MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Balancing in a half-circle formation while holding shoulders.
-NARRATION: Transitioning to holding hands as the tempo increases.
+NARRATION: Before we go, one step. Balance in a half-circle formation while holding shoulders.
+NARRATION: Transition to holding hands as the tempo increases.
 NARRATION: Count it: 2 fast, 4 slow.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -91,7 +91,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially holding shoulders, transitioning to holding hands.
+NARRATION: Initially hold shoulders, then transition to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -104,8 +104,8 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Balancing in a half-circle formation while holding shoulders.
-NARRATION: Step 2: Transitioning to holding hands as the tempo increases.
+NARRATION: Step 1: Balance in a half-circle formation while holding shoulders.
+NARRATION: Step 2: Transition to holding hands as the tempo increases.
 NARRATION: Drill: Formation practice
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
@@ -143,7 +143,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the half-circle formation and shoulder-hold balance..
+NARRATION: You can now: Establish the half-circle formation and shoulder-hold balance.
 NARRATION: It is a traditional men's dance from the town of Veles.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -153,14 +153,14 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — Transition to hand-holding and increase tempo. · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transition to hand-holding and increase tempo..
+NARRATION: Chapter 2 — Building the dance. Today: Transition to hand-holding and increase tempo.
 NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
 NARRATION: Your instructor: A local Macedonian dance expert from the Veles region.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially holding shoulders, transitioning to holding hands.
+NARRATION: Initially hold shoulders, then transition to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -173,8 +173,8 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Balancing in a half-circle formation while holding shoulders.
-NARRATION: Step 2: Transitioning to holding hands as the tempo increases.
+NARRATION: Step 1: Balance in a half-circle formation while holding shoulders.
+NARRATION: Step 2: Transition to holding hands as the tempo increases.
 NARRATION: Drill: Hand-hold transition
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
@@ -215,7 +215,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition to hand-holding and increase tempo..
+NARRATION: You can now: Transition to hand-holding and increase tempo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -231,7 +231,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Initially holding shoulders, transitioning to holding hands.
+NARRATION: Initially hold shoulders, then transition to holding hands.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -253,7 +253,7 @@ MUSIC: lesson_slow
 COUNTS: 2 fast, 4 slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Kneeling: Lowering to the ground during the faster phase.
+NARRATION: Kneeling: Lower to the ground during the faster phase.
 NARRATION: Turning: Rotation performed during the faster phase.
 NARRATION: Drill: Turning technique
 ON SCREEN: Instructor front and back view; slow, then half tempo
@@ -285,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate kneeling and turning into the full sequence..
+NARRATION: You can now: Integrate kneeling and turning into the full sequence.
 NARRATION: It is a subclass of the Macedonian Oro.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hula-auana",
  "name": "Hula ʻauana",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -171,47 +171,16 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "hula"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-15T17:57:14Z",
    "soft_fail": []
-  },
-  "tutorials": [
-   {
-    "youtube_id": "jXZN41z3dgM",
-    "title": "HULA PRACTICE FOR BEGINNERS (Basic Hula Steps)",
-    "channel": "Hula with Myriam ",
-    "level": "beginner",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "TBG7m5utCPo",
-    "title": "HULA PRACTICE | Basic Hula steps for beginners",
-    "channel": "Hula with Myriam ",
-    "level": "beginner",
-    "pos": 2,
-    "neg": 1,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "MA91i8kZDQ4",
-    "title": "HULA BASICS: HULA WARM UP #1 - HELA, KĀ‘O & KĀHOLO WITH HULA HANDS",
-    "channel": "iHula Hawaii",
-    "level": "beginner",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ]
+  }
  },
  "profile": {
   "sections": {
@@ -223,19 +192,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Hula is unique to the Hawaiian Islands, though it shares roots with other Polynesian dance forms.",
    "lineage": "Hula ʻauana evolved from the traditional hula kahiko, adapting to Western musical and moral influences."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Kāholo",
-    "Kaʻo",
-    "Kāwelu",
-    "Hela",
-    "ʻUwehe",
-    "ʻAmi"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Standing (luna) or sitting (noho).",
-   "level_notes": "Requires mastery of hand gestures and basic footwork."
   },
   "claims": [
    {
@@ -400,19 +356,6 @@
    "reference_recordings": [],
    "sound_description": "A melodic, Western-influenced sound featuring acoustic stringed instruments and vocal harmonies."
   },
-  "movement_profile": {
-   "posture": "Standing (luna) or sitting (noho).",
-   "footwork": "Uses a library of steps including kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami.",
-   "arms_and_hands": "Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness).",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "Standing and sitting levels.",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Wandering Hula: From Ancient Roots to Modern Melody.",
    "logline": "Discover how the Hawaiian hula transformed from a sacred ritual into a global language of storytelling.",
@@ -424,24 +367,12 @@
     "The hālau: The role of the kumu in modern training.",
     "The Merrie Monarch Festival: A celebration of the cultural renaissance."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic kāholo step.",
-     "drills": [
-      "Side-to-side weight transfer.",
-      "Maintaining a steady rhythm.",
-      "Coordinating arms with the step."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Ocean waves",
     "Swaying palm trees",
     "Lei garlands",
     "Acoustic guitars"
    ],
-   "instructor_persona": "A kumu hula who emphasizes the connection between the lyrics and the movement.",
    "music_cue": "A gentle, melodic ʻauana song featuring ʻukulele and steel guitar."
   },
   "connections": [
@@ -454,27 +385,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the dance using the noho (seated) style.",
-    "standing_version": "Supportive standing with reduced range of motion.",
-    "tempo_and_range": "Reduced tempo.",
-    "counts": "Simplified counts.",
-    "avoid": [
-     "Jumps",
-     "Deep knee bends"
-    ]
-   },
-   "children": {
-    "game_version": "Focus on hand gestures representing animals and nature.",
-    "duration_minutes": "15",
-    "counts": "Simplified 4-count steps.",
-    "avoid": [
-     "Complex footwork"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Hula For Children! Learn Basic Hula Steps & 3 Hula Songs! [Full VHS]",
@@ -491,461 +401,27 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "lesson_plan": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "MA91i8kZDQ4",
-   "url": "https://www.youtube.com/watch?v=MA91i8kZDQ4",
-   "title": "HULA BASICS: HULA WARM UP #1 - HELA, KĀ‘O & KĀHOLO WITH HULA HANDS",
-   "channel": "iHula Hawaii",
-   "analysed_on": "2026-12-05",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2-3-4",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Introduction to the iHula Hawaii channel and today's basic hula warm up."
-    },
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "context",
-     "note": "Explanation of Hawaiian commands like makaukau and hoʻomakaukau."
-    },
-    {
-     "t": "0:28",
-     "seconds": 28,
-     "segment": "warmup",
-     "note": "Warm up with kaʻo swaying hips."
-    },
-    {
-     "t": "1:03",
-     "seconds": 63,
-     "segment": "breakdown",
-     "note": "Learning the hela step."
-    },
-    {
-     "t": "1:28",
-     "seconds": 88,
-     "segment": "breakdown",
-     "note": "Learning the kāholo step with counting 1-2-3-4."
-    },
-    {
-     "t": "1:53",
-     "seconds": 113,
-     "segment": "layering",
-     "note": "Adding hula hands to the steps."
-    },
-    {
-     "t": "2:23",
-     "seconds": 143,
-     "segment": "follow_along",
-     "note": "Practicing wave hands with the footwork."
-    },
-    {
-     "t": "3:01",
-     "seconds": 181,
-     "segment": "recap",
-     "note": "Ending the session with the pau command."
-    }
-   ],
-   "steps": [
-    {
-     "name": "kāholo",
-     "counts": "1-2-3-4",
-     "description": "step side right, cross left behind, step side right, touch left beside right; repeat left; hands on hips",
-     "t": "1:29",
-     "seconds": 89
-    },
-    {
-     "name": "kāholo with hula hands",
-     "counts": "1-2-3-4",
-     "description": "step side right, cross left behind, step side right, touch left; repeat left; arms extended at 45 degrees, undulating hands with alternating right and left leads",
-     "t": "1:54",
-     "seconds": 114
-    }
-   ],
-   "cues": [
-    "Makaukau",
-    "Hoʻomakaukau",
-    "Right, left, right, left",
-    "Kāholo one two three four"
-   ],
-   "teacher_style": "The instructor guides students through basic hula steps while giving clear verbal and visual cues outdoors. She breaks down movements step by step with counting and rhythm before combining them.",
-   "distinctive_method": "Incorporating traditional Hawaiian command-and-response phrases at the beginning and end of the session.",
-   "what_works": [
-    "Clear verbal explanations of Hawaiian terminology before starting",
-    "Consistent counting and rhythmic guidance"
-   ],
-   "evidence": [
-    {
-     "start_s": 28,
-     "end_s": 50,
-     "topic": "movement",
-     "observation": "Teacher demonstrates swaying hip movements with hands on hips outdoors.",
-     "viewpoint": "front",
-     "cannot_infer": "exact weight distribution details",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 103,
-     "end_s": 120,
-     "topic": "movement",
-     "observation": "Teacher demonstrates pointing one foot forward alternately while bending the standing knee.",
-     "viewpoint": "front",
-     "cannot_infer": "subtle foot articulation",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 1.0,
-    "from_s": 43,
-    "to_s": 523,
-    "asked_on": "2026-12-05",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "TBG7m5utCPo",
-   "url": "https://www.youtube.com/watch?v=TBG7m5utCPo",
-   "title": "HULA PRACTICE | Basic Hula steps for beginners",
-   "channel": "Hula with Myriam ",
-   "analysed_on": "2026-12-04",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "the teacher does not use a verbal counting scheme, but relie",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "The video begins with a logo and a welcome message."
-    },
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "breakdown",
-     "note": "The teacher introduces and demonstrates the Ka'o step."
-    },
-    {
-     "t": "3:12",
-     "seconds": 192,
-     "segment": "breakdown",
-     "note": "The teacher introduces and demonstrates the Hela step."
-    },
-    {
-     "t": "5:31",
-     "seconds": 331,
-     "segment": "breakdown",
-     "note": "The teacher introduces and demonstrates the Kaholo step."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Ka'o",
-     "description": "A swaying hip movement."
-    },
-    {
-     "name": "Hela",
-     "description": "A step involving pointing the foot forward."
-    },
-    {
-     "name": "Kaholo",
-     "description": "A side-to-side step."
-    }
-   ],
-   "cues": [
-    "Turn right",
-    "Turn left",
-    "Turn front"
-   ],
-   "teacher_style": "The teacher demonstrates the steps clearly while facing the camera, allowing the student to follow along. She maintains a consistent, calm pace and provides minimal verbal instruction, letting the movements speak for themselves.",
-   "distinctive_method": "The teacher uses a minimalist approach, relying almost entirely on visual demonstration without verbal guidance or counting.",
-   "what_works": [
-    "The teacher's clear, repetitive demonstrations make the steps easy to follow.",
-    "The use of on-screen text to identify each step helps with learning."
-   ],
-   "what_hinders": [
-    "The lack of verbal explanations or counting makes it harder to understand the timing of the steps."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in front of a mirror and demonstrates the steps.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 12,
-     "end_s": 20,
-     "topic": "movement",
-     "observation": "The teacher performs the Ka'o step, swaying her hips from side to side.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 44,
-     "end_s": 50,
-     "topic": "movement",
-     "observation": "The teacher turns to the side to demonstrate the Ka'o step from a different angle.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 321,
-     "end_s": 330,
-     "topic": "movement",
-     "observation": "The teacher performs the Hela step, pointing her foot forward.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "jXZN41z3dgM",
-   "url": "https://www.youtube.com/watch?v=jXZN41z3dgM",
-   "title": "HULA PRACTICE FOR BEGINNERS (Basic Hula Steps)",
-   "channel": "Hula with Myriam ",
-   "analysed_on": "2026-12-06",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2-3-4 / 5-6-7-8",
-   "parts": [
-    {
-     "t": "0:05",
-     "seconds": 5,
-     "segment": "breakdown",
-     "note": "Kalakaua step demonstration and practice"
-    },
-    {
-     "t": "1:01",
-     "seconds": 61,
-     "segment": "breakdown",
-     "note": "Double Kalakaua step demonstration and practice"
-    },
-    {
-     "t": "2:18",
-     "seconds": 138,
-     "segment": "breakdown",
-     "note": "Uwehe step demonstration and practice"
-    },
-    {
-     "t": "3:10",
-     "seconds": 190,
-     "segment": "breakdown",
-     "note": "Ki'i Wawae step demonstration and practice"
-    },
-    {
-     "t": "3:57",
-     "seconds": 237,
-     "segment": "breakdown",
-     "note": "Lele Uwehe step demonstration and practice"
-    },
-    {
-     "t": "4:43",
-     "seconds": 283,
-     "segment": "breakdown",
-     "note": "Oniu step demonstration and practice"
-    },
-    {
-     "t": "5:33",
-     "seconds": 333,
-     "segment": "breakdown",
-     "note": "Ka'apuni step demonstration and practice"
-    },
-    {
-     "t": "6:19",
-     "seconds": 379,
-     "segment": "breakdown",
-     "note": "Ami Poe Poe step demonstration and practice"
-    },
-    {
-     "t": "7:14",
-     "seconds": 434,
-     "segment": "breakdown",
-     "note": "Ami Kuku step demonstration and practice"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Kalakaua",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "Side to side hula basic step"
-    },
-    {
-     "name": "Double Kalakaua",
-     "counts": "1 to 8",
-     "description": "Extended side to side step pattern"
-    },
-    {
-     "name": "Uwehe",
-     "counts": "1 to 8",
-     "description": "Heel lift and knee push forward step"
-    },
-    {
-     "name": "Ki'i Wawae",
-     "counts": "1 to 8",
-     "description": "Foot pointing step variation"
-    },
-    {
-     "name": "Lele Uwehe",
-     "counts": "1 to 8",
-     "description": "Stepping uwehe movement"
-    },
-    {
-     "name": "Oniu",
-     "counts": "1 to 8",
-     "description": "Hip movement variation"
-    },
-    {
-     "name": "Ka'apuni",
-     "counts": "1 to 8",
-     "description": "Circular movement step"
-    },
-    {
-     "name": "Ami Poe Poe",
-     "counts": "1 to 8",
-     "description": "Smooth circular hip rotation"
-    },
-    {
-     "name": "Ami Kuku",
-     "counts": "1 to 8",
-     "description": "Accentuated hip rotation step"
-    }
-   ],
-   "cues": [
-    "Four more",
-    "One more time"
-   ],
-   "teacher_style": "The teacher demonstrates basic hula steps clearly from the front, announcing each step name verbally. She practices alongside musical accompaniment provided by an off-camera or seated assistant playing an ipu drum.",
-   "distinctive_method": "Structuring the video as a continuous sequence of titled step demonstrations accompanied live by a percussionist playing an ipu gourd.",
-   "what_works": [
-    "Clear title cards introducing each step",
-    "Consistent musical rhythm from the ipu drum",
-    "Repetitive practice of each step"
-   ],
-   "what_hinders": [
-    "Lack of verbal explanations or breakdown of footwork mechanics"
-   ],
-   "evidence": [
-    {
-     "start_s": 14,
-     "end_s": 25,
-     "topic": "movement",
-     "observation": "Teacher demonstrates Kalakaua step moving side to side with arm positioning",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "exact weight distribution on feet",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "sw51ThkIvRM",
-   "url": "https://www.youtube.com/watch?v=sw51ThkIvRM",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "indoor stage with arched roof, decorated with plants, flower arrangements, and framed portraits at the back",
-    "dancers": "one female solo dancer",
-    "formation_and_space": "solo dancer moving across the center stage",
-    "posture": "upright torso, soft knees, gentle weight shifts",
-    "footwork": "fluid stepping and side-to-side weight changes with bare feet on the floor",
-    "arms_and_hands": "expressive hand gestures and arm movements accompanying the song lyrics",
-    "hips_and_torso": "gentle hip sways and rotations matching the footwork",
-    "partnering": "none",
-    "levels_jumps_turns": "standing throughout with low knee bends",
-    "costume_and_props": "strapless dark green gown, floral lei around neck, and flowers pinned in hair",
-    "cannot_infer": "exact foot placement details are obscured by the long dress skirt",
-    "music_heard": {
-     "instruments": [
-      "guitar",
-      "ukulele"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "moderate",
-     "meter_feel": "triple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 6,
-      "end_s": 15,
-      "what": "dancer steps side-to-side with flowing hand gestures reaching up and outward"
-     },
-     {
-      "start_s": 16,
-      "end_s": 22,
-      "what": "dancer performs hip sways with arms crossed over chest"
-     },
-     {
-      "start_s": 29,
-      "end_s": 34,
-      "what": "dancer extends arms gracefully while shifting weight between feet"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Hula): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 8,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/hula-auana.json"
  },
- "fingerprint": "ab52cdd83296b552",
- "updated": "2026-12-19"
+ "fingerprint": "930756148548f88a",
+ "updated": "2026-12-22"
 }

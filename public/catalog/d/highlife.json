@@ -297,8 +297,8 @@
   "qc_score": 8.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -314,6 +314,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -322,8 +326,7 @@
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   },
   "ritual_context": true
  },
@@ -404,6 +407,6 @@
   "polished": false,
   "file": "episodes/highlife.json"
  },
- "fingerprint": "6b1935dab6d80b42",
- "updated": "2026-12-13"
+ "fingerprint": "9ffe4aa4dc07f267",
+ "updated": "2026-12-22"
 }

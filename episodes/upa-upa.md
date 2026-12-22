@@ -1,6 +1,6 @@
 # 'upa'upa — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** An authoritative Polynesian cultural historian and dance master who emphasizes precise pelvic mechanics and proud cultural endurance.
 **Say it:** 'upa'upa, upa upa, upa-upa, upaupa
 
-## Episode 1 · Meet 'upa'upa · 9 min
+## Episode 1 · Meet 'upa'upa · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Defied the Crown and the Cloth
@@ -76,14 +76,10 @@ NARRATION: 'upa'upa is sibling of hula: Related Polynesian traditional dance for
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand barefoot with knees softly bent and weight grounded.
-NARRATION: Isolate the pelvis and thighs to initiate a rapid, whirling rotation of the knees, thighs, and lower back.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: 'upa'upa is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Banned by missionaries and criminalized by codes, the sensual 'upa'upa survived in Tahiti's shadows before blossoming into modern Polynesian dance.
@@ -91,220 +87,7 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the barefoot posture and knee elasticity needed for Tahitian movement. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the barefoot posture and knee elasticity needed for Tahitian movement..
-NARRATION: Level: Level 1: Grounding and Stance. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Polynesian cultural historian and dance master who emphasizes precise pelvic mechanics and proud cultural endurance.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Grounded, upright posture danced barefoot with softened knees to facilitate rapid lower-body oscillation.
-NARRATION: Gestures conveying pantomime and dramatic narrative, supporting the rhythmic movement of the body.
-NARRATION: Rapid, whirling movements of the thighs, knees, and loins/reins, accompanied by continuous shaking of the torso and whole body.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand barefoot with knees softly bent and weight grounded.
-NARRATION: Step 2: Isolate the pelvis and thighs to initiate a rapid, whirling rotation of the knees, thighs, and lower back.
-NARRATION: Footwork from the sources: Barefoot weight shifts maintaining grounded connection to the earth while supporting rapid knee and thigh movements.
-NARRATION: Drill: Barefoot parallel stance with deep knee bend and pelvic alignment.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Coordinate full-body shaking while maintaining grounded contact through the feet.
-NARRATION: Step 4: Pair with a partner facing closely, syncing hip and thigh rotations in time with drum cadences.
-NARRATION: Drill: Slow rhythmic weight transfers from foot to foot.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Controlled pelvic tilting without moving the upper torso.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff knees or isolated upper-body tension that disrupts the natural rotational mechanics of the pelvis.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip oscillations and upper-body expressive gestures while seated firmly on a sturdy armless chair with feet flat on the floor. · For children: Play a game where children dance slowly like gentle ocean waves and speed up their knee bounces when the drum beats faster, freezing in place on command.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip oscillations and upper-body expressive gestures while seated firmly on a sturdy armless chair with feet flat on the floor. · For children: Play a game where children dance slowly like gentle ocean waves and speed up their knee bounces when the drum beats faster, freezing in place on command. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the barefoot posture and knee elasticity needed for Tahitian movement..
-NARRATION: The dance was performed during Arioi touring spectacles, public celebrations, and major social rites such as weddings, where festivities commenced on the eve of the nuptials and extended across multiple days and nights.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Build continuous circular movement in the thighs and lower back. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Build continuous circular movement in the thighs and lower back..
-NARRATION: Level: Level 2: Rotational Dynamics. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Polynesian cultural historian and dance master who emphasizes precise pelvic mechanics and proud cultural endurance.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Grounded, upright posture danced barefoot with softened knees to facilitate rapid lower-body oscillation.
-NARRATION: Gestures conveying pantomime and dramatic narrative, supporting the rhythmic movement of the body.
-NARRATION: Rapid, whirling movements of the thighs, knees, and loins/reins, accompanied by continuous shaking of the torso and whole body.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand barefoot with knees softly bent and weight grounded.
-NARRATION: Step 2: Isolate the pelvis and thighs to initiate a rapid, whirling rotation of the knees, thighs, and lower back.
-NARRATION: Drill: Slow circular rotations of the hips and knees on a steady beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Coordinate full-body shaking while maintaining grounded contact through the feet.
-NARRATION: Step 4: Pair with a partner facing closely, syncing hip and thigh rotations in time with drum cadences.
-NARRATION: Whirling of the reins: Rapid circular and vibrating movements of the pelvis, thighs, and knees.
-NARRATION: Partner embrace: Culminating dramatic hold between paired male and female dancers.
-NARRATION: Drill: Speed increments matching flute-and-drum cadences.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustained full-body shaking drills maintaining balance.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff knees or isolated upper-body tension that disrupts the natural rotational mechanics of the pelvis.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip oscillations and upper-body expressive gestures while seated firmly on a sturdy armless chair with feet flat on the floor. · For children: Play a game where children dance slowly like gentle ocean waves and speed up their knee bounces when the drum beats faster, freezing in place on command.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip oscillations and upper-body expressive gestures while seated firmly on a sturdy armless chair with feet flat on the floor. · For children: Play a game where children dance slowly like gentle ocean waves and speed up their knee bounces when the drum beats faster, freezing in place on command. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Coupled pairs of boys and girls interacting in close proximity within an open communal space or garden.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build continuous circular movement in the thighs and lower back..
-NARRATION: Key historical figures include Queen Pōmare IV, who enacted legal bans in 1842; missionary William Ellis, who documented Arioi spectacles in 1829; writer Pierre Loti, who witnessed garden performances in 1872; Antoine Mathivet (Monchoisy), who published detailed movement descriptions in 1888; and Madeleine Mou'a, who founded the troupe Heiva in 1956 under the patronage of Princesses Teri'i and Takau.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Integrate coupled miming and dynamic acceleration. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate coupled miming and dynamic acceleration..
-NARRATION: Level: Level 3: Partner Coordination. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An authoritative Polynesian cultural historian and dance master who emphasizes precise pelvic mechanics and proud cultural endurance.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Grounded, upright posture danced barefoot with softened knees to facilitate rapid lower-body oscillation.
-NARRATION: Gestures conveying pantomime and dramatic narrative, supporting the rhythmic movement of the body.
-NARRATION: Rapid, whirling movements of the thighs, knees, and loins/reins, accompanied by continuous shaking of the torso and whole body.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Coordinate full-body shaking while maintaining grounded contact through the feet.
-NARRATION: Step 2: Pair with a partner facing closely, syncing hip and thigh rotations in time with drum cadences.
-NARRATION: Drill: Facing partner drills maintaining eye contact and synchronized hip rotations.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Whirling of the reins: Rapid circular and vibrating movements of the pelvis, thighs, and knees.
-NARRATION: Partner embrace: Culminating dramatic hold between paired male and female dancers.
-NARRATION: Drill: Accelerando runs building tempo from slow cadence to peak speed.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Staged pantomimic gestures resolving into final paired holds.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff knees or isolated upper-body tension that disrupts the natural rotational mechanics of the pelvis.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip oscillations and upper-body expressive gestures while seated firmly on a sturdy armless chair with feet flat on the floor. · For children: Play a game where children dance slowly like gentle ocean waves and speed up their knee bounces when the drum beats faster, freezing in place on command.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip oscillations and upper-body expressive gestures while seated firmly on a sturdy armless chair with feet flat on the floor. · For children: Play a game where children dance slowly like gentle ocean waves and speed up their knee bounces when the drum beats faster, freezing in place on command. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Coupled pairs of boys and girls interacting in close proximity within an open communal space or garden.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate coupled miming and dynamic acceleration..
-NARRATION: The 'upa'upa is the historical predecessor of the modern Tahitian tāmūrē and directly informed the repertoire revived by Madeleine Mou'a in the mid-twentieth century.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -316,7 +99,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historic Arioi presentations were recorded as occurring with naked performers and onlookers. In 1872, Pierre Loti recorded dancers performing barefoot in royal palace gardens wearing festive gowns and flower crowns. By 1900, dancers incorporated traditional materials into garments resembling ponchos or mother Hubbard dresses. Around 1920, raffia strips were integrated, evolving into the characteristic skirt known as the moré, made from hibiscus fibers. Male dancers were subsequently permitted bare torsos.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING

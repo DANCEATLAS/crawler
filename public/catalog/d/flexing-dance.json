@@ -4,6 +4,7 @@
  "name": "Flexing (dance)",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "flexing",
  "countries": [
   "US"
  ],
@@ -340,7 +341,7 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 10,
   "of": 15,
   "missing": [
@@ -358,7 +359,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -375,6 +376,6 @@
   "polished": false,
   "file": "episodes/flexing-dance.json"
  },
- "fingerprint": "58f9b15a68c66d66",
- "updated": "2026-11-30"
+ "fingerprint": "d1add9d423f9fef6",
+ "updated": "2026-12-22"
 }

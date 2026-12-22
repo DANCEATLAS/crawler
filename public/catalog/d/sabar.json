@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "sabar",
  "name": "Sabar",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "sabar-senegal",
  "countries": [
   "SN"
  ],
@@ -53,22 +54,19 @@
     "youtube_id": "H2g6WKH77pQ",
     "role": "hero",
     "title": "Sabar de l année Lou kherei khalei grand yoff @MolamineNdiayeRose",
-    "channel": "Mo Lamine Ndiaye Rose",
-    "viral_score": 63465
+    "channel": "Mo Lamine Ndiaye Rose"
    },
    {
     "youtube_id": "SEd2iOH8ZEE",
     "role": "challenger",
     "title": "SABAR BOU GRAW UCAO #livesn",
-    "channel": "Live Sn",
-    "viral_score": 0
+    "channel": "Live Sn"
    },
    {
     "youtube_id": "9tVcvoDdshE",
     "role": "challenger",
     "title": "#dance #sabar #dancer",
-    "channel": "Galsen 221",
-    "viral_score": 0
+    "channel": "Galsen 221"
    }
   ],
   "image_significance": {
@@ -177,19 +175,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "tutorials": [
-   {
-    "youtube_id": "blcxNBbNlYI",
-    "title": "15m SENEGAL SABAR DANCE CLASS = Learn Kaolack, Tcheboudiene etc",
-    "channel": "DanscooL",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "sabar-senegal"
+  },
   "related_slugs": [
    "agbekor",
    "agbadza",
@@ -207,18 +196,6 @@
    "notable_figures": "Doudou N'Diaye Rose is the most famous virtuoso and innovator of the Sabar. Youssou N'Dour is credited with integrating Sabar rhythms into global pop music via the Mbalax style.",
    "regional_variants": "While centered in Senegal, it is also played in The Gambia (where Mandinka call similar sets 'tantango') and Mauritania. The Khine drum is specifically associated with the Baye Fall, a branch of the Mouride brotherhood.",
    "lineage": "The tradition is passed down through the griot (gewel) caste. The physical construction of the drums involves a partnership between the Laobé (carvers) and the griots (assemblers)."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Stand facing the drummers to establish the connection",
-    "Listen for the 'bakk' (rhythmic phrase) to initiate movement",
-    "Execute high leg extensions or jumps in sync with the stick strikes",
-    "Incorporate rhythmic hip movements (sensual style)",
-    "Exit the circle to allow the next dancer to enter"
-   ],
-   "rhythm": "Complex polyrhythms based on the 7-drum ensemble",
-   "formation": "Open circle (tannber) with drummers at one end",
-   "level_notes": "Requires high cardiovascular fitness and rhythmic literacy."
   },
   "claims": [
    {
@@ -318,24 +295,6 @@
    ],
    "sound_description": "A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum."
   },
-  "movement_profile": {
-   "posture": "Upright but flexible, ready for explosive vertical movement",
-   "footwork": "Rapid, percussive steps and high-reaching leg extensions",
-   "arms_and_hands": "Used for balance during jumps and to accentuate hip movements",
-   "hips_and_torso": "Fluid and sensual hip movements are central to the female style",
-   "formation_and_space": "Soloists perform inside a community circle",
-   "partnering": "Dialogue between the dancer and the lead drummer (N'der player)",
-   "tempo_feel": "Highly energetic and driving",
-   "signature_moves": [
-    {
-     "name": "High Leg Extension",
-     "description": "A sharp, high kick or lift of the leg synchronized with a drum crack"
-    }
-   ],
-   "levels_and_jumps": "Frequent high jumps and vertical leaps",
-   "difficulty": "advanced",
-   "what_to_avoid": "Moving out of sync with the lead drummer's specific rhythmic phrases"
-  },
   "episode_brief": {
    "title_hook": "The Drum That Speaks",
    "logline": "Discover how the Wolof people of Senegal turn percussion into a conversation through the high-octane world of Sabar.",
@@ -347,42 +306,12 @@
     "The Simb 'fake lion' ritual uses Sabar to create a trance-like atmosphere",
     "Doudou N'Diaye Rose leads a massive ensemble of dozens of drummers"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Basic Pulse",
-     "drills": [
-      "Identify the sound of the galan stick",
-      "Basic weight shift to the main beat",
-      "Simple arm movements for balance"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Rhythmic Response",
-     "drills": [
-      "Matching a simple foot strike to a drum accent",
-      "Introduction to hip rotations",
-      "Practicing the 'entry' into the circle"
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "The Dialogue",
-     "drills": [
-      "High leg extensions on the off-beat",
-      "Improvising to a lead drummer's solo",
-      "Executing a full 'bakk' sequence"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The seven wooden pegs of the drum",
     "Dust rising from the feet of dancers in a circle",
     "The thin, flexible tamarind stick (galan)",
     "Vibrant Senegalese fabrics in motion"
    ],
-   "instructor_persona": "A charismatic Wolof griot who emphasizes the 'conversation' between drum and body",
    "music_cue": "A solo N'der intro that transitions into a full ensemble Mbalax rhythm"
   },
   "connections": [
@@ -400,36 +329,13 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Focus on hand clapping and rhythmic torso swaying while seated",
-    "standing_version": "Small, rhythmic steps without the high jumps or leg extensions",
-    "tempo_and_range": "Reduced tempo; focus on the 4/4 pulse rather than complex syncopation",
-    "counts": "Simple 1-2-3-4 counts",
-    "avoid": [
-     "Jumps",
-     "High leg lifts",
-     "Rapid pivots"
-    ]
-   },
-   "children": {
-    "game_version": "A 'call and response' game where children mimic the drum sounds with their feet",
-    "duration_minutes": "15",
-    "counts": "Simple 4-beat phrases",
-    "avoid": [
-     "Overly sensual hip movements",
-     "Complex polyrhythms"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-08T00:15:38Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
    {
     "key": "hero_video",
@@ -440,108 +346,18 @@
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
- },
- "lessons": [
-  {
-   "youtube_id": "blcxNBbNlYI",
-   "url": "https://www.youtube.com/watch?v=blcxNBbNlYI",
-   "title": "15m SENEGAL SABAR DANCE CLASS = Learn Kaolack, Tcheboudiene etc",
-   "channel": "DanscooL",
-   "analysed_on": "2026-12-14",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-go",
-   "parts": [
-    {
-     "t": "0:13",
-     "seconds": 13,
-     "segment": "intro",
-     "note": "Bakary introduces himself and the class"
-    },
-    {
-     "t": "1:37",
-     "seconds": 97,
-     "segment": "breakdown",
-     "note": "Breaking down steps with counts 5-6-7-go"
-    },
-    {
-     "t": "4:52",
-     "seconds": 292,
-     "segment": "music_practice",
-     "note": "Practicing the sequence to traditional drumming music"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic Sabar step",
-     "counts": "1-2-3-4-5",
-     "description": "Step with right foot, then left, then right, then left, then right; Arms move in a rhythmic, sweeping motion, torso leans slightly",
-     "t": "01:40",
-     "seconds": 100
-    },
-    {
-     "name": "Leg-focused step",
-     "counts": "1-2-3-4-5",
-     "description": "Step right, step left, cross right over left, lift left knee, squat on right; Arms extend and retract, torso follows the leg movement",
-     "t": "06:39",
-     "seconds": 399
-    }
-   ],
-   "cues": [
-    "5, 6, 7, go",
-    "One, two, three, four",
-    "Open and close"
-   ],
-   "teacher_style": "Bakary guides students through structured steps with clear counts and verbal motivation. He repeats demonstrations with music to reinforce rhythm and execution.",
-   "distinctive_method": "Integrating vocalized counts directly into drum rhythm practice to help students transition from breakdown to music.",
-   "what_works": [
-    "Clear counts",
-    "Repetitive practice"
-   ],
-   "what_hinders": [
-    "Minimal verbal explanation of footwork nuances"
-   ],
-   "evidence": [
-    {
-     "start_s": 137,
-     "end_s": 146,
-     "topic": "teaching",
-     "observation": "Bakary demonstrates counts and movements slowly facing the camera",
-     "viewpoint": "front",
-     "cannot_infer": "exact weight distribution on fast foot switches",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 0.83,
-    "from_s": 77,
-    "to_s": 557,
-    "asked_on": "2026-12-14",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
   }
- ],
+ },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Sabar): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/sabar.json"
  },
- "fingerprint": "1bd659b3f5f4342d",
- "updated": "2026-12-14"
+ "fingerprint": "f206ec0afa21d44d",
+ "updated": "2026-12-22"
 }

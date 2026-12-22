@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "springar",
  "name": "Springar",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NO"
@@ -280,13 +280,18 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
+  "standard": "AR-2",
+  "have": 14,
   "of": 15,
+  "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -349,6 +354,6 @@
   "polished": false,
   "file": "episodes/springar.json"
  },
- "fingerprint": "40d24574edf6b60e",
- "updated": "2026-12-14"
+ "fingerprint": "ae880c4c49d7fd05",
+ "updated": "2026-12-22"
 }

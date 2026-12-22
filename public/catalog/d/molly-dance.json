@@ -371,18 +371,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
-  "via": {
-   "study_video": "performance"
-  },
   "ritual_context": true
  },
  "performances": [
@@ -445,6 +446,6 @@
   "polished": false,
   "file": "episodes/molly-dance.json"
  },
- "fingerprint": "dc2a4c6cdf7674c7",
- "updated": "2026-12-01"
+ "fingerprint": "3c161623f953528d",
+ "updated": "2026-12-22"
 }

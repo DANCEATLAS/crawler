@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "kuchipudi",
  "name": "Kuchipudi",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "kuchipudi-india",
  "countries": [
   "IN"
  ],
@@ -227,6 +228,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "kuchipudi-india"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -251,19 +256,6 @@
    "notable_figures": "Key figures in the tradition include Siddhendra Yogi, Tirtha Narayanayati, Vedantam Lakshminarayana Sastri, Vempati Chinna Satyam, Chinta Venkataramayya, Vedantam Satyanarayana Sharma, Yamini Krishnamurthi, and Indrani Rahman.",
    "regional_variants": "Kuchipudi shares close historical and stylistic ties with Tamil Nadu's Bhagavata Mela and Karnataka's Yakshagana, though it maintains distinct stylistic, costuming, and compositional innovations associated with Andhra Pradesh.",
    "lineage": "The lineage flows from ancient Natya Shastra traditions through 10th-century temple drama-dances, 17th-century systematization by Siddhendra Yogi and Tirtha Narayanayati within Brahmin lineages of Kuchipudi village, and its 20th-century renaissance into a global solo and ensemble art form."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Chaukam",
-    "Katteranatu",
-    "Kuppi Adugu",
-    "Ontaduvu",
-    "Jaraduvu",
-    "Pakkanatu"
-   ],
-   "rhythm": "Carnatic rhythmic cycles (talas) accompanying fast footwork and lyrical compositions",
-   "formation": "Solo, duo, or group ensemble formations on stage",
-   "level_notes": "Formal training traditionally spans approximately 7 years, culminating in a first public stage performance known as Rangaprevasam."
   },
   "claims": [
    {
@@ -436,28 +428,6 @@
    ],
    "sound_description": "Rhythmic Carnatic music driven by the percussive clarity of the mridangam and cymbals, accompanied by melodic flute, veena, or violin, and punctuated by sung Telugu poetry."
   },
-  "movement_profile": {
-   "posture": "Ardhamandali or Aramadi (half seating position or a partial squat, legs bent or knees flexed out)",
-   "footwork": "Extensive stage movements and exacting footwork utilizing traditional aduvus including Chaukam, Katteranatu, Kuppi Adugu, Ontaduvu, Jaraduvu, and Pakkanatu",
-   "arms_and_hands": "Rhythmic hand gestures (mudras) and expressive sign language to convey stories and emotional states",
-   "hips_and_torso": "Supple, fluid movements with more flexible torso carriage compared to geometric styles",
-   "formation_and_space": "Dynamic stage navigation ranging from solo presentations to large synchronized group formations",
-   "partnering": "not described in sources",
-   "tempo_feel": "Acerado y brillante (sharp and brilliant), shifting dynamically between fast pure rhythm and slow expressive narrative",
-   "signature_moves": [
-    {
-     "name": "Tarangam",
-     "description": "Dancing on the raised edges of a brass plate while balancing objects such as a water pot on the head or oil lamps in the hands"
-    },
-    {
-     "name": "Daravu",
-     "description": "An introductory song-and-dance composition where a character enters and establishes their identity"
-    }
-   ],
-   "levels_and_jumps": "Incorporates leaps, agile turns, and vertical level changes ranging from deep floor squats to elevated balancing acts",
-   "difficulty": "advanced",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "Dancing on Brass: The Living Drama of Kuchipudi",
    "logline": "Explore how ancient temple drama evolved into the high-speed footwork and brass-plate balancing of India's Kuchipudi.",
@@ -468,41 +438,11 @@
     "Breakdown of expressive facial gestures (abhinaya) and hand mudras.",
     "Spotlight on the legendary tarangam danced upon a brass plate."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master foundational posture and basic rhythmic aduvus.",
-     "drills": [
-      "Hold the Ardhamandali half-squat position for balance.",
-      "Practice basic foot stomping to steady counts.",
-      "Execute simple hand mudras with eye coordination."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate fluid torso movements with narrative abhinaya.",
-     "drills": [
-      "Combine torso bends with footwork sequences.",
-      "Practice expressive glances and transient emotional shifts (rasa).",
-      "Rehearse a short daravu character entrance."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Execute complex balance items like the tarangam.",
-     "drills": [
-      "Step rhythmically onto the rim of a stable practice board.",
-      "Maintain posture while coordinating upper body arm movements.",
-      "Simulate plate balancing routines safely."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Close-up of footwork on a brass plate",
     "Expressive eye movements and hand mudras",
     "Traditional sari costume with single side fan"
    ],
-   "instructor_persona": "A precise, knowledgeable classical dance master emphasizing physical alignment, storytelling clarity, and cultural heritage.",
    "music_cue": "Carnatic rhythmic opening featuring mridangam beats and a lively flute melody."
   },
   "connections": [
@@ -525,67 +465,96 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated upper-body abhinaya (hand gestures and facial expressions) performed in a stable chair.",
-    "standing_version": "Supported standing practice using a barre or chair back for balance during basic foot taps.",
-    "tempo_and_range": "Reduced tempo with minimized knee flexion and eliminated plate balancing.",
-    "counts": "Slowed down 8-count or 4-count cycles.",
-    "avoid": [
-     "Deep squats (Ardhamandali)",
-     "Jumps and rapid turns",
-     "Brass plate balancing",
-     "Extreme spinal bends"
-    ]
+  "footage": [
+   {
+    "title": "File:Kuchipudi Revisited.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kuchipudi_Revisited.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Indian Diplomacy / Wikimedia Commons / CC BY 3.0",
+    "description": "Kuchipudi, the dance, takes it name from the village of Kuchipudi in Andhra Pradesh where it originated and was developed as a male dance tradition. It had a certain vigour associated with it and depicted the unity of the male and female in one body, allowing the dancer to interpret and enact a male",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKuchipudi_Revisited.webm",
+    "source": "commons"
    },
-   "children": {
-    "game_version": "A playful rhythm-copying game focusing on hand gestures and storytelling poses.",
-    "duration_minutes": "15",
-    "counts": "Simplified 4-count rhythmic patterns.",
-    "avoid": [
-     "Extended stamina sequences",
-     "Complex multi-character narrative acts",
-     "Plate balancing"
-    ]
+   {
+    "title": "File:Kuchipudi Revisited (dance extract).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kuchipudi_Revisited_%28dance_extract%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Indian Diplomacy / Wikimedia Commons / CC BY 3.0",
+    "description": "Extrait de danse Kuchipudi issu du documentaire \"Kuchipudi revisited\" (1998)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKuchipudi_Revisited_%28dance_extract%29.webm",
+    "source": "commons"
    },
-   "derived": true
-  },
+   {
+    "title": "File:Khajuraho Dance Festival 2025 02.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Khajuraho_Dance_Festival_2025_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "The open draft / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "The Khajuraho Dance Festival 2025, held from February 20 to 26, was a breathtaking celebration of India's classical dance heritage. This prestigious annual event, set amidst the stunning Khajuraho Temples in Madhya Pradesh, showcased spellbinding performances in Bharatanatyam, Kathak, Odissi, Kuchip",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhajuraho_Dance_Festival_2025_02.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Khajuraho Dance Festival 2025 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Khajuraho_Dance_Festival_2025_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "The open draft / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "The Khajuraho Dance Festival 2025, held from February 20 to 26, was a breathtaking celebration of India's classical dance heritage. This prestigious annual event, set amidst the stunning Khajuraho Temples in Madhya Pradesh, showcased spellbinding performances in Bharatanatyam, Kathak, Odissi, Kuchip",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhajuraho_Dance_Festival_2025_01.webm",
+    "source": "commons"
+   },
+   {
+    "title": "Bharat Ek Khoj, Supplement 28",
+    "url": "https://archive.org/details/HindSwaraj-BEK-S28",
+    "year": 1988,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Bharat Ek Khoj—The Discovery of India A Production of Doordarshan, the Government of India’s Public Service Broadcaster Episode 28: The Vijayanagar Empire Supplemental Materials [ Return to Episode 28 ] Song, Dance, and the Theatre Arts: Kuchipudi in Krishnadev Raya’s court Sword duel",
+    "source": "archive"
+   },
+   {
+    "title": "Kalanidhi Dance: Traditional Kuchipudi from Maryland",
+    "url": "https://archive.org/details/hind.swaraj.dance.3",
+    "year": 2013,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "From the Library of Congress. Original Program Kalanidhi Dance Company was founded in 2005. Its artistic approach is to explore creative and contemporary ideas through the vocabulary of Kuchipudi, while retaining the essence and integrity of the classical form. Dancers include Supraja Chittari, Anki",
+    "source": "archive"
+   },
+   {
+    "title": "Kuchipudi by Guru Vempati Chinna Satyam and disciples",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-367-VHS",
+    "year": 1988,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Indian Council for Cultural Relations, Delhi ( ICCR ) Identifier 367 Title Kuchipudi by Guru Vempati Chinna Satyam & disciples Alternative ICCR-367-VHS Medium Video Home System ExtentOriginal 01:22:19 Spatial Azad Bhavan Auditorium Temporal Cultural Programme Created 25.03.1988",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-21T20:21:37Z",
   "qc_score": 9.25
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Kuchipudi): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 4,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/kuchipudi.json"
  },
- "fingerprint": "d3a08723602bc5a9",
- "updated": "2026-12-21"
+ "fingerprint": "2c3d19865e6316b6",
+ "updated": "2026-12-22"
 }

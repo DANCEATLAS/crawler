@@ -91,8 +91,8 @@
   ]
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -104,8 +104,16 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
@@ -113,8 +121,7 @@
    "arms": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -164,6 +171,6 @@
    }
   }
  ],
- "fingerprint": "cf6924f8f01a530c",
- "updated": "2026-12-15"
+ "fingerprint": "d84d8b974d826003",
+ "updated": "2026-12-22"
 }

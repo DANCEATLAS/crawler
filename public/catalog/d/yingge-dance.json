@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yingge-dance",
  "name": "Yingge dance",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -139,25 +139,15 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-12-08T22:39:31Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "m4K-CztsnbE",
-    "title": "Learn from Masters | Unleashing the warrior spirit of Yingge dance",
-    "channel": "Discover Guangzhou",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "yangko"
   ]
@@ -172,16 +162,6 @@
    "notable_figures": "Key roles include the First Hammer (Qin Ming or Guan Sheng), Second Hammer (Li Kui), Third Hammer (Lu Zhishen), Fourth Hammer (Wu Song), Shi Qian (snake dancer), Song Jiang or Lin Chong as drummers, and Gongsun Sheng carrying a command flag.",
    "regional_variants": "Classified into Slow-tempo Yingge (longer cudgels, Miancheng), Medium-tempo Yingge (Southern Fist stances), and Fast-tempo Yingge (shortest cudgels, including Jianshan, Nanshan Wen, Nanshan Wu, and paired-combat styles).",
    "lineage": "Derived from a synthesis of Southern-style martial arts, Chinese opera, and traditional Yangge folk gatherings."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Marching in rhythm to bass drums",
-    "Executing cudgel strikes coordinated with drumbeats",
-    "Adopting the Da Zhan Ma stance"
-   ],
-   "rhythm": "Percussive gong and drum rhythms organized into sets of movements",
-   "formation": "Square and transforming geometric patterns ranging from 16 to 108 dancers",
-   "level_notes": "Difficulty ranges from simple rustic slow-tempo steps to rapid, dynamic fast-tempo striking techniques."
   },
   "claims": [
    {
@@ -325,24 +305,6 @@
    "reference_recordings": [],
    "sound_description": "A powerful percussive wall of sound driven by bass and medium drums, copper gongs, cymbals, and shell horns, completely devoid of melody."
   },
-  "movement_profile": {
-   "posture": "Da Zhan Ma stance from Southern Fist martial arts",
-   "footwork": "footwork being the most important as it drives all other techniques",
-   "arms_and_hands": "holding a Yingge cudgel or hand drum, striking and retracting rapidly",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "forming and transforming various formations to form various patterns",
-   "partnering": "paired-combat forms",
-   "tempo_feel": "slow-tempo, medium-tempo, and fast-tempo",
-   "signature_moves": [
-    {
-     "name": "Cudgel striking",
-     "description": "Striking wooden Yingge cudgels in rhythm with gongs and drums"
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Thunder of Chaoshan: Inside the Yingge Dance",
    "logline": "Armed with cudgels and warrior face paint, a troupe of dancers brings Water Margin legends to life through pure percussion.",
@@ -355,23 +317,11 @@
     "The grand formation of the Thirty-Six Heavenly Spirits.",
     "A full front stage performance depicting the attack on Daming Prefecture."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic cudgel handling and rhythm matching",
-     "drills": [
-      "Hold the 50cm cudgel with Taiji pattern ends",
-      "March to basic bass drum beats",
-      "Practice simple rhythmic strikes"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Red-bearded First Hammer face paint",
     "Black and red wooden cudgels colliding",
     "Rows of dancers moving in square formations"
    ],
-   "instructor_persona": "A seasoned Chaoshan folk dance master rooted in martial arts.",
    "music_cue": "A thunderous strike of the bass drum followed by the clash of Nao bo water cymbals."
   },
   "connections": [
@@ -384,22 +334,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated cudgel striking using upper body movements and modified hand drums.",
-    "standing_version": "Standing in place with reduced footwork and slower tempo.",
-    "tempo_and_range": "Slow tempo, reduced arm extension.",
-    "counts": "Sets of 3-4 strikes.",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "A rhythmic matching game using short colored sticks to mimic cudgel strikes.",
-    "duration_minutes": "3",
-    "counts": "Simple 4-count strikes.",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:北门英歌舞 Yingge Dance in Zhongshan.webm",
@@ -416,200 +350,26 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "signature_moves": "lesson",
    "rhythm": "performance",
    "mistakes": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "m4K-CztsnbE",
-   "url": "https://www.youtube.com/watch?v=m4K-CztsnbE",
-   "title": "Learn from Masters | Unleashing the warrior spirit of Yingge dance",
-   "channel": "Discover Guangzhou",
-   "analysed_on": "2026-12-11",
-   "level": "beginner",
-   "language": "Chinese",
-   "parts": [
-    {
-     "t": "1:10",
-     "seconds": 70,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates the 'Drumstick Flourish' and explains the wrist movement."
-    },
-    {
-     "t": "1:20",
-     "seconds": 80,
-     "segment": "breakdown",
-     "note": "The teacher explains the importance of the horse stance and bow steps."
-    },
-    {
-     "t": "1:49",
-     "seconds": 109,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates the 'Fierce Stance' and corrects the students' leg movement."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Drumstick Flourish",
-     "description": "Grip the drumstick in the middle and twist the wrists in a figure-eight motion."
-    },
-    {
-     "name": "Horse Stance",
-     "description": "A wide, low stance with knees bent, serving as the foundation for the dance."
-    },
-    {
-     "name": "Fierce Stance",
-     "description": "A jump where the heels kick up to strike the backside."
-    }
-   ],
-   "cues": [
-    "Grip the drumstick's center",
-    "Twist wrists in figure eights",
-    "Assume a horse stance",
-    "Strike once",
-    "Heels kick up to smack your rear"
-   ],
-   "images": [
-    "Footwork serves as the skeletal framework of Yingge dance formations",
-    "Each brushstroke paints not just a face, but a liangshan hero's soul"
-   ],
-   "common_mistakes": [
-    "Incorrect leg height during the 'Fierce Stance'"
-   ],
-   "teacher_style": "The teacher is a traditional master who emphasizes the martial arts roots of the dance. He provides direct, practical corrections to the students' posture and technique.",
-   "distinctive_method": "The teacher integrates martial arts stances directly into the dance instruction, emphasizing the 'warrior spirit' of the dance.",
-   "what_works": [
-    "The teacher breaks down the movements into simple, manageable parts.",
-    "The use of visual demonstrations helps clarify the instructions."
-   ],
-   "what_hinders": [
-    "The lack of a clear counting system makes it difficult to follow the rhythm."
-   ],
-   "evidence": [
-    {
-     "start_s": 110,
-     "end_s": 116,
-     "topic": "movement",
-     "observation": "The teacher demonstrates a wrist rotation with the drumsticks, showing the figure-eight motion.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 120,
-     "end_s": 124,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the horse stance, emphasizing the low, wide position.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 149,
-     "end_s": 153,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the 'Fierce Stance' jump, showing the heel-to-backside contact.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "jvCF4BQ5qa8",
-   "url": "https://www.youtube.com/watch?v=jvCF4BQ5qa8",
-   "analysed_on": "2026-12-08",
-   "observation": {
-    "setting": "outdoor courtyard of a traditional Chinese temple at night",
-    "dancers": "large group of men, mixed ages",
-    "formation_and_space": "dynamic formations including lines, circles, and scattered groups that shift rapidly",
-    "posture": "low, wide martial arts stances with bent knees and grounded weight",
-    "footwork": "vigorous, rhythmic stepping, stomping, and leaping; precise and synchronized with the percussion",
-    "arms_and_hands": "arms are active, holding short cudgels or swords, striking them together or against other props in rhythmic patterns",
-    "hips_and_torso": "torso is upright but dynamic, with frequent twists and turns to facilitate martial arts movements",
-    "partnering": "none; dancers perform in unison or in coordinated group patterns",
-    "levels_jumps_turns": "frequent jumps, leaps, and low-level squats; some acrobatic flips and turns",
-    "costume_and_props": "elaborate traditional Chinese opera-style costumes with face paint, headpieces, and tassels; props include short wooden cudgels and swords",
-    "cannot_infer": "the speed of the movements and the rapid camera cuts make it difficult to analyze individual footwork in detail",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "gongs"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "dancers in a wide, low stance striking their cudgels together in a rhythmic, synchronized pattern"
-     },
-     {
-      "start_s": 8,
-      "end_s": 10,
-      "what": "a dancer performs a backflip while others maintain a low, grounded stance"
-     },
-     {
-      "start_s": 33,
-      "end_s": 36,
-      "what": "dancers in a line perform a coordinated jump while striking their cudgels"
-     },
-     {
-      "start_s": 43,
-      "end_s": 46,
-      "what": "dancers perform a synchronized leap while holding their weapons high"
-     },
-     {
-      "start_s": 52,
-      "end_s": 55,
-      "what": "a dancer executes a jump and lands in a deep, wide martial arts squat"
-     },
-     {
-      "start_s": 143,
-      "end_s": 146,
-      "what": "the entire group performs a high, synchronized jump while striking their cudgels"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/yingge-dance.json"
  },
- "fingerprint": "fc69e5f3e865da2f",
- "updated": "2026-12-12"
+ "fingerprint": "6918c1bc3f8f70ed",
+ "updated": "2026-12-22"
 }

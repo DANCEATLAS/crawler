@@ -85,13 +85,6 @@
     "title": "How to Do the Electric Slide | Sexy Dance Moves",
     "channel": "Howcast",
     "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Great instruction, easy to follow, the variations are fun. I'm a dance teacher and a senior, watching you kids was a great little break for me while I'm sourcin",
-     "Waou! Thank you so much."
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -112,12 +105,10 @@
    "lineage": "The slide is a descendant of the quadrille."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "12/8",
    "formation": "group set dancing",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -243,8 +234,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
+  "standard": "AR-2",
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -264,6 +255,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -273,8 +268,7 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -343,6 +337,6 @@
   "polished": false,
   "file": "episodes/slide.json"
  },
- "fingerprint": "de33d12cc8fe99e0",
- "updated": "2026-12-15"
+ "fingerprint": "9b0cffb33dbb94c5",
+ "updated": "2026-12-22"
 }

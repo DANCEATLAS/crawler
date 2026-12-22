@@ -4,6 +4,7 @@
  "name": "Jaipongan",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "jaipongan",
  "countries": [
   "ID"
  ],
@@ -169,10 +170,6 @@
     "title": "TUTORIAL JAIPONG ALA SANDRINA (PART 1)",
     "channel": "Sandrina Azzahra",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -180,10 +177,6 @@
     "title": "TUTORIAL TARI JAIPONG MOJANG PRIANGAN PART 1 || 10 MENIT AUTO BISA!!",
     "channel": "Nira Andari",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -204,15 +197,10 @@
    "lineage": "Derived from rural ketuk tilu social dance, pencak silat martial arts movement, and traditional gamelan/gong-chime ensemble music; evolved into modern Sundanese social and stage performance arts."
   },
   "teaching": {
-   "basic_steps": [
-    "Dynamic pencak silat martial stance with broad low base",
-    "Rhythmic hip isolation swaying matching drum tempo",
-    "Sharp shoulder and head isolations on accent beats",
-    "Improvised call-and-response footwork keyed to kendang cues"
-   ],
    "rhythm": "Stratified polyphonic cycle in slendro or pelog modal scales driven by kendang drum syncopations",
    "formation": "Solo, paired couples, or loose group line and circle configurations",
-   "level_notes": "Requires strong core stability, knee flexibility for low stances, and rapid isolation capabilities matching live drum cues."
+   "level_notes": "Requires strong core stability, knee flexibility for low stances, and rapid isolation capabilities matching live drum cues.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -425,31 +413,6 @@
     "Jugala Studios, 1976: Cassette recordings spread Jaipongan across Indonesia, turning it into a mass cultural phenomenon.",
     "Global Stage: Singer Idjah Hadidjah's 'Tonggeret' album brings the explosive sound of Sundanese Jaipong to international listeners."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the grounded stance and basic hip sway",
-     "drills": [
-      "Practice holding a low pencak silat stance with bent knees",
-      "Isolate rhythmic hip sways side-to-side to kendang drum beats"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate shoulder isolations and arm gestures",
-     "drills": [
-      "Execute sharp shoulder drops on drum accent beats",
-      "Combine broad martial arm extensions with fluid torso shifts"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform interactive call-and-response with live drumming",
-     "drills": [
-      "Improvise rapid head and hip accents reacting directly to kendang cues"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Intricate hand gestures handling decorative waist sashes",
     "Close-up shots of hands striking the kendang barrel drum",
@@ -498,18 +461,23 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
-  "via": {
-   "study_video": "performance"
-  },
   "ritual_context": true
  },
  "performances": [
@@ -578,6 +546,6 @@
   "polished": false,
   "file": "episodes/jaipongan-west-java.json"
  },
- "fingerprint": "106ad1b57209d56a",
- "updated": "2026-12-19"
+ "fingerprint": "2b0e87f8762ad1a1",
+ "updated": "2026-12-22"
 }

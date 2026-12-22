@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "ma-ulu-ulu-tonga",
  "name": "Ma'ulu'ulu (Tonga)",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "mauluulu",
  "countries": [
   "TO"
  ],
@@ -71,6 +72,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -92,16 +96,6 @@
    "notable_figures": "The chief Malukava serves as a dancemaster who is traditionally allowed to stand in front.",
    "regional_variants": "Includes the ʻUiha tradition where women sit in front and men stand behind, and the Vavaʻu tradition which permits wilder and wider arm movements.",
    "lineage": "Direct descendant of the ancient Tongan 'otuhaka combined with 19th-century imported Samoan Māuluulu."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Cross-legged seating posture",
-    "Haka nounou short-armed close body gestures",
-    "Silent tafua gesture sequence execution"
-   ],
-   "rhythm": "Continuous beating of the nafa drum",
-   "formation": "Staggered rows ranging from ground level to low benches, higher benches, and tables",
-   "level_notes": "Requires 2 to 3 months of memorization through daily sessions"
   },
   "claims": [
    {
@@ -171,24 +165,6 @@
    "reference_recordings": [],
    "sound_description": "Continuous beats from a nafa drum made from an iron fuel drum, accompanied by standing singers harmonizing to one of a limited set of traditional tunes."
   },
-  "movement_profile": {
-   "posture": "seated down in a row on the ground, crosslegged, usually the right leg over the left",
-   "footwork": "not described in sources",
-   "arms_and_hands": "haka nounou (short armed) performed close to the body, though Vavaʻu tradition allows wilder and wider arm movements",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "staggered rows; front row on ground, second on low bench, next on higher bench, last row standing or on benches and tables",
-   "partnering": "not described in sources",
-   "tempo_feel": "tempo of the dance has been increased feverishly",
-   "signature_moves": [
-    {
-     "name": "tafua",
-     "description": "silent part of the performance performing all typical haka dance gestures before singing starts"
-    }
-   ],
-   "levels_and_jumps": "seated rows ranging from ground level up to benches, tables, and standing positions",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "Drums of Iron",
    "logline": "Dancers sit in rows up to 500 strong, executing precise upper-body gestures to the heavy beats of fuel-drum nafa.",
@@ -199,22 +175,11 @@
     "The distribution of fakapale gifts by excited spectators",
     "The final feverish increase in tempo"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Sit cross-legged and learn close-body hand gestures",
-     "drills": [
-      "Cross-legged seating posture drill",
-      "Basic haka nounou hand movements close to the body"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Iron fuel drum nafa",
     "Staggered rows of seated performers",
     "Fakapale gifts placed on dancers"
    ],
-   "instructor_persona": "A Tongan dancemaster keeping rhythm with hand claps",
    "music_cue": "Heavy continuous nafa drumbeat followed by vocal entry"
   },
   "connections": [
@@ -232,65 +197,24 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "already primarily a seated dance",
-    "standing_version": "not applicable for primary rows",
-    "tempo_and_range": "reduced tempo and modified range",
-    "counts": "not described in sources",
-    "avoid": [
-     "over-extension"
-    ]
-   },
-   "children": {
-    "game_version": "sit at the ends of the rows as practiced in community groups",
-    "duration_minutes": "5",
-    "counts": "not described in sources",
-    "avoid": [
-     "complex prolonged memorisation"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-19T16:42:19Z",
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ]
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 6,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/ma-ulu-ulu-tonga.json"
  },
- "fingerprint": "7f4ec5cf3b1865a5",
- "updated": "2026-12-19"
+ "fingerprint": "133a83d2c90ef380",
+ "updated": "2026-12-22"
 }

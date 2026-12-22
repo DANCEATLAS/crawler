@@ -92,10 +92,6 @@
     "title": "“Śląsk”  -  Dance workshop: Learn to dance “Trojak”",
     "channel": "Polish Festival Federation Square",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -118,18 +114,10 @@
    "lineage": "Trojak is classified as a Silesian folk dance within the broader category of Polish folk dances. It is related to other European folk dances but maintains a distinct identity through its trio formation and musical structure."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a trio with one male and two female dancers.",
-    "Begin moving in sync from the same foot.",
-    "Male dancer partners with one female while the other dances alone.",
-    "Switch female partners with the male dancer.",
-    "Perform rolling movements on and off the male's arms.",
-    "Form a circle and move together.",
-    "Separate and move in opposite directions, then rejoin."
-   ],
    "rhythm": "Two distinct parts with different tempo and metre.",
    "formation": "Trio formation, often in a circle.",
-   "level_notes": "Basic partner exchanges and synchronized movements are accessible for beginners; detailed footwork is not described."
+   "level_notes": "Basic partner exchanges and synchronized movements are accessible for beginners; detailed footwork is not described.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -270,35 +258,6 @@
     "Show the trio separating and rejoining in opposite directions.",
     "Invite viewers to try basic partner switches and circle movement."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic trio formation and synchronized steps",
-     "drills": [
-      "Form a circle with two partners",
-      "Step in sync from the same foot",
-      "Practice partner switching without music"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Incorporate rolling arm movements and music tempo changes",
-     "drills": [
-      "Practice rolling on and off partner's arms",
-      "Dance to two-part music with tempo shifts",
-      "Coordinate separation and rejoining movements"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform full Trojak sequence with fluid partner exchanges",
-     "drills": [
-      "Combine all figures smoothly",
-      "Maintain circle formation during partner switches",
-      "Express musical changes through movement dynamics"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Circle formation of three dancers",
     "Rolling arm gestures",
@@ -353,7 +312,7 @@
   "qc_score": 8.7
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -366,6 +325,7 @@
    "footwork_counts": "lesson",
    "posture": "performance",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -577,6 +537,6 @@
   "polished": false,
   "file": "episodes/trojak.json"
  },
- "fingerprint": "34b7d35d775a0a92",
- "updated": "2026-12-12"
+ "fingerprint": "229db1f872e112c5",
+ "updated": "2026-12-22"
 }

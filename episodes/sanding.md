@@ -1,6 +1,6 @@
 # sanding — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** An exacting, warm rhythm-tap historian focused on acoustic nuance, spatial discipline, and precise ankle articulation.
 **Say it:** sanding, sand dancing, sand jigging
 
-## Episode 1 · Meet sanding · 9 min
+## Episode 1 · Meet sanding · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Scratching Rhythm from Sand
@@ -78,14 +78,10 @@ NARRATION: sanding is variant of soft-shoe: Sand dancing originated as a special
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Scatter fine sand evenly across a small wooden board or low-sided wooden box.
-NARRATION: Assume an upright posture with knees slightly softened and upper torso held completely motionless from the hips up.
-NARRATION: Count it: count the 2/2 bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: sanding is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how 19th-century stage dancers turned a handful of sand on a wooden floor into one of the most acoustically nuanced ancestors of American tap dance.
@@ -93,223 +89,7 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Isolate the ankles while maintaining a perfectly still torso. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Isolate the ankles while maintaining a perfectly still torso..
-NARRATION: Level: Level 1: Grounding and Stillness. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, warm rhythm-tap historian focused on acoustic nuance, spatial discipline, and precise ankle articulation.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Completely immobile and upright from the hips up, steady enough to balance a glass of water on the head.
-NARRATION: Immobile from the hips up.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 bar out loud, then in pairs of bars. The meter is 2/2.
-NARRATION: Rhythm pattern: Heavy syncopation over a 2/2 schottische framework..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Scatter fine sand evenly across a small wooden board or low-sided wooden box.
-NARRATION: Step 2: Assume an upright posture with knees slightly softened and upper torso held completely motionless from the hips up.
-NARRATION: Footwork from the sources: Rhythmic, swishing slides and shuffles executed from the ankles down with the soles never leaving the ground.
-NARRATION: Drill: Stand erect with a soft weight on both heels, eyes level.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute a forward sliding brush with the ball of one foot, scraping the sand against the wood.
-NARRATION: Step 4: Execute a backward dragging shuffle without lifting the sole entirely from the floor.
-NARRATION: Drill: Practice sliding one foot forward and back without bobbing the shoulders.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform gentle alternating heel-to-toe scuffs inside a two-foot square.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not bounce, tilt, or swing the torso or hips; avoid lifting the feet off the floor.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated on a sturdy chair with feet resting on a sand-strewn wooden board, executing gentle forward and backward sliding shuffles from the ankles while maintaining an upright, supported spine. · For children: Play 'The Water Glass Statue': dancers balance a light paper cup or beanbag on their heads while competing to make the clearest swishing sounds in the sand without letting the item drop.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated on a sturdy chair with feet resting on a sand-strewn wooden board, executing gentle forward and backward sliding shuffles from the ankles while maintaining an upright, supported spine. · For children: Play 'The Water Glass Statue': dancers balance a light paper cup or beanbag on their heads while competing to make the clearest swishing sounds in the sand without letting the item drop. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate the ankles while maintaining a perfectly still torso..
-NARRATION: Originally staged in variety halls, minstrel shows, and vaudeville theaters as a specialty exhibition of precision and balance, sanding later served as an artistic centerpiece in 20th-century tap exhibitions.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Generate continuous swishing sounds across loose sand. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Generate continuous swishing sounds across loose sand..
-NARRATION: Level: Level 2: The Sand Shuffle. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, warm rhythm-tap historian focused on acoustic nuance, spatial discipline, and precise ankle articulation.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Completely immobile and upright from the hips up, steady enough to balance a glass of water on the head.
-NARRATION: Immobile from the hips up.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 bar out loud, then in pairs of bars. The meter is 2/2.
-NARRATION: Rhythm pattern: Heavy syncopation over a 2/2 schottische framework..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Alternate sliding strokes between feet in syncopated 2/2 meter, keeping all action confined from the ankles down within a two-foot square.
-NARRATION: Drill: Spread a thin layer of sand on a practice board.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: swishing shuffle: A close-to-the-floor sliding shuffle where the sole skims across scattered sand to produce a rhythmic hiss.
-NARRATION: two-foot box slide: Stationary percussive shuffling and sliding entirely confined within a two-foot square area.
-NARRATION: Drill: Execute syncopated forward brushes maintaining continuous floor contact.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute reverse drag strokes to complete a basic two-beat shuffle.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not bounce, tilt, or swing the torso or hips; avoid lifting the feet off the floor.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated on a sturdy chair with feet resting on a sand-strewn wooden board, executing gentle forward and backward sliding shuffles from the ankles while maintaining an upright, supported spine. · For children: Play 'The Water Glass Statue': dancers balance a light paper cup or beanbag on their heads while competing to make the clearest swishing sounds in the sand without letting the item drop.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated on a sturdy chair with feet resting on a sand-strewn wooden board, executing gentle forward and backward sliding shuffles from the ankles while maintaining an upright, supported spine. · For children: Play 'The Water Glass Statue': dancers balance a light paper cup or beanbag on their heads while competing to make the clearest swishing sounds in the sand without letting the item drop. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Confined to a limited area of a few feet, such as a two-foot square zone or a designated wooden sand box.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Generate continuous swishing sounds across loose sand..
-NARRATION: Prominent 19th-century practitioners included Kitty O'Neil, Kitty Sharpe, Tommy Peel, Dick Carroll, and Harry Swinton (celebrated by composer Eubie Blake).
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Dance continuous syncopated schottische patterns within a compact frame. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Dance continuous syncopated schottische patterns within a compact frame..
-NARRATION: Level: Level 3: Syncopated Combinations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An exacting, warm rhythm-tap historian focused on acoustic nuance, spatial discipline, and precise ankle articulation.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Completely immobile and upright from the hips up, steady enough to balance a glass of water on the head.
-NARRATION: Immobile from the hips up.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 bar out loud, then in pairs of bars. The meter is 2/2.
-NARRATION: Rhythm pattern: Heavy syncopation over a 2/2 schottische framework..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Execute a backward dragging shuffle without lifting the sole entirely from the floor.
-NARRATION: Step 2: Alternate sliding strokes between feet in syncopated 2/2 meter, keeping all action confined from the ankles down within a two-foot square.
-NARRATION: Drill: Combine alternating slides into four-count syncopated phrases.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: swishing shuffle: A close-to-the-floor sliding shuffle where the sole skims across scattered sand to produce a rhythmic hiss.
-NARRATION: two-foot box slide: Stationary percussive shuffling and sliding entirely confined within a two-foot square area.
-NARRATION: Drill: Execute rapid ankle-driven direction shifts without breaking upper-body stillness.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the 2/2 bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform a continuous 32-count routine entirely inside a two-foot boundary.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not bounce, tilt, or swing the torso or hips; avoid lifting the feet off the floor.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated on a sturdy chair with feet resting on a sand-strewn wooden board, executing gentle forward and backward sliding shuffles from the ankles while maintaining an upright, supported spine. · For children: Play 'The Water Glass Statue': dancers balance a light paper cup or beanbag on their heads while competing to make the clearest swishing sounds in the sand without letting the item drop.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated on a sturdy chair with feet resting on a sand-strewn wooden board, executing gentle forward and backward sliding shuffles from the ankles while maintaining an upright, supported spine. · For children: Play 'The Water Glass Statue': dancers balance a light paper cup or beanbag on their heads while competing to make the clearest swishing sounds in the sand without letting the item drop. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Confined to a limited area of a few feet, such as a two-foot square zone or a designated wooden sand box.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Dance continuous syncopated schottische patterns within a compact frame..
-NARRATION: Derived from 19th-century straight jigging, soft-shoe, and British/Irish clog and hornpipe dancing blended with African-American rhythmic traditions.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

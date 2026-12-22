@@ -4,6 +4,7 @@
  "name": "Gnawa",
  "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "gnawa",
  "countries": [
   "MA"
  ],
@@ -111,6 +112,9 @@
   "sacred_note": "The lila/derdeba is a sacred healing and possession ritual. Outsiders should respect the privacy of these ceremonies and the spiritual nature of the trance state.",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -291,7 +295,7 @@
   "qc_score": 9.35
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 6,
   "of": 6
  },
@@ -305,6 +309,6 @@
   "polished": false,
   "file": "episodes/gnawa-morocco.json"
  },
- "fingerprint": "04dae21a69679441",
- "updated": "2026-12-19"
+ "fingerprint": "030bed508fda1491",
+ "updated": "2026-12-22"
 }

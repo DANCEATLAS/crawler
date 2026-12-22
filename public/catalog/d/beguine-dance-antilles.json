@@ -4,6 +4,7 @@
  "name": "Beguine (dance)",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "beguine",
  "countries": [
   "FR"
  ],
@@ -92,14 +93,10 @@
    "lineage": "Derived from a fusion of local Caribbean rhythms, African Bélé, and French ballroom influences."
   },
   "teaching": {
-   "basic_steps": [
-    "Establish close-embrace couple position",
-    "Execute rhythmic hip roll",
-    "Maintain a slow, steady 4/4 tempo"
-   ],
    "rhythm": "4/4 time",
    "formation": "Couple dance",
-   "level_notes": "technique not described in sources"
+   "level_notes": "technique not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -191,16 +188,6 @@
     "Hollywood's portrayal by Astaire and Powell",
     "The technical connection to the rumba"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the rhythm",
-     "drills": [
-      "Listen to 4/4 time signatures",
-      "Practice basic hip swaying"
-     ]
-    }
-   ],
    "visual_motifs": [
     "1930s ballroom attire",
     "Archive footage of Fred Astaire",
@@ -260,8 +247,8 @@
   "qc_score": 8.95
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 6,
+  "standard": "AR-2",
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -289,12 +276,16 @@
     "label": "the instruments and what the music sounds like"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -311,6 +302,6 @@
   "polished": false,
   "file": "episodes/beguine-dance-antilles.json"
  },
- "fingerprint": "96a6ad9eb79ee1de",
- "updated": "2026-12-16"
+ "fingerprint": "4c521a3381099ca0",
+ "updated": "2026-12-22"
 }

@@ -114,10 +114,6 @@
     "title": "Get trained in Kerala Natanam | BEGINNERS | കേരള നടനം",
     "channel": "KeralaCulture",
     "level": "beginner",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -125,10 +121,6 @@
     "title": "Learn Kerala Natanam from Guru Gopinath Natanagramam",
     "channel": "KeralaCulture",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -136,10 +128,6 @@
     "title": "Kerala Natanam :: Classical Dance :: Online Classes. Prof. S. Lekha Thankachy H.O.D in Dance (RTD.)",
     "channel": "Lekha Thankachy KeralaNatanam",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -160,15 +148,10 @@
    "lineage": "The dance is a direct descendant of Kathakali and Mohiniyattam. It was created as a modern evolution of these forms to suit the proscenium stage and diverse thematic content."
   },
   "teaching": {
-   "basic_steps": [
-    "Assume the modified tribhanga stance, departing from the wide Kathakali square pose.",
-    "Practice angika abhinaya using gestures to represent specific characters or objects.",
-    "Execute satvika abhinaya to convey facial expressions and internal emotions.",
-    "Coordinate hand mudras with rhythmic footwork adapted from Kathakali patterns."
-   ],
    "rhythm": "Based on Carnatic music talas, though specific rhythmic patterns are not described in sources.",
    "formation": "Varies between solo (Ekamga), group (Samgha), and pair dancing.",
-   "level_notes": "Requires a foundation in Kathakali or Mohiniyattam technique but is designed to be more physically accessible than traditional Kathakali."
+   "level_notes": "Requires a foundation in Kathakali or Mohiniyattam technique but is designed to be more physically accessible than traditional Kathakali.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -293,17 +276,6 @@
     "The 1993 conference in Trivandrum where the dance finally received its formal name.",
     "A montage of an 'Indian ballet' showing the scale of the group performances."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the basic stance",
-     "drills": [
-      "Transitioning from a neutral standing position to the tribhanga pose.",
-      "Basic hand mudras for common objects (e.g., flower, bird).",
-      "Simple facial expression exercises (satvika abhinaya)."
-     ]
-    }
-   ],
    "visual_motifs": [
     "The three-bend (tribhanga) silhouette",
     "Realistic costumes (Jesus Christ, hunter, peasant)",
@@ -354,7 +326,7 @@
   "qc_score": 9.5
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -366,6 +338,7 @@
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -662,6 +635,6 @@
   "polished": false,
   "file": "episodes/kerala-natanam.json"
  },
- "fingerprint": "72a3fc459c96ebdd",
- "updated": "2026-12-08"
+ "fingerprint": "2b01718ebbd027a2",
+ "updated": "2026-12-22"
 }

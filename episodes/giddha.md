@@ -1,6 +1,6 @@
 # Giddha — episode pack
 
-*Status: draft · built 2026-11-24 · judge 8.7 · 11/11 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 8.7 · 11/11 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; signature moves; notable figures; two or more connections
 

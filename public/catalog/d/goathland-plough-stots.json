@@ -99,12 +99,10 @@
  },
  "profile": {
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "Circular hilt-and-point sword chain",
-   "level_notes": "Requires coordinating continuous contact with adjacent dancers' sword points while executing circular patterns."
+   "level_notes": "Requires coordinating continuous contact with adjacent dancers' sword points while executing circular patterns.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -264,8 +262,8 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -279,13 +277,16 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -354,6 +355,6 @@
   "polished": false,
   "file": "episodes/goathland-plough-stots.json"
  },
- "fingerprint": "39ebc65a9d66447a",
- "updated": "2026-12-17"
+ "fingerprint": "b48c6b1f48c60e60",
+ "updated": "2026-12-22"
 }

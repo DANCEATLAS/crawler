@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "eunyul-talchum",
  "name": "Eunyul talchum",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KP"
@@ -128,6 +128,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -150,12 +153,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "It is a type of talchum and is categorized as one of the sandaenori mask dances.",
    "lineage": "It belongs to the talchum family and is specifically a form of sandaenori."
-  },
-  "teaching": {
-   "basic_steps": [],
-   "rhythm": "not described in sources",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -270,19 +267,6 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Masks of Eunyul",
    "logline": "Explore the six acts of Eunyul talchum, a traditional mask drama from Hwanghae Province.",
@@ -294,12 +278,10 @@
     "Focus on the Dance of the Old Couple.",
     "Recognition as Important Intangible Cultural Property No. 61."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Traditional Korean masks",
     "Hwanghae Province landscapes"
    ],
-   "instructor_persona": "Cultural historian",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -317,85 +299,34 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-13T17:34:51Z",
   "qc_score": 7.6
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 4,
-  "of": 15,
+  "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 13,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 10,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/eunyul-talchum.json"
  },
- "fingerprint": "e87a30f4ecb768ba",
- "updated": "2026-12-19"
+ "fingerprint": "7c75bfe0bdf52031",
+ "updated": "2026-12-22"
 }

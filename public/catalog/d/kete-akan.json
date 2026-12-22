@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kete-akan",
  "name": "Kete",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GH"
@@ -84,6 +84,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -92,30 +95,6 @@
     "not_vertical"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "NN3ovqmTCIg",
-    "title": "Learning Kete - Day 1",
-    "channel": "Oyoos Art & Crafts ",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "jRC-qF6xYPY",
-    "title": "Kete, Adowa and fontomfrom dance tutorials by Nana Boateng",
-    "channel": "Prince Agyenim Boateng ",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "adowa"
   ]
@@ -130,12 +109,6 @@
    "notable_figures": "Robert Sutherland Rattray (early documentation), J.H. Kwabena Nketia (musical structure study), James Koetting (musical structure study).",
    "regional_variants": "Composition of the ensemble may differ slightly between communities.",
    "lineage": "not described in sources"
-  },
-  "teaching": {
-   "basic_steps": [],
-   "rhythm": "not described in sources",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -225,19 +198,6 @@
    "reference_recordings": [],
    "sound_description": "A percussion-heavy ensemble sound featuring the interplay of various drums, bells, and rattles, led by a master drum that directs the rhythmic flow."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Royal Pulse of the Asante",
    "logline": "Explore the Kete ensemble, a royal musical tradition of the Akan people that bridges the gap between ancient court ceremony and modern education.",
@@ -249,34 +209,16 @@
     "The transition of Kete into modern Ghanaian schools and universities.",
     "The ceremonial contexts of Kete, including durbars and festivals."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Red and black checkered cloth on drum shells",
     "Carved hardwood drum bodies",
     "The master drum (Kwadum) in action"
    ],
-   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Not derivable yet",
-    "standing_version": "Not derivable yet",
-    "tempo_and_range": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "Not derivable yet",
-    "duration_minutes": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "UCLA Ethnomusicology Spring Festival of World Music 2025: Music and Dance of Ghana Ensemble",
@@ -293,19 +235,9 @@
   "qc_score": 9.25
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -314,240 +246,18 @@
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "NN3ovqmTCIg",
-   "url": "https://www.youtube.com/watch?v=NN3ovqmTCIg",
-   "title": "Learning Kete - Day 1",
-   "channel": "Oyoos Art & Crafts ",
-   "analysed_on": "2026-12-14",
-   "level": "beginner",
-   "language": "English",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Teacher introduces the lesson on Kete dance"
-    },
-    {
-     "t": "0:20",
-     "seconds": 20,
-     "segment": "breakdown",
-     "note": "Demonstrating hand movement practice"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Kete hand movements",
-     "counts": "free count",
-     "description": "Traditional rhythmic arm and hand gestures"
-    }
-   ],
-   "cues": [
-    "watch out to practice",
-    "the hand movements"
-   ],
-   "common_mistakes": [
-    "watch out to practice the hand movements"
-   ],
-   "teacher_style": "The instructor guides students through traditional Kete hand and body movements with a welcoming and encouraging demeanor. She breaks down the rhythms and movements step-by-step while demonstrating.",
-   "distinctive_method": "Focusing heavily on upper body hand isolation before integrating full body steps.",
-   "what_works": [
-    "Clear demonstrations from front and back angles",
-    "Friendly and encouraging tone"
-   ],
-   "what_hinders": [
-    "No explicit verbal counting system provided"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "Teacher stands in front of a white wall, smiling and showing body orientation from the front and back.",
-     "viewpoint": "front and back, unknown mirror",
-     "cannot_infer": "exact footwork",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 20,
-     "end_s": 40,
-     "topic": "movement",
-     "observation": "Instructor demonstrates repetitive upper body hand movements in place.",
-     "viewpoint": "front, unknown mirror",
-     "cannot_infer": "lower body foot placement",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "jRC-qF6xYPY",
-   "url": "https://www.youtube.com/watch?v=jRC-qF6xYPY",
-   "title": "Kete, Adowa and fontomfrom dance tutorials by Nana Boateng",
-   "channel": "Prince Agyenim Boateng ",
-   "analysed_on": "2026-12-12",
-   "level": "beginner",
-   "language": "Twi",
-   "counting_scheme": "right-left",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "The teacher introduces himself and the dance."
-    },
-    {
-     "t": "0:52",
-     "seconds": 52,
-     "segment": "context",
-     "note": "The teacher explains the cultural significance of the dance."
-    },
-    {
-     "t": "1:37",
-     "seconds": 97,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the steps of the dance."
-    },
-    {
-     "t": "4:18",
-     "seconds": 258,
-     "segment": "music_practice",
-     "note": "The teacher practices the steps with the music."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic step",
-     "counts": "right-left",
-     "description": "A simple step that involves moving the feet from side to side."
-    }
-   ],
-   "cues": [
-    "right",
-    "left"
-   ],
-   "images": [
-    "The teacher compares the movement to the sound of a bell."
-   ],
-   "common_mistakes": [
-    "The teacher mentions that students often forget to move their hands."
-   ],
-   "teacher_style": "The teacher explains the cultural context and meaning of the dance before demonstrating the steps. He uses a combination of verbal instruction and physical demonstration to guide the student through the movements.",
-   "distinctive_method": "The teacher uses a combination of verbal instruction and physical demonstration to guide the student through the movements.",
-   "what_works": [
-    "The teacher's clear and concise explanations make the steps easy to follow."
-   ],
-   "what_hinders": [
-    "The lack of a mirror view makes it difficult to see the steps from all angles."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher is standing in front of a drum and explaining the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 52,
-     "end_s": 60,
-     "topic": "teaching",
-     "observation": "The teacher is explaining the cultural significance of the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 137,
-     "end_s": 145,
-     "topic": "movement",
-     "observation": "The teacher is demonstrating the basic step of the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 418,
-     "end_s": 425,
-     "topic": "movement",
-     "observation": "The teacher is practicing the steps with the music.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "L4dXTW0hb4M",
-   "url": "https://www.youtube.com/watch?v=L4dXTW0hb4M",
-   "analysed_on": "2026-12-04",
-   "observation": {
-    "setting": "indoor room, likely a school or studio, with a group of children and one adult",
-    "dancers": "one adult woman and a large group of children, mixed gender",
-    "formation_and_space": "the adult is in the center, the children are arranged in a dense, multi-row formation behind and to the sides of her",
-    "posture": "upright torso, knees are bent and flexible, weight is shifted between feet",
-    "footwork": "rhythmic stepping, lifting feet and placing them firmly on the floor in time with the drums; the exact weight transfer is obscured by the camera angle and movement",
-    "arms_and_hands": "arms are held at various heights, often bent at the elbows with hands open or gesturing, moving in coordination with the rhythm",
-    "hips_and_torso": "subtle torso swaying and hip movement, with the adult dancer showing more pronounced isolations",
-    "partnering": "none",
-    "levels_jumps_turns": "the adult dancer performs a deep squat and rises back up; no jumps or turns are performed",
-    "costume_and_props": "all dancers wear traditional Ghanaian Kente cloth outfits, including skirts and tops; the adult wears beaded necklaces and armbands",
-    "cannot_infer": "the fast-paced movement and camera angle make it difficult to determine the precise footwork and weight transfer of the children",
-    "music_heard": {
-     "instruments": [
-      "drums"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "the adult dancer performs a rhythmic, grounded step while moving her arms in a fluid, circular motion"
-     },
-     {
-      "start_s": 45,
-      "end_s": 50,
-      "what": "the adult dancer executes a deep, controlled squat while maintaining the rhythmic arm movements"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 10,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 8,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/kete-akan.json"
  },
- "fingerprint": "db4e753d1531bfe5",
- "updated": "2026-12-14"
+ "fingerprint": "54055b7b32c43ee6",
+ "updated": "2026-12-22"
 }

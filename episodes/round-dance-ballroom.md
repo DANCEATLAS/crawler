@@ -1,14 +1,14 @@
 # Round dance (ballroom) — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the costume & setting section; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm.
 **Say it:** Round dance (ballroom), round dancing, choreographed ballroom dance
 
-## Episode 1 · Meet Round dance (ballroom) · 9 min
+## Episode 1 · Meet Round dance (ballroom) · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Follow the Caller: The Ballroom that Moves as One
@@ -73,11 +73,10 @@ NARRATION: Round dance (ballroom) is variant of Salsa rueda: A circular called d
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
-NEEDS: teaching steps
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Round dance (ballroom) is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: On a crowded ballroom floor, dozens of couples dance intricate routines without colliding, guided seamlessly by a caller who anticipates every step.
@@ -85,201 +84,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — React to spoken cues delivered ahead of the beat · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: React to spoken cues delivered ahead of the beat.
-NARRATION: Level: Level 1: Audio Timing. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
-MUSIC: silence
-NEEDS: posture
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Listen to rhythmic counts and identify the advance prompt before bar one
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-NEEDS: teaching steps
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Step on beat one upon hearing the prompt cue
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-NEEDS: teaching steps
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walk forward along the counter-clockwise line in time with called timing
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not confuse with circle dancing where dancers connect in a circular chain; avoid improvising unannounced figures out of sync with the cue sheet.
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: React to spoken cues delivered ahead of the beat.
-NARRATION: Round dancing functions primarily as an organised social dance activity.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Maintain room alignment in counter-clockwise travel · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain room alignment in counter-clockwise travel.
-NARRATION: Level: Level 2: Directional Flow. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
-MUSIC: silence
-NEEDS: posture
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Travel along the outer perimeter maintaining couple spacing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-NEEDS: teaching steps
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Rising and stretching figure: A step executed when the music swells and pauses briefly to extend body line with the melody.
-NARRATION: Syncopated step: A quick step inserted to align with syncopated moments in the musical arrangement.
-NARRATION: Drill: Execute smooth directional shifts on command
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Halt cleanly on called pauses
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not confuse with circle dancing where dancers connect in a circular chain; avoid improvising unannounced figures out of sync with the cue sheet.
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circular counter-clockwise progression around the ballroom floor
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain room alignment in counter-clockwise travel.
-NARRATION: The discipline is guided by cuers and choreographers who map figures to music, with standardisation overseen by organisations such as Roundalab (the International Association of Round Dance Teachers, Inc.).
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Link varied figures across rhythm changes · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Link varied figures across rhythm changes.
-NARRATION: Level: Level 3: Cue Sheet Execution. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An experienced Roundalab-certified cuer who values precision, musicality, and communal rhythm.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-ON SCREEN: Demonstration withheld until posture is sourced
-MUSIC: silence
-NEEDS: posture
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Transition between smooth rise-and-fall and quick syncopations
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-NEEDS: teaching steps
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Rising and stretching figure: A step executed when the music swells and pauses briefly to extend body line with the melody.
-NARRATION: Syncopated step: A quick step inserted to align with syncopated moments in the musical arrangement.
-NARRATION: Drill: Dance a continuous three-figure sequence from a cue sheet
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain partner coordination through an unannounced phase progression
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not confuse with circle dancing where dancers connect in a circular chain; avoid improvising unannounced figures out of sync with the cue sheet.
-ON SCREEN: Side-by-side: source-supported correction
-MUSIC: silence
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circular counter-clockwise progression around the ballroom floor
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Link varied figures across rhythm changes.
-NARRATION: Round dancing stems from social and ballroom dance lineages, distinct from folk circle dancing where dancers connect hand-to-hand in a circular chain.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -291,7 +96,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'zPu8v4-S4DA', 'checked_by_vision_model': False, 'title': 'What is Choreographed Ballroom Dance?'}

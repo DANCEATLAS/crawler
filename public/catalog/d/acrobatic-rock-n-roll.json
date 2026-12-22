@@ -310,8 +310,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -321,11 +321,12 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -388,6 +389,6 @@
   "polished": true,
   "file": "episodes/acrobatic-rock-n-roll.json"
  },
- "fingerprint": "855164410fa1fd2f",
- "updated": "2026-12-04"
+ "fingerprint": "b67d1033b59c6003",
+ "updated": "2026-12-22"
 }

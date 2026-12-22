@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "lion-dance-china",
  "name": "Lion Dance",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "malaysian-dance",
  "countries": [
   "CN"
  ],
@@ -147,6 +148,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -155,30 +159,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "NxgRXzNK_y8",
-    "title": "【十分鐘學戰鼓】舞獅戰鼓教學：進場節奏",
-    "channel": "老師什麼都得教",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "F5dyW8eDCZQ",
-    "title": "How to do basic lion dance tricks",
-    "channel": "EHS Lion Dance",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "dragon-dance",
    "lion-dance"
@@ -194,18 +174,6 @@
    "notable_figures": "Tang dynasty poet Bai Juyi documented foreign hu lion dancers in his poem Western Liang Arts. In the late 19th and early 20th centuries, Feng Gengzhang of Heshan County, Guangdong, established the Hok San style by designing lion movements inspired by cats and introducing specialized drum patterns. Li Yi Sheng introduced the Hok San style to Singapore in the 1920s.",
    "regional_variants": "The tradition branches into Northern (Bei Shi) and Southern (Nan Shi) forms. Southern sub-styles include Fut San (Buddha Mountain), known for strong kung fu stances and aggressive expressions, and Hok San (Crane Mountain), known for cat-like agility. Other distinct variants include the Green Lion (Qing Shi) of Fujian and Taiwan, the Hakka lion, and international adaptations such as Japanese Shishi-mai, Korean lion dances, and Vietnamese Múa lân.",
    "lineage": "Historically passed down within imperial courts, Buddhist temples, and Southern Chinese martial arts schools (kung fu kwoons). Modern transmission occurs through commercial lion dance associations, international sports federations, and diaspora community centers around the world."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Establish deep martial arts horse stance (Ma Bu) for structural balance",
-    "Head dancer manipulates interior pull-strings to control eye winks and ear twitches",
-    "Tail dancer bends forward at hips, gripping the head dancer's waist belt",
-    "Coordinate forward steps in rhythm with the main barrel drum beat",
-    "Perform the 'choy chang' routine: approach target lettuce, inspect cautiously, consume, and bow"
-   ],
-   "rhythm": "Driven by dynamic 4/4 or free-meter percussive signals on the shigu drum, cymbals, and gong",
-   "formation": "Duets (head dancer and tail dancer inside one frame) or soloist (single small lion)",
-   "level_notes": "Beginners master lower-body stability, drum cues, and basic head mechanics before attempting high-wire or pole routines."
   },
   "claims": [
    {
@@ -369,24 +337,6 @@
    "reference_recordings": [],
    "sound_description": "A resonant, driving soundscape created by heavy wooden drumstick strikes on a tight hide drumhead, accompanied by sharp brass cymbal crashes and booming gong accents."
   },
-  "movement_profile": {
-   "posture": "Low, grounded stance with bent knees derived from traditional Chinese martial arts horse stances",
-   "footwork": "technique not described in sources",
-   "arms_and_hands": "Head dancer holds weight of frame overhead while pulling control cords for eyes, mouth, and ears",
-   "hips_and_torso": "Tail dancer maintains bent spine, transferring weight to support head dancer during high lifts",
-   "formation_and_space": "Linear paths, circular probing, and vertical climbing on stool towers or elevated metal posts",
-   "partnering": "Rigid synchronicity between head dancer (lead) and tail dancer (support and propulsion)",
-   "tempo_feel": "Energetic and rhythmic, transitioning rapidly between stillness and explosive leaping",
-   "signature_moves": [
-    {
-     "name": "Choy Chang",
-     "description": "The lion approaches hanging lettuce, inspects it with feline curiosity, swallows it, and spits the leaves for good luck."
-    }
-   ],
-   "levels_and_jumps": "Extensive ground work combined with high lifts, balancing on spheres or stool pyramids, and high-post jumping",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid breaking synchronization between head and tail, or dropping structural alignment during lifts."
-  },
   "episode_brief": {
    "title_hook": "Awakening the Auspicious Beast",
    "logline": "Discover how two dancers combine martial strength, percussion, and intricate puppetry to bring China's ancient lion dance to life.",
@@ -397,22 +347,11 @@
     "Acrobatic leap: head and tail dancers coordinate elevated balance atop narrow platforms.",
     "Festive finale: the lion spits green lettuce leaves and red envelopes to bless the gathering crowds."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master footwork rhythm and interior head control mechanics",
-     "drills": [
-      "Practice horse stance holding weight overhead",
-      "Operate eye and ear cord pulls in time with simple drumbeats"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Vibrant papier-mâché head with popping eyes and glowing mirror",
     "Synchronized leg work beneath colorful silk fur tail",
     "Red envelopes (lai see) suspended with lettuce leaves"
    ],
-   "instructor_persona": "A focused martial arts master and seasoned lion head performer detailing structural mechanics and symbolic intent.",
    "music_cue": "Thunderous opening shigu drum roll accompanied by clashing brass cymbals."
   },
   "connections": [
@@ -430,22 +369,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "0",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Shinoro Lion Dance 2015.webm",
@@ -522,75 +445,20 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   }
-  ],
-  "via": {
-   "study_video": "performance"
-  },
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
- "performances": [
-  {
-   "youtube_id": "Bs0GuU0cUtw",
-   "url": "https://www.youtube.com/watch?v=Bs0GuU0cUtw",
-   "analysed_on": "2026-12-19",
-   "observation": {
-    "setting": "a city street, likely for a festive or celebratory occasion",
-    "dancers": "two pairs of men, each pair operating a lion costume",
-    "formation_and_space": "the lions move around a set of elevated poles, occasionally jumping onto them",
-    "posture": "the dancers are in a deep, crouched, and athletic stance to support the lion costume",
-    "footwork": "the dancers perform quick, precise steps and jumps to navigate the poles and the ground",
-    "arms_and_hands": "the front dancer manipulates the lion's head and eyes, while the rear dancer supports the body",
-    "hips_and_torso": "the dancers use their torsos to create fluid, expressive movements for the lion",
-    "partnering": "the two dancers in each costume work in close coordination to mimic the lion's movements",
-    "levels_jumps_turns": "the lions jump onto and off of elevated poles, and perform turns and leaps",
-    "costume_and_props": "elaborate, colorful lion costumes with fur and decorative elements; elevated poles",
-    "cannot_infer": "the exact weight transfer and footwork are partially obscured by the costume",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "cymbals",
-      "gong"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 3,
-      "end_s": 10,
-      "what": "the lion performs a series of quick, rhythmic head shakes and eye blinks"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 1,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/lion-dance-china.json"
  },
- "fingerprint": "0fbc823b8df39a90",
- "updated": "2026-12-19"
+ "fingerprint": "d173ad6f8b579f0d",
+ "updated": "2026-12-22"
 }

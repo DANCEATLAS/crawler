@@ -4,6 +4,7 @@
  "name": "Nutbush (dance)",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "nutbush",
  "countries": [
   "AU"
  ],
@@ -260,7 +261,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 9,
   "of": 15,
   "missing": [
@@ -282,7 +283,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -299,6 +300,6 @@
   "polished": false,
   "file": "episodes/nutbush-dance.json"
  },
- "fingerprint": "728f262e1f4a82fd",
- "updated": "2026-12-02"
+ "fingerprint": "341372f741a1ed38",
+ "updated": "2026-12-22"
 }

@@ -282,8 +282,8 @@
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -293,14 +293,17 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -358,6 +361,6 @@
   "polished": false,
   "file": "episodes/grida-dance.json"
  },
- "fingerprint": "d3c5df85e45e54af",
- "updated": "2026-11-21"
+ "fingerprint": "35bf8ccb3b96883d",
+ "updated": "2026-12-22"
 }

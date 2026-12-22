@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yangju-byeolsandae-nori",
  "name": "Yangju byeolsandae nori",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KR"
@@ -75,6 +75,9 @@
   "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "unread"
+  },
   "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
    "verdict": "pass",
@@ -92,15 +95,6 @@
    "notable_figures": "Lee Eul-chuk is recorded as the main organiser of the show and the first to produce mask dramas in Yangju.",
    "regional_variants": "The tradition spread mainly from Seoul and Gyeonggi Province to Aeohgae, Manrijae, Gameundol, Nokbeon, Sajikgol, Gupabal, Nodes, Toegyewon and Uijeongbu, though it is no longer performed in these external regions.",
    "lineage": "Originated from sandae gabhee, a welcoming ceremony for Chinese diplomats, and is also called sandi nori, sanji nori, or sandu nori."
-  },
-  "teaching": {
-   "basic_steps": [
-    "geodeureumsik dance style movement",
-    "kkaekkisik dance style movement"
-   ],
-   "rhythm": "taryong or gutgurigok",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -160,19 +154,6 @@
    "reference_recordings": [],
    "sound_description": "Played with traditional Korean instruments including two piri flutes, a jeotdae, a haegeum, a janggu drum, and a buk drum, occasionally supplemented by a kkwaenggari gong and driven by taryong or gutgurigok rhythms."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Mask Drama Born From Broken Promises",
    "logline": "Government officials in Yangju create their own mask drama after visiting touring troupes fail to show.",
@@ -183,14 +164,12 @@
     "The preparation ritual at Sagikgol north of Mount Bulgok featuring traditional food offerings and shaman house props.",
     "The all-night performance stretching from evening dusk to dawn featuring twenty-two distinct masks."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Traditional carved wooden and paper masks",
     "Ritual food tables set with jora, tteok, and meat offerings",
     "Piri flutes and janggu drums",
     "Performances unfolding from night into dawn"
    ],
-   "instructor_persona": "A traditional Korean cultural arts practitioner",
    "music_cue": "Traditional piri flute and janggu drum ensemble playing in taryong rhythm"
   },
   "connections": [
@@ -208,86 +187,30 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-06T17:15:39Z",
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 5,
-  "of": 15,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "ritual_context": true
+  ]
  },
+ "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 9,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/yangju-byeolsandae-nori.json"
  },
- "fingerprint": "68240e4d2a7c94cb",
- "updated": "2026-12-19"
+ "fingerprint": "6fa62ba3e2d6be4c",
+ "updated": "2026-12-22"
 }

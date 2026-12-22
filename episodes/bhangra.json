@@ -2,13 +2,13 @@
  "slug": "bhangra",
  "name": "Bhangra",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:55Z",
+ "built_at": "2026-12-22T02:52:32Z",
  "researched_at": "2026-11-30T23:28:33Z",
  "qc_score": 10.0,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -177,19 +177,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Vigorous kicks",
-     "Bends of the body",
-     "Count it: 5-6-7-8.",
-     "Chapter 1 takes it slowly from here."
+     "Bhangra is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -205,462 +201,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Learn basic circle formation and shoulder movements",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Learn basic circle formation and shoulder movements.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Punjabi folk dance practitioner rooted in traditional agrarian and communal celebration."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "upraised, thrusting arm or shoulder movements"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 5-6-7-8.",
-      "Rhythm pattern: syncopated with accents on weak beats and a swinging character.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Vigorous kicks",
-      "Step 2: Bends of the body",
-      "Footwork from the sources: vigorous kicks, leaps, and bends of the body",
-      "Drill: Circle positioning"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Upraised thrusting arm movements",
-      "Step 4: Shoulder movements",
-      "Drill: Upraised arm thrusts"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic stepping"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin",
-      "Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements",
-      "For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 5-6-7-8.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Learn basic circle formation and shoulder movements.",
-      "Traditionally associated with the vernal Vaisakhi harvest festival and full moon nights after wheat sowing, embodying masculine values of labor, virility, and communal accomplishment.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Execute vigorous kicks and body bends",
-   "level": "Intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Execute vigorous kicks and body bends.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Punjabi folk dance practitioner rooted in traditional agrarian and communal celebration."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "upraised, thrusting arm or shoulder movements"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 5-6-7-8.",
-      "Rhythm pattern: syncopated with accents on weak beats and a swinging character.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Vigorous kicks",
-      "Step 2: Bends of the body",
-      "Drill: Vigorous kicks"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Upraised thrusting arm movements",
-      "Step 4: Shoulder movements",
-      "Kicks and Leaps: Vigorous kicks, leaps, and bends of the body paired with upraised thrusting arm movements",
-      "Drill: Body bends"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Shouting refrains"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin",
-      "Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements",
-      "For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 5-6-7-8.",
-      "Full tempo, the whole sequence, twice. Formation: performed in a circle in an open place"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Execute vigorous kicks and body bends.",
-      "Patronized by the Maharaja of Patiala in 1953, with early development led by the Deepak family brothers (Manohar, Avtar, Gurbachan), dhol player Bhana Ram Sunami, and modern skaters like Janvi Jindal.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Incorporate acrobatic elements and complex stage patterns",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Incorporate acrobatic elements and complex stage patterns.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A grounded Punjabi folk dance practitioner rooted in traditional agrarian and communal celebration."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "upraised, thrusting arm or shoulder movements"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 5-6-7-8.",
-      "Rhythm pattern: syncopated with accents on weak beats and a swinging character.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Upraised thrusting arm movements",
-      "Step 2: Shoulder movements",
-      "Drill: Leaps and acrobatics"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Kicks and Leaps: Vigorous kicks, leaps, and bends of the body paired with upraised thrusting arm movements",
-      "Drill: Free-form stage sequences"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin",
-      "Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements",
-      "For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 5-6-7-8.",
-      "Full tempo, the whole sequence, twice. Formation: performed in a circle in an open place"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Incorporate acrobatic elements and complex stage patterns.",
-      "Rooted in historical Sialkot agrarian practices and martial connections, sharing close affinities with regional folk dances such as Jhummar, Luddi, and Giddha.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -721,9 +264,9 @@
    "title": "Kunndhi Muchhh | Ammy virk | #bhangradancecover #bhangra #ammyvirk #trendingshorts #dance #youtube"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Traditional dancers wear a colourful outfit consisting of a lungi, kurta, waistcoat, and turban, performing in open village spaces or communal arenas.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3APunjabi_Pengra_Drummer.JPG",
@@ -896,6 +439,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4768f5e1aa863421b6dbc42b146a57784b7245097bb786143b76f2ff353c9228",
+ "input_fingerprint": "7109644909ddacb103dcca3efb467e096f64f62253dcdf99f48f07f02154a418",
  "hero_checked": null
 }

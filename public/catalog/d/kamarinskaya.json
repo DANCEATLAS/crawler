@@ -129,12 +129,10 @@
    "lineage": "Kamarinskaya is classified as a subclass of the Russian plyaska. Its structural approach to melodic repetition directly generated the symphonic lineage of Russian nationalist composition in the 19th century."
   },
   "teaching": {
-   "basic_steps": [
-    "technique not described in sources"
-   ],
    "rhythm": "Quick ostinato naigrish characterized by three-bar phrase lengths played in moto perpetuo",
    "formation": "Squatting dance (Kazatsky), individual or informal grouping",
-   "level_notes": "Requires high leg stamina to maintain sustained squatting movements across repeated three-bar musical cycles"
+   "level_notes": "Requires high leg stamina to maintain sustained squatting movements across repeated three-bar musical cycles",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -269,35 +267,6 @@
     "Explore Tchaikovsky's 1888 diary metaphor: how this single dance acorn produced the entire oak of Russian symphonic music.",
     "Conclude with a contemporary balalaika quartet powering a high-speed squatting performance."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Ear and Pulse",
-     "goal": "Internalize the three-bar phrase structure of the naigrish",
-     "drills": [
-      "Clap the downbeat of each measure across three-bar cycles",
-      "Track the beginning of each repeating melodic loop without losing the underlying pulse",
-      "Shift body weight in place across the three-bar phrase without descending"
-     ]
-    },
-    {
-     "level": "Level 2: Squat Transitions",
-     "goal": "Condition the legs for low-level Kazatsky movements",
-     "drills": [
-      "Lower into a supported squat and hold for one three-bar cycle",
-      "Practice alternating weight on the balls of the feet while maintaining low elevation",
-      "Execute single squat-and-rise pulses synchronized to the balalaika pulse"
-     ]
-    },
-    {
-     "level": "Level 3: Moto Perpetuo Endurance",
-     "goal": "Sustain continuous squatting movement through multiple naigrish repetitions",
-     "drills": [
-      "Perform continuous low-level squats across 4 consecutive melody loops",
-      "Introduce directional travel during repeated three-bar cycles",
-      "Endure 12 full repetitions of the ostinato tune without breaking rhythm"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Rapidly plucking fingers on a triangular balalaika",
     "Low-angle shots of boots pounding the floor in deep squats",
@@ -344,8 +313,8 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -353,16 +322,23 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -426,6 +402,6 @@
   "polished": false,
   "file": "episodes/kamarinskaya.json"
  },
- "fingerprint": "0bf98ca595eda5d5",
- "updated": "2026-12-16"
+ "fingerprint": "b27796fe42ef951c",
+ "updated": "2026-12-22"
 }

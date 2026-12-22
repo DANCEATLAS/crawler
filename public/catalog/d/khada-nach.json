@@ -113,14 +113,10 @@
    "lineage": "not described in sources"
   },
   "teaching": {
-   "basic_steps": [
-    "Balance an earthenware pot securely on the head",
-    "Drape a veil over the face while maintaining equilibrium",
-    "Move along a circular pathway to the beat of the dhol"
-   ],
    "rhythm": "not described in sources",
    "formation": "circular position",
-   "level_notes": "Requires head-balance coordination and spatial awareness while veiled."
+   "level_notes": "Requires head-balance coordination and spatial awareness while veiled.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -249,35 +245,6 @@
     "She steps into a steady circular trajectory as family members gather.",
     "The performance culminates with rhythmic turns while preserving pot stability."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Orientation",
-     "goal": "Establish steady head balance with a lightweight object.",
-     "drills": [
-      "Practice static posture with an object on the crown.",
-      "Walk forward along a line maintaining neck alignment.",
-      "Perform slow head holds without shifting eye level."
-     ]
-    },
-    {
-     "level": "Progression",
-     "goal": "Add circular trajectory while maintaining equilibrium.",
-     "drills": [
-      "Walk in an even circle around a central marker.",
-      "Synchronize steps to a steady dhol pulse.",
-      "Practice smooth weight transfers to avoid jarring the head."
-     ]
-    },
-    {
-     "level": "Styling",
-     "goal": "Incorporate traditional costume constraints.",
-     "drills": [
-      "Walk circular paths with a lightweight veil draped over the face.",
-      "Practice balance corrections using peripheral vision.",
-      "Sustain uninterrupted circular movement through musical acceleration."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Terracotta matki pitcher balanced overhead",
     "Draped veil concealing facial expressions",
@@ -321,8 +288,8 @@
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
+  "standard": "AR-2",
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -342,12 +309,16 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -360,6 +331,6 @@
   "polished": false,
   "file": "episodes/khada-nach.json"
  },
- "fingerprint": "7dc082203f1e4a64",
- "updated": "2026-12-15"
+ "fingerprint": "a4f382818a8c15db",
+ "updated": "2026-12-22"
 }

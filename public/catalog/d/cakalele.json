@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cakalele",
  "name": "Cakalele",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -173,6 +173,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -195,16 +198,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Hybrid versions exist among the natives of Sulawesi, such as the Kabasaran or Sakalele dance of the Minahasan, East Nusa Tenggara (Abui Cakalele from Alor), the Tanimbar Islands, and Fakfak (Mbaham-Matta Cakalele Mbreh).",
    "lineage": "Subclass of war dance and Indonesian dance."
-  },
-  "teaching": {
-   "basic_steps": [
-    "opening ritual movement",
-    "captain mock-duel with spear and long parang",
-    "supporting warrior movement with lopu parang and salawaku shield"
-   ],
-   "rhythm": "tifa drum rhythm",
-   "formation": "two opposing captains with supporting warriors",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -368,24 +361,6 @@
    "reference_recordings": [],
    "sound_description": "Backed by the rhythm of the drum (tifa), gong, and fife (suling)."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "captains wield a spear (sanokat) and long parang (lopu) supporters use a lopu parang in the right hand and a long shield in the left hand",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "two opposing captains or leaders positioned among supporting warriors",
-   "partnering": "mock-duel between two opposing captains",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "captain mock-duel",
-     "description": "Captains engage in a mock-duel with a spear and a long parang following an opening ritual."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Moluccan War Dance",
    "logline": "Captains clash in a mock duel of spears and shields backed by the pounding tifa drum.",
@@ -396,22 +371,11 @@
     "Supporting warriors wielding parangs and salawaku shields",
     "Musical accompaniment of the tifa drum, gong, and fife"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Learn basic supporting warrior weapon handling",
-     "drills": [
-      "Holding the salawaku shield in the left hand",
-      "Wielding the lopu parang in the right hand"
-     ]
-    }
-   ],
    "visual_motifs": [
     "tifa drum",
     "salawaku shield",
     "full warrior costume"
    ],
-   "instructor_persona": "Moluccan dance expert",
    "music_cue": "tifa drum and gong rhythm"
   },
   "connections": [
@@ -429,115 +393,29 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-06T19:29:20Z",
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "pP-COjqLKBQ",
-   "url": "https://www.youtube.com/watch?v=pP-COjqLKBQ",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "outdoors on a concrete yard, in front of a school banner",
-    "dancers": "five dancers: two men and three women",
-    "formation_and_space": "starts in a kneeling circle, moves into a line, then a staggered formation, and finally a tight group for a pose",
-    "posture": "upright torso, knees slightly bent, weight shifting from side to side",
-    "footwork": "rhythmic stepping, high knee lifts, and occasional jumps",
-    "arms_and_hands": "arms are used to hold and brandish swords and shields, with movements including swinging, thrusting, and defensive postures",
-    "hips_and_torso": "mostly still, with some slight bends and rotations during the dance",
-    "partnering": "no physical contact, but dancers move in synchronization and engage in mock combat",
-    "levels_jumps_turns": "includes kneeling, standing, jumping, and some turns",
-    "costume_and_props": "dancers wear black t-shirts and pants with red sashes and headbands; they carry wooden swords and shields",
-    "cannot_infer": "exact weight transfer and fast footwork due to camera distance and resolution",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "synthesizer"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate to fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 10,
-      "end_s": 20,
-      "what": "dancers kneeling in a circle, performing rhythmic arm movements with their swords and shields"
-     },
-     {
-      "start_s": 100,
-      "end_s": 110,
-      "what": "dancers in a line, performing high knee lifts and brandishing their swords"
-     },
-     {
-      "start_s": 130,
-      "end_s": 140,
-      "what": "dancers performing a series of jumps and mock combat moves"
-     },
-     {
-      "start_s": 220,
-      "end_s": 230,
-      "what": "dancers forming a tight group and posing with their swords and shields"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 6,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/cakalele.json"
  },
- "fingerprint": "a4338740905f1064",
- "updated": "2026-12-06"
+ "fingerprint": "cbf54b5a5bda0f53",
+ "updated": "2026-12-22"
 }

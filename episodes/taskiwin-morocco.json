@@ -2,13 +2,13 @@
  "slug": "taskiwin-morocco",
  "name": "Taskiwin",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:56Z",
+ "built_at": "2026-12-22T02:52:34Z",
  "researched_at": "2026-12-19T16:31:17Z",
  "qc_score": 9.85,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -189,19 +189,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Stomping the feet to the drum rhythm",
-     "Rhythmic shaking of the shoulders",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
+     "Taskiwin is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -217,463 +213,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Master the grounded foot stomp rhythm",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Master the grounded foot stomp rhythm.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An elder Amazigh practitioner dedicated to regional preservation and cultural heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Grounded stance supporting foot stomping and upper torso isolation for shoulder shaking",
-      "Carrying and holding the decorated tiskt powder horn",
-      "Rapid, controlled rhythmic shaking of the shoulders"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: Rhythmic percussive beat accompanied by frame drums, clay goblet drums, and horn bells.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Stomping the feet to the drum rhythm",
-      "Step 2: Rhythmic shaking of the shoulders",
-      "Footwork from the sources: Stomping the feet in coordination with rhythmic percussive beats",
-      "Drill: Practice alternating foot stomps in time with the frame drum beat"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Drill: Maintain upright posture while carrying weight evenly"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3,
-     "needs": [
-      "teaching steps"
-     ]
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Excessive spinal tension during rapid shoulder shaking"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair.",
-      "For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master the grounded foot stomp rhythm.",
-      "Traditionally performed to celebrate victory in battle and train warriors, Taskiwin serves as a key means of socialization and identity for Amazigh communities.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Isolate upper torso for shoulder shaking",
-   "level": "Intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Isolate upper torso for shoulder shaking.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An elder Amazigh practitioner dedicated to regional preservation and cultural heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Grounded stance supporting foot stomping and upper torso isolation for shoulder shaking",
-      "Carrying and holding the decorated tiskt powder horn",
-      "Rapid, controlled rhythmic shaking of the shoulders"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: Rhythmic percussive beat accompanied by frame drums, clay goblet drums, and horn bells.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Stomping the feet to the drum rhythm",
-      "Step 2: Rhythmic shaking of the shoulders",
-      "Drill: Isolate shoulder movement independently from the lower body"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Shoulder shaking: Art of rapidly shaking the shoulders in sync with percussion and flute rhythms.",
-      "Foot stomping: Rhythmic stomping of the feet against the ground to reinforce the percussive meter.",
-      "Drill: Accelerate shoulder shakes to match tal'wwatt flute tempos"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Excessive spinal tension during rapid shoulder shaking"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair.",
-      "For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Group arrangement within outdoor village gathering spaces"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Isolate upper torso for shoulder shaking.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Combine foot stomping and shoulder shaking into group unison",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Combine foot stomping and shoulder shaking into group unison.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An elder Amazigh practitioner dedicated to regional preservation and cultural heritage."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Grounded stance supporting foot stomping and upper torso isolation for shoulder shaking",
-      "Carrying and holding the decorated tiskt powder horn",
-      "Rapid, controlled rhythmic shaking of the shoulders"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Rhythm pattern: Rhythmic percussive beat accompanied by frame drums, clay goblet drums, and horn bells.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Stomping the feet to the drum rhythm",
-      "Step 2: Rhythmic shaking of the shoulders",
-      "Drill: Synchronize shoulder shaking and foot stomps simultaneously in group formation"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Shoulder shaking: Art of rapidly shaking the shoulders in sync with percussion and flute rhythms.",
-      "Foot stomping: Rhythmic stomping of the feet against the ground to reinforce the percussive meter.",
-      "Drill: Integrate tiskt horn positioning into full martial presentation"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Excessive spinal tension during rapid shoulder shaking"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair.",
-      "For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Group arrangement within outdoor village gathering spaces"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Combine foot stomping and shoulder shaking into group unison.",
-      "Taskiwin is an Amazigh martial dance tradition and a recognized subgenre of Ahwash.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -736,9 +278,9 @@
    "title": null
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "Each dancer carries the tiskt, a richly decorated powder horn after which the dance is named. The tradition is set in outdoor village spaces and mountain settlements across the western High Atlas.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3A%D8%AA%D8%A7%D8%B3%D9%83%D9%8A%D9%88%D9%8A%D9%86%D8%8C_%D8%A7%D9%84%D8%B1%D9%82%D8%B5%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9_%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%8A%D8%BA_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A_%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%283%29.jpg"
@@ -823,8 +365,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
-  "two or more connections",
-  "teaching steps written out"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Taskiwin",
@@ -833,6 +374,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "4a31538edce361a2aafb09c96ab69a5b6a81cd9ccdd01c9c5db58194cfbf1e76",
+ "input_fingerprint": "bddd97fdc176b56c550da723798c76c36cfb27d400a36d854e4a48c538596595",
  "hero_checked": "pass"
 }

@@ -267,8 +267,8 @@
   "qc_score": 9.1
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -280,6 +280,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -287,8 +291,7 @@
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -348,6 +351,6 @@
   "polished": false,
   "file": "episodes/odzemek.json"
  },
- "fingerprint": "158313f1df1aa49b",
- "updated": "2026-11-30"
+ "fingerprint": "0352006e24845a7d",
+ "updated": "2026-12-22"
 }

@@ -4,6 +4,7 @@
  "name": "Kpanlogo",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "kpanlogo-ghana",
  "countries": [
   "GH"
  ],
@@ -101,10 +102,6 @@
     "title": "AfroStar Kids Academy learning Kpanlogo Traditional Dance for the first time",
     "channel": "Afrostar Kids Academy ",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -124,14 +121,10 @@
    "lineage": "Derived from Gome, Oge, and Kolomashie."
   },
   "teaching": {
-   "basic_steps": [
-    "Bent knee stance",
-    "Bent back posture",
-    "Rhythmic hip movement"
-   ],
    "rhythm": "Son clave / Bo Diddley beat",
    "formation": "Group ensemble",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -266,8 +259,8 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -275,8 +268,16 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -287,8 +288,7 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -347,6 +347,6 @@
   "polished": false,
   "file": "episodes/kpanlogo.json"
  },
- "fingerprint": "83f502a297167169",
- "updated": "2026-12-21"
+ "fingerprint": "a9109a51af02034e",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "waka-waka",
  "name": "Waka Waka",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BO",
@@ -94,25 +94,15 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-30T23:52:00Z",
    "soft_fail": []
-  },
-  "tutorials": [
-   {
-    "youtube_id": "EWmYwFafBqg",
-    "title": "LAS ORIHUELA - TUTORIAL WACA WACA",
-    "channel": "Las Orihuela",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ]
+  }
  },
  "profile": {
   "sections": {
@@ -124,15 +114,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Variants include 'Waka Tinti' from Cairiri, 'Tinti Caballo', and 'Waka Tinki' from the Paxsiamaya region.",
    "lineage": "The dance is considered a mestizo evolution of the 'Ttinti wacas' dance, which originally represented oxen used in agricultural labor."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Side-to-side hip swaying for female dancers",
-    "Agile jumping movements for bull dancers"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Group procession and performance in festival settings",
-   "level_notes": "Technique not described in sources"
   },
   "claims": [
    {
@@ -205,28 +186,6 @@
    "reference_recordings": [],
    "sound_description": "The music is characterized by the sound of brass bands or traditional Andean instruments like panpipes, accompanied by the clanging of bells worn by the bull dancers."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "Side-to-side swaying of the waist",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "Bull charge",
-     "description": "Male dancers simulate charging and aggressive bull movements."
-    },
-    {
-     "name": "Lechera sway",
-     "description": "Female dancers sway hips side-to-side while wearing multiple skirts."
-    }
-   ],
-   "levels_and_jumps": "Bull dancers perform agile, jumping movements.",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Bullfight of the Altiplano",
    "logline": "Discover the satirical Andean dance where milkmaids in sixteen skirts tame the bull.",
@@ -238,13 +197,11 @@
     "The satire: how the lecheras tame the bull",
     "Festival performance at Gran Poder"
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Layered multicolored skirts",
     "Bull-shaped waist frames",
     "Feathered staffs of the kusillos"
    ],
-   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "connections": [
@@ -257,22 +214,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Danza Waca Waca por el Centro Cultural Arequipa.webm",
@@ -289,15 +230,9 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -307,201 +242,16 @@
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "EWmYwFafBqg",
-   "url": "https://www.youtube.com/watch?v=EWmYwFafBqg",
-   "title": "LAS ORIHUELA - TUTORIAL WACA WACA",
-   "channel": "Las Orihuela",
-   "analysed_on": "2026-12-02",
-   "level": "beginner",
-   "language": "Spanish",
-   "counting_scheme": "1-2-3-4",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Video intro with title and music."
-    },
-    {
-     "t": "0:40",
-     "seconds": 40,
-     "segment": "context",
-     "note": "Teacher introduces herself and the Waka Waka dance."
-    },
-    {
-     "t": "0:46",
-     "seconds": 46,
-     "segment": "breakdown",
-     "note": "Step 1 breakdown for women."
-    },
-    {
-     "t": "2:32",
-     "seconds": 152,
-     "segment": "breakdown",
-     "note": "Step 1 breakdown for men."
-    },
-    {
-     "t": "3:30",
-     "seconds": 210,
-     "segment": "breakdown",
-     "note": "Step 2 breakdown for women."
-    },
-    {
-     "t": "4:26",
-     "seconds": 266,
-     "segment": "breakdown",
-     "note": "Step 2 breakdown for men."
-    },
-    {
-     "t": "4:58",
-     "seconds": 298,
-     "segment": "music_practice",
-     "note": "Full practice of the steps with music."
-    },
-    {
-     "t": "5:36",
-     "seconds": 336,
-     "segment": "recap",
-     "note": "Closing remarks and sign-off."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Paso 1 forward/back and turn (Chicas)",
-     "counts": "1-2-3-4",
-     "description": "4 steps forward, 4 steps back, and a small turn; arms moving forward and back, turning on the spot",
-     "t": "2:04",
-     "seconds": 124
-    },
-    {
-     "name": "Paso 1 (Chicos)",
-     "counts": "1-2-3-4",
-     "description": "jumping and rebounding on balls of feet; holding an imaginary bull with both arms, bouncing torso",
-     "t": "2:32",
-     "seconds": 152
-    }
-   ],
-   "cues": [
-    "Adelante",
-    "Atrás",
-    "En el sitio"
-   ],
-   "images": [
-    "Es como una marcha que va al ritmo de la música"
-   ],
-   "teacher_style": "The instructor breaks down steps clearly, distinguishing variations for female and male roles while demonstrating with enthusiasm. She uses counting and vocal sound effects to match the rhythm of the music.",
-   "distinctive_method": "Demonstrating the exact same steps twice: first adapted for female character styling (lecheras) and then for male character styling (toros).",
-   "what_works": [
-    "Clear separation of women's and men's variations",
-    "Step-by-step breakdowns with slow demonstration before music"
-   ],
-   "evidence": [
-    {
-     "start_s": 46,
-     "end_s": 65,
-     "topic": "teaching",
-     "observation": "Teacher explains posture with knee flexion and weight shifts while facing forward.",
-     "viewpoint": "front",
-     "cannot_infer": "exact weight transfer details",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 214,
-     "end_s": 218,
-     "topic": "movement",
-     "observation": "Turning around while executing the marching steps.",
-     "viewpoint": "back",
-     "cannot_infer": "full footwork during turn",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 0.4,
-    "from_s": 26,
-    "to_s": 506,
-    "asked_on": "2026-12-02",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "0MA0JL1aIws",
-   "url": "https://www.youtube.com/watch?v=0MA0JL1aIws",
-   "analysed_on": "2026-12-01",
-   "observation": {
-    "setting": "a stage with a backdrop of a colonial-style building, likely a theater performance",
-    "dancers": "a group of mixed men and women in costume",
-    "formation_and_space": "the dancers move in lines and circles, frequently changing positions and traveling across the stage",
-    "posture": "upright torso, knees slightly bent, weight shifts between feet",
-    "footwork": "lively, rhythmic stepping, often involving small jumps and hops on the beat",
-    "arms_and_hands": "arms are used for expressive gestures, holding props like capes, or swinging skirts",
-    "hips_and_torso": "rhythmic side-to-side movement of the hips, especially by the women in layered skirts",
-    "partnering": "some interaction between characters, such as the bullfighter and the bull, but no sustained contact",
-    "levels_jumps_turns": "frequent jumps, small hops, and turns, with some dancers occasionally dropping to the floor",
-    "costume_and_props": "elaborate costumes including layered skirts, bullfighter outfits, and bull-like masks or headpieces; props include capes and sticks",
-    "cannot_infer": "the fast pace and camera cuts make it difficult to discern specific footwork details or weight transfer",
-    "music_heard": {
-     "instruments": [
-      "brass",
-      "percussion",
-      "guitar"
-     ],
-     "vocals": "none",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 38,
-      "end_s": 45,
-      "what": "dancers in bull costumes perform small, agile jumps while moving in a circle"
-     },
-     {
-      "start_s": 107,
-      "end_s": 115,
-      "what": "a woman in layered skirts spins while other dancers move around her"
-     },
-     {
-      "start_s": 135,
-      "end_s": 140,
-      "what": "a bullfighter uses a cape to interact with a dancer in a bull costume"
-     },
-     {
-      "start_s": 245,
-      "end_s": 255,
-      "what": "the group performs a synchronized sequence of jumps and skirt movements"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 8,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/waka-waka.json"
  },
- "fingerprint": "a1655887479ba336",
- "updated": "2026-12-03"
+ "fingerprint": "47b7ebca090ccc2f",
+ "updated": "2026-12-22"
 }

@@ -117,14 +117,10 @@
    "lineage": "Gumrag belongs to the agricultural folk dance traditions of the Mising indigenous community of Assam, India, passed down through generations within rural village structures."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a circular group arrangement in an open courtyard space.",
-    "Step and circle continuously around the central space in rhythm with the dhul and gong beats.",
-    "Expand the circular path from domestic courtyards outward toward open fields."
-   ],
    "rhythm": "symmetrical folk meter driven by dhul drum and taal cymbals",
    "formation": "circular courtyard pattern (Gumraag Soman)",
-   "level_notes": "Accessible community circle dance traditionally led by Mising youth."
+   "level_notes": "Accessible community circle dance traditionally led by Mising youth.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -243,16 +239,6 @@
     "The dancing procession moving outward from domestic spaces toward agricultural fields and rivers.",
     "The celebration closing on Lilen with a community feast of Purang apin and homemade rice beer."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Circle Spatial Awareness",
-     "goal": "Establish basic circular space and cadence in a group.",
-     "drills": [
-      "Walk in a continuous counter-clockwise circle holding communal space.",
-      "Match stepping cadence to steady dhul drum beats."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Earthen courtyards outside traditional Mising rural homes.",
     "Musicians playing the dhul and gungang mouth instrument.",
@@ -288,21 +274,28 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -375,6 +368,6 @@
   "polished": false,
   "file": "episodes/gumrag.json"
  },
- "fingerprint": "4a7b2b9ab0b4f2ff",
- "updated": "2026-12-17"
+ "fingerprint": "b3dca2a9c5a9a84a",
+ "updated": "2026-12-22"
 }

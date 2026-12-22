@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "carimbo-brazil",
  "name": "Carimbó",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "carimbo",
  "countries": [
   "BR"
  ],
@@ -78,6 +79,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "carimbo"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -86,19 +91,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "sd2ci6UoMLk",
-    "title": "Passo a passo Carimbó",
-    "channel": "Arte em pedra marmoraria pedra nobre",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "lambada",
    "cumbia",
@@ -115,18 +107,6 @@
    "notable_figures": "Pinduca is known as the 'King of Carimbó' for modernizing the genre in the 1970s. Fafá de Belém is a prominent singer associated with the style. Mestre Verequete is a central figure in preserving the 'Carimbó de Raiz' (Root Carimbó). Artisans called 'armadores' are the traditional makers of the drums.",
    "regional_variants": "Three historical geographical variants exist: 'praieiro' from the coastal regions, 'pastoril' from the ranching fields of Marajó, and 'agrícola' from the agricultural zones of the Amazonas. The 'Pau e Corda' style remains the traditional acoustic version, while 'Carimbó Estilizado' is the urban, modernized version.",
    "lineage": "Carimbó is the primary rhythmic matrix for modern Brazilian genres including Lambada and Tecnobrega. It shares roots with other Afro-Brazilian forms like Marabaixo and Tambor de Crioula."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Side-to-side swaying step following the syncopated drum beat",
-    "Circular walking pattern in a group formation",
-    "Rhythmic finger snapping (Portuguese influence)",
-    "Skirt manipulation: holding the edges and waving them in time with the music",
-    "The 'Peru' retrieval: male partner bends to pick up a handkerchief with his mouth"
-   ],
-   "rhythm": "Highly syncopated 2/4 or 4/4 meter with a heavy emphasis on the drum beat",
-   "formation": "Open or closed circle",
-   "level_notes": "Beginners focus on the 'molejo' (hip sway) and basic circle navigation; advanced dancers master skirt work and the handkerchief retrieval."
   },
   "claims": [
    {
@@ -207,28 +187,6 @@
    ],
    "sound_description": "A driving, earthy percussion base from the hollow-log drum, topped with the bright, percussive strumming of a banjo and the constant shimmer of maracas."
   },
-  "movement_profile": {
-   "posture": "Loose and upright with a flexible torso to allow for 'molejo' (sway).",
-   "footwork": "Side-to-side steps and circular paths; feet stay close to the ground.",
-   "arms_and_hands": "Women hold and wave wide skirts; men use finger-snapping gestures.",
-   "hips_and_torso": "Constant hip swaying and fluid torso movements.",
-   "formation_and_space": "Danced in a circle; partners interact within the circle.",
-   "partnering": "Non-contact flirting; the male follows the female's lead.",
-   "tempo_feel": "Accelerated and driving.",
-   "signature_moves": [
-    {
-     "name": "Carimbó do Peru",
-     "description": "The male dancer retrieves a handkerchief from the floor using only his mouth."
-    },
-    {
-     "name": "Molejo",
-     "description": "The characteristic African-influenced hip and body sway."
-    }
-   ],
-   "levels_and_jumps": "Mostly low to medium level; no major jumps.",
-   "difficulty": "beginner",
-   "what_to_avoid": "Stiff upper body; ignoring the syncopation of the drum."
-  },
   "episode_brief": {
    "title_hook": "The Drum of the Amazon",
    "logline": "Discover how a forbidden 17th-century drum rhythm evolved from rural fishing villages into the global heartbeat of the Lambada.",
@@ -240,42 +198,12 @@
     "A modern collective in Belém uses Carimbó to lead a social justice parade.",
     "The handkerchief retrieval sequence (Carimbó do Peru) performed at a festival."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Basics",
-     "goal": "Master the Molejo",
-     "drills": [
-      "Side-to-side weight shifts to the drum beat",
-      "Isolating hip movements while keeping the head level",
-      "Basic finger snapping on the off-beat"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Skirt and Circle Work",
-     "drills": [
-      "Coordinated skirt waving while walking in a circle",
-      "Executing a 360-degree spin without losing the rhythm",
-      "Partner mirroring without physical contact"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "The Peru Challenge",
-     "drills": [
-      "Deep knee bends to reach the floor",
-      "Handkerchief retrieval technique",
-      "Stylized skirt flourishes during the retrieval"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Hollowed tree trunks",
     "Spinning floral skirts",
     "The waning moon (traditional time for cutting drum wood)",
     "Saint Benedict statues"
    ],
-   "instructor_persona": "A charismatic 'Mestre' or 'Mestra' from a traditional Pará community.",
    "music_cue": "Start with a solo acoustic curimbó beat, gradually layering in banjo and then a full modern brass section."
   },
   "connections": [
@@ -298,57 +226,24 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the 'molejo' sway and finger snapping while seated; use handheld fans to mimic skirt movements.",
-    "standing_version": "Gentle side-to-side steps with hand support if needed; focus on arm flourishes.",
-    "tempo_and_range": "Reduce tempo by 20%; limit the depth of hip sways.",
-    "counts": "Simple 1-2, 1-2 counts.",
-    "avoid": [
-     "Deep knee bends",
-     "Rapid spinning",
-     "Handkerchief retrieval from the floor"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' circle where children mimic the 'Peru' (turkey) movements.",
-    "duration_minutes": "15",
-    "counts": "Emphasis on the heavy '1' beat of the drum.",
-    "avoid": [
-     "Complex syncopation",
-     "Long duration spinning"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-20T16:41:56Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Carimbó): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 3,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/carimbo-brazil.json"
  },
- "fingerprint": "cd4409f3bc154778",
- "updated": "2026-12-21"
+ "fingerprint": "3d0479748157ca17",
+ "updated": "2026-12-22"
 }

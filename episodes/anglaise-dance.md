@@ -1,6 +1,6 @@
 # Anglaise (dance) — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision.
 **Say it:** Anglaise (dance), anglois, angloise, contredanse anglaise
 
-## Episode 1 · Meet Anglaise (dance) · 9 min
+## Episode 1 · Meet Anglaise (dance) · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The English Craze at Versailles
@@ -76,14 +76,10 @@ NARRATION: Anglaise (dance) is child of Contredanse: Developed in France around 
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Form longways lines with partners facing each other across the set.
-NARRATION: Execute rhythmic walking or skipping steps emphasizing the heavy first beat of the measure.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Anglaise (dance) is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: How energetic English folk dances conquered the royal courts of 18th-century Europe and sparked a continental dance revolution.
@@ -91,223 +87,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic set posture and spatial alignment in a longways line · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic set posture and spatial alignment in a longways line.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright 18th-century aristocratic posture with balanced poise and light foot contact.
-NARRATION: Formal hand holds and hand passes exchanged between facing partners and neighbors.
-NARRATION: Torso held stable and upright, facing partners across the line during set progressions.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 6/8.
-NARRATION: Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form longways lines with partners facing each other across the set.
-NARRATION: Step 2: Execute rhythmic walking or skipping steps emphasizing the heavy first beat of the measure.
-NARRATION: Footwork from the sources: Lively traveling steps, skips, and passes executed in strict synchronization with the meter.
-NARRATION: Drill: Practice stepping on the downbeat in 2/4 and 3/4 meter
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Engage right and left hand holds to pass partners or neighbors along the line.
-NARRATION: Step 4: Progress down the set through repeating figures and spatial exchanges.
-NARRATION: Drill: Line alignment and eye contact with facing partner
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid uncoordinated movements or entering a set without memorizing the specific sequence of passes.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic set posture and spatial alignment in a longways line.
-NARRATION: The anglaise served as an engaging social centerpiece for court balls and elite assemblies.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Execute hand passes and progressions across facing lines · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute hand passes and progressions across facing lines.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright 18th-century aristocratic posture with balanced poise and light foot contact.
-NARRATION: Formal hand holds and hand passes exchanged between facing partners and neighbors.
-NARRATION: Torso held stable and upright, facing partners across the line during set progressions.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 6/8.
-NARRATION: Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form longways lines with partners facing each other across the set.
-NARRATION: Step 2: Execute rhythmic walking or skipping steps emphasizing the heavy first beat of the measure.
-NARRATION: Drill: Right-hand turn and change of places
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Engage right and left hand holds to pass partners or neighbors along the line.
-NARRATION: Step 4: Progress down the set through repeating figures and spatial exchanges.
-NARRATION: Hand Pass: Exchanging right or left hands with a facing dancer to change places in the set.
-NARRATION: Longways Progression: Moving down or up the lines of the set through repeating choreographic patterns.
-NARRATION: Drill: Progressing down the line while maintaining set timing
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid uncoordinated movements or entering a set without memorizing the specific sequence of passes.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Longways double lines or circular group arrangements navigating structured set pathways.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute hand passes and progressions across facing lines.
-NARRATION: André Lorin created early contredanses around 1686 by blending English and French dance steps.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform a complete 18th-century contredanse anglaise sequence without prompts · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform a complete 18th-century contredanse anglaise sequence without prompts.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright 18th-century aristocratic posture with balanced poise and light foot contact.
-NARRATION: Formal hand holds and hand passes exchanged between facing partners and neighbors.
-NARRATION: Torso held stable and upright, facing partners across the line during set progressions.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 6/8.
-NARRATION: Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Engage right and left hand holds to pass partners or neighbors along the line.
-NARRATION: Step 2: Progress down the set through repeating figures and spatial exchanges.
-NARRATION: Drill: Full memorized suite routine with 4+ couples
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Hand Pass: Exchanging right or left hands with a facing dancer to change places in the set.
-NARRATION: Longways Progression: Moving down or up the lines of the set through repeating choreographic patterns.
-NARRATION: Drill: Integrating meter changes seamlessly
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid uncoordinated movements or entering a set without memorizing the specific sequence of passes.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Longways double lines or circular group arrangements navigating structured set pathways.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform a complete 18th-century contredanse anglaise sequence without prompts.
-NARRATION: The anglaise descended from 16th-century English folk country dances, jigs, and hornpipes.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -321,7 +101,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was performed in aristocratic ballrooms and courtly settings across Europe, including the French court at Versailles and grand ballrooms in Vienna. Dancers wore late 17th- and 18th-century court attire, adapted to allow the fluid movement required for energetic group progressions and hand passes across lines.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '-l2h9LgZP8s', 'checked_by_vision_model': True, 'title': 'Napoleonic Ball - Contredanse Anglaise 3'}

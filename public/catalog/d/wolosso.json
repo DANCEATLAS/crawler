@@ -71,16 +71,10 @@
    "lineage": "Wolosso descends from a fusion of historical African folk dances and modern Western popular dance trends."
   },
   "teaching": {
-   "basic_steps": [
-    "Stand with knees softly bent to prepare for pelvic isolation",
-    "Engage an offbeat rhythm in 4/4 meter",
-    "Execute continuous, isolated circular movements of the hips",
-    "Lower the torso forward while maintaining the rolling hip circles to emphasize the buttocks",
-    "Return the torso upright while keeping the circular pelvic rhythm uninterrupted"
-   ],
    "rhythm": "4/4 offbeat-accented rhythm, frequently overlaid with counter-rhythms",
    "formation": "Social street and club dance; individual or informal group display",
-   "level_notes": "Requires strong pelvic isolation, spinal support, and control of forward torso hinge"
+   "level_notes": "Requires strong pelvic isolation, spinal support, and control of forward torso hinge",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -175,35 +169,6 @@
     "Diffusion across West African borders into club and street settings",
     "Cultural controversies emerging in predominantly Muslim communities"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Pulse and Alignment",
-     "goal": "Establish the 4/4 offbeat weight shift and knee flexion",
-     "drills": [
-      "Count the 4/4 pulse highlighting the offbeats at 55 bpm",
-      "Knee softening and weight transfer drill without pelvic rotation",
-      "Standing stationary hip isolations left and right"
-     ]
-    },
-    {
-     "level": "Level 2: The Pelvic Roll",
-     "goal": "Execute continuous circular hip rotation in time",
-     "drills": [
-      "Four-point pelvic compass isolation (front, right, back, left)",
-      "Smoothing the four points into a continuous rolling circle",
-      "Sustaining the roll across eight consecutive 4/4 bars"
-     ]
-    },
-    {
-     "level": "Level 3: The Torso Drop",
-     "goal": "Lower the upper body forward while sustaining the hip rotation",
-     "drills": [
-      "Hinging the upper body forward 45 degrees with a neutral spine",
-      "Initiating the hip roll from the hinged torso position",
-      "Transitioning dynamically between upright and lowered torso during continuous rolls"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Close-up of rolling pelvic isolations against street backdrop",
     "Offbeat bass pulse visualization",
@@ -246,8 +211,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
+  "standard": "AR-2",
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -263,12 +228,16 @@
     "label": "the instruments and what the music sounds like"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -286,6 +255,6 @@
   "polished": false,
   "file": "episodes/wolosso.json"
  },
- "fingerprint": "fc0b78a92e5a0cad",
- "updated": "2026-12-02"
+ "fingerprint": "19c89fd1b17a8a0c",
+ "updated": "2026-12-22"
 }

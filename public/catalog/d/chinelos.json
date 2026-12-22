@@ -393,8 +393,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -404,13 +404,16 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -478,6 +481,6 @@
   "polished": false,
   "file": "episodes/chinelos.json"
  },
- "fingerprint": "20039e7a356ce74b",
- "updated": "2026-11-21"
+ "fingerprint": "29680987ac1a0147",
+ "updated": "2026-12-22"
 }

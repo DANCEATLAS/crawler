@@ -97,13 +97,10 @@
    "lineage": "Lahasua is a sub-type of Angnai and Janani Jhumar folk dance of the Nagpuri tradition."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a linear line holding hands with adjacent dancers",
-    "Step together while maintaining hand locks to move in a circle"
-   ],
    "rhythm": "Accompanying instruments include mandar, dhol, and bansi; meter not described in sources",
    "formation": "Linear line moving in a circle",
-   "level_notes": "Beginners focus on maintaining handholds and circular line cohesion while stepping in rhythm with the mandar and dhol."
+   "level_notes": "Beginners focus on maintaining handholds and circular line cohesion while stepping in rhythm with the mandar and dhol.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -202,31 +199,6 @@
     "Women sing while executing linear circle steps with feminine grace.",
     "Exploration of the dance season spanning from Ashadh through Deouthan in Kartik."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Establish linear hand-held line formation",
-     "drills": [
-      "Join hands in a single line",
-      "Practice lateral steps maintaining line tension"
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Execute circular spatial pattern",
-     "drills": [
-      "Curving the line into a continuous circular motion",
-      "Synchronizing stepping with percussion steady beat"
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Integrate vocal singing while stepping",
-     "drills": [
-      "Singing call-and-response phrases while maintaining circular group movement"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Interlocked hands along the dancer line",
     "Close-up of mandar drum and bansi flute being played",
@@ -275,8 +247,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -288,13 +260,20 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -346,6 +325,6 @@
   "polished": false,
   "file": "episodes/lahasua.json"
  },
- "fingerprint": "7357fd2f03123df8",
- "updated": "2026-12-17"
+ "fingerprint": "b37397a2c675d329",
+ "updated": "2026-12-22"
 }

@@ -82,10 +82,6 @@
     "title": "Aprende a bailar rumba con 4 pasos básicos - FLAMENCO",
     "channel": "Jose Manuel Álvarez",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -106,12 +102,10 @@
    "lineage": "Catalan rumba derived rhythmically from flamenco rumba and the flamenco tanguillo, fused with Cuban son, guaracha, mambo, and Afro-Cuban clave rhythms, later integrating 1960s rock and roll."
   },
   "teaching": {
-   "basic_steps": [
-    "technique not described in sources"
-   ],
    "rhythm": "4/4 meter with syncopated guitar percussion and rhythmic handclapping (palmas)",
    "formation": "Social circles (corros) and open social dance floors",
-   "level_notes": "Dance technique not described in sources; focus on rhythmic clapping and syncopation."
+   "level_notes": "Dance technique not described in sources; focus on rhythmic clapping and syncopation.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -263,8 +257,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -280,6 +274,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -287,8 +285,7 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   },
   "ritual_context": true
  },
@@ -362,6 +359,6 @@
   "polished": false,
   "file": "episodes/catalan-rumba.json"
  },
- "fingerprint": "ff0b1ec239ca96e2",
- "updated": "2026-12-14"
+ "fingerprint": "799f49b4e91e2875",
+ "updated": "2026-12-22"
 }

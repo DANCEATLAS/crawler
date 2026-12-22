@@ -2,13 +2,13 @@
  "slug": "siguiriyas",
  "name": "siguiriyas",
  "pack_version": "e2",
- "built_at": "2026-12-18T18:52:57Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-11-06T17:06:57Z",
  "qc_score": 10.0,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -187,19 +187,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Guitar and singer introduction",
-     "Entrada (ceremonious entrance)",
-     "Count it: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12.",
-     "Chapter 1 takes it slowly from here."
+     "siguiriyas is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -215,455 +211,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Understand the 12-count compás rhythm structure",
-   "level": "beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Understand the 12-count compás rhythm structure.",
-      "Level: beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous flamenco historian emphasizing emotional gravity, historical respect, and rhythmic precision."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Solemn, ceremonious, and pausado"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12. The meter is 12-count compás.",
-      "Rhythm pattern: 3/4 and 6/8 amalgama accented on 1, 3, 5, 8, 11.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Guitar and singer introduction",
-      "Step 2: Entrada (ceremonious entrance)",
-      "Footwork from the sources: Escobilla footwork creating interlocking counter-rhythms with the compás",
-      "Drill: Clapping the 1, 3, 5, 8, 11 accent pattern"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Letra response",
-      "Step 4: Escobilla (footwork section)",
-      "Drill: Walking slowly on the primary beat"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practicing basic palmas timing"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps",
-      "For children: Rhythmic clapping game following the 12-count accent pattern"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Understand the 12-count compás rhythm structure.",
-      "Embodying the quintessence of jondura and cante puro, siguiriyas addresses profound human suffering, tragic love, imprisonment, and death.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Align movement with the singer's letra",
-   "level": "intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Align movement with the singer's letra.",
-      "Level: intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous flamenco historian emphasizing emotional gravity, historical respect, and rhythmic precision."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Solemn, ceremonious, and pausado"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12. The meter is 12-count compás.",
-      "Rhythm pattern: 3/4 and 6/8 amalgama accented on 1, 3, 5, 8, 11.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Danced falseta",
-      "Drill: Stepping to the 6-6-11-6 verse meter"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Escobilla: A dedicated footwork section performed by the dancer creating counter-rhythms.",
-      "Drill: Matching footwork timing with guitar strokes"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps",
-      "For children: Rhythmic clapping game following the 12-count accent pattern"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12.",
-      "Full tempo, the whole sequence, twice. Formation: Solo performance space focused on theatrical or traditional staging"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Align movement with the singer's letra.",
-      "El Planeta (credited with the oldest style), El Fillo, Frasco el Colorao, La Niña de los Peines, Vicente Escudero (who introduced the dance in 1940), Paco La Luz, Silverio Franconetti, Diego Bermúdez Cala ('El Tenazas'), and Manolo Caracol.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Perform the solemn entrance and escobilla",
-   "level": "advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform the solemn entrance and escobilla.",
-      "Level: advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A rigorous flamenco historian emphasizing emotional gravity, historical respect, and rhythmic precision."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Solemn, ceremonious, and pausado"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12. The meter is 12-count compás.",
-      "Rhythm pattern: 3/4 and 6/8 amalgama accented on 1, 3, 5, 8, 11.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Escobilla (footwork section)",
-      "Step 2: Danced falseta",
-      "Drill: Executing the ceremonious entrada"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Escobilla: A dedicated footwork section performed by the dancer creating counter-rhythms.",
-      "Drill: Interlocking footwork counter-rhythms"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Correction withheld until evidence is available",
-      "Options card: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern"
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps",
-      "For children: Rhythmic clapping game following the 12-count accent pattern"
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12.",
-      "Full tempo, the whole sequence, twice. Formation: Solo performance space focused on theatrical or traditional staging"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Perform the solemn entrance and escobilla.",
-      "Derived from primitive tonás.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -729,9 +279,9 @@
    "title": "Antonio Gades y Cristina Hoyos (baile) Seguiriyas"
   },
   "wardrobe": {
-   "policy": "neutral dress: the sources do not describe the costume yet",
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
-   "restricted_attire": false,
+   "restricted_attire": true,
    "from_sources": null,
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AEnrique_Morente.jpg",
@@ -825,8 +375,7 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "the costume & setting section",
-  "what to avoid / common mistakes"
+  "the costume & setting section"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Siguiriyas",
@@ -838,6 +387,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9e7b70c28d372f3455146c1c574f643ae9e1c176b77db91d0fe7095df8677575",
+ "input_fingerprint": "66ce608c9aa60053c1b93a4e25841f908be847196d8a042811ec18fa96b4306d",
  "hero_checked": "pass"
 }

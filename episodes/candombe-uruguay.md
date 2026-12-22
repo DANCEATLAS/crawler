@@ -1,6 +1,6 @@
 # Candombe — episode pack
 
-*Status: complete · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A veteran comparsa directress from Montevideo with decades of experience marching Isla de Flores, teaching with warmth, rhythmic rigor, and deep cultural grounding.

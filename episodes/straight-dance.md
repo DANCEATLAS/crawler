@@ -1,6 +1,6 @@
 # Straight dance — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures; two or more connections
 
@@ -8,7 +8,7 @@
 **Instructor:** A respectful Southern Plains traditional dancer and songkeeper explaining the protocol and physical discipline of the drum.
 **Say it:** Straight dance, Southern Straight Dance, Southern Traditional, Straight Dance
 
-## Episode 1 · Meet Straight dance · 9 min
+## Episode 1 · Meet Straight dance · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Step That Never Retreats
@@ -76,14 +76,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Toe tap: On count 1 (first drum beat), tap the ball or toe of the leading foot to the ground in front of the body.
-NARRATION: Heel drop: On count 2 (second drum beat), place the whole foot firmly down onto the ground to support full body weight.
-NARRATION: Count it: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: A formal powwow style originating from Plains warrior societies; while danced publicly at powwows, dancers treat regalia and movement with strict cultural protocol.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: On the red dirt of Oklahoma, Southern Plains dancers step clockwise to the Southern Drum, tracking unseen quarry in an unbroken line of warrior memory.
@@ -91,226 +87,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the primary toe-heel foot placement to a two-beat count. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the primary toe-heel foot placement to a two-beat count..
-NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful Southern Plains traditional dancer and songkeeper explaining the protocol and physical discipline of the drum.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Dignified, upright, poised scouting posture
-NARRATION: Carrying an eagle or feather fan, mirror board, or tail stick in the hands while maintaining formal poise.
-NARRATION: Stable, controlled torso reflecting the dignity of tracking quarry.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars. The meter is Duple meter (2 drum beats per step cycle).
-NARRATION: Rhythm pattern: Two-beat pulse: primary tap on beat 1, solid placement on beat 2.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Toe tap: On count 1 (first drum beat), tap the ball or toe of the leading foot to the ground in front of the body.
-NARRATION: Step 2: Heel drop: On count 2 (second drum beat), place the whole foot firmly down onto the ground to support full body weight.
-NARRATION: Footwork from the sources: Toe-heel step: tapping the ground with the toe on the first drum beat and placing the full foot down on the second drum beat; always progressing forward clockwise.
-NARRATION: Drill: Count 1: tap right toe lightly in front of torso.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step progression: Advance the opposite foot forward, repeating the toe-heel cadence continuously without reversing direction.
-NARRATION: Drill: Count 2: step down onto the right heel and whole foot.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Repeat on alternating feet in place to establish pulse.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Never dance backwards, as taking backward steps represents retreating from an enemy.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the toe-heel movement while seated in a chair: touch toe to floor on beat 1, press full sole down on beat 2, alternating feet. · For children: Play 'The Scout Trail': children move forward in a clockwise circle matching drumbeats, practicing never taking a single step backward.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the toe-heel movement while seated in a chair: touch toe to floor on beat 1, press full sole down on beat 2, alternating feet. · For children: Play 'The Scout Trail': children move forward in a clockwise circle matching drumbeats, practicing never taking a single step backward. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the primary toe-heel foot placement to a two-beat count..
-NARRATION: The dance takes place within Native American powwows.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Integrate forward progression along a clockwise perimeter. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate forward progression along a clockwise perimeter..
-NARRATION: Level: Progression. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful Southern Plains traditional dancer and songkeeper explaining the protocol and physical discipline of the drum.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Dignified, upright, poised scouting posture
-NARRATION: Carrying an eagle or feather fan, mirror board, or tail stick in the hands while maintaining formal poise.
-NARRATION: Stable, controlled torso reflecting the dignity of tracking quarry.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars. The meter is Duple meter (2 drum beats per step cycle).
-NARRATION: Rhythm pattern: Two-beat pulse: primary tap on beat 1, solid placement on beat 2.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Toe tap: On count 1 (first drum beat), tap the ball or toe of the leading foot to the ground in front of the body.
-NARRATION: Step 2: Heel drop: On count 2 (second drum beat), place the whole foot firmly down onto the ground to support full body weight.
-NARRATION: Drill: Execute alternating toe-heel steps moving continuously forward.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Step progression: Advance the opposite foot forward, repeating the toe-heel cadence continuously without reversing direction.
-NARRATION: Toe-heel step: Tapping the toe to the ground on the first drum beat and placing the full foot down on the second beat.
-NARRATION: Tracking path: Continuous forward advance around the circle, never taking a step backwards.
-NARRATION: Drill: Maintain steady spatial spacing in a clockwise circle.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice stopping without stepping backward.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Never dance backwards, as taking backward steps represents retreating from an enemy.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the toe-heel movement while seated in a chair: touch toe to floor on beat 1, press full sole down on beat 2, alternating feet. · For children: Play 'The Scout Trail': children move forward in a clockwise circle matching drumbeats, practicing never taking a single step backward.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the toe-heel movement while seated in a chair: touch toe to floor on beat 1, press full sole down on beat 2, alternating feet. · For children: Play 'The Scout Trail': children move forward in a clockwise circle matching drumbeats, practicing never taking a single step backward. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Clockwise circular path around the arena floor.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate forward progression along a clockwise perimeter..
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Coordinate hand apparatus carriage and formal posture. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Coordinate hand apparatus carriage and formal posture..
-NARRATION: Level: Expression. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful Southern Plains traditional dancer and songkeeper explaining the protocol and physical discipline of the drum.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Dignified, upright, poised scouting posture
-NARRATION: Carrying an eagle or feather fan, mirror board, or tail stick in the hands while maintaining formal poise.
-NARRATION: Stable, controlled torso reflecting the dignity of tracking quarry.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars. The meter is Duple meter (2 drum beats per step cycle).
-NARRATION: Rhythm pattern: Two-beat pulse: primary tap on beat 1, solid placement on beat 2.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Heel drop: On count 2 (second drum beat), place the whole foot firmly down onto the ground to support full body weight.
-NARRATION: Step 2: Step progression: Advance the opposite foot forward, repeating the toe-heel cadence continuously without reversing direction.
-NARRATION: Drill: Hold simulated fan and tail stick while sustaining toe-heel steps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Toe-heel step: Tapping the toe to the ground on the first drum beat and placing the full foot down on the second beat.
-NARRATION: Tracking path: Continuous forward advance around the circle, never taking a step backwards.
-NARRATION: Drill: Maintain dignified scouting posture with eyes scanning ahead.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize steps precisely to Southern Drum accents.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Never dance backwards, as taking backward steps represents retreating from an enemy.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the toe-heel movement while seated in a chair: touch toe to floor on beat 1, press full sole down on beat 2, alternating feet. · For children: Play 'The Scout Trail': children move forward in a clockwise circle matching drumbeats, practicing never taking a single step backward.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the toe-heel movement while seated in a chair: touch toe to floor on beat 1, press full sole down on beat 2, alternating feet. · For children: Play 'The Scout Trail': children move forward in a clockwise circle matching drumbeats, practicing never taking a single step backward. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Duple meter (2 drum beats per step cycle) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Clockwise circular path around the arena floor.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate hand apparatus carriage and formal posture..
-NARRATION: The dance evolved directly out of the ancestral war dances of Southern Plains warrior societies, particularly the Ponca Hethuska society.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

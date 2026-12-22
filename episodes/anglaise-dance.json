@@ -2,13 +2,13 @@
  "slug": "anglaise-dance",
  "name": "Anglaise (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:54Z",
+ "built_at": "2026-12-22T02:52:31Z",
  "researched_at": "2026-12-02T03:27:03Z",
  "qc_score": 9.7,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -184,19 +184,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Form longways lines with partners facing each other across the set.",
-     "Execute rhythmic walking or skipping steps emphasizing the heavy first beat of the measure.",
-     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
-     "Chapter 1 takes it slowly from here."
+     "Anglaise (dance) is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -212,453 +208,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Master basic set posture and spatial alignment in a longways line",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Master basic set posture and spatial alignment in a longways line.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright 18th-century aristocratic posture with balanced poise and light foot contact.",
-      "Formal hand holds and hand passes exchanged between facing partners and neighbors.",
-      "Torso held stable and upright, facing partners across the line during set progressions."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 6/8.",
-      "Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 87 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Form longways lines with partners facing each other across the set.",
-      "Step 2: Execute rhythmic walking or skipping steps emphasizing the heavy first beat of the measure.",
-      "Footwork from the sources: Lively traveling steps, skips, and passes executed in strict synchronization with the meter.",
-      "Drill: Practice stepping on the downbeat in 2/4 and 3/4 meter"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Engage right and left hand holds to pass partners or neighbors along the line.",
-      "Step 4: Progress down the set through repeating figures and spatial exchanges.",
-      "Drill: Line alignment and eye contact with facing partner"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid uncoordinated movements or entering a set without memorizing the specific sequence of passes."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows.",
-      "For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 125 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Master basic set posture and spatial alignment in a longways line.",
-      "The anglaise served as an engaging social centerpiece for court balls and elite assemblies.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Execute hand passes and progressions across facing lines",
-   "level": "Intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Execute hand passes and progressions across facing lines.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright 18th-century aristocratic posture with balanced poise and light foot contact.",
-      "Formal hand holds and hand passes exchanged between facing partners and neighbors.",
-      "Torso held stable and upright, facing partners across the line during set progressions."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 6/8.",
-      "Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 87 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Form longways lines with partners facing each other across the set.",
-      "Step 2: Execute rhythmic walking or skipping steps emphasizing the heavy first beat of the measure.",
-      "Drill: Right-hand turn and change of places"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Engage right and left hand holds to pass partners or neighbors along the line.",
-      "Step 4: Progress down the set through repeating figures and spatial exchanges.",
-      "Hand Pass: Exchanging right or left hands with a facing dancer to change places in the set.",
-      "Longways Progression: Moving down or up the lines of the set through repeating choreographic patterns.",
-      "Drill: Progressing down the line while maintaining set timing"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid uncoordinated movements or entering a set without memorizing the specific sequence of passes."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows.",
-      "For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
-      "Full tempo, the whole sequence, twice. Formation: Longways double lines or circular group arrangements navigating structured set pathways."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 125 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Execute hand passes and progressions across facing lines.",
-      "André Lorin created early contredanses around 1686 by blending English and French dance steps.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Perform a complete 18th-century contredanse anglaise sequence without prompts",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform a complete 18th-century contredanse anglaise sequence without prompts.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: An authoritative historical dance master emphasizing clarity of path, poise, and absolute rhythmic precision."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright 18th-century aristocratic posture with balanced poise and light foot contact.",
-      "Formal hand holds and hand passes exchanged between facing partners and neighbors.",
-      "Torso held stable and upright, facing partners across the line during set progressions."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 6/8.",
-      "Rhythm pattern: Strong accent on the first beat of each measure in simple or compound meter.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 87 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Engage right and left hand holds to pass partners or neighbors along the line.",
-      "Step 2: Progress down the set through repeating figures and spatial exchanges.",
-      "Drill: Full memorized suite routine with 4+ couples"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Hand Pass: Exchanging right or left hands with a facing dancer to change places in the set.",
-      "Longways Progression: Moving down or up the lines of the set through repeating choreographic patterns.",
-      "Drill: Integrating meter changes seamlessly"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid uncoordinated movements or entering a set without memorizing the specific sequence of passes."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows. · For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand-pass gestures and rhythmic upper-body turns to 2/4 meter while seated in facing rows.",
-      "For children: Follow-the-leader longways line game matching steps to the heavy downbeat of the music."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
-      "Full tempo, the whole sequence, twice. Formation: Longways double lines or circular group arrangements navigating structured set pathways."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 125 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Perform a complete 18th-century contredanse anglaise sequence without prompts.",
-      "The anglaise descended from 16th-century English folk country dances, jigs, and hornpipes.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -725,9 +277,9 @@
    "title": "Napoleonic Ball - Contredanse Anglaise 3"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
-   "restricted_attire": false,
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
    "from_sources": "The dance was performed in aristocratic ballrooms and courtly settings across Europe, including the French court at Versailles and grand ballrooms in Vienna. Dancers wore late 17th- and 18th-century court attire, adapted to allow the fluid movement required for energetic group progressions and hand passes across lines.",
    "reference_images": [],
    "care": [
@@ -805,6 +357,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "63defe2db96f7550854e7f0bc530c8a016b5addc7a4abc402f7ef54fd8ec4507",
+ "input_fingerprint": "e3dbc8a5ffc3264d3f38ec9fae4ce8669f2351ee50afe187610f1bfa48b69585",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "te-kaimatoa",
  "name": "Te Kaimatoa",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KI"
@@ -95,6 +95,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "te-buki"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -115,14 +119,6 @@
    "notable_figures": "Bata Teinamati is noted as a significant musician in Kiribati. Gerd Koch is noted for documenting these traditions in 1963.",
    "regional_variants": "The dance is associated with the islands of Tabiteuea, Onotoa, and Nonouti, where traditional songs and dances were filmed by Gerd Koch.",
    "lineage": "Te Kaimatoa is part of the Kiribati folk tradition, distinct from the 'tirere' (stick dances) and 'Te Buki' (hip dance)."
-  },
-  "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Dancers stand while a chorus of men sits around a wooden box.",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -193,19 +189,6 @@
    "reference_recordings": [],
    "sound_description": "The sound is defined by the hollow, reverberating tone of a wooden box struck by a seated chorus, accompanied by choral vocalization."
   },
-  "movement_profile": {
-   "posture": "Standing",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Dancers stand; chorus sits around a box.",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Wooden Pulse of Kiribati",
    "logline": "Explore the formal standing dance of Te Kaimatoa and the percussive traditions of the Kiribati islands.",
@@ -217,13 +200,11 @@
     "The distinction between standing dances and hip dances.",
     "The cultural significance of the 'blessed' song."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "A hollow wooden box",
     "A seated chorus of men",
     "The Kiribati landscape"
    ],
-   "instructor_persona": "Cultural historian or local practitioner",
    "music_cue": "Rhythmic striking of a wooden box"
   },
   "connections": [
@@ -236,115 +217,30 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Not derivable yet",
-    "standing_version": "Not derivable yet",
-    "tempo_and_range": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "Not derivable yet",
-    "duration_minutes": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-24T21:27:24Z",
   "qc_score": 8.65
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "gFYcoIqF2uE",
-   "url": "https://www.youtube.com/watch?v=gFYcoIqF2uE",
-   "analysed_on": "2026-11-24",
-   "observation": {
-    "setting": "Indoor community hall with a large audience seated on the floor in a circle, decorated with hanging ribbons.",
-    "dancers": "Group of men, wearing matching traditional-style skirts and headbands.",
-    "formation_and_space": "A line of dancers facing the audience, moving in unison.",
-    "posture": "Torso upright, knees bent, weight shifted from side to side.",
-    "footwork": "Rhythmic stepping, shifting weight from one foot to the other, keeping time with the music.",
-    "arms_and_hands": "Arms extended to the sides, hands moving in fluid, rhythmic gestures.",
-    "hips_and_torso": "Slight hip swaying and torso movement in time with the rhythm.",
-    "partnering": "None.",
-    "levels_jumps_turns": "Mostly standing, with occasional slight knee bends.",
-    "costume_and_props": "Matching skirts, headbands, and some wearing necklaces.",
-    "cannot_infer": "The video quality is low, making it difficult to see precise footwork or weight transfer.",
-    "music_heard": {
-     "instruments": [
-      "drums"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 1,
-      "end_s": 10,
-      "what": "Dancers in a line, moving in unison with rhythmic stepping and arm gestures."
-     },
-     {
-      "start_s": 45,
-      "end_s": 55,
-      "what": "Dancers perform a synchronized sequence of arm movements and steps."
-     },
-     {
-      "start_s": 100,
-      "end_s": 110,
-      "what": "Dancers extend arms and perform a rhythmic, swaying motion."
-     },
-     {
-      "start_s": 200,
-      "end_s": 210,
-      "what": "Dancers perform a coordinated sequence of arm and torso movements."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Te Buki): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 12,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 9,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/te-kaimatoa.json"
  },
- "fingerprint": "a42316ec50263236",
- "updated": "2026-11-24"
+ "fingerprint": "a8df813edc2dfa4e",
+ "updated": "2026-12-22"
 }

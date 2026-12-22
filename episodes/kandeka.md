@@ -1,6 +1,6 @@
 # Kandeka — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** A focused martial arts historian and practitioner who emphasizes precision, defensive control, and historical context.
 **Say it:** Kandeka, Khandeka, Onghandeka, Kandeka slap-boxing
 
-## Episode 1 · Meet Kandeka · 9 min
+## Episode 1 · Meet Kandeka · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Circle of Slaps and Sticks
@@ -79,14 +79,10 @@ NARRATION: Kandeka is influence of Capoeira: Kandeka is cited alongside engolo a
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Outer circle forms and establishes steady hand-clapping.
-NARRATION: Lead participant initiates call-and-response singing.
-NARRATION: Count it: count the steady pulse bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Kandeka is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover Kandeka, the southern Angolan combat tradition where pastoral stick duels and ritual slap boxing set the stage for martial dance inside a singing circle.
@@ -94,222 +90,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the circle clapping and vocal call-and-response rhythm. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the circle clapping and vocal call-and-response rhythm..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused martial arts historian and practitioner who emphasizes precision, defensive control, and historical context.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, alert stance with hands raised above the head or held palms-forward in a guard position.
-NARRATION: Open hands raised above the head to challenge, or held forward with open palms to guard and deliver face or body slaps.
-NARRATION: Agile dodging and torso twisting to evade strikes.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the steady pulse bar out loud, then in pairs of bars. The meter is steady pulse.
-NARRATION: Rhythm pattern: Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Outer circle forms and establishes steady hand-clapping.
-NARRATION: Step 2: Lead participant initiates call-and-response singing.
-NARRATION: Footwork from the sources: Dance-like movements used to step into the ring and position oneself opposite an opponent.
-NARRATION: Drill: Practice steady hand-clapping to a constant pulse.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the steady pulse bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Challenger steps into the center of the ring, raising open hands above the head.
-NARRATION: Step 4: Responder enters with dance-like movement, raising open hands palms-forward to assume a guard position.
-NARRATION: Drill: Perform call-and-response vocal refrains in a group circle.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: count the steady pulse bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Striking with closed fists or using unapproved weapons during ritual slap-boxing matches.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the steady pulse bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the circle clapping and vocal call-and-response rhythm..
-NARRATION: Kandeka carried dual social functions.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Execute the entry challenge and defensive guard positions. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the entry challenge and defensive guard positions..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused martial arts historian and practitioner who emphasizes precision, defensive control, and historical context.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, alert stance with hands raised above the head or held palms-forward in a guard position.
-NARRATION: Open hands raised above the head to challenge, or held forward with open palms to guard and deliver face or body slaps.
-NARRATION: Agile dodging and torso twisting to evade strikes.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the steady pulse bar out loud, then in pairs of bars. The meter is steady pulse.
-NARRATION: Rhythm pattern: Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Combatants exchange open-palm slaps aimed at the face or body while using parries and dodges.
-NARRATION: Drill: Step into the center with hands raised above the head to challenge.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the steady pulse bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Challenge entry: Stepping into the central circle while raising both open hands above the head.
-NARRATION: Guard entry: Entering the ring with dance-like footwork and raising open hands with palms forward.
-NARRATION: Drill: Enter with dance-like steps, presenting open palms forward in guard.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the steady pulse bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Striking with closed fists or using unapproved weapons during ritual slap-boxing matches.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the steady pulse bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Large outer ring of community members around a central open combat space.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the entry challenge and defensive guard positions..
-NARRATION: Historical accounts of kandeka are preserved through the observations of 19th-century writers.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform interactive slap boxing with dodging and parrying. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform interactive slap boxing with dodging and parrying..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A focused martial arts historian and practitioner who emphasizes precision, defensive control, and historical context.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, alert stance with hands raised above the head or held palms-forward in a guard position.
-NARRATION: Open hands raised above the head to challenge, or held forward with open palms to guard and deliver face or body slaps.
-NARRATION: Agile dodging and torso twisting to evade strikes.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the steady pulse bar out loud, then in pairs of bars. The meter is steady pulse.
-NARRATION: Rhythm pattern: Hand clapping maintaining a continuous steady rhythm behind call-and-response vocals..
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Responder enters with dance-like movement, raising open hands palms-forward to assume a guard position.
-NARRATION: Step 2: Combatants exchange open-palm slaps aimed at the face or body while using parries and dodges.
-NARRATION: Drill: Practice controlled open-palm face and body targeting.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the steady pulse bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Slap-and-parry exchange: Delivering open-handed slaps targeting the face or body while employing dodges and parries to defend.
-NARRATION: Drill: Drill evasion through torso turns and arm parries within the ring.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the steady pulse bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Striking with closed fists or using unapproved weapons during ritual slap-boxing matches.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the outer-circle hand clapping and call-and-response singing while seated, practicing raised-palm guard positions. · For children: Circle Tag: Children form a ring, clap and sing, while two central players attempt to gently tap open palms without contacting faces. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the steady pulse bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Large outer ring of community members around a central open combat space.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform interactive slap boxing with dodging and parrying..
-NARRATION: Kandeka forms part of the broader African combat-dance complex of the Kunene region, standing alongside engolo (angolo).
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

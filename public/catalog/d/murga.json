@@ -460,18 +460,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
+  ]
  },
  "performances": [
   {
@@ -534,6 +535,6 @@
   "polished": false,
   "file": "episodes/murga.json"
  },
- "fingerprint": "20b8691d61869c1b",
- "updated": "2026-12-16"
+ "fingerprint": "16fac08bd193c43a",
+ "updated": "2026-12-22"
 }

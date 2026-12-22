@@ -1,14 +1,14 @@
 # Legong — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
 **Say it:** Legong, Legong Kraton, Legong Keraton, Tari Legong
 
-## Episode 1 · Meet Legong · 9 min
+## Episode 1 · Meet Legong · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Palace Nymphs of Bali
@@ -79,14 +79,10 @@ NARRATION: Legong is sibling of Oleg: A traditional Balinese dance category shar
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Condong solo opening entrance
-NARRATION: Presentation of fans by the condong to the legong dancers
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Legong is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the intricate finger gestures, rapid eye movements, and royal court origins of Bali's most exquisite classical dance.
@@ -94,214 +90,7 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic posture and hand positioning · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic posture and hand positioning.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, bent-knee stance with torso engaged and precise carriage of the upper body.
-NARRATION: Intricate, highly articulated finger movements combined with precise positioning of the hands and wrists, accompanied by the manipulation of colorful handheld fans.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Condong solo opening entrance
-NARRATION: Step 2: Presentation of fans by the condong to the legong dancers
-NARRATION: Footwork from the sources: Complicated footwork closely tied to the percussive structure of the accompanying gamelan.
-NARRATION: Drill: Low stance holding with engaged core
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Synchronized mirror-image choreography performed by the two legong dancers
-NARRATION: Step 4: Expressive pantomime sequences with hand fan manipulation
-NARRATION: Drill: Wrist rotation and basic finger articulation exercises
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Stationary eye movement (seledet) drills
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on wrist rotations, finger articulation, and seledet eye movements while sitting upright. · For children: Interactive mirror-matching game where children mimic the hand fan movements and eye expressions of a partner.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on wrist rotations, finger articulation, and seledet eye movements while sitting upright. · For children: Interactive mirror-matching game where children mimic the hand fan movements and eye expressions of a partner. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic posture and hand positioning.
-NARRATION: Legong is classified under the balih-balihan category of secular entertainment dances.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Coordinate footwork with percussive gamelan cues · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate footwork with percussive gamelan cues.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, bent-knee stance with torso engaged and precise carriage of the upper body.
-NARRATION: Intricate, highly articulated finger movements combined with precise positioning of the hands and wrists, accompanied by the manipulation of colorful handheld fans.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Avian character portrayal movements by the condong
-NARRATION: Drill: Complicated footwork steps aligned to slow beats
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Seledet: Rapid, darting eye movements used to convey emotional shifts and narrative punctuation.
-NARRATION: Mirror Technique: Identical, perfectly synchronized movements performed simultaneously by the two twin legong dancers.
-NARRATION: Drill: Fan handling and passing drills
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Paired mirror synchronization practice
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on wrist rotations, finger articulation, and seledet eye movements while sitting upright. · For children: Interactive mirror-matching game where children mimic the hand fan movements and eye expressions of a partner.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on wrist rotations, finger articulation, and seledet eye movements while sitting upright. · For children: Interactive mirror-matching game where children mimic the hand fan movements and eye expressions of a partner. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Three dancers interacting in a shared performance space; two legong dancers perform in synchronized mirror formation while the condong moves between supporting and character roles.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate footwork with percussive gamelan cues.
-NARRATION: Ni Reneng of Kedaton, I.G.A. Susilawati, and Putu Evie Suyadnyani are noted practitioners and preservers of legong dance.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform narrative pantomime and character excerpts · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform narrative pantomime and character excerpts.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A master Balinese dancer and conservatory instructor with lifelong lineage training in classical court repertoire.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, bent-knee stance with torso engaged and precise carriage of the upper body.
-NARRATION: Intricate, highly articulated finger movements combined with precise positioning of the hands and wrists, accompanied by the manipulation of colorful handheld fans.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Expressive pantomime sequences with hand fan manipulation
-NARRATION: Step 2: Avian character portrayal movements by the condong
-NARRATION: Drill: Condong introductory solo movement sequence
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Seledet: Rapid, darting eye movements used to convey emotional shifts and narrative punctuation.
-NARRATION: Mirror Technique: Identical, perfectly synchronized movements performed simultaneously by the two twin legong dancers.
-NARRATION: Drill: Expressive dramatic pantomime integration
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full dual-dancer mirror routine execution
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on wrist rotations, finger articulation, and seledet eye movements while sitting upright. · For children: Interactive mirror-matching game where children mimic the hand fan movements and eye expressions of a partner.
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on wrist rotations, finger articulation, and seledet eye movements while sitting upright. · For children: Interactive mirror-matching game where children mimic the hand fan movements and eye expressions of a partner. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Three dancers interacting in a shared performance space; two legong dancers perform in synchronized mirror formation while the condong moves between supporting and character roles.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform narrative pantomime and character excerpts.
-NARRATION: Legong developed from traditional precursors such as the ancient gambuh dance and the sanghyang dedari ritual.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

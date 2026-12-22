@@ -82,14 +82,10 @@
    "lineage": "Chukchu is classified as an indigenous American folk dance tradition from Peru that incorporates colonial and post-colonial labor histories into satire."
   },
   "teaching": {
-   "basic_steps": [
-    "Processional walk portraying weakness or sickness",
-    "Character interaction steps between doctor, nurse, patient, and mosquito roles",
-    "Flour-throwing gesture directed toward the audience"
-   ],
    "rhythm": "not described in sources",
    "formation": "Troupe procession and interactive crowd circle",
-   "level_notes": "Requires theatrical character representation and active participation in crowd interaction."
+   "level_notes": "Requires theatrical character representation and active participation in crowd interaction.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -170,16 +166,6 @@
     "Procession through the crowd enacting medical care and disease symptoms.",
     "Climax of the performance as dancers hurl flour onto spectators to simulate contagions."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master character postures and basic procession movements.",
-     "drills": [
-      "Practice the dramatic sick-patient posture walk.",
-      "Roleplay basic mosquito and doctor interactions."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Sickly plantation masks",
     "White clouds of thrown flour in festival streets",
@@ -211,13 +197,21 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -227,8 +221,7 @@
   "via": {
    "signature_moves": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -287,6 +280,6 @@
   "polished": false,
   "file": "episodes/chukchu.json"
  },
- "fingerprint": "acb0b0b8f4399d66",
- "updated": "2026-12-17"
+ "fingerprint": "e4c9e16fc2da498d",
+ "updated": "2026-12-22"
 }

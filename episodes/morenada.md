@@ -1,6 +1,6 @@
 # Morenada — episode pack
 
-*Status: draft · built 2026-12-17 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
@@ -8,7 +8,7 @@
 **Instructor:** A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano.
 **Say it:** Morenada, Danza de los Morenos, Morenada Puneña, Danza del Peixe
 
-## Episode 1 · Meet Morenada · 9 min
+## Episode 1 · Meet Morenada · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rattles, Brass, and Silver: The Heavy March of the Morenada
@@ -64,14 +64,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Processional heavy step forward
-NARRATION: Synchronized turn of the wooden matraca ratchet
-NARRATION: Count it: 1-2-3-4 / 1-2-3-4-5-6.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Morenada is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how colonial history, Afro-Andean memory, and vibrant devotion meet in one of South America's most iconic processional dances.
@@ -79,214 +75,7 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic processional march step · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic processional march step.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, rigid torso carrying heavy shoulder and chest costumes.
-NARRATION: One or both hands holding and rhythmically spinning a wooden matraca.
-NARRATION: Swaying from side to side under heavy barrel-shaped skirts.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6. The meter is 2/4.
-NARRATION: Rhythm pattern: Heavy processional march beat accentuated by bass drum and matraca hand ratchets.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Processional heavy step forward
-NARRATION: Step 2: Synchronized turn of the wooden matraca ratchet
-NARRATION: Footwork from the sources: Slow, heavy cadenced stepping, shuffling forward in marching cadence.
-NARRATION: Drill: Counted duple step forward
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Rhythmic swaying of barrel skirt costume
-NARRATION: Drill: Side-to-side torso weight transfer
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rapid turnarounds or sudden stops that could cause loss of balance under heavy costume weight.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic processional march step.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Integrate hand matraca rotation with footwork · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate hand matraca rotation with footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, rigid torso carrying heavy shoulder and chest costumes.
-NARRATION: One or both hands holding and rhythmically spinning a wooden matraca.
-NARRATION: Swaying from side to side under heavy barrel-shaped skirts.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6. The meter is 2/4.
-NARRATION: Rhythm pattern: Heavy processional march beat accentuated by bass drum and matraca hand ratchets.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Processional heavy step forward
-NARRATION: Step 2: Synchronized turn of the wooden matraca ratchet
-NARRATION: Drill: Matraca spin on beat 1
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Rhythmic swaying of barrel skirt costume
-NARRATION: Matraca spin: Rhythmic mechanical rotation of a wooden hand-held ratchet synchronized with the brass bass drum beat.
-NARRATION: Drill: Synchronized march and ratchet turn in line
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rapid turnarounds or sudden stops that could cause loss of balance under heavy costume weight.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Massive parallel lines moving along designated urban parade routes.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate hand matraca rotation with footwork.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — the dancing it fully of Morenada · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Morenada.
-NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respectful, knowledgeable cultural historian and processional dancer from the Andean altiplano.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, rigid torso carrying heavy shoulder and chest costumes.
-NARRATION: One or both hands holding and rhythmically spinning a wooden matraca.
-NARRATION: Swaying from side to side under heavy barrel-shaped skirts.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 1-2-3-4-5-6. The meter is 2/4.
-NARRATION: Rhythm pattern: Heavy processional march beat accentuated by bass drum and matraca hand ratchets.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Synchronized turn of the wooden matraca ratchet
-NARRATION: Step 2: Rhythmic swaying of barrel skirt costume
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Matraca spin: Rhythmic mechanical rotation of a wooden hand-held ratchet synchronized with the brass bass drum beat.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / 1-2-3-4-5-6 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rapid turnarounds or sudden stops that could cause loss of balance under heavy costume weight.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / 1-2-3-4-5-6.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Massive parallel lines moving along designated urban parade routes.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Morenada.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -298,7 +87,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'i0ZmI6qmbBI', 'checked_by_vision_model': True, 'title': None}

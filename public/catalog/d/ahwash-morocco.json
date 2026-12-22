@@ -4,6 +4,7 @@
  "name": "Ahwash",
  "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "ahwash",
  "countries": [
   "MA"
  ],
@@ -153,6 +154,9 @@
   "sacred_note": "Ahwash involves pre-Islamic Berber religious components, is frequently performed in front of saint tombs during moussem holidays, and can induce spiritual trance and ecstasy.",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -401,7 +405,7 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 5,
   "of": 6,
   "missing": [
@@ -421,6 +425,6 @@
   "polished": false,
   "file": "episodes/ahwash-morocco.json"
  },
- "fingerprint": "990f81ef4e09dcf1",
- "updated": "2026-12-20"
+ "fingerprint": "178332e1ce8f88ff",
+ "updated": "2026-12-22"
 }

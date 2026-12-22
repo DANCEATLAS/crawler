@@ -77,10 +77,6 @@
     "title": "MWCP E-LEARNING BAWAKAN MEK MULUNG DI FASA 6",
     "channel": "TATIHSENI TV",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -88,10 +84,6 @@
     "title": "MWCP E LEARNING BAWA MEK MULUNG - GERAK TEMPUR",
     "channel": "TATIHSENI TV",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -112,16 +104,10 @@
    "lineage": "Knowledge was traditionally passed down orally from practitioners to their children within the village of Wang Tepus. It is now transmitted through formal workshops, universities, and cultural festivals."
   },
   "teaching": {
-   "basic_steps": [
-    "Bertabuh: Stand in the performance space as the instruments play simultaneously",
-    "Bertabik: Perform the opening group song with arm movements",
-    "To-and-fro arm swing: Swing arms rhythmically in front of the body",
-    "Up-and-down arm swing: Abbreviated vertical arm movements",
-    "Tarian Sembah: Execute the salutation dance to the audience and musicians"
-   ],
    "rhythm": "Predominantly percussive and syllabic",
    "formation": "Open circle or square within a barn, surrounded by spectators",
-   "level_notes": "Focus is on upper body energy rather than complex footwork."
+   "level_notes": "Focus is on upper body energy rather than complex footwork.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -214,17 +200,6 @@
     "The Tarian Puteri Mabuk: a stylized dance representing a character's state",
     "The final night: the conclusion of a three-day Hikayat cycle"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the basic arm swing",
-     "drills": [
-      "Rhythmic to-and-fro swinging in time with a drum beat",
-      "Abbreviated up-and-down arm movements",
-      "Coordinating arm swings with syllabic chanting"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The wooden kecerek clappers hitting each other",
     "The open-sided barn (bangsal) at night",
@@ -280,7 +255,7 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -293,6 +268,7 @@
    "footwork_counts": "lesson",
    "posture": "performance",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -736,6 +712,6 @@
   "polished": false,
   "file": "episodes/mek-mulung.json"
  },
- "fingerprint": "44c86b814addc7ac",
- "updated": "2026-12-18"
+ "fingerprint": "412a70c1a1578726",
+ "updated": "2026-12-22"
 }

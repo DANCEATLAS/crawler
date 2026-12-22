@@ -77,14 +77,10 @@
    "lineage": "Categorized as a folk dance form belonging to Turkish and Greek folk dance traditions, Kaşık Havası preserves an idiophonic percussive dance lineage linking Mediterranean song traditions with wooden spoon instrumentation."
   },
   "teaching": {
-   "basic_steps": [
-    "Grasp a pair of wooden spoons in each hand",
-    "Click spoons together to establish a 2/4 or 4/4 pulse",
-    "Step in coordination with the spoon clicks and melodic tempo"
-   ],
    "rhythm": "2/4 or 4/4 meter",
    "formation": "Varying arrangement and performance structure",
-   "level_notes": "Beginners must master holding and clacking two wooden spoons per hand in steady 2/4 or 4/4 meter before coordinating complex spatial movements."
+   "level_notes": "Beginners must master holding and clacking two wooden spoons per hand in steady 2/4 or 4/4 meter before coordinating complex spatial movements.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -174,35 +170,6 @@
     "Confronting the structural variety in melody and performance across regional variants.",
     "Closing ensemble performance highlighting vocal folk songs punctuated by rapid spoon rhythms."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: The Spoon Grip and Click",
-     "goal": "Hold wooden spoons properly in each hand and produce clear clicks on count.",
-     "drills": [
-      "Grip placement drill for wooden spoons between fingers",
-      "Single hand isolated strikes on whole beats",
-      "Alternating hand clicks in continuous 2/4 meter"
-     ]
-    },
-    {
-     "level": "Level 2: Rhythmic Pulse and Meter",
-     "goal": "Execute steady 2/4 and 4/4 patterns matching song tempo.",
-     "drills": [
-      "Clacking steady 4/4 tempo without losing utensil control",
-      "Syncopated dynamic accenting on the primary beats",
-      "Shifting between 2/4 and 4/4 rhythmic figures"
-     ]
-    },
-    {
-     "level": "Level 3: Music and Movement Integration",
-     "goal": "Coordinate sustained spoon clicking with basic stepping to folk melodies.",
-     "drills": [
-      "Stepping in place while maintaining 2/4 spoon clicks",
-      "Directional stepping aligned with musical phrases of the bağlama and clarinet",
-      "Full sequence integration accompanied by recorded folk song"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Hand close-ups balancing polished wooden spoons",
     "Curving bells of clarinets and pegged necks of the bağlama",
@@ -250,19 +217,26 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -325,6 +299,6 @@
   "polished": false,
   "file": "episodes/kas-k-havas.json"
  },
- "fingerprint": "4c167148ee42d5f7",
- "updated": "2026-11-29"
+ "fingerprint": "ca3af5319d51cc40",
+ "updated": "2026-12-22"
 }

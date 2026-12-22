@@ -130,15 +130,10 @@
    "lineage": "Classified as a subclass of Czech folk dance and structured as a traditional Bohemian salon dance in the style of a court quadrille (quadrille à la cour)."
   },
   "teaching": {
-   "basic_steps": [
-    "Quadrille formation setup with four facing pairs in a cross",
-    "Executing 3/4 time figures with introductory overtures",
-    "Transitioning into the 16-bar furiant ending each first section",
-    "Executing the 2/4 time second section figures"
-   ],
    "rhythm": "Alternating between 3/4 meter (featuring furiant hemiolas and syncopation) and 2/4 meter",
    "formation": "Four pairs standing opposite each other in a cross-shaped quadrille formation",
-   "level_notes": "Intermediate salon-folk suite requiring coordination across eleven distinct component dance styles."
+   "level_notes": "Intermediate salon-folk suite requiring coordination across eleven distinct component dance styles.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -273,35 +268,6 @@
     "Breakdown of the four-part quadrille structure and its eleven constituent folk dances.",
     "The sonic profile of alternating 3/4 furiants and 2/4 polkas in salon orchestration."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Understand the quadrille formation and basic structure",
-     "drills": [
-      "Forming the four-couple cross layout",
-      "Listening to the introductory overtures of Part 1",
-      "Walking through basic square positioning"
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Explore the rhythmic shifts between 3/4 and 2/4",
-     "drills": [
-      "Identifying 3/4 furiant hemiolas",
-      "Practicing 2/4 timing transitions",
-      "Connecting section one to section two"
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Execute full sequence transitions across the four parts",
-     "drills": [
-      "Linking multiple component dances",
-      "Maintaining partner framing across changes",
-      "Full 12-minute suite navigation"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Four pairs intersecting in a cross formation",
     "Historical salon ballrooms in Prague",
@@ -349,8 +315,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -358,16 +324,23 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -426,6 +399,6 @@
   "polished": false,
   "file": "episodes/ceska-beseda.json"
  },
- "fingerprint": "2b6e65470452efbb",
- "updated": "2026-11-28"
+ "fingerprint": "8bfdad1999fda407",
+ "updated": "2026-12-22"
 }

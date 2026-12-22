@@ -412,18 +412,21 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "posture": "performance",
-   "study_video": "performance"
+   "posture": "performance"
   },
   "ritual_context": true
  },
@@ -502,6 +505,6 @@
   "polished": false,
   "file": "episodes/belarusian-folk-dance.json"
  },
- "fingerprint": "0b2df8716eadee2f",
- "updated": "2026-12-19"
+ "fingerprint": "3bc07e9771a07f2b",
+ "updated": "2026-12-22"
 }

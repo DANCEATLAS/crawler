@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "duffmuttu",
  "name": "Duffmuttu",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -160,6 +160,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -180,16 +183,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Aravana Muttu (or Arabana Muttu) is a closely related art form that uses a similar drum called the arabana.",
    "lineage": "Associated with Mappila culture."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Rhythmic swaying of the body",
-    "Striking the duff with fingers or palms",
-    "Tossing the duff over the head"
-   ],
-   "rhythm": "Set by the rhythmic beats of the duff",
-   "formation": "Ten members standing or sitting, facing each other",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -340,24 +333,6 @@
    "reference_recordings": [],
    "sound_description": "A vocal-led performance accompanied by the percussive, rhythmic striking of ox-skin drums."
   },
-  "movement_profile": {
-   "posture": "Swaying of the body",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Drumming with fingers or palms; tossing drums over the head",
-   "hips_and_torso": "Swaying",
-   "formation_and_space": "Ten members facing each other",
-   "partnering": "not described in sources",
-   "tempo_feel": "Tempo of the song",
-   "signature_moves": [
-    {
-     "name": "Duff toss",
-     "description": "Tossing the duff over the head while moving rhythmically"
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Rhythms of the Malabar Coast",
    "logline": "Discover the ten-member Duffmuttu troupe and the history of the ox-skin drum.",
@@ -369,13 +344,11 @@
     "Demonstration of the rhythmic swaying",
     "The technique of tossing the duff"
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Ox-skin drums",
     "Facing rows of performers",
     "The motion of the drum toss"
    ],
-   "instructor_persona": "not described in sources",
    "music_cue": "Rhythmic duff percussion"
   },
   "connections": [
@@ -388,100 +361,29 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Not derivable yet",
-    "standing_version": "Not derivable yet",
-    "tempo_and_range": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "Not derivable yet",
-    "duration_minutes": "Not derivable yet",
-    "counts": "Not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-13T17:25:03Z",
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
- "performances": [
-  {
-   "youtube_id": "D-RiS71LR9I",
-   "url": "https://www.youtube.com/watch?v=D-RiS71LR9I",
-   "analysed_on": "2026-11-20",
-   "observation": {
-    "setting": "Indoor stage with purple and red curtain backdrop and banner for a school arts festival (CBSE State Kalolsav 2014)",
-    "dancers": "Group of 10 young male dancers",
-    "formation_and_space": "Horizontal line across the stage, seated initially on knees and later rising to kneel or stand in place",
-    "posture": "Torso upright while seated or kneeling, bending forward from the waist during drumming beats",
-    "footwork": "Feet are mostly occluded and stationary as dancers remain kneeling or sitting on the floor for much of the sequence",
-    "arms_and_hands": "Both hands hold frame drums (duff) and strike them rhythmically, raising them up or bowing down to the floor",
-    "hips_and_torso": "Bending forward and straightening up from the waist in unison",
-    "partnering": "None",
-    "levels_jumps_turns": "Low level kneeling on the floor, transitioning between sitting upright and bowing forward",
-    "costume_and_props": "Matching white long-sleeve tunics, white trousers, and white caps; each dancer holds a circular frame drum (duff)",
-    "cannot_infer": "Footwork details cannot be seen as dancers remain seated or kneeling throughout the clip",
-    "music_heard": {
-     "instruments": [
-      "frame drum (duff)"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 26,
-      "end_s": 32,
-      "what": "Dancers bow forward together from the kneeling position until their heads and drums touch or come very close to the floor"
-     },
-     {
-      "start_s": 156,
-      "end_s": 164,
-      "what": "Dancers lift drums overhead while kneeling and rhythmically strike them in unison"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 8,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/duffmuttu.json"
  },
- "fingerprint": "d4de9f26b504130b",
- "updated": "2026-11-27"
+ "fingerprint": "44688410b182bc2f",
+ "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sewang-dance",
  "name": "Pendet dance",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -147,58 +147,16 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "pendet"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-16T22:00:35Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "aJdEqFM8ruo",
-    "title": "Tari Pendet Belajar dari Belakang | Lengkap Tutorial Gerak Dasar Tari Bali",
-    "channel": "Ayu Rembulan",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "of0Sp7ZB0bk",
-    "title": "Learn Balinese dance Tari Pendet dari belakang",
-    "channel": "Jane Ahlstrand",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "j5RI0ZLA-FY",
-    "title": "Belajar Tari Pendet, Yuk!",
-    "channel": "G.O.A. ria",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "dV8xWrceGqc",
-    "title": "VIDEO PEMBELAJARAN RAGAM GERAK TARI PENDET PENDEK",
-    "channel": "Dayu Kade",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "balinese-dance"
   ]
@@ -213,18 +171,6 @@
    "notable_figures": "I Wayan Rindi and Ni Ketut Reneng codified the dance in the 1950s. I Wayan Beratha expanded the choreography and scale in the 1960s, including the mass performance at the 1962 Asian Games.",
    "regional_variants": "not described in sources",
    "lineage": "Pendet is a Balinese dance and part of Indonesian traditional dance forms, classified as Bebalihan (entertainment dance) distinct from sacred Wali dances."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Hold a small silver bowl decorated with young palm leaves in the right hand.",
-    "Walk gracefully from one shrine to another within the temple yard.",
-    "At intervals, sprinkle flower petals into the air from the bowl.",
-    "Use simple hand and arm gestures to present offerings.",
-    "Maintain gentle eye contact and smile to welcome guests and spirits."
-   ],
-   "rhythm": "not described in sources",
-   "formation": "4-5 dancers in a group, moving in procession within temple grounds.",
-   "level_notes": "Movements are simple and foundational, suitable for beginners; proficiency improves with age and practice."
   },
   "claims": [
    {
@@ -393,24 +339,6 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
-  "movement_profile": {
-   "posture": "Graceful, upright posture with gentle head and eye movements.",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Right hand holds the bowl; fingers gently sprinkle petals; arm movements are soft and flowing.",
-   "hips_and_torso": "Subtle torso movements aligned with the flow of the dance; hips move gently with steps.",
-   "formation_and_space": "Dancers move in procession from shrine to shrine within temple yards, maintaining close spacing.",
-   "partnering": "No partnering involved.",
-   "tempo_feel": "Gentle and moderate pace, allowing for expressive gestures.",
-   "signature_moves": [
-    {
-     "name": "Petal Sprinkle",
-     "description": "Casting flower petals into the air from the bowl to welcome guests and gods."
-    }
-   ],
-   "levels_and_jumps": "No jumps or elevated levels described.",
-   "difficulty": "beginner",
-   "what_to_avoid": "Avoid abrupt or harsh movements; maintain respectfulness in gestures."
-  },
   "episode_brief": {
    "title_hook": "Pendet: Bali’s Dance of Floral Welcome",
    "logline": "Discover how young Balinese girls use petals and grace to invite gods and guests into their sacred temples.",
@@ -424,41 +352,6 @@
     "Archival footage or photos of the 1962 Asian Games mass performance.",
     "Closing scene of a temple feast with Pendet performed intermittently."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn to hold the bowl and basic petal sprinkle.",
-     "drills": [
-      "Practice holding the bowl steadily in the right hand.",
-      "Simulate sprinkling petals with gentle finger movements.",
-      "Walk slowly with upright posture.",
-      "Coordinate arm and hand movements with steps.",
-      "Mirror instructor’s gentle smiles and eye contact."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Perform procession movements and basic arm gestures.",
-     "drills": [
-      "Walk in a small group maintaining spacing.",
-      "Practice moving from one spot to another smoothly.",
-      "Add subtle torso and hip movements.",
-      "Synchronize petal sprinkling with steps.",
-      "Maintain consistent tempo and flow."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform full Pendet dance with grace and expression.",
-     "drills": [
-      "Combine all movements fluidly.",
-      "Practice transitions between shrines.",
-      "Enhance facial expressions and eye contact.",
-      "Perform in front of an audience or camera.",
-      "Refine timing and coordination with music."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Silver bowls with flower petals",
     "Yellow janur palm leaf decorations",
@@ -466,7 +359,6 @@
     "Young girls in traditional Balinese attire",
     "Petals falling in slow motion"
    ],
-   "instructor_persona": "A patient Balinese dance teacher experienced in temple rituals and tourism performances.",
    "music_cue": "Soft gamelan or traditional Balinese instrumental music with gentle tempo."
   },
   "connections": [
@@ -484,572 +376,31 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Practice arm and hand movements while seated, holding a bowl with petals.",
-    "standing_version": "Slow walking with support, gentle petal sprinkling without stepping.",
-    "tempo_and_range": "Reduced tempo and smaller arm movements to avoid strain.",
-    "counts": "Simplify to 4 counts per movement cycle.",
-    "avoid": [
-     "Avoid balance-challenging steps and extended standing without support."
-    ]
-   },
-   "children": {
-    "game_version": "Pretend to hold bowls and sprinkle petals while walking in a circle.",
-    "duration_minutes": "5",
-    "counts": "Use simple 2-count steps to keep attention.",
-    "avoid": [
-     "Avoid carrying real bowls or sharp objects; no incense."
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-04T17:35:18Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "aJdEqFM8ruo",
-   "url": "https://www.youtube.com/watch?v=aJdEqFM8ruo",
-   "title": "Tari Pendet Belajar dari Belakang | Lengkap Tutorial Gerak Dasar Tari Bali",
-   "channel": "Ayu Rembulan",
-   "analysed_on": "2026-12-08",
-   "level": "beginner",
-   "language": "Indonesian",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Title screen introducing Tari Pendet Balinese Dance tutorial by Ayu Rembulan"
-    },
-    {
-     "t": "0:45",
-     "seconds": 45,
-     "segment": "follow_along",
-     "note": "Full demonstration of basic Pendet steps performed facing away from the camera with on-screen step names"
-    },
-    {
-     "t": "6:00",
-     "seconds": 360,
-     "segment": "follow_along",
-     "note": "Demonstration turning to face the front mirror"
-    },
-    {
-     "t": "7:27",
-     "seconds": 447,
-     "segment": "recap",
-     "note": "Ending screen with closing message"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Mejalan Ngegol",
-     "description": "Basic swaying walking step"
-    },
-    {
-     "name": "Angsel Kiri",
-     "description": "Left accented transition movement"
-    },
-    {
-     "name": "Ngiseh",
-     "description": "Balinese torso and hip movement"
-    },
-    {
-     "name": "Agem Kanan",
-     "description": "Right basic posture stance"
-    },
-    {
-     "name": "Ngelier",
-     "description": "Gliding neck movement"
-    },
-    {
-     "name": "Seledet Kanan",
-     "description": "Right eye dart"
-    },
-    {
-     "name": "Ngenjot",
-     "description": "Vertical knee spring / bounce"
-    },
-    {
-     "name": "Mesimpuh (Putri)",
-     "description": "Female kneeling posture"
-    },
-    {
-     "name": "Ulap Ulap Kiri",
-     "description": "Left waving hand gesture"
-    },
-    {
-     "name": "Nyalud Mengambil Kembang",
-     "description": "Flower gathering gesture"
-    },
-    {
-     "name": "Tabur Bunga",
-     "description": "Flower sprinkling gesture"
-    }
-   ],
-   "teacher_style": "The instructor demonstrates Balinese Pendet dance step by step from the back view, accompanied by on-screen text labels in Indonesian for each movement. She provides a complete follow-along tutorial without spoken audio, relying solely on visual demonstration and text cues.",
-   "distinctive_method": "Tutorial is taught entirely from behind facing a mirror, with text titles appearing on screen as each new step name changes, with no verbal instruction.",
-   "what_works": [
-    "Back view perspective makes mirroring easy",
-    "Clear on-screen text labels for every step name"
-   ],
-   "what_hinders": [
-    "No spoken explanation or counting",
-    "Music tempo is fast for beginners without breakdown"
-   ],
-   "evidence": [
-    {
-     "start_s": 46,
-     "end_s": 55,
-     "topic": "movement",
-     "observation": "Instructor performs swaying walk with hands in traditional mudra facing away from camera",
-     "viewpoint": "back, unknown if mirrored",
-     "cannot_infer": "exact foot placement under long skirt",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 103,
-     "end_s": 110,
-     "topic": "movement",
-     "observation": "Lowering into deep knee bend stance with arms extended and fluttering fingers",
-     "viewpoint": "back, unknown if mirrored",
-     "cannot_infer": "weight distribution on feet",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 435,
-     "end_s": 445,
-     "topic": "movement",
-     "observation": "Kneeling on floor while performing upper body and hand gestures",
-     "viewpoint": "back, unknown if mirrored",
-     "cannot_infer": "knee cushioning or floor contact details",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "dV8xWrceGqc",
-   "url": "https://www.youtube.com/watch?v=dV8xWrceGqc",
-   "title": "VIDEO PEMBELAJARAN RAGAM GERAK TARI PENDET PENDEK",
-   "channel": "Dayu Kade",
-   "analysed_on": "2026-12-05",
-   "level": "beginner",
-   "language": "id",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:07",
-     "seconds": 7,
-     "segment": "intro",
-     "note": "Teacher introduces herself, her student ID, and the lesson topic."
-    },
-    {
-     "t": "0:30",
-     "seconds": 30,
-     "segment": "context",
-     "note": "Explanation of basic Balinese dance principles: agem, tandang, and tangkep."
-    },
-    {
-     "t": "1:00",
-     "seconds": 60,
-     "segment": "breakdown",
-     "note": "Detailed demonstration and explanation of Agem Kanan."
-    },
-    {
-     "t": "2:25",
-     "seconds": 145,
-     "segment": "breakdown",
-     "note": "Detailed demonstration and explanation of Agem Kiri."
-    },
-    {
-     "t": "5:46",
-     "seconds": 346,
-     "segment": "breakdown",
-     "note": "Demonstration of Pendet movements using a bowl prop."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Agem Kanan",
-     "description": "Right-side basic posture with left foot forward and specific arm placement."
-    },
-    {
-     "name": "Agem Kiri",
-     "description": "Left-side basic posture with right foot forward and reversed arm placement."
-    },
-    {
-     "name": "Pendet movement with prop",
-     "counts": "1-8",
-     "description": "Walking and gesturing while holding a floral bowl."
-    }
-   ],
-   "cues": [
-    "Agem kanan",
-    "Agem kiri",
-    "Tutup kaki",
-    "Ngesah",
-    "Lier"
-   ],
-   "teacher_style": "The instructor provides detailed instructional breakdowns of foundational Balinese dance basics and movements, speaking directly to students in an outdoor temple courtyard. She explains terminology such as agem, tandang, and tangkep while demonstrating body placement and posture.",
-   "distinctive_method": "Systematic breakdown of foundational Balinese dance concepts (agem, tandang, tangkep) before teaching specific dance choreography.",
-   "what_works": [
-    "Clear breakdown of posture and body positioning",
-    "Step-by-step visual demonstration with verbal explanation"
-   ],
-   "what_hinders": [
-    "Audio quality from outdoor setting makes some speech less distinct"
-   ],
-   "evidence": [
-    {
-     "start_s": 1,
-     "end_s": 5,
-     "topic": "teaching",
-     "observation": "Title card showing video title and presenter name.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 7,
-     "end_s": 30,
-     "topic": "teaching",
-     "observation": "Teacher stands in traditional attire in front of an ornate brick and stone wall, introducing the lesson.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 100,
-     "end_s": 118,
-     "topic": "movement",
-     "observation": "Teacher demonstrates Agem Kanan posture, detailing foot and arm positions.",
-     "viewpoint": "front",
-     "cannot_infer": "weight transfer detail",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "j5RI0ZLA-FY",
-   "url": "https://www.youtube.com/watch?v=j5RI0ZLA-FY",
-   "title": "Belajar Tari Pendet, Yuk!",
-   "channel": "G.O.A. ria",
-   "analysed_on": "2026-12-04",
-   "level": "beginner",
-   "language": "Indonesian",
-   "parts": [
-    {
-     "t": "0:08",
-     "seconds": 8,
-     "segment": "breakdown",
-     "note": "The teacher explains the basic stance, 'Sirang Pade'."
-    },
-    {
-     "t": "0:53",
-     "seconds": 53,
-     "segment": "breakdown",
-     "note": "The teacher explains the hand position."
-    },
-    {
-     "t": "1:20",
-     "seconds": 80,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Piles' foot movement."
-    },
-    {
-     "t": "2:23",
-     "seconds": 143,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Angsel' movement."
-    },
-    {
-     "t": "2:58",
-     "seconds": 178,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Ngangsel' movement."
-    },
-    {
-     "t": "3:28",
-     "seconds": 208,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Nyeseh' movement."
-    },
-    {
-     "t": "4:04",
-     "seconds": 244,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Ngeliyek' movement."
-    },
-    {
-     "t": "4:55",
-     "seconds": 295,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Seldet' movement."
-    },
-    {
-     "t": "5:45",
-     "seconds": 345,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Ngelung' movement."
-    },
-    {
-     "t": "6:27",
-     "seconds": 387,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Ngereda' movement."
-    },
-    {
-     "t": "7:09",
-     "seconds": 429,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Ngetek' movement."
-    },
-    {
-     "t": "7:44",
-     "seconds": 464,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'Ngumbang' movement."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Sirang Pade",
-     "description": "Basic stance with feet in a V-shape and knees bent."
-    },
-    {
-     "name": "Piles",
-     "description": "Foot movement involving lifting and rotating the heel."
-    },
-    {
-     "name": "Angsel",
-     "description": "A variation of Piles where the foot is lifted."
-    },
-    {
-     "name": "Ngangsel",
-     "description": "A movement involving lifting the foot and moving it forward."
-    },
-    {
-     "name": "Nyeseh",
-     "description": "A movement combining foot and hand motions."
-    },
-    {
-     "name": "Ngeliyek",
-     "description": "Head movement to the side while narrowing the eyes."
-    },
-    {
-     "name": "Seldet",
-     "description": "Eye movement from the center to the upper right and back."
-    },
-    {
-     "name": "Ngelung",
-     "description": "Arm movement with one arm extended and the other in front."
-    },
-    {
-     "name": "Ngereda",
-     "description": "Hand movement involving pushing and pulling motions."
-    },
-    {
-     "name": "Ngetek",
-     "description": "Simultaneous hand and foot movement."
-    },
-    {
-     "name": "Ngumbang",
-     "description": "Movement used at the beginning or end of the dance."
-    }
-   ],
-   "cues": [
-    "kaki bentuk V",
-    "posisi tangan sejajar dengan bahu",
-    "siku ditarik ke belakang",
-    "posisi kaki agem",
-    "pandangan mata ke depan"
-   ],
-   "images": [
-    "kaki diletakkan seperti huruf V"
-   ],
-   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement. She uses a calm and encouraging tone, often addressing the audience as 'kids'.",
-   "distinctive_method": "The teacher uses visual overlays to highlight specific body parts, such as feet, during the demonstration of movements.",
-   "what_works": [
-    "The teacher breaks down each movement into small, manageable parts.",
-    "The use of visual overlays helps clarify the foot positions."
-   ],
-   "what_hinders": [
-    "The lack of counting makes it difficult to understand the rhythm of the movements."
-   ],
-   "evidence": [
-    {
-     "start_s": 17,
-     "end_s": 25,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the 'Sirang Pade' stance with feet in a V-shape.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 57,
-     "end_s": 65,
-     "topic": "movement",
-     "observation": "The teacher shows the hand position parallel to the shoulders.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 133,
-     "end_s": 140,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the 'Piles' foot movement with a visual overlay.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 236,
-     "end_s": 244,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the 'Angsel' movement.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 425,
-     "end_s": 431,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the 'Ngeliyek' head movement.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "of0Sp7ZB0bk",
-   "url": "https://www.youtube.com/watch?v=of0Sp7ZB0bk",
-   "title": "Learn Balinese dance Tari Pendet dari belakang",
-   "channel": "Jane Ahlstrand",
-   "analysed_on": "2026-12-08",
-   "level": "beginner",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Demonstration of the Pendet dance from behind to traditional music"
-    }
-   ],
-   "teacher_style": "The instructor performs the dance from the back view without speaking, serving as a silent visual guide. The video relies purely on demonstration and music accompaniment without verbal instruction.",
-   "distinctive_method": "Silent, back-facing full demonstration accompanied by traditional Balinese music without verbal breakdown or instruction.",
-   "what_works": [
-    "Clear back view helps with mirroring movements"
-   ],
-   "what_hinders": [
-    "Lack of verbal explanation or breakdown makes it hard for absolute beginners"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 15,
-     "topic": "movement",
-     "observation": "Dancer stands on a rug performing introductory Balinese dance postures with a small bowl from behind",
-     "viewpoint": "back",
-     "cannot_infer": "exact foot placement",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "5qd2l_1Ol4E",
-   "url": "https://www.youtube.com/watch?v=5qd2l_1Ol4E",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "outdoor public gathering on grass near trees and a low stone wall where a crowd of spectators is standing behind a fence, with a seated traditional Indonesian gamelan ensemble on the right foreground",
-    "dancers": "three young women dancing in a line on the right side",
-    "formation_and_space": "a line of dancers performing on the grass parallel to the seated musicians and spectators",
-    "posture": "upright torso with deep knee bends and lowered center of gravity",
-    "footwork": "small stepping and shifting weight sideways on the beat; exact footwork is obscured by costumes and low-angle framing",
-    "arms_and_hands": "arms held out with expressive hand gestures and fingers flexing upward, holding small bowls or making offering gestures",
-    "hips_and_torso": "subtle torso sways and hip shifts matching the rhythm",
-    "partnering": "none",
-    "levels_jumps_turns": "low level with knees bent, maintaining a low stance throughout with no jumps or turns",
-    "costume_and_props": "traditional Balinese dance attire with ornate floral headdresses, colourful patterned sashes and skirts, holding small offering bowls",
-    "cannot_infer": "exact footwork details and precise weight shifts due to wide camera framing and long grass hiding feet",
-    "music_heard": {
-     "instruments": [
-      "gong",
-      "metallophone",
-      "drum"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 204,
-      "end_s": 232,
-      "what": "dancers rhythmically sway with arms extended outward, fingers fluttering and pointing upward in unison"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Pendet): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 6,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/sewang-dance.json"
  },
- "fingerprint": "f8517e2399a7d8c7",
- "updated": "2026-12-10"
+ "fingerprint": "17e3c23049ff5bd9",
+ "updated": "2026-12-22"
 }

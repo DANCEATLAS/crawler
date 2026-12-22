@@ -1,6 +1,6 @@
 # Merengue — episode pack
 
-*Status: complete · built 2026-12-16 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-22 · judge 10.0 · 7/8 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, warm Dominican dance master from Santiago who emphasizes earthy connection, effortless knee action, and joyful musicality over rigid choreography.

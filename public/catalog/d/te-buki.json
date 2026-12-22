@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "te-buki",
  "name": "Te Buki",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "te-kaimatoa",
  "countries": [
   "KI"
  ],
@@ -101,6 +102,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
    "verdict": "pass",
@@ -121,14 +125,6 @@
    "notable_figures": "Bata Teinamati is noted as one of Kiribati's most notable musicians.",
    "regional_variants": "The dance is performed across the islands of Kiribati, with documentation existing for performances in Tabiteuea, Onotoa, and Nonouti.",
    "lineage": "Te Buki is part of the broader Kiribati dance tradition, which includes the ruoia series, te kaimatoa, and various stick dances (tirere)."
-  },
-  "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Women dance while a chorus of men sits around a wooden box.",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -199,19 +195,6 @@
    "reference_recordings": [],
    "sound_description": "A hollow, reverberating tone produced by a chorus of men striking a wooden box simultaneously."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "hip-swaying movement",
-   "formation_and_space": "Women dance while a chorus of men sits around a wooden box.",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Rhythm of the Box: Te Buki",
    "logline": "An exploration of the formal hip-swaying dance of Kiribati and the wooden box that drives its rhythm.",
@@ -224,13 +207,11 @@
     "Historical documentation by Gerd Koch",
     "The cultural significance of formal performances"
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Wooden box percussion",
     "Coastal Kiribati landscape",
     "Group performance"
    ],
-   "instructor_persona": "not described in sources",
    "music_cue": "Rhythmic striking of a wooden box"
   },
   "connections": [
@@ -243,77 +224,30 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-24T21:27:57Z",
   "qc_score": 8.5
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 6,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 11,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 9,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/te-buki.json"
  },
- "fingerprint": "2bb1f2c5c672e1ac",
- "updated": "2026-12-18"
+ "fingerprint": "76a31e704ea53f2e",
+ "updated": "2026-12-22"
 }

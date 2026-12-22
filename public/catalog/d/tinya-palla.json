@@ -95,15 +95,10 @@
    "lineage": "Rooted in pre-Columbian Inca traditions and regional mythology of the Conchucos zone, Tinya palla persists as an active heritage tradition in Ancash, Peru."
   },
   "teaching": {
-   "basic_steps": [
-    "Pasacalle processional step",
-    "Escaramuza figure movements",
-    "Mudanzas variation steps",
-    "Chimaychi final energetic steps"
-   ],
    "rhythm": "rhythmic accompaniment provided by flauta and caja",
    "formation": "cuadrilla line and figure formation consisting of one capitana, six pallas, a yunca, and a gurikuq",
-   "level_notes": "requires understanding of character roles and execution of four distinct sequence stages"
+   "level_notes": "requires understanding of character roles and execution of four distinct sequence stages",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -206,32 +201,6 @@
     "The escaramuza and mudanzas sections demonstrating symbolic dramatic movement",
     "The climax in the chimaychi phase, concluding the storytelling performance"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master processional posture and hand prop carrying",
-     "drills": [
-      "Practice holding the kiyaya staff vertically while walking in rhythm",
-      "Basic processional step matching simple caja beats"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Learn spatial transitions through the four dance stages",
-     "drills": [
-      "Transitioning from pasacalle march to escaramuza pattern",
-      "Executing mudanzas spatial shifts in group formation"
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "Express character-specific dramatic role in the chimaychi phase",
-     "drills": [
-      "Yunca character whip/rein movement interaction",
-      "Capitana leading high-energy chimaychi group finale"
-     ]
-    }
-   ],
    "visual_motifs": [
     "White wool hats decorated with red ribbons",
     "Kiyaya staves decorated with piruetas",
@@ -271,18 +240,25 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -336,6 +312,6 @@
   "polished": false,
   "file": "episodes/tinya-palla.json"
  },
- "fingerprint": "acd0e3b4eabc9457",
- "updated": "2026-12-16"
+ "fingerprint": "5f7005600745fbb1",
+ "updated": "2026-12-22"
 }

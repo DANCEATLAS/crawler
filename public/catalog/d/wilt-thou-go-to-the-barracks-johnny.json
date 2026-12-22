@@ -78,12 +78,10 @@
    "lineage": "It is a subclass of Scottish Highland dance and a member of the 'National dance' subtype."
   },
   "teaching": {
-   "basic_steps": [
-    "Technique not described in sources"
-   ],
    "rhythm": "2/4 or 4/4 pipe march (modern); 3/2 time (historical)",
    "formation": "Solo performance",
-   "level_notes": "Used for medal testing and competitions."
+   "level_notes": "Used for medal testing and competitions.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -176,17 +174,6 @@
     "A comparison between the historical 3/2 rhythm and the modern march tempo.",
     "The dancer receives a medal, illustrating the dance's role in technical testing."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the march rhythm",
-     "drills": [
-      "Marching in place to 'Scotland the Brave'",
-      "Maintaining upright Highland posture",
-      "Basic foot positioning"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Tartan kilt and waistcoat",
     "The Great Highland Bagpipe",
@@ -231,8 +218,8 @@
   "qc_score": 8.25
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -244,6 +231,10 @@
     "label": "ordered basic steps or a lesson ladder"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -251,8 +242,7 @@
   "via": {
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -319,6 +309,6 @@
   "polished": false,
   "file": "episodes/wilt-thou-go-to-the-barracks-johnny.json"
  },
- "fingerprint": "8ce3941a353315dd",
- "updated": "2026-12-21"
+ "fingerprint": "85eac03fb769374e",
+ "updated": "2026-12-22"
 }

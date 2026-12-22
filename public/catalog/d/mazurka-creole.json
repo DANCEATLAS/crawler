@@ -4,6 +4,7 @@
  "name": "Mazurka Creole",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "mazurka",
  "countries": [
   "MQ"
  ],
@@ -82,14 +83,10 @@
    "lineage": "The dance is a Creolized version of the European mazurka, which itself originated from Polish folk dances (mazur, kujawiak, oberek)."
   },
   "teaching": {
-   "basic_steps": [
-    "Swaying",
-    "Suspension",
-    "Turns"
-   ],
    "rhythm": "not described in sources",
    "formation": "Couple dance",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -189,16 +186,6 @@
     "The connection between mazouk and modern zouk.",
     "Demonstration of fluid swaying and turns."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Learn the basic swaying movement.",
-     "drills": [
-      "Weight transfer",
-      "Rhythmic swaying"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Historical maps of Saint-Pierre",
     "Fluid couple movement"
@@ -241,7 +228,7 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 4,
   "of": 15,
   "missing": [
@@ -287,7 +274,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
@@ -300,6 +287,6 @@
   "polished": false,
   "file": "episodes/mazurka-creole.json"
  },
- "fingerprint": "62fda45bb14e8581",
- "updated": "2026-11-24"
+ "fingerprint": "7691ee719efebabb",
+ "updated": "2026-12-22"
 }

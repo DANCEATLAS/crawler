@@ -163,10 +163,13 @@
     "title": "โขนรุ่งอรุณ EP.6 | ฝึกซ้อมท่าพื้นฐานตัวลิง",
     "channel": "Prathom 6 Roong Aroon",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "tsZvMOYtaXs",
+    "title": "โขนรุ่งอรุณ EP.3 ฝึกหัดโขนท่าพื้นฐาน ท่าเต้นเสา",
+    "channel": "Prathom 6 Roong Aroon",
+    "level": "general",
     "lesson_status": "candidate"
    },
    {
@@ -174,10 +177,6 @@
     "title": "การฝึกหัดเบื้องต้น โขนลิง เสนอ อาจารย์ขวัญฟ้า ศิวิจารย์",
     "channel": "Rayya Saranya",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -197,15 +196,10 @@
    "lineage": "Khon evolved from Ayutthaya court dramatic forms based on the Ramayana, incorporating staging conventions from lakhon nai. Following the 1767 capture of Ayutthaya, its traditions influenced the Burmese marionette theater Yoke thé, and it shares historical lineage with the Cambodian masked drama Lakhon Khol."
   },
   "teaching": {
-   "basic_steps": [
-    "Assume the foundational grounded stance with flexed knees and aligned spine",
-    "Perform codified head gestures, such as shaking the head sideways to signify refusal",
-    "Execute character-specific physical vocabulary using synchronized movements of the neck, shoulders, and arms",
-    "Practice Vanara acrobatic drills including back flips and agile postures for monkey roles"
-   ],
    "rhythm": "Accented percussive pulse set by the piphat ensemble and klong khon barrel drum",
    "formation": "Staged theatrical lines, processional combats, and opposing battle formations representing armies",
-   "level_notes": "Training begins at a very young age to develop extreme bodily flexibility and acrobatic conditioning."
+   "level_notes": "Training begins at a very young age to develop extreme bodily flexibility and acrobatic conditioning.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -411,35 +405,6 @@
     "Showcase the piphat ensemble and the klong khon drum setting the rhythm for an onstage duel",
     "Examine Queen Sirikit's 2007 royal decree that saved the dance from near disappearance, concluding with a modern performance"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Novice",
-     "goal": "Master the primary physical vocabulary of Khon language",
-     "drills": [
-      "Practice the torso and shoulder posture of court drama",
-      "Isolate head and neck rotations to signal refusal and agreement",
-      "Execute basic arm and hand coordinates used by hero characters"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Coordinate character postures with piphat rhythms",
-     "drills": [
-      "Rehearse the deep-knee martial stance of the demon warrior",
-      "Drill the light-footed, crouched movement of the monkey role",
-      "Match steps to the rhythmic strikes of the klong khon drum"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform combat partnering sequences and acrobatics",
-     "drills": [
-      "Execute the Vanara back flip and landing",
-      "Perform a stylized stage duel between a monkey warrior and a masked demon",
-      "Combine continuous narrative pantomime with side-chorus recitation"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Towering pointed gilded bonnets with shimmering fake gemstones",
     "Vividly painted masks of monstrous beasts and monkey warriors",
@@ -535,12 +500,13 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -1058,6 +1024,6 @@
   "polished": false,
   "file": "episodes/khon-thailand.json"
  },
- "fingerprint": "e833670f481cd21c",
- "updated": "2026-12-21"
+ "fingerprint": "98ab9380efd12df5",
+ "updated": "2026-12-22"
 }

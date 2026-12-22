@@ -73,14 +73,10 @@
    "lineage": "Aleke is a descendant of traditional Maroon drumming and singing styles. it is a sibling to other Maroon genres like seketi and has been influenced by the instrumentation of kaseko and kawina."
   },
   "teaching": {
-   "basic_steps": [
-    "Step in time with the primary drum beat",
-    "Engage in call-and-response vocalizing if part of the ensemble",
-    "Maintain a rhythmic bounce in the knees to match the fast tempo"
-   ],
    "rhythm": "Fast-paced, syncopated percussion",
    "formation": "Social gathering, often informal circles or lines",
-   "level_notes": "The high tempo requires significant stamina and a good ear for complex polyrhythms."
+   "level_notes": "The high tempo requires significant stamina and a good ear for complex polyrhythms.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -165,26 +161,6 @@
     "The scene shifts to a vibrant night club in Paramaribo where Aleke is the main event.",
     "A veteran dancer explains how Aleke keeps the Maroon identity alive for the youth."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Find the pulse",
-     "drills": [
-      "Clapping the basic 4/4 beat",
-      "Walking in place to a fast tempo",
-      "Basic knee bounce on every beat"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Syncopation",
-     "drills": [
-      "Shifting weight on the off-beats",
-      "Coordinating torso pulses with drum accents",
-      "Basic call-and-response vocalizing while moving"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Carved wooden drums",
     "River landscapes",
@@ -235,13 +211,21 @@
   "qc_score": 9.1
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -250,8 +234,7 @@
   ],
   "via": {
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   },
   "ritual_context": true
  },
@@ -317,6 +300,6 @@
   "polished": false,
   "file": "episodes/aleke.json"
  },
- "fingerprint": "1fbda18a83437582",
- "updated": "2026-12-20"
+ "fingerprint": "f6eed309fbc09e65",
+ "updated": "2026-12-22"
 }

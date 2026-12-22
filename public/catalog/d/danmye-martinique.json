@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "danmye-martinique",
  "name": "Danmye",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MQ"
@@ -89,6 +89,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -115,19 +118,6 @@
    "notable_figures": "Historically, elite fighters were honored with the title 'majò'. Anthropologist Katherine Dunham documented and filmed ladja matches in Martinique in 1936.",
    "regional_variants": "Known variously as Danmye, Ladja, Ladjia, Kokoyé, and Wonpwen. Historical distinctions exist between early ritual foot-fighting forms and composite styles incorporating hand strikes and grappling. It shares conceptual roots with regional Afro-Caribbean forms in Guadeloupe, Haiti, and Jamaica, as well as Brazilian Capoeira.",
    "lineage": "Derived from West and Central African martial arts (including Bantu engolo and West African wrestling traditions) brought to Martinique by enslaved Africans. It is directly connected to the Kalenda-Bèlè musical and dance lineage."
-  },
-  "teaching": {
-   "basic_steps": [
-    "alélawonn (circling the space in cadence)",
-    "monté matjé tanbou-a (approaching the drum to build focus and energy)",
-    "lonè-respé (formal bow to the drum, referee, partner, and lawonn)",
-    "pozisyon kò doubout (entering the upright combat posture)",
-    "pozisyon kò ba (dropping to a low combat posture)",
-    "eskiv (evading an incoming strike)"
-   ],
-   "rhythm": "Regulated by the double-played tanbou drum and ti-bwa stick rhythm.",
-   "formation": "Circle (won) formed by supporters (atlaj) around two central combatants (danmyétè).",
-   "level_notes": "Beginners focus on posture transitions, ceremonial etiquette (lonè-respé), rhythm responsiveness, and non-contact evasions."
   },
   "claims": [
    {
@@ -231,32 +221,6 @@
    "reference_recordings": [],
    "sound_description": "A driving Caribbean drum pattern where skin strikes blend with crisp ti-bwa wooden stick beats on the drum body, surrounded by rhythmic hand clapping and resonant Creole chants."
   },
-  "movement_profile": {
-   "posture": "Three combat postures: upright (pozisyon kò doubout), low (pozisyon kò ba), and very low (pozisyon kò ba atè).",
-   "footwork": "Circling walks, leaps, sweep kicks (balé), circular inverted kicks (wolo), and rapid crouches.",
-   "arms_and_hands": "Hand strikes (kou épi lanmen) delivered with open or closed hands, elbow strikes (kou épi koud), and defensive blocking (blokaj).",
-   "hips_and_torso": "Rocking motion in crouched positions, twisting torso for circular kicks and evasions (eskiv).",
-   "formation_and_space": "Two fighters moving inside a human circle (won) formed by spectators and supporters.",
-   "partnering": "Non-partnered adversarial interaction featuring striking, dodging, and controlled grappling (lité).",
-   "tempo_feel": "Hypnotic rocking punctuated by sudden explosive leaps, strikes, and evasions.",
-   "signature_moves": [
-    {
-     "name": "alélawonn",
-     "description": "Circling run, walk, or leap in cadence around the combat ring before fighting."
-    },
-    {
-     "name": "wolo",
-     "description": "Inverted circular kick executed while shifting balance to the ground or hands."
-    },
-    {
-     "name": "eskiv",
-     "description": "Fluid defensive dodge to evade incoming strikes."
-    }
-   ],
-   "levels_and_jumps": "Transitions between high standing, low crouches, ground positions, and explosive leaping attacks.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Striking with full uncalibrated force; direct forceful contact is restricted in modern practice to prevent injury."
-  },
   "episode_brief": {
    "title_hook": "The Drumbeat Duel of Martinique",
    "logline": "Inside a ring of singers and hand claps in Martinique, two combatants battle through dynamic kicks and crouches dictated by a single drum.",
@@ -268,42 +232,12 @@
     "A sudden inverted circular kick (wolo) is evaded with a fluid dodge (eskiv).",
     "The drum tempo accelerates, guiding a safe, controlled combination before a final bow."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master ceremonial entrance and basic stance changes.",
-     "drills": [
-      "Practice alélawonn cadence walking around a circle.",
-      "Perform lonè-respé formal bow to the drum.",
-      "Shift between upright stance (pozisyon kò doubout) and low stance (pozisyon kò ba)."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Execute core defense and non-contact footwork.",
-     "drills": [
-      "Practice defensive dodging (eskiv) against timed cues.",
-      "Perform controlled non-contact kicks (alawonn, balé).",
-      "Execute fluid transitions down to very low posture (pozisyon kò ba atè)."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Combine strikes, circular kicks, and drumming cues in live circle practice.",
-     "drills": [
-      "Drill inverted circular kicks (wolo) returning smoothly to base posture.",
-      "Practice lité an déviyasyon grappling entry using opponent momentum.",
-      "Engage in rhythmic combat flow matching tambou tempo shifts."
-     ]
-    }
-   ],
    "visual_motifs": [
     "The bird emblem symbolizing the humming bird at the ring center.",
     "Two drummers playing one tambou—one on skin, one striking the ti-bwa wooden side.",
     "Contrast between red and black traditional dikanman uniforms.",
     "Low crouches and inverted kicks framed by a surrounding circle of clapping supporters."
    ],
-   "instructor_persona": "An authoritative Creole majò, demonstrating crisp discipline, deep respect for drum guidance, and sharp strategic cunning.",
    "music_cue": "Fast Kalenda-Bèlè tambou drumming accompanied by stick strikes on ti-bwa and energetic Creole call-and-response chanting."
   },
   "connections": [
@@ -321,118 +255,33 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright.",
-    "standing_version": "Execute posture shifts between high stance and gentle semi-crouch without deep ground contact.",
-    "tempo_and_range": "Reduce kick height to waist level or below; maintain slow to moderate drum cadence.",
-    "counts": "4-count stance shifts, 2-count strike and return.",
-    "avoid": [
-     "Inverted circular kicks",
-     "Floor grappling",
-     "Explosive jumps"
-    ]
-   },
-   "children": {
-    "game_version": "Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills.",
-    "duration_minutes": "20",
-    "counts": "2-count stepping, 4-count dodge-and-freeze.",
-    "avoid": [
-     "Contact striking",
-     "Forceful grappling throws",
-     "Joint locks (kakan)"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-18T16:55:12Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
-  },
-  "ritual_context": true
- },
- "performances": [
-  {
-   "youtube_id": "e6N37B9B7zs",
-   "url": "https://www.youtube.com/watch?v=e6N37B9B7zs",
-   "analysed_on": "2026-12-19",
-   "observation": {
-    "setting": "indoor hall with a large seated crowd surrounding an open performance space or ring on a matted floor",
-    "dancers": "two pairs of dancers appearing sequentially, one man and one woman in each pair, mixed group",
-    "formation_and_space": "dancers face each other in the center of a large circle formed by spectators",
-    "posture": "athletic, upright yet leaning forward with bent knees and wide stance",
-    "footwork": "quick shifting, stepping, and sliding on the balls of the feet with intermittent light leaps and rapid footwork",
-    "arms_and_hands": "held up near chest/face level with open hands, gesturing or maintaining guard-like positioning",
-    "hips_and_torso": "mobile and fluid with subtle leans, turns, and occasional drops",
-    "partnering": "none during main interaction; brief embraces at the conclusion",
-    "levels_jumps_turns": "frequent level changes including crouching low, floor sweeps, somersaults, and rapid turns",
-    "costume_and_props": "athletic wear: dark pants, t-shirts or sleeveless tops, bare feet; one dancer wears a light-colored hat",
-    "cannot_infer": "exact foot placement and weight transfer cannot be determined precisely due to camera distance and compression",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 1,
-      "end_s": 5,
-      "what": "two dancers facing each other bouncing lightly with open hands up in a sparring stance"
-     },
-     {
-      "start_s": 18,
-      "end_s": 22,
-      "what": "one dancer drops low to the floor while circling around the other partner"
-     },
-     {
-      "start_s": 118,
-      "end_s": 122,
-      "what": "fast sweep low to the mat followed by a swift recovery and transition"
-     },
-     {
-      "start_s": 210,
-      "end_s": 217,
-      "what": "acrobatic flip/somersault onto the matted floor followed by quick recovery"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
+   "rhythm": "performance"
   }
- ],
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 5,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/danmye-martinique.json"
  },
- "fingerprint": "c5e868d85a267989",
- "updated": "2026-12-19"
+ "fingerprint": "15c761455ab31766",
+ "updated": "2026-12-22"
 }

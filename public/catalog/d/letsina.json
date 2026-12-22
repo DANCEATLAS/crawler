@@ -82,14 +82,10 @@
    "lineage": "It belongs to the family of Pontic Greek folk dances, sharing characteristics with other circle dances from the Black Sea region."
   },
   "teaching": {
-   "basic_steps": [
-    "Join hands with neighbors in a circle or line",
-    "Identify the 7/8 rhythm (3+2+2 or 2+2+3)",
-    "Step in synchronization with the group (specific footwork not described in sources)"
-   ],
    "rhythm": "7/8 meter",
    "formation": "Circle or line",
-   "level_notes": "The 7/8 rhythm requires some practice for those used to even meters, but the communal hand-hold assists beginners."
+   "level_notes": "The 7/8 rhythm requires some practice for those used to even meters, but the communal hand-hold assists beginners.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -172,32 +168,6 @@
     "The circle expands as more people join, demonstrating the co-ed nature of the dance.",
     "The dance reaches a crescendo of speed and energy."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Establish the formation",
-     "drills": [
-      "Forming a stable circle",
-      "Practicing the hand-by-hand grip"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Internalize the rhythm",
-     "drills": [
-      "Clapping the 7/8 meter",
-      "Walking in place to the 7/8 pulse"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Group synchronization",
-     "drills": [
-      "Moving the circle as one unit",
-      "Maintaining the grip during directional changes"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Interlocked hands",
     "The circular motion of the group",
@@ -241,13 +211,21 @@
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -259,8 +237,7 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -322,6 +299,6 @@
   "polished": false,
   "file": "episodes/letsina.json"
  },
- "fingerprint": "316d3c29d3f0f7fa",
- "updated": "2026-12-08"
+ "fingerprint": "b5553eb44e089033",
+ "updated": "2026-12-22"
 }

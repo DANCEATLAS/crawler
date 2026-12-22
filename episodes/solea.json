@@ -2,13 +2,13 @@
  "slug": "solea",
  "name": "Soleá",
  "pack_version": "e2",
- "built_at": "2026-12-16T22:32:06Z",
+ "built_at": "2026-12-22T02:52:33Z",
  "researched_at": "2026-12-16T20:45:18Z",
  "qc_score": 10.0,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -182,19 +182,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Zapateado: Rhythmic heel-striking to mark the compás.",
-     "Braceo: Fluid, expressive arm and hand movements.",
-     "Count it: 12-1-2-3-4-5-6-7-8-9-10.",
-     "Chapter 1 takes it slowly from here."
+     "Soleá is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -210,461 +206,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Understand the 12-beat rhythm.",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Understand the 12-beat rhythm..",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned flamenco dancer with a focus on traditional technique."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Grounded, serious, and upright.",
-      "Fluid, expressive movements that frame the body.",
-      "Active hip movement used to convey character and intensity."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 12-1-2-3-4-5-6-7-8-9-10. The meter is 12-beat compás.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Zapateado: Rhythmic heel-striking to mark the compás.",
-      "Step 2: Braceo: Fluid, expressive arm and hand movements.",
-      "Footwork from the sources: Zapateado (heel-striking) following the 12-beat compás.",
-      "Drill: Clapping the 12-beat cycle."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-1-2-3-4-5-6-7-8-9-10",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Desplante: A challenging, serious pose used to punctuate the dance.",
-      "Drill: Walking to the compás."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-1-2-3-4-5-6-7-8-9-10",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid superficial or overly festive movements; maintain emotional gravity.",
-      "Teachers of this dance warn against: lifting shoulders while breathing",
-      "Teachers of this dance warn against: bending over while opening the rib cage"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements.",
-      "For children: Rhythm game using clapping to learn the 12-beat compás."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 12-1-2-3-4-5-6-7-8-9-10.",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Understand the 12-beat rhythm..",
-      "The Soleá is a serious, solemn form intended to convey intimate pain and sententious reflection.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Integrate arm movements with basic footwork.",
-   "level": "Intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate arm movements with basic footwork..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned flamenco dancer with a focus on traditional technique."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Grounded, serious, and upright.",
-      "Fluid, expressive movements that frame the body.",
-      "Active hip movement used to convey character and intensity."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 12-1-2-3-4-5-6-7-8-9-10. The meter is 12-beat compás.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Zapateado: Rhythmic heel-striking to mark the compás.",
-      "Step 2: Braceo: Fluid, expressive arm and hand movements.",
-      "Drill: Coordinating braceo with slow steps."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-1-2-3-4-5-6-7-8-9-10",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Desplante: A challenging, serious pose used to punctuate the dance.",
-      "Desplante: A challenging, serious pose used to punctuate the dance.",
-      "Drill: Practicing the accent on beat 12."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-1-2-3-4-5-6-7-8-9-10",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid superficial or overly festive movements; maintain emotional gravity.",
-      "Teachers of this dance warn against: lifting shoulders while breathing",
-      "Teachers of this dance warn against: bending over while opening the rib cage"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements.",
-      "For children: Rhythm game using clapping to learn the 12-beat compás."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 12-1-2-3-4-5-6-7-8-9-10.",
-      "Full tempo, the whole sequence, twice. Formation: Solo performance, stationary or moving within a small area."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Integrate arm movements with basic footwork..",
-      "Key figures include the singer María La Andonda, Merced La Serneta, Joaquín el de La Paula, and Enrique el Mellizo.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Expressing emotional gravity.",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Expressing emotional gravity..",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A seasoned flamenco dancer with a focus on traditional technique."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Grounded, serious, and upright.",
-      "Fluid, expressive movements that frame the body.",
-      "Active hip movement used to convey character and intensity."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 12-1-2-3-4-5-6-7-8-9-10. The meter is 12-beat compás.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Braceo: Fluid, expressive arm and hand movements.",
-      "Step 2: Desplante: A challenging, serious pose used to punctuate the dance.",
-      "Drill: Performing a short sequence with a focus on 'desplante'."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-1-2-3-4-5-6-7-8-9-10",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Desplante: A challenging, serious pose used to punctuate the dance.",
-      "Drill: Matching movement to the singer's phrasing."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "12-1-2-3-4-5-6-7-8-9-10",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid superficial or overly festive movements; maintain emotional gravity.",
-      "Teachers of this dance warn against: lifting shoulders while breathing",
-      "Teachers of this dance warn against: bending over while opening the rib cage"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements. · For children: Rhythm game using clapping to learn the 12-beat compás."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Seated zapateado using heels and toes, focusing on arm movements.",
-      "For children: Rhythm game using clapping to learn the 12-beat compás."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 12-1-2-3-4-5-6-7-8-9-10.",
-      "Full tempo, the whole sequence, twice. Formation: Solo performance, stationary or moving within a small area."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Expressing emotional gravity..",
-      "Related to the Bulerías, Alegrías, and other Cantiñas, which share the 12-beat compás structure.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -727,9 +271,9 @@
    "title": "Flamenco - Solea - Sara baras 1997"
   },
   "wardrobe": {
-   "policy": "neutral dress: the sources do not describe the costume yet",
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
-   "restricted_attire": false,
+   "restricted_attire": true,
    "from_sources": null,
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ASolea_por_bulerias.jpg"
@@ -842,6 +386,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ea70cb9ba941f8a0768cf6833c03ad78d2b19e1c749a27b32b9c6ce59f0dafb5",
+ "input_fingerprint": "6eb46ca69c8f34362d3f3485d1e6b29505e3b52cbd8e315983a1db367ca91341",
  "hero_checked": "pass"
 }

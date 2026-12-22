@@ -1,6 +1,6 @@
 # Mappila Theyyam — episode pack
 
-*Status: withheld-chapters · built 2026-12-21 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; notable figures; two or more connections
 

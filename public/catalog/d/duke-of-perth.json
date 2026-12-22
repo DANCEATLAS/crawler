@@ -90,12 +90,10 @@
    "lineage": "The dance is a type of Scottish country dance and is related to the musical form of the rant."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "2/4 time",
    "formation": "Country dance (typically longwise sets)",
-   "level_notes": "The sources indicate it was a popular social dance at formal balls, suggesting a level accessible to social dancers of the period."
+   "level_notes": "The sources indicate it was a popular social dance at formal balls, suggesting a level accessible to social dancers of the period.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -176,16 +174,6 @@
     "Dancers in formal Highland dress performing the progressive figures.",
     "The transition of the dance from local Fife tradition to the RSCDS repertoire."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Understand the 2/4 Scottish Measure rhythm",
-     "drills": [
-      "Clapping the rant beat",
-      "Walking the tempo of the Duke of Perth tune"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Tartan sashes",
     "Wooden ballroom floors",
@@ -225,8 +213,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -242,6 +230,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
@@ -249,8 +241,7 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "performance"
   }
  },
  "performances": [
@@ -329,6 +320,6 @@
   "polished": false,
   "file": "episodes/duke-of-perth.json"
  },
- "fingerprint": "30dc7821c50cabe9",
- "updated": "2026-12-19"
+ "fingerprint": "bb7c3b04a891a20f",
+ "updated": "2026-12-22"
 }

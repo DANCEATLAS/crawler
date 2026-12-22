@@ -576,18 +576,19 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
-  "via": {
-   "study_video": "performance"
-  },
   "ritual_context": true
  },
  "performances": [
@@ -651,6 +652,6 @@
   "polished": false,
   "file": "episodes/mohiniyattam.json"
  },
- "fingerprint": "24d78f5610a015f0",
- "updated": "2026-12-14"
+ "fingerprint": "6cc9c914ac9e5429",
+ "updated": "2026-12-22"
 }

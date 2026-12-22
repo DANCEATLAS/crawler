@@ -25,8 +25,8 @@
   "pipeline_version": "v3.3"
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 5,
+  "standard": "AR-2",
+  "have": 4,
   "of": 15,
   "missing": [
    {
@@ -58,6 +58,10 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
@@ -67,11 +71,11 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "ritual_context": true
  },
- "fingerprint": "2ef67f94ca266b81",
- "updated": "2026-12-08"
+ "fingerprint": "9a2ea46dcf62ada5",
+ "updated": "2026-12-22"
 }

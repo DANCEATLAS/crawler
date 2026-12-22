@@ -1,6 +1,6 @@
 # Bhangra — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check
 
@@ -8,7 +8,7 @@
 **Instructor:** A grounded Punjabi folk dance practitioner rooted in traditional agrarian and communal celebration.
 **Say it:** Bhangra, Bhangra dance, Punjabi bhangra, Modern bhangra
 
-## Episode 1 · Meet Bhangra · 9 min
+## Episode 1 · Meet Bhangra · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drumbeat of the Punjab
@@ -68,14 +68,10 @@ NARRATION: Bhangra is sibling of Jhumar: Harvest dance sharing agricultural elem
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Vigorous kicks
-NARRATION: Bends of the body
-NARRATION: Count it: 5-6-7-8.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Bhangra is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore the vigorous harvest rhythms and vibrant circle formations of traditional Punjabi bhangra.
@@ -83,223 +79,7 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic circle formation and shoulder movements · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic circle formation and shoulder movements.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Punjabi folk dance practitioner rooted in traditional agrarian and communal celebration.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: upraised, thrusting arm or shoulder movements
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8.
-NARRATION: Rhythm pattern: syncopated with accents on weak beats and a swinging character.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Vigorous kicks
-NARRATION: Step 2: Bends of the body
-NARRATION: Footwork from the sources: vigorous kicks, leaps, and bends of the body
-NARRATION: Drill: Circle positioning
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Upraised thrusting arm movements
-NARRATION: Step 4: Shoulder movements
-NARRATION: Drill: Upraised arm thrusts
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic stepping
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin
-NARRATION: Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic circle formation and shoulder movements.
-NARRATION: Traditionally associated with the vernal Vaisakhi harvest festival and full moon nights after wheat sowing, embodying masculine values of labor, virility, and communal accomplishment.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Execute vigorous kicks and body bends · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute vigorous kicks and body bends.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Punjabi folk dance practitioner rooted in traditional agrarian and communal celebration.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: upraised, thrusting arm or shoulder movements
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8.
-NARRATION: Rhythm pattern: syncopated with accents on weak beats and a swinging character.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Vigorous kicks
-NARRATION: Step 2: Bends of the body
-NARRATION: Drill: Vigorous kicks
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Upraised thrusting arm movements
-NARRATION: Step 4: Shoulder movements
-NARRATION: Kicks and Leaps: Vigorous kicks, leaps, and bends of the body paired with upraised thrusting arm movements
-NARRATION: Drill: Body bends
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Shouting refrains
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin
-NARRATION: Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: performed in a circle in an open place
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute vigorous kicks and body bends.
-NARRATION: Patronized by the Maharaja of Patiala in 1953, with early development led by the Deepak family brothers (Manohar, Avtar, Gurbachan), dhol player Bhana Ram Sunami, and modern skaters like Janvi Jindal.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Incorporate acrobatic elements and complex stage patterns · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate acrobatic elements and complex stage patterns.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A grounded Punjabi folk dance practitioner rooted in traditional agrarian and communal celebration.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: upraised, thrusting arm or shoulder movements
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8.
-NARRATION: Rhythm pattern: syncopated with accents on weak beats and a swinging character.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Upraised thrusting arm movements
-NARRATION: Step 2: Shoulder movements
-NARRATION: Drill: Leaps and acrobatics
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Kicks and Leaps: Vigorous kicks, leaps, and bends of the body paired with upraised thrusting arm movements
-NARRATION: Drill: Free-form stage sequences
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin
-NARRATION: Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts
-MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on upraised arm and shoulder movements · For children: Circle calling game shouting refrains like Bale-Bale with simple arm thrusts (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: performed in a circle in an open place
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate acrobatic elements and complex stage patterns.
-NARRATION: Rooted in historical Sialkot agrarian practices and martial connections, sharing close affinities with regional folk dances such as Jhummar, Luddi, and Giddha.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -311,7 +91,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Traditional dancers wear a colourful outfit consisting of a lungi, kurta, waistcoat, and turban, performing in open village spaces or communal arenas.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'OeVORhU0JOQ', 'checked_by_vision_model': False, 'title': 'Kunndhi Muchhh | Ammy virk | #bhangradancecover #bhangra #ammyvirk #trendingshorts #dance #youtube'}

@@ -89,12 +89,10 @@
    "lineage": "Nos lowen is rooted in older Cornish dance traditions, specifically drawing on ancient forms such as the furry dance and snake dances, while adopting the event structure of the Breton fest noz of the 1960s."
   },
   "teaching": {
-   "basic_steps": [
-    "technique not described in sources"
-   ],
    "rhythm": "Heavy rhythmic emphasis supporting extended dancing, specific counts not described in sources",
    "formation": "Snake dances and furry dance chains; winding lines without a caller",
-   "level_notes": "Designed for maximum accessibility, allowing complete beginners to join moving chains without verbal calling or prior rehearsal."
+   "level_notes": "Designed for maximum accessibility, allowing complete beginners to join moving chains without verbal calling or prior rehearsal.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -191,35 +189,6 @@
     "Highlight modern bands like Dalla and Tredanek stretching tunes into extended progressive sets that induce a trance-like communal state.",
     "Close with an expansive, unbroken chain weaving throughout the hall, embodying the Cornish meaning of the night: pure shared joy."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Entering the Chain",
-     "goal": "Join a continuous moving snake dance line and maintain spacing without verbal prompts.",
-     "drills": [
-      "Walk in tempo following a leader through a serpentine path across the floor.",
-      "Practice linking hands comfortably within a travelling line without breaking momentum.",
-      "Maintain rhythmic stepping in synchronization with the leading chain."
-     ]
-    },
-    {
-     "level": "Level 2: Chain Dynamics",
-     "goal": "Navigate curves and directional changes typical of traditional furry and snake dances.",
-     "drills": [
-      "Practice tightening and uncoiling serpentine curves while matching group pace.",
-      "Adapt chain motion to room obstacles smoothly and silently.",
-      "Maintain posture and balance over long, uninterrupted musical passages."
-     ]
-    },
-    {
-     "level": "Level 3: Immersive Participation",
-     "goal": "Sustain extended, trance-like dancing across long musical tracks.",
-     "drills": [
-      "Execute continuous chain dancing through multi-part progressive song arrangements.",
-      "Lead a snake line safely through the social dance floor without a caller.",
-      "Integrate effortless communal stepping with the driving repetitive beat."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Winding serpentine chain of dancers weaving through a hall",
     "Close-up of linked hands passing down the line",
@@ -278,13 +247,21 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -295,8 +272,7 @@
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -360,6 +336,6 @@
   "polished": false,
   "file": "episodes/nos-lowen.json"
  },
- "fingerprint": "3d25bee900e93e8d",
- "updated": "2026-12-15"
+ "fingerprint": "ae71f713fc33ff65",
+ "updated": "2026-12-22"
 }

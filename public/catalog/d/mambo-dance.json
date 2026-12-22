@@ -4,6 +4,7 @@
  "name": "Mambo (dance)",
  "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "mambo",
  "countries": [
   "CU"
  ],
@@ -119,10 +120,6 @@
     "title": "MAMBO No. 8 - Dámaso Perez Prado | Paso a paso",
     "channel": "Memo Segovia",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -130,10 +127,6 @@
     "title": "How to Do a Mambo Forward & Back Step | Ballroom Dance",
     "channel": "Howcast",
     "level": "general",
-    "pos": 1,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -421,7 +414,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
@@ -603,6 +596,6 @@
   "polished": false,
   "file": "episodes/mambo-dance.json"
  },
- "fingerprint": "9cc34406c844c055",
- "updated": "2026-12-15"
+ "fingerprint": "f0037ffdfa0029f0",
+ "updated": "2026-12-22"
 }

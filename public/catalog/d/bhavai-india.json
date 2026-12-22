@@ -408,19 +408,22 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
+  "standard": "AR-2",
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -475,6 +478,6 @@
   "polished": false,
   "file": "episodes/bhavai-india.json"
  },
- "fingerprint": "cd137af44cd7b63c",
- "updated": "2026-12-19"
+ "fingerprint": "9dbeb0c12afcfb75",
+ "updated": "2026-12-22"
 }

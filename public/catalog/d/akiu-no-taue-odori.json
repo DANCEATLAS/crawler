@@ -89,16 +89,10 @@
    "lineage": "Akiu no Taue Odori is a specific subclass of 'taue odori' (rice-planting dances), a broader category of Japanese folk performance related to agricultural rituals."
   },
   "teaching": {
-   "basic_steps": [
-    "Align in one or two straight rows facing the audience",
-    "Hold a fan or bell in the hand",
-    "Perform rhythmic bending motions to simulate seedling transplantation",
-    "Step in synchronization with the flute and drum beat",
-    "Execute hand gestures that mimic the rice-planting cycle"
-   ],
    "rhythm": "Steady, rhythmic pulse provided by drums and bells",
    "formation": "One or two rows of female dancers",
-   "level_notes": "The dance requires synchronization within the rows and the ability to maintain posture while performing repetitive bending gestures."
+   "level_notes": "The dance requires synchronization within the rows and the ability to maintain posture while performing repetitive bending gestures.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -206,35 +200,6 @@
     "A montage of the colorful kimonos moving against the backdrop of a traditional shrine.",
     "The performance concludes with the dancers raising their fans in a final gesture of prayer for the harvest."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the row formation and posture",
-     "drills": [
-      "Practice standing in a perfectly straight line with even spacing",
-      "Maintain a slight forward lean consistent with agricultural labor",
-      "Hold the fan at a specific ritual angle"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Simulate the planting gesture",
-     "drills": [
-      "Practice the rhythmic bending motion from the waist",
-      "Coordinate the hand reaching down with the beat of the drum",
-      "Synchronize the 'planting' movement with the person to the left and right"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Integrate props and rhythm",
-     "drills": [
-      "Incorporate bell ringing into the planting gestures",
-      "Execute fan transitions between different segments of the repertoire",
-      "Maintain the formation while moving through the six to ten different dance sequences"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Ornate floral headdresses",
     "Flooded rice paddies",
@@ -282,8 +247,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -291,14 +256,21 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   },
   "ritual_context": true
  },
@@ -357,6 +329,6 @@
   "polished": false,
   "file": "episodes/akiu-no-taue-odori.json"
  },
- "fingerprint": "c9d2413620c0ab2f",
- "updated": "2026-12-16"
+ "fingerprint": "b9b8d6c8461664c1",
+ "updated": "2026-12-22"
 }

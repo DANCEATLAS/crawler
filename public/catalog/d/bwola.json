@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bwola",
  "name": "Bwola",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "UG"
@@ -93,47 +93,15 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-05T19:20:28Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "MxFcsoUZncI",
-    "title": "STILL LEARNING TEACHING THE BWOLA DANCE # ACOLI CULTURE TO THE WORLD",
-    "channel": "Acoli Xtinct Culture TV",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "FZcPouSGhOU",
-    "title": "LEARNING HOW TO DANCE BWOLA (Acoli royal dance)",
-    "channel": "Acoli Xtinct Culture TV",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "_YQe98VkkEQ",
-    "title": "TEACHING THE KIDS HOW TO DANCE AJERE AND BWOLA",
-    "channel": "Acoli Xtinct Culture TV",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "larakaraka",
    "kizomba",
@@ -151,16 +119,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "not described in sources",
    "lineage": "not described in sources"
-  },
-  "teaching": {
-   "basic_steps": [
-    "Step in a circular path",
-    "Maintain a rhythmic foot pattern",
-    "Keep the upper body still"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Circular, with men moving clockwise and women moving anti-clockwise",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -272,19 +230,6 @@
    "reference_recordings": [],
    "sound_description": "not described in sources"
   },
-  "movement_profile": {
-   "posture": "Upper body remains still",
-   "footwork": "Rhythmic pattern",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Circular, men clockwise, women anti-clockwise",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "not described in sources",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Royal Circle of the Acholi",
    "logline": "An exploration of the Bwola dance, the traditional royal performance of Northern Uganda.",
@@ -296,51 +241,23 @@
     "The challenge of preserving traditional materials like ostrich feathers",
     "Conclusion on the dance as a symbol of honor"
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
     "Ostrich-feather headdresses",
     "Circular dance path",
     "Cylindrical Jagi drum"
    ],
-   "instructor_persona": "not described in sources",
    "music_cue": "not described in sources"
   },
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-07T17:22:08Z",
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
@@ -350,304 +267,16 @@
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "FZcPouSGhOU",
-   "url": "https://www.youtube.com/watch?v=FZcPouSGhOU",
-   "title": "LEARNING HOW TO DANCE BWOLA (Acoli royal dance)",
-   "channel": "Acoli Xtinct Culture TV",
-   "analysed_on": "2026-11-25",
-   "level": "mixed",
-   "language": "Acoli",
-   "counting_scheme": "other",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Group forms line and begins singing and dancing outdoors"
-    },
-    {
-     "t": "0:52",
-     "seconds": 52,
-     "segment": "follow_along",
-     "note": "Group bends down and steps in unison with drums"
-    },
-    {
-     "t": "2:30",
-     "seconds": 150,
-     "segment": "follow_along",
-     "note": "Larger group forms circle around drummers"
-    },
-    {
-     "t": "4:00",
-     "seconds": 240,
-     "segment": "music_practice",
-     "note": "Young drummers and dancers practice together"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Bwola basic step",
-     "counts": "other",
-     "description": "Rhythmic stepping and body lowering to drum beat"
-    }
-   ],
-   "teacher_style": "The instructor leads community members in traditional Bwola dance practice outdoors. The teaching style is participatory and communal, with group singing and drumming accompanying the steps.",
-   "distinctive_method": "Traditional community-based learning through collective dancing and singing rather than verbal instruction.",
-   "what_works": [
-    "Call and response singing helps maintain rhythm",
-    "Large group setting allows learners to follow peers"
-   ],
-   "what_hinders": [
-    "No verbal breakdown or counting provided",
-    "Camera movement and angles vary"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "Dancers moving in a line with rattles and small drums",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact foot placement",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 52,
-     "end_s": 60,
-     "topic": "movement",
-     "observation": "Dancers lowering upper bodies while keeping rhythm with feet",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "MxFcsoUZncI",
-   "url": "https://www.youtube.com/watch?v=MxFcsoUZncI",
-   "title": "STILL LEARNING TEACHING THE BWOLA DANCE # ACOLI CULTURE TO THE WORLD",
-   "channel": "Acoli Xtinct Culture TV",
-   "analysed_on": "2026-12-01",
-   "level": "mixed",
-   "language": "Acholi",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "follow_along",
-     "note": "Group dancing outdoors in a line following the leader and drumming"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Bwola step",
-     "counts": "rhythmic",
-     "description": "Stepping and bending forward with synchronized upper body posture"
-    }
-   ],
-   "teacher_style": "The instructor leads a large group outdoors in traditional dance practice, demonstrating alongside participants while keeping time with singing and drumming. Instruction is primarily experiential, with students following the leader's movements and musical accompaniment.",
-   "distinctive_method": "Group participatory immersion without verbal breakdowns.",
-   "what_works": [
-    "Clear group demonstration",
-    "Live musical accompaniment"
-   ],
-   "what_hinders": [
-    "No verbal breakdown or explanation"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "Group of dancers moving in a line outdoors with a drummer",
-     "viewpoint": "side",
-     "cannot_infer": "exact footwork details",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "_YQe98VkkEQ",
-   "url": "https://www.youtube.com/watch?v=_YQe98VkkEQ",
-   "title": "TEACHING THE KIDS HOW TO DANCE AJERE AND BWOLA",
-   "channel": "Acoli Xtinct Culture TV",
-   "analysed_on": "2026-11-25",
-   "level": "beginner",
-   "language": "Acholi",
-   "counting_scheme": "the teacher uses rhythmic vocalizations and the beat of the ",
-   "parts": [
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates the basic steps of the Bwola dance to the children."
-    },
-    {
-     "t": "0:33",
-     "seconds": 33,
-     "segment": "other",
-     "note": "The drummers play the rhythm for the dance."
-    },
-    {
-     "t": "1:43",
-     "seconds": 103,
-     "segment": "follow_along",
-     "note": "The children practice the dance steps while following the rhythm."
-    },
-    {
-     "t": "2:01",
-     "seconds": 121,
-     "segment": "breakdown",
-     "note": "The teacher shows a specific movement involving a small drum."
-    },
-    {
-     "t": "3:12",
-     "seconds": 192,
-     "segment": "follow_along",
-     "note": "The children continue to practice the dance steps."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Bwola basic step",
-     "counts": "rhythmic",
-     "description": "A rhythmic step involving bending the knees and moving the body to the beat."
-    }
-   ],
-   "cues": [
-    "Acel, aryo",
-    "Wot, wot"
-   ],
-   "teacher_style": "The teacher leads by demonstrating the steps while the students follow along in a group setting. He provides rhythmic guidance and encouragement to help the children learn the traditional dance.",
-   "distinctive_method": "The teacher uses traditional drumming and rhythmic vocalizations to teach the dance steps to the children.",
-   "what_works": [
-    "The teacher demonstrates the steps clearly.",
-    "The rhythmic drumming helps the students keep time."
-   ],
-   "what_hinders": [
-    "The video lacks verbal explanations of the steps."
-   ],
-   "evidence": [
-    {
-     "start_s": 9,
-     "end_s": 20,
-     "topic": "teaching",
-     "observation": "The teacher demonstrates the Bwola dance steps to the children.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 33,
-     "end_s": 45,
-     "topic": "movement",
-     "observation": "The drummers play the rhythm for the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 143,
-     "end_s": 155,
-     "topic": "movement",
-     "observation": "The children practice the dance steps.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 201,
-     "end_s": 215,
-     "topic": "teaching",
-     "observation": "The teacher demonstrates a specific movement with a small drum.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 312,
-     "end_s": 325,
-     "topic": "movement",
-     "observation": "The children continue to practice the dance steps.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "2FYXw2I726M",
-   "url": "https://www.youtube.com/watch?v=2FYXw2I726M",
-   "analysed_on": "2026-11-20",
-   "observation": {
-    "setting": "outdoor paved plaza or courtyard, bright daylight, lined with white and red tents and a large crowd watching",
-    "dancers": "large group of men, performing in unison",
-    "formation_and_space": "initially arranged in a long diagonal line facing forward, transitioning into a large circular formation",
-    "posture": "torso leaned forward from the hips, knees bent in a deep squat position with weight centered over the legs",
-    "footwork": "stamping steps on the beat while shifting weight side to side or traveling in a circle; rapid individual footwork cannot be clearly detailed due to distance and angle",
-    "arms_and_hands": "arms held forward and angled downward, some dancers holding drums or sticks",
-    "hips_and_torso": "torso remains bent forward with slight bouncing action from the knees",
-    "partnering": "none, group formation dancing",
-    "levels_jumps_turns": "low level maintained through bent knees, no high jumps or complex turns visible",
-    "costume_and_props": "white feathered headdresses, animal-skin wrap skirts over trousers, white socks and shoes, some holding handheld drums",
-    "cannot_infer": "exact footwork details and subtle weight transfer cannot be determined due to distance and camera perspective.",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "horns"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 10,
-      "what": "dancers in a diagonal line stamping rhythmically in deep knee bends while holding white feathered headdresses"
-     },
-     {
-      "start_s": 58,
-      "end_s": 70,
-      "what": "the entire group smoothly transitions from a line formation into a unified circle"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 9,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 8,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/bwola.json"
  },
- "fingerprint": "7a861410d48200bb",
- "updated": "2026-12-02"
+ "fingerprint": "825b762fd200a78e",
+ "updated": "2026-12-22"
 }

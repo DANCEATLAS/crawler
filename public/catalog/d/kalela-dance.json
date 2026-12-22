@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kalela-dance",
  "name": "Kalela dance",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZM"
@@ -56,6 +56,10 @@
   "ich_ref": "1698",
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "kalela"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -77,18 +81,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "The dance originated in Luapula Province and was adopted by mine workers; related colonial-era militaristic mime performances include Fwemba among the Tumbuka of Eastern Zambia and Chama, as well as Mganda and Malipenga.",
    "lineage": "Kalela belongs to the category of colonial-era militaristic mimes alongside Mganda, Malipenga, and Fwemba. Transmission occurs primarily through song, poetry, observation, and participation in public events, supplemented by formal drumming lessons led by master drummers."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Form parallel lines in groups of two or three ranks facing the central drum station",
-    "Advance forward in drill-step synchronization matching the drum cadence",
-    "Step backward in unison while maintaining straight rank alignment",
-    "Lead dancers execute guiding paths and circular walking patterns around the central drums",
-    "Chant and sing chorus responses in support of the lead vocalist during movement cycles"
-   ],
-   "rhythm": "Rhythmic accompaniment established by two big drums and one small drum",
-   "formation": "Dance drill formation in two or three lines moving forwards and backwards around central drums",
-   "level_notes": "Beginners join outer ranks to master forwards-backwards drill pacing before undertaking lead dancing around the drums or vocal leadership."
   },
   "claims": [
    {
@@ -154,28 +146,6 @@
    "reference_recordings": [],
    "sound_description": "A resonant rhythmic texture dominated by the low resonance of two large drums punctuated by the sharper accents of a single small drum. Over this percussion, a lead vocalist chants poetry and verses, answered by choruses of moving dancers singing in unison."
   },
-  "movement_profile": {
-   "posture": "Upright drill posture suitable for linear forward and backward formations",
-   "footwork": "Rhythmic stepping moving forwards and backwards in line formation",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Two or three parallel lines forming a drill rank moving forwards and backwards, circling centrally placed drums",
-   "partnering": "Group drill coordination without individual partner contact; guided by lead dancers",
-   "tempo_feel": "Steady martial drill cadence dictated by drum patterns",
-   "signature_moves": [
-    {
-     "name": "Forward-backward drill line step",
-     "description": "Linear rank progression advancing and retreating to drum counts in coordinated lines"
-    },
-    {
-     "name": "Drum-orbit lead guide",
-     "description": "Circling movement executed by lead dancers around the two big drums and one small drum"
-    }
-   ],
-   "levels_and_jumps": "Ground-level stepping and marching; jumps not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "Breaking line alignment, crowding the central drummers, or interrupting the lead singer's call"
-  },
   "episode_brief": {
    "title_hook": "The Ranks Around the Drums",
    "logline": "From the Copperbelt mines to UNESCO recognition, discover how Zambian workers forged Kalela into a rhythmic dance drill of song, satire, and solidarity.",
@@ -188,41 +158,11 @@
     "A master drummer instructs younger apprentices on maintaining the interlocking pulse of big and small drums",
     "Closing wide shot of a full community gathering celebrating at a chief's palace"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Formation & Line Step",
-     "goal": "Master the synchronized forward and backward drill stepping in a line",
-     "drills": [
-      "Establish posture in a two-line rank facing a focal marker",
-      "Step forward four counts in strict sync, pause, and step backward four counts",
-      "Maintain lateral line spacing while moving forward and backward"
-     ]
-    },
-    {
-     "level": "Level 2: Singing with Movement",
-     "goal": "Integrate call-and-response vocal support while stepping",
-     "drills": [
-      "Practice vocal call responses stationary on drum accents",
-      "Execute the forward-backward line drill while chanting vocal refrains",
-      "Synchronize stepping transitions to vocal cue changes from a lead singer"
-     ]
-    },
-    {
-     "level": "Level 3: Lead Dancer Pathways",
-     "goal": "Guide formation flow and circle the central percussion",
-     "drills": [
-      "Navigate circular perimeter paths around a central percussion point",
-      "Signal rank movement shifts while dancing around the drums",
-      "Lead the ensemble transition between advancing, retreating, and circle focus"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Ranks of parallel dancers moving forward and backward in unison",
     "Three drums positioned at the exact centre of the dancing arena",
     "Lead dancers tracing circular paths around the seated drummers"
    ],
-   "instructor_persona": "An authoritative yet warm Zambian cultural practitioner who emphasizes crisp drill coordination, vocal projection, and communal respect.",
    "music_cue": "A steady acoustic rhythm played on two deep bass drums and one high snare-like hand drum, accompanied by an open call-and-response vocal chant."
   },
   "connections": [
@@ -245,73 +185,34 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing.",
-    "standing_version": "Execute gentle steps forward and backward with reduced stride length, holding a chair rail for balance if needed.",
-    "tempo_and_range": "Maintain a moderate tempo with compact footsteps of 6 to 12 inches.",
-    "counts": "Step forward 4 counts, pause, step backward 4 counts.",
-    "avoid": [
-     "Sudden backward steps without visual clearance",
-     "Rapid directional pivots around the central circle",
-     "Prolonged unassisted standing if balance is impaired"
-    ]
-   },
-   "children": {
-    "game_version": "Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone.",
-    "duration_minutes": "15",
-    "counts": "Simple 4-count forward march and 4-count backward march.",
-    "avoid": [
-     "Tripping during backward movement",
-     "Crowding the central drummers"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-15T04:05:33Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 4,
+  "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "ritual_context": true
+  ]
  },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Kalela): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 7,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/kalela-dance.json"
  },
- "fingerprint": "1c7ec8e070cfc907",
- "updated": "2026-12-19"
+ "fingerprint": "118dfc9453077c16",
+ "updated": "2026-12-22"
 }

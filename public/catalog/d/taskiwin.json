@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "taskiwin",
  "name": "Taskiwin",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MA"
@@ -107,6 +107,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -130,18 +133,6 @@
    "notable_figures": "not described in sources",
    "regional_variants": "Taskiwin represents a specific subgenre of the broader High Atlas Amazigh Ahwash tradition, native to the western High Atlas range.",
    "lineage": "Taskiwin is a martial Amazigh dance tradition classified as a subgenre of Southern Moroccan Ahwash."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Form a wide circular boundary around the central flute and frame drum musicians",
-    "Sound the opening astara rhythm on individual agwal clay drums to signal the community",
-    "Initiate precise rapid shoulder vibrations while holding the agwal goblet drum",
-    "Execute rhythmic foot stomping in synchronization with the binary frame drum meter",
-    "Maintain shoulder vibration to strike the small bells on the left-shoulder Tiskt powder horn"
-   ],
-   "rhythm": "Binary rhythm (two-part musical structure) driven by tallunt frame drums and tal'wwatt flute.",
-   "formation": "Circle of approximately 20 male dancers surrounding central musicians.",
-   "level_notes": "Requires isolated upper-body control for shoulder shaking while maintaining foot stomping and drum play."
   },
   "claims": [
    {
@@ -223,28 +214,6 @@
    "reference_recordings": [],
    "sound_description": "A layered acoustic soundscape featuring high frame drum beats (tallunt) and melodic lines from the tal'wwatt flute, combined with the rhythmic ringing of small metallic bells attached to shoulder horns and percussive taps on small clay agwal drums."
   },
-  "movement_profile": {
-   "posture": "Upright posture carrying a white burnous and shoulder-mounted powder horn and dagger.",
-   "footwork": "Rhythmic stomping of the feet matched to the frame drum cadence.",
-   "arms_and_hands": "Carrying and playing the agwal drum while keeping arms positioned to support shoulder movement.",
-   "hips_and_torso": "Rapid, isolated shaking and vibrating of the shoulders.",
-   "formation_and_space": "Circular formation of roughly 20 dancers centered around musicians.",
-   "partnering": "Group circle formation without direct physical pairing.",
-   "tempo_feel": "Steady binary drive supporting rapid shoulder vibrations.",
-   "signature_moves": [
-    {
-     "name": "Shoulder Shaking",
-     "description": "Rapid vibration of the shoulders designed to sound the small bells hanging from the left-shoulder Tiskt horn."
-    },
-    {
-     "name": "Foot Stomping",
-     "description": "Rhythmic striking of the feet against the ground synchronized with the tallunt frame drums."
-    }
-   ],
-   "levels_and_jumps": "Ground-level standing posture with stomping actions; no elevated jumps described.",
-   "difficulty": "intermediate",
-   "what_to_avoid": "Avoid aggressive or combative body language; weapons and movement are intended to attenuate warrior spirit and promote harmony."
-  },
   "episode_brief": {
    "title_hook": "Horns of the High Atlas: Morocco's Vanishing Martial Dance",
    "logline": "High in the Western High Atlas mountains, Amazigh villagers perform Taskiwin—an endangered martial dance of shoulder vibrations and silver daggers aimed at restoring peace.",
@@ -256,38 +225,11 @@
     "Interlude featuring young women dancing between Taskiwin sets.",
     "Reflections on UNESCO safeguarding efforts and community youth preservation initiatives."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master basic stance and foot stomping",
-     "drills": [
-      "Practice standing upright in relaxed shoulders",
-      "Execute binary foot stomps to frame drum counts"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Isolate shoulder vibrations while maintaining rhythm",
-     "drills": [
-      "Isolate rapid shoulder shaking without moving lower torso",
-      "Combine foot stomping with continuous shoulder vibration"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Full circle performance with agwal drum positioning",
-     "drills": [
-      "Maintain agwal holding posture during shoulder work",
-      "Execute dynamic changes between binary music sections within the circle formation"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Dark burgundy tassels and silver-sheathed daggers resting against white robes",
     "Rhythmic vibration of the Tiskt powder horn bells",
     "Circular spatial arrangement of dancers in High Atlas stone mountain villages"
    ],
-   "instructor_persona": "An elder High Atlas practitioner and master drum carver committed to cultural transmission.",
    "music_cue": "Opening tal'wwatt flute solo transitioning into binary tallunt frame drum pattern."
   },
   "connections": [
@@ -300,27 +242,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums.",
-    "standing_version": "Perform shoulder vibrations standing in place with supported wide base, omitting foot stomping.",
-    "tempo_and_range": "Moderate tempo feel with comfortable upper chest shoulder movement range.",
-    "counts": "1-2 binary counts for shoulder pulses.",
-    "avoid": [
-     "Heavy foot stomping",
-     "Sudden torso twists"
-    ]
-   },
-   "children": {
-    "game_version": "Ring game where children shake shoulder bells to make sound only when the flute plays.",
-    "duration_minutes": "5",
-    "counts": "Simple 1-2 binary beats.",
-    "avoid": [
-     "Handling sharp replica daggers or heavy accessories"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Tawlaft n tarabbut n uḥwac n taskiwin, adwwaṛ n irḥḥaln g ilbnsirn timzgadiwin.webm",
@@ -347,77 +268,20 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
-  "via": {
-   "study_video": "performance"
-  },
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
- "performances": [
-  {
-   "youtube_id": "hsaqPZwcM8o",
-   "url": "https://www.youtube.com/watch?v=hsaqPZwcM8o",
-   "analysed_on": "2026-12-06",
-   "observation": {
-    "setting": "indoor cultural exhibition space with decorative carpets on the floor and spectators watching",
-    "dancers": "mixed group of men and women; men form the main line of dancers/musicians, women stand in a separate line holding hands",
-    "formation_and_space": "men in a curved line or semi-circle facing inward, while a solo man plays a frame drum and moves in front; women in a line standing side-by-side holding hands",
-    "posture": "upright torso, slight knee bounce, weight shifting between feet",
-    "footwork": "stepping in place with heel lifts and stomping on the beat, moving side to side or turning",
-    "arms_and_hands": "men hold instruments (drums, flutes, decorated horns worn on backs); some men play hand drums or clap; women hold hands in a line",
-    "hips_and_torso": "minimal torso movement, slight shoulder shaking visible in some dancers",
-    "partnering": "none between men and women; women hold hands amongst themselves",
-    "levels_jumps_turns": "standing level, turning steps by the solo frame drum player",
-    "costume_and_props": "men wear white robes, white head coverings, sashes, and decorated horns with red tassels on their backs; women wear colourful traditional dresses, headscarves, and jewellery",
-    "cannot_infer": "exact foot placement details obscured by long robes and carpets",
-    "music_heard": {
-     "instruments": [
-      "frame drum",
-      "tambourine",
-      "flute",
-      "horn"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 110,
-      "end_s": 118,
-      "what": "men in the semi-circle line step and stamp together while playing drums and flutes"
-     },
-     {
-      "start_s": 210,
-      "end_s": 218,
-      "what": "solo man dancing in the centre with a frame drum while the line of men and women stand nearby"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 5,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/taskiwin.json"
  },
- "fingerprint": "39df590277d15f30",
- "updated": "2026-12-14"
+ "fingerprint": "dd7bf286735e864c",
+ "updated": "2026-12-22"
 }

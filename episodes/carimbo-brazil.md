@@ -1,6 +1,6 @@
 # Carimbó — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** A charismatic 'Mestre' or 'Mestra' from a traditional Pará community.
 **Say it:** Carimbó, Carimbó, Curimbó, Carimbo do Pará, Samba de roda do Marajó
 
-## Episode 1 · Meet Carimbó · 9 min
+## Episode 1 · Meet Carimbó · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drum of the Amazon
@@ -79,14 +79,10 @@ NARRATION: Carimbó is sibling of Marabaixo: Both are Afro-Northern Brazilian tr
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Side-to-side swaying step following the syncopated drum beat
-NARRATION: Circular walking pattern in a group formation
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While not a restricted sacred dance, it is heavily associated with the feast days of Saint Benedict.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a forbidden 17th-century drum rhythm evolved from rural fishing villages into the global heartbeat of the Lambada.
@@ -94,223 +90,7 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Molejo · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Molejo.
-NARRATION: Level: Basics. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A charismatic 'Mestre' or 'Mestra' from a traditional Pará community.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Loose and upright with a flexible torso to allow for 'molejo' (sway).
-NARRATION: Women hold and wave wide skirts; men use finger-snapping gestures.
-NARRATION: Constant hip swaying and fluid torso movements.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
-NARRATION: Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Side-to-side swaying step following the syncopated drum beat
-NARRATION: Step 2: Circular walking pattern in a group formation
-NARRATION: Footwork from the sources: Side-to-side steps and circular paths; feet stay close to the ground.
-NARRATION: Drill: Side-to-side weight shifts to the drum beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Rhythmic finger snapping (Portuguese influence)
-NARRATION: Step 4: Skirt manipulation: holding the edges and waving them in time with the music
-NARRATION: Drill: Isolating hip movements while keeping the head level
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic finger snapping on the off-beat
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Stiff upper body; ignoring the syncopation of the drum.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'molejo' sway and finger snapping while seated; use handheld fans to mimic skirt movements. · For children: A 'follow the leader' circle where children mimic the 'Peru' (turkey) movements.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'molejo' sway and finger snapping while seated; use handheld fans to mimic skirt movements. · For children: A 'follow the leader' circle where children mimic the 'Peru' (turkey) movements. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Molejo.
-NARRATION: Originally a celebration of the 'simple life' after labor, Carimbó is a tool for community bonding.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Skirt and Circle Work · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Skirt and Circle Work.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A charismatic 'Mestre' or 'Mestra' from a traditional Pará community.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Loose and upright with a flexible torso to allow for 'molejo' (sway).
-NARRATION: Women hold and wave wide skirts; men use finger-snapping gestures.
-NARRATION: Constant hip swaying and fluid torso movements.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
-NARRATION: Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: The 'Peru' retrieval: male partner bends to pick up a handkerchief with his mouth
-NARRATION: Drill: Coordinated skirt waving while walking in a circle
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Carimbó do Peru: The male dancer retrieves a handkerchief from the floor using only his mouth.
-NARRATION: Molejo: The characteristic African-influenced hip and body sway.
-NARRATION: Drill: Executing a 360-degree spin without losing the rhythm
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner mirroring without physical contact
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Stiff upper body; ignoring the syncopation of the drum.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'molejo' sway and finger snapping while seated; use handheld fans to mimic skirt movements. · For children: A 'follow the leader' circle where children mimic the 'Peru' (turkey) movements.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'molejo' sway and finger snapping while seated; use handheld fans to mimic skirt movements. · For children: A 'follow the leader' circle where children mimic the 'Peru' (turkey) movements. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a circle; partners interact within the circle.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Skirt and Circle Work.
-NARRATION: Pinduca is known as the 'King of Carimbó' for modernizing the genre in the 1970s.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — The Peru Challenge · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Peru Challenge.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: A charismatic 'Mestre' or 'Mestra' from a traditional Pará community.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Loose and upright with a flexible torso to allow for 'molejo' (sway).
-NARRATION: Women hold and wave wide skirts; men use finger-snapping gestures.
-NARRATION: Constant hip swaying and fluid torso movements.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
-NARRATION: Rhythm pattern: Syncopated African-influenced batuque with constant maraca pulse.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Skirt manipulation: holding the edges and waving them in time with the music
-NARRATION: Step 2: The 'Peru' retrieval: male partner bends to pick up a handkerchief with his mouth
-NARRATION: Drill: Deep knee bends to reach the floor
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Carimbó do Peru: The male dancer retrieves a handkerchief from the floor using only his mouth.
-NARRATION: Molejo: The characteristic African-influenced hip and body sway.
-NARRATION: Drill: Handkerchief retrieval technique
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Stylized skirt flourishes during the retrieval
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Stiff upper body; ignoring the syncopation of the drum.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'molejo' sway and finger snapping while seated; use handheld fans to mimic skirt movements. · For children: A 'follow the leader' circle where children mimic the 'Peru' (turkey) movements.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'molejo' sway and finger snapping while seated; use handheld fans to mimic skirt movements. · For children: A 'follow the leader' circle where children mimic the 'Peru' (turkey) movements. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a circle; partners interact within the circle.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Peru Challenge.
-NARRATION: Carimbó is the primary rhythmic matrix for modern Brazilian genres including Lambada and Tecnobrega.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -324,7 +104,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Women wear long, very wide, colorful floral skirts and often adorn their hair with flowers. Men traditionally wore suits and ties in the Portuguese style, though modern folk versions often feature simpler rural attire. The dance is frequently performed during saint feast days, particularly those honoring Saint Benedict, and at harvest festivals called entrudo.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'uwLKxAl5QMc', 'checked_by_vision_model': True, 'title': None}

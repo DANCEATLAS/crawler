@@ -170,10 +170,6 @@
     "title": "Belajar Cara Memperagakan Gerakan Tari Baksa Kembang",
     "channel": "Nafisa putri Amanda",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -195,14 +191,10 @@
    "lineage": "not described in sources"
   },
   "teaching": {
-   "basic_steps": [
-    "Picking flowers in a garden-like movement",
-    "Arranging flowers into a bogam bouquet",
-    "Graceful movement with a selendang scarf"
-   ],
    "rhythm": "not described in sources",
    "formation": "Odd number of female dancers.",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -420,13 +412,17 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -565,6 +561,6 @@
   "polished": false,
   "file": "episodes/baksa-kembang.json"
  },
- "fingerprint": "d61213ac2cd6bbae",
- "updated": "2026-11-27"
+ "fingerprint": "e899245fa7bd2ce6",
+ "updated": "2026-12-22"
 }

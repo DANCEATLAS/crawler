@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "rapper-sword",
  "name": "Rapper Sword",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -63,6 +63,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -85,16 +88,6 @@
    "notable_figures": "High Spen Blue Diamonds, Newcastle Kingsmen, Monkseaton Morris Men, Sallyport Sword Dancers, Star and Shadow.",
    "regional_variants": "Related to the Long Sword dance of Yorkshire and other European chain sword dances.",
    "lineage": "19th-century pit dance, 20th-century revival via Cecil Sharp and Kings College students, 21st-century competitive circuit."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Percussive shuffle stepping",
-    "Chain weaving",
-    "Formation of the star"
-   ],
-   "rhythm": "Jig rhythm",
-   "formation": "Five-person chain",
-   "level_notes": "Requires high physical agility and mental alertness."
   },
   "claims": [
    {
@@ -167,28 +160,6 @@
    "reference_recordings": [],
    "sound_description": "Fast-paced jigs typically played by a solo musician or duet, providing a rhythmic foundation for percussive stepping."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "Percussive shuffle derived from local clogging.",
-   "arms_and_hands": "Holding two-handled flexible swords in a chain.",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Five-person unbroken chain.",
-   "partnering": "Connected via swords.",
-   "tempo_feel": "140-160 beats per minute.",
-   "signature_moves": [
-    {
-     "name": "The Star",
-     "description": "A final figure formed by the dancers."
-    },
-    {
-     "name": "Somersaults",
-     "description": "Forward and backward acrobatic figures over the swords."
-    }
-   ],
-   "levels_and_jumps": "Includes acrobatic figures like somersaults.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Causing harm to self or others due to lack of mental alertness."
-  },
   "episode_brief": {
    "title_hook": "The Miner's Steel Chain",
    "logline": "Discover the high-speed, intricate world of Rapper Sword, a dance born in the coal pits of North East England.",
@@ -201,23 +172,11 @@
     "A look at the percussive footwork.",
     "Closing on the global reach of the dance today."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the chain connection",
-     "drills": [
-      "Holding the sword handles",
-      "Maintaining the chain distance",
-      "Basic shuffle step"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Flexible steel swords",
     "Miner's kit",
     "Fast-moving chain"
    ],
-   "instructor_persona": "Experienced Rapper dancer from a North East side.",
    "music_cue": "Up-tempo fiddle jig."
   },
   "connections": [
@@ -230,22 +189,6 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Newcastle Kingsmen performing a rapper sword dance in a pub in Sidmouth, 2011.webm",
@@ -292,33 +235,20 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ]
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/rapper-sword.json"
  },
- "fingerprint": "8dd5e6c5f5afe64d",
- "updated": "2026-12-21"
+ "fingerprint": "779d476a30acd615",
+ "updated": "2026-12-22"
 }

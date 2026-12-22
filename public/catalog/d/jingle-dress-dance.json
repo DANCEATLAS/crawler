@@ -4,6 +4,7 @@
  "name": "Jingle Dress Dance",
  "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "jingle-dress",
  "countries": [
   "US"
  ],
@@ -126,6 +127,9 @@
   "sacred_note": "The dance is a healing ceremony with spiritual origins; it should be approached with respect for its role in prayer and community health.",
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -300,7 +304,7 @@
   "qc_score": 9.6
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 6,
   "of": 6
  },
@@ -314,6 +318,6 @@
   "polished": false,
   "file": "episodes/jingle-dress-dance.json"
  },
- "fingerprint": "9bac426d2f5980df",
- "updated": "2026-12-01"
+ "fingerprint": "f49dca555c7ee213",
+ "updated": "2026-12-22"
 }

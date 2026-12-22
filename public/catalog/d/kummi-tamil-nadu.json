@@ -67,14 +67,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "x-0oiCVksTc",
+    "title": "Kummi- Basic step by step tutorial",
+    "channel": "Kirthana Ravikumar",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "b-NN-B68S_4",
     "title": "நம் பாரம்பரியமான வள்ளி கும்மி கலை பயிற்சி || Valli kummi teaching and practice in my village ||",
     "channel": "Pollachi ponnu Mrs Banu",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ]
@@ -91,14 +94,10 @@
    "lineage": "A folk dance tradition."
   },
   "teaching": {
-   "basic_steps": [
-    "Form a circle with other participants.",
-    "Clap hands in a rhythmic pattern to maintain time.",
-    "Follow the lead singer's song with collective singing."
-   ],
    "rhythm": "Rhythmic clapping to keep time.",
    "formation": "Circle.",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -202,17 +201,6 @@
     "The inclusion of men in the outer circle.",
     "The cultural significance of Kummi in festivals."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic clap and circle formation.",
-     "drills": [
-      "Maintain a steady beat with hands.",
-      "Move in a circle while clapping.",
-      "Practice call-and-response with a partner."
-     ]
-    }
-   ],
    "visual_motifs": [
     "A circle of dancers",
     "Close-up of hands clapping",
@@ -244,7 +232,7 @@
   "qc_score": 9.2
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
@@ -253,6 +241,7 @@
    "arms": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -615,6 +604,6 @@
   "polished": false,
   "file": "episodes/kummi-tamil-nadu.json"
  },
- "fingerprint": "ecbd5331b032c33d",
- "updated": "2026-12-21"
+ "fingerprint": "6f23a2b34708f8f0",
+ "updated": "2026-12-22"
 }

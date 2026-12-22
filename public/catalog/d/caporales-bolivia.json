@@ -4,6 +4,7 @@
  "name": "Caporales",
  "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "caporales",
  "countries": [
   "BO"
  ],
@@ -77,6 +78,9 @@
   "sacred_note": "The dance is often performed as a religious promise (promesa) to the Virgin of Socavón, typically for a duration of three years.",
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -230,7 +234,7 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 6,
   "of": 6
  },
@@ -244,6 +248,6 @@
   "polished": false,
   "file": "episodes/caporales-bolivia.json"
  },
- "fingerprint": "91ccae90885aa2c5",
- "updated": "2026-12-19"
+ "fingerprint": "4310ed463d1b1da6",
+ "updated": "2026-12-22"
 }

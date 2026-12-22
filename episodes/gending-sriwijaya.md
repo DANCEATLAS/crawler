@@ -1,6 +1,6 @@
 # Gending Sriwijaya — episode pack
 
-*Status: draft · built 2026-12-18 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** A master Palembang dance artist skilled in court rituals and historical South Sumatran traditions.
 **Say it:** Gending Sriwijaya
 
-## Episode 1 · Meet Gending Sriwijaya · 9 min
+## Episode 1 · Meet Gending Sriwijaya · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Golden Welcoming of Srivijaya
@@ -76,14 +76,10 @@ NARRATION: Gending Sriwijaya is sibling of Melinting: Related traditional South 
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Processional entry in formal group formation with nine female dancers and optional male guards
-NARRATION: Kneeling or low posture transition to present the tepak container
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Gending Sriwijaya is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how a 1943 diplomatic mandate created South Sumatra's grandest royal welcoming dance.
@@ -91,214 +87,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master hand positioning with finger extensions · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master hand positioning with finger extensions.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A master Palembang dance artist skilled in court rituals and historical South Sumatran traditions.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, graceful, and refined posture, featuring deep knee bends and formal kneeling during offering rituals
-NARRATION: Extensive fluid arm movements emphasizing gilded tanggai finger covers; central dancer carries a tepak container
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Gamelan cengkok structure combined with song melody.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Processional entry in formal group formation with nine female dancers and optional male guards
-NARRATION: Step 2: Kneeling or low posture transition to present the tepak container
-NARRATION: Drill: Practice wrist rotation and finger splay wearing tanggai extensions
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Graceful arm extensions featuring gilded tanggai finger jewelry
-NARRATION: Step 4: Presentation gesture of Sekapur Sirih betel offering to the honored guests
-NARRATION: Drill: Basic processional walking posture
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid abrupt movements, modern casual posturing, or mishandling ceremonial prop containers during the offering.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm and hand movements while seated in a chair, executing the Sekapur Sirih offering gesture forward. · For children: 'The Princess's Gift': Children take turns acting as Srivijaya princesses delivering a symbolic gift box to guest judges.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hand movements while seated in a chair, executing the Sekapur Sirih offering gesture forward. · For children: 'The Princess's Gift': Children take turns acting as Srivijaya princesses delivering a symbolic gift box to guest judges. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master hand positioning with finger extensions.
-NARRATION: Gending Sriwijaya is a ceremonial welcoming dance designed to demonstrate hospitality, sincerity, and cultural refinement.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Execute the offering gesture and smooth kneeling transitions · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the offering gesture and smooth kneeling transitions.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A master Palembang dance artist skilled in court rituals and historical South Sumatran traditions.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, graceful, and refined posture, featuring deep knee bends and formal kneeling during offering rituals
-NARRATION: Extensive fluid arm movements emphasizing gilded tanggai finger covers; central dancer carries a tepak container
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Gamelan cengkok structure combined with song melody.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Processional entry in formal group formation with nine female dancers and optional male guards
-NARRATION: Step 2: Kneeling or low posture transition to present the tepak container
-NARRATION: Drill: Lowering to kneeling position while supporting the tepak container
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Graceful arm extensions featuring gilded tanggai finger jewelry
-NARRATION: Step 4: Presentation gesture of Sekapur Sirih betel offering to the honored guests
-NARRATION: Sekapur Sirih Offering: The central prime dancer extends the tepak container forward to present betel leaf, areca nut, and slaked lime to honored guests.
-NARRATION: Drill: Synchronized arm gestures in a three-dancer line
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid abrupt movements, modern casual posturing, or mishandling ceremonial prop containers during the offering.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm and hand movements while seated in a chair, executing the Sekapur Sirih offering gesture forward. · For children: 'The Princess's Gift': Children take turns acting as Srivijaya princesses delivering a symbolic gift box to guest judges.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hand movements while seated in a chair, executing the Sekapur Sirih offering gesture forward. · For children: 'The Princess's Gift': Children take turns acting as Srivijaya princesses delivering a symbolic gift box to guest judges. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Nine female dancers arranged with one central prime lady, flanked by two pridon carriers, guarded by two male dancers with parasols and spears
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the offering gesture and smooth kneeling transitions.
-NARRATION: Key figures in the creation of Gending Sriwijaya include dance stylists Tina Haji Gong and Sukadan A. Rozak, composer A. Dahlan Muhabat, and lyricist Nungcik AR.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Lead the nine-person ensemble as the prime lady · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Lead the nine-person ensemble as the prime lady.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A master Palembang dance artist skilled in court rituals and historical South Sumatran traditions.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, graceful, and refined posture, featuring deep knee bends and formal kneeling during offering rituals
-NARRATION: Extensive fluid arm movements emphasizing gilded tanggai finger covers; central dancer carries a tepak container
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Gamelan cengkok structure combined with song melody.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Graceful arm extensions featuring gilded tanggai finger jewelry
-NARRATION: Step 2: Presentation gesture of Sekapur Sirih betel offering to the honored guests
-NARRATION: Drill: Full choreography integration with gamelan cue points
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Sekapur Sirih Offering: The central prime dancer extends the tepak container forward to present betel leaf, areca nut, and slaked lime to honored guests.
-NARRATION: Drill: Diplomatic offering ritual etiquette execution
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid abrupt movements, modern casual posturing, or mishandling ceremonial prop containers during the offering.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm and hand movements while seated in a chair, executing the Sekapur Sirih offering gesture forward. · For children: 'The Princess's Gift': Children take turns acting as Srivijaya princesses delivering a symbolic gift box to guest judges.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hand movements while seated in a chair, executing the Sekapur Sirih offering gesture forward. · For children: 'The Princess's Gift': Children take turns acting as Srivijaya princesses delivering a symbolic gift box to guest judges. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Nine female dancers arranged with one central prime lady, flanked by two pridon carriers, guarded by two male dancers with parasols and spears
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Lead the nine-person ensemble as the prime lady.
-NARRATION: Rooted in historic Srivijayan court practices and Palembang folk traditions, Gending Sriwijaya evolved out of the Tanggai dance during the mid-20th century, retaining direct links to traditional Malay betel-offering rituals (Sekapur Sirih).
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

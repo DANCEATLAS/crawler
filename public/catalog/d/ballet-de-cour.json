@@ -123,12 +123,10 @@
    "lineage": "Evolved from medieval mummeries and Italian Renaissance court festivals into French court ballet; later transformed into comédie-ballet and opéra-ballet, directly providing the technical and organizational foundation for codified classical ballet."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "Geometric spatial patterns designed to be viewed from above, progressing from sectional entrées to a full ensemble Grand Ballet.",
-   "level_notes": "Originally performed by noble courtiers and select professionals; requires mastery of group geometry, floor formations, and aristocratic deportment."
+   "level_notes": "Originally performed by noble courtiers and select professionals; requires mastery of group geometry, floor formations, and aristocratic deportment.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -268,35 +266,6 @@
     "Versailles under Louis XIV: Cardinal Mazarin and Isaac de Benserade turn court ballets into monumental monarchical propaganda.",
     "1670: Louis XIV steps away from the stage, ending royal performance and birthing modern opéra-ballet and professional codified dance."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Spatial alignment and overhead geometric pathways",
-     "drills": [
-      "Walk in linear and circular spatial paths keeping equal distance from partners",
-      "Confrontation and withdrawal: four counts advancing toward centre, four counts retreating to perimeter",
-      "Synchronized group quarter-turns executed in unison"
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Interlacing and figure navigation",
-     "drills": [
-      "Figure-eight weaving through opposing lines",
-      "Concentric circle rotations with opposite directional flow",
-      "Entrée transitions: peeling off the floor while maintaining steady group cadence"
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Grand Ballet ensemble assembly",
-     "drills": [
-      "Merging separate entrée groups into a collective symmetrical shape",
-      "Dynamic expansion from a central cluster to the perimeter of the hall",
-      "Resolution into a courtly bow and ball invitation sequence"
-     ]
-    }
-   ],
    "visual_motifs": [
     "High-angle overhead shots showing complex human geometric figures on parquet floors",
     "Tiered wooden viewing scaffolds filled with candlelit audiences",
@@ -346,8 +315,8 @@
   "qc_score": 9.55
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 8,
+  "standard": "AR-2",
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -367,6 +336,10 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
@@ -376,7 +349,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "ritual_context": true
@@ -390,6 +363,6 @@
   "polished": false,
   "file": "episodes/ballet-de-cour.json"
  },
- "fingerprint": "e741b3083aa7d360",
- "updated": "2026-12-17"
+ "fingerprint": "85978fbcfdb1fd95",
+ "updated": "2026-12-22"
 }

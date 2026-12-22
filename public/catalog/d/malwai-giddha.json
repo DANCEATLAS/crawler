@@ -60,7 +60,7 @@
    {
     "youtube_id": "Xz8a5b5f0LA",
     "role": "rendition",
-    "title": "Boliyan Malwai Giddha | Matru |☎️9501370835",
+    "title": "Boliyan Malwai Giddha | Matru",
     "channel": "Nachdi jawani wale Matru",
     "hd": true
    }
@@ -102,16 +102,10 @@
    "lineage": "Malwai Giddha is a male counterpart to the female Giddha, though it possesses a distinct instrumental and poetic character. It is a subclass of Indian folk dance."
   },
   "teaching": {
-   "basic_steps": [
-    "Hold the instrument (Chimta or Kato) in the prescribed traditional manner",
-    "Recite the opening line of a Boli (couplet) while standing in the circle",
-    "Step forward and strike the instrument in rhythm with the vocal delivery",
-    "Execute a rhythmic clap or instrument strike as the group joins the chorus",
-    "Return to the circle formation while maintaining the beat"
-   ],
    "rhythm": "Rhythmic accompaniment to folk poetry (Boliaan)",
    "formation": "Circle or semi-circle of male performers",
-   "level_notes": "Beginners must focus on the coordination between reciting poetry and playing the percussion instruments simultaneously."
+   "level_notes": "Beginners must focus on the coordination between reciting poetry and playing the percussion instruments simultaneously.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -210,35 +204,6 @@
     "A transition showing younger men learning the same verses from the 'Babey'.",
     "A final grand circle performance at a regional festival."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Mastering the Kato",
-     "drills": [
-      "Holding the Kato stick vertically with a stable grip",
-      "Rhythmic pulling of the string to snap the squirrel head",
-      "Walking in a circle while maintaining a steady snap"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Boliaan Delivery",
-     "drills": [
-      "Chanting a simple two-line folk verse",
-      "Coordinating the final syllable of the verse with a loud instrument strike",
-      "Projecting the voice while moving toward the center of the circle"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Ensemble Playing",
-     "drills": [
-      "Switching between the Tumbi and Chimta rhythms",
-      "Responding to a lead dancer's Boli with the collective 'clack' of the Sapp",
-      "Maintaining the circle formation during high-tempo sections"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The wooden squirrel of the Kato",
     "The colorful Turla of the turbans",
@@ -289,13 +254,21 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -304,8 +277,7 @@
   ],
   "via": {
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -370,6 +342,6 @@
   "polished": false,
   "file": "episodes/malwai-giddha.json"
  },
- "fingerprint": "67261db0c87ef735",
- "updated": "2026-11-27"
+ "fingerprint": "dd7ba82424438c64",
+ "updated": "2026-12-22"
 }

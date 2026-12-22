@@ -132,10 +132,6 @@
     "title": "Learning the Orunyege Ntogoro Dance: Day 1 Progress & Vibrations ✨",
     "channel": "ProLoveCreates",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -143,10 +139,6 @@
     "title": "Learn Runyege Moves with Us!",
     "channel": "Bumu Cultural Performers ",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    },
    {
@@ -154,10 +146,6 @@
     "title": "Orunyege Ntogoro Dance Tutorial | Easy Steps for Beginners",
     "channel": "ProLoveCreates",
     "level": "beginner",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -177,16 +165,10 @@
    "lineage": "The dance belongs to the folk traditions of the Bunyoro-Kitara and Tooro Kingdoms. It is passed down through oral tradition and is now integrated into formal cultural education programs in Ugandan schools."
   },
   "teaching": {
-   "basic_steps": [
-    "Leg shaking: Men shake the leg to sound the ebinyege rattles in time with the drum",
-    "Hip rotation: Women rotate hips to move the entogoro waist rings",
-    "Jumping: Acrobatic vertical jumps performed by male dancers",
-    "Spinning: Rapid turns to showcase agility",
-    "Syncopated stepping: Coordinated footwork following the master of ceremonies' cues"
-   ],
    "rhythm": "Rhythmic accompaniment created by leg rattles matching drum patterns",
    "formation": "Circles, lines, and pairs",
-   "level_notes": "Requires high physical stamina for the male role and fluid hip control for the female role."
+   "level_notes": "Requires high physical stamina for the male role and fluid hip control for the female role.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -338,32 +320,6 @@
     "An elder watches closely, evaluating which man shows the most control and stamina.",
     "The dance concludes with a final synchronized burst of drumming and movement."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Mastering the rattle sound",
-     "drills": [
-      "Isolating the leg shake to create a clean rattle sound",
-      "Matching the rattle strike to a basic drum pulse"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Hip and torso fluidity",
-     "drills": [
-      "Rotating the hips to move a waist-level weight",
-      "Walking in a circle while maintaining hip rhythm"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Stamina and Agility",
-     "drills": [
-      "Combining leg shakes with vertical jumps",
-      "Sustaining high-energy movement for five minutes without breaking rhythm"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Close-ups of dried gourd rattles (ebinyege)",
     "The shimmer of cowrie shells and beads on waist rings",
@@ -422,13 +378,14 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 15,
   "of": 15,
   "via": {
    "footwork_counts": "lesson",
    "arms": "performance",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -785,6 +742,6 @@
   "polished": false,
   "file": "episodes/orunyege-ntogoro.json"
  },
- "fingerprint": "b34947a44d3abde5",
- "updated": "2026-12-06"
+ "fingerprint": "bbc2acc8f0ea0dd9",
+ "updated": "2026-12-22"
 }

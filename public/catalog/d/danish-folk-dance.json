@@ -83,12 +83,10 @@
    "lineage": "Danish folk dance is a subclass of European folk dance."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "not described in sources",
    "formation": "Groups or groups of couples",
-   "level_notes": "not described in sources"
+   "level_notes": "not described in sources",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -193,15 +191,6 @@
     "The impact of standardization on regional dance styles.",
     "A look at modern festivals and the continuation of the practice."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the social nature of the dance",
-     "drills": [
-      "Not derivable yet"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Traditional Danish costumes",
     "Large group gatherings",
@@ -240,8 +229,8 @@
   "qc_score": 8.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -259,14 +248,17 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -318,6 +310,6 @@
   "polished": false,
   "file": "episodes/danish-folk-dance.json"
  },
- "fingerprint": "2e4abb64e19d2fd9",
- "updated": "2026-11-21"
+ "fingerprint": "6279252b69017a6d",
+ "updated": "2026-12-22"
 }

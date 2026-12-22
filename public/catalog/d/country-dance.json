@@ -161,14 +161,6 @@
     "title": "Country Swing Dancing **THE BASICS** Tutorial!",
     "channel": "Grant & Shalee - King & Queen of Country Swing",
     "level": "beginner",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "Thank you so much! At the start of our relationship, my boyfriend(who is much more rural than me) and I were talking about how much we love going to weddings, w",
-     "My husband and I, both in our 60’s were able to make it through the first video.  After repeating each section about 20 times, we got it!  Last night we added m",
-     "I love the videos you guys make. They are easy to follow and very inspiring. I really hope you two will continue making dance videos for us to learn from. I rea"
-    ],
     "lesson_status": "in_review"
    }
   ],
@@ -189,14 +181,10 @@
    "lineage": "Influenced by Renaissance courtly dance and early styles like the morris dance. It is the parent of the modern contra dance and square dance."
   },
   "teaching": {
-   "basic_steps": [
-    "Circle Left: A group of dancers join hands and move in a circle.",
-    "Progression: Dancers move to a new position in the set to meet a new partner.",
-    "Figure execution: Following the caller's instructions to trace a pattern on the floor."
-   ],
    "rhythm": "2/4 or 6/8 time",
    "formation": "Longways lines or squares",
-   "level_notes": "Beginner figures are intuitive; complex figures require instruction."
+   "level_notes": "Beginner figures are intuitive; complex figures require instruction.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -344,17 +332,6 @@
     "The 20th-century revival by Cecil Sharp.",
     "Distinction between historical country dance and modern line dance."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand set formation",
-     "drills": [
-      "Forming a longways line",
-      "Joining hands for a circle",
-      "Walking through a basic progression"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Long lines of dancers",
     "17th-century dance manuals",
@@ -450,8 +427,8 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -459,13 +436,20 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "posture": "performance",
-   "study_video": "performance"
+   "posture": "performance"
   }
  },
  "performances": [
@@ -544,6 +528,6 @@
   "polished": false,
   "file": "episodes/country-dance.json"
  },
- "fingerprint": "5ff2b0de7b78dea0",
- "updated": "2026-12-08"
+ "fingerprint": "49c2c06ce00be1cc",
+ "updated": "2026-12-22"
 }

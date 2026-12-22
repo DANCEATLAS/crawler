@@ -330,8 +330,8 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -341,11 +341,14 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "posture": "performance",
-   "study_video": "performance"
+   "posture": "performance"
   }
  },
  "performances": [
@@ -397,6 +400,6 @@
   "polished": false,
   "file": "episodes/hanter-dro.json"
  },
- "fingerprint": "f6fa4b58b04aec9b",
- "updated": "2026-12-15"
+ "fingerprint": "f348b24e9a75b574",
+ "updated": "2026-12-22"
 }

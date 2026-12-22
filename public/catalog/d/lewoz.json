@@ -104,12 +104,10 @@
    "lineage": "Rooted in West African drumming and song traditions from the Gulf of Guinea and the Congo basin brought by enslaved laborers, gwoka shares kinship with other Caribbean diaspora traditions including Martinican bèlè, Cuban rumba, Haitian rasin, and Puerto Rican bomba. In modern Guadeloupe, it has influenced hybrid styles such as jazz ka and zouk."
   },
   "teaching": {
-   "basic_steps": [
-    "not described in sources"
-   ],
    "rhythm": "Two-beat rhythm marked by one repriz",
    "formation": "Lawonn (circle) with solo dancer facing the makè drum",
-   "level_notes": "Improvisational dialogue; dancer must interpret drum phrases and cue the makè drummer directly."
+   "level_notes": "Improvisational dialogue; dancer must interpret drum phrases and cue the makè drummer directly.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -215,35 +213,6 @@
     "A solo dancer steps into the circle, meeting the gaze of the seated makè player whose drum responds directly to every step.",
     "The crowd joins in call-and-response, clapping and vocalizing as the rhythmic dialogue reaches a climactic repriz break."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: The Lawonn Pulse",
-     "goal": "Internalize the communal call-and-response and two-beat lewoz meter.",
-     "drills": [
-      "Listen to the two-beat boula rhythm and count the fundamental meter.",
-      "Practice vocal response in unison with the ensemble chorus.",
-      "Hold the circle boundary while stepping on the primary pulse."
-     ]
-    },
-    {
-     "level": "Level 2: Entering the Circle",
-     "goal": "Step into the lawonn and establish direct physical connection with the drummer.",
-     "drills": [
-      "Practice stepping forward into the center on the opening theme.",
-      "Orient the torso and gaze directly toward the makè drummer.",
-      "Execute steady transitional walking steps across the floor."
-     ]
-    },
-    {
-     "level": "Level 3: The Makè Dialogue",
-     "goal": "Improvise movement phrases that interact with percussion breaks.",
-     "drills": [
-      "Deliver sudden rhythmic stops that signal a repriz break to the drum.",
-      "Vary movement intensity in response to improvised drum accents.",
-      "Exit the lawonn gracefully to yield the clearing to the next dancer."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Cured meat barrels retrofitted with taut goat skin and wooden pegs",
     "Nighttime circular lawonn lit by warm lamps in rural Basse-Terre",
@@ -302,8 +271,8 @@
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -315,14 +284,21 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
-   "arms": "performance",
-   "study_video": "performance"
+   "arms": "performance"
   },
   "ritual_context": true
  },
@@ -369,6 +345,6 @@
   "polished": false,
   "file": "episodes/lewoz.json"
  },
- "fingerprint": "c4f67fbf250778b1",
- "updated": "2026-12-18"
+ "fingerprint": "274af9460326c061",
+ "updated": "2026-12-22"
 }

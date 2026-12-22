@@ -65,10 +65,6 @@
     "title": "Tarian (Sekolah Seni Malaysia) - Pembelajaran Ragam Tarian Ceracap Inai",
     "channel": "Bahagian Pembangunan Kurikulum KPM",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.25,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -88,16 +84,10 @@
    "lineage": "Traces back to the 16th-century Malacca Sultanate court and has been preserved as a folk dance in the Johor region."
   },
   "teaching": {
-   "basic_steps": [
-    "Enter the performance space carrying lit candles and golden flowers",
-    "Perform the 'worship duli' gesture of homage toward the guests of honor",
-    "Execute slow, rhythmic steps while maintaining the balance of the candles",
-    "Form a line or circle depending on the number of dancers (5-8)",
-    "Conclude with a gesture of humility and retreat"
-   ],
    "rhythm": "Slow and steady traditional Malay beat",
    "formation": "Odd numbers (5, 7) or pairs; often in a line in front of the wedding dais",
-   "level_notes": "Requires significant hand-eye coordination to balance props while moving."
+   "level_notes": "Requires significant hand-eye coordination to balance props while moving.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -181,32 +171,6 @@
     "The transition from palace floors to a modern wedding dais (pelamin).",
     "The climax: the dancers performing in front of the 'King of the Day'."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Mastering the humble posture",
-     "drills": [
-      "Practice the 'worship duli' hand gesture",
-      "Walking in a straight line with a level head"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Prop management",
-     "drills": [
-      "Balancing unlit candles on palms while walking",
-      "Coordinating arm movements with the 'Golden Flowers'"
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "Performance with fire",
-     "drills": [
-      "Full choreography with lit candles",
-      "Maintaining formation in a group of 5-8"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Flickering candle flames",
     "Gilded Bunga Mas (Golden Flowers)",
@@ -253,7 +217,7 @@
   "qc_score": 9.35
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 14,
   "of": 15,
   "missing": [
@@ -263,9 +227,11 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -518,6 +484,6 @@
   "polished": false,
   "file": "episodes/ceracap-inai.json"
  },
- "fingerprint": "15154c4291001ac8",
- "updated": "2026-12-03"
+ "fingerprint": "ebf1fbf14213a692",
+ "updated": "2026-12-22"
 }

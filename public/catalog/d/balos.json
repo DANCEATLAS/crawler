@@ -92,14 +92,10 @@
    "lineage": "The dance is traditionally linked to the sirto, which precedes it in the sequence of festival dances."
   },
   "teaching": {
-   "basic_steps": [
-    "Hold hands with partner",
-    "Perform back-to-back rotations",
-    "Rotate around axis"
-   ],
    "rhythm": "not described in sources",
    "formation": "paired",
-   "level_notes": "The dance is considered demanding due to the complexity of the rotations."
+   "level_notes": "The dance is considered demanding due to the complexity of the rotations.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -197,15 +193,6 @@
     "The role of partner coordination in maintaining the rotation.",
     "Historical perspective from the research of Dora Stratou."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the basic paired hand-hold.",
-     "drills": [
-      "Establish a firm but comfortable hand grip with a partner."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Aegean island festival setting",
     "Close-up of hand-holding technique",
@@ -244,8 +231,8 @@
   "qc_score": 9.3
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 12,
+  "standard": "AR-2",
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -257,16 +244,23 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -312,6 +306,6 @@
   "polished": false,
   "file": "episodes/balos.json"
  },
- "fingerprint": "b1bf35ccbaf79ca6",
- "updated": "2026-12-06"
+ "fingerprint": "80c33fe558cfb081",
+ "updated": "2026-12-22"
 }

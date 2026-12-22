@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "bakisimba-uganda",
  "name": "Bakisimba",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "bakisimba",
  "countries": [
   "UG"
  ],
@@ -96,6 +97,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "bakisimba"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -118,18 +123,6 @@
    "notable_figures": "King Ssuuna of the Buganda Kingdom is the central historical figure associated with the dance's creation.",
    "regional_variants": "The dance is often grouped or identified with Nankasa and Muwogola, which are related forms or parts of the same performance suite within the Baganda tradition.",
    "lineage": "Bakisimba is a traditional folk dance of the Baganda people and is classified as a Ugandan folk dance."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Form a communal circle with other dancers",
-    "Execute rhythmic footwork with energetic stomps",
-    "Incorporate undulating hip movements",
-    "Use hand gestures to complement the lower body rhythm",
-    "Perform jumps in synchronization with the drum beats"
-   ],
-   "rhythm": "Complex polyrhythmic patterns driven by the Nankasa drum",
-   "formation": "Circle formation with individual soloists in the center",
-   "level_notes": "Requires high physical energy and coordination between hip and foot movements."
   },
   "claims": [
    {
@@ -245,24 +238,6 @@
    "reference_recordings": [],
    "sound_description": "A dense percussive soundscape dominated by the interlocking rhythms of multiple drums, punctuated by the sharp, high-pitched calls of cow-horn trumpets and the constant shiver of gourd rattles."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "Energetic footwork involving stomps and jumps",
-   "arms_and_hands": "Various hand gestures used for expression",
-   "hips_and_torso": "Vigorous hip movements and undulations",
-   "formation_and_space": "Circular formation with a central performance space",
-   "partnering": "None; individual showcase within a group circle",
-   "tempo_feel": "Vigorous and energetic",
-   "signature_moves": [
-    {
-     "name": "The King's Sway",
-     "description": "A rhythmic undulation of the hips and torso mimicking the movements of King Ssuuna."
-    }
-   ],
-   "levels_and_jumps": "Incorporates jumps as part of the rhythmic patterns",
-   "difficulty": "intermediate",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The King’s Drunken Rhythm",
    "logline": "Discover how a monarch's celebratory stumble in the 19th century became the foundation of Uganda's most iconic royal dance.",
@@ -274,33 +249,12 @@
     "The Suite: Transitioning from the steady Bakisimba to the rapid-fire Nankasa rhythm.",
     "National Pride: The dance performed on a modern stage in Kampala for an international audience."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic Bakisimba pulse",
-     "drills": [
-      "Steady rhythmic clapping to the Nankasa beat",
-      "Basic side-to-side hip swaying",
-      "Simple rhythmic stomping in place"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Coordinate hips and feet",
-     "drills": [
-      "Combining hip undulations with forward-moving footwork",
-      "Executing hand gestures while maintaining the lower body rhythm",
-      "Timed jumps on the lead drum signal"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The texture of the Ngalabi drum skin",
     "The dust rising from rhythmic stomping",
     "The swaying motion of traditional waist wraps",
     "The curved shape of the Engoombe cow horns"
    ],
-   "instructor_persona": "A respected elder from the Buganda Kingdom who emphasizes the connection between the drum's voice and the dancer's hips.",
    "music_cue": "The sudden, sharp entrance of the Ngalabi drum followed by the deep resonance of the Mbuutu."
   },
   "connections": [
@@ -318,28 +272,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Focus on the hand gestures and upper body swaying while seated in a circle.",
-    "standing_version": "Reduced range of hip movement and gentle stepping instead of vigorous stomps.",
-    "tempo_and_range": "Perform at a slower tempo to ensure balance.",
-    "counts": "Simple 1-2-3-4 pulse.",
-    "avoid": [
-     "Jumps",
-     "Rapid torso twisting",
-     "High-impact stomping"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where children mimic the 'King's sway' in the center of the circle.",
-    "duration_minutes": "5",
-    "counts": "Basic 4-count rhythms.",
-    "avoid": [
-     "Over-extension of the lower back during hip movements"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Baganda traditional dance 03.webm",
@@ -406,46 +338,20 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 9,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Bakisimba): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 4,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/bakisimba-uganda.json"
  },
- "fingerprint": "826dd1cc094e3d77",
- "updated": "2026-12-21"
+ "fingerprint": "6379cfac1354172f",
+ "updated": "2026-12-22"
 }

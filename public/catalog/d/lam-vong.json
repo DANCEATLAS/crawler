@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "lam-vong",
  "name": "Lam Vong",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "lam-vong-laos",
  "countries": [
   "LA"
  ],
@@ -113,6 +114,9 @@
   "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "unread"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -132,18 +136,6 @@
    "notable_figures": "Thai Prime Minister Plaek Phibunsongkhram is noted for patronizing the dance (as Ramwong) during World War II to promote national culture over Western influences.",
    "regional_variants": "Specific styles include Salavane (Salavan province), Tangwaiy (Savannakhet), Sipandone (Champasak), khabthoumlouangprabang (Luang Prabang), and Mahaxay (Khammouane).",
    "lineage": "It belongs to a broader Southeast Asian family of circle dances including the Khmer Romvong and Thai Ramwong, all derived from the Khmer words for 'dance' and 'circle'."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Form two concentric circles: men inside, women outside",
-    "Position hands behind the body with palms folded and fingers at right angles to wrists",
-    "Bring hands forward to face level while straightening and bending fingers",
-    "Step in time with the drum beat, moving in the opposite direction of your partner",
-    "Rotate the entire formation counter-clockwise"
-   ],
-   "rhythm": "Slow, steady pulse marked by drums or khene",
-   "formation": "Concentric circles (men inner, women outer) revolving around a center point",
-   "level_notes": "The dance is considered easy to learn and accessible to all social statuses."
   },
   "claims": [
    {
@@ -245,24 +237,6 @@
    "reference_recordings": [],
    "sound_description": "A slow, melodic sound dominated by the breathy, polyphonic tones of the khene bamboo mouth organ, supported by the rhythmic, sharp pulse of the thon drum."
   },
-  "movement_profile": {
-   "posture": "Upright and graceful",
-   "footwork": "Simple footwork moving in time to the rhythm and in the opposite direction of the partner",
-   "arms_and_hands": "Hands move in opposite directions (left/right); palms folded with fingers at right angles to wrists; fingers straightening and bending",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Concentric circles moving counter-clockwise around a central decorated pole or vase",
-   "partnering": "Couples dance together in the circle but do not touch",
-   "tempo_feel": "Slow and revolving",
-   "signature_moves": [
-    {
-     "name": "Eight movements",
-     "description": "A specific cycle of eight movements that repeat throughout the dance"
-    }
-   ],
-   "levels_and_jumps": "Low impact, no jumps described",
-   "difficulty": "beginner",
-   "what_to_avoid": "Physical contact between partners"
-  },
   "episode_brief": {
    "title_hook": "The Circle of the Khene",
    "logline": "Discover the slow-motion elegance of the Lao national dance where community is built through graceful gestures and concentric circles.",
@@ -274,41 +248,12 @@
     "A montage of regional variations from Luang Prabang to Salavan",
     "The 2024 UNESCO celebration in Paraguay marking its global recognition"
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the hand position",
-     "drills": [
-      "Wrist flexibility: holding fingers at 90 degrees",
-      "The 'straighten and bend' finger rhythm",
-      "Oppositional hand movement (left hand out, right hand in)"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Coordinate feet and hands",
-     "drills": [
-      "Walking the counter-clockwise circle to a drum beat",
-      "Syncing the hand flick with the foot step",
-      "Maintaining the 'no-touch' distance from a partner"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "The Eight-Step Cycle",
-     "drills": [
-      "Executing the full 8-count sequence",
-      "Rotating as a group while maintaining the concentric rings"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Bamboo pipes of the khene",
     "Concentric circles from an overhead view",
     "A central vase of flowers",
     "Intricate finger movements against the face"
    ],
-   "instructor_persona": "A graceful elder from a regional arts department, emphasizing patience and the 'flow' of the hands.",
    "music_cue": "A solo khene introduction that transitions into a full rhythmic ensemble with drums."
   },
   "connections": [
@@ -331,117 +276,29 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the eight hand movements while seated in a circle, focusing on wrist flexibility and finger articulation.",
-    "standing_version": "Walk the circle at a reduced pace, using a chair for balance if needed during the hand transitions.",
-    "tempo_and_range": "Slower tempo; keep hand movements within a comfortable range of motion for the shoulders.",
-    "counts": "Standard 8-count cycle",
-    "avoid": [
-     "Rapid rotations",
-     "Extended periods of standing without support"
-    ]
-   },
-   "children": {
-    "game_version": "The 'Harvest Circle': children dance around a central object, trying to mirror the leader's hand gestures without breaking the circle.",
-    "duration_minutes": "3",
-    "counts": "Simplified 4-count or 8-count cycles",
-    "avoid": [
-     "Complex finger bending that may frustrate developing motor skills"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-21T20:14:08Z",
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 14,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
-  },
-  "ritual_context": true
- },
- "performances": [
-  {
-   "youtube_id": "IFvRqwpwRpE",
-   "url": "https://www.youtube.com/watch?v=IFvRqwpwRpE",
-   "analysed_on": "2026-11-29",
-   "observation": {
-    "setting": "A studio or stage with a dark blue background and a wooden floor, likely a promotional video for a dance group.",
-    "dancers": "Six dancers, three men and three women, arranged in three couples.",
-    "formation_and_space": "The dancers are in a circle formation, moving slowly in a counter-clockwise direction.",
-    "posture": "Upright torso, knees slightly bent, weight is shifted from one foot to the other in a rhythmic, swaying motion.",
-    "footwork": "A slow, rhythmic stepping pattern where the weight is transferred from one foot to the other on the beat. The feet stay close to the floor, with a slight lift and step.",
-    "arms_and_hands": "The arms are held at chest or shoulder height, with hands gracefully curved and fingers extended, moving in fluid, circular motions.",
-    "hips_and_torso": "The torso remains relatively still, with a gentle, rhythmic sway that follows the movement of the feet.",
-    "partnering": "The dancers move in pairs, maintaining a consistent distance from each other, with no physical contact.",
-    "levels_jumps_turns": "The dance is performed at a single level, with no jumps or floor work. The dancers perform slow, graceful turns as they move in the circle.",
-    "costume_and_props": "The women wear traditional Lao-style skirts (sinh) and tops, while the men wear button-down shirts and trousers.",
-    "cannot_infer": "The exact weight transfer and footwork details are difficult to discern due to the low-resolution video.",
-    "music_heard": {
-     "instruments": [
-      "Traditional Lao instruments, including a flute and a string "
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 10,
-      "what": "The dancers begin by bowing to each other with hands in a prayer position (wai) before starting the circular movement."
-     },
-     {
-      "start_s": 20,
-      "end_s": 30,
-      "what": "The dancers perform a graceful, fluid hand movement, with fingers extended and curved, while swaying their bodies."
-     },
-     {
-      "start_s": 50,
-      "end_s": 60,
-      "what": "The dancers perform a slow, rhythmic turn while maintaining their hand positions and body posture."
-     },
-     {
-      "start_s": 120,
-      "end_s": 130,
-      "what": "The dancers move in a circle, with each couple maintaining their position relative to the others."
-     },
-     {
-      "start_s": 220,
-      "end_s": 230,
-      "what": "The dancers perform a synchronized hand movement, with fingers extended and curved, while moving in the circle."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
+   "rhythm": "performance"
   }
- ],
+ },
+ "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 4,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/lam-vong.json"
  },
- "fingerprint": "2e76365f6d562a42",
- "updated": "2026-12-21"
+ "fingerprint": "aeebe0cf88ede52b",
+ "updated": "2026-12-22"
 }

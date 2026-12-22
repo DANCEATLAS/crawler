@@ -255,13 +255,17 @@
   "qc_score": 9.85
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 13,
+  "standard": "AR-2",
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -271,8 +275,7 @@
   "via": {
    "arms": "performance",
    "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
+   "sound": "performance"
   }
  },
  "performances": [
@@ -331,6 +334,6 @@
   "polished": false,
   "file": "episodes/loulouvikos.json"
  },
- "fingerprint": "76e5f7e1ff96a60d",
- "updated": "2026-12-17"
+ "fingerprint": "8a4359b355466b8f",
+ "updated": "2026-12-22"
 }

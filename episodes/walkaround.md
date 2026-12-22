@@ -1,14 +1,14 @@
 # walkaround — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.45 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 9.45 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A historical dance archivist focused on 19th-century stage performance mechanics and rhythm.
 **Say it:** walkaround, walk-around, walk around, horay
 
-## Episode 1 · Meet walkaround · 9 min
+## Episode 1 · Meet walkaround · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: From Sacred Ring to Minstrel Stage
@@ -75,14 +75,10 @@ NARRATION: walkaround is variant of cakewalk: The cakewalk integrated into the w
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand from semicircle formation upon musical cue
-NARRATION: Execute Juba body-patting (clapping and slapping body in 2/4 or 4/4 time)
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: walkaround is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how 19th-century dancers adapted sacred slave rituals into the competitive stage walkaround.
@@ -90,218 +86,7 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic body percussion patterns in 2/4 time · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic body percussion patterns in 2/4 time.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A historical dance archivist focused on 19th-century stage performance mechanics and rhythm.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Clapping and slapping against the body ('patting Juba').
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
-NARRATION: Rhythm pattern: Fast dance beat in 2/4 or 4/4 accompanied by hand clapping and body slapping.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand from semicircle formation upon musical cue
-NARRATION: Step 2: Execute Juba body-patting (clapping and slapping body in 2/4 or 4/4 time)
-NARRATION: Footwork from the sources: Elaborate solo dance steps performed in 16-bar segments downstage.
-NARRATION: Drill: Practice hand clapping in fast 2/4 meter
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Advance downstage to center point of the semicircle
-NARRATION: Step 4: Perform elaborate solo dance steps for 16 bars
-NARRATION: Drill: Add thigh and torso slapping on alternating beats
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform Juba hand clapping and chest/lap patting while remaining seated in a semicircle. · For children: Circle Pass Solo: Children sit in a semicircle, patting knees to a fast beat; when called, a child runs to center to show their own 16-bar movement.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform Juba hand clapping and chest/lap patting while remaining seated in a semicircle. · For children: Circle Pass Solo: Children sit in a semicircle, patting knees to a fast beat; when called, a child runs to center to show their own 16-bar movement. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic body percussion patterns in 2/4 time.
-NARRATION: Functions as a stage finale for the first half of a minstrel show, leading into intermission.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Execute the spatial entry and 16-bar solo timing · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the spatial entry and 16-bar solo timing.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A historical dance archivist focused on 19th-century stage performance mechanics and rhythm.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Clapping and slapping against the body ('patting Juba').
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
-NARRATION: Rhythm pattern: Fast dance beat in 2/4 or 4/4 accompanied by hand clapping and body slapping.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Retreat back to semicircle while next soloist steps downstage
-NARRATION: Step 2: Break ranks with entire troupe to dance ensemble section
-NARRATION: Drill: Step downstage from semicircle formation on count
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Patting Juba: Clapping hands and slapping the body rhythmically in time with fast 2/4 or 4/4 music.
-NARRATION: Downstage Solo: Advancing to the focal point of the semicircle to execute 16 bars of elaborate steps.
-NARRATION: Drill: Maintain rhythmic speed through 16 bars of movement
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform Juba hand clapping and chest/lap patting while remaining seated in a semicircle. · For children: Circle Pass Solo: Children sit in a semicircle, patting knees to a fast beat; when called, a child runs to center to show their own 16-bar movement.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform Juba hand clapping and chest/lap patting while remaining seated in a semicircle. · For children: Circle Pass Solo: Children sit in a semicircle, patting knees to a fast beat; when called, a child runs to center to show their own 16-bar movement. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers begin seated in an opening semicircle, move downstage to the focal point for solos, and break ranks across the stage for the finale.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the spatial entry and 16-bar solo timing.
-NARRATION: Master Juba is referenced through the associated 'patting Juba' rhythm tradition.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Combine Juba patting with competitive stage solos · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine Juba patting with competitive stage solos.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A historical dance archivist focused on 19th-century stage performance mechanics and rhythm.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Clapping and slapping against the body ('patting Juba').
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
-NARRATION: Rhythm pattern: Fast dance beat in 2/4 or 4/4 accompanied by hand clapping and body slapping.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Retreat back to semicircle while next soloist steps downstage
-NARRATION: Step 2: Break ranks with entire troupe to dance ensemble section
-NARRATION: Drill: Perform complex footwork while maintaining call-and-response dynamics
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Patting Juba: Clapping hands and slapping the body rhythmically in time with fast 2/4 or 4/4 music.
-NARRATION: Downstage Solo: Advancing to the focal point of the semicircle to execute 16 bars of elaborate steps.
-NARRATION: Drill: Transition smoothly back to semicircle post-solo
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform Juba hand clapping and chest/lap patting while remaining seated in a semicircle. · For children: Circle Pass Solo: Children sit in a semicircle, patting knees to a fast beat; when called, a child runs to center to show their own 16-bar movement.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform Juba hand clapping and chest/lap patting while remaining seated in a semicircle. · For children: Circle Pass Solo: Children sit in a semicircle, patting knees to a fast beat; when called, a child runs to center to show their own 16-bar movement. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers begin seated in an opening semicircle, move downstage to the focal point for solos, and break ranks across the stage for the finale.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine Juba patting with competitive stage solos.
-NARRATION: Derived from West African religious ring traditions and plantation ring shouts; directly integrated with the cakewalk and influenced early tap and vernacular American stage dance.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

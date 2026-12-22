@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kathak-india",
  "name": "Kathak",
- "state": "active_ready",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -154,6 +154,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "kathak"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -162,53 +166,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "fI2uOMzJMu0",
-    "title": "Chaals Demonstration in Kathak for Beginners | Learn Kathak Online | Lesson 52/222",
-    "channel": "Kathak by Guru Pali Chandra",
-    "level": "beginner",
-    "pos": 8,
-    "neg": 0,
-    "ratio": 8.0,
-    "evidence": [
-     "Ma'am whatever anyone says, but one has to admit it that you are a great teacher. Your shishyas are great and lucky to have you as their guru. 🙏",
-     "Thank you so much mam",
-     "Mam you are a great teacher. A vry deep hearted thank you"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "kL_m-AnoC74",
-    "title": "Tatkaar (Footwork) Teental - Ekgun, Dugun and Chaugun | Kathak Basic Dance Steps | Lesson 16/222",
-    "channel": "Kathak by Guru Pali Chandra",
-    "level": "general",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "Thank You so much for this demonstration Gurumaa! I practised tatkaar today and realised that I need to practise a lot more to sink this in my muscle memory. I'",
-     "You are the.....................................................................................................................................................",
-     "Hello, Guru Pali, I am from Pakistan. Love this art and want to learn it too. I am trying my level best to learn it. But, I am a house wife and a mother of one "
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "UxqM-izkrzE",
-    "title": "How to do a Proper Kathak Namaskar |  Free Videos for beginners by Guru Pali Chandra | Lesson 3/222",
-    "channel": "Kathak by Guru Pali Chandra",
-    "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "I was thinking today to start with one of the Indian form of dances.. somehow I came across your channel and after the interpretation of your namaskar now I def",
-     "Ma'am you are the epitome of gracefulness. So beautiful! Thank you so much. I wasn't interested in dancing and infact never danced ever. I got interested after ",
-     "Thank you so much!  I am so glad I found you and I praise your generosity in teaching and sharing these lessons  with all those of us who love and want to learn"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "bharatanatyam",
    "odissi",
@@ -226,18 +183,6 @@
    "notable_figures": "Wajid Ali Shah (Nawab of Awadh), Kalkaprasad Maharaj (revivalist), Menaka (Leila Sokhey, who founded the Khandala school in 1938), and Puru Dadheech (who established the first university syllabus).",
    "regional_variants": "The four main gharanas are Jaipur (technical/fast), Lucknow (graceful/expressive), Banaras (story-focused), and Raigarh (a 20th-century synthesis). Regional folk variants include Bhavai in Gujarat and Rajasthan.",
    "lineage": "The tradition is an oral one, passed through generations of the Kathak-Misra community and other hereditary families. Modern lineages are traced back to the founders of the specific gharanas, such as Ishwari of the Lucknow tradition."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Uttaptti: Standing straight with feet in a 'V' shape, heels together, arms horizontal and bent at the elbow.",
-    "Tatkar: Basic rhythmic footwork striking the floor with the flat of the foot.",
-    "Thàth: Slow, graceful movements of the wrists, neck, and eyebrows to begin the pure dance.",
-    "Chakkar: Rapid spins performed on the heel of the foot.",
-    "Sam: The final beat of a composition where the dancer arrives at a static, statuesque pose."
-   ],
-   "rhythm": "Based on the 'tala' (rhythmic cycle), typically starting in Vilambit (slow) and progressing to Drut (fast).",
-   "formation": "Primarily a solo dance, though modern choreographies include group formations.",
-   "level_notes": "Beginners focus on 'tatkar' (footwork) for several minutes to build leg strength and clarity of sound from the bells."
   },
   "claims": [
    {
@@ -401,28 +346,6 @@
    ],
    "sound_description": "A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium."
   },
-  "movement_profile": {
-   "posture": "Vertical and straight-backed; legs are kept straight during footwork.",
-   "footwork": "Flat-footed strikes (tatkar), heel spins (chakkars), and variations using the toe or side of the foot.",
-   "arms_and_hands": "Fluid, circular movements starting from the wrist; use of mudras like 'arala' and 'pataka'.",
-   "hips_and_torso": "The torso remains largely static or moves with subtle, graceful bends; no heavy hip movement.",
-   "formation_and_space": "Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions).",
-   "partnering": "Usually solo; in duos, dancers may engage in 'jugalbandi' (rhythmic competition).",
-   "tempo_feel": "A gradual, mathematical acceleration from stillness to extreme velocity.",
-   "signature_moves": [
-    {
-     "name": "Chakkar",
-     "description": "A rapid spin on the heel, often performed in sets of 5, 9, or 15."
-    },
-    {
-     "name": "Tatkar",
-     "description": "The foundational footwork where the dancer produces distinct sounds from the ghungroo."
-    }
-   ],
-   "levels_and_jumps": "Primarily upright; includes occasional small jumps or 'utplavana' in specific gharanas.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Avoid excessive hip swaying or bending the knees deeply (unlike Bharatanatyam)."
-  },
   "episode_brief": {
    "title_hook": "The Mathematics of Motion",
    "logline": "Discover how ancient storytellers transformed into courtly virtuosos, mastering the art of a hundred spins and a thousand bell-strikes.",
@@ -434,42 +357,12 @@
     "A sequence of 27 rapid chakkars ending in a perfect 'sam' pose.",
     "The dancer recites 'bols' (padhant) before translating the sounds into movement."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Mastering the basic Tatkar",
-     "drills": [
-      "Standing in Uttaptti posture",
-      "Striking the flat foot to the 4-beat cycle (Ta-Thei-Thei-Tat)",
-      "Coordinating neck movements with foot strikes"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Introduction to Chakkars",
-     "drills": [
-      "Heel-based pivot drills",
-      "Single spin ending on the 'sam'",
-      "Hand-eye coordination during the turn"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Complex Abhinaya and Speed",
-     "drills": [
-      "Expressing a Thumri through facial gestures only",
-      "Executing a 'chakkarwala tukra' (multiple spins)",
-      "Jugalbandi (rhythmic dialogue) with the tabla"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The blur of a flared skirt during a spin",
     "Close-up of eyes and eyebrows moving in sync with music",
     "Dust rising from the floor during intense footwork",
     "The intricate knotting of the ghungroo strings"
    ],
-   "instructor_persona": "A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.",
    "music_cue": "A solo sarangi melody that suddenly breaks into a high-speed tabla 'teental' cycle."
   },
   "connections": [
@@ -487,30 +380,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance.",
-    "standing_version": "Slow-tempo 'Thàth' movements focusing on wrist and neck grace without rapid spins.",
-    "tempo_and_range": "Maintain Vilambit lay (slow tempo); limit foot strikes to gentle taps.",
-    "counts": "Simple 4-beat or 8-beat cycles.",
-    "avoid": [
-     "Chakkars (spins)",
-     "Rapid tatkar",
-     "Strenuous jumps"
-    ]
-   },
-   "children": {
-    "game_version": "A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat.",
-    "duration_minutes": "15",
-    "counts": "Onomatopoeic bols (e.g., 'Dig-dig-thei') to make rhythm fun.",
-    "avoid": [
-     "Heavy ghungroo (use fewer bells)",
-     "Complex Persian poetry",
-     "Long periods of static posture"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Nahid- A Portrait, 7 min, 2001.webm",
@@ -577,313 +446,24 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 15,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "UxqM-izkrzE",
-   "url": "https://www.youtube.com/watch?v=UxqM-izkrzE",
-   "title": "How to do a Proper Kathak Namaskar |  Free Videos for beginners by Guru Pali Chandra | Lesson 3/222",
-   "channel": "Kathak by Guru Pali Chandra",
-   "analysed_on": "2026-12-17",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "ta-thei-thei-tat / aa-thei-thei-tat",
-   "parts": [
-    {
-     "t": "0:03",
-     "seconds": 3,
-     "segment": "intro",
-     "note": "Introduction to the Namaskar"
-    },
-    {
-     "t": "0:29",
-     "seconds": 29,
-     "segment": "breakdown",
-     "note": "Step-by-step breakdown of the Namaskar"
-    },
-    {
-     "t": "2:05",
-     "seconds": 125,
-     "segment": "music_practice",
-     "note": "Practice with rhythmic syllables (bols)"
-    },
-    {
-     "t": "2:30",
-     "seconds": 150,
-     "segment": "context",
-     "note": "Explanation of the meaning and purpose of the Namaskar"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Namaskar",
-     "counts": "16",
-     "description": "A formal, structured greeting and opening movement in Kathak."
-    }
-   ],
-   "cues": [
-    "Heels together, toes apart",
-    "Body straight",
-    "Shoulders down and back",
-    "Look at your right",
-    "Open your hands",
-    "Chin up"
-   ],
-   "images": [
-    "Showered with the blessings of gods and goddesses above",
-    "Rooted to my tradition",
-    "I bear in my heart and my mind"
-   ],
-   "safety": [
-    "Keep your body straight"
-   ],
-   "teacher_style": "The teacher provides a structured, formal explanation of the dance's purpose and technique. She emphasizes the spiritual and mental aspects of the movements alongside the physical execution.",
-   "distinctive_method": "The teacher emphasizes the 'meaning' behind the syllables (bols) to enhance the dancer's focus and connection to the movement.",
-   "what_works": [
-    "The teacher breaks down the movement into clear, manageable segments.",
-    "She explains the purpose behind each movement, which helps with understanding."
-   ],
-   "what_hinders": [
-    "The video is a short excerpt, so it doesn't provide a full, comprehensive lesson."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in a neutral position and explains the importance of the Namaskar.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 29,
-     "end_s": 40,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the initial stance with heels together and toes apart.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 110,
-     "end_s": 120,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the transition from standing to kneeling.",
-     "viewpoint": "side",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 124,
-     "end_s": 130,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the hand gestures while kneeling.",
-     "viewpoint": "side",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 205,
-     "end_s": 215,
-     "topic": "movement",
-     "observation": "The teacher performs the Namaskar with rhythmic syllables.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 310,
-     "end_s": 320,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the full Namaskar sequence.",
-     "viewpoint": "side",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "fI2uOMzJMu0",
-   "url": "https://www.youtube.com/watch?v=fI2uOMzJMu0",
-   "title": "Chaals Demonstration in Kathak for Beginners | Learn Kathak Online | Lesson 52/222",
-   "channel": "Kathak by Guru Pali Chandra",
-   "analysed_on": "2026-11-22",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8 / 1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:03",
-     "seconds": 3,
-     "segment": "intro",
-     "note": "Teacher introduces footwork practice with students"
-    },
-    {
-     "t": "0:42",
-     "seconds": 42,
-     "segment": "breakdown",
-     "note": "Practicing footwork forward and back"
-    },
-    {
-     "t": "1:09",
-     "seconds": 69,
-     "segment": "breakdown",
-     "note": "Practicing hand movements of the chaal"
-    },
-    {
-     "t": "1:36",
-     "seconds": 96,
-     "segment": "layering",
-     "note": "Combining footwork and hand movements"
-    },
-    {
-     "t": "4:05",
-     "seconds": 245,
-     "segment": "mistakes",
-     "note": "Correcting student posture and energy for turns"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Footwork chaal",
-     "counts": "1-8",
-     "description": "Stepping and crossing footwork pattern"
-    },
-    {
-     "name": "Hand movements chaal",
-     "counts": "1-8",
-     "description": "Arm and hand placement coordinated with chaal"
-    },
-    {
-     "name": "Diagonal chaal with spin",
-     "counts": "1-8",
-     "description": "Diagonal step, toe point, and spin"
-    }
-   ],
-   "cues": [
-    "5, 6, 7, go",
-    "Step, cross, step, together",
-    "1, 2, 3, 4, 5, 6, 7, 8"
-   ],
-   "images": [
-    "It's almost like you have in ballet, you pull your partner towards you"
-   ],
-   "common_mistakes": [
-    "Incorrect energy and pull during turns"
-   ],
-   "safety": [
-    "Hold your core because your core is responsible to bring the balance in"
-   ],
-   "teacher_style": "The teacher demonstrates footwork and hand movements clearly with students in the background. She breaks down movements step by step and combines them progressively.",
-   "distinctive_method": "Breaking down chaal patterns into isolated footwork and hand movements before layering them together with music and posture corrections.",
-   "what_works": [
-    "Clear breakdown of footwork and hand movements separately before combining them",
-    "Visual demonstrations with assistant students"
-   ],
-   "what_hinders": [
-    "Fast transitions between variations without much pause"
-   ],
-   "evidence": [
-    {
-     "start_s": 15,
-     "end_s": 29,
-     "topic": "movement",
-     "observation": "Teacher and students demonstrating footwork steps stepping and crossing in place",
-     "viewpoint": "front mirror",
-     "cannot_infer": "exact weight distribution on floor",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 110,
-     "end_s": 125,
-     "topic": "movement",
-     "observation": "Teacher demonstrating upper body and hand movements facing front",
-     "viewpoint": "front mirror",
-     "cannot_infer": "exact muscle tension in arms",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "R5mhNH-syXU",
-   "url": "https://www.youtube.com/watch?v=R5mhNH-syXU",
-   "analysed_on": "2026-12-02",
-   "observation": {
-    "setting": "In a bright, spacious dance studio with white brick walls, large windows with black curtains, a dark floor, and an upright piano in the background.",
-    "dancers": "Five female dancers, mixed ages as visible, all performing as a group.",
-    "formation_and_space": "Group formation arranged in a staggered horizontal line across the studio floor, shifting between group unison and centered lead choreography.",
-    "posture": "Upright vertical torso with straight posture, relaxed arms, and soft knee bends during transitional movements.",
-    "footwork": "Barefoot stepping patterns involving light articulation of feet and quick turns on heels, precise foot placement not fully detailed due to wide framing.",
-    "arms_and_hands": "Arms held extended or curved gracefully at shoulder and head level with expressive wrists and soft hand gestures, hands often holding or adjusting sheer fabric veils.",
-    "hips_and_torso": "Fluid torso bends, graceful curves, and gentle hip sways accompanying arm gestures and spins.",
-    "partnering": "None, solo movement within a group formation.",
-    "levels_jumps_turns": "Frequent rapid full-body spins (pirouettes/chakkars), occasional lowering of levels to a semi-kneeling or crouched position, and brief graceful leaps.",
-    "costume_and_props": "Matching long flared skirts, cropped gold embellished tops, and sheer veils draped over the head and shoulders, with one central dancer wearing a full-length ornate embellished gold gown.",
-    "cannot_infer": "Exact foot articulation, ankle placement, and micro-weight shifts are obscured by wide camera angles and floor reflections.",
-    "music_heard": {
-     "instruments": [
-      "harmonium",
-      "tabla",
-      "sitar"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 20,
-      "end_s": 26,
-      "what": "Dancers sweep arms upward while arching the torso and stepping in a circular formation."
-     },
-     {
-      "start_s": 41,
-      "end_s": 46,
-      "what": "Rapid full-body pirouette performed with arms extended outward, causing skirts to flare."
-     },
-     {
-      "start_s": 109,
-      "end_s": 115,
-      "what": "Central dancer executes a continuous multi-rotation spin with arms sweeping across the chest."
-     },
-     {
-      "start_s": 150,
-      "end_s": 155,
-      "what": "Group gathers closely, lifting and waving their sheer veils overhead in unison."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Kathak): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 1,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/kathak-india.json"
  },
- "fingerprint": "24af18ef20ec1a0f",
- "updated": "2026-12-17"
+ "fingerprint": "6927b31eb92a87a1",
+ "updated": "2026-12-22"
 }

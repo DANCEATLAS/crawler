@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "moreska-croatia",
  "name": "Moreska",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "HR"
@@ -61,6 +61,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -81,19 +84,6 @@
    "notable_figures": "Key named dramaturgical figures include Bula (the captured maiden), Moro (the Black King), Osman (the White King), and Otmanović (the Black King's father). Stamp designer Dean Roksandić created the 2023 commemorative postage stamp featuring the dance.",
    "regional_variants": "In the town of Korčula, two societies perform the Moreška. Other villages on Korčula island preserve a variant sword dance tradition called the Kumpanija, performed on local saint feast days in Vela Luka, Blato, Čara, Pupnat, Smokvica, and Žrnovo.",
    "lineage": "The Moreška belongs to the broader European Moros y cristianos sword dance family, sharing roots with Catalan precedents like La Morisca de Gerri de la Sal and broader European and Spanish-influenced mock battle traditions."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Entry of Moro dragging the chained Bula",
-    "Spoken taunts and confrontation between Moro and Osman",
-    "Single combat duel between the Black King and White King",
-    "Group battle across seven dances with two swords per soldier",
-    "Encircling and defeat of the Black army",
-    "Release and rescue of Bula by Osman"
-   ],
-   "rhythm": "Varying rhythms across seven different dances",
-   "formation": "Two opposing lines/armies (Black and White) surrounding central narrative figures",
-   "level_notes": "Requires advanced physical coordination to strike two swords safely in rhythm with an opponent."
   },
   "claims": [
    {
@@ -169,24 +159,6 @@
    "reference_recordings": [],
    "sound_description": "A dramatic score structured in seven sections that shifts in tempo and rhythm to accompany dialogue taunts, solo duels, and intense double-sword clashing between two armies."
   },
-  "movement_profile": {
-   "posture": "Upright martial stance supporting double-sword manipulation",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Each dancer holds and strikes two swords throughout combat",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Two opposing groups (White vs Black) engaging in line clashes, encirclement, and narrative solos",
-   "partnering": "Paired mock-sword dueling between opposing soldiers and opposing kings",
-   "tempo_feel": "Escalating across seven distinct movement phases",
-   "signature_moves": [
-    {
-     "name": "Double-sword clash",
-     "description": "Rhythmic striking of two hand-held swords against an opponent's blades during mock combat."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "advanced",
-   "what_to_avoid": "Do not execute uncoordinated weapon strikes that risk injury during fast two-sword engagement."
-  },
   "episode_brief": {
    "title_hook": "Two Swords, Seven Battles: The Secret War of Korčula",
    "logline": "On an Adriatic island, native dancers wield two swords each in an explosive 17th-century mock battle over a captured maiden.",
@@ -198,39 +170,12 @@
     "The clash shifts through seven distinct dance sections of escalating speed.",
     "The Black army is surrounded and disarmed, and Osman rescues the Bula."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master dramatic stance and non-contact sword position",
-     "drills": [
-      "Practice dual grip posture with prop swords",
-      "Rhythmic side-to-side stepping in opposed lines"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Synchronize basic two-blade striking patterns with a partner",
-     "drills": [
-      "Slow alternating sword clashes on count",
-      "Four-wall movement in parallel battle lines"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform the seven-dance dynamic sequence at full tempo",
-     "drills": [
-      "Full-speed dual sword striking sequence",
-      "Group encirclement and surrender staging"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Veiled maiden in silver chains",
     "Red-clad White King clashing blades against the Black King",
     "Sparks from two hand-held swords striking in unison",
     "Open-air stone square surrounded by Adriatic architecture"
    ],
-   "instructor_persona": "A native Korčula veteran dancer proud of family heritage, carrying rigorous martial discipline and command.",
    "music_cue": "A rhythmic orchestral/brass fanfared sequence accelerating as double-blade impacts sound in tempo."
   },
   "connections": [
@@ -248,65 +193,30 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "5",
-    "counts": "not derivable yet",
-    "avoid": [
-     "not derivable yet"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-16T05:11:17Z",
   "qc_score": 9.7
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 10,
-  "of": 15,
+  "standard": "AR-2",
+  "have": 5,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 7,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/moreska-croatia.json"
  },
- "fingerprint": "a723724a040a8267",
- "updated": "2026-12-16"
+ "fingerprint": "add90065a0837785",
+ "updated": "2026-12-22"
 }

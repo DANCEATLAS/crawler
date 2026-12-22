@@ -53,8 +53,7 @@
     "youtube_id": "wRqstpVghMM",
     "role": "hero",
     "title": "Tamzara Թամզարա Тамзара",
-    "channel": "Tomzara",
-    "viral_score": 0
+    "channel": "Tomzara"
    }
   ],
   "tier": "content_ready",
@@ -107,10 +106,13 @@
     "title": "Tamzara - Teaching video | Թամզարա - Ուսուցողական հոլովակ",
     "channel": "KARIN Folk Dance and Song Group",
     "level": "general",
-    "pos": 0,
-    "neg": 1,
-    "ratio": 0.5,
-    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "uZCeaJM2QFY",
+    "title": "Թանգարանային գիշեր/Ազգային պարի բաց դաս- «Արեգ» խումբ-Թամզարա",
+    "channel": "Areg Folk Dance Troupe",
+    "level": "general",
     "lesson_status": "candidate"
    },
    {
@@ -118,10 +120,6 @@
     "title": "Tamzara, Armenian Folk Dance Video Tutorial with the Arax Dancers",
     "channel": "Arax Fresno",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -149,14 +147,10 @@
    "lineage": "Tamzara shares cultural and stylistic ties with broader Anatolian, Balkan, and Caucasian line dance traditions. It sits alongside traditional line dances such as Kochari, Yalli, Khigga, Syrtos, and Kalamatianos, representing a shared regional heritage of interlocking circle and line formations driven by complex asymmetric meters."
   },
   "teaching": {
-   "basic_steps": [
-    "Interlock pinkie fingers with adjacent dancers to form a continuous line or circle.",
-    "Step laterally to the 9/8 meter, accentuating the final two beats of each measure.",
-    "In partner variant: stand shoulder-to-shoulder, wrap arms around partner waists, and step in unison facing forward."
-   ],
    "rhythm": "9/8 meter with two accented beats at the end of each measure",
    "formation": "Line dance or circle dance with interlocked pinkies; alternatively small groups (one man, 1-2 women) shoulder-to-shoulder with arms at waists",
-   "level_notes": "Beginners should focus on maintaining the pinkie connection and recognizing the two accented beats at the end of the 9/8 measure."
+   "level_notes": "Beginners should focus on maintaining the pinkie connection and recognizing the two accented beats at the end of the 9/8 measure.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -273,32 +267,6 @@
     "Showcase the alternate shoulder-to-shoulder waist-hold variant.",
     "Highlight the UNESCO-inscribed Azerbaijani Yalli variant from the Sharur region of Nakhchivan."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1",
-     "goal": "Master the Pinkie Hold and Line Alignment",
-     "drills": [
-      "Practice linking pinkies securely without tension.",
-      "Maintain side-by-side line alignment while walking to a basic pulse."
-     ]
-    },
-    {
-     "level": "Level 2",
-     "goal": "Internalize the 9/8 Accents",
-     "drills": [
-      "Clap the 9/8 meter, accentuating the final two beats of the measure.",
-      "Step in place, emphasizing the two accented end beats with foot taps."
-     ]
-    },
-    {
-     "level": "Level 3",
-     "goal": "Full Line and Partner Execution",
-     "drills": [
-      "Combine pinkie hold line movement with full 9/8 step timing.",
-      "Execute the shoulder-to-shoulder waist hold variant in trios."
-     ]
-    }
-   ],
    "visual_motifs": [
     "Close-up of interlocked pinkie fingers holding a dance line.",
     "Shimmering traditional golden jewelry worn during performance.",
@@ -347,7 +315,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 13,
   "of": 15,
   "missing": [
@@ -362,6 +330,7 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -666,6 +635,6 @@
   "polished": false,
   "file": "episodes/tamzara.json"
  },
- "fingerprint": "017f371b76255cf5",
- "updated": "2026-12-21"
+ "fingerprint": "66b44a2bc5beb86f",
+ "updated": "2026-12-22"
 }

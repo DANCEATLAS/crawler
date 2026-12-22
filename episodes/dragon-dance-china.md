@@ -1,6 +1,6 @@
 # Dragon Dance — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures; lineage; two or more connections
 
@@ -8,7 +8,7 @@
 **Instructor:** An energetic team captain emphasizing unity, precise timing, and athletic coordination.
 **Say it:** Dragon Dance, Wu long, Long dance, Loong dance, Liang liong
 
-## Episode 1 · Meet Dragon Dance · 9 min
+## Episode 1 · Meet Dragon Dance · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Awakening the Serpentine Spirit
@@ -74,14 +74,10 @@ ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Grasp pole firmly at chest height with both hands
-NARRATION: Swing pole left and right in rhythmic coordination with adjacent team members
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Dragon Dance is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how teams of dancers bring massive dragon puppets to life through synchronized wave mechanics and dynamic percussive rhythms.
@@ -89,219 +85,7 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master synchronized single-pole wave timing in a 3-person line · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master synchronized single-pole wave timing in a 3-person line.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic team captain emphasizing unity, precise timing, and athletic coordination.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, active athletic stance maintaining pole height control
-NARRATION: Two-handed grip on control poles, swinging in succession to produce continuous waves
-NARRATION: Dynamic side-to-side torso swinging aligned with pole section movements
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Continuous driving percussive rhythm matching head undulations and pattern cues.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Grasp pole firmly at chest height with both hands
-NARRATION: Step 2: Swing pole left and right in rhythmic coordination with adjacent team members
-NARRATION: Footwork from the sources: Running, leaping, and coordinated stepping to maneuver pole formations
-NARRATION: Drill: Practice rhythmic side-to-side pole swinging matching a simple drum tempo
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Follow lead pearl performer along an undulating path while maintaining uniform distance
-NARRATION: Step 4: Execute synchronized leaps over lower body sections during spiral movements
-NARRATION: Drill: Stagger swing timing by one beat per person to form a continuous wave
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walk forward in single file while maintaining consistent wave height
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid out-of-sync pole movements that break the smooth wave pattern or cause pole tangling.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths.
-MUSIC: silence
-OPTIONS: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master synchronized single-pole wave timing in a 3-person line.
-NARRATION: The dragon dance is performed during major festive celebrations, most notably Chinese New Year and the Lantern Festival, as well as business openings and auspicious gatherings.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Execute turning and coiling formations as a team · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute turning and coiling formations as a team.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic team captain emphasizing unity, precise timing, and athletic coordination.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, active athletic stance maintaining pole height control
-NARRATION: Two-handed grip on control poles, swinging in succession to produce continuous waves
-NARRATION: Dynamic side-to-side torso swinging aligned with pole section movements
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Continuous driving percussive rhythm matching head undulations and pattern cues.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Grasp pole firmly at chest height with both hands
-NARRATION: Step 2: Swing pole left and right in rhythmic coordination with adjacent team members
-NARRATION: Drill: Follow a lead pearl carrier in circular S-curve pathways
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Follow lead pearl performer along an undulating path while maintaining uniform distance
-NARRATION: Step 4: Execute synchronized leaps over lower body sections during spiral movements
-NARRATION: Dragon Chasing the Pearl: The lead dragon head follows the motion of a spherical pearl object held on a pole.
-NARRATION: Cloud Cave: A choreographed pattern forming circular and looping pathways.
-NARRATION: Drill: Practice tightening into a spiral Whirlpool formation without dropping pole height
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid out-of-sync pole movements that break the smooth wave pattern or cause pole tangling.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths.
-MUSIC: silence
-OPTIONS: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Serpentine single file following a lead pearl, traveling in straight lines, loops, spirals, and circles
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute turning and coiling formations as a team.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform jumping section-crossovers and elevated maneuvers · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform jumping section-crossovers and elevated maneuvers.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: An energetic team captain emphasizing unity, precise timing, and athletic coordination.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Upright, active athletic stance maintaining pole height control
-NARRATION: Two-handed grip on control poles, swinging in succession to produce continuous waves
-NARRATION: Dynamic side-to-side torso swinging aligned with pole section movements
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Rhythm pattern: Continuous driving percussive rhythm matching head undulations and pattern cues.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Follow lead pearl performer along an undulating path while maintaining uniform distance
-NARRATION: Step 2: Execute synchronized leaps over lower body sections during spiral movements
-NARRATION: Drill: Time low section dips with adjacent dancers jumping over body poles
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Whirlpool: A spiral maneuver where the dragon body twists inward on itself.
-NARRATION: Dragon Encircling the Pillar: A coiled vertical or central formation wrapping around a point.
-NARRATION: Drill: Practice rapid corkscrew rotation tricks while maintaining full dragon speed
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid out-of-sync pole movements that break the smooth wave pattern or cause pole tangling.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths.
-MUSIC: silence
-OPTIONS: Seated or supported option: Performers hold individual handheld ribbons or mini-poles, moving hands side-to-side in a coordinated seated wave rhythm. · For children: A game where children hold a long lightweight fabric banner with poles, taking turns as the 'pearl leader' leading the group through obstacle paths. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Serpentine single file following a lead pearl, traveling in straight lines, loops, spirals, and circles
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform jumping section-crossovers and elevated maneuvers.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 

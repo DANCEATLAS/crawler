@@ -4,6 +4,7 @@
  "name": "Batuque (Cape Verde)",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "batuque",
  "countries": [
   "CV"
  ],
@@ -135,10 +136,6 @@
     "title": "Passo a passo de como dançar o batuque (cutorno)🇨🇻",
     "channel": "Nilde Varela",
     "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
     "lesson_status": "candidate"
    }
   ],
@@ -414,7 +411,7 @@
   "qc_score": 10.0
  },
  "readiness": {
-  "standard": "AR-1",
+  "standard": "AR-2",
   "have": 12,
   "of": 15,
   "missing": [
@@ -428,7 +425,7 @@
    },
    {
     "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
+    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "ritual_context": true
@@ -442,6 +439,6 @@
   "polished": false,
   "file": "episodes/batuque-cape-verde.json"
  },
- "fingerprint": "da1164dc70fe92dc",
- "updated": "2026-12-08"
+ "fingerprint": "a0b150de75297a48",
+ "updated": "2026-12-22"
 }

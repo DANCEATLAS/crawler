@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "walkaround",
  "name": "walkaround",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -107,6 +107,9 @@
   "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "historical",
+  "teaching_held": {
+   "why": "unread"
+  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -128,19 +131,6 @@
    "notable_figures": "Master Juba is referenced through the associated 'patting Juba' rhythm tradition. Daniel Decatur Emmett wrote 'Dixie', the most famous walkaround song.",
    "regional_variants": "technique not described in sources",
    "lineage": "Derived from West African religious ring traditions and plantation ring shouts; directly integrated with the cakewalk and influenced early tap and vernacular American stage dance."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Stand from semicircle formation upon musical cue",
-    "Execute Juba body-patting (clapping and slapping body in 2/4 or 4/4 time)",
-    "Advance downstage to center point of the semicircle",
-    "Perform elaborate solo dance steps for 16 bars",
-    "Retreat back to semicircle while next soloist steps downstage",
-    "Break ranks with entire troupe to dance ensemble section"
-   ],
-   "rhythm": "Fast 2/4 or 4/4 time",
-   "formation": "Semicircle with downstage center solo space",
-   "level_notes": "Requires strong rhythmic coordination for Juba body patting and improvisational stage movement for solo center display."
   },
   "claims": [
    {
@@ -241,28 +231,6 @@
    ],
    "sound_description": "A fast, driving 2/4 or 4/4 tempo defined by energetic body percussion, clapping, and theatrical stage song arrangements."
   },
-  "movement_profile": {
-   "posture": "technique not described in sources",
-   "footwork": "Elaborate solo dance steps performed in 16-bar segments downstage.",
-   "arms_and_hands": "Clapping and slapping against the body ('patting Juba').",
-   "hips_and_torso": "technique not described in sources",
-   "formation_and_space": "Dancers begin seated in an opening semicircle, move downstage to the focal point for solos, and break ranks across the stage for the finale.",
-   "partnering": "Solo performers or partnered couples taking turns in the center.",
-   "tempo_feel": "Fast and driving.",
-   "signature_moves": [
-    {
-     "name": "Patting Juba",
-     "description": "Clapping hands and slapping the body rhythmically in time with fast 2/4 or 4/4 music."
-    },
-    {
-     "name": "Downstage Solo",
-     "description": "Advancing to the focal point of the semicircle to execute 16 bars of elaborate steps."
-    }
-   ],
-   "levels_and_jumps": "technique not described in sources",
-   "difficulty": "intermediate",
-   "what_to_avoid": "technique not described in sources"
-  },
   "episode_brief": {
    "title_hook": "From Sacred Ring to Minstrel Stage",
    "logline": "Explore how 19th-century dancers adapted sacred slave rituals into the competitive stage walkaround.",
@@ -273,38 +241,11 @@
     "Rotation of couples and soloists competing in the center focal point",
     "Troupe breaks ranks into full ensemble movement for the intermission transition"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master basic body percussion patterns in 2/4 time",
-     "drills": [
-      "Practice hand clapping in fast 2/4 meter",
-      "Add thigh and torso slapping on alternating beats"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Execute the spatial entry and 16-bar solo timing",
-     "drills": [
-      "Step downstage from semicircle formation on count",
-      "Maintain rhythmic speed through 16 bars of movement"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Combine Juba patting with competitive stage solos",
-     "drills": [
-      "Perform complex footwork while maintaining call-and-response dynamics",
-      "Transition smoothly back to semicircle post-solo"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Semicircle stage layout",
     "Body slap hand contact",
     "Center-stage spotlight downstage"
    ],
-   "instructor_persona": "A historical dance archivist focused on 19th-century stage performance mechanics and rhythm.",
    "music_cue": "Fast 2/4 tune featuring heavy body patting percussion and minstrel stage instrumentation."
   },
   "connections": [
@@ -322,64 +263,24 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "historical",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform Juba hand clapping and chest/lap patting while remaining seated in a semicircle.",
-    "standing_version": "Stand in place from the semicircle to execute gentle body patting without downstage solo travel.",
-    "tempo_and_range": "Reduce tempo from fast 2/4 to a moderate beat; limit arm reach during body patting.",
-    "counts": "Keep body patting on steady 1-2 counts.",
-    "avoid": [
-     "Rapid solo travels downstage",
-     "Sudden direction changes"
-    ]
-   },
-   "children": {
-    "game_version": "Circle Pass Solo: Children sit in a semicircle, patting knees to a fast beat; when called, a child runs to center to show their own 16-bar movement.",
-    "duration_minutes": "15",
-    "counts": "Count out 16 beats for each center solo turn.",
-    "avoid": [
-     "Complex drag costuming",
-     "Overly high-impact jumps during solo time"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-23T21:59:26Z",
   "qc_score": 9.45
  },
  "readiness": {
-  "standard": "AR-1",
-  "have": 11,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 5,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/walkaround.json"
  },
- "fingerprint": "188c423f9ccdebfb",
- "updated": "2026-11-24"
+ "fingerprint": "4e639e39d14de453",
+ "updated": "2026-12-22"
 }
