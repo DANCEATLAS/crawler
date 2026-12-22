@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Establish heel-weighted posture with bent knees.",
+          "source": "https://archive.org/details/ERIC_ED390786"
+        },
+        {
+          "description": "Perform pelvic isolation and spinal rippling.",
+          "source": "https://archive.org/details/ERIC_ED390786"
+        },
+        {
+          "description": "Execute travelling pivot steps and wheeling paddle turns.",
+          "source": "https://archive.org/details/ERIC_ED390786"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "technique not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Inches along the ground; features travelling side-to-side pivots (similar to a ball-change) and paddle turns.",
+      "formation_and_space": "Circular formation moving counterclockwise around central drummers.",
+      "hips_and_torso": "Isolation of the pelvis and continuous rippling of the spine.",
+      "levels_and_jumps": "Stays grounded close to the earth with weight back on heels; no jumps described in sources.",
+      "partnering": "Solo dancing within a circular group formation; during possession (myal), dancers may interact under spiritual direction.",
+      "posture": "Slightly bent knees with body weight kept toward the heel rather than the ball of the foot; spine remains flexible for rippling movements, tilted forward from the waist while maintaining weight on heels.",
+      "signature_moves": [
+        {
+          "description": "A continuous paddle turn executed while traveling within the circular formation.",
+          "name": "wheeling"
+        },
+        {
+          "description": "A travelling step similar to a ball-change that moves the dancer side to side.",
+          "name": "pivot"
+        }
+      ],
+      "tempo_feel": "Starts slow and syncopated, gradually accelerating over time to drive trance state.",
+      "what_to_avoid": "Avoid shifting body weight forward onto the balls of the feet or holding a stiff 'long back'."
+    },
+    "music_profile": {
+      "instruments": [
+        "kbandu drum",
+        "playin cyas drum",
+        "shakas",
+        "graters",
+        "catta sticks"
+      ],
+      "meter": "Polyrhythmic",
+      "mood_keywords": [
+        "sacred",
+        "extatic",
+        "polyrhythmic",
+        "ancestral",
+        "transcendent"
+      ],
+      "musical_form": "Call-and-response spirit-summoning ritual structure starting slow and syncopated, accelerating to intense extatic climax.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Accelerating syncopated polyrhythms featuring drum beats, catta stick strikes, and grater patterns.",
+      "sound_description": "A dense polyrhythmic texture led by deep kbandu drum tones and sharp catta stick tapping, punctuated by metallic grater scraping and shakas, accompanied by chanting in Kikongo and Jamaican Creole.",
+      "tempo_bpm": "technique not described in sources",
+      "vocal_style": "Chanting and singing featuring Kikongo (country) terms and Jamaican Creole (bailo)."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain slightly bent knees with body weight kept toward the heels.",
+        "Execute pelvic isolations and gentle spinal rippling.",
+        "Perform side-to-side travelling pivot steps (similar to a ball-change).",
+        "Execute wheeling (paddle turns) while moving in a counterclockwise circle around drummers."
+      ],
+      "formation": "Counterclockwise circle moving around central seated drummers.",
+      "level_notes": "Requires strong body isolation, relaxed spine flexibility, and clear control of weight shifting to the heels.",
+      "rhythm": "Polyrhythmic drumming featuring accelerating syncopated beat patterns."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5f71488d41b837b504f1852b2d2a0bb824e4ede31c6d1ea1fea4f127d24aaf8b",
+  "fingerprint": "37ba8bac6d0a9dee868c8c7bbf621fb1db51f1cd8eb2b42657b583c4c24ed148",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +89,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +105,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific arm and hand gestures accompany Kumina circular movement during non-trance ritual dancing? Evidence needed: Video field recordings of Kumina ceremonies in St. Thomas parish."
     ]
   },
   "id": "atlas:kumina",
@@ -45,8 +117,18 @@
   ],
   "music_options": [],
   "name": "Kumina",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "406427e3045e84d1",
+      "next_evidence": "Video field recordings of Kumina ceremonies in St. Thomas parish.",
+      "question": "What specific arm and hand gestures accompany Kumina circular movement during non-trance ritual dancing?",
+      "source": "https://en.wikipedia.org/wiki/Kumina",
+      "status": "candidate_unreviewed",
+      "why_needed": "Arm technique is not described in available texts, which is necessary for complete interactive movement instruction."
+    }
+  ],
+  "research_file": "research_results/kumina.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +138,12 @@
     "session_modes": []
   },
   "slug": "kumina",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kumina",
+    "https://www.wikidata.org/wiki/Q2425480",
+    "https://fr.wikipedia.org/wiki/Kumina",
+    "https://archive.org/details/ERIC_ED390786"
+  ],
   "state": "teaching_withheld",
   "video_evidence": []
 }

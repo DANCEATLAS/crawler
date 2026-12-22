@@ -381,20 +381,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -408,8 +400,74 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "JHqS1bOOLVc",
+   "url": "https://www.youtube.com/watch?v=JHqS1bOOLVc",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "A large, indoor hall with a wooden floor, likely a community dance event.",
+    "dancers": "A group of adult men and women, dancing in couples.",
+    "formation_and_space": "The dancers are arranged in a large circle, forming a square dance formation.",
+    "posture": "Upright, relaxed, and natural.",
+    "footwork": "The dancers perform a walking step, moving in time with the music. The specific footwork is difficult to see due to the camera angle and distance.",
+    "arms_and_hands": "The dancers hold hands in a circle, and in couples, they use various holds such as the promenade hold and the swing hold.",
+    "hips_and_torso": "The dancers' torsos are generally upright, with some movement during the swings.",
+    "partnering": "The dancers are in couples, with frequent changes of partners as directed by the caller.",
+    "levels_jumps_turns": "The dancers perform turns and swings, with no jumps or floor work.",
+    "costume_and_props": "Casual, everyday clothing.",
+    "cannot_infer": "The specific footwork is difficult to see due to the camera angle and distance.",
+    "music_heard": {
+     "instruments": [
+      "fiddle",
+      "guitar",
+      "banjo"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The dancers join hands in a circle and move to the left."
+     },
+     {
+      "start_s": 18,
+      "end_s": 25,
+      "what": "The dancers swing their partners."
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "The ladies move into the center and back out."
+     },
+     {
+      "start_s": 113,
+      "end_s": 118,
+      "what": "The dancers perform the 'Rip and Snort' variation, where they move through the center of the circle."
+     },
+     {
+      "start_s": 150,
+      "end_s": 155,
+      "what": "The dancers form a 'Texas Star' formation."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -419,6 +477,6 @@
   "polished": false,
   "file": "episodes/square-dance.json"
  },
- "fingerprint": "348f566bfd809f9b",
+ "fingerprint": "741c090e2d1220a1",
  "updated": "2026-12-22"
 }

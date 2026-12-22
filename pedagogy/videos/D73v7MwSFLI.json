@@ -1,0 +1,92 @@
+{
+ "youtube_id": "D73v7MwSFLI",
+ "slug": "niiko",
+ "dance": "Niiko",
+ "title": "🎶 Niiko Dance Live 💃 | Learn, Dance & Celebrate 💫 #Niiko #SomaliCulture #LiveDance",
+ "channel": " raaxo beauty 93",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-22T19:00:20Z",
+ "url": "https://www.youtube.com/watch?v=D73v7MwSFLI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The creator performs the dance continuously to music without speaking or breaking down steps. The video serves as a live demonstration and performance rather than a verbal tutorial.",
+  "language": "und",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Performer dances to music sitting on a couch wearing headphones and a patterned head covering."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear side-angle view of the movement"
+   ],
+   "what_hinders": [
+    "No spoken breakdown or explanation",
+    "No instruction or counts given"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "Performer sits on a couch and moves hips and torso rhythmically while wearing headphones.",
+    "viewpoint": "side",
+    "cannot_infer": "exact footwork or weight distribution due to sitting position",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Silent performance-style demonstration where the dancer dances continuously without verbal instruction."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-22T19:09:23Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a performance of a dance, not a tutorial. The dancer is seated throughout, and the camera angle is fixed, so the full body and footwork are not visible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

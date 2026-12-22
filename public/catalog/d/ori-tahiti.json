@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ori-tahiti",
  "name": "Ori Tahiti",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PF"
@@ -12,7 +12,9 @@
   "name": "Ori Tahiti",
   "country": "French Polynesia",
   "country_code": "PF",
+  "flag_emoji": "🇵🇫",
   "region": "Tahiti",
+  "family": "ritual-sacred",
   "era": "Pre-European antiquity to present",
   "tagline": "The umbrella of all traditional Tahitian dance.",
   "profile": "Ori Tahiti ('Tahitian dance') is the umbrella term for the dance traditions of Tahiti and the Society Islands (Bora Bora, Moorea, Raiatea, Tahaa, Huahine). It unites five forms - oteea, aparima, hivinau, paoa and the recitative pataautau - characterized by a divided body (legs mark the percussion rhythm; arms/torso narrate a cultural theme), Tahitian-language song, percussion (toere, pahu) and plant-fiber costumes. Troupes (pupu ori) perform at the Heiva i Tahiti festival - founded in 1881 as 'Tiurai' and renamed Heiva in 1985 - functioning as social cohesion and identity transmission (culture.gouv.fr; Tahiti Tourisme).",
@@ -30,8 +32,12 @@
   ],
   "sources": [
    "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/Le-Ori-pratique-artistique-sociale-et-culturelle-de-Tahiti-et-des-iles-de-la-Societe",
-   "https://fr.wikipedia.org/wiki/%E2%80%99Ori_tahiti"
+   "https://fr.wikipedia.org/wiki/%E2%80%99Ori_tahiti",
+   "https://en.wikipedia.org/wiki/Tamure",
+   "https://www.wikidata.org/wiki/Q56871038",
+   "https://fr.wikipedia.org/wiki/’Ori_tahiti"
   ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tamure",
   "wikidata_qid": "Q56871038",
   "unesco": false,
   "hero_video_youtube_id": "hL4A4iKIXqk",
@@ -42,6 +48,29 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.25,
+  "last_researched_at": "2026-12-22T18:27:46Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Ori Tahiti is an artistic, social, and cultural practice deeply anchored in Tahiti and the Society Islands. As the most widely practiced dance form in the Polynesian ensemble, it encapsulates traditional dance, music, oratory, songs, and plant-fiber costumes. The term translates literally to Tahitian dance, binding performers to their island soil through physical expression. \n\nStructurally, the dance relies on a fundamental body dissociation. The lower body—specifically the feet and hips—marks the percussive rhythm through flexible leg play and alternating knee flexions, while the upper body narrates cultural themes, myths, and historical events through intricate hand gestures and facial expressions. This dual system separates masculine and feminine styles: women maintain back alignment and posture while activating pelvic mobility and delicate finger undulations, whereas men emphasize physical strength, combativeness, open postures, and robust knee-shaking known as pāʻoti.\n\nHistorically, the practice dates back millennia, tracing its linguistic roots to the proto-Polynesian word koli. European navigators such as James Cook and John Webber documented its ubiquity in the eighteenth century. Although outlawed or suppressed by missionaries due to its expressive nature, the tradition persisted. In the twentieth century, popular iterations like the tāmūrē emerged, propelled by post-WWII recordings and compositions. On October 26, 2017, Ori Tahiti was officially inscribed into France's national inventory of intangible cultural heritage.\n\nPerformances are organized around structured themes, ranging from historical oral narratives and praises of natural sites to contemporary abstract concepts. Accompanied by traditional instruments and Tahitian-language singing, troupes rehearse rigorously to execute synchronized group choreography. The increasing tempo of the musical accompaniment pushes dancers to their physical limits, creating a high-energy display of endurance and cultural pride.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Te_K%C5%8Drero_M%C4%81ori_dance_group_%287374413142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Te_K%C5%8Drero_M%C4%81ori_dance_group_%287374413142%29.jpg/1280px-Te_K%C5%8Drero_M%C4%81ori_dance_group_%287374413142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Akos Kokai / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATe_K%C5%8Drero_M%C4%81ori_dance_group_%287374413142%29.jpg",
+    "description": "Performing traditional dance at Punanga Nui Market."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
+  "teaching_held": {
+   "why": "family"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -54,6 +83,136 @@
    "hula"
   ]
  },
- "fingerprint": "2ee9a857cd65a1c4",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The word 'ori derives from proto-Polynesian koli, meaning to dance or rejoice, dating back approximately 3,000 years. Early European navigators including James Cook and John Webber documented its prominence in the eighteenth century. Predecessors like the 'upa'upa were outlawed by missionaries, but the tradition endured and evolved, eventually leading to post-WWII popular adaptations like the tāmūrē. On October 26, 2017, Ori Tahiti was formally added to France's national inventory of intangible cultural heritage.",
+   "how_it_is_danced": "Ori Tahiti is characterized by bodily dissociation where the lower body marks percussion rhythms and the upper body tells a story. Women keep their feet flat and use alternating knee flexions to drive round-and-round hip rotations (fa'arapu), accompanied by fluid arm and hand undulations. Men exhibit strength and combativeness through open postures, jumps, strikes, and knee-shaking (pāʻoti), with the tempo continuously increasing until only the fittest dancers keep pace.",
+   "music_and_instruments": "Performances feature traditional instruments and Tahitian-language singing (hīmene), alongside traditional oratory (ōrero). Post-WWII compositions, such as those by soldier Louis Martin, introduced popular playful rhythms like the tāmūrē. The musical tempo continuously increases throughout the performance, challenging the endurance of the dancers.",
+   "costume_and_setting": "Dancers wear traditional plant-fiber costumes known as more, which are crafted from the bark fibers of the pūrau (hibiscus). These natural garments highlight and accentuate the rapid movements of the hips and knees during group performances.",
+   "occasions_and_meaning": "Ori Tahiti serves as a collective expression for community events, historical commemorations, and cultural transmission. Choreographies are built around themes that recount oral legends, praise natural sites, or explore contemporary societal ideas, reinforcing the bond between the Polynesian people and their environment.",
+   "notable_figures": "Louis Martin (Tāmūrē Martin), James Cook, John Webber, William Ellis, Patrick O'Reilly, Jane Freeman Moulin.",
+   "regional_variants": "The dance spans Tahiti and the Society Islands, with variants like the Cook Islands style featuring side-to-side hip movements rather than Tahitian round-and-round rotations. The tāmūrē functions as a popular, playful variation of the core tradition.",
+   "lineage": "Directly descended from ancient Polynesian traditions rooted in the proto-Polynesian root koli, with contemporary practices categorized into five traditional genres: ōte'a, 'aparima, hivināu, pā'ō'ā, and pāta'uta'u."
+  },
+  "claims": [
+   {
+    "text": "The tāmūrē, or tamouré as popularized in many 1960s recordings, is a dance from Tahiti and the Cook Islands.",
+    "source": "https://en.wikipedia.org/wiki/Tamure"
+   },
+   {
+    "text": "The boys shake their knees (as scissors, from there the use of the word pāʻoti for this movement), and the girls shake their hips.",
+    "source": "https://en.wikipedia.org/wiki/Tamure"
+   },
+   {
+    "text": "The real name of the dance is ʻori Tahiti (Tahitian dance).",
+    "source": "https://en.wikipedia.org/wiki/Tamure"
+   },
+   {
+    "text": "Le terme 'ori tahiti se traduit littéralement par danse tahitienne.",
+    "source": "https://fr.wikipedia.org/wiki/’Ori_tahiti"
+   },
+   {
+    "text": "Cette pratique regroupe les modes d'expression culturels les plus forts et les plus vifs de danse traditionnelle.",
+    "source": "https://fr.wikipedia.org/wiki/’Ori_tahiti"
+   },
+   {
+    "text": "Les mouvements des hommes diffèrent de ceux des femmes, laissant apparaître deux styles chorégraphiques bien distincts.",
+    "source": "https://fr.wikipedia.org/wiki/’Ori_tahiti"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Te Kōrero Māori dance group (7374413142).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Te_K%C5%8Drero_M%C4%81ori_dance_group_%287374413142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Te_K%C5%8Drero_M%C4%81ori_dance_group_%287374413142%29.jpg/1280px-Te_K%C5%8Drero_M%C4%81ori_dance_group_%287374413142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Akos Kokai",
+    "description": "Performing traditional dance at Punanga Nui Market.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATe_K%C5%8Drero_M%C4%81ori_dance_group_%287374413142%29.jpg",
+    "attribution": "Akos Kokai / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific tempo BPM numbers",
+   "Detailed musical notation",
+   "Exact count structures for learning units"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "traditional instruments"
+   ],
+   "vocal_style": "Tahitian-language song hīmene ōrero",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "energetic",
+    "playful",
+    "ludic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "1960s tamouré recordings",
+     "artist": "Various"
+    }
+   ],
+   "sound_description": "Traditional Tahitian singing and percussion instruments drive an accelerating rhythm that pushes performers to their physical limits."
+  },
+  "episode_brief": {
+   "title_hook": "The Accelerating Pulse of Ori Tahiti",
+   "logline": "Explore the traditional Tahitian dance where lower-body percussion drives an accelerating rhythm and storytelling upper limbs.",
+   "beats": [
+    "Introduction to island roots and proto-Polynesian origins",
+    "Examining the dual body: lower-body percussion and upper-body storytelling",
+    "The men's vigorous knee-shaking and the women's hip rotations",
+    "The accelerating musical tempo pushing dancers to their limits",
+    "The legacy of the tamure and its French intangible heritage inscription"
+   ],
+   "visual_motifs": [
+    "Plant-fiber grass skirt (more)",
+    "Accelerating foot and knee movements",
+    "Fluid hand gestures narrating a legend"
+   ],
+   "music_cue": "Traditional percussion accelerating into a fast-paced tamure rhythm"
+  },
+  "connections": [
+   {
+    "name": "tamure",
+    "relation": "variant",
+    "note": "A popular and playful 1960s-era declination of ori Tahiti."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-22T18:27:46Z",
+  "qc_score": 9.25
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/ori-tahiti.json"
+ },
+ "fingerprint": "b220b42a44cea6c3",
+ "updated": "2026-12-22"
 }

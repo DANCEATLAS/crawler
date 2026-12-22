@@ -1,0 +1,377 @@
+{
+ "slug": "chennu-nalike",
+ "name": "Chennu Nalike",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:42Z",
+ "researched_at": "2026-12-22T17:26:34Z",
+ "qc_score": 9.55,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder or cultural specialist from the Tulu Nadu region rooted in Mera heritage.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Chennu Nalike",
+   "Chennu Kunitha",
+   "Chennu dance",
+   "Cennu Nalike"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Chennu Nalike",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Shadows of the Suggi Moon",
+     "This is Chennu Nalike. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (eJE9EBAAPHo)",
+     "Title card: Chennu Nalike · India · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Chennu Nalike is an ancient folk ritual art originating in Tulu Nadu, a cultural region spanning Kasaragod District in Kerala and the Mangalore, Udupi, and Coorg districts of Karnataka.",
+     "The dance is preserved and performed by the Mera community (also known as Moger in Tulu or Mogera in Kannada), an indigenous matrilineal group following the traditional Bari system.",
+     "The ritual is closely linked to agricultural cycles, taking place after the annual harvest."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Chennu Nalike takes place during Suggi, a Tulu calendar month corresponding to February and March, immediately following the crop harvest.",
+     "Local tradition dictates a strict geographic avoidance rule: while moving from home to home at night, the Chennu Nalike performers must not cross paths with Siddavesa, a parallel folk ritual performed by the Gowda community of Belthangady and Sullia.",
+     "A face-to-face encounter between the two ritual processions is believed to spark a immediate clash.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is conducted as a nighttime processional ritual that moves from house to house within the settlement.",
+     "The community head determines the exact duration of the performance period, which spans between three and nine days starting on Suggi Punnam (the Suggi full moon).",
+     "Two distinct characters lead the performance: Chennu and Koraga."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (eJE9EBAAPHo)",
+     "Signature moves — MISSING",
+     "Formation: House-to-house nocturnal procession featuring two primary ritual figures (Chennu and Koraga) moving through residential areas."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "A vocal-led ceremonial style featuring men and women singing traditional Tulu Paddanas narrative epics as background music during nocturnal house visits."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Chennu Nalike belongs to the broader category of nalike ritual performances maintained by indigenous Tuluva communities within the matrilineal social structure of Tulu Nadu."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Chennu Nalike is variant of Siddavesa: Parallel post-harvest night ritual performed by the Gowda community of Belthangady and Sullia; tradition dictates the two must never meet face-to-face."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Performed as a post-harvest house-to-house ritual during the month of Suggi; must strictly avoid crossing paths with the Siddavesa ritual of the Gowda community."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Across the harvest nights of Tulu Nadu, Mera performers channel sacred characters through home-to-home visits while keeping a delicate nocturnal distance from rival ritual processions.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": "Paddanas (Tuluva oral epic singing by men and women)",
+  "musical_form": null,
+  "mood": [
+   "devotional",
+   "ritual",
+   "nocturnal",
+   "festive"
+  ],
+  "sound_description": "A vocal-led ceremonial style featuring men and women singing traditional Tulu Paddanas narrative epics as background music during nocturnal house visits.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Chennu Nalike (India). Vocal style: Paddanas (Tuluva oral epic singing by men and women). Mood: devotional, ritual, nocturnal, festive. It should sound like this: A vocal-led ceremonial style featuring men and women singing traditional Tulu Paddanas narrative epics as background music during nocturnal house visits. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "eJE9EBAAPHo",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ARitual_Interaction_During_Chennu_Nalike_%281%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Ritual_Interaction_During_Chennu_Nalike_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ritual_Interaction_During_Chennu_Nalike_%281%29.jpg/1280px-Ritual_Interaction_During_Chennu_Nalike_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "BHARATHESHA ALASANDEMAJALU / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARitual_Interaction_During_Chennu_Nalike_%281%29.jpg",
+    "description": "Chennu Nalike is an indigenous folk dance performed by the members of the Mugera community in Tulunadu. This traditional performance takes place during Suggi—a significant harvest month in the Tulu calendar that usually corresponds with late February and March. Executed right after the agricultural harvest, the ritual serves as a celebratory thanksgiving to nature and the spirits. The central char"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Sampige flowers on female ritual attire",
+   "Full moon of Suggi Punnam shining over rural Tulu Nadu",
+   "Torches or lamps during nocturnal house visits",
+   "Singers gathered around performers singing Paddanas"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Chennu Nalike takes place during Suggi, a Tulu calendar month corresponding to February and March, immediately following the crop harvest. Local tradition dictates a strict geographic avoidance rule: while moving from home to home at night, the Chennu Nalike performers must not cross paths with Siddavesa, a parallel folk ritual performed by the Gowda community of Belthangady and Sullia. A face-to-face encounter between the two ritual processions is believed to spark a immediate clash.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "111 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 111,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "signature moves",
+  "the music & instruments section",
+  "the costume & setting section",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chennu_Nalike",
+  "https://www.wikidata.org/wiki/Q31829923"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "103e49e30dc05af400fb67b3e716f41410f99b6b14a82b4d4bcaf023b6df175c",
+ "hero_checked": "pass"
+}

@@ -1,0 +1,150 @@
+{
+ "slug": "gnawa",
+ "version": 4,
+ "fingerprint": "96d87f2c36637bc8",
+ "asked_at": "2026-12-22T20:05:26Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "kind": "encyclopedia",
+   "chars": 15999
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Música_gnawa",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Musica_gnawa",
+   "kind": "encyclopedia",
+   "chars": 1482
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01170",
+   "kind": "register",
+   "chars": 1464
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Gnawa music emerged in Morocco from traditions of enslaved West Africans displaced through the trans-Saharan slave trade.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La musique gnaoua est apparue au Maroc à partir de traditions de populations ouest-africaines réduites en esclavage et déplacées dans le cadre de la traite négrière transsaharienne, entre le XIe et le XVIIe siècle."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is performed at lila ceremonies guided by a maalem.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_gnawa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La música se realiza en lila o Derdeba, noches enteras de celebración dedicadas a la oración y la curación guiadas por el Gnawa Maalem, o músico maestro, y su grupo de músicos y bailarines."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Central instruments include heavy iron castanets and the hajhuj lute.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gnawa was officially inscribed at UNESCO's 14th session in Bogotá.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gnawa mixes secular performance with therapeutic rituals.",
+   "stands_on": "https://ich.unesco.org/en/RL/01170",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gnawa music has been modernizing and becoming more profane in recent decades.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "During the seven suites, dancers are covered by veils of seven different colours.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_gnawa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Durante estas siete suites, se queman siete tipos diferentes de incienso y los bailarines están cubiertos por velos de siete colores diferentes."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Música_gnawa",
+   "quote": "Los ritmos del Gnawa se tocan con grandes castañuelas de hierro conocidas como qraqab (o krakebs, en árabe: قراقب). ... El instrumento ejecutado por el Maalem es el gimbri o hajhuj, un instrumento de bajo de tres cuerdas y cuyo sonido es el",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Musica_gnawa",
+   "quote": "Il 14 dicembre 2019 il comitato UNESCO sulla salvaguardia dei patrimoni culturali immateriali, ha dichiarato la musica gnawa patrimonio dell'umanità.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Música_gnawa",
+   "quote": "La música se realiza en lila o Derdeba, noches enteras de celebración dedicadas a la oración y la curación",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

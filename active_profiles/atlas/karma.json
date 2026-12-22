@@ -1,13 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Waist-hold circular alignment and rhythmic to-and-fro step",
+          "source": "https://en.wikipedia.org/wiki/Karma_Naach"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group circle formation holding waists around a central tree branch or timki drum",
+          "source": "https://en.wikipedia.org/wiki/Karma_Naach"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms wrapped securely around neighboring dancers' waists; hands also pass tree branches across the circle.",
+      "difficulty": "advanced",
+      "footwork": "To-and-fro foot movements executed in exact unison.",
+      "formation_and_space": "Closed circle surrounding a central sacred Karma branch or tree.",
+      "hips_and_torso": "Torso bends low to the ground for female dancers and leans forward dynamically for male dancers.",
+      "levels_and_jumps": "Includes low-level ground bending by women and forward springing jumps by men.",
+      "partnering": "Interlocked waist hold forming a continuous human ring.",
+      "posture": "Upright while waist-bound, transitioning to forward springs for men and low ground bends for women.",
+      "signature_moves": [
+        {
+          "description": "Synchronized footwork shifting weight back and forth in perfect rhythm.",
+          "name": "To-and-Fro Step"
+        },
+        {
+          "description": "Male dancers spring forward toward the central tree branch.",
+          "name": "Men's Forward Spring"
+        },
+        {
+          "description": "Female dancers bend low toward the earth while maintaining the waist hold.",
+          "name": "Women's Ground Bend"
+        }
+      ],
+      "tempo_feel": "Wild, rhythmic, and high-energy.",
+      "what_to_avoid": "Never allow the sacred Karma branch to touch the ground during or after the procession."
+    },
+    "music_profile": {
+      "instruments": [
+        "timki drum",
+        "Thumki",
+        "Chhalla",
+        "Payri",
+        "Jhumki"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "energetic",
+        "devotional",
+        "rhythmic"
+      ],
+      "musical_form": "Continuous rhythmic drum-driven accompaniment.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic drum patterns played on the timki placed on the ground.",
+      "sound_description": "A high-energy tribal drum sound centered on the deep beats of the ground-placed timki drum, layered with the jingling and ringing sounds of Payri ankle bells and metallic instruments.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a tight circle and wrap arms around neighboring dancers' waists.",
+        "Execute rhythmic to-and-fro foot movements in unison with the timki drum beat.",
+        "Men spring forward towards the center while women bend low to the ground."
+      ],
+      "formation": "Circular formation around a central tree branch, holding waist-to-waist.",
+      "level_notes": "Requires significant physical endurance and precise footwork coordination.",
+      "rhythm": "Rhythmic percussion beat driven by the timki drum on the ground."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ad5fb1240af6f5ef8ba10695221315573fab613c9e61f98c11321a3d6cf4cfea",
+  "fingerprint": "54da3e6453ed48178e0de7b34861a7d779c2a2233027abfd4266dfa598153313",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +88,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +105,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact rhythmic count structure accompanies the timki drum beat during the to-and-fro footwork? Evidence needed: High-frame-rate video footage of traditional Karma Naach performances."
     ]
   },
   "id": "atlas:karma",
@@ -45,8 +117,18 @@
   ],
   "music_options": [],
   "name": "Karma Naach",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2e099cc8af3a50ff",
+      "next_evidence": "High-frame-rate video footage of traditional Karma Naach performances.",
+      "question": "What exact rhythmic count structure accompanies the timki drum beat during the to-and-fro footwork?",
+      "source": "https://en.wikipedia.org/wiki/Karma_Naach",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to program interactive pose-tracking and rhythm analysis tools."
+    }
+  ],
+  "research_file": "research_results/karma.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +140,8 @@
   "slug": "karma",
   "sources": [
     "https://en.wikipedia.org/wiki/Karma_Naach",
-    "https://prepp.in/news/e-492-karma-naach-indian-folk-dance-art-and-culture-notes"
+    "https://www.wikidata.org/wiki/Q6372669"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

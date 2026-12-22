@@ -196,7 +196,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -206,18 +206,26 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "traditional Balinese court dance attire",
+     "second": "Traditional Balinese costume"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Solo floor entrance",
+     "second": "Solo performance"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -233,19 +241,27 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "fans",
+     "second": "classical Balinese gestures"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "entrance",
+     "second": "step forward"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -269,11 +285,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "gamelan",
+     "second": "gamelan"
+    }
    },
    "mistakes": {
     "grade": "one",
@@ -287,11 +307,11 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 1,
+   "general": 4,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 1,
+   "not_compared": 1,
    "one": 5
   }
  },

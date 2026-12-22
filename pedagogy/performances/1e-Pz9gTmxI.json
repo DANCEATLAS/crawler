@@ -1,10 +1,11 @@
 {
  "youtube_id": "1e-Pz9gTmxI",
- "slug": "pols",
+ "slug": "pols-norway",
  "dance": "Pols",
  "kind": "performance",
- "analysed_at": "2026-11-22T20:16:51Z",
+ "analysed_at": "2026-12-22T19:16:03Z",
  "url": "https://www.youtube.com/watch?v=1e-Pz9gTmxI",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,69 +15,68 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "stage with a painted backdrop, likely a folk dance performance",
-  "dancers": "one couple, a man and a woman",
-  "formation_and_space": "the couple moves in a circular path around the stage",
-  "posture": "upright torso, knees slightly bent, weight shifts with the steps",
-  "footwork": "a rhythmic, walking-based step, with a slight bounce on each beat; the steps are even and follow the music's pulse",
-  "arms_and_hands": "the couple holds each other in a close, ballroom-style embrace, with one hand joined and the other on the partner's back or shoulder",
-  "hips_and_torso": "the torso remains relatively still, with the rotation coming from the couple's turning movement",
-  "partnering": "close hold, with the man leading the woman in a continuous, smooth rotation",
-  "levels_jumps_turns": "the couple performs continuous, smooth turns while moving around the stage",
-  "costume_and_props": "the woman wears a long, white, patterned dress; the man wears a brown jacket, yellow breeches, and blue stockings",
-  "cannot_infer": "the exact footwork is difficult to see due to the low resolution and the long, flowing dress worn by the woman",
+  "setting": "stage, public performance",
+  "dancers": "one couple, man and woman",
+  "formation_and_space": "couples, moving in a circle around the stage",
+  "posture": "upright, slight forward lean in the man, knees bent",
+  "footwork": "rhythmic stepping, weight transfer on the beat, small steps",
+  "arms_and_hands": "closed hold, man's right hand on woman's back, woman's left hand on man's shoulder, other hands joined",
+  "hips_and_torso": "slight rotation of the torso during turns",
+  "partnering": "closed hold, lead and follow, constant contact",
+  "levels_jumps_turns": "continuous turning, no jumps or floor work",
+  "costume_and_props": "traditional Norwegian folk costume, man in breeches and jacket, woman in long dress",
+  "cannot_infer": "the exact weight transfer and footwork are difficult to see due to the camera angle and distance",
   "music_heard": {
    "instruments": [
-    "violin",
-    "cello"
+    "fiddle"
    ],
    "vocals": "none",
    "tempo_feel": "moderate",
-   "meter_feel": "duple"
+   "meter_feel": "triple"
   },
   "signature_moments": [
    {
     "start_s": 0,
     "end_s": 10,
-    "what": "the couple begins in a close hold, moving in a circular path with a rhythmic, walking-based step"
+    "what": "the couple performs a continuous, smooth turning movement while traveling in a circle"
    },
    {
     "start_s": 20,
     "end_s": 30,
-    "what": "the couple continues to turn smoothly while moving around the stage"
+    "what": "the man leads the woman into a series of rapid, rhythmic turns"
    },
    {
     "start_s": 40,
     "end_s": 50,
-    "what": "the man leads the woman in a continuous, smooth rotation"
+    "what": "the couple maintains a close, upright posture while rotating"
    },
    {
     "start_s": 60,
     "end_s": 70,
-    "what": "the couple maintains their close hold and rhythmic, walking-based step"
+    "what": "the man and woman coordinate their steps to maintain the circular flow"
    },
    {
     "start_s": 80,
     "end_s": 90,
-    "what": "the couple continues to move in a circular path, with the man leading the woman in a continuous, smooth rotation"
+    "what": "the couple continues the turning sequence with consistent, small steps"
    },
    {
     "start_s": 100,
     "end_s": 110,
-    "what": "the couple finishes their performance with a final, smooth turn"
+    "what": "the couple finishes the sequence with a final, controlled turn"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-08T23:10:00Z",
+  "asked_at": "2026-12-22T19:22:10Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A performance of the Norwegian Pols dance by a couple.",
-    "why": "The description of the couple's close hold, rhythmic walking-based steps, and continuous rotation is consistent with the characteristics of the Norwegian Pols.",
+    "shows": "a traditional Norwegian couple dance featuring rhythmic turning and fiddle music",
+    "why": "The description of the couple's turning, close hold, and fiddle music matches the characteristics of the Norwegian pols tradition.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

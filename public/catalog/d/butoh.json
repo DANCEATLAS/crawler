@@ -489,7 +489,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -509,10 +509,6 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
@@ -521,6 +517,7 @@
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -873,6 +870,152 @@
    }
   },
   {
+   "youtube_id": "J3KRtKrqTaY",
+   "url": "https://www.youtube.com/watch?v=J3KRtKrqTaY",
+   "title": "Butoh Walking – Mastering Suriashi (Tutorial)",
+   "channel": "Juju Alishina",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "Japanese",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction to Suriashi"
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "Shisei: Posture"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Ayumi: Walk"
+    },
+    {
+     "t": "1:24",
+     "seconds": 84,
+     "segment": "breakdown",
+     "note": "Sokuashi, Sotowa, and Uchiwa foot positions"
+    },
+    {
+     "t": "2:11",
+     "seconds": 131,
+     "segment": "breakdown",
+     "note": "Turning Corners and Sumi-tori"
+    },
+    {
+     "t": "5:21",
+     "seconds": 321,
+     "segment": "breakdown",
+     "note": "Idokoro-mawari"
+    },
+    {
+     "t": "5:44",
+     "seconds": 344,
+     "segment": "breakdown",
+     "note": "Kake-mawari"
+    },
+    {
+     "t": "7:00",
+     "seconds": 420,
+     "segment": "breakdown",
+     "note": "Tomari: Stop - End of Suriashi"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Shisei",
+     "description": "Posture setup with aligned shoulders and hips."
+    },
+    {
+     "name": "Ayumi",
+     "description": "Sliding walk maintaining posture."
+    },
+    {
+     "name": "Sokuashi",
+     "description": "Neutral foot position with parallel feet."
+    },
+    {
+     "name": "Sumi-tori",
+     "description": "Corner turning technique."
+    },
+    {
+     "name": "Idokoro-mawari",
+     "description": "Turning without changing foot position."
+    },
+    {
+     "name": "Kake-mawari",
+     "description": "Wrapping turn around a fixed axis."
+    }
+   ],
+   "cues": [
+    "Shisei",
+    "Ayumi",
+    "Sokuashi",
+    "Sumi-tori",
+    "Tomari"
+   ],
+   "images": [
+    "脚の裏が地面についている (Soles of the feet stay touching the floor)",
+    "床を掃じをするように (As if sweeping the floor with the soles of the feet)"
+   ],
+   "common_mistakes": [
+    "背中にクボミができ (Creating a hollow in the back)",
+    "膝がマッスクナな状態では滑れない (Knees straight cannot slide)"
+   ],
+   "safety": [
+    "後ろ過ギたも前えすぎてもいけませゞ (Cannot be too far back or too far forward)"
+   ],
+   "teacher_style": "The instructor demonstrates technique with meticulous anatomical precision, explaining both the physical adjustments and the underlying principles of each movement. She guides students through precise footwork and posture breakdown with a calm, instructional tone.",
+   "distinctive_method": "Detailed anatomical naming of traditional Japanese movement components combined with close-up footwork shots.",
+   "what_works": [
+    "Clear close-ups of footwork",
+    "Step-by-step nomenclature breakdown"
+   ],
+   "what_hinders": [
+    "Language barrier for non-Japanese speakers without subtitles"
+   ],
+   "evidence": [
+    {
+     "start_s": 9,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates posture adjustment from side view.",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 124,
+     "end_s": 146,
+     "topic": "movement",
+     "observation": "Close-up of feet demonstrating Sokuashi position.",
+     "viewpoint": "overhead, unknown",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 209,
+     "end_s": 220,
+     "topic": "movement",
+     "observation": "Demonstration of turning corners with sliding steps.",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "surface friction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "oeqsI-QFqAU",
    "url": "https://www.youtube.com/watch?v=oeqsI-QFqAU",
    "title": "Learn Butoh | Episode 7: Face & Eyes | Lessons in Dark Dance",
@@ -1021,11 +1164,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/butoh.json"
  },
- "fingerprint": "064dd1a0fa9b1b28",
+ "fingerprint": "bcd0b3c6493ab0dc",
  "updated": "2026-12-22"
 }

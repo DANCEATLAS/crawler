@@ -1,6 +1,6 @@
 # Mohiniyattam — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -8,7 +8,7 @@
 **Instructor:** An elegant, highly experienced classical dancer with deep knowledge of Kerala Kalamandalam traditions.
 **Say it:** Mohiniyattam, Mohiniattam, Mohini attam, Mohiniattom, Mohini Natana
 
-## Episode 1 · Meet Mohiniyattam · 9 min
+## Episode 1 · Meet Mohiniyattam · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dance of the Enchantress
@@ -77,14 +77,10 @@ NARRATION: Mohiniyattam is sibling of Kathakali: Shares regional origins in Kera
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand with feet parted and knees bent outward, keeping torso erect.
-NARRATION: Initiate the Ati Bhanga posture by gently swaying the upper body and hips in a smooth figure-eight shape.
-NARRATION: Count it: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: Mohiniyattam is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how the graceful lasya solo dance of Kerala was restored from historic bans to preserve its soft, ocean-like sways.
@@ -92,220 +88,7 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic stance and body sway · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic stance and body sway.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elegant, highly experienced classical dancer with deep knowledge of Kerala Kalamandalam traditions.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Parted feet, knees bent outward, erect upper torso, gentle figure-eight side-to-side swaying of the body and hips (Ati Bhanga).
-NARRATION: Extensive hand gestures (mudras) prescribed by the classical text Hastha Lakshanadeepika.
-NARRATION: Gentle undulating swaying of torso and hips evoking swaying palm leaves and ocean waves.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars. The meter is Flexible Carnatic meters (often 4/4 or 8/4 slow cycles).
-NARRATION: Rhythm pattern: Slow, undulating drum pattern featuring rhythmic variations called chollu.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 52 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand with feet parted and knees bent outward, keeping torso erect.
-NARRATION: Step 2: Initiate the Ati Bhanga posture by gently swaying the upper body and hips in a smooth figure-eight shape.
-NARRATION: Footwork from the sources: Soft, sliding footwork synchronous with musical beats.
-NARRATION: Drill: Practice standing with feet parted and knees bent outward.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute soft sliding footwork synchronized with the primary beats of the drum.
-NARRATION: Step 4: Form hand gestures (mudras) based on the Hastha Lakshanadeepika to accompany the rhythmic movements.
-NARRATION: Drill: Execute the gentle figure-eight Ati Bhanga hip and torso sway.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rigid torso positioning, sharp jerky arm movements, or exaggerated, vulgar facial expressions.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand mudras and subtle facial expressions while seated upright in a chair. · For children: Imitate swaying palm trees and ocean waves using soft body sways and hand shapes.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand mudras and subtle facial expressions while seated upright in a chair. · For children: Imitate swaying palm trees and ocean waves using soft body sways and hand shapes. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 75 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic stance and body sway.
-NARRATION: Mohiniyattam means 'dance of the enchantress', derived from Mohini, the female avatar of Vishnu who seduced the asuras to secure the elixir of immortality (amrita).
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Synchronize footwork and mudras · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize footwork and mudras.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elegant, highly experienced classical dancer with deep knowledge of Kerala Kalamandalam traditions.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Parted feet, knees bent outward, erect upper torso, gentle figure-eight side-to-side swaying of the body and hips (Ati Bhanga).
-NARRATION: Extensive hand gestures (mudras) prescribed by the classical text Hastha Lakshanadeepika.
-NARRATION: Gentle undulating swaying of torso and hips evoking swaying palm leaves and ocean waves.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars. The meter is Flexible Carnatic meters (often 4/4 or 8/4 slow cycles).
-NARRATION: Rhythm pattern: Slow, undulating drum pattern featuring rhythmic variations called chollu.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 52 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Employ expressive eye movements and subtle facial gestures to convey the underlying narrative.
-NARRATION: Drill: Drill basic sliding step patterns (atavukal).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Ati Bhanga: Gentle figure-eight side-to-side swaying motion of the torso and hips.
-NARRATION: Atavukal: Forty basic dance units categorized into Taganam, Jaganam, Dhaganam, and Sammisram.
-NARRATION: Drill: Practice core hand gestures from Hastha Lakshanadeepika.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rigid torso positioning, sharp jerky arm movements, or exaggerated, vulgar facial expressions.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand mudras and subtle facial expressions while seated upright in a chair. · For children: Imitate swaying palm trees and ocean waves using soft body sways and hand shapes.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand mudras and subtle facial expressions while seated upright in a chair. · For children: Imitate swaying palm trees and ocean waves using soft body sways and hand shapes. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dynamic space on stage or temple floor.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 75 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize footwork and mudras.
-NARRATION: Historical and modern figures who shaped Mohiniyattam include 19th-century patron Maharaja Swathi Thirunal Rama Varma and composer Vadivelu of the Tanjore Quartet.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Expressive Abhinaya and full repertoire · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Expressive Abhinaya and full repertoire.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An elegant, highly experienced classical dancer with deep knowledge of Kerala Kalamandalam traditions.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Parted feet, knees bent outward, erect upper torso, gentle figure-eight side-to-side swaying of the body and hips (Ati Bhanga).
-NARRATION: Extensive hand gestures (mudras) prescribed by the classical text Hastha Lakshanadeepika.
-NARRATION: Gentle undulating swaying of torso and hips evoking swaying palm leaves and ocean waves.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars. The meter is Flexible Carnatic meters (often 4/4 or 8/4 slow cycles).
-NARRATION: Rhythm pattern: Slow, undulating drum pattern featuring rhythmic variations called chollu.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 52 bpm
-MUSIC: lesson_slow (clicks only until the step lands)
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form hand gestures (mudras) based on the Hastha Lakshanadeepika to accompany the rhythmic movements.
-NARRATION: Step 2: Employ expressive eye movements and subtle facial gestures to convey the underlying narrative.
-NARRATION: Drill: Integrate subtle eye and facial movements with vocal lyrics.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Ati Bhanga: Gentle figure-eight side-to-side swaying motion of the torso and hips.
-NARRATION: Atavukal: Forty basic dance units categorized into Taganam, Jaganam, Dhaganam, and Sammisram.
-NARRATION: Drill: Perform a full Cholkettu sequence.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid rigid torso positioning, sharp jerky arm movements, or exaggerated, vulgar facial expressions.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand mudras and subtle facial expressions while seated upright in a chair. · For children: Imitate swaying palm trees and ocean waves using soft body sways and hand shapes.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand mudras and subtle facial expressions while seated upright in a chair. · For children: Imitate swaying palm trees and ocean waves using soft body sways and hand shapes. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dynamic space on stage or temple floor.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 75 bpm
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Expressive Abhinaya and full repertoire.
-NARRATION: Derived from the ancient Natya Shastra's Lasya framework, Mohiniyattam shares lineage with South Indian classical forms including Kathakali and Bharatanatyam.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -330,7 +113,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 84 tutorial(s) of the classical-court family studied · videos studied: 84
+Source: 87 tutorial(s) of the classical-court family studied · videos studied: 87
 Counting: count the Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui

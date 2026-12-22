@@ -1,0 +1,77 @@
+{
+ "youtube_id": "UrMj4XZ7Kdw",
+ "slug": "gigue-quebecoise",
+ "dance": "Gigue québécoise",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:18:41Z",
+ "url": "https://www.youtube.com/watch?v=UrMj4XZ7Kdw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "public stage performance, theatrical lighting",
+  "dancers": "mixed group of men and women, varying in age",
+  "formation_and_space": "group formations including lines, circles, and couples; dancers move across the stage",
+  "posture": "upright torso, knees slightly bent, weight shifts between feet",
+  "footwork": "rhythmic, percussive stepping, including heel and toe taps, shuffles, and stamps; precise footwork is difficult to see due to camera distance and low resolution",
+  "arms_and_hands": "arms held at sides, on hips, or raised; hands sometimes hold props like fabric or are joined with partners",
+  "hips_and_torso": "torso remains relatively stable while legs and feet perform the rhythmic steps",
+  "partnering": "couples hold hands or embrace; some group interaction involves holding fabric or forming circles",
+  "levels_jumps_turns": "mostly upright, some small jumps and turns",
+  "costume_and_props": "traditional-style clothing including long skirts, aprons, vests, and hats; some segments use fabric strips or props",
+  "cannot_infer": "exact weight transfer and intricate footwork details are obscured by camera distance and low resolution",
+  "music_heard": {
+   "instruments": [
+    "fiddle",
+    "accordion",
+    "piano"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 3,
+    "end_s": 10,
+    "what": "rhythmic, percussive footwork with rapid heel and toe strikes"
+   },
+   {
+    "start_s": 116,
+    "end_s": 125,
+    "what": "group circle formation with synchronized stepping"
+   },
+   {
+    "start_s": 155,
+    "end_s": 165,
+    "what": "couples in a circle performing a turning step"
+   },
+   {
+    "start_s": 226,
+    "end_s": 235,
+    "what": "dancers moving in a circle while holding a long piece of fabric"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:52Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Quebecois group dances featuring percussive step dancing",
+    "why": "The video depicts traditional Quebecois group dances and percussive footwork, which aligns with the social and percussive nature of the gigue québécoise.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

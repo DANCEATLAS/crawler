@@ -1,0 +1,139 @@
+{
+ "slug": "baile-chino",
+ "version": 4,
+ "fingerprint": "7cf63cc74ee40ae8",
+ "asked_at": "2026-12-22T19:59:44Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Baile_chino",
+   "kind": "encyclopedia",
+   "chars": 1050
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Baile_chino",
+   "kind": "encyclopedia",
+   "chars": 4942
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00988",
+   "kind": "register",
+   "chars": 1345
+  },
+  {
+   "url": "https://doi.org/10.4067/S0718-71812010000200010",
+   "kind": "study",
+   "chars": 903,
+   "index": "doaj",
+   "title": "Sonido Ritual, Campo de Fuerza y Espacialidad Existencial: Una Estética no Musicológica de los Bailes Chinos"
+  },
+  {
+   "url": "https://hal.campus-aar.fr/medihal-01339382v1",
+   "kind": "study",
+   "chars": 1711,
+   "index": "hal",
+   "title": "La reina del Aconcagua.Las fiestas de chinos."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Baile chino originated in the pre-Columbian era of central Chile between 900 and 1400 AD among the Aconcagua culture.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_chino",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word chino derives from the Quechua word for female servant.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_chino",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest modern brotherhood originated in Andacollo in 1585.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_chino",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers flex their legs and hop while flautists play pifilca flutes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Baile_chino",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance begins in a squatting position and involves hopping on one foot and then the other.",
+   "stands_on": "https://es.wikipedia.org/wiki/Baile_chino",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A drummer leads the choreography and controls the music tempo.",
+   "stands_on": "https://ich.unesco.org/en/RL/00988",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Baile chino was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2014.",
+   "stands_on": "https://en.wikipedia.org/wiki/Baile_chino",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://hal.campus-aar.fr/medihal-01339382v1",
+   "quote": "Chino es una palabra quechua que significa servidor.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/RL/00988",
+   "quote": "Baile Chino dances consist of jumps and flexing movements of the legs, performed to the rhythm of isometric instrumental music played on drums and flutes of pre-Columbian origin.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://ich.unesco.org/en/RL/00988",
+   "quote": "Baile Chino dances consist of jumps and flexing movements of the legs",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://ich.unesco.org/en/RL/00988",
+   "quote": "Baile Chino Chile 2014 Representative List",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 1,
+  "eric": 0
+ }
+}

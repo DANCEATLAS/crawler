@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "klompendansen",
  "name": "Klompendansen",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NL"
@@ -382,35 +382,210 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "tLZzIrFvnYQ",
+   "url": "https://www.youtube.com/watch?v=tLZzIrFvnYQ",
+   "title": "Clog Dancing Tutorial by Hannah James",
+   "channel": "The Museum of English Rural Life",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "3-and-step-shuffle / step-step-step-step",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Hannah introduces herself and explains clog dancing fundamentals"
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "breakdown",
+     "note": "Explains neutral body position and heel beats"
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "breakdown",
+     "note": "Teaches stepping from foot to foot with heels off the floor"
+    },
+    {
+     "t": "2:08",
+     "seconds": 128,
+     "segment": "breakdown",
+     "note": "Teaches tapping the front part of the shoe"
+    },
+    {
+     "t": "2:45",
+     "seconds": 165,
+     "segment": "breakdown",
+     "note": "Teaches heel taps and steps"
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "breakdown",
+     "note": "Teaches the shuffle step"
+    },
+    {
+     "t": "5:06",
+     "seconds": 306,
+     "segment": "full_demo",
+     "note": "Demonstrates the hornpipe step routine"
+    },
+    {
+     "t": "5:37",
+     "seconds": 337,
+     "segment": "breakdown",
+     "note": "Breaks down the hornpipe step routine facing away from the camera"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step-shuffle",
+     "counts": "3-and",
+     "description": "Step on left foot, then shuffle with right foot; Facing away from the camera",
+     "t": "5:52",
+     "seconds": 352
+    },
+    {
+     "name": "heel beats",
+     "counts": "heel-heel"
+    },
+    {
+     "name": "taps",
+     "counts": "tap-step"
+    },
+    {
+     "name": "shuffle",
+     "counts": "forward-back-step"
+    }
+   ],
+   "cues": [
+    "heel, heel, heel, heel",
+    "step and step and step",
+    "forward, back, forward, back",
+    "step, shuffle, step, step, step, step"
+   ],
+   "images": [
+    "brushing forward a bit like we're kicking a ball",
+    "brushing back again a bit like you're wiping something off the bottom of your shoe"
+   ],
+   "teacher_style": "Hannah James introduces clog steps step-by-step with clear verbal descriptions and demonstrations. She demonstrates from the front and back to help viewers follow along easily.",
+   "distinctive_method": "Turning her back to the camera during detailed footwork breakdowns so viewers can mirror her feet directly without mental translation.",
+   "what_works": [
+    "Turning around for the breakdown so the learner can match feet directly",
+    "Showing full speed demonstration before breaking down into smaller parts"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 20,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a brick building on a wooden board, gesturing to shoes while speaking.",
+     "viewpoint": "front",
+     "cannot_infer": "exact acoustic properties of the wooden clogs",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 13,
+    "to_s": 493,
+    "asked_on": "2026-12-22",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "BZgwQq6sqt8",
+   "url": "https://www.youtube.com/watch?v=BZgwQq6sqt8",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "Indoor restaurant or event hall, with tables and chairs, during a social gathering.",
+    "dancers": "A large group of mixed men and women, including some in traditional Dutch costumes and others in casual modern clothing.",
+    "formation_and_space": "The dancers move in a large, loose circle, and also in smaller, informal groups or pairs, navigating the space between tables.",
+    "posture": "Upright, with some slight leaning or swaying as they move.",
+    "footwork": "The dancers perform a rhythmic, shuffling step, often lifting their feet slightly, which is characteristic of clog dancing. The steps are generally on the beat, but the exact footwork is difficult to see due to the crowd and camera movement.",
+    "arms_and_hands": "Dancers hold hands in the circle, or hold their partners' hands or waists. Some dancers have their hands on their hips or move their arms freely.",
+    "hips_and_torso": "The torso remains relatively upright, with some swaying and turning as the dancers move.",
+    "partnering": "There is a mix of circle dancing where dancers hold hands, and partner dancing where couples hold each other, sometimes with lead and follow movements.",
+    "levels_jumps_turns": "The dancers mostly stay on one level, with some turning and spinning, especially in the partner dancing sections.",
+    "costume_and_props": "Some dancers wear traditional Dutch costumes, including white caps, blue skirts, and vests. Others are in casual modern clothing.",
+    "cannot_infer": "The video is shaky and the crowd is dense, making it difficult to see the precise footwork or the full range of movement for all dancers.",
+    "music_heard": {
+     "instruments": [
+      "Accordion",
+      "Drums"
+     ],
+     "vocals": "Chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "Dancers in a circle, holding hands and moving in a rhythmic, shuffling step."
+     },
+     {
+      "start_s": 40,
+      "end_s": 45,
+      "what": "A couple in traditional costume dancing together, with the man leading the woman in a turn."
+     },
+     {
+      "start_s": 55,
+      "end_s": 60,
+      "what": "The group in the circle moves in a coordinated, rhythmic step, with some dancers clapping."
+     },
+     {
+      "start_s": 125,
+      "end_s": 130,
+      "what": "Dancers in the circle perform a turn, while others continue the shuffling step."
+     },
+     {
+      "start_s": 150,
+      "end_s": 155,
+      "what": "A couple in traditional costume performs a turn, with the woman's skirt swirling."
+     },
+     {
+      "start_s": 200,
+      "end_s": 205,
+      "what": "A couple in traditional costume dances together, with the man holding the woman's hand and guiding her in a turn."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -420,6 +595,6 @@
   "polished": false,
   "file": "episodes/klompendansen.json"
  },
- "fingerprint": "1d5a8d679a4b92b8",
+ "fingerprint": "af575772451f7b9a",
  "updated": "2026-12-22"
 }

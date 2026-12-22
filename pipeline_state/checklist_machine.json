@@ -529,6 +529,29 @@
    },
    "added": "2026-12-21",
    "from": "HANDOFF_V32.md"
+  },
+  {
+   "id": "X1.13.5.m1",
+   "parent": "X1.13.5",
+   "text": "A mechanism to weight agreements based on the quality of their sources.",
+   "why": "Different dances have different densities of evidence; a simple count fails to reflect actual reliability.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "id": "W2.m1",
+   "parent": "W2",
+   "text": "The physical acoustics and sensory properties defining the original environment of each dance.",
+   "why": "named by the red team: A dance in an echo-heavy stone hall differs from an open field; the mentor failing to adjust audio feedback destroys the authenticity for a musician.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2026-12-22",
+   "from": "R40"
   }
  ],
  "ties": [
@@ -856,6 +879,19 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-19"
+  },
+  {
+   "between": [
+    "X1.13.6",
+    "X11"
+   ],
+   "kind": "needs",
+   "why": "State definitions across dance queries must share a single meaning to prevent mismatched sources.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-22"
   }
  ],
  "questions": [
@@ -1533,6 +1569,78 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-21"
+  },
+  {
+   "line": "X1.13.3",
+   "asks": "How are contradictory prose interpretations resolved when no rule matches them?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "line": "X1.13.3",
+   "asks": "What triggers the transition of a prose reader state from empty to active?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "line": "X1.13.4",
+   "asks": "How is a tie broken when two coders disagree and no film exists?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "line": "X1.13.4",
+   "asks": "What marks the exact moment a question's state becomes nothing?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "line": "X1.13.5",
+   "asks": "How does the system differentiate between a meaningful agreement and a random overlap in dance descriptions?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "line": "X1.13.5",
+   "asks": "When an agreement is found to be based on a shared mistake, how is the state of that knowledge reset?",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "line": "X1.13.6",
+   "asks": "How does the night verify that a returned source answer genuinely matches the open question's state?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "line": "X1.13.6",
+   "asks": "What happens when an open question yields multiple contradictory source answers?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-22"
   }
  ],
  "refused": [
@@ -2215,6 +2323,96 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-21"
+  },
+  {
+   "line": "X1.13.3",
+   "what": "A formal notation for rules that decide when different answers mean the same thing.",
+   "said": "already on the list as X1.13.3. This is a task for implementation, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-22"
+  },
+  {
+   "line": "X1.13.3",
+   "what": "A designated data structure holding prose answers that lack matching pairs.",
+   "said": "already on the list as X1.13.3. This is a technical solution/task, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-22"
+  },
+  {
+   "line": "X1.13.4",
+   "what": "A standard for rewriting questions when coders disagree or films conflict.",
+   "said": "This is a task for the development process, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-22"
+  },
+  {
+   "line": "X1.13.5",
+   "what": "A formal definition of what constitutes an agreement between dance sources.",
+   "said": "Solution, task, and definition, not an element.",
+   "by": {
+    "proposed": "gemini-3.1-flash-lite",
+    "confirmed": "gemini-3.5-flash-lite"
+   },
+   "on": "2026-12-22"
+  },
+  {
+   "line": "X1.13.6",
+   "what": "The dance's open question template defining what each source must supply to evaluate a state.",
+   "said": "This is a task/solution for implementation, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-22"
+  },
+  {
+   "line": "M2",
+   "what": "A verified source stating the tempo in beats per minute for the music.",
+   "said": "already on the list as M2. The proposal is a task for a maker, not an element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-22"
+  },
+  {
+   "line": "M2",
+   "what": "A verified source stating the time signature meter.",
+   "said": "already on the list as M2. The proposal is a task for a maker, not an element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-22"
+  },
+  {
+   "line": "C6",
+   "what": "Licensed reference footage naming the dance in its title.",
+   "said": "already on the list as C6. This is a task for an editor, not a product element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-22"
+  },
+  {
+   "line": "W7",
+   "what": "Three licensed images linked via editor notes or Wikimedia Commons categories.",
+   "said": "already on the list as W7. This is a task for an editor, not a product element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-22"
   }
  ],
  "nights": [
@@ -3639,6 +3837,119 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-22",
+   "visited": [
+    {
+     "line": "X1.13.3",
+     "how": "gone over",
+     "needed": [
+      "Rule for matching different answer formats",
+      "List of allowed source types",
+      "Definition of prose answer structure",
+      "Comparison algorithm for non-name answers",
+      "Storage for unmatched prose sources",
+      "Validation test for rule output"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "X1.13.4",
+     "how": "gone over",
+     "needed": [
+      "A clear way to compare two answers",
+      "A standard for rewriting questions",
+      "A rule for dropping invalid questions",
+      "Sources for dance films and records",
+      "Coders trained on the questions",
+      "A record of question states"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 0,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "X1.13.5",
+     "how": "gone over",
+     "needed": [
+      "A standard definition for the weight of an agreement",
+      "A clear method to aggregate dance-specific agreements",
+      "A way to distinguish between dance-specific and general knowledge",
+      "A reliable metric for the reliability of dance sources",
+      "A process for updating agreement scores as models improve",
+      "A clear separation between truth and model-generated consensus"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "X1.13.6",
+     "how": "gone over",
+     "needed": [
+      "The open question format for each dance style",
+      "A registry mapping question types to source types",
+      "Rules for validating source answers against dance requirements",
+      "The schema for dance state representation",
+      "An automated night routine parsing dance requirements",
+      "A fallback handler when no matching source responds"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 4
+    }
+   ],
+   "documents": [
+    {
+     "document": "NEXT_STEPS.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "verified recording titles",
+      "tempo in beats per minute",
+      "licensed reference footage",
+      "licensed images for profiles",
+      "time signature meter"
+     ],
+     "returned": 4,
+     "offered": 4
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R40",
+     "how": "new"
+    },
+    {
+     "candidate": "R41",
+     "how": "known"
+    }
+   ],
+   "proposed": 19,
+   "confirmed": 11,
+   "refused": 9,
+   "control_failed": 0,
+   "new_lines": 2,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -3685,7 +3996,11 @@
   "X1.13.9": "2026-12-21",
   "X1.11": "2026-12-21",
   "X1.12": "2026-12-21",
-  "X1.13.2": "2026-12-21"
+  "X1.13.2": "2026-12-21",
+  "X1.13.3": "2026-12-22",
+  "X1.13.4": "2026-12-22",
+  "X1.13.5": "2026-12-22",
+  "X1.13.6": "2026-12-22"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -3749,6 +4064,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-20",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "NEXT_STEPS.md": {
+   "mark": "502b47ea2da8",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-22",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -3913,22 +4235,36 @@
    "on": "2026-12-21",
    "why": "The sound and musical properties, including harmony and tuning, are covered under the music's sound requirements.",
    "as": "M4"
+  },
+  "R40": {
+   "verdict": "new",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-22",
+   "why": "",
+   "as": "W2.m1"
+  },
+  "R41": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-22",
+   "why": "already covered by V5 which includes styles inside one dance",
+   "as": "V5"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 210,
-   "refused": 66,
-   "confirmed": 142,
+   "proposed": 225,
+   "refused": 74,
+   "confirmed": 149,
    "thrown_out_by_a_session": 14,
-   "checked": 4
+   "checked": 8
   },
   "gemini-3.1-flash-lite": {
-   "checked": 208,
+   "checked": 223,
    "failed_the_control": 1,
-   "proposed": 8,
-   "refused": 2,
-   "confirmed": 2
+   "proposed": 12,
+   "refused": 3,
+   "confirmed": 5
   }
  },
  "contract": "da_checklist_machine_v1",

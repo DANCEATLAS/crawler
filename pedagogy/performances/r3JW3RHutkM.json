@@ -1,0 +1,71 @@
+{
+ "youtube_id": "r3JW3RHutkM",
+ "slug": "bulerias",
+ "dance": "Bulerias",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:14:49Z",
+ "url": "https://www.youtube.com/watch?v=r3JW3RHutkM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "dance studio with mirrored wall",
+  "dancers": "one woman solo",
+  "formation_and_space": "solo stationary near a mirror",
+  "posture": "upright torso with flexible spine and slightly bent knees",
+  "footwork": "fast rhythmic stamping and heel clicks in flamenco shoes synced with the music",
+  "arms_and_hands": "expressive arm movements with rounded elbows and fluid wrist and finger rolls",
+  "hips_and_torso": "subtle hip sways and torso arches",
+  "partnering": "none",
+  "levels_jumps_turns": "upright level with quick turns and footwork variations",
+  "costume_and_props": "red short-sleeve top, dark fitted jeans, and black heeled flamenco shoes",
+  "cannot_infer": "exact weight transfer details due to camera framing",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "clapping"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 8,
+    "end_s": 14,
+    "what": "arms raised overhead with fluid wrist rolls while performing rapid footwork stamps"
+   },
+   {
+    "start_s": 19,
+    "end_s": 24,
+    "what": "spinning turn with arms extended and hair swaying"
+   },
+   {
+    "start_s": 32,
+    "end_s": 39,
+    "what": "rapid rhythmic foot stamping facing the mirror with arms framing the torso"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:54Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a solo flamenco dancer performing a pataíta por bulerías",
+    "why": "The video features characteristic flamenco footwork, arm movements, and rhythmic clapping consistent with a bulerías performance in a studio setting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

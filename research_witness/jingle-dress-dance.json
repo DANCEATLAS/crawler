@@ -1,0 +1,127 @@
+{
+ "slug": "jingle-dress-dance",
+ "version": 4,
+ "fingerprint": "1c835f27c7b36abe",
+ "asked_at": "2026-12-22T20:06:21Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Jingle_dress",
+   "kind": "encyclopedia",
+   "chars": 5302
+  },
+  {
+   "url": "https://archive.org/details/ERIC_ED451021",
+   "kind": "book",
+   "chars": 4347
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED451021",
+   "kind": "study",
+   "chars": 1057,
+   "index": "eric",
+   "title": "Your Guide to Understanding and Enjoying Pow Wows."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The jingle dress is a First Nations and Native American women's pow wow regalia and dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jingle_dress",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Origin of the jingle dress is attributed to three different Ojibwa communities: the Mille Lacs, Red Lake Band of Chippewa and the Whitefish Bay Ojibwe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jingle_dress",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional jingle dance is characterized by the jingle dress and light footwork danced close to ground.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jingle_dress",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Contemporary dancers do often cross their feet, turn full circles and dance backwards.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jingle_dress",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Often women use 365 cones to symbolize each day of the year.",
+   "stands_on": "https://archive.org/details/ERIC_ED451021",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jingle dress dancers must keep time with the music and stop when the music does with both feet on the ground.",
+   "stands_on": "https://archive.org/details/ERIC_ED451021",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the late 1920s, the White Earth people gave the jingle dress to the Lakota and it spread westward into the Dakotas and Montana.",
+   "stands_on": "https://en.wikipedia.org/wiki/Jingle_dress",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Now interest in the jingle dress is rekindled and women from many tribes are beginning to wear them.",
+   "stands_on": "https://archive.org/details/ERIC_ED451021",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 2,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": "the false one",
+   "source": "https://archive.org/details/ERIC_ED451021",
+   "quote": "In the late 1920s, the White Earth people gave the jingle dress to the Sioux/Lakota and it spread westward into the Dakotas and Montana.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 6,
+   "source": "https://archive.org/details/ERIC_ED451021",
+   "quote": "In the late 1920s, the White Earth people gave the jingle dress to the Sioux/Lakota and it spread westward into the Dakotas and Montana.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 1,
+   "source": "https://archive.org/details/ERIC_ED451021",
+   "quote": "The Jingle Dress Dance evolved from Mille Lacs, MN, according to one account.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

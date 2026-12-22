@@ -1,0 +1,153 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Dancers take turns dancing in front of the orchestra",
+      "hips_and_torso": "Shake the hips from the waist in tune with the rhythm to amplify the tinguvu skirt",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Whole body used to guide movements while maintaining upright alignment",
+      "signature_moves": [
+        {
+          "description": "Rapid hip shaking from the waist designed to create a visual swirl with the weighted skirt.",
+          "name": "Tinguvu waist shake"
+        }
+      ],
+      "tempo_feel": "faster rhythm",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "mbila (xylophone)",
+        "swigubu (drum)",
+        "whistles"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "festive",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "call-and-response",
+      "sound_description": "Percussive ensemble featuring mbila xylophones and swigubu drums, layered with hand clapping, whistles, and call-and-response singing in Tsonga disco or ndzhumbha styles.",
+      "tempo_bpm": "",
+      "vocal_style": "call-and-response singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Tie the tinguvu skirt securely around the waist",
+        "Engage the whole body to guide movements",
+        "Shake the hips from the waist in tune with the rhythm"
+      ],
+      "formation": "Groups of women taking turns to dance in front of the orchestra",
+      "level_notes": "not described in sources",
+      "rhythm": "faster rhythm"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "23d3e53e6c5d91ca76ea676dad48eb5e61b2e2f289b9a39bddafb042ef942285",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact rhythmic meters and tempos of Tsonga ndzhumbha and Tsonga disco music? Evidence needed: Ethnomusicological documentation of Xitsonga traditional music."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific spatial formations and footwork patterns do dancers use when moving in front of the orchestra? Evidence needed: Field documentation of traditional Tsonga performance gatherings."
+    ]
+  },
+  "id": "atlas:xibelani-south-africa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Xibelani",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1ffcb3d8d6d0df53",
+      "next_evidence": "Field documentation of traditional Tsonga performance gatherings.",
+      "question": "What specific spatial formations and footwork patterns do dancers use when moving in front of the orchestra?",
+      "source": "https://en.wikipedia.org/wiki/Xibelani_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note that women take turns dancing in front of the orchestra but do not detail footwork."
+    },
+    {
+      "domain": "research",
+      "id": "b55e9fe7fe4d40df",
+      "next_evidence": "Ethnomusicological documentation of Xitsonga traditional music.",
+      "question": "What are the exact rhythmic meters and tempos of Tsonga ndzhumbha and Tsonga disco music?",
+      "source": "https://en.wikipedia.org/wiki/Xibelani_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical genres are named without specifying tempo beats per minute or time signatures."
+    }
+  ],
+  "research_file": "research_results/xibelani-south-africa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "xibelani-south-africa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Xibelani_dance",
+    "https://www.wikidata.org/wiki/Q8044343"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

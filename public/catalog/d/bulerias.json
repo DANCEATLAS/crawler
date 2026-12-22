@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bulerias",
  "name": "Bulerias",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -426,23 +426,225 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "R-KoNwZdysE",
+   "url": "https://www.youtube.com/watch?v=R-KoNwZdysE",
+   "title": "5 tips para bailar BULERIA paso a paso principiantes - aprende facil",
+   "channel": "Baile Flamenco",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces five tips for dancing bulerías."
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "Teaching tip 1: entrada."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Teaching tip 2: remate."
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "Teaching tip 3: marcaje."
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Teaching tip 4: llamada."
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Teaching tip 5: salida."
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "slow_practice",
+     "note": "Practicing compás and steps with counting."
+    },
+    {
+     "t": "2:31",
+     "seconds": 151,
+     "segment": "follow_along",
+     "note": "Demonstrating the routine from the back view."
+    },
+    {
+     "t": "3:18",
+     "seconds": 198,
+     "segment": "music_practice",
+     "note": "Practicing the steps with music."
+    },
+    {
+     "t": "3:53",
+     "seconds": 233,
+     "segment": "follow_along",
+     "note": "Practicing from the back view with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Entrada",
+     "counts": "1-2-3-4-5-6",
+     "description": "Opening entrance movement with arm positioning."
+    },
+    {
+     "name": "Remate",
+     "counts": "1-2-3-4-5-6",
+     "description": "Rhythmic closure and stamping sequence."
+    },
+    {
+     "name": "Marcaje",
+     "counts": "1-2-3-4-5-6",
+     "description": "Marking steps with body and arm coordination."
+    },
+    {
+     "name": "Llamada",
+     "counts": "1-2-3-4-5-6",
+     "description": "Call signal step to transition movements."
+    },
+    {
+     "name": "Salida",
+     "counts": "1-2-3-4-5-6",
+     "description": "Exit step performed moving toward the side/corner."
+    }
+   ],
+   "cues": [
+    "Entrada",
+    "Remate",
+    "Marcaje",
+    "Llamada",
+    "Salida"
+   ],
+   "teacher_style": "The teacher breaks down the bulerías dance into five sequential tips, demonstrating each step clearly from the front and back. She maintains an encouraging and structured instructional tone throughout.",
+   "distinctive_method": "Structuring a flamenco bulerías tutorial into five distinct compositional components (entrada, remate, marcaje, llamada, salida) for beginners.",
+   "what_works": [
+    "Breaking the dance down into five numbered tips",
+    "Showing the routine from the back view so students can follow along"
+   ],
+   "what_hinders": [
+    "Fast transitions between explanation and demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and introduces the lesson structure verbally.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 35,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm movements and foot steps for entrada and remate.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "precise weight transfer timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 137,
+     "topic": "movement",
+     "observation": "Teacher claps hands to demonstrate the 6-count compás.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 232,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the sequence facing away from the camera for follow-along practice.",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "r3JW3RHutkM",
+   "url": "https://www.youtube.com/watch?v=r3JW3RHutkM",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "dance studio with mirrored wall",
+    "dancers": "one woman solo",
+    "formation_and_space": "solo stationary near a mirror",
+    "posture": "upright torso with flexible spine and slightly bent knees",
+    "footwork": "fast rhythmic stamping and heel clicks in flamenco shoes synced with the music",
+    "arms_and_hands": "expressive arm movements with rounded elbows and fluid wrist and finger rolls",
+    "hips_and_torso": "subtle hip sways and torso arches",
+    "partnering": "none",
+    "levels_jumps_turns": "upright level with quick turns and footwork variations",
+    "costume_and_props": "red short-sleeve top, dark fitted jeans, and black heeled flamenco shoes",
+    "cannot_infer": "exact weight transfer details due to camera framing",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "clapping"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 8,
+      "end_s": 14,
+      "what": "arms raised overhead with fluid wrist rolls while performing rapid footwork stamps"
+     },
+     {
+      "start_s": 19,
+      "end_s": 24,
+      "what": "spinning turn with arms extended and hair swaying"
+     },
+     {
+      "start_s": 32,
+      "end_s": 39,
+      "what": "rapid rhythmic foot stamping facing the mirror with arms framing the torso"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -452,6 +654,6 @@
   "polished": false,
   "file": "episodes/bulerias.json"
  },
- "fingerprint": "2ce2fb4e02997b72",
+ "fingerprint": "7ccb104af391ae05",
  "updated": "2026-12-22"
 }

@@ -1,0 +1,831 @@
+{
+ "slug": "kara-jorga",
+ "name": "Kara Jorga",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T17:31:36Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A repatriate dancer who bridges the gap between traditional folk practice and modern performance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kara Jorga",
+   "Kara Zhorga",
+   "Qara jorğa",
+   "Black Ambler",
+   "Black Pacer"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kara Jorga",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Black Pacer",
+     "This is Kara Jorga. Pre-Islamic to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (G6-GeQyAc58)",
+     "Title card: Kara Jorga · Kazakhstan · Pre-Islamic to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originates from pre-Islamic pastoral culture and was historically used in shamanic rituals and festivals.",
+     "While it faced decline in Soviet Kazakhstan, it was preserved by Kazakhs who fled to China in the early 20th century, a fact documented by National Geographic in the 1950s.",
+     "It saw a major revival in the 2000s through the influence of repatriates and digital media."
+    ],
+    "on_screen": [
+     "Map: Kazakhstan · Central Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The horse is a totemic animal in Kazakh culture, and the dance honors the 'jorga' (pacer) used for long journeys.",
+     "It represents strength and resistance.",
+     "Once a ritualistic dance, it now serves as a powerful symbol of national identity and a cultural marker for the Kazakh diaspora.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is based on rhythmic moves of the shoulder and hand joints, earning it the name 'buwin biyi'.",
+     "Dancers mimic the ambling gait of a horse through rhythmic leg movements and a springy posture.",
+     "It can be performed as a casual folk dance in social settings or as a highly stylized professional choreographic art on stage.",
+     "Watch for Buwin biyi."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (G6-GeQyAc58)",
+     "Captions name each signature move as it appears",
+     "Formation: Can be performed in place or moving forward; often used in large group flash mobs."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Kara Jorga is traditionally performed to a specific instrumental song or 'kui' of the same name.",
+     "The primary instrument used is the dombyra, a long-necked lute.",
+     "Listen for the Dombyra.",
+     "The pulse is 2/4 or 4/4.",
+     "The sound is defined by the percussive and melodic strumming of the dombyra, creating a steady, driving rhythm that mimics the hoofbeats of a pacer horse."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Kara Jorga (Pop version) — Various; Kara Jorga (Traditional Dombyra version) — Traditional",
+     "Waveform or rhythm-pattern graphic: Ambling horse gait (jorga)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "In professional settings, it is performed in traditional Kazakh attire, often featuring elements that emphasize the movement of the joints.",
+     "Historically, it was set in the open spaces of the steppe during festivals; today, it is performed in theaters, at weddings, and in public squares during national celebrations."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Arystan Shadetuly, a professional dancer who helped popularize the dance upon returning from China, and Soviet-era choreographers Dauren Abirov, Aubakir Ismailov, and Sara Zhienkulova, who preserved the dance as a professional art form.",
+     "While most popular among Kazakhs, similar dance moves are native to Kyrgyz and Mongolian people.",
+     "The dance is a subclass of Kazakh folk dance and is related to other nomadic animal-mimicry dances like the Burkit bii (eagle dance) and the Orteke (puppet dance)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kara Jorga is sibling of Burkit bii: Another Kazakh nomadic dance based on animal mimicry (the eagle).",
+     "Kara Jorga is sibling of Orteke: A traditional Kazakh dance involving puppets and horse imagery."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Assume a springy, upright posture mimicking a rider",
+     "Initiate rhythmic shaking or rolling of the shoulder joints",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a dance that mimics the gait of a horse became a symbol of Kazakh survival and national rebirth.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the shoulder isolation",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the shoulder isolation.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A repatriate dancer who bridges the gap between traditional folk practice and modern performance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Springy and upright, mimicking a horse rider.",
+      "Focus on rhythmic moves of the hand joints.",
+      "Intense rhythmic movement of the shoulder joints."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Ambling horse gait (jorga).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume a springy, upright posture mimicking a rider",
+      "Step 2: Initiate rhythmic shaking or rolling of the shoulder joints",
+      "Footwork from the sources: Rhythmic moves depicting an ambling gait.",
+      "Drill: Rhythmic shoulder lifts to a 4-count"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Coordinate hand joint movements with the shoulder rhythm",
+      "Step 4: Perform rhythmic leg kicks or steps that mimic a horse's ambling gait",
+      "Drill: Alternating shoulder rolls"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stiffness in the upper body; the dance requires fluid joint isolation."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus entirely on the 'buwin biyi' (shoulder and hand joint movements) while seated. · For children: Imitate different horses (the pacer, the galloper) using the joint movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus entirely on the 'buwin biyi' (shoulder and hand joint movements) while seated.",
+      "For children: Imitate different horses (the pacer, the galloper) using the joint movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the shoulder isolation.",
+      "The horse is a totemic animal in Kazakh culture, and the dance honors the 'jorga' (pacer) used for long journeys.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Add the 'joint' hands",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Add the 'joint' hands.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A repatriate dancer who bridges the gap between traditional folk practice and modern performance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Springy and upright, mimicking a horse rider.",
+      "Focus on rhythmic moves of the hand joints.",
+      "Intense rhythmic movement of the shoulder joints."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Ambling horse gait (jorga).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume a springy, upright posture mimicking a rider",
+      "Step 2: Initiate rhythmic shaking or rolling of the shoulder joints",
+      "Drill: Wrist rotations synchronized with shoulder shakes"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Coordinate hand joint movements with the shoulder rhythm",
+      "Step 4: Perform rhythmic leg kicks or steps that mimic a horse's ambling gait",
+      "Buwin biyi: Rhythmic, isolated movements of the shoulder and hand joints.",
+      "Drill: Finger flicking movements"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stiffness in the upper body; the dance requires fluid joint isolation."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus entirely on the 'buwin biyi' (shoulder and hand joint movements) while seated. · For children: Imitate different horses (the pacer, the galloper) using the joint movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus entirely on the 'buwin biyi' (shoulder and hand joint movements) while seated.",
+      "For children: Imitate different horses (the pacer, the galloper) using the joint movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Can be performed in place or moving forward; often used in large group flash mobs."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Add the 'joint' hands.",
+      "Key figures include Arystan Shadetuly, a professional dancer who helped popularize the dance upon returning from China, and Soviet-era choreographers Dauren Abirov, Aubakir Ismailov, and Sara Zhienkulova, who preserved the dance as a professional art form.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Ambler's gait",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Ambler's gait.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A repatriate dancer who bridges the gap between traditional folk practice and modern performance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Springy and upright, mimicking a horse rider.",
+      "Focus on rhythmic moves of the hand joints.",
+      "Intense rhythmic movement of the shoulder joints."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Ambling horse gait (jorga).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Coordinate hand joint movements with the shoulder rhythm",
+      "Step 2: Perform rhythmic leg kicks or steps that mimic a horse's ambling gait",
+      "Drill: Springy steps in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Buwin biyi: Rhythmic, isolated movements of the shoulder and hand joints.",
+      "Drill: Full coordination of joints and footwork"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stiffness in the upper body; the dance requires fluid joint isolation."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus entirely on the 'buwin biyi' (shoulder and hand joint movements) while seated. · For children: Imitate different horses (the pacer, the galloper) using the joint movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus entirely on the 'buwin biyi' (shoulder and hand joint movements) while seated.",
+      "For children: Imitate different horses (the pacer, the galloper) using the joint movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Can be performed in place or moving forward; often used in large group flash mobs."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Ambler's gait.",
+      "The dance is a subclass of Kazakh folk dance and is related to other nomadic animal-mimicry dances like the Burkit bii (eagle dance) and the Orteke (puppet dance).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Ambling horse gait (jorga)",
+  "instruments": [
+   "Dombyra"
+  ],
+  "vocal_style": "Instrumental kui (traditional) or pop vocals (modern)",
+  "musical_form": null,
+  "mood": [
+   "rhythmic",
+   "lively",
+   "pastoral",
+   "energetic"
+  ],
+  "sound_description": "The sound is defined by the percussive and melodic strumming of the dombyra, creating a steady, driving rhythm that mimics the hoofbeats of a pacer horse.",
+  "listen_before_composing": [
+   "Kara Jorga (Pop version) — Various",
+   "Kara Jorga (Traditional Dombyra version) — Traditional"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kara Jorga (Kazakhstan). Meter 2/4 or 4/4. Rhythm pattern: Ambling horse gait (jorga). Instruments: Dombyra. Vocal style: Instrumental kui (traditional) or pop vocals (modern). Mood: rhythmic, lively, pastoral, energetic. It should sound like this: The sound is defined by the percussive and melodic strumming of the dombyra, creating a steady, driving rhythm that mimics the hoofbeats of a pacer horse. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "G6-GeQyAc58",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "In professional settings, it is performed in traditional Kazakh attire, often featuring elements that emphasize the movement of the joints. Historically, it was set in the open spaces of the steppe during festivals; today, it is performed in theaters, at weddings, and in public squares during national celebrations.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKara_Zhorga_2.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kara_Zhorga_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Kara_Zhorga_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ulan Alimbek / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKara_Zhorga_2.jpg",
+    "description": "Танец кара жорга (Алма-Ата, Казахстан)."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The dombyra lute",
+   "The ambling horse",
+   "Traditional Kazakh embroidery",
+   "The wide steppe horizon"
+  ],
+  "costume_notes": "In professional settings, it is performed in traditional Kazakh attire, often featuring elements that emphasize the movement of the joints. Historically, it was set in the open spaces of the steppe during festivals; today, it is performed in theaters, at weddings, and in public squares during national celebrations.",
+  "setting_notes": "The horse is a totemic animal in Kazakh culture, and the dance honors the 'jorga' (pacer) used for long journeys. It represents strength and resistance. Once a ritualistic dance, it now serves as a powerful symbol of national identity and a cultural marker for the Kazakh diaspora.",
+  "map": {
+   "country": "Kazakhstan",
+   "region": "Central Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "476 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 476,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kara_Jorga",
+  "https://www.wikidata.org/wiki/Q19656079"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "4490c632e222698856ccc2a9782a5df801e85b4e82b292f260dc287b925b74ce",
+ "hero_checked": "pass"
+}

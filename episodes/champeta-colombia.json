@@ -1,0 +1,836 @@
+{
+ "slug": "champeta-colombia",
+ "name": "Champeta",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:42Z",
+ "researched_at": "2026-12-22T18:21:18Z",
+ "qc_score": 9.55,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable Afro-Colombian dance instructor from Cartagena with deep roots in local sound-system culture.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Champeta",
+   "Terapia",
+   "creole therapy",
+   "champeta urbana",
+   "terapia criolla"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Champeta",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Sound of the Picó",
+     "This is Champeta. Early 1980s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (xDIEdEV42ZE)",
+     "Title card: Champeta · Colombia · Early 1980s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Champeta originated in the Caribbean coast of Colombia in the early 1980s, developing from an earlier style termed chalusonga that emerged in Palenque de San Basilio in the mid-1970s.",
+     "The term 'champeta' originally referred to a working-class knife and was applied pejoratively by economic elites to residents of Cartagena's poorer districts."
+    ],
+    "on_screen": [
+     "Map: Colombia · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Champeta is performed during street parties, community celebrations, and club gatherings across Colombia.",
+     "Historically and socially, song lyrics and dance expressions embody the rebellious attitude of Afro-Colombian populations, challenging economic exclusion while celebrating historical heritage and community resilience.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Champeta is danced as a pair or alone, characterized by expressive, sensual, and agile body movements.",
+     "Dancers execute specific named figures such as Cama, Sacerdote, Caballito, and Caracol.",
+     "The movement flows dynamically to a heavy rhythmic base featuring rapid shifts in tempo and energy, culminating in the intense sections known as el Espeluque.",
+     "Watch for Cama, Sacerdote, Caballito."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (xDIEdEV42ZE)",
+     "Captions name each signature move as it appears",
+     "Formation: danced as a pair or alone"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Champeta music features a dominant rhythmic base that overrides melodic and harmonic lines.",
+     "Instrumentation includes the voice, percussion, electric guitar, bass, conga drums, and synthesizers.",
+     "Listen for the voice, percussion, electric guitar, bass.",
+     "The rhythmic base dominates over melodic and harmonic lines, featuring electric guitars, conga drums, and synthesisers with powerful repetitive rhythms and digital interruptions."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: El Avioncito — Giblack; Paola — El Sayayin",
+     "Waveform or rhythm-pattern graphic: marked by powerful repetitive rhythms and placas (interruptions counter to the rhythm)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Champeta culture is prominently set in neighborhood street parties and verbenas powered by massive picó loudspeakers.",
+     "Costumes and fashion are considered central expressive components of the movement, reflecting bold Afro-Colombian urban styles and visual identities developed in districts like Bazurto in Cartagena."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Prominent figures in champeta include early pioneers and stars such as Viviano Torres of Anne Swing, El Sayayín (Jhon Jairo Sayas), Mr. Black (Edwin Antequera), Kevin Flórez, Twister el Rey, Charles King, and more recently, Giblack.",
+     "The genre developed primarily between Cartagena de Indias and San Basilio de Palenque, later expanding to Barranquilla and Bogotá through commercialization, nightclubs, and urban sound systems.",
+     "Champeta descends from a fusion of African styles (soukous, highlife, mbaqanga, juju), Antilles genres (ragga, compás haitiano), and traditional Afro-Colombian and Indigenous rhythms (bullerengue, mapalé, chalupa)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Champeta is influence of Soukous: African records brought to Colombian ports heavily influenced champeta's rhythmic structure.",
+     "Champeta is influence of Mapalé: Indigenous and Afro-Colombian traditional rhythms contributed to the genre's stylistic roots."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Sacerdote",
+     "Caballito",
+     "Count it: 1-2-3-4-5-6-7-8 / and-1-and-2.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the vibrant Afro-Colombian rhythms and expressive movements of champeta from the streets of Cartagena.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Understand the rhythm and basic solo movement",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Understand the rhythm and basic solo movement.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Afro-Colombian dance instructor from Cartagena with deep roots in local sound-system culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "erotic, agitated, and sensual movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8 / and-1-and-2.",
+      "Rhythm pattern: marked by powerful repetitive rhythms and placas (interruptions counter to the rhythm).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Sacerdote",
+      "Step 2: Caballito",
+      "Drill: Listen to the three sequential parts of a champeta track"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Practice hip isolation and upper body posture"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute basic stepping to the repetitive bassline"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: body being too stiff and upright instead of leaning",
+      "Teachers of this dance warn against: forgetting to bend knees open close"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8 / and-1-and-2.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Understand the rhythm and basic solo movement.",
+      "Champeta is performed during street parties, community celebrations, and club gatherings across Colombia.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Learn named signature figures",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Learn named signature figures.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Afro-Colombian dance instructor from Cartagena with deep roots in local sound-system culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "erotic, agitated, and sensual movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8 / and-1-and-2.",
+      "Rhythm pattern: marked by powerful repetitive rhythms and placas (interruptions counter to the rhythm).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Sacerdote",
+      "Step 2: Caballito",
+      "Drill: Practice the Cama figure"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Cama: A named dance figure in champeta.",
+      "Sacerdote: A named dance figure in champeta.",
+      "Drill: Practice the Caracol figure"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine steps with partner interaction"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: body being too stiff and upright instead of leaning",
+      "Teachers of this dance warn against: forgetting to bend knees open close"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8 / and-1-and-2.",
+      "Full tempo, the whole sequence, twice. Formation: danced as a pair or alone"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn named signature figures.",
+      "Prominent figures in champeta include early pioneers and stars such as Viviano Torres of Anne Swing, El Sayayín (Jhon Jairo Sayas), Mr. Black (Edwin Antequera), Kevin Flórez, Twister el Rey, Charles King, and more recently, Giblack.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Master el Espeluque section dynamics",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Master el Espeluque section dynamics.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Afro-Colombian dance instructor from Cartagena with deep roots in local sound-system culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "erotic, agitated, and sensual movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8 / and-1-and-2.",
+      "Rhythm pattern: marked by powerful repetitive rhythms and placas (interruptions counter to the rhythm).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Sacerdote",
+      "Step 2: Caballito",
+      "Drill: Respond to placas with rhythmic variations"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Caballito: A named dance figure in champeta.",
+      "Caracol: A named dance figure in champeta.",
+      "Drill: Increase movement speed during the third musical phase"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain stamina through fast-paced sections"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: body being too stiff and upright instead of leaning",
+      "Teachers of this dance warn against: forgetting to bend knees open close"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8 / and-1-and-2.",
+      "Full tempo, the whole sequence, twice. Formation: danced as a pair or alone"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master el Espeluque section dynamics.",
+      "Champeta descends from a fusion of African styles (soukous, highlife, mbaqanga, juju), Antilles genres (ragga, compás haitiano), and traditional Afro-Colombian and Indigenous rhythms (bullerengue, mapalé, chalupa).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "marked by powerful repetitive rhythms and placas (interruptions counter to the rhythm)",
+  "instruments": [
+   "voice",
+   "percussion",
+   "electric guitar",
+   "bass",
+   "conga drums",
+   "synthesiser"
+  ],
+  "vocal_style": "popular language with lyrics challenging social and economic exclusion",
+  "musical_form": "divided into three sequential parts: introductory music, the chorus, and el Espeluque",
+  "mood": [
+   "festive",
+   "energetic",
+   "sensual",
+   "rebellious"
+  ],
+  "sound_description": "The rhythmic base dominates over melodic and harmonic lines, featuring electric guitars, conga drums, and synthesisers with powerful repetitive rhythms and digital interruptions.",
+  "listen_before_composing": [
+   "El Avioncito — Giblack",
+   "Paola — El Sayayin"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Champeta (Colombia). Rhythm pattern: marked by powerful repetitive rhythms and placas (interruptions counter to the rhythm). Instruments: voice, percussion, electric guitar, bass, conga drums, synthesiser. Vocal style: popular language with lyrics challenging social and economic exclusion. Form: divided into three sequential parts: introductory music, the chorus, and el Espeluque. Mood: festive, energetic, sensual, rebellious. It should sound like this: The rhythmic base dominates over melodic and harmonic lines, featuring electric guitars, conga drums, and synthesisers with powerful repetitive rhythms and digital interruptions. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "xDIEdEV42ZE",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Champeta culture is prominently set in neighborhood street parties and verbenas powered by massive picó loudspeakers. Costumes and fashion are considered central expressive components of the movement, reflecting bold Afro-Colombian urban styles and visual identities developed in districts like Bazurto in Cartagena.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABazurto-champeta-wall.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Bazurto-champeta-wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bazurto-champeta-wall.jpg/1280px-Bazurto-champeta-wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lombana / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABazurto-champeta-wall.jpg",
+    "description": "Posters advertising Champeta concerts at the Bazurto Market in Cartagena de Indias."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Colorful street murals in Cartagena",
+   "Massive picó loudspeakers",
+   "Dancers moving energetically to the bass",
+   "Barrio street celebrations"
+  ],
+  "costume_notes": "Champeta culture is prominently set in neighborhood street parties and verbenas powered by massive picó loudspeakers. Costumes and fashion are considered central expressive components of the movement, reflecting bold Afro-Colombian urban styles and visual identities developed in districts like Bazurto in Cartagena.",
+  "setting_notes": "Champeta is performed during street parties, community celebrations, and club gatherings across Colombia. Historically and socially, song lyrics and dance expressions embody the rebellious attitude of Afro-Colombian populations, challenging economic exclusion while celebrating historical heritage and community resilience.",
+  "map": {
+   "country": "Colombia",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8 / and-1-and-2",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "kick ball change",
+   "dip one two three four",
+   "kick kick down"
+  ],
+  "common_mistakes": [
+   "body being too stiff and upright instead of leaning",
+   "forgetting to bend knees open close"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "intro stomp and dip",
+    "counts": "1-2-3-4",
+    "description": "stomp both feet and dip with arm fold"
+   },
+   {
+    "name": "kick ball change",
+    "counts": "1-2-3-4",
+    "description": "kick right foot out, place down, step left back change"
+   },
+   {
+    "name": "baseball bat",
+    "counts": "1-2-3-4",
+    "description": "prep bat and look left, bring around with right arm to forehead and right hip sit"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Champeta",
+  "https://www.wikidata.org/wiki/Q1061165",
+  "https://es.wikipedia.org/wiki/Champeta",
+  "https://fr.wikipedia.org/wiki/Champeta",
+  "https://pt.wikipedia.org/wiki/Champeta",
+  "https://de.wikipedia.org/wiki/Champeta",
+  "https://archive.org/details/9789585003941"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "be3b42014f9b9913ade991973512ef37389a5bd3d17d1fe04e412b15fa5bf265",
+ "hero_checked": "pass"
+}

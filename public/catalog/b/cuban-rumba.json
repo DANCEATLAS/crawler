@@ -245,7 +245,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -255,7 +255,7 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -268,33 +268,41 @@
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Semi-flexed legs",
+     "second": "knees slightly bent"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Semi-flexed leg position",
+     "second": "bent knees"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -318,11 +326,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Claves",
+     "second": "percussion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -343,13 +355,13 @@
   },
   "counts": {
    "held": 1,
-   "general": 0,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 4,
+   "not_compared": 0,
    "one": 5
   }
  },
  "more": "d/cuban-rumba.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

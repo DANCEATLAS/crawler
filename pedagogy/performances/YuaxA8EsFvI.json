@@ -1,10 +1,11 @@
 {
  "youtube_id": "YuaxA8EsFvI",
- "slug": "ballos",
- "dance": "Ballos",
+ "slug": "nisiotika",
+ "dance": "Nisiotika",
  "kind": "performance",
- "analysed_at": "2026-11-21T19:38:18Z",
+ "analysed_at": "2026-12-22T19:15:51Z",
  "url": "https://www.youtube.com/watch?v=YuaxA8EsFvI",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,56 +15,71 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "indoor studio set with painted backdrop of a beach and sea",
-  "dancers": "four dancers: two men and two women in mixed pairs",
-  "formation_and_space": "couples dancing facing each other or side by side, moving in a small open space",
-  "posture": "upright torso, soft knees, weight shifts between feet",
-  "footwork": "step-touches, light hops, and low kicks or extensions on the beat; cannot see exact foot positions due to low resolution",
-  "arms_and_hands": "arms held open at shoulder height, holding hands with partner or placing hands on hips",
-  "hips_and_torso": "torso upright with occasional gentle turns and sways",
-  "partnering": "partners dance opposite each other, occasionally holding hands or embracing in close dance holds with lead and follow",
-  "levels_jumps_turns": "upright dancing with occasional deep knee bends (squats) by the men and turns under raised arms",
-  "costume_and_props": "women wear long red dresses with white aprons and head coverings; men wear white shirts, dark vests or jackets, red caps, and dark trousers or breeches",
-  "cannot_infer": "exact foot placement, precise weight distribution, and subtle upper body nuances due to video resolution and camera cuts",
+  "setting": "indoor studio with a painted backdrop of a Greek island scene",
+  "dancers": "two couples, mixed gender",
+  "formation_and_space": "couples dancing in a group, moving in a circle and changing positions",
+  "posture": "upright torso, knees slightly bent, weight shifts between feet",
+  "footwork": "rhythmic stepping, including small hops and turns, consistent with the beat",
+  "arms_and_hands": "arms held out to the sides, sometimes raised, hands sometimes joined with partner",
+  "hips_and_torso": "minimal hip movement, torso remains relatively stable",
+  "partnering": "couples hold hands, lead and follow, and occasionally separate",
+  "levels_jumps_turns": "small jumps, turns, and occasional kneeling by the men",
+  "costume_and_props": "traditional Greek folk costumes: men in dark trousers, vests, and red caps; women in long red skirts, white aprons, and headscarves",
+  "cannot_infer": "the exact weight transfer is difficult to see due to the camera angle and video quality",
   "music_heard": {
    "instruments": [
     "violin",
-    "accordion",
-    "percussion"
+    "lute",
+    "accordion"
    ],
-   "vocals": "chorus",
+   "vocals": "none",
    "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
-    "start_s": 7,
-    "end_s": 15,
-    "what": "couples circling around each other with arms extended, stepping lightly to the music"
+    "start_s": 6,
+    "end_s": 12,
+    "what": "men perform a series of small hops and turns while holding arms out to the side"
    },
    {
-    "start_s": 25,
-    "end_s": 28,
-    "what": "male dancer squatting low while facing his female partner"
+    "start_s": 20,
+    "end_s": 26,
+    "what": "a man kneels while the woman dances around him"
    },
    {
-    "start_s": 49,
-    "end_s": 53,
-    "what": "partners in close embrace turning together smoothly"
+    "start_s": 48,
+    "end_s": 54,
+    "what": "couples hold hands and perform a turn together"
+   },
+   {
+    "start_s": 110,
+    "end_s": 116,
+    "what": "men perform a low squatting movement while dancing"
+   },
+   {
+    "start_s": 126,
+    "end_s": 132,
+    "what": "couples perform a synchronized turn with arms raised"
+   },
+   {
+    "start_s": 146,
+    "end_s": 152,
+    "what": "men perform a high-stepping movement with a hop"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:02:32Z",
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:06Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Four dancers performing the traditional Greek island Nisiotikos Ballos couples dance.",
-    "why": "The video title, traditional Greek island music, costume, and couples courting figures match the Greek Ballos dance.",
-    "model": "gemini-3.5-flash-lite"
+    "shows": "a performance of the Nisiotikos Ballos dance",
+    "why": "The video features the Ballos, a specific dance explicitly identified as part of the Nisiotika tradition, performed in traditional costume with appropriate musical accompaniment.",
+    "model": "gemini-3.1-flash-lite"
    }
   ],
   "verdict": "this_dance"

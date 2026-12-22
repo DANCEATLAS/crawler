@@ -1,0 +1,114 @@
+{
+ "youtube_id": "45OOMh3MaMc",
+ "slug": "kipas-pakarena",
+ "dance": "Kipas Pakarena",
+ "title": "Belajar Tari Pakarena bersama CIOFF Indonesia",
+ "channel": "Google Indonesia",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-22T19:04:10Z",
+ "url": "https://www.youtube.com/watch?v=45OOMh3MaMc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements herself. She focuses on technical details, such as how to hold the fan, to ensure students perform the dance correctly.",
+  "language": "Indonesian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:08",
+    "segment": "full_demo",
+    "note": "Two dancers perform a segment of the dance."
+   },
+   {
+    "t": "1:06",
+    "segment": "breakdown",
+    "note": "The teacher breaks down a specific fan movement."
+   },
+   {
+    "t": "1:12",
+    "segment": "other",
+    "note": "The teacher explains how to hold the fan correctly."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6",
+  "cues": [
+   "pegang ujungnya"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "holding the fan incorrectly"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Fan movement",
+    "counts": "1-6",
+    "description": "A specific movement involving the folding fan."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher breaks down the movements into smaller, manageable parts.",
+    "The teacher provides clear verbal instructions alongside visual demonstrations."
+   ],
+   "what_hinders": [
+    "The video is short and does not cover the entire dance.",
+    "The video includes segments that are not part of the dance instruction."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:07",
+    "text": "satu, dua, tiga, empat"
+   },
+   {
+    "t": "1:12",
+    "text": "pegang ujungnya"
+   },
+   {
+    "t": "1:13",
+    "text": "lima, enam"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 8,
+    "topic": "movement",
+    "observation": "Two dancers in traditional attire perform a slow, graceful dance with folding fans.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 106,
+    "end_s": 116,
+    "topic": "teaching",
+    "observation": "The teacher demonstrates a fan movement while counting aloud and explaining the technique.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a combination of verbal counting and physical demonstration to teach the dance, with a focus on technical details like hand placement."
+ },
+ "attempts": 1
+}

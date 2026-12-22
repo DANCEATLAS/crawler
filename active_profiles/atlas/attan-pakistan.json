@@ -1,0 +1,155 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "swords",
+          "firearms",
+          "exhausting speeds"
+        ],
+        "counts": "Simplified 2-count step.",
+        "duration_minutes": "5-10 minutes.",
+        "game_version": "A simplified circle game focusing on following the leader's clap."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "spins",
+          "jumps",
+          "rapid head movements"
+        ],
+        "counts": "Use a simplified 4-count rhythm.",
+        "seated_version": "Perform the clapping rhythm and arm movements while seated.",
+        "standing_version": "Maintain the circle formation with reduced tempo and no spins.",
+        "tempo_and_range": "Keep tempo slow and steady; avoid rapid acceleration."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms extended or used for clapping inside the circle; handkerchiefs may be held.",
+      "difficulty": "intermediate",
+      "footwork": "Stepping in a circular path, increasing in speed.",
+      "formation_and_space": "Circular formation.",
+      "hips_and_torso": "Sequential movement including tilts and twists in some styles.",
+      "levels_and_jumps": "Squatting and head-flicking are common in specific regional styles.",
+      "partnering": "Group-based, holding hands or moving in a shared circle.",
+      "posture": "Upright and alert.",
+      "signature_moves": [
+        {
+          "description": "Clapping hands inside the circle on the beat.",
+          "name": "Clap"
+        },
+        {
+          "description": "Full-body rotation, common in Logari and Wardaki styles.",
+          "name": "Spin"
+        }
+      ],
+      "tempo_feel": "Starts slow, ends fast.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Dhol",
+        "Surnai",
+        "Rubab",
+        "Harmonium",
+        "Zerbaghali",
+        "Tula"
+      ],
+      "meter": "Consistent rhythmic beat.",
+      "mood_keywords": [
+        "energetic",
+        "rhythmic",
+        "celebratory"
+      ],
+      "musical_form": "Circular dance music with accelerating tempo.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Clapping on the beat, synchronized with drum strikes.",
+      "sound_description": "The sound is dominated by the rhythmic, percussive beat of the dhol, layered with the melodic, high-pitched tones of the surnai or flute, creating a driving, repetitive pulse.",
+      "tempo_bpm": "Variable; starts slow and accelerates.",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle with other dancers.",
+        "Step in rhythm with the dhol beat.",
+        "Clap hands inside the circle on the beat.",
+        "Gradually increase the speed of steps and claps."
+      ],
+      "formation": "Large circle around the musicians.",
+      "level_notes": "Beginners should focus on maintaining the circle and the basic clap-step rhythm before attempting spins or faster tempos.",
+      "rhythm": "Consistent beat that accelerates over time."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "b79312d99bce051f0307c6e4b93635bd55f10170316e6f4a30ee31fb07d965fc",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, documented pedagogical sequences for teaching the transition from slow to fast tempo safely? Evidence needed: Instructional manuals or ethnographic studies on dance training."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:attan-pakistan",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Attan",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "02be8726a030da07",
+      "next_evidence": "Instructional manuals or ethnographic studies on dance training.",
+      "question": "Are there specific, documented pedagogical sequences for teaching the transition from slow to fast tempo safely?",
+      "source": "https://en.wikipedia.org/wiki/Attan",
+      "status": "candidate_unreviewed",
+      "why_needed": "The dance involves significant physical exertion; safe progression is essential for a global audience."
+    }
+  ],
+  "research_file": "research_results/attan-pakistan.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "attan-pakistan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Attan",
+    "https://www.wikidata.org/wiki/Q176076",
+    "https://de.wikipedia.org/wiki/Atan"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

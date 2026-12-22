@@ -1,0 +1,91 @@
+{
+ "youtube_id": "1zsq3eGxDLM",
+ "slug": "habanera",
+ "dance": "Habanera",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:17:38Z",
+ "url": "https://www.youtube.com/watch?v=1zsq3eGxDLM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "not_the_dance",
+ "observation": {
+  "setting": "theatrical stage with a large red screen showing a black bull head symbol, chairs arranged in a circle around the perimeter, and an orchestra visible on the left",
+  "dancers": "one female solo dancer in the center, surrounded by a group of seated male dancers",
+  "formation_and_space": "female dancer moves within a circle formed by male dancers seated on chairs",
+  "posture": "upright ballet posture, straight torso, extended legs and pointed feet on pointe",
+  "footwork": "ballet footwork including high extensions, pirouettes, and steps on pointe",
+  "arms_and_hands": "",
+  "hips_and_torso": "erect torso with subtle hip movements and expressive upper body carriage",
+  "partnering": "none, solo performance",
+  "levels_jumps_turns": "high extensions, turns on pointe, arabesques",
+  "costume_and_props": "female dancer wears a red lace dress with fringe and pointe shoes; seated male dancers wear dark trousers, patterned jackets, hats, and eye masks, seated on chairs with tall ladder-like backs",
+  "cannot_infer": "exact weight transfer details obscured by pointe shoes and stage lighting",
+  "music_heard": {
+   "instruments": [
+    "violins",
+    "strings",
+    "percussion",
+    "brass",
+    "woodwinds"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 35,
+    "end_s": 38,
+    "what": "ballet arabesque turn on pointe in the center of the stage"
+   },
+   {
+    "start_s": 48,
+    "end_s": 52,
+    "what": "grand battement leg extension to the side while balancing on pointe"
+   },
+   {
+    "start_s": 102,
+    "end_s": 105,
+    "what": "slow graceful pivot turn with arms extended"
+   },
+   {
+    "start_s": 138,
+    "end_s": 144,
+    "what": "successive high leg extensions to the front and back while turning on pointe"
+   },
+   {
+    "start_s": 236,
+    "end_s": 242,
+    "what": "fluid pirouette ending in an arabesque balance on pointe"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:28Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a theatrical ballet solo performance based on Bizet's Carmen",
+    "why": "The video shows a ballet choreography, not the 19th-century Cuban social dance genre described.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Carmen Suite ballet choreography by Alberto Alonso",
+    "why": "The video shows a ballet performance of Bizet's Carmen Suite with pointe work, which is theatrical ballet choreography, not the 19th-century social dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
+}

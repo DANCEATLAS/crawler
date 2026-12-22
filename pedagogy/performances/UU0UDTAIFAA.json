@@ -1,0 +1,80 @@
+{
+ "youtube_id": "UU0UDTAIFAA",
+ "slug": "limbo-dance",
+ "dance": "Limbo (dance)",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:15:37Z",
+ "url": "https://www.youtube.com/watch?v=UU0UDTAIFAA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage at night, likely a festival or competition",
+  "dancers": "a large group of mixed-gender dancers",
+  "formation_and_space": "the dancers move in lines and formations, often moving across the stage",
+  "posture": "the dancers maintain a low, athletic posture, often bending their knees and leaning back",
+  "footwork": "the dancers perform rhythmic, shuffling steps, often moving in time with the music",
+  "arms_and_hands": "the dancers use their arms and hands to balance and to perform expressive movements, sometimes holding props",
+  "hips_and_torso": "the dancers use their hips and torso to create fluid, rhythmic movements",
+  "partnering": "the dancers perform in a group, with some partnering and some solo work",
+  "levels_jumps_turns": "the dancers perform jumps, turns, and floor work, often at a low level",
+  "costume_and_props": "the dancers wear colorful, traditional-style costumes and use props like limbo sticks",
+  "cannot_infer": "the video is a bit blurry, so it's hard to see the exact footwork and weight transfer",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 4,
+    "end_s": 10,
+    "what": "a dancer performs a limbo under a flaming bar"
+   },
+   {
+    "start_s": 18,
+    "end_s": 25,
+    "what": "the group performs a synchronized dance sequence"
+   },
+   {
+    "start_s": 45,
+    "end_s": 55,
+    "what": "the dancers perform a series of jumps and turns"
+   },
+   {
+    "start_s": 147,
+    "end_s": 155,
+    "what": "the dancers form a human pyramid"
+   },
+   {
+    "start_s": 220,
+    "end_s": 230,
+    "what": "the dancers perform a series of low-level movements"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:21:12Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A competitive limbo performance featuring group choreography and individual limbo under a bar.",
+    "why": "The video features the core activity of passing under a limbo bar, which is the defining characteristic of the dance described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

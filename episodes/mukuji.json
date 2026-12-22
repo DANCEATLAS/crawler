@@ -1,0 +1,387 @@
+{
+ "slug": "mukuji",
+ "name": "Mukudj",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T17:55:28Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder initiate of the Okuyi society steeped in Punu oral history, mask carving, and stilt stewardship.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Mukudj",
+   "Okuyi",
+   "Mukudji",
+   "Mokuyi",
+   "Bapunu white mask dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Mukudj",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Three Meters Above the Ground on Kaolin Wings",
+     "This is Mukudj. Documented from 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (j2PWrejT0RU)",
+     "Title card: Mukudj · Gabon · Documented from 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Punu migrated from the Kasai and Zambezi corridors into the Congo basin during the 16th century, expanding across the Ngounié and Nyanga regions of southern Gabon during the 18th century.",
+     "Mukudj emerged within the Okuyi society, an institution established to maintain social balance and pacify hostile woodland spirits.",
+     "In June 1865, European traveler Paul Belloni Du Chaillu encountered the white masks along the Ngounié river, recording their diamond-pattern scarifications."
+    ],
+    "on_screen": [
+     "Map: Gabon · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally danced at funerals, periods of collective mourning, and major assemblies, Mukudj invokes a deceased female ancestor returned to the living.",
+     "The pure white kaolin finish reflects supernatural beauty and veneration.",
+     "Historically enforcing social order and driving off malevolent forest spirits, the dance transformed in the mid-20th century into a celebratory display of community solidarity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dancer, invariably male and at peak physical conditioning, mounts wooden stilts up to three meters high.",
+     "Peering through narrow eye slits cut into the mask's nearly closed lids, the performer executes sudden, violent, and jerky movements, occasionally shifting rapidly through the gathered crowd.",
+     "A support unit of up to twenty-five people surrounds the dancer to guide his path and interpret encoded signals made with hand-held fly whisks, which magnify each command.",
+     "Watch for Stilt displacement, Fly-whisk signalling."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (j2PWrejT0RU)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo stilt masquerader making rapid, sudden trajectories through a central open space or among assembled spectators."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is driven by a percussion ensemble and a responsive choir.",
+     "The musical form consists of vocal collages combining historical chronicles and ritual traditions with interlocking percussion rhythms that dictate the stilt dancer's dynamic acceleration.",
+     "Listen for the percussion ensemble.",
+     "A dense percussion battery provides continuous rhythmic momentum, over which a communal choir chants poetic fragments recounting village history, lineage lore, and ritual calls."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The masquerader wears a carved wooden mask covered in kaolin, bearing nine raised dots arranged in a diamond between the eyebrows and cheeks to reflect clan scars.",
+     "The performer's torso and limbs are draped in a voluminous garment covering the body down to the stilts, concealing his mortal form.",
+     "In hand, he holds fly whisks to signal handlers during daytime village-square gatherings."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Explorer Paul Belloni Du Chaillu documented the nine-point forehead scarifications among Punu women in the 19th century.",
+     "Modern artists including Henri Matisse, Pablo Picasso, and Maurice de Vlaminck collected Punu Mukudj masks before 1910, admiring their refined aesthetics.",
+     "Shared across the Shira-Punu cultural complex, the masquerade is known as Okuyi, Mukuyi, or Mukudj among the Eshira, Masango, and Lumbu.",
+     "Mukudj originates directly from the Okuyi society traditions of the Shira-Punu people, retaining deep ritual ties to ancestral veneration, shared across southern Gabon and the Niari region of the Republic of the Congo."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Mukudj is variant of Ikwar: A training and comic variant performed on smaller stilts with blackened masks or hoods.",
+     "Mukudj is parent of Okuyi: The broader regional masking and initiation society among Shira-Punu groups of southern Gabon."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Mukudj embodies an ancestral female spirit returned from the dead to subjugate hostile forest entities. The mask is sculpted in isolation away from the village, and its ritual codes are guarded by initiated societies."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "High on wooden stilts, an initiated Punu dancer embodies an ancestral spirit, guiding his balance through narrow wooden eye slits with the help of a twenty-five-person ground crew.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "percussion ensemble"
+  ],
+  "vocal_style": "Choir singing a collage of historical texts and ritual fragments.",
+  "musical_form": "Choral responses interwoven with percussion breaks matching stilt accelerations.",
+  "mood": [
+   "ancestral",
+   "energetic",
+   "supernatural",
+   "dramatic"
+  ],
+  "sound_description": "A dense percussion battery provides continuous rhythmic momentum, over which a communal choir chants poetic fragments recounting village history, lineage lore, and ritual calls.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Mukudj (Gabon). Instruments: percussion ensemble. Vocal style: Choir singing a collage of historical texts and ritual fragments.. Form: Choral responses interwoven with percussion breaks matching stilt accelerations.. Mood: ancestral, energetic, supernatural, dramatic. It should sound like this: A dense percussion battery provides continuous rhythmic momentum, over which a communal choir chants poetic fragments recounting village history, lineage lore, and ritual calls. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "j2PWrejT0RU",
+   "checked_by_vision_model": true,
+   "title": "EXTRAIT DANSE PUNU MUKUDJI avec le Médiateur Tâte Bouass"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The masquerader wears a carved wooden mask covered in kaolin, bearing nine raised dots arranged in a diamond between the eyebrows and cheeks to reflect clan scars. The performer's torso and limbs are draped in a voluminous garment covering the body down to the stilts, concealing his mortal form. In hand, he holds fly whisks to signal handlers during daytime village-square gatherings.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFace_mask%2C_Punu_peoples%2C_Gabon%2C_late_19th_century%2C_wood%2C_pigment_-_Cincinnati_Art_Museum_-_DSC04293.JPG",
+    "https://commons.wikimedia.org/wiki/File%3A1088_6267c_Black_Mask%2C_Punu%2C_Gabon_%285604410887%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Face_mask%2C_Punu_peoples%2C_Gabon%2C_late_19th_century%2C_wood%2C_pigment_-_Cincinnati_Art_Museum_-_DSC04293.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Face_mask%2C_Punu_peoples%2C_Gabon%2C_late_19th_century%2C_wood%2C_pigment_-_Cincinnati_Art_Museum_-_DSC04293.JPG/1280px-Face_mask%2C_Punu_peoples%2C_Gabon%2C_late_19th_century%2C_wood%2C_pigment_-_Cincinnati_Art_Museum_-_DSC04293.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Daderot / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFace_mask%2C_Punu_peoples%2C_Gabon%2C_late_19th_century%2C_wood%2C_pigment_-_Cincinnati_Art_Museum_-_DSC04293.JPG",
+    "description": "Exhibit in the Cincinnati Art Museum, Cincinnati, Ohio, USA. This artwork is in the public domain because the artist died more than 70 years ago. Photography was permitted in the museum without restriction."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/1088_6267c_Black_Mask%2C_Punu%2C_Gabon_%285604410887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1088_6267c_Black_Mask%2C_Punu%2C_Gabon_%285604410887%29.jpg/1280px-1088_6267c_Black_Mask%2C_Punu%2C_Gabon_%285604410887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ann Porteus from Tasmania, Australia / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A1088_6267c_Black_Mask%2C_Punu%2C_Gabon_%285604410887%29.jpg",
+    "description": "Beautiful okuyi dance mask from the Punu People of Gabon.\nMeasures 32x20x16cm\nIf you double click an image, click the actions tab then scroll to view all sizes you will be able to view large full size images\nFurther information or more images of individual pieces please contact us with image number:\nAnn Porteus\nSidewalk Tribal Gallery\n19-21 Castray Esplanade,\nBattery Point 7004\nHobart Tasmania Aus"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Chalk-white kaolin finish on carved wood",
+   "Nine raised diamond-pattern scarification dots",
+   "Tall wooden stilts bound to ankles beneath billowing robes",
+   "Horsetail fly whisks flicking against the sky"
+  ],
+  "costume_notes": "The masquerader wears a carved wooden mask covered in kaolin, bearing nine raised dots arranged in a diamond between the eyebrows and cheeks to reflect clan scars. The performer's torso and limbs are draped in a voluminous garment covering the body down to the stilts, concealing his mortal form. In hand, he holds fly whisks to signal handlers during daytime village-square gatherings.",
+  "setting_notes": "Traditionally danced at funerals, periods of collective mourning, and major assemblies, Mukudj invokes a deceased female ancestor returned to the living. The pure white kaolin finish reflects supernatural beauty and veneration. Historically enforcing social order and driving off malevolent forest spirits, the dance transformed in the mid-20th century into a celebratory display of community solidarity.",
+  "map": {
+   "country": "Gabon",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "111 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 111,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Punu_people",
+  "https://www.wikidata.org/wiki/Q2576790",
+  "https://fr.wikipedia.org/wiki/Punu_(peuple)",
+  "https://de.wikipedia.org/wiki/Bapunu"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "a13504a2ed47b7cedac385df0aa254e9066670583d9a60de6617273813d920be",
+ "hero_checked": "pass"
+}

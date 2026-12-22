@@ -1,0 +1,125 @@
+{
+ "slug": "burundi-royal-drum",
+ "version": 4,
+ "fingerprint": "41d827d5a2fdf2a8",
+ "asked_at": "2026-12-22T20:00:20Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+   "kind": "encyclopedia",
+   "chars": 881
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal",
+   "kind": "encyclopedia",
+   "chars": 2993
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_rituale_dei_tamburi_reali",
+   "kind": "encyclopedia",
+   "chars": 1879
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00989",
+   "kind": "register",
+   "chars": 1306
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Ritual dance of the royal drum is a drumming tradition from Burundi that combines synchronised drumming with dancing and traditional songs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2014, it was added to the Representative List of the Intangible Cultural Heritage of Humanity by UNESCO.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Elle est inscrite depuis 2014 sur la Liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Danza_rituale_dei_tamburi_reali",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'umurishu w'ingoma è riconosciuto patrimonio immateriale dell'umanità UNESCO dal 2014."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2017, a Presidential decree said that only male performers were to be allowed to play the drums in the future.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ritual_dance_of_the_royal_drum",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En 2017, un décret présidentiel réglemente l'exploitation du tambour aux niveaux national et international. Il prévoit des autorisations pour certaines prestations et interdit aux femmes de battre le tambour, tout en leur permettant d'accompagner les représentations par des danses folkloriques."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le tambour, appelé ingoma en kirundi, est associé à l'autorité royale, au pouvoir politique et à l'unité du royaume.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Les tambours placés à gauche, appelés amashako, battent un rythme continu. Ceux placés à droite, appelés ibishikiso, suivent les cadences données par le tambour central.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_rituelle_au_tambour_royal",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Forma di spettacolo fortemente identitaria del popolo burundese, trae origine dalle esibizioni dei batimbo, costruttori di tamburi e percussionisti di corte...",
+   "stands_on": "https://it.wikipedia.org/wiki/Danza_rituale_dei_tamburi_reali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance calls for at least a dozen or so drums, always in an odd number, arranged in a semicircle around a central drum.",
+   "stands_on": "https://ich.unesco.org/en/RL/00989",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 3,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

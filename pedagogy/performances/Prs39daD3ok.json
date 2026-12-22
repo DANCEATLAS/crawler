@@ -1,0 +1,72 @@
+{
+ "youtube_id": "Prs39daD3ok",
+ "slug": "moresca",
+ "dance": "Moresca",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:12:52Z",
+ "url": "https://www.youtube.com/watch?v=Prs39daD3ok",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor hall or community room with audience seated in chairs",
+  "dancers": "5 women, group",
+  "formation_and_space": "line facing forward, then turning in a circle and forming a ring",
+  "posture": "upright torso, soft knees, weight shifts side to side",
+  "footwork": "stepping side to side, turning in place; exact foot placement occluded by long dresses",
+  "arms_and_hands": "arms held up with wrists bent and fingers fluttering or clapping overhead and across the chest",
+  "hips_and_torso": "minimal torso movement, upright posture with slight sways",
+  "partnering": "none",
+  "levels_jumps_turns": "turns in place in a circle formation",
+  "costume_and_props": "long medieval-style renaissance dresses in various colors, masquerade masks on faces, headwear",
+  "cannot_infer": "exact footwork, weight distribution and lower body mechanics are hidden by long dresses",
+  "music_heard": {
+   "instruments": [
+    "flute",
+    "percussion",
+    "tambourine"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 7,
+    "end_s": 15,
+    "what": "dancers hold arms crossed in front of chest with bent wrists, fluttering hands"
+   },
+   {
+    "start_s": 38,
+    "end_s": 47,
+    "what": "dancers turn in place in a circle holding arms up with fluttering wrists"
+   },
+   {
+    "start_s": 226,
+    "end_s": 235,
+    "what": "dancers circle holding hands overhead forming a ring"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:22Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Renaissance-style group dance with masks and period costumes.",
+    "why": "The performance features Renaissance-style costumes, masks, and period music, consistent with the theatrical and pantomimic nature of the historical Moresca.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

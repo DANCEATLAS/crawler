@@ -1,0 +1,71 @@
+{
+ "youtube_id": "-WdWxl_nSjY",
+ "slug": "eunyul-talchum",
+ "dance": "Eunyul talchum",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:11:54Z",
+ "url": "https://www.youtube.com/watch?v=-WdWxl_nSjY",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor courtyard and indoor dance studio during a cultural broadcast report",
+  "dancers": "mixed group of adults, teenagers, and children; solo and group dancers in performances and class settings",
+  "formation_and_space": "scattered formation across outdoor courtyard stage and indoor wooden studio floor",
+  "posture": "upright torso with soft, slightly bent knees and grounded weight shifts",
+  "footwork": "sap-sap nab-i (fluttering butterfly) steps and brisk heel kicks on the beat; exact foot placement details partly occluded in wide shots",
+  "arms_and_hands": "arms lifted and extended outward, waving long white sleeve extensions (hansam)",
+  "hips_and_torso": "lively torso bounces and energetic posture shifts matching the rhythm",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent bouncing, low knee lifts, and dynamic jumps from the floor",
+  "costume_and_props": "traditional white lion costume with large mask, colorful jeogori jackets, white masks, headbands, and long white sleeve extensions",
+  "cannot_infer": "exact footwork details in distant group shots due to wide camera angles and quick movements",
+  "music_heard": {
+   "instruments": [
+    "traditional drums",
+    "wind instruments"
+   ],
+   "vocals": "chorus and call and response",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 59,
+    "end_s": 70,
+    "what": "A person in a white lion costume performs lively steps with a large mask on an outdoor courtyard stage."
+   },
+   {
+    "start_s": 134,
+    "end_s": 145,
+    "what": "Dancers in colorful costumes and red masks move rhythmically, waving long white sleeve extensions."
+   },
+   {
+    "start_s": 201,
+    "end_s": 213,
+    "what": "A solo dancer wearing a white mask and traditional robes waves long white cloths in the courtyard."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:24:21Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Eunyul talchum mask dance drama performance and instructional segments",
+    "why": "The video features traditional masks, hansam sleeves, and specific acts like the Lion Dance, which are characteristic of Eunyul talchum.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

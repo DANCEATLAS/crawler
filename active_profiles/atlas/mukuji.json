@@ -1,13 +1,81 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure the dancer stays synchronized with the ground support team through fly-whisk signals to maintain spatial safety.",
+          "source": "https://fr.wikipedia.org/wiki/Punu_(peuple)"
+        }
+      ],
+      "learning_units": [],
+      "prerequisites": [
+        {
+          "description": "High-level balance conditioning and core strength required to manipulate tall stilts reaching up to three meters.",
+          "source": "https://fr.wikipedia.org/wiki/Punu_(peuple)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo masked stilt performer supported by an escort crew of up to 25 attendants, surrounded by a communal choir and percussion ensemble.",
+          "source": "https://fr.wikipedia.org/wiki/Punu_(peuple)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Manipulation of handheld fly whisks to signal instructions and reinforce coded communication.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Solo stilt masquerader making rapid, sudden trajectories through a central open space or among assembled spectators.",
+      "hips_and_torso": "Loose torso draped in voluminous fabric, executing violent and jerky shifts.",
+      "levels_and_jumps": "High elevation maintained continuously via three-meter stilts; jumps not described in sources.",
+      "partnering": "Close non-contact coordination with a dedicated ground support crew of up to 25 assistants who guide footing and maintain perimeter safety.",
+      "posture": "Elevated upright balance atop stilts measuring up to three meters, navigating with head tilted downward to peer through slit apertures.",
+      "signature_moves": [
+        {
+          "description": "Rapid, jerky maneuvering across the ground atop tall stilts up to three meters high.",
+          "name": "Stilt displacement"
+        },
+        {
+          "description": "Coded arm and hand movements using fly whisks to communicate with ground handlers.",
+          "name": "Fly-whisk signalling"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Uninitiated individuals mounting ritual stilts or simulating ancestral white kaolin masks without societal sanction; moving beyond the protective radius of the support crew."
+    },
+    "music_profile": {
+      "instruments": [
+        "percussion ensemble"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ancestral",
+        "energetic",
+        "supernatural",
+        "dramatic"
+      ],
+      "musical_form": "Choral responses interwoven with percussion breaks matching stilt accelerations.",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A dense percussion battery provides continuous rhythmic momentum, over which a communal choir chants poetic fragments recounting village history, lineage lore, and ritual calls.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Choir singing a collage of historical texts and ritual fragments."
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Solo stilt dancer surrounded by a protective support team of up to 25 members, framed by a percussion group and choir within a village gathering.",
+      "level_notes": "Novices train on lower stilts within the Ikwar variant using caricatured or fabric masks before ascending to the full three-meter stilts of the white Mukudj.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7ead814af1d3e323cd3b76e7adea10f0a348e81ee879cfa8bedc5e46d2cdc176",
+  "fingerprint": "25ae36611dea04bc59356c034491046758004755ba232e6cef3e967153314e39",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +83,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units",
+      "Investigate: What are the specific Yipunu names and construction techniques for the musical drums in the percussion ensemble? Evidence needed: Ethnomusicological field documentations of Punu Okuyi ceremonies in Ngounié and Nyanga."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +102,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific stepping counts and footwork drills are taught to apprentices transitioning from Ikwar to Mukudj? Evidence needed: Archival or instructional video showing apprenticing stilt-walkers in Gabon."
     ]
   },
   "id": "atlas:mukuji",
@@ -45,8 +114,27 @@
   ],
   "music_options": [],
   "name": "Mukudj",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9981745cd73285e0",
+      "next_evidence": "Ethnomusicological field documentations of Punu Okuyi ceremonies in Ngounié and Nyanga.",
+      "question": "What are the specific Yipunu names and construction techniques for the musical drums in the percussion ensemble?",
+      "source": "https://fr.wikipedia.org/wiki/Punu_(peuple)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources state only that a 'percussion ensemble' accompanies the dancer, without identifying instrument names or rhythmic meters."
+    },
+    {
+      "domain": "video",
+      "id": "192de75ea05b06d7",
+      "next_evidence": "Archival or instructional video showing apprenticing stilt-walkers in Gabon.",
+      "question": "What specific stepping counts and footwork drills are taught to apprentices transitioning from Ikwar to Mukudj?",
+      "source": "https://fr.wikipedia.org/wiki/Punu_(peuple)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Detailed footwork counts and step progressions are not described in text sources, preventing curriculum development."
+    }
+  ],
+  "research_file": "research_results/mukuji.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +145,11 @@
   },
   "slug": "mukuji",
   "sources": [
-    "https://en.wikipedia.org/wiki/Punu-Lumbo_mask",
-    "https://www.metmuseum.org/art/collection/search/318667"
+    "https://en.wikipedia.org/wiki/Punu_people",
+    "https://www.wikidata.org/wiki/Q2576790",
+    "https://fr.wikipedia.org/wiki/Punu_(peuple)",
+    "https://de.wikipedia.org/wiki/Bapunu"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

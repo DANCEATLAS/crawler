@@ -1,13 +1,72 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Mimetic acting depicting the picking of fragrant flowers from creepers and being trapped in the jungle",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic stepping coordinated with the tempo of the devotional song and chenda drum",
+      "formation_and_space": "Entering behind a red fabric screen supported by two women into the consecrated temple arena before the koochil",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo performance featuring dramatic interaction when the character Narada enters the arena",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The performer enters the arena concealed behind a red textile screen held by two women.",
+          "name": "Curtain entrance"
+        },
+        {
+          "description": "Dramatic miming of walking merrily and picking flowers tangled in forest vines.",
+          "name": "Flower-picking enactment"
+        }
+      ],
+      "tempo_feel": "Measured and soft, anchored by the restrained chenda rhythm",
+      "what_to_avoid": "Casual or non-consecrated theatrical imitation; the dance is an exclusive religious embodiment governed by traditional ritual vows."
+    },
+    "music_profile": {
+      "instruments": [
+        "chenda",
+        "ghungroo",
+        "padasaram"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "devotional",
+        "reverent",
+        "ceremonial"
+      ],
+      "musical_form": "Introductory praise songs to Ganesha transitioning to rhythmic storytelling verses",
+      "reference_recordings": [],
+      "rhythm_pattern": "Soft chenda rhythm accompanying stepping and devotional song",
+      "sound_description": "The acoustic texture is led by the performer's solo vocal recitation and invocations against the measured, soft beats of the chenda drum, punctuated by the metallic rustle of ankle bells (ghungroo and padasaram) as she steps.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Solo devotional singing by the performer praising Lord Ganesha and narrating the mythic events"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Procession entrance hidden behind a red curtain held by two attendants",
+        "Vocal rendition of introductory praise songs addressed to Lord Ganesha",
+        "Rhythmic stepping coordinated with devotional singing",
+        "Mimetic enactments depicting flower gathering among creepers and being trapped",
+        "Meeting Narada as he arrives with replacement clothing"
+      ],
+      "formation": "Solo embodiment accompanied by ritual attendants holding a curtain, moving in the sacred arena before the shrine",
+      "level_notes": "Not for public pedagogical instruction; sacred temple rite restricted by custom and ritual eligibility.",
+      "rhythm": "Rhythmic stepping set to devotional songs accompanied by a soft chenda rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "65fd8727449746ad525058da0d039351510df4daec55e65dc8612c182f90add3",
+  "fingerprint": "531c63dee6747a281f3a4414299ca4ab0378a8c363db1b4ec1a86f7a1044a6cd",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +74,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -58,8 +116,8 @@
   "slug": "devakkoothu",
   "sources": [
     "https://en.wikipedia.org/wiki/Devakkoothu",
-    "https://en.wikipedia.org/wiki/Category:Dances_of_Kerala"
+    "https://www.wikidata.org/wiki/Q13112706"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

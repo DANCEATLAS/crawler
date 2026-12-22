@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "Coco Berlin uses a detailed, breakdown-heavy teaching style focusing on alignment, weight distribution, and body awareness. She encourages students to test different postures and find what feels comfortable.",
   "language": "English",
@@ -113,5 +113,25 @@
   ],
   "distinctive_method": "Emphasizes self-exploration of posture by testing different foot widths and hand placements on the hips to increase body awareness."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:23:22Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a bellydance technique tutorial by an instructor named Coco Berlin",
+    "why": "The video is a bellydance instructional lesson by a person named Coco, not the Afro-Brazilian folk dance known as Coco.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "belly dance lesson",
+    "why": "The video is a belly dance instructional lesson taught by an instructor named Coco Berlin, not the Afro-Brazilian Coco dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

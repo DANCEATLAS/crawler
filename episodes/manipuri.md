@@ -117,7 +117,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 84 tutorial(s) of the classical-court family studied · videos studied: 84
+Source: 87 tutorial(s) of the classical-court family studied · videos studied: 87
 Counting: count the Complex rhythmic cycles (Talas) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui

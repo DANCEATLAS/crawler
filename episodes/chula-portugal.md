@@ -109,7 +109,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tapping steps back and forth across a spear (Rio Grande do Sul variant)
 NARRATION: Footwork from the sources: tapping steps back and forth across a spear (Rio Grande do Sul); short steps (Bahia)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / garra-ponta-largo · repetitions: 3
@@ -130,6 +130,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Touching the spear during the Rio Grande do Sul challenge.
+NARRATION: Teachers of this dance warn against: not stretching the ankle enough, leading to ankle strain
+NARRATION: Teachers of this dance warn against: losing posture during movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -172,7 +174,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tapping steps back and forth across a spear (Rio Grande do Sul variant)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / garra-ponta-largo · repetitions: 3
@@ -194,6 +196,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Touching the spear during the Rio Grande do Sul challenge.
+NARRATION: Teachers of this dance warn against: not stretching the ankle enough, leading to ankle strain
+NARRATION: Teachers of this dance warn against: losing posture during movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -235,7 +239,7 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tapping steps back and forth across a spear (Rio Grande do Sul variant)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / garra-ponta-largo · repetitions: 3
@@ -257,6 +261,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Touching the spear during the Rio Grande do Sul challenge.
+NARRATION: Teachers of this dance warn against: not stretching the ankle enough, leading to ankle strain
+NARRATION: Teachers of this dance warn against: losing posture during movement
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -298,9 +304,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3 / garra-ponta-largo
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: comeando pelo p esquerdo; garra ponta largo; p direito  frente; vamos de novo
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 10
+Cues: comeando pelo p esquerdo; garra ponta largo; p direito  frente; vamos de novo; puxa esquerda; fecha; chuta; volta
+Common mistakes the studied teachers name: not stretching the ankle enough, leading to ankle strain; losing posture during movement
 
 Sources (2): https://en.wikipedia.org/wiki/Chula_(music); https://www.wikidata.org/wiki/Q5116077

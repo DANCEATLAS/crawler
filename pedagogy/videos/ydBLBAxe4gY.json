@@ -121,5 +121,70 @@
   ],
   "distinctive_method": "Emphasizing partner communication and weight-sharing mechanics as the primary prerequisite for executing the turn smoothly."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-22T19:08:29Z",
+  "window": {
+   "start_s": 4,
+   "end_s": 484,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:47",
+      "name": "Initial hand hold",
+      "counts": "",
+      "feet": "Standing in place, facing partner",
+      "body": "Reach out one hand to partner's hand"
+     },
+     {
+      "t": "0:51",
+      "name": "Offer other hand",
+      "counts": "",
+      "feet": "Standing in place, facing partner",
+      "body": "Reach out the other hand to partner's hand"
+     },
+     {
+      "t": "0:58",
+      "name": "Grab other hand",
+      "counts": "",
+      "feet": "Standing in place, facing partner",
+      "body": "Grab partner's hand with the second hand"
+     },
+     {
+      "t": "1:01",
+      "name": "Release first hand",
+      "counts": "",
+      "feet": "Standing in place, facing partner",
+      "body": "Release the first hand while keeping the second hand connected"
+     },
+     {
+      "t": "1:08",
+      "name": "Reconnect first hand",
+      "counts": "",
+      "feet": "Standing in place, facing partner",
+      "body": "Bring the first hand back up to connect with partner's hand"
+     },
+     {
+      "t": "1:10",
+      "name": "Hand-over-hand turn",
+      "counts": "",
+      "feet": "Step in place, turning",
+      "body": "Continuously switch hands, one over the other, while turning with partner"
+     }
+    ],
+    "pattern": "The dancers face each other and turn by alternating hands, one over the other, in a continuous motion.",
+    "cannot_tell": "The speed of the turn and the specific footwork are not clearly visible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

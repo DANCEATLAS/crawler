@@ -2,11 +2,11 @@
  "contract": "da_music_card_v1",
  "slug": "chula-portugal",
  "name": "Chula",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 8,
+  "held": 1,
+  "one_witness": 7,
   "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
@@ -51,7 +51,7 @@
     "the teacher Chula Para Todos, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "missing"
@@ -60,8 +60,26 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Zapateio básico",
+     "counts": "1-10",
+     "teacher": "Mestre Chula",
+     "lesson": "0_DbhlofnuA"
+    },
+    {
+     "step": "Samba",
+     "counts": "1-10",
+     "teacher": "Mestre Chula",
+     "lesson": "0_DbhlofnuA"
+    },
+    {
+     "step": "Belisca",
+     "counts": "1-10",
+     "teacher": "Mestre Chula",
+     "lesson": "0_DbhlofnuA"
+    },
     {
      "step": "Primeiro Passo",
      "counts": "1-2-3",
@@ -82,7 +100,8 @@
     }
    ],
    "witnesses": [
-    "the teacher Chula Para Todos, in a filmed lesson"
+    "the teacher Chula Para Todos, in a filmed lesson",
+    "the teacher Mestre Chula, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -155,11 +174,27 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Chuta",
+     "teachers": 1
+    },
+    {
+     "call": "Fecha",
+     "teachers": 1
+    },
+    {
      "call": "garra, ponta, largo",
      "teachers": 1
     },
     {
+     "call": "Puxa esquerda",
+     "teachers": 1
+    },
+    {
      "call": "vamos de novo",
+     "teachers": 1
+    },
+    {
+     "call": "Volta",
      "teachers": 1
     }
    ],
@@ -189,5 +224,5 @@
   "the_tradition_is_named": "Portugal, Brazil, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

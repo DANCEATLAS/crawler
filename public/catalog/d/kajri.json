@@ -271,29 +271,9 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -301,8 +281,12 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "sound": "performance",
    "lesson_plan": "lesson",
    "study_video": "lesson"
   }
@@ -426,6 +410,58 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "O3OlOa5kSdM",
+   "url": "https://www.youtube.com/watch?v=O3OlOa5kSdM",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor stage in front of a school building with a yellow backdrop and two small potted trees",
+    "dancers": "5 young female dancers in group formation",
+    "formation_and_space": "initially holding sheer stoles across the width, then moving into a horizontal line, diagonal line, and circular ring formations",
+    "posture": "upright torso with soft knees, slight bounces and hip sways",
+    "footwork": "light stepping and tapping on beat, turning in place and shifting weight side to side",
+    "arms_and_hands": "flowing arm gestures overhead and side to side; initially holding sheer black-and-gold stoles, later joining hands in a circle",
+    "hips_and_torso": "gentle hip sways and rhythmic torso turns",
+    "partnering": "group circle holding hands and moving around together",
+    "levels_jumps_turns": "upright level with turns in place and travelling circles",
+    "costume_and_props": "green and orange-red saris with black blouses, braided hair tied with white ribbons, and sheer black stoles held by the ends",
+    "cannot_infer": "exact foot placement and rapid toe taps are obscured by long sari skirts and low camera resolution.",
+    "music_heard": {
+     "instruments": [
+      "dholak",
+      "harmonium",
+      "synthesizer/keyboard"
+     ],
+     "vocals": "solo female lead with chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 3,
+      "end_s": 15,
+      "what": "Dancers stretch sheer stoles overhead in a horizontal line, swaying hips and stepping side to side."
+     },
+     {
+      "start_s": 35,
+      "end_s": 48,
+      "what": "Dancers perform graceful arm waves above their heads while stepping lightly on alternate feet in a line."
+     },
+     {
+      "start_s": 198,
+      "end_s": 210,
+      "what": "Dancers join hands in a circle and travel clockwise with soft steps."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -435,6 +471,6 @@
   "polished": false,
   "file": "episodes/kajri.json"
  },
- "fingerprint": "05936bde240da6f9",
+ "fingerprint": "bdfd0784f4690c9d",
  "updated": "2026-12-22"
 }

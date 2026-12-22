@@ -117,5 +117,70 @@
   ],
   "distinctive_method": "Teaching a traditional folk dance designed specifically for wedding guests, using simple numbered counts in a home setting."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-22T19:06:51Z",
+  "window": {
+   "start_s": 25,
+   "end_s": 505,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "0:48",
+      "name": "Step 1",
+      "counts": "1",
+      "feet": "Right foot steps out to the right",
+      "body": "Hands held, facing forward"
+     },
+     {
+      "t": "0:51",
+      "name": "Step 2",
+      "counts": "2",
+      "feet": "Left foot crosses over in front of the right",
+      "body": "Hands held, facing forward"
+     },
+     {
+      "t": "0:54",
+      "name": "Step 3",
+      "counts": "3",
+      "feet": "Right foot steps to the right",
+      "body": "Hands held, facing forward"
+     },
+     {
+      "t": "0:56",
+      "name": "Step 4",
+      "counts": "4",
+      "feet": "Left foot kicks forward",
+      "body": "Hands held, facing forward"
+     },
+     {
+      "t": "0:58",
+      "name": "Step 5",
+      "counts": "5",
+      "feet": "Left foot steps back",
+      "body": "Hands held, facing forward"
+     },
+     {
+      "t": "1:00",
+      "name": "Step 6",
+      "counts": "6",
+      "feet": "Right foot kicks forward",
+      "body": "Hands held, facing forward"
+     }
+    ],
+    "pattern": "The six steps repeat continuously in a circle.",
+    "cannot_tell": "The speed of the music is not specified, and the dancers' feet are sometimes partially obscured by their clothing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
 }

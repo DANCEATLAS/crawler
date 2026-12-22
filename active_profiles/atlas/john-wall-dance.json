@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Colliding with others while moving and flexing"
+        ],
+        "counts": "1, 2, 3, 4",
+        "duration_minutes": "2",
+        "game_version": "A 'Follow the Leader' style game where children mimic the wrist twist during a walk."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid, jerky movements of the wrist",
+          "Over-flexing the elbow"
+        ],
+        "counts": "1, 2, 3, 4",
+        "seated_version": "The dance can be performed entirely while seated, focusing on the arm and wrist movements.",
+        "standing_version": "Perform the arm flexes while standing with feet shoulder-width apart for balance.",
+        "tempo_and_range": "Reduce the speed of the wrist rotation to ensure joint comfort."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Flexed arms with active wrist twisting",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Stationary or moving forward (as in a player introduction)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "None",
+      "partnering": "None",
+      "posture": "Upright, athletic stance",
+      "signature_moves": [
+        {
+          "description": "A rapid rotation of the wrist while the arm is held in a flexed position.",
+          "name": "The Wrist Twist"
+        }
+      ],
+      "tempo_feel": "Rhythmic and punctuated",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizers",
+        "Drum machine",
+        "Vocals"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Energetic",
+        "Celebratory",
+        "Urban"
+      ],
+      "musical_form": "Verse-chorus",
+      "reference_recordings": [
+        {
+          "artist": "Kenzo",
+          "title": "Do the Shizz"
+        },
+        {
+          "artist": "Troop 41",
+          "title": "Do the John Wall"
+        }
+      ],
+      "rhythm_pattern": "Standard hip-hop backbeat",
+      "sound_description": "The music is characterized by the heavy bass and rhythmic vocal delivery typical of late 2000s Southern-influenced hip-hop.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Rap/Hip-hop"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Flex the arm at the elbow",
+        "Rotate the wrist outward",
+        "Repeat the wrist twist rhythmically",
+        "Coordinate the arm flex with the beat"
+      ],
+      "formation": "Solo or individual within a group",
+      "level_notes": "The move is accessible to beginners as it focuses on upper body coordination.",
+      "rhythm": "4/4 hip-hop beat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "57656ddf22c5a9d764cb96daff6032a9a3249f332fb44fdeb9100bc6eb0bf28e",
+  "fingerprint": "9cd366c29e5552e4b3034c7cf14363ee3c26f15e1f37cbe6c1c36a084c5a01fc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +94,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +111,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used by LaShawn Talbert in the 'Do the Shizz' video? Evidence needed: https://en.wikipedia.org/wiki/John_Wall_Dance"
     ]
   },
   "id": "atlas:john-wall-dance",
@@ -45,8 +123,18 @@
   ],
   "music_options": [],
   "name": "John Wall Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "73ed66f02d2e65b2",
+      "next_evidence": "https://en.wikipedia.org/wiki/John_Wall_Dance",
+      "question": "What are the specific footwork patterns used by LaShawn Talbert in the 'Do the Shizz' video?",
+      "source": "https://en.wikipedia.org/wiki/John_Wall_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only describe upper body movements, but a full instructional profile requires the lower body foundation."
+    }
+  ],
+  "research_file": "research_results/john-wall-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +146,7 @@
   "slug": "john-wall-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/John_Wall_Dance",
-    "Source: John Wall Dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/John_Wall_Dance"
+    "https://www.wikidata.org/wiki/Q6262769"
   ],
   "state": "researching",
   "video_evidence": []

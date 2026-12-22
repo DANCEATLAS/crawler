@@ -1,0 +1,76 @@
+{
+ "youtube_id": "tIGV4k-TwEk",
+ "slug": "bon-odori-japan",
+ "dance": "Bon Odori",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:14:46Z",
+ "url": "https://www.youtube.com/watch?v=tIGV4k-TwEk",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public park with green grass, cherry blossom trees in full bloom, and a tall monument; onlookers stand around the perimeter behind a ribbon rope",
+  "dancers": "large mixed group of adults and children of various ages, both men and women",
+  "formation_and_space": "large circle formation moving counterclockwise around a central drummer on a drum stand",
+  "posture": "upright posture with relaxed, slightly bent knees and natural weight shifting",
+  "footwork": "simple stepping or shuffling traveling forward around the circle in time with the beat",
+  "arms_and_hands": "arms move in synchronized gestures, extending outward, waving, or making circular motions overhead with open hands",
+  "hips_and_torso": "minimal hip movement, torso remains upright with gentle natural swaying",
+  "partnering": "none; individual dancing within the circle formation",
+  "levels_jumps_turns": "standing level throughout, no jumps or floor work, occasional gentle pivots or turns",
+  "costume_and_props": "many dancers wear traditional patterned yukata robes with obis; others wear casual everyday clothing",
+  "cannot_infer": "exact footwork detail is obscured by grass and distance; fast foot shifts cannot be verified from video frame rate.",
+  "music_heard": {
+   "instruments": [
+    "taiko drum",
+    "flute"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 36,
+    "end_s": 45,
+    "what": "dancers circle the central drum, stepping in unison while raising and waving arms overhead"
+   },
+   {
+    "start_s": 100,
+    "end_s": 112,
+    "what": "dancers perform synchronized circular arm gestures and soft steps moving around the circle"
+   },
+   {
+    "start_s": 126,
+    "end_s": 140,
+    "what": "dancers wave hands upward and outward in a repeating rhythmic gesture while stepping along the circle"
+   },
+   {
+    "start_s": 249,
+    "end_s": 262,
+    "what": "group circles the drum with fluid arm sweeps and continuous stepping steps"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:47Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A communal Bon Odori dance performed in a circle.",
+    "why": "The video depicts a group performing a traditional Bon Odori in a circle around a central drummer, consistent with the described folk tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

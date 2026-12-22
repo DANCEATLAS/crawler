@@ -1,0 +1,80 @@
+{
+ "youtube_id": "AQigQzpy8JM",
+ "slug": "mbende-jerusarema",
+ "dance": "Mbende Jerusarema",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:09:56Z",
+ "url": "https://www.youtube.com/watch?v=AQigQzpy8JM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage at a public event",
+  "dancers": "group of men and women",
+  "formation_and_space": "group in a line, with soloists moving in front",
+  "posture": "torso bent forward, knees bent, weight low",
+  "footwork": "fast, rhythmic stomping and kicking, often in sync with the drum beat",
+  "arms_and_hands": "arms held out to the sides or raised, hands often open",
+  "hips_and_torso": "hips and torso move with the rhythm, often with a slight shimmy or shake",
+  "partnering": "none",
+  "levels_jumps_turns": "jumps, squats, and low-level movements",
+  "costume_and_props": "traditional attire with animal skins, headpieces, and some dancers holding or interacting with a clay pot",
+  "cannot_infer": "low-resolution video makes it difficult to see precise footwork and weight transfer",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "call and response",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "dancers stomping in unison while moving across the stage"
+   },
+   {
+    "start_s": 28,
+    "end_s": 35,
+    "what": "a dancer kneeling and interacting with a clay pot on the ground"
+   },
+   {
+    "start_s": 113,
+    "end_s": 120,
+    "what": "a dancer performing a low, crouching movement while moving across the stage"
+   },
+   {
+    "start_s": 147,
+    "end_s": 155,
+    "what": "dancers performing a series of high kicks and jumps in unison"
+   },
+   {
+    "start_s": 222,
+    "end_s": 230,
+    "what": "dancers performing a series of rapid, rhythmic jumps"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:24:01Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Zezuru Shona Mbende Jerusarema dance performance by a troupe.",
+    "why": "The video features traditional Zezuru Shona movements like crouching and rhythmic stomping, consistent with the Mbende Jerusarema dance from the Murewa district.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

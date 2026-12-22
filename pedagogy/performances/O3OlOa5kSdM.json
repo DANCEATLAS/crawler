@@ -1,0 +1,72 @@
+{
+ "youtube_id": "O3OlOa5kSdM",
+ "slug": "kajri",
+ "dance": "Kajri",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:18:50Z",
+ "url": "https://www.youtube.com/watch?v=O3OlOa5kSdM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor stage in front of a school building with a yellow backdrop and two small potted trees",
+  "dancers": "5 young female dancers in group formation",
+  "formation_and_space": "initially holding sheer stoles across the width, then moving into a horizontal line, diagonal line, and circular ring formations",
+  "posture": "upright torso with soft knees, slight bounces and hip sways",
+  "footwork": "light stepping and tapping on beat, turning in place and shifting weight side to side",
+  "arms_and_hands": "flowing arm gestures overhead and side to side; initially holding sheer black-and-gold stoles, later joining hands in a circle",
+  "hips_and_torso": "gentle hip sways and rhythmic torso turns",
+  "partnering": "group circle holding hands and moving around together",
+  "levels_jumps_turns": "upright level with turns in place and travelling circles",
+  "costume_and_props": "green and orange-red saris with black blouses, braided hair tied with white ribbons, and sheer black stoles held by the ends",
+  "cannot_infer": "exact foot placement and rapid toe taps are obscured by long sari skirts and low camera resolution.",
+  "music_heard": {
+   "instruments": [
+    "dholak",
+    "harmonium",
+    "synthesizer/keyboard"
+   ],
+   "vocals": "solo female lead with chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 3,
+    "end_s": 15,
+    "what": "Dancers stretch sheer stoles overhead in a horizontal line, swaying hips and stepping side to side."
+   },
+   {
+    "start_s": 35,
+    "end_s": 48,
+    "what": "Dancers perform graceful arm waves above their heads while stepping lightly on alternate feet in a line."
+   },
+   {
+    "start_s": 198,
+    "end_s": 210,
+    "what": "Dancers join hands in a circle and travel clockwise with soft steps."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:56Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group folk dance performance of Kajri.",
+    "why": "The video features a group performing a folk dance to traditional instrumentation, consistent with the regional monsoon dance form of Uttar Pradesh and Bihar.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

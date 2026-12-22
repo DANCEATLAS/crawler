@@ -1,0 +1,80 @@
+{
+ "youtube_id": "LWShyxXQecU",
+ "slug": "highland-dance",
+ "dance": "Highland dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:12:02Z",
+ "url": "https://www.youtube.com/watch?v=LWShyxXQecU",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor Highland games, on a raised wooden platform on a grass field, with spectators in bleachers in the background",
+  "dancers": "two women",
+  "formation_and_space": "side-by-side, facing the audience",
+  "posture": "upright torso, shoulders back, knees bent during jumps and steps",
+  "footwork": "precise, rapid, and intricate footwork, including toe-heel steps, hops, and kicks, performed on the balls of the feet",
+  "arms_and_hands": "arms held high above the head with hands in a specific position, sometimes moving to the hips or out to the sides",
+  "hips_and_torso": "torso remains relatively still and upright while the legs perform complex movements",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent jumps and hops, with legs extended or bent in the air",
+  "costume_and_props": "traditional Highland dance dresses with white aprons, lace-up bodices, and ghillies (soft dance shoes)",
+  "cannot_infer": "the exact name of the specific Highland dance being performed, as it is a general Highland dance performance",
+  "music_heard": {
+   "instruments": [
+    "bagpipes"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "a series of rapid, precise hops on one foot while the other foot performs a quick, intricate pattern"
+   },
+   {
+    "start_s": 7,
+    "end_s": 12,
+    "what": "a jump with both arms raised high above the head, followed by a quick, sharp movement of the legs"
+   },
+   {
+    "start_s": 20,
+    "end_s": 25,
+    "what": "a series of jumps with one leg extended to the side, while the other leg remains bent"
+   },
+   {
+    "start_s": 40,
+    "end_s": 45,
+    "what": "a quick, sharp turn while maintaining an upright posture and precise footwork"
+   },
+   {
+    "start_s": 55,
+    "end_s": 60,
+    "what": "a series of rapid, intricate steps with arms held high, showcasing agility and precision"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:01Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A competitive Highland dance performance at the Grampian Games.",
+    "why": "The description confirms Highland dance attire, bagpipe music, and technical movements consistent with the Highland dance tradition, despite the title's confusing mention of Irish Jig.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

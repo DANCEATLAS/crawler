@@ -1,0 +1,68 @@
+{
+ "youtube_id": "sTGBOi9-5bc",
+ "slug": "nguni-stick-fighting",
+ "dance": "Nguni stick fighting",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:13:00Z",
+ "url": "https://www.youtube.com/watch?v=sTGBOi9-5bc",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor dirt yard and grassy field areas, surrounded by large crowds of spectators watching",
+  "dancers": "pairs of male participants dueling; large group of spectators watching",
+  "formation_and_space": "pairs facing each other in an open space, surrounded by a ring of standing spectators",
+  "posture": "athletic, slightly crouched forward with bent knees and weight balanced on the balls of the feet",
+  "footwork": "quick stepping, sliding, and dodging on the balls of the feet to evade strikes",
+  "arms_and_hands": "arms actively swinging, holding and crossing long sticks overhead and in front to parry and strike",
+  "hips_and_torso": "torso twists and bends dynamically to dodge incoming strikes",
+  "partnering": "competitive interaction between pairs with direct stick contact and blocking, no physical body contact",
+  "levels_jumps_turns": "low crouching, sudden lunges, occasional ducking low to the ground",
+  "costume_and_props": "casual clothing including jackets, t-shirts, caps, some wearing protective gear like helmets; holding two long wooden sticks each, some with small shields or cloth wrapped around hands",
+  "cannot_infer": "exact footwork details and weight transfers are obscured by rapid camera cuts and distance",
+  "music_heard": {
+   "instruments": [],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": ""
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 4,
+    "what": "two men circling and clashing long sticks together overhead in a rapid duel"
+   },
+   {
+    "start_s": 9,
+    "end_s": 12,
+    "what": "intense overhead stick blocking and parrying between two opponents close together"
+   },
+   {
+    "start_s": 13,
+    "end_s": 16,
+    "what": "two men holding long sticks and small shields, stepping back and forth in a fighting stance"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:24:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Nguni stick fighting combat between pairs in an outdoor setting.",
+    "why": "The video depicts the traditional martial art of stick fighting, including the use of sticks, shields, and the specific competitive dueling style described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

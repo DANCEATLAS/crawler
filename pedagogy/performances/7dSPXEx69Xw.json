@@ -1,0 +1,81 @@
+{
+ "youtube_id": "7dSPXEx69Xw",
+ "slug": "seis-puerto-rico",
+ "dance": "Seis",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:10:28Z",
+ "url": "https://www.youtube.com/watch?v=7dSPXEx69Xw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "stage performance under theatrical lighting",
+  "dancers": "ten dancers, mixed group of men and women",
+  "formation_and_space": "starts in two parallel lines facing front, transitioning into circles and pairs moving across the stage",
+  "posture": "upright torso, slight knee lift and flexible footwork",
+  "footwork": "fast rhythmic stepping and heel-toe taps on the beat; exact foot placement details cannot be seen due to floor-length skirts and distance",
+  "arms_and_hands": "women hold and wave full skirts creating sweeping motions; men hold arms at sides, raise hats, or hold partners",
+  "hips_and_torso": "minimal torso isolation, natural movement with steps",
+  "partnering": "pairs hold hands in promenade or ballroom hold, spin and switch partners",
+  "levels_jumps_turns": "frequent fast spins, brief kneeling positions on the floor",
+  "costume_and_props": "women wear colorful ruffled peasant dresses with red accents and hair flowers; men wear white trousers, white shirts, sashes, and straw hats",
+  "cannot_infer": "exact footwork details and subtle weight changes are obscured by long costumes and low-resolution video",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "percussion"
+   ],
+   "vocals": "solo and chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 8,
+    "end_s": 15,
+    "what": "dancers spin in place while women rapidly flare their ruffled skirts outward in sweeping circles"
+   },
+   {
+    "start_s": 25,
+    "end_s": 33,
+    "what": "men step in place with high knee lifts while women circle around them waving skirts"
+   },
+   {
+    "start_s": 54,
+    "end_s": 62,
+    "what": "group forms a circle and performs synchronized fast footwork steps while holding and shaking skirts"
+   },
+   {
+    "start_s": 147,
+    "end_s": 155,
+    "what": "men lift their straw hats high in one hand while stepping energetically to the beat"
+   },
+   {
+    "start_s": 224,
+    "end_s": 229,
+    "what": "all dancers drop to one knee on the stage floor in unison"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:24:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Puerto Rican Jíbaro folk dance performance featuring Seis, Bomba, and Plena.",
+    "why": "The performance features traditional Jíbaro attire, instrumentation, and rhythmic footwork consistent with the Seis folk tradition, despite modern stage choreography.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

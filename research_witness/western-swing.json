@@ -1,0 +1,130 @@
+{
+ "slug": "western-swing",
+ "version": 4,
+ "fingerprint": "236f3ef913e4d420",
+ "asked_at": "2026-12-22T19:56:49Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Western_swing",
+   "kind": "encyclopedia",
+   "chars": 15149
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Western_swing",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Western_swing",
+   "kind": "encyclopedia",
+   "chars": 851
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Western_swing",
+   "kind": "encyclopedia",
+   "chars": 2133
+  },
+  {
+   "url": "https://archive.org/details/festivalofameric00fe",
+   "kind": "book",
+   "chars": 4390
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Western swing is a subgenre of traditional country music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Western_swing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Western swing began in the dance halls of small towns throughout the lower Great Plains in the late 1920s and early 1930s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Western_swing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers performed simple couples dances, two-steps, and the Lindy Hop with Western twirls.",
+   "stands_on": "https://en.wikipedia.org/wiki/Western_swing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Electrically amplified stringed instruments, especially the steel guitar, provide the music's distinctive sound.",
+   "stands_on": "https://en.wikipedia.org/wiki/Western_swing",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Western_swing",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El sonido distintivo del género, lo aportaba la electrificación de los instrumentos de cuerda, y especialmente de la lap steel guitar"
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Western_swing",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Os instrumentos de cordas amplificados eletricamente, especialmente o violão de aço, dão à música um som distinto."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Western_swing",
+   "quote": "Western swing es un estilo de música proveniente de la música Western y hoy en día considerado subgénero del country.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Western_swing",
+   "quote": "O western-swing (em portugues: balanço ocidental) é um subgenero da música country americana",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Western_swing",
+   "quote": "El western swing comenzó en las salas de baile de las pequeñas ciudades del sur de las Grandes Llanuras, a finales de la década de 1920",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Western_swing",
+   "quote": "O western-swing (em portugues: balanço ocidental) é um subgenero da música country americana que se originou no final da década de 1920 na região sul e oeste dos Estados Unidos.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

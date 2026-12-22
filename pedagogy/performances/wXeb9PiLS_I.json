@@ -1,0 +1,73 @@
+{
+ "youtube_id": "wXeb9PiLS_I",
+ "slug": "schottische",
+ "dance": "Schottische",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:18:04Z",
+ "url": "https://www.youtube.com/watch?v=wXeb9PiLS_I",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "a rustic barn-like interior with hay bales, likely a dance hall or event space",
+  "dancers": "four couples, mixed men and women",
+  "formation_and_space": "couples arranged in a line, moving in a counter-clockwise circle around the room",
+  "posture": "upright torso, knees slightly bent, weight shifts with the steps",
+  "footwork": "a repeating pattern of two side-steps followed by a two-step, often described as a 'step-together-step' or 'chassé' movement, performed on the beat",
+  "arms_and_hands": "couples hold hands in a 'sweetheart' position (side-by-side, man's right hand holding woman's right, man's left hand holding woman's left, with arms crossed in front), occasionally raising arms for turns",
+  "hips_and_torso": "relatively still, with natural movement resulting from the steps",
+  "partnering": "close contact in a side-by-side 'sweetheart' hold, moving in unison",
+  "levels_jumps_turns": "mostly flat-footed, with occasional turns initiated by the man, no significant jumps or floor work",
+  "costume_and_props": "western-style clothing: cowboy hats, button-down shirts, jeans, and boots",
+  "cannot_infer": "the exact weight transfer and precision of footwork is difficult to determine due to the camera angle and distance",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "drums",
+    "fiddle",
+    "bass"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 12,
+    "end_s": 16,
+    "what": "the basic side-step and two-step pattern in the sweetheart position"
+   },
+   {
+    "start_s": 16,
+    "end_s": 19,
+    "what": "a turn where the man raises the woman's right hand to guide her under his arm"
+   },
+   {
+    "start_s": 25,
+    "end_s": 29,
+    "what": "a variation where the man raises both hands to create an arch for the woman to turn under"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:35Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a country-western style schottische dance",
+    "why": "The video features the characteristic side-step and two-step pattern of the schottische, adapted into a regional country-western social dance format.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

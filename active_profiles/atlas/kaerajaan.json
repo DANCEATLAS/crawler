@@ -1,13 +1,64 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "06887b5384eeb363b85e99c18b3e6d02f56589eac058b56d239a16f358acce6a",
+  "fingerprint": "cef8025170ecc66ef5e7e21aa72cf0227cd8b5a3c8f16cc019d52d71eb0a3777",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +66,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific step descriptions and musical characteristics are contained in Anna Raudkats' original 1926 publication of Eesti rahvatantsud regarding Kaerajaan? Evidence needed: Examine the primary text and dance notations in Eesti rahvatantsud (1926)."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +96,18 @@
   ],
   "music_options": [],
   "name": "Kaerajaan",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9b36745e553b4d6c",
+      "next_evidence": "Examine the primary text and dance notations in Eesti rahvatantsud (1926).",
+      "question": "What specific step descriptions and musical characteristics are contained in Anna Raudkats' original 1926 publication of Eesti rahvatantsud regarding Kaerajaan?",
+      "source": "https://en.wikipedia.org/wiki/Anna_Raudkats",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current text sources lack movement and music details required for interactive teaching."
+    }
+  ],
+  "research_file": "research_results/kaerajaan.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +118,8 @@
   },
   "slug": "kaerajaan",
   "sources": [
-    "https://www.wikidata.org/wiki/Q12366001",
-    "http://eestikultuurist.ut.ee/rahvariided/index.php/en/estonian-folk-dance/kaerajaan"
+    "https://en.wikipedia.org/wiki/Anna_Raudkats",
+    "https://www.wikidata.org/wiki/Q12366001"
   ],
   "state": "researching",
   "video_evidence": []

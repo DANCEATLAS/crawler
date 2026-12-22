@@ -1,0 +1,851 @@
+{
+ "slug": "maruni",
+ "name": "Maruni",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T17:32:59Z",
+ "qc_score": 9.1,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Maruni",
+   "Maruni Naach",
+   "Thale Maruni",
+   "Pangdure"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Maruni",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The King's Army and the Liar-Clown",
+     "This is Maruni. 14th Century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (6W47kFqko2M)",
+     "Title card: Maruni · Nepal · 14th Century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated within the Magar community during the 14th or 15th century under King Balihang Rana Magar of Palpa, Pokhara, and Butwal.",
+     "It was initially performed by the Magar army.",
+     "As the Magar people migrated from Western to Eastern Nepal, the dance evolved and was eventually adopted by Gurung, Kirat, and Khas communities."
+    ],
+    "on_screen": [
+     "Map: Nepal · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a festival dance for Dashain and Tihar, it commemorates the victory of good over evil.",
+     "It is also performed during the Balihang festival (Deusi Nach) to honor the legacy of King Balihang and for the welfare of specific households.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers perform in a group, often accompanied by a Dhatu Waray (clown).",
+     "The performance follows a sequence of parts: Jhyaure, Saran Maruni, Sorathi Garra, Khyali, and a concluding welfare dance.",
+     "While specific footwork is not detailed in the primary sources, it is described as a 'song dance' where movement is synchronized with the madal drum's rhythmic cycles (tal).",
+     "Watch for Dhatu Waray antics."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (6W47kFqko2M)",
+     "Captions name each signature move as it appears",
+     "Formation: Group formation; includes a clown (Dhatu Waray) who moves freely to interact with the audience or dancers"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is accompanied by the Naumati Baja, a traditional nine-instrument orchestra.",
+     "The madal (a cylindrical hand drum) is the central instrument, defining the rhythmic cycles.",
+     "Listen for the Madal, Naumati Baja (9-instrument orchestra), Basuri (flute), Murali (flute).",
+     "The pulse is Varies by section (Khyali, Jhyaure, etc.).",
+     "The sound is dominated by the resonant, earthy thumping of the madal drum, layered with the high-pitched melodies of flutes and the brassy ensemble of the Naumati Baja."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Pangdure (Maruni) Folk Dances — Subi Shah (archival)",
+     "Waveform or rhythm-pattern graphic: Genre-defining rhythmic cycles (tal) played on the madal"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear colorful clothing and rich ornaments, including distinctive nose rings.",
+     "Performances typically take place during the Dashain and Tihar festivals, as well as at personal events like marriages."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "King Balihang Rana Magar is the central historical figure associated with the dance's creation.",
+     "Subi Shah (1960s-70s) was a leading exponent and innovator who documented the Pangdure (Maruni) traditions.",
+     "Maruni in Western Nepal differs from the versions in Eastern Nepal.",
+     "The dance is a subclass of Nepalese folk dance, specifically belonging to the Magar community's heritage, with later influences from and on Gurung and Kirat traditions."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Maruni is sibling of Sorathi: Both were created in Western Nepal by the Magar community and are often performed together.",
+     "Maruni is same region of Tamang Selo: Another major Himalayan folk dance of Nepal."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Follow the madal rhythm (tal)",
+     "Execute the Jhyaure sequence",
+     "Count it: 5-6-7-8 and 1 through 16.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the 600-year-old Magar tradition that transformed a royal military ritual into a vibrant Himalayan festival dance.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Mastering the Madal Pulse",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Mastering the Madal Pulse.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 and 1 through 16. The meter is Varies by section (Khyali, Jhyaure, etc.).",
+      "Rhythm pattern: Genre-defining rhythmic cycles (tal) played on the madal.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Follow the madal rhythm (tal)",
+      "Step 2: Execute the Jhyaure sequence",
+      "Drill: Clapping to the basic tal"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 16",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 and 1 through 16",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute the Khyali sequence",
+      "Step 4: Perform the concluding welfare sequence",
+      "Drill: Walking in time with the madal beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 and 1 through 16",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Identifying the change in rhythm between sections"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Lack of synchronization with the madal tal; disrespecting the traditional sequence of the dance parts",
+      "Teachers of this dance warn against: moving both knees too much without focusing on the front knee",
+      "Teachers of this dance warn against: confusion when combining hands and legs"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated.",
+      "For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 and 1 through 16.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Mastering the Madal Pulse.",
+      "Originally a festival dance for Dashain and Tihar, it commemorates the victory of good over evil.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Jhyaure Step",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Jhyaure Step.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 and 1 through 16. The meter is Varies by section (Khyali, Jhyaure, etc.).",
+      "Rhythm pattern: Genre-defining rhythmic cycles (tal) played on the madal.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Follow the madal rhythm (tal)",
+      "Step 2: Execute the Jhyaure sequence",
+      "Drill: Basic folk step synchronization"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 16",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 and 1 through 16",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute the Khyali sequence",
+      "Step 4: Perform the concluding welfare sequence",
+      "Dhatu Waray antics: Comedic, improvisational movements by the clown figure to provide relief",
+      "Drill: Arm movements corresponding to the song-dance lyrics"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 and 1 through 16",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining group formation"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Lack of synchronization with the madal tal; disrespecting the traditional sequence of the dance parts",
+      "Teachers of this dance warn against: moving both knees too much without focusing on the front knee",
+      "Teachers of this dance warn against: confusion when combining hands and legs"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated.",
+      "For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 and 1 through 16.",
+      "Full tempo, the whole sequence, twice. Formation: Group formation; includes a clown (Dhatu Waray) who moves freely to interact with the audience or dancers"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Jhyaure Step.",
+      "King Balihang Rana Magar is the central historical figure associated with the dance's creation.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Character and Sequence",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Character and Sequence.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Magar elder or a preservationist like the late Subi Shah, emphasizing history and rhythmic precision"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 and 1 through 16. The meter is Varies by section (Khyali, Jhyaure, etc.).",
+      "Rhythm pattern: Genre-defining rhythmic cycles (tal) played on the madal.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute the Khyali sequence",
+      "Step 2: Perform the concluding welfare sequence",
+      "Drill: Performing the Saran Maruni opening"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 16",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 and 1 through 16",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Dhatu Waray antics: Comedic, improvisational movements by the clown figure to provide relief",
+      "Drill: Interacting with the Dhatu Waray figure"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 and 1 through 16",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Executing the concluding welfare sequence"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Lack of synchronization with the madal tal; disrespecting the traditional sequence of the dance parts",
+      "Teachers of this dance warn against: moving both knees too much without focusing on the front knee",
+      "Teachers of this dance warn against: confusion when combining hands and legs"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated. · For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand gestures and upper body swaying to the madal rhythm while seated.",
+      "For children: The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 and 1 through 16.",
+      "Full tempo, the whole sequence, twice. Formation: Group formation; includes a clown (Dhatu Waray) who moves freely to interact with the audience or dancers"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Character and Sequence.",
+      "The dance is a subclass of Nepalese folk dance, specifically belonging to the Magar community's heritage, with later influences from and on Gurung and Kirat traditions.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Varies by section (Khyali, Jhyaure, etc.)",
+  "rhythm_pattern": "Genre-defining rhythmic cycles (tal) played on the madal",
+  "instruments": [
+   "Madal",
+   "Naumati Baja (9-instrument orchestra)",
+   "Basuri (flute)",
+   "Murali (flute)",
+   "Sahandi"
+  ],
+  "vocal_style": "Song-dance format where dancers or accompaniment sing folk tunes",
+  "musical_form": "Multi-part suite including Jhyaure, Saran Maruni, and Khyali",
+  "mood": [
+   "festive",
+   "commemorative",
+   "rhythmic",
+   "vibrant"
+  ],
+  "sound_description": "The sound is dominated by the resonant, earthy thumping of the madal drum, layered with the high-pitched melodies of flutes and the brassy ensemble of the Naumati Baja.",
+  "listen_before_composing": [
+   "Pangdure (Maruni) Folk Dances — Subi Shah (archival)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Maruni (Nepal). Meter Varies by section (Khyali, Jhyaure, etc.). Rhythm pattern: Genre-defining rhythmic cycles (tal) played on the madal. Instruments: Madal, Naumati Baja (9-instrument orchestra), Basuri (flute), Murali (flute), Sahandi. Vocal style: Song-dance format where dancers or accompaniment sing folk tunes. Form: Multi-part suite including Jhyaure, Saran Maruni, and Khyali. Mood: festive, commemorative, rhythmic, vibrant. It should sound like this: The sound is dominated by the resonant, earthy thumping of the madal drum, layered with the high-pitched melodies of flutes and the brassy ensemble of the Naumati Baja. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "6W47kFqko2M",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dancers wear colorful clothing and rich ornaments, including distinctive nose rings. Performances typically take place during the Dashain and Tihar festivals, as well as at personal events like marriages.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMaruni_Dance_Sikkim.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Maruni_Dance_Sikkim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/Maruni_Dance_Sikkim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ramesh Lalwani / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaruni_Dance_Sikkim.jpg",
+    "description": "Maruni dance is the oldest and most popular one of the Nepalis. Though associated with the Tihar festival, it has now come to be performed on family occasions like marriages. Commemorating the victory of good over evil, the dancers in this dance are dressed in colorful costumes and magnificent ornaments. Accompanied by \"Dhatu Waray\" or a clown, the dancers visit the nearby houses. A nine instrumen"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The madal drum",
+   "Traditional nose rings (bulaki)",
+   "The colorful, multi-layered Magar dress",
+   "Himalayan hillside settings"
+  ],
+  "costume_notes": "Dancers wear colorful clothing and rich ornaments, including distinctive nose rings. Performances typically take place during the Dashain and Tihar festivals, as well as at personal events like marriages.",
+  "setting_notes": "Originally a festival dance for Dashain and Tihar, it commemorates the victory of good over evil. It is also performed during the Balihang festival (Deusi Nach) to honor the legacy of King Balihang and for the welfare of specific households.",
+  "map": {
+   "country": "Nepal",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
+  "counting": "5-6-7-8 and 1 through 16",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 16"
+  ],
+  "cues": [
+   "5-6-7-go",
+   "push",
+   "slow slow",
+   "left hand",
+   "right hand",
+   "flip",
+   "roll"
+  ],
+  "common_mistakes": [
+   "moving both knees too much without focusing on the front knee",
+   "confusion when combining hands and legs"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "follow_along",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic leg push step",
+    "counts": "1 to 16",
+    "description": "Pushing the floor with alternate feet while keeping a bouncy rhythm."
+   },
+   {
+    "name": "Hand movements",
+    "counts": "1 to 16",
+    "description": "Four variations of arm and hand sweeps coordinated with the body."
+   },
+   {
+    "name": "Thal flipping technique",
+    "counts": "",
+    "description": "A hand movement technique used to flip a plate in the Maruni dance."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Maruni",
+  "https://www.wikidata.org/wiki/Q6777970",
+  "https://archive.org/details/c6fe7937-03a4-4388-8652-f2b1829af7da"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "8070a1a8b4db131e2afa2bd3be1d3ad187bcbc785715ba62710cd17d89c3acbe",
+ "hero_checked": "pass"
+}

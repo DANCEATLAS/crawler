@@ -1,0 +1,70 @@
+{
+ "youtube_id": "zMOO8OiFhVA",
+ "slug": "polska-sweden",
+ "dance": "Polska (Sweden)",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:16:07Z",
+ "url": "https://www.youtube.com/watch?v=zMOO8OiFhVA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large, indoor hall with wooden floors, likely a dance studio or community center, with an audience standing in a circle around the dancers.",
+  "dancers": "One couple, a man and a woman.",
+  "formation_and_space": "The couple dances in the center of a circle formed by the audience.",
+  "posture": "Upright, with a slight forward lean during the turning sections.",
+  "footwork": "The dancers perform a rhythmic, walking-based step, with a distinct emphasis on the beat. The steps are small and close to the floor.",
+  "arms_and_hands": "The couple holds each other in a close, upright position, with one hand on the partner's back and the other held up, sometimes above their heads.",
+  "hips_and_torso": "The torso remains relatively stable, with some rotation during the turns.",
+  "partnering": "The couple maintains a close, continuous hold, with the man leading the woman through the turns.",
+  "levels_jumps_turns": "The dance involves continuous, smooth turns, with no jumps or floor work.",
+  "costume_and_props": "The dancers are wearing casual, everyday clothing.",
+  "cannot_infer": "The exact footwork and weight transfer are difficult to see due to the camera angle and the dancers' clothing.",
+  "music_heard": {
+   "instruments": [
+    "fiddle"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The couple begins with a rhythmic, walking-based step, holding each other in a close, upright position."
+   },
+   {
+    "start_s": 15,
+    "end_s": 25,
+    "what": "The couple transitions into a smooth, continuous turn, with the man leading the woman."
+   },
+   {
+    "start_s": 35,
+    "end_s": 45,
+    "what": "The couple continues to turn, with the woman's arm raised above her head."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Swedish slängpolska couple dance demonstration.",
+    "why": "The video shows a couple performing a slängpolska, which is explicitly listed as a variant of the Swedish polska.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

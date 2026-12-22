@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "maypole-dance",
  "name": "Maypole dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -523,16 +523,193 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "6TLhLGGulgA",
+   "url": "https://www.youtube.com/watch?v=6TLhLGGulgA",
+   "title": "Maypole Dancing Tutorial",
+   "channel": "Tourism, Antiquities, & Creative Industries ",
+   "analysed_on": "2026-12-22",
+   "level": "mixed",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "A group of children performs the Maypole dance."
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "context",
+     "note": "The teacher explains the history and significance of the Maypole dance."
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "other",
+     "note": "The teacher describes the physical requirements of the pole and ribbons."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic setup and the importance of numbering dancers."
+    },
+    {
+     "t": "2:01",
+     "seconds": 121,
+     "segment": "breakdown",
+     "note": "The teacher explains the in-and-out movement pattern."
+    },
+    {
+     "t": "3:16",
+     "seconds": 196,
+     "segment": "other",
+     "note": "The teacher discusses the evolution of the music used for the dance."
+    },
+    {
+     "t": "4:14",
+     "seconds": 254,
+     "segment": "other",
+     "note": "The teacher emphasizes the importance of concentration and cooperation."
+    }
+   ],
+   "steps": [
+    {
+     "name": "In-and-out weaving",
+     "counts": "1-2-3-4-5",
+     "description": "Dancers weave in and out of each other while holding ribbons."
+    }
+   ],
+   "cues": [
+    "Even numbers go in, odd numbers go out.",
+    "Concentration is important.",
+    "Cooperate with your partner."
+   ],
+   "images": [
+    "The dance is an in-and-out arrangement."
+   ],
+   "common_mistakes": [
+    "Dancers making a mix-up in the pattern."
+   ],
+   "safety": [
+    "Ensure ribbons are firmly attached so they do not burst."
+   ],
+   "teacher_style": "The teacher provides historical context and explains the mechanics of the dance through verbal instruction. She emphasizes the importance of cooperation and concentration to ensure the dancers maintain the correct pattern.",
+   "distinctive_method": "The teacher focuses on the importance of concentration and cooperation rather than just the physical steps of the dance.",
+   "what_works": [
+    "The teacher provides clear, step-by-step verbal instructions.",
+    "The use of historical context helps the viewer understand the significance of the dance."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the steps.",
+    "The teacher does not demonstrate the steps herself."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "A group of children is dancing around a Maypole, holding ribbons and moving in a circular pattern.",
+     "viewpoint": "front",
+     "cannot_infer": "The specific footwork is not visible due to the distance and the children's skirts.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 42,
+     "end_s": 52,
+     "topic": "teaching",
+     "observation": "The teacher is standing in front of a pole, explaining the requirements for the Maypole and ribbons.",
+     "viewpoint": "front",
+     "cannot_infer": "The exact length of the ribbons is not specified.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "A group of dancers is moving in a circle around the pole, holding ribbons.",
+     "viewpoint": "front",
+     "cannot_infer": "The exact footwork is not visible.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 233,
+     "end_s": 243,
+     "topic": "movement",
+     "observation": "Dancers are moving in and out of the circle, weaving the ribbons.",
+     "viewpoint": "front",
+     "cannot_infer": "The exact timing of the steps is not clear.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 426,
+     "end_s": 436,
+     "topic": "movement",
+     "observation": "Dancers are moving in and out of the circle, weaving the ribbons.",
+     "viewpoint": "front",
+     "cannot_infer": "The exact timing of the steps is not clear.",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "ncIAdeQGxoo",
+   "url": "https://www.youtube.com/watch?v=ncIAdeQGxoo",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor paved area in a park, with an audience seated on benches and on the ground",
+    "dancers": "a group of approximately 16 children, mixed gender",
+    "formation_and_space": "a circle around a central maypole, with dancers moving in a clockwise or counter-clockwise direction",
+    "posture": "upright torso, knees slightly bent, weight on the balls of the feet",
+    "footwork": "a skipping step, with the weight shifting on each beat; the exact footwork is difficult to see due to the distance and camera angle",
+    "arms_and_hands": "arms are held up and out to hold the ribbons attached to the top of the maypole; hands are used to manipulate the ribbons",
+    "hips_and_torso": "torso is generally still, with some slight swaying as the dancers move",
+    "partnering": "none, although dancers move in pairs or groups to weave the ribbons",
+    "levels_jumps_turns": "skipping, with some small jumps; no floor work or complex turns",
+    "costume_and_props": "white shirts and shorts/skirts; ribbons attached to the maypole",
+    "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the distance and camera angle",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the dancers skip in a circle around the maypole, holding the ribbons and weaving them in and out of each other"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -542,6 +719,6 @@
   "polished": false,
   "file": "episodes/maypole-dance.json"
  },
- "fingerprint": "5e5314b53b8f5ed9",
+ "fingerprint": "8da54f691e094662",
  "updated": "2026-12-22"
 }

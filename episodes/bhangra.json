@@ -2,13 +2,13 @@
  "slug": "bhangra",
  "name": "Bhangra",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
- "researched_at": "2026-11-30T23:28:33Z",
+ "built_at": "2026-12-22T19:51:42Z",
+ "researched_at": "2026-12-22T17:06:10Z",
  "qc_score": 10.0,
- "status": "withheld-chapters",
+ "status": "draft",
  "release_status": "not_validated",
- "sacred": true,
- "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "sacred": false,
+ "chapters_note": null,
  "formula": {
   "episode_1": [
    "hook",
@@ -45,14 +45,13 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A grounded Punjabi folk dance practitioner rooted in traditional agrarian and communal celebration.",
+   "persona": "An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Bhangra",
-   "Bhangra dance",
-   "Punjabi bhangra",
-   "Modern bhangra"
+   "bhangra dance",
+   "Punjabi bhangra"
   ]
  },
  "episode_1": {
@@ -63,12 +62,12 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Drumbeat of the Punjab",
-     "This is Bhangra. Folk roots (pre-modern); modern staged form 1940s-1950s."
+     "The Drum That Awakened Punjab",
+     "This is Bhangra. Folk roots; staged codification 1950s."
     ],
     "on_screen": [
      "Hero video, first 10 seconds (OeVORhU0JOQ)",
-     "Title card: Bhangra · India · Folk roots (pre-modern); modern staged form 1940s-1950s"
+     "Title card: Bhangra · India · Folk roots; staged codification 1950s"
     ],
     "music": "theme (30 s)"
    },
@@ -77,8 +76,8 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Bhangra originated in the historical Sialkot District and neighboring areas like Gurdaspur, Gujranwala, Gujrat, and Shekhupura as an agrarian celebration performed by Punjabi farmers.",
-     "Post-partition migrations popularized the dance across East Punjab through colleges and cultural shows."
+     "Bhangra originated as a folk dance of Punjabi farmers, particularly rooted in the Sialkot District—often recognized as having the purest version—as well as the Majha districts of Gurdaspur, Gujranwala, Gujrat, and Shekhupura.",
+     "It was sustained in Gurdaspur and later in Hoshiarpur by settled communities who danced to celebrate harvest accomplishments."
     ],
     "on_screen": [
      "Map: India · South Asia",
@@ -91,7 +90,9 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Traditionally associated with the vernal Vaisakhi harvest festival and full moon nights after wheat sowing, embodying masculine values of labor, virility, and communal accomplishment.",
+     "Historically tied to wheat cultivation, bhangra was performed during the spring Vaisakhi harvest season between April and early May, as well as on full moon nights after wheat seeds were planted.",
+     "The dance embodies themes of agrarian labor, self-sufficiency, bravery, honour, and vigour.",
+     "In modern times, it has transcended agricultural calendars to mark weddings, social celebrations, national festivals, and international collegiate competitions.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -104,13 +105,15 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "Dancers perform in a circle formation, executing vigorous kicks, leaps, and body bends with upraised, thrusting arms or shoulders, accompanied by shouts of refrains like Bale-Bale.",
-     "Watch for Kicks and Leaps."
+     "Traditional bhangra is danced in a circular formation, often led by the central drummer.",
+     "Dancers execute energetic kicks, leaps, and full-body bends, frequently lifting and thrusting their arms and shoulders.",
+     "As vocalists complete folk couplets (boliyan or dhola), the footwork and stepping change abruptly, and the ensemble belts out enthusiastic refrains such as 'Bale-Bale' and 'Oai-Oai'.",
+     "Watch for Khuṇḍā manipulation, Boli step transition, Acrobatic leaps."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (OeVORhU0JOQ)",
      "Captions name each signature move as it appears",
-     "Formation: performed in a circle in an open place"
+     "Formation: Communal circular ring around the musicians in open village squares or staged proscenium lines."
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
    },
@@ -119,14 +122,15 @@
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The music is driven by the syncopated beat of a double-headed dhol drum played with a heavy beater and a lighter stick, accompanied by vocalists singing boliyan couplets and idiophones like the chimta.",
-     "Listen for the dhol, cymbals, chimta.",
-     "Driven by the double-headed dhol drum played with a heavy beater and a lighter stick, creating a syncopated, swinging rhythm accompanied by short sung couplets and energetic vocal refrains."
+     "The heart of bhangra music is the dhol, a double-headed barrel drum played with a heavy beater on one face and a lighter stick or bare fingers on the other, producing its signature syncopated, swinging rhythm.",
+     "Traditionally, no melodic instruments accompanied the dance; melody was provided solely by vocal couplets called boliyan or dhola sung by a pair or group of singers.",
+     "Listen for the dhol, chimta, cymbals.",
+     "The sonic signature is defined by the thunderous, syncopated resonance of the dhol, contrasting a deep bass head struck with a blunt curved beater against sharp, stinging slaps from a light stick. Rhythmic idiophones like the chimta add metallic clatter, overlaid by raw, soaring vocal couplets and exuberant shouted exclamations."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
      "Verified recording — MISSING",
-     "Waveform or rhythm-pattern graphic: syncopated with accents on weak beats and a swinging character"
+     "Waveform or rhythm-pattern graphic: Syncopated swinging rhythm with strong accents placed on weak beats."
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
@@ -139,10 +143,11 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Traditional dancers wear a colourful outfit consisting of a lungi, kurta, waistcoat, and turban, performing in open village spaces or communal arenas."
+     "Bhangra dancers wear colorful, expressive garments comprising a flowing lower wrap (lungi), a long shirt (kurta), a decorative waistcoat, and a tied turban.",
+     "Traditionally danced in open village clearings on full moon nights or during spring harvest fairs, contemporary bhangra is also staged in collegiate competition auditoriums, festival plazas, and dance studios across the world."
     ],
     "on_screen": [
-     "Image gallery: 5 licensed images with attribution",
+     "Image gallery: 7 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore"
@@ -152,9 +157,10 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Patronized by the Maharaja of Patiala in 1953, with early development led by the Deepak family brothers (Manohar, Avtar, Gurbachan), dhol player Bhana Ram Sunami, and modern skaters like Janvi Jindal.",
-     "Includes regional differences between East and West Punjab styles, free-form staged variations incorporating Luddi and Jhummar, and modern adaptations like Bhangra on Skates.",
-     "Rooted in historical Sialkot agrarian practices and martial connections, sharing close affinities with regional folk dances such as Jhummar, Luddi, and Giddha."
+     "Key figures in the codification of staged bhangra include the Deepak brothers of Sunam (Manohar, Avtar, and Gurbachan) and master dhol drummer Bhana Ram Sunami, who developed the style patronized by the Maharaja of Patiala in 1953.",
+     "Recent individual innovators include freestyle skater Janvi Jindal, who introduced 'Bhangra on Skates' in Chandigarh.",
+     "Geographic roots trace to Sialkot, Gurdaspur, Gujranwala, Gujrat, and Shekhupura.",
+     "Bhangra traces kinetic roots to martial dances like the bagha through its use of the khuṇḍā staff."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -167,8 +173,10 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Bhangra is variant of Giddha: Shares Punjabi influences and an affinity with Punjab, featuring related folk traditions and song forms.",
-     "Bhangra is sibling of Jhumar: Harvest dance sharing agricultural elements and movement vocabulary with bhangra."
+     "Bhangra is variant of Jhummar: A related Punjabi dance that bhangra historically supplanted and from which modern stage bhangra borrowed figures.",
+     "Bhangra is sibling of Giddha: A traditional Punjabi women's folk dance characterized by softer movements and storytelling, sharing regional affinity.",
+     "Bhangra is influence of Luddi: A Punjabi folk dance whose kinetic sequences were integrated into free-form staged bhangra in the 1950s.",
+     "Bhangra is influence of Dhamaal: Another Punjabi dance form absorbed into Patiala-style staged bhangra routines."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -177,22 +185,26 @@
    },
    {
     "code": "first_step",
-    "title": "A respectful note",
-    "duration_s": 30,
+    "title": "Try one step",
+    "duration_s": 60,
     "narration": [
-     "Bhangra is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+     "Before we go, one step. Gather in an open circular formation facing the central dhol player.",
+     "Execute rhythmic vertical body bends coordinated with the syncopated swinging beats of the drum.",
+     "Count it: 5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
-     "Calm wide shot, no demonstration"
+     "Instructor, front view, slow",
+     "Count on screen"
     ],
-    "music": "underscore"
+    "music": "lesson_slow"
    },
    {
     "code": "close",
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Explore the vigorous harvest rhythms and vibrant circle formations of traditional Punjabi bhangra.",
+     "From the wheat clearings of Sialkot to royal stages in Patiala, explore how the thundering dhol drum shaped the world's most energetic harvest dance.",
      "Sources: 3 references are listed with the profile."
     ],
     "on_screen": [
@@ -201,31 +213,491 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 525
+  "runtime_s": 555
  },
- "chapters": [],
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the syncopated knee bounce and upright posture matching the dhol beat.",
+   "level": "Level 1: The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the syncopated knee bounce and upright posture matching the dhol beat..",
+      "Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upraised, thrusting arm positions and rapid rhythmic shoulder movements, occasionally wielding a long staff (khuṇḍā).",
+      "Bends of the body executed in coordination with bouncing knee action and upright leaps."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8.",
+      "Rhythm pattern: Syncopated swinging rhythm with strong accents placed on weak beats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Gather in an open circular formation facing the central dhol player.",
+      "Step 2: Execute rhythmic vertical body bends coordinated with the syncopated swinging beats of the drum.",
+      "Footwork from the sources: Vigorous alternating kicks, expansive leaps, and dynamic stepping patterns that shift with every vocal couplet.",
+      "Drill: Stand with feet shoulder-width apart and practice deep rhythmic knee bends on weak-beat accents."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Raise arms overhead with outward thrusting shoulder and arm movements.",
+      "Step 4: Perform high alternating kicks and leaps while progressing around the circle.",
+      "Drill: Add continuous alternating shoulder shrugs in time with the percussion."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate the bounce with an open circular travel path."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing with a rigid upper torso or disconnected shoulders; protect knees during high vertical leaps on hard ground.",
+      "Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin",
+      "Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking.",
+      "For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the syncopated knee bounce and upright posture matching the dhol beat..",
+      "Historically tied to wheat cultivation, bhangra was performed during the spring Vaisakhi harvest season between April and early May, as well as on full moon nights after wheat seeds were planted.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate thrusting overhead arms and basic forward kicks.",
+   "level": "Level 2: Arms and Elevation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate thrusting overhead arms and basic forward kicks..",
+      "Level: Level 2: Arms and Elevation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upraised, thrusting arm positions and rapid rhythmic shoulder movements, occasionally wielding a long staff (khuṇḍā).",
+      "Bends of the body executed in coordination with bouncing knee action and upright leaps."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8.",
+      "Rhythm pattern: Syncopated swinging rhythm with strong accents placed on weak beats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Shift stepping sequence when the vocalists finish a boli couplet, shouting refrains such as 'Bale-Bale' and 'Oai-Oai'.",
+      "Drill: Raise both arms overhead with elbows slightly bent, pulsing wrists on drum accents."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Khuṇḍā manipulation: Rhythmic wielding and brandishing of a long wooden crook staff derived from traditional martial dances.",
+      "Boli step transition: An abrupt shift in footwork and stepping executed immediately following the singing of a poetic couplet.",
+      "Drill: Execute low alternating kicks forward while maintaining the bounce."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine kicks and raised arm thrusts while vocalizing refrains like 'Bale-Bale'."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing with a rigid upper torso or disconnected shoulders; protect knees during high vertical leaps on hard ground.",
+      "Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin",
+      "Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking.",
+      "For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Communal circular ring around the musicians in open village squares or staged proscenium lines."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate thrusting overhead arms and basic forward kicks..",
+      "Key figures in the codification of staged bhangra include the Deepak brothers of Sunam (Manohar, Avtar, and Gurbachan) and master dhol drummer Bhana Ram Sunami, who developed the style patronized by the Maharaja of Patiala in 1953.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute explosive leaps and respond to boli phrase changes.",
+   "level": "Level 3: Leaps and Transitions",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute explosive leaps and respond to boli phrase changes..",
+      "Level: Level 3: Leaps and Transitions. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Punjabi folk dancer and dhol player who combines historical knowledge with energetic, ground-up rhythmic instruction."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upraised, thrusting arm positions and rapid rhythmic shoulder movements, occasionally wielding a long staff (khuṇḍā).",
+      "Bends of the body executed in coordination with bouncing knee action and upright leaps."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8.",
+      "Rhythm pattern: Syncopated swinging rhythm with strong accents placed on weak beats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform high alternating kicks and leaps while progressing around the circle.",
+      "Step 2: Shift stepping sequence when the vocalists finish a boli couplet, shouting refrains such as 'Bale-Bale' and 'Oai-Oai'.",
+      "Drill: Practice explosive vertical jumps landing softly on the balls of both feet."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Acrobatic leaps: High vertical leaps and acrobatic feats integrated into the circular dance pattern.",
+      "Drill: Perform a four-count stepping pattern and abruptly change footwork on a vocal call."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Rehearse holding and raising the khuṇḍā staff during dynamic travel."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing with a rigid upper torso or disconnected shoulders; protect knees during high vertical leaps on hard ground.",
+      "Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin",
+      "Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking.",
+      "For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Communal circular ring around the musicians in open village squares or staged proscenium lines."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute explosive leaps and respond to boli phrase changes..",
+      "Bhangra traces kinetic roots to martial dances like the bagha through its use of the khuṇḍā staff.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
   "meter": null,
-  "rhythm_pattern": "syncopated with accents on weak beats and a swinging character",
+  "rhythm_pattern": "Syncopated swinging rhythm with strong accents placed on weak beats.",
   "instruments": [
    "dhol",
-   "cymbals",
-   "chimta"
+   "chimta",
+   "cymbals"
   ],
-  "vocal_style": "short sung couplets (boliyan, boll, dhola) and shouted refrains like Bale-Bale, Oai-Oai, and U hun-Uhun",
-  "musical_form": null,
+  "vocal_style": "High-energy singing of couplets (boliyan or dhola) by soloists and call-and-response choruses shouting punctuated refrains like 'Bale-Bale' and 'Oai-Oai'.",
+  "musical_form": "Episodic folk couplets (boliyan) separated by shifting drum cycles and communal shouted refrains.",
   "mood": [
-   "energetic",
    "exhilarating",
-   "syncopated"
+   "syncopated",
+   "vigorous",
+   "triumphant",
+   "communal"
   ],
-  "sound_description": "Driven by the double-headed dhol drum played with a heavy beater and a lighter stick, creating a syncopated, swinging rhythm accompanied by short sung couplets and energetic vocal refrains.",
+  "sound_description": "The sonic signature is defined by the thunderous, syncopated resonance of the dhol, contrasting a deep bass head struck with a blunt curved beater against sharp, stinging slaps from a light stick. Rhythmic idiophones like the chimta add metallic clatter, overlaid by raw, soaring vocal couplets and exuberant shouted exclamations.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Bhangra (India). Rhythm pattern: syncopated with accents on weak beats and a swinging character. Instruments: dhol, cymbals, chimta. Vocal style: short sung couplets (boliyan, boll, dhola) and shouted refrains like Bale-Bale, Oai-Oai, and U hun-Uhun. Mood: energetic, exhilarating, syncopated. It should sound like this: Driven by the double-headed dhol drum played with a heavy beater and a lighter stick, creating a syncopated, swinging rhythm accompanied by short sung couplets and energetic vocal refrains. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Bhangra (India). Rhythm pattern: Syncopated swinging rhythm with strong accents placed on weak beats.. Instruments: dhol, chimta, cymbals. Vocal style: High-energy singing of couplets (boliyan or dhola) by soloists and call-and-response choruses shouting punctuated refrains like 'Bale-Bale' and 'Oai-Oai'.. Form: Episodic folk couplets (boliyan) separated by shifting drum cycles and communal shouted refrains.. Mood: exhilarating, syncopated, vigorous, triumphant, communal. It should sound like this: The sonic signature is defined by the thunderous, syncopated resonance of the dhol, contrasting a deep bass head struck with a blunt curved beater against sharp, stinging slaps from a light stick. Rhythmic idiophones like the chimta add metallic clatter, overlaid by raw, soaring vocal couplets and exuberant shouted exclamations. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -264,14 +736,14 @@
    "title": "Kunndhi Muchhh | Ammy virk | #bhangradancecover #bhangra #ammyvirk #trendingshorts #dance #youtube"
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
-   "from_sources": "Traditional dancers wear a colourful outfit consisting of a lungi, kurta, waistcoat, and turban, performing in open village spaces or communal arenas.",
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Bhangra dancers wear colorful, expressive garments comprising a flowing lower wrap (lungi), a long shirt (kurta), a decorative waistcoat, and a tied turban. Traditionally danced in open village clearings on full moon nights or during spring harvest fairs, contemporary bhangra is also staged in collegiate competition auditoriums, festival plazas, and dance studios across the world.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3APunjabi_Pengra_Drummer.JPG",
-    "https://commons.wikimedia.org/wiki/File%3ABangda_dance.jpg",
-    "https://commons.wikimedia.org/wiki/File%3APunjabi_Folk_dance_Gaidda_Boliya_and_Bhangara_37.jpg"
+    "https://commons.wikimedia.org/wiki/File%3ABhangra_dance.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABhangra_-_Global_Institutes.JPG"
    ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
@@ -288,6 +760,22 @@
     "license": "CC BY-SA 3.0",
     "source_page": "https://commons.wikimedia.org/wiki/File%3APunjabi_Pengra_Drummer.JPG",
     "description": "A Punjabi pengra Drummer. Jhelum pakistan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Bhangra_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Bhangra_dance.jpg/1280px-Bhangra_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dance Photographer - Brendan Lally / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABhangra_dance.jpg",
+    "description": "Bhangra folk dance, India origins, performed at Surrey Fusion Festival 2010"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Bhangra_-_Global_Institutes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/06/Bhangra_-_Global_Institutes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Global Institutes / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABhangra_-_Global_Institutes.JPG",
+    "description": "Bhangra at Global Institutes, Amrtisar"
    },
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bangda_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -339,13 +827,13 @@
    }
   ],
   "motifs": [
-   "Double-headed dhol drum",
-   "Colourful lungi, kurta, and turban",
-   "Open village square",
-   "Upraised thrusting arms"
+   "The striking of a double-headed dhol with curved wooden beaters in slow motion.",
+   "Vibrant lungis, waistcoats, and turbans swirling in an open-air circular dance.",
+   "Golden wheat fields swaying during the spring harvest season of Vaisakhi.",
+   "A dancer thrusting a khuṇḍā crook staff skyward against the sun."
   ],
-  "costume_notes": "Traditional dancers wear a colourful outfit consisting of a lungi, kurta, waistcoat, and turban, performing in open village spaces or communal arenas.",
-  "setting_notes": "Traditionally associated with the vernal Vaisakhi harvest festival and full moon nights after wheat sowing, embodying masculine values of labor, virility, and communal accomplishment.",
+  "costume_notes": "Bhangra dancers wear colorful, expressive garments comprising a flowing lower wrap (lungi), a long shirt (kurta), a decorative waistcoat, and a tied turban. Traditionally danced in open village clearings on full moon nights or during spring harvest fairs, contemporary bhangra is also staged in collegiate competition auditoriums, festival plazas, and dance studios across the world.",
+  "setting_notes": "Historically tied to wheat cultivation, bhangra was performed during the spring Vaisakhi harvest season between April and early May, as well as on full moon nights after wheat seeds were planted. The dance embodies themes of agrarian labor, self-sufficiency, bravery, honour, and vigour. In modern times, it has transcended agricultural calendars to mark weddings, social celebrations, national festivals, and international collegiate competitions.",
   "map": {
    "country": "India",
    "region": "South Asia",
@@ -436,9 +924,9 @@
   "https://www.wikidata.org/wiki/Q13479601",
   "https://archive.org/details/celebrationoflif0000pani"
  ],
- "claims_verified": 6,
- "claims": 6,
+ "claims_verified": 8,
+ "claims": 8,
  "polished": false,
- "input_fingerprint": "7109644909ddacb103dcca3efb467e096f64f62253dcdf99f48f07f02154a418",
+ "input_fingerprint": "f5bbc323c5bf98f8300841f86f26a0ad1b225f13f3d0d7d57ca7b2c943d0bc88",
  "hero_checked": null
 }

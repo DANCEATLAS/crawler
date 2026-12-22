@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "karma",
  "name": "Karma Naach",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,7 +12,9 @@
   "name": "Karma Naach",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "Central/East India",
+  "family": "folk-circle",
   "era": "Ancient tribal harvest/fertility tradition",
   "tagline": "Tribal Karam-tree worship dance of fate and harvest",
   "profile": "Karma Naach (Karma dance) is a tribal folk dance of central and eastern India performed annually during the Karam (Karma) festival, in Chhattisgarh, Jharkhand, Madhya Pradesh, Odisha and West Bengal (Wikipedia; Prepp). Performed by communities including the Oraon, Munda, Ho, Santhal, Baiga and Gond, dancers form circles around a freshly cut branch of the sacred Karam tree (Nauclea parvifolia), arms around each other's waists, to worship Karam Devta/Karam-sani Devi - the deity of fate, fertility, youth and prosperity - seeking a good harvest. The festival falls on the 11th day of the bright fortnight of Bhadrapada (August-September) (Historified; Karma Naach Wikipedia).",
@@ -31,7 +33,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Karma_Naach",
-   "https://prepp.in/news/e-492-karma-naach-indian-folk-dance-art-and-culture-notes"
+   "https://prepp.in/news/e-492-karma-naach-indian-folk-dance-art-and-culture-notes",
+   "https://www.wikidata.org/wiki/Q6372669"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Karma_Naach",
   "wikidata_qid": "Q6372669",
@@ -44,6 +47,43 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-22T17:28:05Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Karma Naach is an autumnal tribal dance tradition originating in central and eastern India, practiced across Jharkhand, Chhattisgarh, Madhya Pradesh, Odisha, and West Bengal. Held during the Karam festival starting on the 11th day of the bright fortnight of Bhadrapada, the dance centers on worshipping Karam Devta, the god of fate, who is revered as the arbiter of fortune and prosperity. The ritual performance is tied to agricultural life, celebrating both the planting of new trees and the hope for favorable harvests on the Chota Nagpur plateau and surrounding regions.\n\nDuring the performance, dancers form circular formations around a newly planted Karma tree or a sacred Karma branch. Dancers place their arms around one another's waists, moving their feet in precise to-and-fro rhythms. As the music intensifies, men spring forward while women bend low to the ground. Dancers also pass tree branches to one another across the circle. Ritual decorum requires that after the procession, the sacred Karma branch is washed with rice and milk and must never touch the ground, remaining hoisted high between the dancers.\n\nMusic for Karma Naach relies heavily on percussion and accent instruments. The central rhythm is driven by a local drum called the timki, which is placed on the ground between the dancers while they move frantically around it. The musical ensemble is complemented by traditional instruments including Thumki, Chhalla, Payri, and Jhumki, creating an energetic sonic backdrop for the continuous circular footwork.\n\nPerformers wear traditional ethnic attire and traditional jewelry appropriate for ritual gatherings. The dance serves as an expression of communal cohesion and cultural identity, culminating in grand public gatherings such as the historic performance where 3,049 participants united to set a Guinness World Record honoring Gond tribal heritage.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Odissi_Performance_DS.jpg/1280px-Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1500,
+    "height": 2432,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdissi_Performance_DS.jpg",
+    "description": "Odissi Perfomance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Karma_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Karma_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1000,
+    "height": 667,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Gurpreet Singh Ranchi / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKarma_Pooja.jpg",
+    "description": "Celebration of KARMA Pooja in Ranchi, Jharkhand"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "The Karma branch is considered sacred; local custom demands it be washed with rice and milk and hoisted between dancers so it never touches the ground after the procession.",
+  "movie_ready": true,
+  "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -57,58 +97,149 @@
    "domkach"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "QPyiEncGQ8A",
-   "url": "https://www.youtube.com/watch?v=QPyiEncGQ8A",
-   "analysed_on": "2026-11-28",
-   "observation": {
-    "setting": "on a stage indoors with a black backdrop featuring a stylized cat/mask design and the text 'ESCAPE THE ORDINARY PULSE WONDERLAND', under changing colored stage lights",
-    "dancers": "mixed group of men and women, numbering around eight to ten",
-    "formation_and_space": "group shifts between lines, semi-circles, scattered formations across the stage, and carrying one dancer on shoulders in pyramid/tower formations",
-    "posture": "upright torso with frequent forward upper body bends, flexed knees, and low stances",
-    "footwork": "fast-paced stepping, hopping, jumping on beats, running, and crouching low to the floor; exact weight transfers cannot be clearly determined from low-resolution frames",
-    "arms_and_hands": "arms swing, extend outward, hold props such as metal bowls, drums, and long sticks",
-    "hips_and_torso": "torso bends forward and upright; hips move in coordination with rhythmic stepping and bending",
-    "partnering": "lifting and supporting dancers into shoulder and pyramid formations; brief hand contact in circle/line sections",
-    "levels_jumps_turns": "frequent jumps, crouching floor-level dips, level changes between standing, squatting, and being lifted on shoulders",
-    "costume_and_props": "women wear red and gold traditional attire with head adornments; men wear yellow/striped vests over white dhotis/pants with red headbands; props include metal bowls/baskets, drums, and tall sticks",
-    "cannot_infer": "exact foot-to-floor weight transfer and intricate footwork detail are obscured by stage lighting changes, fast motion blur, and video compression",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "flute",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 45,
-      "end_s": 53,
-      "what": "Dancers move in a line across the stage with dynamic arm swings and synchronized footwork while maintaining a low-kneed posture."
-     },
-     {
-      "start_s": 125,
-      "end_s": 133,
-      "what": "Female dancers balance metal bowls on their heads while performing rhythmic foot taps and graceful hand gestures."
-     },
-     {
-      "start_s": 236,
-      "end_s": 245,
-      "what": "Male dancers strap large horizontal drums to their waists and beat them energetically while jumping and turning."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Karma Naach originated in central and eastern India, particularly associated with the Chota Nagpur plateau and the region of Bihar (now Jharkhand). It is performed during the autumnal Karam festival to worship Karam Devta, the deity of fate. Communities across Chhattisgarh, Jharkhand, Madhya Pradesh, Odisha, and West Bengal participate in this ancient harvest and tree-planting tradition.",
+   "how_it_is_danced": "Dancers construct a circle around a Karma branch or newly planted tree, wrapping their arms around each other's waists. The footwork follows a precise to-and-fro motion in perfect rhythm. During the dance, men spring forward while women bend low to the ground. Dancers also pass tree branches to each other across the circle while keeping the sacred branch hoisted off the ground.",
+   "music_and_instruments": "The central musical instrument is a drum known locally as the 'timki,' placed on the ground between the dancers. Dancers move to the beats of the timki, accompanied by traditional instruments including Thumki, Chhalla, Payri, and Jhumki.",
+   "costume_and_setting": "Performers dress in traditional ethnic garb and adorn themselves with traditional jewelry. The setting is an open-air circular space organized around a freshly placed Karma tree branch or plantation.",
+   "occasions_and_meaning": "The dance takes place annually during the Karam festival, starting on the 11th day of the bright fortnight of the month of Bhadrapada (August). 'Karma' translates to fate; the dance is performed to worship Karam Devta to bring prosperity, good luck, and celebrate the planting of new trees.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "not described in sources",
+   "lineage": "Karma Naach began in the region of Bihar (now Jharkhand) and spread across the central and eastern tribal belt of India among Gond and other local tribal communities."
+  },
+  "claims": [
+   {
+    "text": "Karma Naach is performed annually in Chhattisgarh, Jharkhand, Madhya Pradesh, Odisha, and West Bengal during the Karam festival.",
+    "source": "https://en.wikipedia.org/wiki/Karma_Naach"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The folk dance takes place during the worship of Karam Devta, the god of fate.",
+    "source": "https://en.wikipedia.org/wiki/Karma_Naach"
+   },
+   {
+    "text": "Dancers form a circle and wrap their arms around each other's waists.",
+    "source": "https://en.wikipedia.org/wiki/Karma_Naach"
+   },
+   {
+    "text": "The principal musical instrument is a drum locally called the timki.",
+    "source": "https://en.wikipedia.org/wiki/Karma_Naach"
+   },
+   {
+    "text": "During the performance, men spring forward while women bend low to the ground.",
+    "source": "https://en.wikipedia.org/wiki/Karma_Naach"
+   },
+   {
+    "text": "A total of 3,049 participants took part in the world's largest Karma Naach dance to set a Guinness World Record.",
+    "source": "https://en.wikipedia.org/wiki/Karma_Naach"
+   },
+   {
+    "text": "The sacred Karma branch must not touch the ground once the procession is completed.",
+    "source": "https://en.wikipedia.org/wiki/Karma_Naach"
    }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Odissi Performance DS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Odissi_Performance_DS.jpg/1280px-Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1500,
+    "height": 2432,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Augustus Binu/ facebook",
+    "description": "Odissi Perfomance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdissi_Performance_DS.jpg",
+    "attribution": "Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Karma Pooja.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Karma_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Karma_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1000,
+    "height": 667,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Gurpreet Singh Ranchi",
+    "description": "Celebration of KARMA Pooja in Ranchi, Jharkhand",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKarma_Pooja.jpg",
+    "attribution": "Gurpreet Singh Ranchi / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Exact musical tempo BPM and metrical structure not specified in sources",
+   "Specific song lyrics and vocal styles not detailed in sources"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Rhythmic drum patterns played on the timki placed on the ground.",
+   "instruments": [
+    "timki drum",
+    "Thumki",
+    "Chhalla",
+    "Payri",
+    "Jhumki"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Continuous rhythmic drum-driven accompaniment.",
+   "mood_keywords": [
+    "festive",
+    "energetic",
+    "devotional",
+    "rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A high-energy tribal drum sound centered on the deep beats of the ground-placed timki drum, layered with the jingling and ringing sounds of Payri ankle bells and metallic instruments."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of Fate and the Sacred Tree",
+   "logline": "Thousands of dancers interlock at the waist around a sacred branch, moving in perfect sync to the pulse of the timki drum.",
+   "beats": [
+    "Gathering in the village square on the 11th day of Bhadrapada to set up the sacred Karma branch.",
+    "Washing the Karma branch with rice and milk before hoisting it above the ground.",
+    "Dancers forming a tight circle and interlocking arms around each other's waists.",
+    "The timki drum placed on the ground, initiating the wild, rhythmic to-and-fro footwork.",
+    "Men springing forward as women bend low to the earth in energetic harmony."
+   ],
+   "visual_motifs": [
+    "Circular interlocking ring of dancers",
+    "Sacred Karma tree branch elevated above the ground",
+    "Timki drum positioned at the center of the dancing ground",
+    "Traditional ethnic attire and jingling anklets"
+   ],
+   "music_cue": "Fast-paced timki drum solo building to full ensemble with metallic Payri accents."
+  },
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-22T17:28:05Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "rhythm": "performance"
   }
- ],
- "fingerprint": "5b711c4e8c727d60",
- "updated": "2026-11-28"
+ },
+ "teaching_withheld": "The Karma branch is considered sacred; local custom demands it be washed with rice and milk and hoisted between dancers so it never touches the ground after the procession.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/karma.json"
+ },
+ "fingerprint": "f9a47dcf7fa1e309",
+ "updated": "2026-12-22"
 }

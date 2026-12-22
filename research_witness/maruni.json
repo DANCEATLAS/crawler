@@ -1,0 +1,96 @@
+{
+ "slug": "maruni",
+ "version": 4,
+ "fingerprint": "c05dea2bd37c3bf8",
+ "asked_at": "2026-12-22T19:55:05Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Maruni",
+   "kind": "encyclopedia",
+   "chars": 2667
+  },
+  {
+   "url": "https://archive.org/details/c6fe7937-03a4-4388-8652-f2b1829af7da",
+   "kind": "book",
+   "chars": 4380
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance is a traditional Magar community performance popular in Nepal and its diaspora.",
+   "stands_on": "https://en.wikipedia.org/wiki/Maruni",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is believed to have originated with the army of King Balihang in the 14th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Maruni",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A clown character called Dhatu Waray accompanies the dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Maruni",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance consists of multiple distinct parts or genres.",
+   "stands_on": "https://en.wikipedia.org/wiki/Maruni",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The madal drum and its rhythmic cycles are central to the dance.",
+   "stands_on": "https://archive.org/details/c6fe7937-03a4-4388-8652-f2b1829af7da",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is currently at risk of extinction due to lack of youth interest.",
+   "stands_on": "https://en.wikipedia.org/wiki/Maruni",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Maruni",
+   "quote": "In the many forms of Maruni, nine unique instruments are used with the dance and this is called the Naumati Baja.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

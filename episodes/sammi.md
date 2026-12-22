@@ -1,39 +1,43 @@
 # Sammi — episode pack
 
-*Status: draft · built 2026-12-22 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** A traditional Punjabi dance guide
 **Say it:** Sammi, Sammi
 
 ## Episode 1 · Meet Sammi · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Named for a heroine who danced for her love, Sammi is a circular folk tradition from the Sandalbar region where women swing their arms in rhythm to the refrain "Sammi Meri waar."
+NARRATION: Named after a legendary heroine who danced for her love, Sammi features women standing in a ring and swinging their hands up from the sides.
 NARRATION: This is Sammi. traditional.
 ON SCREEN: Hero video, first 10 seconds (xP6hSPLVvQc)
 ON SCREEN: Title card: Sammi · Pakistan · traditional
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The dance originates from the tribal communities of the Punjab, specifically the Sandalbar region.
-NARRATION: It is named after a legendary heroine, Sammi, who danced for her love.
+NARRATION: Sammi is a traditional dance form originating from the tribal communities of Punjab.
+NARRATION: The dance originates from Sandal bar but is also popular in other Bars and Pothohar regions of Pakistani Punjab.
+NARRATION: It is named after a young heroine of a legend, Sammi, who was madly in love and used to sing and dance as best as she could for the sake of her love.
 ON SCREEN: Map: Pakistan · South Asia
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The dance is rooted in the legend of Sammi, a heroine who danced for the sake of her love.
+NARRATION: The dance is historically linked to the legend of a young heroine named Sammi who danced for the sake of her love.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Dancers stand in a ring and swing their hands, bringing them up from the sides to meet in front of the body.
-NARRATION: Watch for Arm Swing.
+NARRATION: Like Giddha, it is danced in a circle.
+NARRATION: The dancers stand in a ring and swing their hands bringing them up from the sides, right in front.
+NARRATION: Watch for Ring hand swing.
 ON SCREEN: Hero video full screen, 30–45 s (xP6hSPLVvQc)
 ON SCREEN: Captions name each signature move as it appears
+ON SCREEN: Formation: Danced in a circle, standing in a ring
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
@@ -44,30 +48,30 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: music_and_instruments, tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Dancers wear bright colored kurtas and full flowing skirts called Ghagra or Lehenga.
-NARRATION: A silver hair ornament is a traditional accessory.
+NARRATION: The dancers are dressed in bright colored kurtas and full flowing skirts called Ghagra or Lehenga.
+NARRATION: A peculiar silver hair ornament is associated with this dance.
 ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Originates in Sandalbar; also popular in other Bars and Pothohar regions of Pakistani Punjab.
-NARRATION: Part of the Punjabi folk dance tradition.
+NARRATION: The dance originates from Sandal bar and is also popular in other Bars and Pothohar regions of Pakistani Punjab.
+NARRATION: It is connected to regional Punjabi folk dances, sharing circular formation traits with Giddha.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Sammi is sibling of Giddha: Both are Punjabi female circle dances.
-NARRATION: Sammi is sibling of Bhangra: Both are Punjabi folk dances.
+NARRATION: Sammi is variant of Giddha: Danced in a circle, like Giddha.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
+NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand in a circle formation.
-NARRATION: Swing arms from the sides to the front.
+NARRATION: Before we go, one step. Stand in a ring formation
+NARRATION: Swing hands up from the sides to the front
 NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -75,22 +79,22 @@ ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Tracing the origins of a Punjabi circle dance back to the legend of a woman who danced for her love.
+NARRATION: Explore the traditional Punjabi circle dance of Sammi, named after a legendary heroine.
 NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — the first steps of Sammi · 13 min
+## Chapter 1 · First steps — Learn the circle formation and hand swing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Sammi.
-NARRATION: Level: beginner. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Chapter 1 — First steps. Today: Learn the circle formation and hand swing.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A traditional Punjabi dance guide
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Swinging hands from the sides to meet in front.
+NARRATION: Swing their hands bringing them up from the sides, right in front
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -103,14 +107,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand in a circle formation.
-NARRATION: Step 2: Swing arms from the sides to the front.
+NARRATION: Step 1: Stand in a ring formation
+NARRATION: Step 2: Swing hands up from the sides to the front
+NARRATION: Drill: Stand in a ring formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Drill: Swing hands up from the sides to the front
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -137,8 +143,8 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Sammi.
-NARRATION: The dance is rooted in the legend of Sammi, a heroine who danced for the sake of her love.
+NARRATION: You can now: Learn the circle formation and hand swing.
+NARRATION: The dance is historically linked to the legend of a young heroine named Sammi who danced for the sake of her love.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -148,13 +154,13 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sammi.
-NARRATION: Level: intermediate. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A traditional Punjabi dance guide
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Swinging hands from the sides to meet in front.
+NARRATION: Swing their hands bringing them up from the sides, right in front
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -167,15 +173,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand in a circle formation.
-NARRATION: Step 2: Swing arms from the sides to the front.
+NARRATION: Step 1: Stand in a ring formation
+NARRATION: Step 2: Swing hands up from the sides to the front
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Arm Swing: Swinging hands from the sides to meet in front of the body.
+NARRATION: Ring hand swing: Dancers stand in a ring and swing their hands bringing them up from the sides, right in front.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -196,7 +202,7 @@ NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a circle, standing in a ring
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -212,13 +218,13 @@ MUSIC: theme (10 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Sammi.
-NARRATION: Level: advanced. 
-NARRATION: Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A traditional Punjabi dance guide
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Swinging hands from the sides to meet in front.
+NARRATION: Swing their hands bringing them up from the sides, right in front
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -231,15 +237,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand in a circle formation.
-NARRATION: Step 2: Swing arms from the sides to the front.
+NARRATION: Step 1: Stand in a ring formation
+NARRATION: Step 2: Swing hands up from the sides to the front
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Arm Swing: Swinging hands from the sides to meet in front of the body.
+NARRATION: Ring hand swing: Dancers stand in a ring and swing their hands bringing them up from the sides, right in front.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -260,14 +266,14 @@ NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a circle, standing in a ring
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Sammi.
-NARRATION: Part of the Punjabi folk dance tradition.
+NARRATION: It is connected to regional Punjabi folk dances, sharing circular formation traits with Giddha.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -275,7 +281,7 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Sammi (Pakistan). Vocal style: Refrain-based singing, specifically the song "Sammi Meri waar.". Mood: traditional, folk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Sammi (Pakistan). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -283,14 +289,14 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear bright colored kurtas and full flowing skirts called Ghagra or Lehenga. A silver hair ornament is a traditional accessory.
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dancers are dressed in bright colored kurtas and full flowing skirts called Ghagra or Lehenga. A peculiar silver hair ornament is associated with this dance.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'xP6hSPLVvQc', 'checked_by_vision_model': True, 'title': 'SAMMI | Savi B Creations | Sandeep Bath | RPD'}
 Images: 1 licensed — Terimaadiphudi / Wikimedia Commons / CC0 (CC0)
 Footage: MISSING
-Motifs: Brightly colored Ghagra skirts, Silver hair ornaments, Circle formation
-Costume notes: Dancers wear bright colored kurtas and full flowing skirts called Ghagra or Lehenga. A silver hair ornament is a traditional accessory.
+Motifs: Bright colored kurtas, Full flowing skirts (Ghagra or Lehenga), Peculiar silver hair ornament
+Costume notes: The dancers are dressed in bright colored kurtas and full flowing skirts called Ghagra or Lehenga. A peculiar silver hair ornament is associated with this dance.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 

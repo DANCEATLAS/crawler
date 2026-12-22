@@ -483,13 +483,9 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -500,6 +496,71 @@
    }
   ]
  },
+ "performances": [
+  {
+   "youtube_id": "yJwPydpJHyA",
+   "url": "https://www.youtube.com/watch?v=yJwPydpJHyA",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "A dimly lit, narrow indoor hallway with beige walls and a tiled floor.",
+    "dancers": "One male dancer.",
+    "formation_and_space": "Solo dancer, stationary in the center of the frame.",
+    "posture": "The dancer is seated on the floor with legs crossed, torso upright.",
+    "footwork": "None visible; the dancer is seated throughout.",
+    "arms_and_hands": "The dancer performs intricate, angular movements with arms and hands, creating geometric shapes and patterns in front of the torso and face.",
+    "hips_and_torso": "The torso remains relatively still, focusing on arm and hand isolations.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancer remains seated on the floor throughout the performance.",
+    "costume_and_props": "A dark jacket over a grey hoodie, a purple baseball cap, and a necklace.",
+    "cannot_infer": "The video is dark, which may obscure some of the finer details of the hand movements.",
+    "music_heard": {
+     "instruments": [
+      "electronic synthesizer"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 3,
+      "end_s": 5,
+      "what": "The dancer brings both hands together to form a triangle shape with the fingers, framing the face."
+     },
+     {
+      "start_s": 12,
+      "end_s": 14,
+      "what": "The dancer creates a series of sharp, right-angled shapes with the arms and hands, moving them in a rhythmic, staccato fashion."
+     },
+     {
+      "start_s": 46,
+      "end_s": 48,
+      "what": "The dancer forms a heart shape with the hands in front of the chest."
+     },
+     {
+      "start_s": 107,
+      "end_s": 110,
+      "what": "The dancer extends the arms and manipulates the fingers to create complex, interlocking geometric patterns."
+     },
+     {
+      "start_s": 123,
+      "end_s": 125,
+      "what": "The dancer performs a series of rapid, precise hand movements, creating a 'box' shape with the fingers."
+     },
+     {
+      "start_s": 201,
+      "end_s": 203,
+      "what": "The dancer holds the hands in a symmetrical, angular position, then shifts the fingers to create a new geometric configuration."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -509,6 +570,6 @@
   "polished": false,
   "file": "episodes/tutting-dance.json"
  },
- "fingerprint": "a577f35350e40d37",
+ "fingerprint": "9ce314c04fccad5a",
  "updated": "2026-12-22"
 }

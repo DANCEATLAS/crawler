@@ -548,17 +548,9 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -566,8 +558,10 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -631,6 +625,113 @@
      "observation": "Teacher demonstrates arm and foot movements facing front while giving spoken instructions",
      "viewpoint": "front, mirror",
      "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "PPmh2eiXUnY",
+   "url": "https://www.youtube.com/watch?v=PPmh2eiXUnY",
+   "title": "SENIOR BON DANCE TUTORIAL",
+   "channel": "Island of Hawaii YMCA",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / right-left",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor Doris Takimoto introduces herself and the session"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of Tanko Bushi without music"
+    },
+    {
+     "t": "2:33",
+     "seconds": 153,
+     "segment": "music_practice",
+     "note": "Practicing Tanko Bushi with music"
+    },
+    {
+     "t": "5:39",
+     "seconds": 339,
+     "segment": "context",
+     "note": "Introduction to the second dance, Sakura"
+    },
+    {
+     "t": "5:51",
+     "seconds": 351,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of Sakura without music"
+    },
+    {
+     "t": "7:43",
+     "seconds": 463,
+     "segment": "music_practice",
+     "note": "Practicing Sakura with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Tanko Bushi (Coal Miners Dance)",
+     "counts": "right-left",
+     "description": "Digging coal, throwing over shoulder, looking back, pushing, safe, and clapping."
+    },
+    {
+     "name": "Sakura",
+     "counts": "right-left",
+     "description": "Moon arms, looking back, swaying, sakura taps, and shoulder turns."
+    }
+   ],
+   "cues": [
+    "Dig with your right",
+    "Throw over your shoulder",
+    "Look back",
+    "Push",
+    "Safe",
+    "Clap clap clap",
+    "Moon"
+   ],
+   "images": [
+    "Digging coal",
+    "Sakura flowers"
+   ],
+   "teacher_style": "Doris teaches with a welcoming, encouraging demeanor, breaking down traditional folk dances step-by-step at a gentle pace. She pairs descriptive verbal imagery with repeated physical demonstrations, alternating between slow practice and full speed with music.",
+   "distinctive_method": "Naming movements after narrative actions like digging coal or the moon to anchor steps in familiar imagery.",
+   "what_works": [
+    "Clear verbal descriptions tied directly to imagery",
+    "Progressing from slow practice without music to dancing with music"
+   ],
+   "what_hinders": [
+    "Single front-facing camera angle without mirrored demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Instructor stands stationary in front of a decorative backdrop, introducing the lesson to the camera.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 102,
+     "topic": "movement",
+     "observation": "Instructor demonstrates coal-digging arm and foot gestures slowly, explaining right and left sides.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight transfer details",
      "verification": "model_candidate"
     }
    ],
@@ -718,6 +819,62 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "tIGV4k-TwEk",
+   "url": "https://www.youtube.com/watch?v=tIGV4k-TwEk",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor public park with green grass, cherry blossom trees in full bloom, and a tall monument; onlookers stand around the perimeter behind a ribbon rope",
+    "dancers": "large mixed group of adults and children of various ages, both men and women",
+    "formation_and_space": "large circle formation moving counterclockwise around a central drummer on a drum stand",
+    "posture": "upright posture with relaxed, slightly bent knees and natural weight shifting",
+    "footwork": "simple stepping or shuffling traveling forward around the circle in time with the beat",
+    "arms_and_hands": "arms move in synchronized gestures, extending outward, waving, or making circular motions overhead with open hands",
+    "hips_and_torso": "minimal hip movement, torso remains upright with gentle natural swaying",
+    "partnering": "none; individual dancing within the circle formation",
+    "levels_jumps_turns": "standing level throughout, no jumps or floor work, occasional gentle pivots or turns",
+    "costume_and_props": "many dancers wear traditional patterned yukata robes with obis; others wear casual everyday clothing",
+    "cannot_infer": "exact footwork detail is obscured by grass and distance; fast foot shifts cannot be verified from video frame rate.",
+    "music_heard": {
+     "instruments": [
+      "taiko drum",
+      "flute"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 36,
+      "end_s": 45,
+      "what": "dancers circle the central drum, stepping in unison while raising and waving arms overhead"
+     },
+     {
+      "start_s": 100,
+      "end_s": 112,
+      "what": "dancers perform synchronized circular arm gestures and soft steps moving around the circle"
+     },
+     {
+      "start_s": 126,
+      "end_s": 140,
+      "what": "dancers wave hands upward and outward in a repeating rhythmic gesture while stepping along the circle"
+     },
+     {
+      "start_s": 249,
+      "end_s": 262,
+      "what": "group circles the drum with fluid arm sweeps and continuous stepping steps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -727,6 +884,6 @@
   "polished": false,
   "file": "episodes/bon-odori-japan.json"
  },
- "fingerprint": "5c5e30ac93e904e5",
+ "fingerprint": "c84d75ce0cd9cb36",
  "updated": "2026-12-22"
 }

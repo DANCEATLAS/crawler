@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "seis-puerto-rico",
  "name": "Seis",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "seis",
  "countries": [
   "PR"
  ],
@@ -217,14 +216,14 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 6,
   "of": 6,
-  "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   }
-  ]
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
  "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
@@ -236,6 +235,6 @@
   "polished": false,
   "file": "episodes/seis-puerto-rico.json"
  },
- "fingerprint": "5557a0c9be1adcab",
+ "fingerprint": "f1597f0a44d53574",
  "updated": "2026-12-22"
 }

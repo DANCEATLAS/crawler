@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group performance with participants aligned in a square or circular pattern.",
+          "source": "https://en.wikipedia.org/wiki/Biju_festival"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group formation aligned in a square or circular pattern.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group alignment without individual partner descriptions.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A sudden break or standstill in the movement sequence unique to Bizhu dance.",
+          "name": "Abrupt Pause"
+        }
+      ],
+      "tempo_feel": "Appealing rhythm marked by abrupt pauses.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dhol",
+        "baajhi",
+        "khenggarang",
+        "dhuduk"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "appealing",
+        "devotional",
+        "celebratory"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic drum and flute patterns featuring abrupt musical/dance pauses",
+      "sound_description": "A melodic and rhythmic soundscape driven by the baajhi flute and dhol drum, interwoven with the distinct acoustic timbres of bamboo instruments including the khenggarang and dhuduk.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Group formation in square or circular pattern",
+        "Rhythmic steps interrupted by abrupt pauses"
+      ],
+      "formation": "Square or circular pattern",
+      "level_notes": "Accessible social group movement with easy tunes and appealing rhythm.",
+      "rhythm": "Rhythmic flute and drum beats accompanied by bamboo percussion"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f2482147b82a883593f2ad69c5348920bcdb4d395b1b6991ff8a423616e2d069",
+  "fingerprint": "fc321edc8f80e5e548e856e8f2bc82c4a0954202b0525f99a43dd256612b780c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +85,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What is the exact musical meter and tempo (BPM) of the dhol and baajhi accompaniment during Bizhu dance? Evidence needed: Audio recordings or ethnomusicological notations of Chakma Bizhu music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +104,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork and torso movements correspond to the abrupt pauses in the Bizhu dance? Evidence needed: Video documentation or direct field recordings of Chakma dancers performing Bizhu dance during Mul Bizhu."
     ]
   },
   "id": "atlas:bizhu-dance",
@@ -45,8 +116,27 @@
   ],
   "music_options": [],
   "name": "Bizhu",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "9f3705c3bd664f8f",
+      "next_evidence": "Video documentation or direct field recordings of Chakma dancers performing Bizhu dance during Mul Bizhu.",
+      "question": "What specific footwork and torso movements correspond to the abrupt pauses in the Bizhu dance?",
+      "source": "https://en.wikipedia.org/wiki/Biju_festival",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique is currently missing in textual sources, preventing accurate motor instruction."
+    },
+    {
+      "domain": "research",
+      "id": "f180f3d5b04f12a9",
+      "next_evidence": "Audio recordings or ethnomusicological notations of Chakma Bizhu music.",
+      "question": "What is the exact musical meter and tempo (BPM) of the dhol and baajhi accompaniment during Bizhu dance?",
+      "source": "https://en.wikipedia.org/wiki/Biju_festival",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to program authentic audio cues and rhythm generators for interactive modules."
+    }
+  ],
+  "research_file": "research_results/bizhu-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +147,9 @@
   },
   "slug": "bizhu-dance",
   "sources": [
-    "https://en.wikipedia.org/wiki/Bizhu",
-    "https://tripura.gov.in/folk-dances"
+    "https://en.wikipedia.org/wiki/Biju_festival",
+    "https://www.wikidata.org/wiki/Q17049884"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

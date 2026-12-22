@@ -43,6 +43,27 @@
    "limits": "The stretch does not show any modifications specifically tailored for young children in this excerpt.",
    "made_for": "ballet infantil",
    "on": "2026-12-21"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any interaction with other participants.",
+   "made_for": "ballet infantil online",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "said elsewhere",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-22"
   }
  ],
  "moves": [
@@ -78,10 +99,21 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "27:12",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher suggests using a chair from the kitchen or a sofa as a substitute for a ballet barre at home.",
+   "cue": "usa uma cadeira",
+   "case": "These learners are dancing at home.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1800,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "ballet infantil"

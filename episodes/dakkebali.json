@@ -1,0 +1,365 @@
+{
+ "slug": "dakkebali",
+ "name": "Dakke Bali",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:42Z",
+ "researched_at": "2026-12-22T17:45:16Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder cultural historian from Udupi with deep lineage knowledge of Tulu Pancha Shaiva kshetra rituals.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Dakke Bali",
+   "Dakkebali",
+   "Bramha mandala",
+   "Nagaradhane"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Dakke Bali",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Knots of the Serpent Shrine",
+     "This is Dakke Bali. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (aYAm-JhQ2bs)",
+     "Title card: Dakke Bali · India · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Dakke Bali is an ancient tradition of nagaradhane (snake worship) and nature worship practiced by the Tulu people of Tulunadu in Karnataka, India.",
+     "Performed within sacred shrines classified as Pancha Shaiva kshetra, the rite is dedicated to deities including Naga, Bramha, Raktheshwari, Nandikonna, Haygulli, Kshetrapala, Bagilu Bobbarya, Motukalu Bobbarya, and Yakshi."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Dakke Bali is observed cyclically as an act of profound bhakthi (devotion) and nature worship.",
+     "It is held once every other year, alternating with the biennial Paryaya festival celebrated in Udupi, and is also performed on an annual cycle at Thantrady Bairy Bettu.",
+     "Cosmologically, the ritual depicts the courtship, divine union, and separation of male and female serpents, realigning the community with spiritual forces and protecting ancestral lands.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is executed in a stylized nartana manner around a sacred rectangular mandala.",
+     "Senior Vaidya men, dressed to embody Naaga Kannike (the female serpent), dance while playing the dakke drum in their palms.",
+     "The music and invocations induce possession in the pathris, who embody male serpents following the Naaga Kannike.",
+     "Watch for Mudi (Clockwise), Mudi (Anticlockwise)."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (aYAm-JhQ2bs)",
+     "Captions name each signature move as it appears",
+     "Formation: Spiraling pathways centered around a rectangular five-colour floor mandala"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The acoustic foundation of the ritual is provided by the dakke, an instrument held and played directly in the palms by musicians of the Vaidya family.",
+     "Playing the dakke is an inherited lineage skill passed down through generations in Nalkoor.",
+     "Listen for the Dakke.",
+     "A resonant rhythmic pulse generated by the dakke drum struck with the bare palms, accompanied by live vocal chanting and singing by the Vaidyas that shifts in intensity as spirit possession takes hold of the pathris."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The setting is centered on a sacred open-air or shrine floor featuring a large rectangular mandala drawn by members of the Panara community.",
+     "The mandala is painted using five natural dyes: yellow (turmeric), crimson (turmeric mixed with white lime), white (white mud), green (leaf powder), and black (roasted paddy husk).",
+     "Devotional offerings surrounding the mandala include deepas (lamps), pingara (areca nut flowers), fruits, and blossoms."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key custodians named in local tradition include priest Sri Nagaraja Bairy of the Pancha Shaiva kshetra and members of the Ramanna Bairy family who conduct the biennial ceremonies.",
+     "The performance and musical invocation rely centrally on the Vaidya lineage of Nalkoor, whose senior members embody Naaga Kannike, as well as the Panara artisans who trace the sacred mandala.",
+     "The practice is concentrated in the Udupi district of Tulunadu.",
+     "Dakke Bali belongs to the broader complex of Tulu ritual performance art alongside Bhuta Kola and regional theatrical traditions such as Yakshagana."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Dakke Bali is sibling of Bhuta Kola: Both are core ritual trance-dance traditions native to Tulunadu.",
+     "Dakke Bali is same region of Yakshagana: Shares the coastal Karnataka cultural landscape and dramatic performance aesthetic.",
+     "Dakke Bali is variant of Nagamandala: Closely related form of Tulu nagaradhane involving serpent mandalas and Vaidya drumming."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Dakke Bali is a sacred religious worship ritual involving deity possession of pathris and hereditary priestly roles; outsider performance or secular reproduction of its ritual knots and invocations is forbidden."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Beneath temple oil lamps in Udupi, drummers play palm-beaten dakkes to guide possessed ritualists through clockwise and anticlockwise spiral knots across a serpent painted in earth pigments.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Dakke"
+  ],
+  "vocal_style": "Invocatory singing by Vaidya musicians to summon spirits into pathris",
+  "musical_form": "Continuous invocatory sequence initiating drum prayer, spirit possession chanting, and rhythmic nartana accompaniment",
+  "mood": [
+   "sacred",
+   "intense",
+   "devotional",
+   "mystic",
+   "nocturnal"
+  ],
+  "sound_description": "A resonant rhythmic pulse generated by the dakke drum struck with the bare palms, accompanied by live vocal chanting and singing by the Vaidyas that shifts in intensity as spirit possession takes hold of the pathris.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Dakke Bali (India). Instruments: Dakke. Vocal style: Invocatory singing by Vaidya musicians to summon spirits into pathris. Form: Continuous invocatory sequence initiating drum prayer, spirit possession chanting, and rhythmic nartana accompaniment. Mood: sacred, intense, devotional, mystic, nocturnal. It should sound like this: A resonant rhythmic pulse generated by the dakke drum struck with the bare palms, accompanied by live vocal chanting and singing by the Vaidyas that shifts in intensity as spirit possession takes hold of the pathris. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "aYAm-JhQ2bs",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The setting is centered on a sacred open-air or shrine floor featuring a large rectangular mandala drawn by members of the Panara community. The mandala is painted using five natural dyes: yellow (turmeric), crimson (turmeric mixed with white lime), white (white mud), green (leaf powder), and black (roasted paddy husk). Devotional offerings surrounding the mandala include deepas (lamps), pingara (areca nut flowers), fruits, and blossoms. Male performers from the Vaidya family wear specialized attire designed to represent Naaga Kannike.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Close-up of roasted paddy husk, turmeric, and lime powder falling through fingers to create mandala scales",
+   "Bare palms striking the skin of the dakke drum in front of flickering deepas",
+   "Swirling skirts and ornaments of Naaga Kannike turning around the mandala border",
+   "Overhead camera shot revealing the concentric mudi spiral patterns traced on the earth"
+  ],
+  "costume_notes": "The setting is centered on a sacred open-air or shrine floor featuring a large rectangular mandala drawn by members of the Panara community. The mandala is painted using five natural dyes: yellow (turmeric), crimson (turmeric mixed with white lime), white (white mud), green (leaf powder), and black (roasted paddy husk). Devotional offerings surrounding the mandala include deepas (lamps), pingara (areca nut flowers), fruits, and blossoms. Male performers from the Vaidya family wear specialized attire designed to represent Naaga Kannike.",
+  "setting_notes": "Dakke Bali is observed cyclically as an act of profound bhakthi (devotion) and nature worship. It is held once every other year, alternating with the biennial Paryaya festival celebrated in Udupi, and is also performed on an annual cycle at Thantrady Bairy Bettu. Cosmologically, the ritual depicts the courtship, divine union, and separation of male and female serpents, realigning the community with spiritual forces and protecting ancestral lands.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "111 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 111,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dakkebali",
+  "https://www.wikidata.org/wiki/Q5209966"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "1dcb17d5bc6fcd78138d45ff50d3969dd9bb67018f29c67f04667e33d91eabb9",
+ "hero_checked": "pass"
+}

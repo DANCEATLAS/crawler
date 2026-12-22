@@ -1,0 +1,151 @@
+{
+ "slug": "garba",
+ "version": 4,
+ "fingerprint": "d270096dfc6e1a52",
+ "asked_at": "2026-12-22T20:04:10Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "kind": "encyclopedia",
+   "chars": 4849
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Garba_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1028
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01962",
+   "kind": "register",
+   "chars": 1401
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 3833
+  },
+  {
+   "url": "https://doi.org/10.1155/2024/5580653",
+   "kind": "study",
+   "chars": 1911,
+   "index": "doaj",
+   "title": "Garba Dance Is Effective in Parkinson’s Disease Patients: A Pilot Study"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "UNESCO inscribed Garba of Gujarat on the Intangible Cultural Heritage list in Kasane, Botswana in December 2023.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word Garba derives from the Sanskrit word Garbha meaning womb.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers move around a perforated clay pot housing an internal lit lamp or image of goddess Amba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/01962",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "The dance takes place around a perforated earthenware pot lit with an oil lamp, or an image of the mother goddess Amba."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional garba music features drums such as dhol and dholak, cymbals, and shehnai.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Garba starts with slow circular movements and builds up to fast whirling.",
+   "stands_on": "https://ich.unesco.org/en/RL/01962",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Garba is observed during Navaratra in the lunar month of Kartik prior to Diwali.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Garba_(dance)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Garba is part of the annual Hindu festival of Navaratri (or \"Nine Nights\"), held in celebration of Amba Mata, or the primordial mother, an incarnation of Durga."
+    },
+    {
+     "source": "https://ich.unesco.org/en/RL/01962",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Garba is a ritualistic and devotional dance that is performed on the occasion of the Hindu festival of Navaratri, which is dedicated to the worship of the feminine energy or ‘Shakti’."
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 7,
+  "same": 1,
+  "otherwise": 2,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "The percussion music is provided by the drum called dholak.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Garba_(danse)",
+   "quote": "Le garba du Gujarat est inscrit sur la liste représentative du patrimoine culturel immatériel de l'humanité par l'UNESCO en décembre 2023.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://ich.unesco.org/en/RL/01962",
+   "quote": "Garba of Gujarat \"IN\" 2023 Representative List",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Garba_(danse)",
+   "quote": "Le nom est dérivé du terme sanskrit garbha (« ventre ») et deep (« petite lampe de terre cuite »).",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "eskista",
  "name": "Eskista",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ET"
@@ -130,29 +130,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "tutorials": [
-   {
-    "youtube_id": "SUxnATzP9o4",
-    "title": "How to Eskista: Basic Moves",
-    "channel": "Keduse Abuhay",
-    "level": "general",
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "IgcdhiVtzKY",
-    "title": "\"እስክስታ\" How to Dance Ethiopian Cultural Dance \"Eskista\"Welo ወሎ",
-    "channel": "ወዝወዝ ከ AMBAW ጋር",
-    "level": "general",
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "SSEKFMLlfOw",
-    "title": "LEARN ESKISTA WITH US!! (ETHIOPIAN DANCE)",
-    "channel": "Lekem Amsal",
-    "level": "general",
-    "lesson_status": "candidate"
-   }
-  ],
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "eskista-ethiopia"
+  },
   "related_slugs": [
    "gurage-dance"
   ]
@@ -167,17 +148,6 @@
    "notable_figures": "Integrated into performances by modern groups such as Ethiopiawinet and Ethiocolor, and featured by rapper Kassmasse.",
    "regional_variants": "Includes various rhythmic, regional, and stylistic varieties within Ethiopia, and resembles the shimshim of the Tigrayan-Tigrinya people, the Beja Hadendoa dance, and the Luhya 'amabegha khu mabekha' in Kenya.",
    "lineage": "Traces roots to Amhara farming life and potential ancient Semitic migration influences."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Simple foot steps",
-    "Vertical wave movements of the upper body",
-    "Rapid shoulder rolling and bouncing",
-    "Chest, head, and neck isolations"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "not described in sources",
-   "level_notes": "not described in sources"
   },
   "claims": [
    {
@@ -251,28 +221,6 @@
    ],
    "sound_description": "Traditional Amhara music and modern Ethiopian music incorporating rhythmic upper-body performance styles."
   },
-  "movement_profile": {
-   "posture": "vertical wave movements of the upper body",
-   "footwork": "foot movements are relatively small and often reduced to simple steps",
-   "arms_and_hands": "not described in sources",
-   "hips_and_torso": "rapid, rhythmic movements of the upper body, particularly the shoulders, but also the chest, head, and neck",
-   "formation_and_space": "not described in sources",
-   "partnering": "not described in sources",
-   "tempo_feel": "rapid",
-   "signature_moves": [
-    {
-     "name": "shoulder roll and bounce",
-     "description": "rapid, rhythmic rolling and bouncing of the shoulders"
-    },
-    {
-     "name": "vertical upper body wave",
-     "description": "vertical wave movements of the upper body"
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "advanced",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Dancing Shoulders of Ethiopia",
    "logline": "Explore eskista, Ethiopia's high-technical shoulder dance performed at weddings and global stages.",
@@ -283,21 +231,10 @@
     "The shilimat tradition of sticking money to the dancer's forehead",
     "Integration into modern music videos like Kassmasse's Maleda"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "learn simple steps and upper body posture",
-     "drills": [
-      "simple foot steps",
-      "basic upper body vertical waves"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Dancers rolling shoulders rapidly",
     "Spectators sticking money on foreheads"
    ],
-   "instructor_persona": "A traditional Ethiopian dance performer",
    "music_cue": "Traditional Amhara music or Kassmasse's Maleda"
   },
   "connections": [
@@ -310,38 +247,14 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "derived": true
-  },
   "researched_at": "2026-12-02T07:53:06Z",
   "qc_score": 9.55
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
-  "of": 15,
+  "have": 4,
+  "of": 6,
   "missing": [
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
@@ -358,324 +271,16 @@
    "study_video": "lesson"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "IgcdhiVtzKY",
-   "url": "https://www.youtube.com/watch?v=IgcdhiVtzKY",
-   "title": "\"እስክስታ\" How to Dance Ethiopian Cultural Dance \"Eskista\"Welo ወሎ",
-   "channel": "ወዝወዝ ከ AMBAW ጋር",
-   "analysed_on": "2026-12-15",
-   "level": "beginner",
-   "language": "Amharic",
-   "counting_scheme": "1-2",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "The teacher introduces himself and the purpose of the video."
-    },
-    {
-     "t": "0:23",
-     "seconds": 23,
-     "segment": "warmup",
-     "note": "The teacher guides the viewer through shoulder, neck, and torso isolation exercises."
-    },
-    {
-     "t": "1:42",
-     "seconds": 102,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the basic shoulder movement."
-    },
-    {
-     "t": "2:10",
-     "seconds": 130,
-     "segment": "slow_practice",
-     "note": "The teacher practices the shoulder movement at a slower tempo."
-    },
-    {
-     "t": "2:20",
-     "seconds": 140,
-     "segment": "layering",
-     "note": "The teacher introduces a double shoulder movement."
-    },
-    {
-     "t": "2:52",
-     "seconds": 172,
-     "segment": "music_practice",
-     "note": "The teacher demonstrates the dance with music."
-    },
-    {
-     "t": "3:00",
-     "seconds": 180,
-     "segment": "breakdown",
-     "note": "The teacher explains the double shoulder movement in more detail."
-    },
-    {
-     "t": "3:30",
-     "seconds": 210,
-     "segment": "breakdown",
-     "note": "The teacher adds side-to-side torso movement to the shoulder dance."
-    },
-    {
-     "t": "4:13",
-     "seconds": 253,
-     "segment": "music_practice",
-     "note": "The teacher performs the full routine with music."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Basic Shoulder Movement",
-     "counts": "1-2",
-     "description": "Rapid, rhythmic bouncing of the shoulders."
-    },
-    {
-     "name": "Double Shoulder Movement",
-     "counts": "1-2",
-     "description": "A more intense, double-bounce shoulder movement."
-    },
-    {
-     "name": "Torso Movement",
-     "counts": "1-2",
-     "description": "Side-to-side torso movement combined with shoulder bounces."
-    }
-   ],
-   "cues": [
-    "አንድ ሁለት",
-    "ወደ ላይ ወደ ታች",
-    "ቀኝ ግራ"
-   ],
-   "images": [
-    "snake-like neck motion"
-   ],
-   "common_mistakes": [
-    "stiff shoulders",
-    "moving the face while dancing"
-   ],
-   "safety": [
-    "The teacher advises to relax the shoulders and neck to avoid strain."
-   ],
-   "teacher_style": "The teacher is encouraging and provides clear, step-by-step instructions for each movement. He emphasizes the importance of body isolation and practice to master the dance.",
-   "distinctive_method": "The teacher focuses heavily on body isolation exercises before teaching the actual dance steps.",
-   "what_works": [
-    "The teacher breaks down complex movements into simple, manageable steps.",
-    "The teacher uses clear, repetitive verbal cues."
-   ],
-   "what_hinders": [
-    "The video lacks a back-view demonstration, which could make it easier to follow the shoulder movements."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in front of the camera and speaks directly to the viewer.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 33,
-     "end_s": 40,
-     "topic": "movement",
-     "observation": "The teacher demonstrates shoulder and neck isolation exercises.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 53,
-     "end_s": 60,
-     "topic": "movement",
-     "observation": "The teacher demonstrates neck stretches.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 103,
-     "end_s": 110,
-     "topic": "movement",
-     "observation": "The teacher demonstrates torso isolation.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 204,
-     "end_s": 209,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the basic shoulder bounce.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 303,
-     "end_s": 308,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the double shoulder bounce.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "SSEKFMLlfOw",
-   "url": "https://www.youtube.com/watch?v=SSEKFMLlfOw",
-   "title": "LEARN ESKISTA WITH US!! (ETHIOPIAN DANCE)",
-   "channel": "Lekem Amsal",
-   "analysed_on": "2026-12-16",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "on the beat",
-   "parts": [
-    {
-     "t": "0:04",
-     "seconds": 4,
-     "segment": "intro",
-     "note": "Host introduces herself and her guests, Lealet and Miriam."
-    },
-    {
-     "t": "0:48",
-     "seconds": 48,
-     "segment": "breakdown",
-     "note": "Explaining shoulder movements and variations like up-and-down or back-and-forth."
-    },
-    {
-     "t": "1:47",
-     "seconds": 107,
-     "segment": "music_practice",
-     "note": "Practicing shoulder action to music and discussing timing relative to the beat."
-    },
-    {
-     "t": "2:35",
-     "seconds": 155,
-     "segment": "other",
-     "note": "Demonstrating partner/group variations and side-to-side movements."
-    },
-    {
-     "t": "3:11",
-     "seconds": 191,
-     "segment": "context",
-     "note": "Discussing traditional dress and how wearing an Ethiopian dress affects posture and movement."
-    },
-    {
-     "t": "4:00",
-     "seconds": 240,
-     "segment": "breakdown",
-     "note": "Discussing knee bounce, posture, and upper body alignment."
-    },
-    {
-     "t": "5:06",
-     "seconds": 306,
-     "segment": "music_practice",
-     "note": "Dancing to the song 'Abebayehosh' while trying different shoulder speeds."
-    },
-    {
-     "t": "6:13",
-     "seconds": 373,
-     "segment": "other",
-     "note": "A male guest tries out the shoulder dance with guidance."
-    },
-    {
-     "t": "6:45",
-     "seconds": 405,
-     "segment": "music_practice",
-     "note": "Full group dancing together to the song."
-    },
-    {
-     "t": "7:08",
-     "seconds": 428,
-     "segment": "recap",
-     "note": "Closing remarks and promotion of guest channels."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Shoulder Shaking / Rolling",
-     "counts": "on the beat",
-     "description": "Rapid, rhythmic rolling and bouncing of the shoulders"
-    },
-    {
-     "name": "Side to Side Shoulder Movement",
-     "counts": "on the beat",
-     "description": "Alternating shoulder actions side to side"
-    }
-   ],
-   "cues": [
-    "shake your shoulders",
-    "to the beat",
-    "side to side"
-   ],
-   "common_mistakes": [
-    "shoulders not moving to the correct beat",
-    "knees bent too much or posture issues"
-   ],
-   "teacher_style": "The teacher leads an informal, conversational tutorial with two guests, explaining movement concepts through demonstration and discussion. She encourages trying out different variations of shoulder rolls and upper body rhythms to music.",
-   "distinctive_method": "Using a casual couch-chat tutorial style where friends discuss how they struggle with and execute traditional movements together.",
-   "what_works": [
-    "friendly and encouraging atmosphere",
-    "demonstrating multiple variations and styles"
-   ],
-   "what_hinders": [
-    "conversational format lacks a structured step-by-step count breakdown"
-   ],
-   "evidence": [
-    {
-     "start_s": 48,
-     "end_s": 65,
-     "topic": "teaching",
-     "observation": "The teacher explains shoulder movements by pointing to the upper body and demonstrating upright posture.",
-     "viewpoint": "front",
-     "cannot_infer": "exact muscular engagement",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 136,
-     "end_s": 140,
-     "topic": "movement",
-     "observation": "Dancers turn around and demonstrate shoulder rolls facing away from the camera.",
-     "viewpoint": "back",
-     "cannot_infer": "footwork details during the turn",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 240,
-     "end_s": 256,
-     "topic": "movement",
-     "observation": "Group demonstrates side-by-side shoulder movement while laughing and interacting.",
-     "viewpoint": "front",
-     "cannot_infer": "precise foot placement",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 311,
-     "end_s": 315,
-     "topic": "teaching",
-     "observation": "An image of traditional Ethiopian attire is shown on screen alongside the dancer.",
-     "viewpoint": "front",
-     "cannot_infer": "fit and fabric weight of the actual dress",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Eskista): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 8,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/eskista.json"
  },
- "fingerprint": "e5fb1c5890fcd965",
+ "fingerprint": "3cb8848ec60c80c8",
  "updated": "2026-12-22"
 }

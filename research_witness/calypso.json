@@ -1,0 +1,169 @@
+{
+ "slug": "calypso",
+ "version": 4,
+ "fingerprint": "c2ee7fa6e99ef535",
+ "asked_at": "2026-12-22T19:57:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Calypso_music",
+   "kind": "encyclopedia",
+   "chars": 15999
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Calipso_(música)",
+   "kind": "encyclopedia",
+   "chars": 4311
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Calypso_(musique)",
+   "kind": "encyclopedia",
+   "chars": 3623
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Calipso_(gênero_musical)",
+   "kind": "encyclopedia",
+   "chars": 4373
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Calypso_(Musik)",
+   "kind": "encyclopedia",
+   "chars": 5385
+  },
+  {
+   "url": "https://archive.org/details/BNA-DIG-ARUBIANA-3835",
+   "kind": "book",
+   "chars": 3912
+  },
+  {
+   "url": "https://doi.org/10.4000/amerika.14019",
+   "kind": "study",
+   "chars": 710,
+   "index": "doaj",
+   "title": "Nexos notables entre Martinica y Venezuela"
+  },
+  {
+   "url": "https://theses.hal.science/tel-04169597v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Culture créole et nationalisme dans les oeuvres d'Earl Lovelace : Earl Lovelace éveilleur des consciences caribéennes par l’art du welto / Creole culture and Trinidadian nationalism in Earl Lovelace’s"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED298584",
+   "kind": "study",
+   "chars": 1274,
+   "index": "eric",
+   "title": "In Search of an Audience: &quot;Kid Creole and the Coconuts.&quot;"
+  },
+  {
+   "url": "https://archivo.revistas.ucr.ac.cr/index.php/escena/article/view/21162",
+   "kind": "study",
+   "chars": 727,
+   "index": "doaj",
+   "title": "Aporte de la Banda de Conciertos de Limón en el rescate y difusión del calypso y el square dance"
+  },
+  {
+   "url": "https://media.hal.science/medihal-00802287v1",
+   "kind": "study",
+   "chars": 1244,
+   "index": "hal",
+   "title": "La culture musicale caribéenne de New York - 14"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Calypso originated in Trinidad and Tobago during the 19th century from Afro-Trinidadian communities.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calypso_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name calypso is thought to derive from the Efik term kaiso.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calypso_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Steel drums are idioform instruments fabricated from recycled oil barrels used in Trinidadian carnivals.",
+   "stands_on": "https://es.wikipedia.org/wiki/Calipso_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Calypso remains an active and important musical tradition in Trinidad and Tobago today.",
+   "stands_on": "https://de.wikipedia.org/wiki/Calypso_(Musik)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Harry Belafonte popularized a commercial variant of calypso worldwide with the Banana Boat Song.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calypso_music",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Calypso songs historically allowed the masses to challenge colonial government officials.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calypso_music",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Calipso_(gênero_musical)",
+   "quote": "Calipso é um estilo musical afro-caribenho que surgiu em Trinidad e Tobago no século XIX.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Calypso_(musique)",
+   "quote": "Le nom « calypso » semblerait venir du mot en langue efik kaiso, et ka isu (« vas-y ! ») et l'ibibio kaa iso.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Calypso_(musique)",
+   "quote": "Mais c’est en 1956-1957 que le calypso connut une vague de popularité aux États-Unis (calypso craze), portée notamment par des artistes comme Harry Belafonte, ou Robert Mitchum, en reprenant des morceaux composés à Trinité-et-Tobago.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Calypso_(Musik)",
+   "quote": "Die Lieder schufen einen Raum für freie Meinungsäußerung, etwa das Aufdecken politischer Korruption.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 10,
+  "eric": 1
+ }
+}

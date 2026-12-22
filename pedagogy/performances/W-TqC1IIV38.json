@@ -1,0 +1,66 @@
+{
+ "youtube_id": "W-TqC1IIV38",
+ "slug": "bumba-meu-boi",
+ "dance": "Bumba-meu-boi",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:15:04Z",
+ "url": "https://www.youtube.com/watch?v=W-TqC1IIV38",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "theatrical stage with blue backdrop and star projection, live musicians visible in the background",
+  "dancers": "group of about ten mixed dancers, plus one performer inside an elaborate bull costume",
+  "formation_and_space": "group forming a circle and lines, traveling across the stage and rotating around the central bull costume",
+  "posture": "upright with upright torso, light knees, and bouncy weight distribution",
+  "footwork": "fast stepping and skipping pattern on the beat; exact foot contact cannot be seen due to stage lighting and fast motion",
+  "arms_and_hands": "arms held open, raised overhead, or gesturing widely; some holding ribbon-decorated hats or costume elements",
+  "hips_and_torso": "minimal isolated hip movement, occasional torso turns and bounces",
+  "partnering": "none as contact partnering; group circles around the central bull character",
+  "levels_jumps_turns": "frequent small jumps, quick turns, and occasional low crouches",
+  "costume_and_props": "one large bull costume with a red skirt; surrounding dancers wear feathered headdresses, fringed outfits, boots, and elaborate hats with long colorful ribbons",
+  "cannot_infer": "exact foot placement and rapid weight transfer details are obscured by low lighting, quick motion, and wide stage shots",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "keyboard"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 115,
+    "end_s": 125,
+    "what": "bull costume spins rapidly in the center while surrounding dancers step and circle with ribbon hats"
+   },
+   {
+    "start_s": 199,
+    "end_s": 210,
+    "what": "group forms a wide circle around the central bull and performs coordinated jumps and arm raises"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:56Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A theatrical stage performance of the Bumba-meu-boi folk drama.",
+    "why": "The video features the central ox character, traditional costumes with ribbons, and group choreography consistent with the theatrical Bumba-meu-boi tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

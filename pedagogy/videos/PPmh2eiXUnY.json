@@ -1,0 +1,144 @@
+{
+ "youtube_id": "PPmh2eiXUnY",
+ "slug": "bon-odori-japan",
+ "dance": "Bon Odori",
+ "title": "SENIOR BON DANCE TUTORIAL",
+ "channel": "Island of Hawaii YMCA",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-22T18:59:02Z",
+ "url": "https://www.youtube.com/watch?v=PPmh2eiXUnY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Doris teaches with a welcoming, encouraging demeanor, breaking down traditional folk dances step-by-step at a gentle pace. She pairs descriptive verbal imagery with repeated physical demonstrations, alternating between slow practice and full speed with music.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Instructor Doris Takimoto introduces herself and the session"
+   },
+   {
+    "t": "0:47",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of Tanko Bushi without music"
+   },
+   {
+    "t": "2:33",
+    "segment": "music_practice",
+    "note": "Practicing Tanko Bushi with music"
+   },
+   {
+    "t": "5:39",
+    "segment": "context",
+    "note": "Introduction to the second dance, Sakura"
+   },
+   {
+    "t": "5:51",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of Sakura without music"
+   },
+   {
+    "t": "7:43",
+    "segment": "music_practice",
+    "note": "Practicing Sakura with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4 / right-left",
+  "cues": [
+   "Dig with your right",
+   "Throw over your shoulder",
+   "Look back",
+   "Push",
+   "Safe",
+   "Clap clap clap",
+   "Moon"
+  ],
+  "metaphors": [
+   "Digging coal",
+   "Sakura flowers"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Tanko Bushi (Coal Miners Dance)",
+    "counts": "right-left",
+    "description": "Digging coal, throwing over shoulder, looking back, pushing, safe, and clapping."
+   },
+   {
+    "name": "Sakura",
+    "counts": "right-left",
+    "description": "Moon arms, looking back, swaying, sakura taps, and shoulder turns."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal descriptions tied directly to imagery",
+    "Progressing from slow practice without music to dancing with music"
+   ],
+   "what_hinders": [
+    "Single front-facing camera angle without mirrored demonstration"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:21",
+    "text": "First, very slowly, without the music, to get your steps and your hand motions."
+   },
+   {
+    "t": "0:49",
+    "text": "Now, the first step, remember you're digging coal."
+   },
+   {
+    "t": "2:30",
+    "text": "Shall we try it with the music?"
+   },
+   {
+    "t": "5:48",
+    "text": "I'm sure you know Sakura is the Sakura flowers."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Instructor stands stationary in front of a decorative backdrop, introducing the lesson to the camera.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 56,
+    "end_s": 102,
+    "topic": "movement",
+    "observation": "Instructor demonstrates coal-digging arm and foot gestures slowly, explaining right and left sides.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Naming movements after narrative actions like digging coal or the moon to anchor steps in familiar imagery."
+ },
+ "attempts": 1
+}

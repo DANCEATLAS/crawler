@@ -330,7 +330,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -338,16 +338,82 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "YuaxA8EsFvI",
+   "url": "https://www.youtube.com/watch?v=YuaxA8EsFvI",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "indoor studio with a painted backdrop of a Greek island scene",
+    "dancers": "two couples, mixed gender",
+    "formation_and_space": "couples dancing in a group, moving in a circle and changing positions",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, including small hops and turns, consistent with the beat",
+    "arms_and_hands": "arms held out to the sides, sometimes raised, hands sometimes joined with partner",
+    "hips_and_torso": "minimal hip movement, torso remains relatively stable",
+    "partnering": "couples hold hands, lead and follow, and occasionally separate",
+    "levels_jumps_turns": "small jumps, turns, and occasional kneeling by the men",
+    "costume_and_props": "traditional Greek folk costumes: men in dark trousers, vests, and red caps; women in long red skirts, white aprons, and headscarves",
+    "cannot_infer": "the exact weight transfer is difficult to see due to the camera angle and video quality",
+    "music_heard": {
+     "instruments": [
+      "violin",
+      "lute",
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 6,
+      "end_s": 12,
+      "what": "men perform a series of small hops and turns while holding arms out to the side"
+     },
+     {
+      "start_s": 20,
+      "end_s": 26,
+      "what": "a man kneels while the woman dances around him"
+     },
+     {
+      "start_s": 48,
+      "end_s": 54,
+      "what": "couples hold hands and perform a turn together"
+     },
+     {
+      "start_s": 110,
+      "end_s": 116,
+      "what": "men perform a low squatting movement while dancing"
+     },
+     {
+      "start_s": 126,
+      "end_s": 132,
+      "what": "couples perform a synchronized turn with arms raised"
+     },
+     {
+      "start_s": 146,
+      "end_s": 152,
+      "what": "men perform a high-stepping movement with a hop"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -357,6 +423,6 @@
   "polished": false,
   "file": "episodes/nisiotika.json"
  },
- "fingerprint": "628a1c36ede54206",
+ "fingerprint": "77b24677a708f008",
  "updated": "2026-12-22"
 }

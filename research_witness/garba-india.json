@@ -1,0 +1,146 @@
+{
+ "slug": "garba-india",
+ "version": 4,
+ "fingerprint": "aca3666e9486fd5a",
+ "asked_at": "2026-12-22T20:04:19Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "kind": "encyclopedia",
+   "chars": 4849
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Garba_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1028
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01962",
+   "kind": "register",
+   "chars": 1402
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 3833
+  },
+  {
+   "url": "https://doi.org/10.1155/2024/5580653",
+   "kind": "study",
+   "chars": 1911,
+   "index": "doaj",
+   "title": "Garba Dance Is Effective in Parkinson’s Disease Patients: A Pilot Study"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Garba is an Indian folk dance originating in Gujarat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Garba_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le garba (ગરબા en gujarati) est une danse originaire de l'État du Gujarat en Inde."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The festival of Navaratri honors Amba Mata and divine feminine energy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word garba derives from the Sanskrit word for womb.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Garba_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le nom est dérivé du terme sanskrit garbha (« ventre ») et deep (« petite lampe de terre cuite »)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Traditional garba music uses the dhol, dholak, cymbals, and shehnai.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "UNESCO inscribed the Garba of Gujarat in December 2023.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garba_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Garba_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le garba du Gujarat est inscrit sur la liste représentative du patrimoine culturel immatériel de l'humanité par l'UNESCO en décembre 2023."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Garba fosters social equality by diluting socio-economic, gender and religious structures.",
+   "stands_on": "https://ich.unesco.org/en/RL/01962",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers move around the centre in a counter-clockwise circle using simple movements.",
+   "stands_on": "https://ich.unesco.org/en/RL/01962",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 5,
+  "same": 3,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://archive.org/details/celebrationoflif0000pani",
+   "quote": "The percussion music is provided by the drum called dholak.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 1,
+   "source": "https://ich.unesco.org/en/RL/01962",
+   "quote": "Garba is a ritualistic and devotional dance that is performed on the occasion of the Hindu festival of Navaratri, which is dedicated to the worship of the feminine energy or ‘Shakti’.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

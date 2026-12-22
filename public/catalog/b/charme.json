@@ -185,6 +185,16 @@
     ]
    },
    {
+    "slug": "coco-brazil",
+    "name": "Coco",
+    "ready": false,
+    "why": [
+     "same country",
+     "same family of dances",
+     "same meter"
+    ]
+   },
+   {
     "slug": "xaxado",
     "name": "Xaxado",
     "ready": false,
@@ -249,7 +259,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -259,7 +269,7 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -290,12 +300,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Kick forward",
+     "second": "kicks"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -337,10 +351,10 @@
   },
   "counts": {
    "held": 1,
-   "general": 0,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 3,
+   "read": 2,
+   "not_compared": 0,
    "one": 8
   }
  },

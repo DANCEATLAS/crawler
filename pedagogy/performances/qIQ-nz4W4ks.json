@@ -1,0 +1,60 @@
+{
+ "youtube_id": "qIQ-nz4W4ks",
+ "slug": "welsh-stepdance",
+ "dance": "Welsh stepdance (Clocsio)",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:11:26Z",
+ "url": "https://www.youtube.com/watch?v=qIQ-nz4W4ks",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "on a stage with dark curtains in the background and musicians seated behind",
+  "dancers": "one female solo dancer in the foreground, with other musicians joining or playing in the background",
+  "formation_and_space": "stationary solo dancer facing forward on stage",
+  "posture": "upright torso, slight knee bend, weight shifting between feet",
+  "footwork": "rapid tapping and striking with clogs creating audible percussion, stepping quickly in place",
+  "arms_and_hands": "arms held relaxed by the sides, moving naturally with the body's rhythm",
+  "hips_and_torso": "torso remains upright with minimal hip movement",
+  "partnering": "none",
+  "levels_jumps_turns": "performed entirely standing with fast footwork and weight changes, no major jumps or turns",
+  "costume_and_props": "striped long-sleeve crop top, yellow skirt, and clogs",
+  "cannot_infer": "exact weight transfer details are obscured by the camera angle and video resolution",
+  "music_heard": {
+   "instruments": [
+    "fiddle"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 4,
+    "end_s": 30,
+    "what": "rapid rhythmic clog dancing with fast tapping of heels and toes in place"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:24:17Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a solo performance of traditional Welsh clog dancing",
+    "why": "The video features a dancer in clogs performing rapid, rhythmic percussive footwork, which is the defining characteristic of Welsh stepdance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

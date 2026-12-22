@@ -1,0 +1,66 @@
+{
+ "youtube_id": "5gKRVTub3ng",
+ "slug": "red-river-jig",
+ "dance": "Red River Jig",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:13:56Z",
+ "url": "https://www.youtube.com/watch?v=5gKRVTub3ng",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "studio with orange backdrop and floor",
+  "dancers": "one male solo dancer",
+  "formation_and_space": "solo dancer staying in place facing forward or slightly angled",
+  "posture": "upright torso, knees slightly bent to allow quick foot articulation and light hopping",
+  "footwork": "fast tapping and stepping using heel and toe taps, alternating feet, stomps, and hops on the beat",
+  "arms_and_hands": "arms held relaxed by the sides, bending at the elbows, moving naturally with the rhythm",
+  "hips_and_torso": "torso remains relatively still and upright while lower body articulates rapid footwork",
+  "partnering": "none",
+  "levels_jumps_turns": "low-level hopping and stomping, no floor work or high jumps",
+  "costume_and_props": "white shirt with pink and beaded yoke embellished with black fringe, dark trousers, and white tap shoes",
+  "cannot_infer": "exact weight transfer details and subtle ankle articulations due to camera framing and editing cuts",
+  "music_heard": {
+   "instruments": [
+    "fiddle",
+    "guitar"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 21,
+    "end_s": 29,
+    "what": "heel-toe tap pattern alternating feet while hopping slightly on the supporting leg"
+   },
+   {
+    "start_s": 113,
+    "end_s": 121,
+    "what": "backstep with repeated toe taps behind the standing leg"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:24:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a solo demonstration of Red River Jig footwork and technique",
+    "why": "The video demonstrates the characteristic fiddle-accompanied footwork, shuffles, and taps of the Red River Jig, which is consistent with the dance's traditional style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

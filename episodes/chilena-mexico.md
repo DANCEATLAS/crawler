@@ -305,10 +305,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: 1-2-3; un acento; con planta; suaves
+Cues: 1-2-3; un acento; con planta; suaves; 1 y 2 y 3 y cambio; adentro abre; paso adelante atrs
 Common mistakes the studied teachers name: doing the steps without an accent or flat-footed; not bending the knee before starting the step
 
 Sources (4): https://en.wikipedia.org/wiki/Chilena_(musical_genre); https://www.wikidata.org/wiki/Q961146; https://es.wikipedia.org/wiki/Chilena_(género_musical); https://archive.org/details/mitosysuperstici00vicu

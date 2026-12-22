@@ -1,0 +1,164 @@
+{
+ "slug": "gnawa-morocco",
+ "version": 4,
+ "fingerprint": "19c91c7c88b66b6e",
+ "asked_at": "2026-12-22T20:05:31Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "kind": "encyclopedia",
+   "chars": 15999
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Música_gnawa",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Musica_gnawa",
+   "kind": "encyclopedia",
+   "chars": 1482
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/01170",
+   "kind": "register",
+   "chars": 1461
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Gnawa music emerged in Morocco between the 16th and 17th centuries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Apparue aux XVIe et XVIIe siècles, elle s'est développée à travers le métissage culturel de populations originaires d'Afrique de l'Ouest amenées au Maroc"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ritual is performed at night and is known as lila or derdeba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_gnawa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La música se realiza en lila o Derdeba, noches enteras de celebración dedicadas a la oración y la curación"
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Musica_gnawa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "I rituali gnawa vengono svolti di notte (lila) e durano a lungo per far entrare in trance i partecipanti."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ritual involves the evocation of seven spirits known as mluk.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_gnawa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Se invocan a los siete santos y entidades sobrenaturales (mluk, en árabe: ملوك) representados por siete colores"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Elle fait appel aux sept saints et aux mlouk, représentés par sept couleurs, comme autant de décompositions prismatiques de la lumière ou de l'énergie originelle."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The guembri is a three-stringed bass lute central to the music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_gnawa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El instrumento ejecutado por el Maalem es el gimbri o hajhuj, un instrumento de bajo de tres cuerdas y cuyo sonido es el alma de la música gnawa."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "ainsi qu'un luth à trois cordes nommé hajhuj, guembri, gimbri ou sentir, occupent une place centrale dans cette musique."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Participants enter a trance state called jedba.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gnawa_music",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Música_gnawa",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los participantes entran en un estado de trance ( jedba) en el que pueden realizar bailes espectaculares."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 10,
+  "same": 8,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Musique_gnaoua",
+   "quote": "Les participants entrent dans un état de transe (jedba) dans lequel ils peuvent réaliser des danses spectaculaires.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://ich.unesco.org/en/RL/01170",
+   "quote": "Originally practised by groups and individuals from slavery and the slave trade dating back to at least the 16th century",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

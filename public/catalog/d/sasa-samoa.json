@@ -280,16 +280,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -300,8 +296,77 @@
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "joAKDTan46o",
+   "url": "https://www.youtube.com/watch?v=joAKDTan46o",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor stage at a public festival",
+    "dancers": "large group of young men, with one young boy in the center",
+    "formation_and_space": "rows, facing the audience",
+    "posture": "upright torso, knees bent, weight centered",
+    "footwork": "mostly seated, with some standing and jumping movements; footwork is obscured by the seated position",
+    "arms_and_hands": "rhythmic clapping, slapping of chest, arms, and thighs, and extended arm gestures",
+    "hips_and_torso": "torso remains relatively upright, with some rhythmic swaying and bending",
+    "partnering": "none",
+    "levels_jumps_turns": "seated, kneeling, and standing levels; some jumping and quick transitions between levels",
+    "costume_and_props": "traditional Samoan attire: lavalava (wrap-around skirt), bare chests, and shell necklaces",
+    "cannot_infer": "footwork is largely obscured by the seated position; fast movements make it difficult to see exact hand placements",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "guitar"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "rhythmic clapping and slapping of the chest and thighs while seated"
+     },
+     {
+      "start_s": 16,
+      "end_s": 20,
+      "what": "synchronized arm movements and clapping while seated"
+     },
+     {
+      "start_s": 33,
+      "end_s": 37,
+      "what": "arms extended to the sides with rhythmic hand movements"
+     },
+     {
+      "start_s": 53,
+      "end_s": 57,
+      "what": "arms raised and lowered in a synchronized, sweeping motion"
+     },
+     {
+      "start_s": 147,
+      "end_s": 151,
+      "what": "arms extended and moved in a rhythmic, wave-like motion"
+     },
+     {
+      "start_s": 219,
+      "end_s": 223,
+      "what": "dancers transition from a seated to a kneeling position while clapping"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -311,6 +376,6 @@
   "polished": false,
   "file": "episodes/sasa-samoa.json"
  },
- "fingerprint": "da8a7496c989852e",
+ "fingerprint": "ebebfe7b090308cc",
  "updated": "2026-12-22"
 }

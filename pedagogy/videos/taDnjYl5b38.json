@@ -156,5 +156,53 @@
   ],
   "distinctive_method": "Explaining the contrast between Kalbelia and Bollywood dance styles regarding vertical jump versus groundedness."
  },
- "attempts": 2
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-22T19:07:17Z",
+  "window": {
+   "start_s": 40,
+   "end_s": 520,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:04",
+      "name": "Moving with right foot",
+      "counts": "",
+      "feet": "moving all around, keeping tempo on the right foot",
+      "body": "holding skirt hem in both hands"
+     }
+    ],
+    "pattern": "The basic pattern is a rhythmic foot step on the right foot combined with arm mudras.",
+    "cannot_tell": "Speed, as there is no music count.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:04",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "Step side to side, keeping weight on the right foot",
+      "body": "Holding the skirt with both hands, moving in different directions"
+     }
+    ],
+    "pattern": "The basic step is a side-to-side movement that repeats throughout the dance, while the mudras are added as arm patterns.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the dance is not explicitly stated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

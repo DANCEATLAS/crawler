@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sheethankan-thullal",
  "name": "Sheethankan Thullal",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -257,14 +257,14 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 6,
   "of": 6,
-  "missing": [
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   }
-  ]
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "sound": "performance"
+  }
  },
  "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
@@ -276,6 +276,6 @@
   "polished": false,
   "file": "episodes/sheethankan-thullal.json"
  },
- "fingerprint": "e64531d630a34e07",
+ "fingerprint": "51a4f3b81f1e1f16",
  "updated": "2026-12-22"
 }

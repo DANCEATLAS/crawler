@@ -1,0 +1,69 @@
+{
+ "youtube_id": "IDbIYXEsdx0",
+ "slug": "jenkka",
+ "dance": "Jenkka",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:12:09Z",
+ "url": "https://www.youtube.com/watch?v=IDbIYXEsdx0",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "not_the_dance",
+ "observation": {
+  "setting": "various indoor and outdoor locations, including a warehouse, a dance studio, and a banquet hall",
+  "dancers": "mixed groups of men and women, ranging from small groups to large lines",
+  "formation_and_space": "a single-file line where each person holds the waist or shoulders of the person in front of them",
+  "posture": "upright torso, knees slightly bent to facilitate the stepping motion",
+  "footwork": "a rhythmic pattern of two hops on the left foot, two hops on the right foot, followed by three quick steps forward; the steps are synchronized with the beat of the music",
+  "arms_and_hands": "arms are extended to hold the waist or shoulders of the person in front, or held at the sides in a relaxed manner",
+  "hips_and_torso": "minimal hip movement, with the torso remaining relatively stable while the legs perform the stepping pattern",
+  "partnering": "the dancers are connected in a line, with each person holding the waist or shoulders of the person in front",
+  "levels_jumps_turns": "the dance involves small hops and steps, with no significant jumps or floor work",
+  "costume_and_props": "various casual and formal attire, including suits, dresses, and in one instance, penguin costumes",
+  "cannot_infer": "the exact weight transfer and the precision of the footwork are difficult to determine due to the varying quality and speed of the video clips",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "drums",
+    "brass instruments"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "a line of dancers performing a series of hops and steps in unison, holding onto the person in front of them"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:05Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Letkajenkka line dance",
+    "why": "The video shows the Letkajenkka line dance, a 1960s craze derived from the Jenkka, rather than the traditional Finnish partner dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Letkajenkka line dance craze",
+    "why": "The video shows the Letkajenkka line dance, which is a global 1960s craze derived from the Jenkka rather than the traditional Finnish partner dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
+}

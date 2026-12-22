@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T19:10:05Z",
- "qc_records_considered": 1798,
+ "updated_at": "2026-12-22T16:56:47Z",
+ "qc_records_considered": 1799,
  "gate_failures": [
   [
    "sections_filled",
-   196
+   194
   ],
   [
    "not_duplicate",
@@ -12,19 +12,19 @@
   ],
   [
    "banned_phrasing",
-   175
+   171
   ],
   [
    "insight_concrete",
-   96
+   95
   ],
   [
    "citations",
-   93
+   91
   ],
   [
    "country",
-   69
+   66
   ],
   [
    "profile_long_len",
@@ -32,29 +32,29 @@
   ],
   [
    "sources",
-   54
+   51
   ],
   [
    "sacred_handled",
    31
   ],
   [
-   "profile_len",
+   "region",
    6
   ]
  ],
  "reasons": [
   [
    "sacred",
-   416
+   412
   ],
   [
    "not_a_dance",
-   326
+   325
   ],
   [
    "sections_filled",
-   196
+   194
   ],
   [
    "not_duplicate",
@@ -62,23 +62,23 @@
   ],
   [
    "banned_phrasing",
-   175
+   171
   ],
   [
    "insight_concrete",
-   96
+   95
   ],
   [
    "citations",
-   93
+   91
   ],
   [
    "doubts=1",
-   86
+   85
   ],
   [
    "country",
-   69
+   66
   ],
   [
    "profile_long_len",
@@ -88,11 +88,11 @@
  "judge_notes": [
   [
    "judge notes mention 'missing'",
-   20
+   22
   ],
   [
    "judge notes mention 'unsupported'",
-   19
+   20
   ],
   [
    "judge notes mention 'thin'",
@@ -100,15 +100,11 @@
   ],
   [
    "judge notes mention 'placeholder'",
-   11
+   9
   ],
   [
    "judge notes mention 'generic'",
    5
-  ],
-  [
-   "judge notes mention 'inaccura'",
-   2
   ],
   [
    "doubt: Technique not described in sources.",
@@ -119,99 +115,103 @@
    2
   ],
   [
-   "doubt: The insight regarding the 1950 Hong Kong tram workers using red and green headpieces and signaling political identity is",
+   "doubt: The claim that Hong Kong tram workers danced to a harmonica band is supported by the provided evidence, but the evidence",
    1
   ],
   [
    "doubt: Sayaw sa Bangko is a traditional folk dance from Pangasinan, Philippines.",
+   1
+  ],
+  [
+   "doubt: The dance is performed on a narrow wooden bench about six inches wide.",
    1
   ]
  ],
  "episode_gaps_top": [
   [
    "a verified recording to listen to",
-   1260
+   1292
   ],
   [
    "tempo (bpm)",
-   1183
+   1209
   ],
   [
    "licensed reference footage",
-   965
+   988
   ],
   [
    "licensed images (3 needed)",
-   954
+   981
   ],
   [
    "meter",
-   834
+   848
   ],
   [
    "two or more connections",
-   601
-  ],
-  [
-   "what to avoid / common mistakes",
-   388
+   610
   ],
   [
    "notable figures",
-   331
+   335
+  ],
+  [
+   "what to avoid / common mistakes",
+   315
   ],
   [
    "instruments",
-   297
+   300
   ],
   [
    "the costume & setting section",
-   284
+   294
   ],
   [
    "signature moves",
-   283
+   289
   ],
   [
    "the how-it-is-danced section",
-   279
+   284
   ]
  ],
  "avoid": [
-  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (196 pages in 30 days)",
-  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (175 pages in 30 days)",
-  "the insight line was vague — put a person, a place, a year or a number in it (96 pages in 30 days)",
-  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (93 pages in 30 days)"
+  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (194 pages in 30 days)",
+  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (171 pages in 30 days)",
+  "the insight line was vague — put a person, a place, a year or a number in it (95 pages in 30 days)",
+  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (91 pages in 30 days)"
  ],
  "help_most": [
   {
    "gap": "a verified recording to listen to",
-   "pages": 1260,
+   "pages": 1292,
    "what_helps": "a recording title the composer can verify in MusicBrainz (an album or single named in a source)"
   },
   {
    "gap": "tempo (bpm)",
-   "pages": 1183,
+   "pages": 1209,
    "what_helps": "a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json"
   },
   {
    "gap": "licensed reference footage",
-   "pages": 965,
+   "pages": 988,
    "what_helps": "a Commons video or an Internet Archive film naming the dance in its title"
   },
   {
    "gap": "licensed images (3 needed)",
-   "pages": 954,
+   "pages": 981,
    "what_helps": "a Wikimedia Commons category or file link in an editor note"
   },
   {
    "gap": "meter",
-   "pages": 834,
+   "pages": 848,
    "what_helps": "a source that states the time signature"
   },
   {
    "gap": "two or more connections",
-   "pages": 601,
+   "pages": 610,
    "what_helps": "sources that relate the dance to its relatives"
   }
  ]

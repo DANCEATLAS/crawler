@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "kathakali",
  "name": "Kathakali",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "kathakali-india",
  "countries": [
   "IN"
  ],
@@ -240,6 +241,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "kathakali-india"
+  },
   "related_slugs": [
    "koodiyattam-india",
    "krishnanattam",
@@ -256,18 +261,6 @@
    "notable_figures": "Prominent historical figures in the development of Kathakali include playwright and ruler Kottarakkara Thampuran, Kottayathu Thampuran, and the 18th-century reformer Kaplingad Narayanan Nambudiri. Major 20th-century actor-dancers and teachers include Kavungal Chathunni Panicker (born 1922), Ramankutty Nair (1925–2013), Kottakkal Sivaraman (1936–2010), Kalamandalam Gopi (born 1937), Vasu Pisharody (born 1943), K. Radhakrishnan (born 1949), and Kalamandalam Kesavan Namboodiri (born 1955). In music, Kalamandalam Neelakantan Nambisan served as a seminal vocalist who trained an influential generation of singers.",
    "regional_variants": "Regional styles of Kathakali evolved into distinct northern and southern schools across Kerala, distinguished by differences in vocal phrasing, rhythmic ornamentation, and acting pedagogy. The northern tradition was strongly shaped and institutionalized in the 20th century by the Kerala Kalamandalam, founded near Thrissur, fostering lineages around prominent musicians such as Kalamandalam Neelakantan Nambisan, Unnikrishna Kurup, and Sankaran Embranthiri. The southern traditions, centered around Travancore and Thiruvananthapuram, developed through institutions influenced by the reforms of Kaplingad Narayanan Nambudiri, preserving localized performance habits and stylistic emphases.",
    "lineage": "Kathakali incorporates technical, aesthetic, and structural elements from older Kerala theatrical and ritual forms, including Kutiyattam, Krishnanattam, and Ashtapadiyattom. It also absorbed ceremonial gestures, makeup motifs, and performance dynamics from ritual traditions such as Mudiyettu, Theyyam, Padayani, and Thiyyattu, as well as the folk drama Porattunatakam. Its physical posture and martial conditioning descend from Kalaripayattu. In turn, Kathakali's codification of mudras and theatrical staging has informed broader modern Indian classical performance and interdisciplinary global theatre."
-  },
-  "teaching": {
-   "basic_steps": [
-    "Assume the foundational stance adapted from Kalaripayattu, knees bent outward with feet planted wide.",
-    "Execute basic rhythmic stamp patterns in sync with the percussion beats.",
-    "Isolate facial muscle movements across the eyes, eyebrows, cheeks, and lips to project basic bhavas.",
-    "Form the primary mudras of the Hastha Lakshanadeepika with precise thumb and finger positioning.",
-    "Step through the Kalasham transition sequence, synchronizing rhythmic foot strikes with the chenda and madhalam."
-   ],
-   "rhythm": "Chempata and traditional tala cycles",
-   "formation": "Proscenium or open ground in front of the brass Kalivilakku oil lamp, with actor-dancers forward and musicians behind/alongside.",
-   "level_notes": "Training begins in childhood and demands up to a decade of rigorous conditioning, eye exercises, and physical flexibility before stage execution."
   },
   "claims": [
    {
@@ -444,32 +437,6 @@
    "reference_recordings": [],
    "sound_description": "A roaring, textured wall of percussion led by the crisp, piercing strikes of the vertical chenda and the deep resonance of the horizontal madhalam, interwoven with the oscillating tones of the idakka. Above the continuous rhythmic cycles, trained vocalists project sustained, emotive verses in the sopanam style, varying dynamic tension to match heroic battles, sorrowful pleas, and demonic rages."
   },
-  "movement_profile": {
-   "posture": "Low, wide-seated stance influenced by Kalaripayattu, featuring deeply bent knees, outward-turned feet, and an erect, balanced spine.",
-   "footwork": "Rhythmic, precise foot patterns matching the drum cycles, executed with firm floor contact and athletic agility.",
-   "arms_and_hands": "Articulate, codified manual signs using 24 root mudras from the Hastha Lakshanadeepika, held with muscular precision and clear spatial lines.",
-   "hips_and_torso": "Grounded, stable torso capable of athletic lunges, turns, and controlled shifts of weight.",
-   "formation_and_space": "Frontal orientation facing the central oil lamp and audience, moving between deep stage positions and proximity to the light source.",
-   "partnering": "Non-contact dramatic interaction where performers react to each other's gestures, glances, and spatial confrontations.",
-   "tempo_feel": "Varies from slow, measured expressive recitation to rapid, highly energetic martial bursts during combat sequences.",
-   "signature_moves": [
-    {
-     "name": "Kalasham",
-     "description": "A standardized pure dance rhythmic sequence used to conclude or punctuate narrative dialogue verses."
-    },
-    {
-     "name": "Tiranokku",
-     "description": "The dramatic 'curtain-look' entrance where villainous or fierce characters slowly peer over a hand-held silk sheet."
-    },
-    {
-     "name": "Navarasa display",
-     "description": "Rapid, isolated facial expressions conveying nine distinct emotional states through intense eye and facial muscle manipulation."
-    }
-   ],
-   "levels_and_jumps": "Primarily grounded in a low to mid level, featuring sudden upright rises, martial lunges, and controlled jumps during combat scenes.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Casual upright posture; slack finger positioning during mudras; uncontrolled blinking or shifting of the gaze; rushing past rhythmic drum cadences."
-  },
   "episode_brief": {
    "title_hook": "The Painted Gods of Kerala",
    "logline": "Step into the night-long world of Kathakali, where martial acrobatics, drumming, and micro-movements of the eyes bring Hindu epics to life before an ancient brass lamp.",
@@ -481,42 +448,12 @@
     "A fast-paced combat sequence between hero and demon unfolds through dynamic Kalasham footwork and percussive strikes.",
     "Dawn breaks as the evil demon falls, resolving the cosmic drama before the flickering oil lamp."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Level 1: Stance and Mudra Foundations",
-     "goal": "Establish the basic wide stance and primary finger codifications.",
-     "drills": [
-      "Practice holding the wide-seated bent-knee stance for two minutes.",
-      "Execute the foundational hand positions of the 24 basic mudras.",
-      "Synchronize simple eye sweeps across horizontal planes without head movement."
-     ]
-    },
-    {
-     "level": "Level 2: The Navarasas and Rhythmic Stepping",
-     "goal": "Isolate facial expressions while stepping in meter.",
-     "drills": [
-      "Drill individual eyebrow, cheek, and lip isolations for Raudra (anger) and Sringara (love).",
-      "Step in four-beat cycles matching the basic strike of the madhalam drum.",
-      "Combine a two-step turn with the presentation of a mudra phrase."
-     ]
-    },
-    {
-     "level": "Level 3: The Kalasham Sequence",
-     "goal": "Perform a complete pure dance punctuation pattern with full coordination.",
-     "drills": [
-      "Rehearse the rapid footwork pattern of a standard Kalasham in Chempata rhythm.",
-      "Integrate full arm extensions, mudra locks, and sudden eye focus at the final cadence.",
-      "Execute a dynamic lunge and recovery into the neutral grounded stance."
-     ]
-    }
-   ],
    "visual_motifs": [
     "The warm golden glow of the thick-wicked brass Kalivilakku lamp against the night.",
     "Close-ups of meticulously crafted white chutti ridges along the actor's jawline.",
     "Rapid, darting movements of the performers' red-rimmed eyes.",
     "The vibrant contrast of brilliant green face paint and towering golden kireetam headgear."
    ],
-   "instructor_persona": "An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition.",
    "music_cue": "Thunderous initial chenda rolls shifting into a driving madhalam Chempata rhythm supporting an assertive vocal sloka."
   },
   "connections": [
@@ -544,30 +481,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend.",
-    "standing_version": "Maintain an upright or slightly softened stance, executing hand gestures, arm extensions, and head-eye isolations without deep lunges.",
-    "tempo_and_range": "Slow the percussion cycles significantly and restrict dramatic arm gestures to a comfortable, unforced arc.",
-    "counts": "Slow 4-count or 8-count cycles for mudra changes.",
-    "avoid": [
-     "Deep bent-knee stances",
-     "Jumping steps during battle choreography",
-     "Abrupt shifts of the spine or rapid neck snaps"
-    ]
-   },
-   "children": {
-    "game_version": "A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors.",
-    "duration_minutes": "25",
-    "counts": "Clear 4-beat clapping counts matching drum rhythms.",
-    "avoid": [
-     "Prolonged static squatting stances",
-     "Extended eye-strain exercises without breaks",
-     "Heavy costume headgear"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "Kathak ( Dance of India )",
@@ -595,33 +508,25 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
-  "of": 15,
+  "have": 5,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ],
-  "ritual_context": true
+  ]
  },
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Kathakali): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 3,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/kathakali.json"
  },
- "fingerprint": "633fc51f20d97363",
+ "fingerprint": "6ce2247cfb03f70c",
  "updated": "2026-12-22"
 }

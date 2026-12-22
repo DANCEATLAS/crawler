@@ -36,7 +36,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Punta_rock",
   "wikidata_qid": "Q3410876",
   "unesco": false,
-  "hero_video_youtube_id": "Y0C1DwlfExo",
+  "hero_video_youtube_id": "uf2qDILCUvM",
+  "video_stack": [
+   {
+    "youtube_id": "uf2qDILCUvM",
+    "role": "hero",
+    "title": "Punta Rock Dancing",
+    "channel": "Tyrone Usher Knight",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -62,12 +71,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-11T18:46:07Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-22T18:41:02Z",
    "soft_fail": [
-    "hd"
+    "not_vertical"
    ]
   },
   "related_slugs": [
@@ -232,7 +241,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 3,
+  "have": 4,
   "of": 15,
   "missing": [
    {
@@ -272,10 +281,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    },
@@ -289,11 +294,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/punta-rock.json"
  },
- "fingerprint": "e85cf73769850017",
+ "fingerprint": "b6dd0bb24af398b5",
  "updated": "2026-12-22"
 }

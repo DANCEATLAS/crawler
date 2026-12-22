@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "chilena-mexico",
  "name": "Chilena",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "held": 2,
+  "one_witness": 11,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -52,9 +52,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to three or six",
    "witnesses": [
+    "the teacher Edison Anchundia (Danza Patrimonial), in a filmed lesson",
     "the teacher Jonathan Salgado Pérez, in a filmed lesson"
    ],
    "count": 3,
@@ -71,7 +72,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Zapateado de tres con acento",
@@ -96,9 +97,22 @@
      "counts": "1-2-3",
      "teacher": "Jonathan Salgado Pérez",
      "lesson": "99c1p2y-STM"
+    },
+    {
+     "step": "Punto simple con giro",
+     "counts": "1 y 2 y 3 y cambio",
+     "teacher": "Edison Anchundia (Danza Patrimonial)",
+     "lesson": "FgvdzW9mDeg"
+    },
+    {
+     "step": "Triple al aire con gancho",
+     "counts": "1-2-3",
+     "teacher": "Edison Anchundia (Danza Patrimonial)",
+     "lesson": "FgvdzW9mDeg"
     }
    ],
    "witnesses": [
+    "the teacher Edison Anchundia (Danza Patrimonial), in a filmed lesson",
     "the teacher Jonathan Salgado Pérez, in a filmed lesson"
    ]
   },
@@ -177,7 +191,15 @@
      "teachers": 1
     },
     {
+     "call": "Adentro abre",
+     "teachers": 1
+    },
+    {
      "call": "con planta",
+     "teachers": 1
+    },
+    {
+     "call": "Paso adelante atrás",
      "teachers": 1
     },
     {
@@ -202,7 +224,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -215,5 +243,5 @@
   "the_tradition_is_named": "Mexico, Central America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

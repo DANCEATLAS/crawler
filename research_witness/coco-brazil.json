@@ -1,0 +1,159 @@
+{
+ "slug": "coco-brazil",
+ "version": 4,
+ "fingerprint": "a3327d58c0e50a8f",
+ "asked_at": "2026-12-22T19:56:34Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Coco_(music)",
+   "kind": "encyclopedia",
+   "chars": 1548
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Coco_(Musik)",
+   "kind": "encyclopedia",
+   "chars": 4221
+  },
+  {
+   "url": "https://archive.org/details/ERIC_ED218042",
+   "kind": "book",
+   "chars": 2150
+  },
+  {
+   "url": "https://archive.org/details/the_morris_and_sword_dances_of_england",
+   "kind": "book",
+   "chars": 1087
+  },
+  {
+   "url": "https://doi.org/10.1590/S0103-40141999000100020",
+   "kind": "study",
+   "chars": 2825,
+   "index": "doaj",
+   "title": "Os cocos: uma manifestação cultural em três momentos do século XX"
+  },
+  {
+   "url": "https://hal.science/hal-05605736v1",
+   "kind": "study",
+   "chars": 1965,
+   "index": "hal",
+   "title": "Le rythme est dans les détails : une approche des schémas dans le jeu du tarol du coco de roda (Igarassu, Itamaracá, Itapissuma, PE, Brésil)"
+  },
+  {
+   "url": "https://doi.org/10.20396/conce.v8i2.8656488",
+   "kind": "study",
+   "chars": 737,
+   "index": "doaj",
+   "title": "Para quem você dança?"
+  },
+  {
+   "url": "https://doi.org/10.46551/issn.2317-0875v28n1p.60-80",
+   "kind": "study",
+   "chars": 1328,
+   "index": "doaj",
+   "title": "Lia de Itamaracá, rainha da ciranda: de mãos dadas com a história"
+  },
+  {
+   "url": "https://doi.org/10.22456/2357-9854.105966",
+   "kind": "study",
+   "chars": 831,
+   "index": "doaj",
+   "title": "Cultural processes and reminiscences in the artisanal production of coco de zambê instruments in Sibaúma/RN"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Coco is an African-influenced rhythm and dance style from northern and northeastern Brazil.",
+   "stands_on": "https://en.wikipedia.org/wiki/Coco_(music)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was first documented in historical sources during the late 18th century.",
+   "stands_on": "https://de.wikipedia.org/wiki/Coco_(Musik)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://doi.org/10.1590/S0103-40141999000100020",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "Os cocos foram registrados com rigor científico nas décadas de 20 e 30 devido à iniciativa de Mário de Andrade, de que resultou uma ampla documentação."
+    }
+   ]
+  },
+  {
+   "text": "Coco songs originated as work songs by enslaved people who stamped the earth solid with wooden clogs.",
+   "stands_on": "https://de.wikipedia.org/wiki/Coco_(Musik)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The characteristic sound of coco uses four primary instruments: ganzá, surdo, pandeiro, and triangle, supplemented by wooden clogs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Coco_(music)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word coco is Northeastern slang for head because lyrics are often improvised.",
+   "stands_on": "https://en.wikipedia.org/wiki/Coco_(music)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Coco can be danced in pairs or in circles without fixed steps, featuring the umbigada navel invitation.",
+   "stands_on": "https://de.wikipedia.org/wiki/Coco_(Musik)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers use the umbigada belly-touch gesture to invite others into the circle to dance.",
+   "stands_on": "https://de.wikipedia.org/wiki/Coco_(Musik)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jackson do Pandeiro popularized Coco nationwide in 1953 with the recording of Sebastiana.",
+   "stands_on": "https://de.wikipedia.org/wiki/Coco_(Musik)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Groups like Samba de Coco Raízes de Arcoverde continue to find commercial success with traditional Coco today.",
+   "stands_on": "https://de.wikipedia.org/wiki/Coco_(Musik)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 1,
+  "eric": 0
+ }
+}

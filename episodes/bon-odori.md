@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
+Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
 
 Sources (6): https://en.wikipedia.org/wiki/Obon; https://www.wikidata.org/wiki/Q1154888; https://es.wikipedia.org/wiki/O-bon; https://fr.wikipedia.org/wiki/O_bon; https://de.wikipedia.org/wiki/Obon; https://it.wikipedia.org/wiki/Bon_Festival

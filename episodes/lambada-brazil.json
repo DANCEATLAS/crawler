@@ -1,0 +1,848 @@
+{
+ "slug": "lambada-brazil",
+ "name": "Lambada",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T18:08:36Z",
+ "qc_score": 9.5,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A veteran 'lambadeiro' from Porto Seguro, emphasizing fluidity and the 'connection' over acrobatics.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Lambada",
+   "The Forbidden Dance",
+   "Baile prohibido",
+   "Zouk-Lambada",
+   "LambaZouk"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Lambada",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the Whip",
+     "This is Lambada. 1980s to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (O7fLMJgHj2Y)",
+     "Title card: Lambada · Brazil · 1980s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Lambada originated in Pará, Brazil, during the 1970s, drawing from Carimbó, Maxixe, and Forró.",
+     "The first recording under the 'Lambada' label was Pinduca's 'Lambada (Sambão)' in 1976.",
+     "It transitioned from a loose dance to a close-partner style in the early 1980s."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a social and summer hit in Bahia's Carnival, it became a symbol of 1980s pop culture.",
+     "Its 'forbidden' label stems from its close physical contact and the spicy lyrics of its ancestor, Maxixe.",
+     "In 1990, a German court even ruled that dancing Lambada was not 'immoral' in a labor dispute case.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Lambada El Baile Prohibido ( Videoclub 1990 50fps 2500kps) (https://archive.org/details/lambada-el-baile-prohibido-videoclub-1990-50fps-2500kps)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers maintain a close embrace with arched legs, moving primarily side-to-side rather than front-to-back.",
+     "The dance features a 'quick-quick-slow' rhythm (1, 2, and) with pronounced hip movements and body waves.",
+     "Signature elements include the 'Balão apagado', where the follower rotates her head while it hangs loose, and the 'Peão', where the head swings side-to-side.",
+     "Watch for Balão apagado, Peão, Chicote."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (O7fLMJgHj2Y)",
+     "Captions name each signature move as it appears",
+     "Formation: Stationary partner dance with slight shared rotation"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music began as a fusion of Carimbó with metallic and electronic Caribbean sounds.",
+     "Key instruments include drums made of thinned wood trunks (in its Carimbó roots) and the electric guitar (Guitarrada).",
+     "Listen for the Electric guitar, Drums, Synthesizers, Bass guitar.",
+     "The pulse is 4/4 at about 100 beats a minute.",
+     "A fusion of Caribbean metallic and electronic sounds with Brazilian Carimbó. It features a driving, syncopated 4/4 beat, prominent electric guitar riffs (Guitarrada), and bright synthesizer melodies."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Lambada (Chorando se foi) — Kaoma; Lambada (Sambão) — Pinduca; Lambada das Quebradas — Mestre Vieira",
+     "Waveform or rhythm-pattern graphic: Strongly syncopated with a 'quick-quick-slow' pulse"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance is iconically associated with women wearing short, flared skirts that swirl up during spins, and men in long trousers.",
+     "It was famously performed in 'lambaterias' (dance clubs) and beach cabanas like Boca da Barra in Porto Seguro.",
+     "The 1989 Kaoma video popularized the beach setting as the dance's natural environment."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Pinduca is considered the 'father' of Lambada music; Mestre Vieira invented the Guitarrada style.",
+     "Braz and Didi Dos Santos are the most celebrated dancers, having been recruited from Porto Seguro for the Kaoma world tour.",
+     "The Porto Seguro style is known for 'Chicotes' (fast head throws) and 'Bonecas' (figure-eight head movements).",
+     "Lambada is a descendant of Carimbó and Maxixe."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Lambada is parent of Carimbó: The primary rhythmic and movement ancestor from Pará.",
+     "Lambada is child of Brazilian Zouk: The modern evolution of Lambada, adapted to slower Zouk music.",
+     "Lambada is influence of Maxixe: Contributed figures like the Balão apagado and the close-contact 'dirty' reputation."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Adopt a close embrace with arched legs",
+     "Step side-to-side on the 'quick-quick-slow' rhythm (1, 2, and)",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the beach cabanas of Bahia to a global plagiarism scandal, discover how a 'forbidden' Brazilian wave conquered the world's dance floors.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the side-to-side weight transfer",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the side-to-side weight transfer.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran 'lambadeiro' from Porto Seguro, emphasizing fluidity and the 'connection' over acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Arched legs, close upper body contact, weight centered but dynamic",
+      "Close embrace; leader's hand often placed low on the follower's hip; frequent double-hand turns over the head",
+      "Pronounced hip movement isolated from the shoulders; wave-like (whip) motion through the spine"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Strongly syncopated with a 'quick-quick-slow' pulse.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Adopt a close embrace with arched legs",
+      "Step 2: Step side-to-side on the 'quick-quick-slow' rhythm (1, 2, and)",
+      "Footwork from the sources: Side-to-side steps on 'quick-quick-slow' counts; no front-to-back movement in original form",
+      "Drill: Side-to-side stepping in place with arched legs"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate a lateral hip swing with body lifting and lowering on each beat",
+      "Step 4: Execute a reactive outward rotation of the free leg on the 'slow' count",
+      "Drill: Isolating hip sways from the shoulders"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'quick-quick-slow' weight shift"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Separating from the partner (traditionally grounds for disqualification in contests); front-to-back steps"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness. · For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness.",
+      "For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the side-to-side weight transfer.",
+      "Originally a social and summer hit in Bahia's Carnival, it became a symbol of 1980s pop culture.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Introduce the body wave and close embrace",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Introduce the body wave and close embrace.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran 'lambadeiro' from Porto Seguro, emphasizing fluidity and the 'connection' over acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Arched legs, close upper body contact, weight centered but dynamic",
+      "Close embrace; leader's hand often placed low on the follower's hip; frequent double-hand turns over the head",
+      "Pronounced hip movement isolated from the shoulders; wave-like (whip) motion through the spine"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Strongly syncopated with a 'quick-quick-slow' pulse.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain upper body contact while allowing the hips to move in a wave-like motion",
+      "Drill: Coordinated spine ripples (the whip motion)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Balão apagado: The follower rotates her head in a circular motion while it hangs loose",
+      "Peão: The follower swings her head from side to side like a toy doll",
+      "Drill: Maintaining chest contact during turns"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic double-hand overhead spins"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Separating from the partner (traditionally grounds for disqualification in contests); front-to-back steps"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness. · For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness.",
+      "For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Stationary partner dance with slight shared rotation"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduce the body wave and close embrace.",
+      "Pinduca is considered the 'father' of Lambada music; Mestre Vieira invented the Guitarrada style.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute signature head movements and cambrés",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute signature head movements and cambrés.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A veteran 'lambadeiro' from Porto Seguro, emphasizing fluidity and the 'connection' over acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Arched legs, close upper body contact, weight centered but dynamic",
+      "Close embrace; leader's hand often placed low on the follower's hip; frequent double-hand turns over the head",
+      "Pronounced hip movement isolated from the shoulders; wave-like (whip) motion through the spine"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Strongly syncopated with a 'quick-quick-slow' pulse.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute a reactive outward rotation of the free leg on the 'slow' count",
+      "Step 2: Maintain upper body contact while allowing the hips to move in a wave-like motion",
+      "Drill: Balão apagado head rolls"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Chicote: A fast head throw where the follower's head is flicked backward",
+      "Drill: Deep back bends (cambrés) with partner support"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: High-speed chicote head throws"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Separating from the partner (traditionally grounds for disqualification in contests); front-to-back steps"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness. · For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness.",
+      "For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Stationary partner dance with slight shared rotation"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute signature head movements and cambrés.",
+      "Lambada is a descendant of Carimbó and Maxixe.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 100,
+  "meter": "4/4",
+  "rhythm_pattern": "Strongly syncopated with a 'quick-quick-slow' pulse",
+  "instruments": [
+   "Electric guitar",
+   "Drums",
+   "Synthesizers",
+   "Bass guitar",
+   "Percussion"
+  ],
+  "vocal_style": "Melodic, often high-pitched and emotive, sung in Portuguese",
+  "musical_form": "Verse-chorus pop structure with instrumental breaks for dancing",
+  "mood": [
+   "Sensual",
+   "Energetic",
+   "Tropical",
+   "Summer",
+   "Syncopated"
+  ],
+  "sound_description": "A fusion of Caribbean metallic and electronic sounds with Brazilian Carimbó. It features a driving, syncopated 4/4 beat, prominent electric guitar riffs (Guitarrada), and bright synthesizer melodies.",
+  "listen_before_composing": [
+   "Lambada (Chorando se foi) — Kaoma",
+   "Lambada (Sambão) — Pinduca",
+   "Lambada das Quebradas — Mestre Vieira",
+   "Worldbeat — Kaoma (1989)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Lambada (Brazil). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Strongly syncopated with a 'quick-quick-slow' pulse. Instruments: Electric guitar, Drums, Synthesizers, Bass guitar, Percussion. Vocal style: Melodic, often high-pitched and emotive, sung in Portuguese. Form: Verse-chorus pop structure with instrumental breaks for dancing. Mood: Sensual, Energetic, Tropical, Summer, Syncopated. It should sound like this: A fusion of Caribbean metallic and electronic sounds with Brazilian Carimbó. It features a driving, syncopated 4/4 beat, prominent electric guitar riffs (Guitarrada), and bright synthesizer melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 70
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 100
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "O7fLMJgHj2Y",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance is iconically associated with women wearing short, flared skirts that swirl up during spins, and men in long trousers. It was famously performed in 'lambaterias' (dance clubs) and beach cabanas like Boca da Barra in Porto Seguro. The 1989 Kaoma video popularized the beach setting as the dance's natural environment.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABanda_Calypso_%282006%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABraz_Dos_Santos_and_partner_Isabel_winning_the_%E2%80%98campe%C3%A3o_dos_campe%C3%B5es%E2%80%99_%28Champion_of_Champions%29_competition_at_Boca_da_Barra.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Banda_Calypso_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/Banda_Calypso_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Fábio Nunes / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABanda_Calypso_%282006%29.jpg",
+    "description": "Banda Calypso em 2006."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Braz_Dos_Santos_and_partner_Isabel_winning_the_%E2%80%98campe%C3%A3o_dos_campe%C3%B5es%E2%80%99_%28Champion_of_Champions%29_competition_at_Boca_da_Barra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Braz_Dos_Santos_and_partner_Isabel_winning_the_%E2%80%98campe%C3%A3o_dos_campe%C3%B5es%E2%80%99_%28Champion_of_Champions%29_competition_at_Boca_da_Barra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Mano Ribeiro / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABraz_Dos_Santos_and_partner_Isabel_winning_the_%E2%80%98campe%C3%A3o_dos_campe%C3%B5es%E2%80%99_%28Champion_of_Champions%29_competition_at_Boca_da_Barra.jpg",
+    "description": "Braz Dos Santos and partner Isabel winning the ‘campeão dos campeões’ (Champion of Champions) competition at Boca da Barra."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Lambada El Baile Prohibido ( Videoclub 1990 50fps 2500kps)",
+    "url": "https://archive.org/details/lambada-el-baile-prohibido-videoclub-1990-50fps-2500kps",
+    "year": 1990,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Swirling short skirts",
+   "Sun-drenched beach cabanas",
+   "Intertwined legs in close-up",
+   "The wave-like motion of a whip"
+  ],
+  "costume_notes": "The dance is iconically associated with women wearing short, flared skirts that swirl up during spins, and men in long trousers. It was famously performed in 'lambaterias' (dance clubs) and beach cabanas like Boca da Barra in Porto Seguro. The 1989 Kaoma video popularized the beach setting as the dance's natural environment.",
+  "setting_notes": "Originally a social and summer hit in Bahia's Carnival, it became a symbol of 1980s pop culture. Its 'forbidden' label stems from its close physical contact and the spicy lyrics of its ancestor, Maxixe. In 1990, a German court even ruled that dancing Lambada was not 'immoral' in a labor dispute case.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "42 tutorial(s) of the latin-caribbean family studied",
+  "videos_studied": 42,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 2"
+  ],
+  "cues": [
+   "let it go",
+   "open lunge",
+   "simple turn",
+   "illusion",
+   "keep the connection with the foot",
+   "transfer the weight",
+   "lead with upper body",
+   "left right left",
+   "right left right",
+   "shift your weight",
+   "hands above the waist",
+   "one two three tap five six seven tap"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "slow_practice",
+   "full_demo",
+   "follow_along",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lambada_(dance)",
+  "https://www.wikidata.org/wiki/Q533946",
+  "https://pt.wikipedia.org/wiki/Lambada",
+  "https://es.wikipedia.org/wiki/Lambada",
+  "https://fr.wikipedia.org/wiki/Lambada",
+  "https://de.wikipedia.org/wiki/Lambada_(Tanz)"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "49162fddad75e3994bade086ff38128cefc372cde9cbb259c78819f8e32fb818",
+ "hero_checked": "pass"
+}

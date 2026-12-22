@@ -189,6 +189,16 @@
   },
   "near": [
    {
+    "slug": "coco-brazil",
+    "name": "Coco",
+    "ready": false,
+    "why": [
+     "one is a variant of the other",
+     "same country",
+     "shared instruments: accordion, ganza, pandeiro, zabumba"
+    ]
+   },
+   {
     "slug": "quadrille",
     "name": "Quadrille",
     "ready": true,
@@ -200,7 +210,7 @@
    {
     "slug": "bumba-meu-boi",
     "name": "Bumba-meu-boi",
-    "ready": false,
+    "ready": true,
     "why": [
      "same country",
      "same family of dances",
@@ -219,15 +229,6 @@
    {
     "slug": "frevo",
     "name": "Frevo",
-    "ready": false,
-    "why": [
-     "same country",
-     "same family of dances"
-    ]
-   },
-   {
-    "slug": "bossa-nova",
-    "name": "Bossa Nova",
     "ready": false,
     "why": [
      "same country",
@@ -271,35 +272,47 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "local festivals and public celebrations",
+     "second": "during a performance or cultural event"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "holding hands",
+     "second": "holding hands"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "community circle",
+     "second": "in circles"
+    }
    },
    "posture": {
     "grade": "one",
@@ -308,19 +321,27 @@
     ]
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "holding hands",
+     "second": "holding hands"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "two steps backward",
+     "second": "quick stepping patterns"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -344,11 +365,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "accordion",
+     "second": "accordion"
+    }
    },
    "songs": {
     "grade": "one",
@@ -368,14 +393,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 5,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 1,
+   "not_compared": 0,
    "one": 5
   }
  },
  "more": "d/ciranda.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

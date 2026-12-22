@@ -1,0 +1,425 @@
+{
+ "slug": "adowa-ghana",
+ "name": "Adowa",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:34Z",
+ "researched_at": "2026-12-22T18:17:32Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Akan cultural dance instructor",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Adowa",
+   "Adowa dance",
+   "Akan funeral dance",
+   "antelope dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Adowa",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Antelope Language of Ghana",
+     "This is Adowa. Traditional Akan."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (okmQbOkJ_II)",
+     "Title card: Adowa · Ghana · Traditional Akan"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Adowa is a traditional dance and musical form linked to the Akan people of Ghana, particularly the Ashanti.",
+     "Oral traditions connect its origin to the movements of an antelope called adowa, where warriors imitated the animal following a ceremony to heal an Ashanti queen mother.",
+     "It is one of the most widespread traditional dance forms in Ghana, though it is sometimes compared to adzewa from the coast, which possesses a different song repertoire and rhythmic model."
+    ],
+    "on_screen": [
+     "Map: Ghana · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Adowa is used as a communication medium to express emotions, tell stories, and accompany song meanings.",
+     "Settings dictate the mood and gesture type: weddings and enstoolments call for positive emotions, whereas funerals use grave gestures to express mourning.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Boy Dancing Adwoa dance.webm (https://upload.wikimedia.org/wikipedia/commons/8/8c/Boy_Dancing_Adwoa_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers utilize their hands, feet, arms, and torso to express joy, mourning, respect, or solemnity.",
+     "The dancer applies pressure and moves the right foot forward.",
+     "Gestures change depending on the context, featuring positive attitudes for weddings and enstoolments or grave movements for funerals."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (okmQbOkJ_II)",
+     "Signature moves — MISSING"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "An adowa ensemble includes a lead singer, a chorus of middle-aged women, and percussion instruments.",
+     "The women accompany themselves with hand-clapping, a double bell (dawure), or a single bell (atoke).",
+     "Listen for the atumpan, apentemma, petia, brenko."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers hold a white cloth in their hand to accentuate movements and make gestures visible.",
+     "It is performed at cultural ceremonies, festivals, funerals, engagements, weddings, enstoolments, public events, sports matches, and cultural group showcases."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Notable public performances of adowa include those by SP Kofi Sarpong in 2017, Alban Bagbin in 2018, Nana Ama McBrown in 2022, Memphis Depay in 2023, Grand P in 2023, Yaw Osafo-Marfo in 2024, Richard Ofori in 2024, boxer Freezy Macbones in 2025, and the Dzenbii cultural group.",
+     "Adowa is widespread across the Akan people of Ghana, with strong associations to the Ashanti region.",
+     "Rooted in traditional Akan culture and oral history regarding antelope movements, it maintains distinct boundaries from coastal Akan forms like adzewa."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Adowa is variant of Adzewa: Another Akan musical and dance form from the coast with distinct songs and rhythms."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Adowa is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the expressive hand gestures and percussion of Adowa, the widespread Akan dance of Ghana.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "atumpan",
+   "apentemma",
+   "petia",
+   "brenko",
+   "donno",
+   "dawure",
+   "atoke",
+   "calabash rattles"
+  ],
+  "vocal_style": "lead singer and a chorus of middle-aged women accompanied by hand-clapping",
+  "musical_form": null,
+  "mood": [
+   "joy",
+   "mourning",
+   "respect",
+   "solemnity"
+  ],
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Adowa (Ghana). Instruments: atumpan, apentemma, petia, brenko, donno, dawure, atoke, calabash rattles. Vocal style: lead singer and a chorus of middle-aged women accompanied by hand-clapping. Mood: joy, mourning, respect, solemnity. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "okmQbOkJ_II",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers hold a white cloth in their hand to accentuate movements and make gestures visible. It is performed at cultural ceremonies, festivals, funerals, engagements, weddings, enstoolments, public events, sports matches, and cultural group showcases.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AAkan_dancers.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAdowa_Dancer_in_Kente_Cloth.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAdowa_dancers_in_Ghana.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Akan_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Akan_dancers.jpg/1280px-Akan_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Brendan / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAkan_dancers.jpg",
+    "description": "Ashanti Cultural Adowa Dance Group from Ghana, Surrey Fusion Festival 2010 \nThe Surrey Fusion Festival was an free outdoor event on 17th-18th July 2010 in the town of Surrey in the province British Columbia of Canada."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Adowa_Dancer_in_Kente_Cloth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Adowa_Dancer_in_Kente_Cloth.jpg/1280px-Adowa_Dancer_in_Kente_Cloth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kwameghana / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAdowa_Dancer_in_Kente_Cloth.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Adowa_dancers_in_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Adowa_dancers_in_Ghana.jpg/1280px-Adowa_dancers_in_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Esthee2010 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAdowa_dancers_in_Ghana.jpg",
+    "description": "These traditional dancers are performing the Adowa dance at a funeral durbar"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Boy Dancing Adwoa dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Boy_Dancing_Adwoa_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Quami43 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Boy Dancing Adowa dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Boy_Dancing_Adowa_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Quami43 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Adowa Dance 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Adowa_Dance_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Quami43 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Adowa Dance Group performing.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Adowa_Dance_Group_performing.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Nana yaa series / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Adowa Dance Group performing 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Adowa_Dance_Group_performing_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Nana yaa series / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "White cloth held in hand",
+   "Middle-aged women singing and clapping",
+   "Traditional drums like atumpan and apentemma"
+  ],
+  "costume_notes": "Dancers hold a white cloth in their hand to accentuate movements and make gestures visible. It is performed at cultural ceremonies, festivals, funerals, engagements, weddings, enstoolments, public events, sports matches, and cultural group showcases.",
+  "setting_notes": "Adowa is used as a communication medium to express emotions, tell stories, and accompany song meanings. Settings dictate the mood and gesture type: weddings and enstoolments call for positive emotions, whereas funerals use grave gestures to express mourning.",
+  "map": {
+   "country": "Ghana",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "bend down",
+   "open close"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "breakdown",
+   "full_demo",
+   "slow_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Adowa Basic Footwork",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Bending knees and shifting weight with foot taps to the drum beat."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "signature moves",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Adowa_dance",
+  "https://www.wikidata.org/wiki/Q18209056",
+  "https://fr.wikipedia.org/wiki/Danse_Adowa",
+  "https://archive.org/details/NPDP19351014",
+  "https://archive.org/details/NPCM19351008",
+  "https://archive.org/details/NPSH19360301"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "9cd236c3068d8fbfb81360d47f5607b673813f73e64eb1794edaaff639d219d3",
+ "hero_checked": "pass"
+}

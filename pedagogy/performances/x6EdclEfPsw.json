@@ -1,0 +1,75 @@
+{
+ "youtube_id": "x6EdclEfPsw",
+ "slug": "topeng-cirebon-java",
+ "dance": "Cirebonese Mask Dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:11:20Z",
+ "url": "https://www.youtube.com/watch?v=x6EdclEfPsw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage in a public venue, likely a cultural event, with a backdrop featuring traditional mask imagery.",
+  "dancers": "Three dancers, all appearing to be women, performing as a group.",
+  "formation_and_space": "The dancers move across the stage in a loose, shifting formation, sometimes in a line and sometimes in a triangular arrangement.",
+  "posture": "The dancers maintain a low, grounded stance with knees bent and the torso held upright, often leaning slightly forward or to the side.",
+  "footwork": "The footwork is intricate, involving small, precise steps, slides, and rhythmic stomps that align with the percussive beats of the music.",
+  "arms_and_hands": "The arms are held in graceful, angular positions, with hands often performing delicate, fluid gestures, sometimes holding fabric props.",
+  "hips_and_torso": "The torso and hips exhibit subtle, controlled movements, including rhythmic shifts and occasional tilts that emphasize the dance's fluid quality.",
+  "partnering": "There is no physical contact between the dancers; they move in coordination with each other.",
+  "levels_jumps_turns": "The dancers maintain a low level throughout, with occasional, controlled turns and shifts in weight, but no high jumps or floor work.",
+  "costume_and_props": "The dancers wear elaborate traditional costumes, including ornate headpieces, masks, and layered, patterned fabrics, with long, flowing scarves.",
+  "cannot_infer": "The low-resolution video makes it difficult to discern the exact nature of the footwork and the subtle, rapid movements of the dancers' hands and fingers.",
+  "music_heard": {
+   "instruments": [
+    "Gamelan ensemble, including metallophones and drums"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The dancers perform a synchronized, slow, and deliberate arm movement, extending their arms to the side with delicate hand gestures while maintaining a low, grounded stance."
+   },
+   {
+    "start_s": 45,
+    "end_s": 55,
+    "what": "The dancers execute a series of quick, rhythmic steps and turns, their long scarves trailing behind them as they move across the stage."
+   },
+   {
+    "start_s": 120,
+    "end_s": 130,
+    "what": "The dancers perform a graceful, fluid arm movement, sweeping their scarves in a wide arc while maintaining a low, bent-knee posture."
+   },
+   {
+    "start_s": 215,
+    "end_s": 225,
+    "what": "The dancers engage in a series of sharp, precise head and neck movements, characteristic of the Cirebonese mask dance style."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:19:48Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the Klana mask character from the Cirebonese tradition.",
+    "why": "The video features the specific mask, traditional costume, and characteristic movements of the Cirebonese mask dance style as described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

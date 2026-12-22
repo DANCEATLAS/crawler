@@ -1,0 +1,151 @@
+{
+ "slug": "sutartines",
+ "version": 4,
+ "fingerprint": "a097d9052d7254f0",
+ "asked_at": "2026-12-22T19:56:41Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Folk_songs_of_Lithuania",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Sutartinė",
+   "kind": "encyclopedia",
+   "chars": 3787
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Sutartinė",
+   "kind": "encyclopedia",
+   "chars": 1692
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Sutartinė",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00433",
+   "kind": "register",
+   "chars": 1442
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Sutartinės are multipart songs and unique examples of folk music, based on the oldest principles of multi-voiced vocal music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Folk_songs_of_Lithuania",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is primarily found in the northeastern and eastern parts of Lithuania.",
+   "stands_on": "https://en.wikipedia.org/wiki/Folk_songs_of_Lithuania",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Sutartinė",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Tradition der Sutartinės wurde nicht in ganz Litauen, sondern nur im Nordosten und Osten des Landes gepflegt."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dance movements are reserved and include walking in circles or stars while linking arms.",
+   "stands_on": "https://ich.unesco.org/en/RL/00433",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Sutartinė",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "A coreografia é simples e os movimentos são acompanhados, e mesmo extremamente sóbrios em muitos casos: as cantoras evoluem em círculo ou na forma de uma estrela, pegando nos braços e batendo no chão com os pés."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is considered to have been extinct among the general population since the 1930s.",
+   "stands_on": "https://de.wikipedia.org/wiki/Sutartinė",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "UNESCO inscribed Sutartinės on the Representative List of the Intangible Cultural Heritage of Humanity in 2010.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Sutartinė",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Sutartinė",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "2010 wurden die Sutartinės seitens der UNESCO beim immateriellen Kulturerbe der Menschheit eingetragen."
+    },
+    {
+     "source": "https://ich.unesco.org/en/RL/00433",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Sutartinės, Lithuanian multipart songs Lithuania 2010 Representative List"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The songs are categorized into three main types based on the number of performers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Folk_songs_of_Lithuania",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Sutartinė",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In der dörflichen Tradition unterschied man dagegen traditionell lediglich drei Kategorien, vereinfacht benannt nach der Zahl der Stimmen, wobei eine Stimme auch von mehreren Personen gesungen oder gespielt werden konnte."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 5,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://ich.unesco.org/en/RL/00433",
+   "quote": "Sutartinės (from the word ''sutarti ''– to be in concordance) is a form of polyphonic music performed by female singers in north-east Lithuania.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Sutartinė",
+   "quote": "Les sutartinés peuvent être classifiées de plusieurs manières dont l'une concerne le nombre d'interprètes.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

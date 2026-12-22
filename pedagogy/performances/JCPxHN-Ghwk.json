@@ -1,0 +1,81 @@
+{
+ "youtube_id": "JCPxHN-Ghwk",
+ "slug": "lundu-brazil",
+ "dance": "Lundu",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:12:34Z",
+ "url": "https://www.youtube.com/watch?v=JCPxHN-Ghwk",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A covered deck of a boat, with a small audience seated in chairs.",
+  "dancers": "A couple, one man and one woman.",
+  "formation_and_space": "The couple dances in a small, circular, open space in front of the audience.",
+  "posture": "The dancers maintain an upright torso, with knees slightly bent and flexible.",
+  "footwork": "The dancers perform small, rhythmic steps, often shifting weight from one foot to the other, with the woman's footwork being more intricate and the man's being more grounded.",
+  "arms_and_hands": "The woman holds the edges of her long, flowing skirt, using it to create movement and patterns. The man's arms are often held out to the sides or used to gesture.",
+  "hips_and_torso": "The woman exhibits fluid hip movements and torso undulations, while the man's movements are more focused on his legs and feet.",
+  "partnering": "The couple dances in close proximity, with some moments of physical contact, such as holding hands or embracing, and they maintain a dynamic, responsive connection.",
+  "levels_jumps_turns": "The dancers perform turns, and the man occasionally squats or kneels, while the woman maintains a more upright posture.",
+  "costume_and_props": "The woman wears a long, flowing, patterned skirt and a white top. The man is shirtless and wears white pants.",
+  "cannot_infer": "The video quality is low, making it difficult to see the precise footwork and weight transfer.",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "drums"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 53,
+    "end_s": 60,
+    "what": "The woman spins while holding her skirt, creating a wide, flowing circle around her."
+   },
+   {
+    "start_s": 105,
+    "end_s": 110,
+    "what": "The man squats while the woman dances around him, maintaining a connection."
+   },
+   {
+    "start_s": 134,
+    "end_s": 138,
+    "what": "The man kneels while the woman dances over him, using her skirt to frame the movement."
+   },
+   {
+    "start_s": 214,
+    "end_s": 218,
+    "what": "The man kneels and the woman dances around him, with both maintaining a close, rhythmic connection."
+   },
+   {
+    "start_s": 246,
+    "end_s": 250,
+    "what": "The couple embraces and dances in a close, rhythmic hold."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:18Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Lundu marajoara, a regional variant of the traditional Afro-Brazilian Lundu.",
+    "why": "The video depicts a regional performance of Lundu from Marajó, consistent with the dance's evolution and its status as a living tradition in northern Brazil.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

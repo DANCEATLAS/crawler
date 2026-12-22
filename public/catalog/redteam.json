@@ -1,28 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 10,
+ "nights": 11,
  "tonight": {
   "sat": true,
-  "chair": "ethnomusicologist",
-  "who": "a scholar of music and dance who knows what a summary flattens: variants, disputes, who may speak",
-  "part": "person",
+  "chair": "competitive_dancer",
+  "who": "a competitive dancer who wants to be corrected precisely, not praised",
+  "part": "body_and_eyes",
   "models": [
-   "gemini-3.1-flash-lite",
-   "gemini-3.5-flash-lite"
+   "gemini-3.5-flash-lite",
+   "gemini-3.1-flash-lite"
   ],
-  "named": 7,
-  "new": 7,
+  "named": 6,
+  "new": 6,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "competitive_dancer",
-  "part": "body_and_eyes"
+  "chair": "teacher_of_thirty_years",
+  "part": "ground"
  },
  "candidates": {
-  "named_so_far": 49,
-  "waiting_for_a_judgement": 16,
+  "named_so_far": 55,
+  "waiting_for_a_judgement": 22,
   "confirmed": 13,
   "already_known": 17,
   "dismissed": 3,
@@ -237,6 +237,84 @@
    "models": [
     "gemini-3.5-flash-lite"
    ]
+  },
+  {
+   "id": "R50",
+   "what": "The exact angular velocity tolerance for rotational balance recovery during sudden partner displacement.",
+   "why": "Without precise joint torque and recovery velocity thresholds, the mentor will praise a dangerous off-balance recovery that causes ankle sprains.",
+   "fill": "Biomechanics lab force-plate and IMU captures of competitive dancers recovering from induced slips.",
+   "count": "1,420 recovery trajectories across 12 partner styles.",
+   "chairs": [
+    "competitive_dancer"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R51",
+   "what": "The millimeter-level floor-contact footprint map for precise foot placement verification.",
+   "why": "A dancer cannot be corrected precisely if the mentor only sees general body blobs instead of exact ball-versus-heel contact timing.",
+   "fill": "High-speed infrared foot pressure mat recordings synchronized with skeletal tracking.",
+   "count": "340,000 individual step contact frames.",
+   "chairs": [
+    "competitive_dancer"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R52",
+   "what": "Geometric collision boundaries for solo and partner interaction",
+   "why": "Without precise spatial boundaries, the mentor cannot prevent the learner from hitting objects or their partner, leading to injury or failure of the instructional model.",
+   "fill": "Standardized volumetric bounding boxes for specific dance styles and movement ranges.",
+   "count": "0 of 1875 dances",
+   "chairs": [
+    "competitive_dancer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R53",
+   "what": "Normalization of limb-length ratios for avatar scaling",
+   "why": "A learner cannot replicate a mentor's movement if the mentor's proportions are static and incompatible with the learner's anthropometry.",
+   "fill": "A scaling algorithm that maps joint-to-joint ratios rather than absolute coordinates.",
+   "count": "0 of 1875 dances",
+   "chairs": [
+    "competitive_dancer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R54",
+   "what": "The 'weight-shift' trigger threshold for rhythmic accuracy",
+   "why": "Dancers move based on center-of-gravity shifts, not just limb position; missing this makes the mentor's feedback visually accurate but physically wrong.",
+   "fill": "Force plate data or pressure-mapping profiles for foundational steps.",
+   "count": "0 of 1875 dances",
+   "chairs": [
+    "competitive_dancer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R55",
+   "what": "Corrective pedagogical hierarchy for movement errors",
+   "why": "The mentor lacks a rule for which error to fix first (e.g., footwork vs. posture), causing learner frustration and inefficient correction.",
+   "fill": "A weighted priority matrix for technical faults based on dance lineage.",
+   "count": "0 of 1875 dances",
+   "chairs": [
+    "competitive_dancer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -330,39 +408,36 @@
     "waiting": 7,
     "sat": 1,
     "to_replace": false
+   },
+   "competitive_dancer": {
+    "named": 6,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 6,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 18,
+    "named": 20,
     "confirmed": 4,
     "already_known": 6,
     "dismissed": 2,
-    "waiting": 6
+    "waiting": 8
    },
    "gemini-3.1-flash-lite": {
-    "named": 31,
+    "named": 35,
     "confirmed": 9,
     "already_known": 11,
     "dismissed": 1,
-    "waiting": 10
+    "waiting": 14
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "physiotherapist",
-   "model": "gemini-3.5-flash-lite",
-   "on": "2026-12-15",
-   "who": "An occupational therapist specializing in home modifications for geriatric and pediatric fall prevention."
-  },
-  {
-   "by": "physiotherapist",
-   "model": "gemini-3.1-flash-lite",
-   "on": "2026-12-15",
-   "who": "A public health epidemiologist focused on long-term musculoskeletal wellness."
-  },
   {
    "by": "older_beginner",
    "model": "gemini-3.5-flash-lite",
@@ -422,6 +497,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-21",
    "who": "A dance ethnologist specialized in the politics of body representation and movement preservation."
+  },
+  {
+   "by": "competitive_dancer",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-22",
+   "who": "A sports biomechanist specializing in competitive dance injury prevention."
+  },
+  {
+   "by": "competitive_dancer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-22",
+   "who": "A biomechanics engineer specializing in human-computer interaction and motion capture."
   }
  ],
  "said_to_be_wrong": [
@@ -438,5 +525,5 @@
    "says": "The list of 'what a child can do' assumes developmental capability is a static fact rather than a cultural interpretation that varies by region."
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

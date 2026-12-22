@@ -312,9 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: rhythm
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: clap in rhythm three times; dig to your right twice; push forward twice; clap 2x clap 1x clap 1x; dig right 2x dig left 2x; coal over right shoulder coal over left shoulder; shade eyes and step back right left; push push spread arms out
+Cues: clap in rhythm three times; dig to your right twice; push forward twice; clap 2x clap 1x clap 1x; dig right 2x dig left 2x; coal over right shoulder coal over left shoulder; shade eyes and step back right left; push push spread arms out; dig with your right; throw over your shoulder; look back; push
 
 Sources (4): https://en.wikipedia.org/wiki/Obon; https://www.wikidata.org/wiki/Q1152364; https://es.wikipedia.org/wiki/Bon_Odori; https://pt.wikipedia.org/wiki/Bon_Odori

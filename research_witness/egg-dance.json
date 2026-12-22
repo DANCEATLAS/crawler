@@ -1,0 +1,133 @@
+{
+ "slug": "egg-dance",
+ "version": 4,
+ "fingerprint": "82284e3bbb76673e",
+ "asked_at": "2026-12-22T19:57:37Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Egg_dance",
+   "kind": "encyclopedia",
+   "chars": 4089
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Eiertanz",
+   "kind": "encyclopedia",
+   "chars": 3038
+  },
+  {
+   "url": "https://archive.org/details/EasterCelebrations",
+   "kind": "book",
+   "chars": 3237
+  },
+  {
+   "url": "https://archive.org/details/CLH_1913091001",
+   "kind": "book",
+   "chars": 1098
+  },
+  {
+   "url": "https://archive.org/details/BME_1913082901",
+   "kind": "book",
+   "chars": 1102
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1283467",
+   "kind": "study",
+   "chars": 741,
+   "index": "eric",
+   "title": "Learning Disability Dance: An Example of Resilience with Speckled Egg Dance Company"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1146087",
+   "kind": "study",
+   "chars": 812,
+   "index": "eric",
+   "title": "Experiencing, and Being Experienced As, Learning Disabled Choreographers in the West of Ireland"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "An egg dance is a traditional Easter game in which eggs are laid on the ground or floor.",
+   "stands_on": "https://en.wikipedia.org/wiki/Egg_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The goal was to roll an egg out of a bowl while keeping within a circle drawn by chalk.",
+   "stands_on": "https://en.wikipedia.org/wiki/Egg_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A hundred eggs were scattered over a level space covered with sand, and a young couple began the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Egg_dance",
+   "said_too": [
+    {
+     "source": "https://archive.org/details/CLH_1913091001",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "One hundred eggs are distributed over a level space covered with sand and the young men and women perform a dance around them.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the United Kingdom, the dancing takes the form of hopping and sometimes called the hop-egg.",
+   "stands_on": "https://en.wikipedia.org/wiki/Egg_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A hornpipe was one of dances performed as an egg dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Egg_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mignon mit verbundenen Augen zwischen auf dem Boden ausgelegten Eiern tanzt.",
+   "stands_on": "https://de.wikipedia.org/wiki/Eiertanz",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 1
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://archive.org/details/EasterCelebrations",
+   "quote": "On lawn, Easter Monday, eggs are scattered. Gentleman and lady, hand in hand, dance in and around eggs. If they finish dance without breaking an egg, they receive appropriate prize. Each couple dances in turn.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 2
+ }
+}

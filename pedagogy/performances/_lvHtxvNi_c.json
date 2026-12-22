@@ -1,0 +1,82 @@
+{
+ "youtube_id": "_lvHtxvNi_c",
+ "slug": "blues-dance",
+ "dance": "Blues dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:11:36Z",
+ "url": "https://www.youtube.com/watch?v=_lvHtxvNi_c",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "dance studio with wooden floor, mirrors along one wall, and stage lighting with blue and purple spots",
+  "dancers": "one couple, a man and a woman",
+  "formation_and_space": "couples dancing together in a shared space, moving fluidly around the floor",
+  "posture": "relaxed upright torso with soft knees, weight shifting flexibly between feet",
+  "footwork": "smooth continuous weight changes and glides on the beat, stepping side to side and pivoting; exact rapid foot placement is partially obscured by clothing and low frame rate",
+  "arms_and_hands": "arms frame the body, hands hold in varied open and closed positions, transitioning between close embrace and open holds",
+  "hips_and_torso": "fluid torso movement and subtle hip shifts responding to rhythm and partner connection",
+  "partnering": "close partner contact with dynamic lead and follow, varying between open frames and tight embrace",
+  "levels_jumps_turns": "grounded dancing with low level changes, deep knee bends, and rotational turns; no jumps",
+  "costume_and_props": "man wears dark trousers, dark t-shirt, white shoes, and a red hat; woman wears a dark sleeveless dress with a side slit and dark heels",
+  "cannot_infer": "exact foot placement and rapid weight shifts are partially obscured by long garments and video resolution.",
+  "music_heard": {
+   "instruments": [
+    "keyboard",
+    "drums",
+    "saxophone"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 8,
+    "end_s": 14,
+    "what": "The couple steps side-to-side in a relaxed close embrace, swaying hips to the beat."
+   },
+   {
+    "start_s": 30,
+    "end_s": 36,
+    "what": "The leader dips the follower with a lunge while maintaining close body contact and open arm extension."
+   },
+   {
+    "start_s": 57,
+    "end_s": 63,
+    "what": "A close embrace spin leading into a dip where the follower wraps around the leader's leg."
+   },
+   {
+    "start_s": 100,
+    "end_s": 105,
+    "what": "The couple holds a tight embrace, leaning back together while executing slow weight shifts."
+   },
+   {
+    "start_s": 130,
+    "end_s": 136,
+    "what": "The couple executes synchronized synchronized side-steps with continuous weight transfer in close hold."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:19:52Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A partner dance to blues music featuring close embrace and weight shifts.",
+    "why": "The description of close embrace, fluid weight shifts, and partner connection aligns with the characteristics of vernacular blues dance styles.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

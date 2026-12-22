@@ -1,0 +1,176 @@
+{
+ "slug": "mak-yong-malaysia",
+ "version": 4,
+ "fingerprint": "e9251d345f0378eb",
+ "asked_at": "2026-12-22T20:10:11Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mak_yong",
+   "kind": "encyclopedia",
+   "chars": 6939
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Mak_Yong",
+   "kind": "encyclopedia",
+   "chars": 7095
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Mak_Yong",
+   "kind": "encyclopedia",
+   "chars": 802
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Mak_Yong",
+   "kind": "encyclopedia",
+   "chars": 6136
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/02432",
+   "kind": "register",
+   "chars": 768
+  },
+  {
+   "url": "https://doi.org/10.26721/spafajournal.v1i0.160",
+   "kind": "study",
+   "chars": 1155,
+   "index": "doaj",
+   "title": "The Mak Yong Dance Theatre as Spiritual Heritage: Some Insights"
+  },
+  {
+   "url": "https://doi.org/10.24114/grenek.v8i2.14011",
+   "kind": "study",
+   "chars": 1708,
+   "index": "doaj",
+   "title": "BIOGRAPHY STUDY OF IDEAS OF SULTAN SULAIMAN (HEAD OF SERDANG SULTANATE V, 1880-1946) FOR ARTS (MUSIC) DEVELOPMENT IN SERDANG SULTANATE"
+  },
+  {
+   "url": "https://doi.org/10.17510/wjhi.v12i1.41",
+   "kind": "study",
+   "chars": 903,
+   "index": "doaj",
+   "title": "The revitalization of Mak Yong in the Malay world"
+  },
+  {
+   "url": "https://doi.org/10.15294/harmonia.v22i1.34913",
+   "kind": "study",
+   "chars": 1805,
+   "index": "doaj",
+   "title": "The Kelantan Mak Yong: Dancing Towards a Compromise Between Culture and Religion"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Mak Yong is a traditional dance-drama originating in Pattani before spreading to Kelantan and the Riau Islands.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mak_yong",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Pan-Malaysian Islamic Party banned Mak Yong in Kelantan in 1991 due to its animist and Hindu-Buddhist roots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mak_yong",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 2005, UNESCO declared Mak Yong theatre a Masterpiece of the Oral and Intangible Heritage of Humanity.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mak_yong",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Mak_Yong",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il est inscrit au patrimoine culturel immatériel de l'humanité de l'UNESCO depuis 2008."
+    },
+    {
+     "source": "https://doi.org/10.15294/harmonia.v22i1.34913",
+     "kind": "study",
+     "the_same_encyclopedia": false,
+     "quote": "Significantly, this authentic performance was worldly inscribed in 2008 on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity."
+    }
+   ]
+  },
+  {
+   "text": "The lead performer is called Pak Yong and dresses as a king.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mak_yong",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The main musical instruments in the orchestra are the rebab fiddle, drums, and gongs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mak_yong",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1923, Prince Long Abdul Ghaffar built Kampung Temenggung on palace grounds to support Mak Yong.",
+   "stands_on": "https://en.wikipedia.org/wiki/Mak_yong",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 0,
+  "otherwise": 2,
+  "part": 3,
+  "no": 1,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://doi.org/10.26721/spafajournal.v1i0.160",
+   "quote": "It is principally performed in the two provinces of Patani in southern Thailand and Kelantan in Malaysia on the east coast of the Malay Peninsula, as well as, to some extent, in the Riau Islands of Indonesia.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Mak_Yong",
+   "quote": "La misma fue prohibida en 1991 por el Partido Islámico Pan-malasio debido a sus raíces animistas e hindú-budistas.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Mak_Yong",
+   "quote": "La bailarina protagonista se denomina yong pak y se viste como un rey.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 4,
+   "source": "https://ich.unesco.org/en/RL/02432",
+   "quote": "Mak Yong theatre is performed in villages, at official events, and in cultural venues. In some forms, masks are used for certain roles, while others rely on costume and expression. Most roles are performed by women, with the support of musi",
+   "why": "no"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Mak_Yong",
+   "quote": "En 1923, el hijo menor del rey Abdul Ghaffar largo Mak Yong quería mantener su aspecto cortesano. Él construyó un recinto cultural llamado Kampung Temenggung en terrenos del palacio para dar su apoyo a las artes.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 0,
+  "eric": 0
+ }
+}

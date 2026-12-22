@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy boots fatigue",
+          "Complex floor work"
+        ],
+        "counts": "Basic 4 counts",
+        "duration_minutes": "15",
+        "game_version": "Call-and-response rhythm game using foot stamps and claps"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Heavy jumping",
+          "Knee strain",
+          "Balance loss"
+        ],
+        "counts": "Simplified 4/4 counts",
+        "seated_version": "Seated boot taps and thigh slaps",
+        "standing_version": "Supported standing balance with gentle stomping",
+        "tempo_and_range": "Reduced tempo and minimal vertical impact"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Slapping boots and thighs, clapping",
+      "difficulty": "intermediate",
+      "footwork": "Stamping in Wellington boots, striking boot surfaces",
+      "formation_and_space": "Groups in lines or circles, street plazas, and amphitheatres",
+      "hips_and_torso": "Total body articulation",
+      "levels_and_jumps": "Stomping and vertical shifts",
+      "partnering": "Group coordination and competition routines",
+      "posture": "Upright, total body articulation",
+      "signature_moves": [
+        {
+          "description": "Slapping the hand against the side of the Wellington boot to create a sharp percussion sound.",
+          "name": "Boot slap"
+        }
+      ],
+      "tempo_feel": "Energetic and driven",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitars",
+        "Accordions",
+        "Violins",
+        "Body percussive idiophones (boots, chains, bottle caps)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Expressive",
+        "Defiant",
+        "Percussive",
+        "Loud",
+        "Rhythmic"
+      ],
+      "musical_form": "Township jive (mbaqanga) and Zulu street guitar music",
+      "reference_recordings": [
+        {
+          "artist": "Paul Simon",
+          "title": "Gumboots"
+        },
+        {
+          "artist": "Janet Topp Fargion and Albert Nene",
+          "title": "Gumboot guitar. Zulu street guitar music from South Africa"
+        }
+      ],
+      "rhythm_pattern": "Polyrhythmic",
+      "sound_description": "Characterized by sharp stamping, slapping of Wellington boots, rattling bottle caps or bells, accompanied by lively guitars, accordions, and polyrhythmic group vocal harmonies.",
+      "tempo_bpm": "",
+      "vocal_style": "Group singing in home languages like isiZulu, Sesotho, or isiXhosa, using metaphorical lyrics"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stamping firmly on the ground with Wellington boots",
+        "Slapping the outer side of the boot with an open hand",
+        "Clapping hands in steady polyrhythmic patterns",
+        "Rattling bottle caps or bells attached to the boots"
+      ],
+      "formation": "Group lines or circles facing an audience or competing troupes",
+      "level_notes": "not described in sources",
+      "rhythm": "Polyrhythmic patterns created by percussive body and boot strikes"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "5af83d252f680181cb088cc3c94756cee8d4e7bdeca89570f888dcafccfaec38",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific regional rhythmic variations exist across different South African mining districts? Evidence needed: Ethnomusicological field recordings from the 20th century."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:gumboot-dance-south-africa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Gumboot dance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fa9da40717799707",
+      "next_evidence": "Ethnomusicological field recordings from the 20th century.",
+      "question": "What specific regional rhythmic variations exist across different South African mining districts?",
+      "source": "https://en.wikipedia.org/wiki/Gumboot_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately document localized dance nuances."
+    }
+  ],
+  "research_file": "research_results/gumboot-dance-south-africa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "gumboot-dance-south-africa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gumboot_dance",
+    "https://www.wikidata.org/wiki/Q1434111",
+    "https://es.wikipedia.org/wiki/Gumboot",
+    "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+    "https://de.wikipedia.org/wiki/Gummistiefel-Tanz"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

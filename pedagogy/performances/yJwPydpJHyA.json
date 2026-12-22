@@ -1,10 +1,11 @@
 {
  "youtube_id": "yJwPydpJHyA",
- "slug": "finger-tutting",
- "dance": "Finger Tutting",
+ "slug": "tutting-dance",
+ "dance": "Tutting (dance)",
  "kind": "performance",
- "analysed_at": "2026-11-22T20:13:39Z",
+ "analysed_at": "2026-12-22T19:16:11Z",
  "url": "https://www.youtube.com/watch?v=yJwPydpJHyA",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,65 +15,68 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "A long indoor hallway with plain walls and tiled floor, solo performance setting",
-  "dancers": "One male dancer, solo",
-  "formation_and_space": "Solo stationary dancer positioned centrally in the hallway",
-  "posture": "Upper body seated upright on the floor with torso facing forward",
-  "footwork": "Legs and feet are not visible as the dancer is seated on the floor throughout the routine",
-  "arms_and_hands": "Arms and hands are the primary focus, executing intricate finger shapes, geometric alignments, tutting angles, and hand configurations near the face and chest",
-  "hips_and_torso": "Torso remains relatively stationary while seated; upper body subtly sways or shifts with hand choreography",
-  "partnering": "None",
-  "levels_jumps_turns": "Floor level only; no jumps, stands, or turns visible",
-  "costume_and_props": "Blue baseball cap worn backwards, dark hooded vest over a grey turtleneck shirt, and jeans",
-  "cannot_infer": "Lower body movement, footwork, and weight shifts cannot be observed as the dancer remains seated on the floor throughout the clip.",
+  "setting": "A dimly lit, narrow indoor hallway with beige walls and a tiled floor.",
+  "dancers": "One male dancer.",
+  "formation_and_space": "Solo dancer, stationary in the center of the frame.",
+  "posture": "The dancer is seated on the floor with legs crossed, torso upright.",
+  "footwork": "None visible; the dancer is seated throughout.",
+  "arms_and_hands": "The dancer performs intricate, angular movements with arms and hands, creating geometric shapes and patterns in front of the torso and face.",
+  "hips_and_torso": "The torso remains relatively still, focusing on arm and hand isolations.",
+  "partnering": "None.",
+  "levels_jumps_turns": "The dancer remains seated on the floor throughout the performance.",
+  "costume_and_props": "A dark jacket over a grey hoodie, a purple baseball cap, and a necklace.",
+  "cannot_infer": "The video is dark, which may obscure some of the finer details of the hand movements.",
   "music_heard": {
    "instruments": [
-    "synthesizer",
-    "electronic drums",
-    "bass"
+    "electronic synthesizer"
    ],
-   "vocals": "chorus",
-   "tempo_feel": "fast",
+   "vocals": "none",
+   "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
     "start_s": 3,
-    "end_s": 7,
-    "what": "Dancer brings hands together in front of the face, forming intricate interlocking finger triangles and geometric angles."
+    "end_s": 5,
+    "what": "The dancer brings both hands together to form a triangle shape with the fingers, framing the face."
    },
    {
-    "start_s": 27,
-    "end_s": 32,
-    "what": "Rapid interlocking and unfolding of fingers creating a pyramid shape in front of the forehead."
+    "start_s": 12,
+    "end_s": 14,
+    "what": "The dancer creates a series of sharp, right-angled shapes with the arms and hands, moving them in a rhythmic, staccato fashion."
    },
    {
     "start_s": 46,
-    "end_s": 50,
-    "what": "Formation of a heart shape using index fingers and thumbs in front of the chest."
+    "end_s": 48,
+    "what": "The dancer forms a heart shape with the hands in front of the chest."
    },
    {
     "start_s": 107,
-    "end_s": 121,
-    "what": "Fast-paced sequencing of interlocking fingers and flat palms moving horizontally across the body."
+    "end_s": 110,
+    "what": "The dancer extends the arms and manipulates the fingers to create complex, interlocking geometric patterns."
    },
    {
-    "start_s": 127,
-    "end_s": 136,
-    "what": "Sequential finger extension and articulation matching rapid electronic beats."
+    "start_s": 123,
+    "end_s": 125,
+    "what": "The dancer performs a series of rapid, precise hand movements, creating a 'box' shape with the fingers."
+   },
+   {
+    "start_s": 201,
+    "end_s": 203,
+    "what": "The dancer holds the hands in a symmetrical, angular position, then shifts the fingers to create a new geometric configuration."
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:43:11Z",
+  "asked_at": "2026-12-22T19:22:19Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A solo finger tutting performance featuring intricate geometric hand and finger movements.",
-    "why": "The video depicts the precise 90-degree angles, geometric shapes, and finger articulations characteristic of finger tutting as described.",
+    "shows": "Finger tutting, a specialized micro-discipline of the tutting dance style.",
+    "why": "Finger tutting is explicitly identified in the library description as a specialized micro-discipline of the tutting dance style.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

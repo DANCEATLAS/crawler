@@ -1,0 +1,122 @@
+{
+ "slug": "lambada-brazil",
+ "qc_at": "2026-12-22T18:35:24Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 9.5,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Lambada"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "84"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "148"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Kaoma's 1989 hit 'Lambada' sold 5 million copies, but was actually an unauthoriz"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "563"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2060"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Brazil"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ancestor'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 9,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The claim that a German court ruled in 1990 that dancing Lambada was not 'immoral' in a labor dispute case is not supported by the provided evidence (the evidence quote is in German but lacks context to verify the specific legal ruling or its relevance to the dance's 'immorality')."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "The profile is exceptionally well-researched and structured. It correctly identifies the dance's evolution from Carimbó and its specific regional development in Porto Seguro. The teaching instructions are clear and safety-conscious. The only minor issue is the unverifiable legal anecdote, which does not detract from the overall high quality of the cultural documentation."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=9.5",
+  "doubts=1"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-22T18:08:36Z"
+}

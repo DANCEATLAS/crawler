@@ -1,0 +1,61 @@
+{
+ "youtube_id": "qqrKpRFnvLE",
+ "slug": "chula-portugal",
+ "dance": "Chula",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:15:11Z",
+ "url": "https://www.youtube.com/watch?v=qqrKpRFnvLE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor hall with wooden floor, seated audience at tables around the perimeter, banners and decorations on the walls",
+  "dancers": "several young men and boys, group performance with solo dancing",
+  "formation_and_space": "dancers stand stationary around a long wooden pole on the floor while one dances around and over it",
+  "posture": "upright torso, slight forward lean, knees flexed during stepping",
+  "footwork": "fast rhythmic stamping, heel-toe clicks, hopping on one foot while the other kicks or extends",
+  "arms_and_hands": "arms move actively, hands on hips, gesturing, or held out for balance",
+  "hips_and_torso": "torso relatively upright, subtle shifts with weight changes",
+  "partnering": "none, solo dancing in the presence of others",
+  "levels_jumps_turns": "low hops, high kicks, jumping over the pole on the floor, slight turns",
+  "costume_and_props": "traditional gaucho attire with baggy trousers, boots, shirts, vests or jackets, neckerchiefs, and a long wooden pole placed on the floor as a prop",
+  "cannot_infer": "exact footwork details during very rapid stamping due to camera angle and video resolution",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 27,
+    "end_s": 32,
+    "what": "dancer rapidly leaps back and forth over the long wooden pole on the floor while performing high kicks and foot stamps"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:21:01Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Competitive Gaucho Chula dance involving footwork over a wooden pole.",
+    "why": "The video depicts the specific Rio Grande do Sul competitive spear-dance variant described in the library entry.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

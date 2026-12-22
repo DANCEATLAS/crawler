@@ -294,9 +294,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 
-Demonstration: views used by most teachers: front, back; tempo progression: full
+Demonstration: views used by most teachers: front, side, back; tempo progression: full
 Cues: hada; sidaas; sidaas u samee
 
 Sources (2): https://en.wikipedia.org/wiki/Niiko; https://www.wikidata.org/wiki/Q56280793

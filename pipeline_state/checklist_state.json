@@ -109,12 +109,12 @@
    "day": "2026-12-21"
   },
   {
-   "lines": 1318,
+   "lines": 1320,
    "by_hand": 595,
-   "by_the_machine": 9,
+   "by_the_machine": 11,
    "questions": 782,
-   "questions_by_the_machine": 75,
-   "ties": 1122,
+   "questions_by_the_machine": 83,
+   "ties": 1123,
    "hold": 12,
    "do_not_fit": 38,
    "the_owner_said": 178,
@@ -780,7 +780,7 @@
   "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
   "N.stage.teaching": "nightly",
-  "N.stage.pedagogy": "nightly",
+  "N.stage.pedagogy": "partial",
   "N.stage.footage": "nightly",
   "N.stage.pictures": "nightly",
   "N.stage.canon": "partial",
@@ -903,7 +903,7 @@
   "T.topic.kinesthetic_empathy": "partial",
   "T.topic.emotion_in_the_body": "partial",
   "T.topic.somatic_practice": "partial",
-  "T.topic.non_dancers_learning_to_move": "nothing",
+  "T.topic.non_dancers_learning_to_move": "partial",
   "T.topic.conditions_shape_movement": "partial",
   "T.topic.auditory_cueing_of_movement": "partial",
   "T.topic.finding_the_beat": "partial",
@@ -919,11 +919,11 @@
   "T.topic.spoken_rhythm_syllables": "partial",
   "T.topic.counting_aloud": "partial",
   "T.topic.rhythm_of_a_language": "partial",
-  "T.topic.learning_in_the_first_language": "nothing",
+  "T.topic.learning_in_the_first_language": "partial",
   "T.topic.mouth_music_for_dancing": "partial",
   "T.topic.songs_that_time_the_work": "partial",
   "T.topic.call_and_response": "partial",
-  "T.topic.music_with_a_part_left_out": "nothing",
+  "T.topic.music_with_a_part_left_out": "partial",
   "T.topic.music_taught_through_movement": "partial",
   "T.topic.saying_the_cue_oneself": "partial",
   "T.topic.the_musical_phrase": "partial",
@@ -1153,7 +1153,7 @@
   "X.chair.keeper_of_a_tradition": "partial",
   "X.chair.musician_of_the_style": "partial",
   "X.chair.ethnomusicologist": "partial",
-  "X.chair.competitive_dancer": "nothing",
+  "X.chair.competitive_dancer": "partial",
   "X.chair.teacher_of_thirty_years": "nothing",
   "X.chair.glasses_engineer": "nothing",
   "X.chair.motion_engineer": "nothing",
@@ -1332,7 +1332,7 @@
   "T.topic.moving_in_place_of_a_screen_that_holds": "partial",
   "T.topic.a_passion_that_is_good_and_one_that_holds": "partial",
   "T.topic.when_moving_itself_becomes_a_compulsion": "partial",
-  "T.topic.how_a_talk_with_a_machine_is_begun": "nothing",
+  "T.topic.how_a_talk_with_a_machine_is_begun": "partial",
   "T.topic.a_machine_that_speaks_first": "nothing",
   "T.topic.taking_turns_with_a_machine": "partial",
   "T.topic.a_figure_that_stays_with_a_person_for_months": "partial",
@@ -1439,7 +1439,9 @@
   "X1.6.2.m1": "unknown",
   "X1.6.2.m2": "unknown",
   "N15.m1": "unknown",
-  "A10.m1": "unknown"
+  "A10.m1": "unknown",
+  "X1.13.5.m1": "unknown",
+  "W2.m1": "unknown"
  },
  "moved": [
   {
@@ -5144,6 +5146,62 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "N.stage.pedagogy",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "T.topic.non_dancers_learning_to_move",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "T.topic.learning_in_the_first_language",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "T.topic.music_with_a_part_left_out",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "X.chair.competitive_dancer",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "T.topic.how_a_talk_with_a_machine_is_begun",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "X1.13.5.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-22",
+   "id": "W2.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

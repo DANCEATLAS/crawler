@@ -1,0 +1,139 @@
+{
+ "slug": "calinda",
+ "version": 4,
+ "fingerprint": "3417bc5115cf6dc0",
+ "asked_at": "2026-12-22T20:00:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Calinda",
+   "kind": "encyclopedia",
+   "chars": 3368
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Calinda",
+   "kind": "encyclopedia",
+   "chars": 1988
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kalenda",
+   "kind": "encyclopedia",
+   "chars": 651
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Calinda",
+   "kind": "encyclopedia",
+   "chars": 2074
+  },
+  {
+   "url": "https://archive.org/details/playsofnegrolife00lock",
+   "kind": "book",
+   "chars": 4334
+  },
+  {
+   "url": "https://doi.org/10.7916/cm.v0i93.5226",
+   "kind": "study",
+   "chars": 1066,
+   "index": "doaj",
+   "title": "Ulysses Kay Special Collection: Rare Book and Manuscript Library, Columbia University"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Calinda is a martial art, folk music, and war dance that arose in the 1720s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calinda",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Calinda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Elle a été rapportée d'Afrique par les esclavagisés Noirs venant du royaume du Kongo et déportés, notamment par les Français, au cours du XVIIIe siècle."
+    }
+   ]
+  },
+  {
+   "text": "The dance originated from combat dances in the Kingdom of Kongo.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Calinda",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Calinda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Though it is more commonly practiced as a dance because of the violent outcome of stick-fighting, its roots are still that of a martial art originating from Kingdom of Kongo, and stick-fights still occur in Trinidad."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Trinidad, stick-fighting is performed in arenas called gayelles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calinda",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Calypso music is considered to be derived from Calinda chants known as lavways.",
+   "stands_on": "https://en.wikipedia.org/wiki/Calinda",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Calinda",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Portanto, as músicas de carnaval são consideradas produtos dos lavways de calinda. Esse estilo de música se transformou gradualmente no calipso moderno."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Haiti, the dance is performed during Voodoo ceremonies.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Calinda",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ridgley Torrence's 'Danse Calinda' depicts the dance in New Orleans.",
+   "stands_on": "https://archive.org/details/playsofnegrolife00lock",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 1,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Kalenda",
+   "quote": "Kalenda es una lucha de origen africano con el uso de un palillo.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

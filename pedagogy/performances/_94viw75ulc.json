@@ -1,0 +1,66 @@
+{
+ "youtube_id": "_94viw75ulc",
+ "slug": "zaouli-cote-divoire",
+ "dance": "Zaouli",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:14:35Z",
+ "url": "https://www.youtube.com/watch?v=_94viw75ulc",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor dirt ground performance space surrounded by spectators and structures with thatched roofs and a banner in the background",
+  "dancers": "One solo masked dancer accompanied by another person on the ground",
+  "formation_and_space": "Solo dancer in an open dirt space, later in the video surrounded by a circle of seated and standing spectators",
+  "posture": "Torso upright, knees slightly bent, weight centered over rapid leg and foot action",
+  "footwork": "Extremely fast, rapid small stepping and vibrating footwork on the beat, producing dust from the ground",
+  "arms_and_hands": "Arms held slightly away from the body with held tasseled objects hanging downward",
+  "hips_and_torso": "Torso remains relatively stable while lower body executes rapid footwork",
+  "partnering": "None",
+  "levels_jumps_turns": "Low level with rapid knee bouncing and vibrating steps; no major jumps or turns visible in the first segment",
+  "costume_and_props": "Elaborate masked costume with horned headdress, fringed or tasseled garments covering the body, leg ornaments and bells, and held tassel props",
+  "cannot_infer": "Exact acoustic instrumentation, because the audio track contains added electronic remix music rather than traditional live drumming; exact weight transfer and micro-movements of feet due to video compression and dust obscuring the ankles.",
+  "music_heard": {
+   "instruments": [
+    "electronic beat",
+    "synth bass"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "Rapid vibrating footwork with the dancer kicking dust up from the dirt ground while wearing a horned mask and fringed costume."
+   },
+   {
+    "start_s": 114,
+    "end_s": 124,
+    "what": "Solo masked dancer performing intense, high-speed vibrating footwork in the center of a dense circle of spectators."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:44Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Guro Zaouli masked dance performance.",
+    "why": "The video features a solo masked dancer performing the characteristic rapid, vibrating footwork and wearing the traditional horned headdress and fringed costume.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

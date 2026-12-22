@@ -1,13 +1,112 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Accelerating tempo exhaustion",
+          "Complex spatial partner chases"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "3",
+        "game_version": "Playful group circle game following basic knee shakes and arm waves."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High-speed accelerating tempos",
+          "Deep knee flexions",
+          "Jumps"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Seated rhythmic knee and arm movement maintaining upper body posture.",
+        "standing_version": "Supported standing stance with reduced hip rotation range.",
+        "tempo_and_range": "Slowed tempo, restricted range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure feet stay flat on the ground and shoulders remain stationary while hips or knees shake",
+          "source": "https://en.wikipedia.org/wiki/Tamure"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Basic knee-shake (paoti) for men and hip-rotation (faarapu) for women",
+          "source": "https://en.wikipedia.org/wiki/Tamure"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Flat foot stability and knee flexibility",
+          "source": "https://en.wikipedia.org/wiki/Tamure"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Group performance of boys and girls with boys moving around partners",
+          "source": "https://en.wikipedia.org/wiki/Tamure"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms have secondary importance in tamure; for women, upper limbs move with fluid articulation from thumb-index rubbing to finger and wrist undulation.",
+      "difficulty": "advanced",
+      "footwork": "Feet stay flat on the ground with flexible leg play reinforced by alternating knee flexions.",
+      "formation_and_space": "Groups of boys and girls where boys move around their partner, facing front or hiding behind her back.",
+      "hips_and_torso": "Women shake hips in round-and-round rotations (fa'arapu); men shake knees (pāʻoti) to drive motion.",
+      "levels_and_jumps": "Men's choreography incorporates jumps and strikes.",
+      "partnering": "Group partner dancing with boys circling female partners.",
+      "posture": "Women maintain back and bust alignment while freeing pelvic mobility; men adopt open postures, flexed positions, and robust stances.",
+      "signature_moves": [
+        {
+          "description": "Round and round hip rotation performed by women.",
+          "name": "fa'arapu"
+        },
+        {
+          "description": "Scissors-like knee shaking performed by men.",
+          "name": "pāʻoti"
+        }
+      ],
+      "tempo_feel": "Continuously increasing tempo.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "traditional instruments"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "playful",
+        "ludic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Various",
+          "title": "1960s tamouré recordings"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Traditional Tahitian singing and percussion instruments drive an accelerating rhythm that pushes performers to their physical limits.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Tahitian-language song hīmene ōrero"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Flat foot stance with alternating knee flexions",
+        "Round-and-round hip rotation (fa'arapu) for women",
+        "Knee-shaking scissors movement (pāʻoti) for men",
+        "Fluid arm and hand undulations"
+      ],
+      "formation": "Groups of boys and girls arranged in coordinated stage formations",
+      "level_notes": "Tempo increases progressively until only experienced and fittest dancers can maintain the movement",
+      "rhythm": "Percussion-driven with a continuously accelerating tempo"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9715bcdd7a977592fb10c4a6725f80f5f75d8976e80fd2ba994f6ba57366d249",
+  "fingerprint": "9cd5864a54633548f74536c2de857305a24974fa99cb54faa76be57f94e62b77",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +114,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "Investigate: What are the exact step counts and rhythmic subdivisions for each of the five traditional genres of ori Tahiti? Evidence needed: Detailed ethnomusicological field recordings and instruction manuals."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,7 +143,17 @@
   ],
   "music_options": [],
   "name": "Ori Tahiti",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3b4a404d266ebc47",
+      "next_evidence": "Detailed ethnomusicological field recordings and instruction manuals.",
+      "question": "What are the exact step counts and rhythmic subdivisions for each of the five traditional genres of ori Tahiti?",
+      "source": "https://fr.wikipedia.org/wiki/’Ori_tahiti",
+      "status": "candidate_unreviewed",
+      "why_needed": "Enables precise interactive module step-by-step guidance."
+    }
+  ],
   "research_file": "research_results/ori-tahiti.json",
   "runtime_active": false,
   "scope": {
@@ -57,9 +165,10 @@
   },
   "slug": "ori-tahiti",
   "sources": [
-    "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/Le-Ori-pratique-artistique-sociale-et-culturelle-de-Tahiti-et-des-iles-de-la-Societe",
-    "https://fr.wikipedia.org/wiki/%E2%80%99Ori_tahiti"
+    "https://en.wikipedia.org/wiki/Tamure",
+    "https://www.wikidata.org/wiki/Q56871038",
+    "https://fr.wikipedia.org/wiki/’Ori_tahiti"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

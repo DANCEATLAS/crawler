@@ -195,5 +195,84 @@
   ],
   "distinctive_method": "The teacher uses a series of specific, named steps to break down the Xaxado dance, which is a common approach in traditional dance instruction."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-22T19:08:08Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:15",
+      "name": "Xaxado corrido",
+      "counts": "",
+      "feet": "The right foot steps forward, then the left foot steps forward, alternating feet in a walking motion.",
+      "body": "Hands on hips, torso upright."
+     },
+     {
+      "t": "0:48",
+      "name": "Corta-jaca",
+      "counts": "",
+      "feet": "The right foot taps forward, then the left foot taps forward, alternating.",
+      "body": "Hands on hips, torso upright."
+     },
+     {
+      "t": "1:16",
+      "name": "Meia-lua",
+      "counts": "",
+      "feet": "The right foot makes a semi-circular motion on the floor, then the left foot does the same.",
+      "body": "Hands on hips, torso upright."
+     },
+     {
+      "t": "1:40",
+      "name": "Miudinho",
+      "counts": "",
+      "feet": "Small, quick steps in place, alternating feet.",
+      "body": "Hands on hips, torso upright."
+     },
+     {
+      "t": "1:57",
+      "name": "Traz adiante",
+      "counts": "",
+      "feet": "The right foot steps forward, then the left foot steps forward, with a slight bend in the knees.",
+      "body": "Arms raised above the head, then brought down in a sweeping motion."
+     },
+     {
+      "t": "2:23",
+      "name": "Ataque",
+      "counts": "",
+      "feet": "The right foot steps forward, then the left foot steps forward, with a lunge-like motion.",
+      "body": "Arms extended forward, pointing."
+     },
+     {
+      "t": "2:36",
+      "name": "Defesa",
+      "counts": "",
+      "feet": "The right foot steps back, then the left foot steps back, with a slight bend in the knees.",
+      "body": "Arms raised in a defensive position."
+     },
+     {
+      "t": "2:50",
+      "name": "Vitorioso",
+      "counts": "",
+      "feet": "The right foot kicks forward, then the left foot kicks forward, alternating.",
+      "body": "Arms raised above the head."
+     }
+    ],
+    "pattern": "The steps are taught individually and then combined into a sequence.",
+    "cannot_tell": "The exact rhythm or tempo of the music is not clear, and the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

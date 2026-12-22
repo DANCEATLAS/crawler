@@ -135,5 +135,56 @@
   ],
   "distinctive_method": "The teacher integrates live musical performance with dance instruction, using the keyboard to dictate the tempo and rhythm of the dance."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-22T19:09:07Z",
+  "window": {
+   "start_s": 18,
+   "end_s": 498,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3-4",
+    "steps": [
+     {
+      "t": "0:39",
+      "name": "Kwassa kwassa basic",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, shifting weight",
+      "body": "Hips sway side to side, arms move in a circular motion in front of the body"
+     },
+     {
+      "t": "0:57",
+      "name": "Side step",
+      "counts": "1-2-3",
+      "feet": "Step to the side with one foot, then the other",
+      "body": "Arms are extended and move with the hips"
+     },
+     {
+      "t": "1:32",
+      "name": "Side step",
+      "counts": "1-2-3",
+      "feet": "Step to the side with one foot, then the other",
+      "body": "Arms are extended and move with the hips"
+     },
+     {
+      "t": "2:02",
+      "name": "Side step",
+      "counts": "1-2-3",
+      "feet": "Step to the side with one foot, then the other",
+      "body": "Arms are extended and move with the hips"
+     }
+    ],
+    "pattern": "The dance consists of repeating the basic Kwassa kwassa step followed by a side-to-side step pattern.",
+    "cannot_tell": "The video is filmed in a dark, crowded environment, making it difficult to see the precise footwork of the dancers.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
 }

@@ -1,0 +1,409 @@
+{
+ "slug": "karma",
+ "name": "Karma Naach",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T17:28:05Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative tribal cultural custodian explaining the reverence of Karam Devta and the physical precision of the interlocked circle.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Karma Naach",
+   "Karma Dance",
+   "Karam Naach",
+   "Karam dance",
+   "Karma Nritya"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Karma Naach",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of Fate and the Sacred Tree",
+     "This is Karma Naach. Bhadrapada autumnal festival tradition."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (QPyiEncGQ8A)",
+     "Title card: Karma Naach · India · Bhadrapada autumnal festival tradition"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Karma Naach originated in central and eastern India, particularly associated with the Chota Nagpur plateau and the region of Bihar (now Jharkhand).",
+     "It is performed during the autumnal Karam festival to worship Karam Devta, the deity of fate.",
+     "Communities across Chhattisgarh, Jharkhand, Madhya Pradesh, Odisha, and West Bengal participate in this ancient harvest and tree-planting tradition."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance takes place annually during the Karam festival, starting on the 11th day of the bright fortnight of the month of Bhadrapada (August).",
+     "'Karma' translates to fate; the dance is performed to worship Karam Devta to bring prosperity, good luck, and celebrate the planting of new trees.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Baiga Karma dance 005.webm (https://upload.wikimedia.org/wikipedia/commons/9/9c/Baiga_Karma_dance_005.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers construct a circle around a Karma branch or newly planted tree, wrapping their arms around each other's waists.",
+     "The footwork follows a precise to-and-fro motion in perfect rhythm.",
+     "During the dance, men spring forward while women bend low to the ground.",
+     "Watch for To-and-Fro Step, Men's Forward Spring, Women's Ground Bend."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (QPyiEncGQ8A)",
+     "Captions name each signature move as it appears",
+     "Formation: Closed circle surrounding a central sacred Karma branch or tree."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The central musical instrument is a drum known locally as the 'timki,' placed on the ground between the dancers.",
+     "Dancers move to the beats of the timki, accompanied by traditional instruments including Thumki, Chhalla, Payri, and Jhumki.",
+     "Listen for the timki drum, Thumki, Chhalla, Payri.",
+     "A high-energy tribal drum sound centered on the deep beats of the ground-placed timki drum, layered with the jingling and ringing sounds of Payri ankle bells and metallic instruments."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic drum patterns played on the timki placed on the ground."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers dress in traditional ethnic garb and adorn themselves with traditional jewelry.",
+     "The setting is an open-air circular space organized around a freshly placed Karma tree branch or plantation."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Karma Naach began in the region of Bihar (now Jharkhand) and spread across the central and eastern tribal belt of India among Gond and other local tribal communities."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The Karma branch is considered sacred; local custom demands it be washed with rice and milk and hoisted between dancers so it never touches the ground after the procession."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Thousands of dancers interlock at the waist around a sacred branch, moving in perfect sync to the pulse of the timki drum.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmic drum patterns played on the timki placed on the ground.",
+  "instruments": [
+   "timki drum",
+   "Thumki",
+   "Chhalla",
+   "Payri",
+   "Jhumki"
+  ],
+  "vocal_style": null,
+  "musical_form": "Continuous rhythmic drum-driven accompaniment.",
+  "mood": [
+   "festive",
+   "energetic",
+   "devotional",
+   "rhythmic"
+  ],
+  "sound_description": "A high-energy tribal drum sound centered on the deep beats of the ground-placed timki drum, layered with the jingling and ringing sounds of Payri ankle bells and metallic instruments.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Karma Naach (India). Rhythm pattern: Rhythmic drum patterns played on the timki placed on the ground.. Instruments: timki drum, Thumki, Chhalla, Payri, Jhumki. Form: Continuous rhythmic drum-driven accompaniment.. Mood: festive, energetic, devotional, rhythmic. It should sound like this: A high-energy tribal drum sound centered on the deep beats of the ground-placed timki drum, layered with the jingling and ringing sounds of Payri ankle bells and metallic instruments. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "QPyiEncGQ8A",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers dress in traditional ethnic garb and adorn themselves with traditional jewelry. The setting is an open-air circular space organized around a freshly placed Karma tree branch or plantation.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AOdissi_Performance_DS.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKarma_Pooja.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Odissi_Performance_DS.jpg/1280px-Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdissi_Performance_DS.jpg",
+    "description": "Odissi Perfomance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Karma_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Karma_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Gurpreet Singh Ranchi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKarma_Pooja.jpg",
+    "description": "Celebration of KARMA Pooja in Ranchi, Jharkhand"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Baiga Karma dance 005.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Baiga_Karma_dance_005.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Baiga Karma dance 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Baiga_Karma_dance_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Baiga Karma dance 02.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Baiga_Karma_dance_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Circular interlocking ring of dancers",
+   "Sacred Karma tree branch elevated above the ground",
+   "Timki drum positioned at the center of the dancing ground",
+   "Traditional ethnic attire and jingling anklets"
+  ],
+  "costume_notes": "Performers dress in traditional ethnic garb and adorn themselves with traditional jewelry. The setting is an open-air circular space organized around a freshly placed Karma tree branch or plantation.",
+  "setting_notes": "The dance takes place annually during the Karam festival, starting on the 11th day of the bright fortnight of the month of Bhadrapada (August). 'Karma' translates to fate; the dance is performed to worship Karam Devta to bring prosperity, good luck, and celebrate the planting of new trees.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "476 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 476,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Karma_Naach",
+  "https://www.wikidata.org/wiki/Q6372669"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "b2f51008fedacbd856c91ffff0ccb9fdced79c26788f3e0097f667257481166a",
+ "hero_checked": "pass"
+}

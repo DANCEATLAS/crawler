@@ -1,13 +1,53 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "House-to-house nocturnal procession featuring two primary ritual figures (Chennu and Koraga) moving through residential areas.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Danced as a pair of characters (Chennu and Koraga).",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid encountering the Siddavesa ritual procession performed by the Gowda community when moving between homes."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "ritual",
+        "nocturnal",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A vocal-led ceremonial style featuring men and women singing traditional Tulu Paddanas narrative epics as background music during nocturnal house visits.",
+      "tempo_bpm": "",
+      "vocal_style": "Paddanas (Tuluva oral epic singing by men and women)"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "House-to-house processional pair (Chennu and Koraga) with ensemble",
+      "level_notes": "technique not described in sources",
+      "rhythm": "Accompanying Paddanas oral epic singing"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5fe13672d7ba3a4d86503d533fa48aa53f35e510d16d704e98268de81d1bf89b",
+  "fingerprint": "d9e83d4b3181542945d383baf716e3d413d9c0177a42f9847de63a80867abc1d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +55,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific musical instruments accompany the singing of Paddanas during Chennu Nalike? Evidence needed: Ethnomusicological field survey or oral history interviews with Mera community musicians."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +74,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific movement steps, arm gestures, and footwork patterns performed by the Chennu and Koraga characters during house visits? Evidence needed: Field recording or video documentation of a full night performance of Chennu Nalike in Tulu Nadu."
     ]
   },
   "id": "atlas:chennu-nalike",
@@ -45,8 +86,27 @@
   ],
   "music_options": [],
   "name": "Chennu Nalike",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "30feb8cf5d743b70",
+      "next_evidence": "Field recording or video documentation of a full night performance of Chennu Nalike in Tulu Nadu.",
+      "question": "What are the specific movement steps, arm gestures, and footwork patterns performed by the Chennu and Koraga characters during house visits?",
+      "source": "https://en.wikipedia.org/wiki/Chennu_Nalike",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technical details are completely absent from text sources, preventing interactive teaching module construction."
+    },
+    {
+      "domain": "research",
+      "id": "24f1beb22276642e",
+      "next_evidence": "Ethnomusicological field survey or oral history interviews with Mera community musicians.",
+      "question": "What specific musical instruments accompany the singing of Paddanas during Chennu Nalike?",
+      "source": "https://en.wikipedia.org/wiki/Chennu_Nalike",
+      "status": "candidate_unreviewed",
+      "why_needed": "The text states men and women help in background music, but does not identify the instruments used."
+    }
+  ],
+  "research_file": "research_results/chennu-nalike.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +118,8 @@
   "slug": "chennu-nalike",
   "sources": [
     "https://en.wikipedia.org/wiki/Chennu_Nalike",
-    "https://en.wikipedia.org/wiki/Buta_Kola"
+    "https://www.wikidata.org/wiki/Q31829923"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

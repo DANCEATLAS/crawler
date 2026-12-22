@@ -1,0 +1,193 @@
+{
+ "slug": "huaconada",
+ "version": 4,
+ "fingerprint": "c296db6446d81c17",
+ "asked_at": "2026-12-22T20:06:00Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Huaconada",
+   "kind": "encyclopedia",
+   "chars": 1026
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Huaconada",
+   "kind": "encyclopedia",
+   "chars": 1849
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Huaconada",
+   "kind": "encyclopedia",
+   "chars": 1745
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00390",
+   "kind": "register",
+   "chars": 1470
+  },
+  {
+   "url": "http://revistas.pucp.edu.pe/index.php/anthropologica/article/view/1600",
+   "kind": "study",
+   "chars": 1209,
+   "index": "doaj",
+   "title": "Apuntes histórico-arqueológicos en torno a la danza del Huacón"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Huaconada is a ritual dance performed in the village of Mito in the province of Concepción in the central Peruvian Andes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huaconada",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00390",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Huaconada is a ritual dance performed in the village of Mito in the province of Concepción in the central Peruvian Andes.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "On the first three days of every January, masked men known as huacones perform a choreographed series of dances in the center of the village.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huaconada",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00390",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "Every year, on the first three days of January, masked men known as ''huacones'' perform a choreographed series of dances in the centre of the town.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A small indigenous drum called the tinya beats out time to which the dance is performed.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huaconada",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00390",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "An orchestra plays different rhythms, beating out time on a small indigenous drum called a ''tinya.''"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "La huaconada es una danza ritual Huanca que se representa en el pueblo de Mito, provincia de Concepción.",
+   "stands_on": "https://es.wikipedia.org/wiki/Huaconada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Los más jóvenes se mueven limitados alrededor de los ancianos que sí pueden danzar con libertad e incluso están facultados para improvisar pasos.",
+   "stands_on": "https://es.wikipedia.org/wiki/Huaconada",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00390",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "During Huaconada, the modern ''huacones'' dance circumscribed steps around the elders, who have greater freedom to dance improvised movements because of their seniority."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "La huaconada est une danse rituelle péruvienne de l’époque préhispanique originaire du village de Mito.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Huaconada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Les trois premiers jours de janvier ce conseil obtient le pouvoir absolu dans le village.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Huaconada",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Every year, on the first three days of January, masked men known as huacones perform a choreographed series of dances in the centre of the town.",
+   "stands_on": "https://ich.unesco.org/en/RL/00390",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Huaconada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "On the first three days of every January, masked men known as \"huacones\" perform a choreographed series of dances in the center of the village.",
+     "in_the_same_words": true
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 11,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 12,
+  "same": 5,
+  "otherwise": 0,
+  "part": 6,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 3
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Huaconada",
+   "quote": "La huaconada es una danza ritual Huanca que se representa en el pueblo de Mito, provincia de Concepción, región Junín, situada en la cordillera andina central del Perú.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Huaconada",
+   "quote": "Todo ocurre mientras una orquesta es dirigida por el compás de la tinya, un tambor indígena.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Huaconada",
+   "quote": "Huaconada (Spanish pronunciation: [wakoˈnaða]) is a ritual dance performed in the village of Mito in the province of Concepción in the central Peruvian Andes.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://ich.unesco.org/en/RL/00390",
+   "quote": "Huaconada is a ritual dance performed in the village of Mito in the province of Concepción in the central Peruvian Andes.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Huaconada",
+   "quote": "Huaconada (Spanish pronunciation: [wakoˈnaða]) is a ritual dance performed in the village of Mito in the province of Concepción in the central Peruvian Andes.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://ich.unesco.org/en/RL/00390",
+   "quote": "Huaconada is a ritual dance performed in the village of Mito in the province of Concepción in the central Peruvian Andes.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

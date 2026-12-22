@@ -1,6 +1,6 @@
 # Maypole dance — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.65 · 7/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.65 · 7/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -75,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.
 NARRATION: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,10 +116,10 @@ NARRATION: Step 1: Face along the circle path with left shoulder toward the cent
 NARRATION: Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.
 NARRATION: Footwork from the sources: Single touch-step: touch toe lightly forward on count 1, step forward on count 2; alternating sides
 NARRATION: Drill: Stand facing tangential to circle with left shoulder to center.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward onto the left foot on count 2.
@@ -127,7 +127,7 @@ NARRATION: Step 4: Repeat single touch step with opposite footwork continuously 
 NARRATION: Drill: Grasp streamer end securely with left hand at waist height.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,13 +140,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Tether tangling caused by uneven stepping speed or changing circle radius abruptly.
+NARRATION: Teachers of this dance warn against: dancers making a mix-up in the pattern
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -177,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +189,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.
 NARRATION: Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.
 NARRATION: Drill: Practice light left toe-touch forward on count 1 with upper body turn.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward onto the left foot on count 2.
@@ -202,7 +203,7 @@ NARRATION: Drill: Step left foot forward on count 2.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +216,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Tether tangling caused by uneven stepping speed or changing circle radius abruptly.
+NARRATION: Teachers of this dance warn against: dancers making a mix-up in the pattern
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation around a tall wooden central pole, moving along concentric circular paths
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -252,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,10 +265,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step forward onto the left foot on count 2.
 NARRATION: Step 2: Repeat single touch step with opposite footwork continuously along the strain.
 NARRATION: Drill: Divide circle into alternating inner and outer passing lanes.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Single Touch Step: A rhythmic forward step preceded by a light toe-touch with slight body rotation outward.
@@ -275,7 +277,7 @@ NARRATION: Drill: Execute touch-steps while weaving in and out around oncoming d
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,13 +290,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Tether tangling caused by uneven stepping speed or changing circle radius abruptly.
+NARRATION: Teachers of this dance warn against: dancers making a mix-up in the pattern
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation around a tall wooden central pole, moving along concentric circular paths
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -333,9 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: even numbers go in odd numbers go out; concentration is important; cooperate with your partner
+Common mistakes the studied teachers name: dancers making a mix-up in the pattern
 
 Sources (7): https://en.wikipedia.org/wiki/Maypole; https://www.wikidata.org/wiki/Q76574; https://fr.wikipedia.org/wiki/Arbre_de_mai; https://de.wikipedia.org/wiki/Maibaum; https://it.wikipedia.org/wiki/Albero_di_maggio; https://archive.org/details/simplemaypoledan00will; https://archive.org/details/NPTG19281006

@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "jig-ireland",
  "name": "Jig",
- "on_the_starting_line": true,
+ "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
@@ -34,7 +34,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A driving, rolling rhythm created by constant eighth-note triplets. The melody is typically bright and fast-paced, often played on a fiddle or flute with sharp ornamentation.",
+   "value": "A driving, rolling triple-feel rhythm dominated by eighth-note runs. The sound is characterized by the bright, percussive attack of the fiddle or the sharp rhythmic punctuation of hard shoes in treble versions.",
    "witnesses": [
     "the dance's research"
    ]
@@ -66,7 +66,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Three eighth notes per beat (DA-da-da DA-da-da)",
+   "value": "Three eighth notes twice per bar (double jig)",
    "witnesses": [
     "the dance's research"
    ]
@@ -87,9 +87,8 @@
    "value": [
     "Fiddle",
     "Pipe and tabor",
-    "Flute",
     "Melodeon",
-    "Accordion"
+    "Banjo"
    ],
    "witnesses": [
     "the dance's research"
@@ -98,7 +97,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Often instrumental; historically accompanied by song in theatrical 'farce' jigs",
+   "value": "Historically included song-drama; modern is primarily instrumental",
    "witnesses": [
     "the dance's research"
    ]
@@ -169,5 +168,5 @@
   "the_tradition_is_named": "Ireland, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-22"
 }

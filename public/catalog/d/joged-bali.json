@@ -460,7 +460,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -468,16 +468,67 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "UPRwBbIPXcI",
+   "url": "https://www.youtube.com/watch?v=UPRwBbIPXcI",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "indoor stage with dark backdrop, artificial green foliage, potted palm plants, and a rustic wooden door panel center-back",
+    "dancers": "four young women",
+    "formation_and_space": "horizontal line or staggered group formation facing forward, moving side-to-side and turning in place",
+    "posture": "upright torso with slightly bent knees and wide stance on balls of feet",
+    "footwork": "small stepping and shifting weight side-to-side, tapping heels or lifting feet slightly in sync with the rhythm; precise footwork details cannot be fully seen due to long skirts and resolution",
+    "arms_and_hands": "arms held out at various levels with wrists bent and fingers fluttering or posed in mudra-like positions; holding and manipulating long green scarves (selendang) draped over shoulders and arms",
+    "hips_and_torso": "subtle hip sways and torso shifts from side to side in coordination with the stepping",
+    "partnering": "none",
+    "levels_jumps_turns": "occasional kneeling on one knee and turning in place",
+    "costume_and_props": "dark patterned batik skirts, black tops with gold embroidered bodice pieces, ornate gold headpieces, flowers in hair, and long green scarves (selendang); all dancers wear patterned face masks",
+    "cannot_infer": "exact footwork timing and intricate weight shifts are obscured by dark stage lighting and long costumes; facial expressions are hidden by face masks",
+    "music_heard": {
+     "instruments": [
+      "gamelan percussion ensemble",
+      "drums",
+      "gongs"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 20,
+      "end_s": 26,
+      "what": "dancers sway side to side while extending their arms wide and waving the long green scarves held in their hands"
+     },
+     {
+      "start_s": 127,
+      "end_s": 133,
+      "what": "dancers lower themselves into a single-knee kneel while holding arms out with bent wrists and posed fingers"
+     },
+     {
+      "start_s": 211,
+      "end_s": 218,
+      "what": "group steps side to side with bent knees, undulating their bodies and flicking their scarves outward"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -487,6 +538,6 @@
   "polished": false,
   "file": "episodes/joged-bali.json"
  },
- "fingerprint": "ea4c05d8c262529c",
+ "fingerprint": "6b554df789357a52",
  "updated": "2026-12-22"
 }

@@ -231,7 +231,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -241,47 +241,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "poncho",
+     "second": "poncho"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "circular figures",
+     "second": "circular paths"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "without physical touch",
+     "second": "No body contact"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "Upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "white handkerchief overhead",
+     "second": "white handkerchiefs overhead"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "stepping matching the rhythm",
+     "second": "Rhythmic stepping and tapping on the beat"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -331,14 +355,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 10,
+   "read": 1,
+   "not_compared": 3,
    "one": 3
   }
  },
  "more": "d/cueca.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

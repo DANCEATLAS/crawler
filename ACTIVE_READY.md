@@ -2,7 +2,7 @@
 
 _Measured 2026-12-22 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
 
-## 199 profiles are active-ready
+## 210 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -12,38 +12,38 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,857 |
-| Researched from sources (in the atlas) | 1,653 |
-| Published (passed every gate) | 1,469 |
-| **Active-ready** | **199** |
-| One item short | 158 |
-| Two items short | 138 |
-| Three to five short | 294 |
-| Story-ready, teaching withheld (sacred or restricted) | 330 |
+| In the atlas | 1,875 |
+| Researched from sources (in the atlas) | 1,697 |
+| Published (passed every gate) | 1,508 |
+| **Active-ready** | **210** |
+| One item short | 165 |
+| Two items short | 145 |
+| Three to five short | 290 |
+| Story-ready, teaching withheld (sacred or restricted) | 345 |
 
-Video studied so far: 1,141 lessons, 1,020 performances.
+Video studied so far: 1,169 lessons, 1,060 performances.
 
-Pace over the last two weeks: +26 active-ready a week.
-Pace over the last two weeks: +224 published a week.
+Pace over the last two weeks: +32 active-ready a week.
+Pace over the last two weeks: +243 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 559 |
-| a lesson the machine studied, with timestamps | 490 |
-| what to avoid: common mistakes or safety | 305 |
-| a licensed picture or licensed footage | 272 |
-| ordered basic steps or a lesson ladder | 248 |
+| the steps with their counts | 567 |
+| a lesson the machine studied, with timestamps | 498 |
+| what to avoid: common mistakes or safety | 309 |
+| a licensed picture or licensed footage | 273 |
+| ordered basic steps or a lesson ladder | 250 |
 | a hero video that passed the vision check | 200 |
-| two or more signature moves | 164 |
-| posture | 134 |
-| arms and hands | 125 |
-| origins, meaning and occasions, dress and setting — written from sources | 114 |
+| two or more signature moves | 163 |
+| posture | 130 |
+| arms and hands | 119 |
+| origins, meaning and occasions, dress and setting — written from sources | 111 |
 | tempo, meter or the teacher's count | 105 |
 | the instruments and what the music sounds like | 88 |
-| formation and use of space | 60 |
-| known to be living, revived or historical | 5 |
+| formation and use of space | 56 |
+| known to be living, revived or historical | 3 |
 
 ## Closest to the line
 
@@ -63,6 +63,7 @@ Pace over the last two weeks: +224 published a week.
 - **Bihu** — needs: a hero video that passed the vision check
 - **Black Bottom (dance)** — needs: a lesson the machine studied, with timestamps
 - **Bomba** — needs: a hero video that passed the vision check
+- **Bon Odori** — needs: what to avoid: common mistakes or safety
 - **Boogaloo** — needs: a hero video that passed the vision check
 - **Bossa Nova** — needs: a hero video that passed the vision check
 - **Branle** — needs: a hero video that passed the vision check
@@ -83,7 +84,6 @@ Pace over the last two weeks: +224 published a week.
 - **Classical Ballet** — needs: the steps with their counts
 - **Classical Persian Dance** — needs: a licensed picture or licensed footage
 - **Conga line** — needs: a lesson the machine studied, with timestamps
-- **Contact Improvisation** — needs: the steps with their counts
 - **Contradanza** — needs: what to avoid: common mistakes or safety
 - **Corridinho** — needs: the steps with their counts
 - **Cotillion** — needs: what to avoid: common mistakes or safety

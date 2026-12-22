@@ -1,0 +1,417 @@
+{
+ "slug": "mak-yong-malaysia",
+ "name": "Mak Yong",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T17:12:22Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative, respectful traditional master steeped in rural Kelantanese heritage.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Mak Yong",
+   "Makyung",
+   "Mak yung",
+   "Mak Yong theatre",
+   "Menghadap Rebab"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Mak Yong",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Spirit Fiddle of Kelantan",
+     "This is Mak Yong. Pre-Islamic (800+ years old)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (7-qTuyYYUX4)",
+     "Title card: Mak Yong · Malaysia · Pre-Islamic (800+ years old)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Mak Yong is believed to have originated in the Pattani Kingdom (now in southern Thailand) over 800 years ago.",
+     "According to folk legends, the dance was created by a rice spirit named Mak Hiang or the deity Semar.",
+     "It was brought to Kelantan over 200 years ago and later spread to Kedah and the Riau Islands of Indonesia."
+    ],
+    "on_screen": [
+     "Map: Malaysia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historical occasions for staging Mak Yong include post-harvest celebrations, state independence events, royal birthdays, weddings, and artist graduation rites.",
+     "Beyond social drama, sacred healing performances called mak yong mak puteri incorporate shamanistic trance dancing (main puteri), spirit possession, and ceremonial feasting to realign human biorhythms and treat severe spiritual or physical ailments.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performances open with an offering ceremony called semah kampung, followed by the opening movement Menghadap Rebab.",
+     "Most roles—including royal men, queens, and court maidens—are danced by women using delicate physical gestures, refined postures, and gentle mannerisms, while male actors perform exclusively as clowns.",
+     "The lead performer, Pak Yong, dresses as a monarch and directs the story alongside improvised dialogues and acts.",
+     "Watch for Mengadap Rebab."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (7-qTuyYYUX4)",
+     "Captions name each signature move as it appears",
+     "Formation: Open rectangular platform with central solos and semicircular group arrangements"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The Mak Yong musical repertoire is unique to the Kelantan-Pattani region.",
+     "The lead instrument is the rebab, a three-stringed spiked lute that provides the melodic core and leads the ensemble.",
+     "Listen for the Rebab (three-stringed spiked lute), Gendang (double-headed drums), Tetawak (pair of gongs), Serunai (flute/oboe).",
+     "The pulse is 4/4 at about 75 beats a minute.",
+     "A resonant three-stringed bowed rebab leads long undulating vocal lines, punctuated by deep gong beats and dynamic double-headed drum patterns."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Cyclic gong syncopation supported by interlocking double-headed drum strokes and bowed rebab phrasing"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Mak Yong is traditionally performed on open-air elevated wooden platforms.",
+     "Performers wear traditional Malay royal garments featuring bright fabrics, elaborate headpieces, and decorative chest ornamentation, leaving the head and arms uncovered in classical village presentations.",
+     "In certain regional variants or specific secondary roles, masks are worn, though most characters rely on expressive facial movements, refined makeup, and body language."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The late Cik Ning was recognized as one of the preeminent master practitioners of Mak Yong during the 1980s.",
+     "In the 1920s, Prince Long Abdul Ghaffar played a crucial role in standardizing female-led court performances at Kampung Temenggung.",
+     "Seven distinct regional styles of Mak Yong exist across Southeast Asia: Makyong Pattani (southern Thailand), Makyong Kelantan (northeastern Malaysia), Makyong Kedah (northwestern Malaysia), Makyong Laut (Perlis and Satun), Makyong Riau (Riau Islands, Indonesia), Makyong Medan (North Sumatra), and Makyong Kalimantan (Borneo).",
+     "Mak Yong represents an ancient animist folk theatre lineage of the Pattani-Kelantan area."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Mak Yong is sibling of Menora: Shares dance-theatre elements and geographical origins in the Pattani-Kelantan border region.",
+     "Mak Yong is shares music of Main Puteri: Intertwined ritual healing form using spirit possession and shared musical structures."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Sacred Mak Yong performances (mak yong mak puteri) involve animist rituals, shamanism, spirit possession, and trance. Outsiders should respect ritual offerings (semah kampung) and avoid disturbing healing ceremonies."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how ancient animist rituals, courtly female dancers, and a sacred three-stringed lute preserved Mak Yong across eight centuries.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 75,
+  "meter": "4/4",
+  "rhythm_pattern": "Cyclic gong syncopation supported by interlocking double-headed drum strokes and bowed rebab phrasing",
+  "instruments": [
+   "Rebab (three-stringed spiked lute)",
+   "Gendang (double-headed drums)",
+   "Tetawak (pair of gongs)",
+   "Serunai (flute/oboe)",
+   "Keduk drums",
+   "Kesi (cymbals)"
+  ],
+  "vocal_style": "High-pitched solo narrative chant complemented by collective response from the Jong Dongdang chorus",
+  "musical_form": "Introductory spiritual invocation followed by narrative verse-chorus exchanges and dramatic improvisation",
+  "mood": [
+   "Mystical",
+   "Hypnotic",
+   "Refined",
+   "Melancholic",
+   "Ritualistic"
+  ],
+  "sound_description": "A resonant three-stringed bowed rebab leads long undulating vocal lines, punctuated by deep gong beats and dynamic double-headed drum patterns.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Mak Yong (Malaysia). Meter 4/4. Tempo about 75 bpm. Rhythm pattern: Cyclic gong syncopation supported by interlocking double-headed drum strokes and bowed rebab phrasing. Instruments: Rebab (three-stringed spiked lute), Gendang (double-headed drums), Tetawak (pair of gongs), Serunai (flute/oboe), Keduk drums, Kesi (cymbals). Vocal style: High-pitched solo narrative chant complemented by collective response from the Jong Dongdang chorus. Form: Introductory spiritual invocation followed by narrative verse-chorus exchanges and dramatic improvisation. Mood: Mystical, Hypnotic, Refined, Melancholic, Ritualistic. It should sound like this: A resonant three-stringed bowed rebab leads long undulating vocal lines, punctuated by deep gong beats and dynamic double-headed drum patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 52
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 75
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "7-qTuyYYUX4",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Mak Yong is traditionally performed on open-air elevated wooden platforms. Performers wear traditional Malay royal garments featuring bright fabrics, elaborate headpieces, and decorative chest ornamentation, leaving the head and arms uncovered in classical village presentations. In certain regional variants or specific secondary roles, masks are worn, though most characters rely on expressive facial movements, refined makeup, and body language.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWayang_Wong_Bharata_Pandawa.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Wayang_Wong_Bharata_Pandawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Wayang_Wong_Bharata_Pandawa.jpg/1280px-Wayang_Wong_Bharata_Pandawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWayang_Wong_Bharata_Pandawa.jpg",
+    "description": "Wayang Wong (Wayang Orang) Javanese dance performance in Wayang Orang Bharata Theatre, Senen, Jakarta. Depicting the character Pandawa Lima with their guard in left, and Sri Kresna in the right."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tari_Saman_di_TMII.jpg/1280px-Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Herusutimbul / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Saman_di_TMII.jpg",
+    "description": "Tari Saman yg merupakan Tari dari daerah Aceh diperagakan pelajar Jakarta dalam peringatan Ulang tahun TMII"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Ornate golden crowns and traditional royal shoulder garments",
+   "The carved head and wooden body of the three-stringed rebab",
+   "Smoldering incense baskets used during stage offerings"
+  ],
+  "costume_notes": "Mak Yong is traditionally performed on open-air elevated wooden platforms. Performers wear traditional Malay royal garments featuring bright fabrics, elaborate headpieces, and decorative chest ornamentation, leaving the head and arms uncovered in classical village presentations. In certain regional variants or specific secondary roles, masks are worn, though most characters rely on expressive facial movements, refined makeup, and body language.",
+  "setting_notes": "Historical occasions for staging Mak Yong include post-harvest celebrations, state independence events, royal birthdays, weddings, and artist graduation rites. Beyond social drama, sacred healing performances called mak yong mak puteri incorporate shamanistic trance dancing (main puteri), spirit possession, and ceremonial feasting to realign human biorhythms and treat severe spiritual or physical ailments.",
+  "map": {
+   "country": "Malaysia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "111 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 111,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "uno dos",
+   "deong-ttakki-deongtta-eolssu",
+   "one two three",
+   "satu dua tiga empat",
+   "patia",
+   "lua pati",
+   "le manu",
+   "turn to your right side",
+   "you have to smile",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mak_yong",
+  "https://www.wikidata.org/wiki/Q1901441",
+  "https://es.wikipedia.org/wiki/Mak_Yong",
+  "https://fr.wikipedia.org/wiki/Mak_Yong",
+  "https://pt.wikipedia.org/wiki/Mak_Yong",
+  "https://ich.unesco.org/en/RL/02432"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "47ec0ee7b8da11f83d3da71672fe1c8077f15ece5299052318c7f82012f54245",
+ "hero_checked": "pass"
+}

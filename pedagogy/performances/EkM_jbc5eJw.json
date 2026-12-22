@@ -1,0 +1,61 @@
+{
+ "youtube_id": "EkM_jbc5eJw",
+ "slug": "teskoto",
+ "dance": "Teskoto",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:18:31Z",
+ "url": "https://www.youtube.com/watch?v=EkM_jbc5eJw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large, professional stage with a dark background and a seated orchestra in the back.",
+  "dancers": "A group of 12 men, all dressed in traditional attire.",
+  "formation_and_space": "The dancers form a long, single-file line that eventually curves into a large circle.",
+  "posture": "The dancers maintain an upright, proud posture with their torsos held straight.",
+  "footwork": "The footwork is deliberate and rhythmic, involving a series of steps, hops, and lifts. The dancers often lift one leg high while balancing on the other, with the steps landing precisely on the beat.",
+  "arms_and_hands": "The dancers hold hands, creating a chain. Some dancers hold a small red cloth in one hand, which they wave rhythmically.",
+  "hips_and_torso": "The torso remains relatively still, with the focus on the leg movements and the overall coordination of the group.",
+  "partnering": "The dancers are connected by holding hands, moving as a single, cohesive unit.",
+  "levels_jumps_turns": "The dance involves significant changes in levels, with the dancers frequently squatting low and then rising back up. There are no jumps or complex turns.",
+  "costume_and_props": "The dancers wear white shirts with red embroidery, dark vests, white trousers, and traditional footwear. Some hold a small red cloth.",
+  "cannot_infer": "The low-resolution video makes it difficult to see the precise footwork and weight transfer.",
+  "music_heard": {
+   "instruments": [
+    "tapan (large drum)",
+    "zurna (wind instrument)"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 103,
+    "end_s": 115,
+    "what": "The dancers, in a circle, perform a sequence of high leg lifts while holding hands."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Tanec ensemble performing the traditional Macedonian men's line dance Teškoto.",
+    "why": "The video features the Tanec ensemble performing the signature choreography of Teškoto, matching the described music, attire, and characteristic slow-to-fast progression.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

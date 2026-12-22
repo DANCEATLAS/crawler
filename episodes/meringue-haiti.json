@@ -1,0 +1,826 @@
+{
+ "slug": "meringue-haiti",
+ "name": "Haitian Meringue",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T17:19:17Z",
+ "qc_score": 9.15,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Haitian social dancer and music historian, welcoming and precise, emphasizing poise, light feet, and cultural dignity.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Haitian Meringue",
+   "Mereng",
+   "Méringue lente",
+   "Méringue de salon"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Haitian Meringue",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Sweet Lilt of the Gouyad",
+     "This is Haitian Meringue. 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (8sFkZ3ooabM)",
+     "Title card: Haitian Meringue · Haiti · 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Méringue developed from the creolization of the European contredanse on the island of Hispaniola, shaped by African musical and dance traditions.",
+     "Enslaved Africans brought dances such as the calinda, introducing drums, antiphonal call-and-response singing, and adaptations of colonial elite dance steps.",
+     "Around the era of the Haitian Revolution, the carabinier combined European dance forms with Kongo rhythmic influences, emerging out of a section of the kontradans and evolving toward the méringue."
+    ],
+    "on_screen": [
+     "Map: Haiti · Caribbean",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Méringue has served as a primary national symbol for Haiti, claimed equally by elite classes and proletarian communities.",
+     "In formal settings, it embodied patriotic and cultural pride, with pieces composed for national ceremonies or dedicated to notable individuals.",
+     "During Port-au-Prince Carnival, proletarian audiences used the méringue as a vehicle for public criticism and political satire.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is executed with graceful, fluid shifts of body weight between the feet, creating a light, continuous glide across the floor.",
+     "Integral to the style is an accentuation of the pelvis through a gentle rolling of the hips.",
+     "In Haitian Creole, this rolling hip movement is termed gouyad or mabouya (named after the island's large lizard).",
+     "Watch for Gouyad, Quintolet weight shift."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (8sFkZ3ooabM)",
+     "Captions name each signature move as it appears",
+     "Formation: Partner couple dancing travelling counter-clockwise around the room in salons, or processional mass movement in carnival spaces."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Haitian méringue is a string-based and brass-supported genre, distinct from the accordion-centered Dominican merengue.",
+     "The orchestration relies on guitar, piano, lute, and horn sections featuring saxophones, trumpets, flutes, and clarinets, supported by light acoustic percussion.",
+     "Listen for the Guitar, Piano, Lute, Trumpet.",
+     "The pulse is 2/4 at about 98 beats a minute.",
+     "An elegant acoustic texture led by sweeping piano arpeggios, warm brass countermelodies, and acoustic strumming. The signature quintolet rhythm ripples through woodwinds and horns, answered by sustained melodic phrases enriched with wide vibrato and punctuated by light skin percussion."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Choucoune (Ti Zwazo) — Michel Mauléart Monton / Oswald Durand; Maria — Occide Jeanty / Musique du Palais; La Dangereuse — Ludovic Lamothe",
+     "Waveform or rhythm-pattern graphic: Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance developed across two contrasting social settings: indoor salons and outdoor carnival parades.",
+     "In salons, ballrooms, and official state functions—such as performances by the Musique du Palais—couples danced in formal evening wear.",
+     "In working-class urban neighborhoods and carnival celebrations, the méringue was performed outdoors in the streets without need for sound systems, microphones, or formal theaters, accompanied by acoustic instruments and community participation."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Distinguished Haitian composers of the nineteenth and twentieth centuries composed classical méringues.",
+     "Ludovic Lamothe composed slower pieces such as 'La Dangereuse' and 'Nibo' for the Port-au-Prince carnivals, integrating Vodou rhythmic nuance into classical piano writing.",
+     "Variants reflect differing social settings rather than distant regional splits.",
+     "Méringue traces its roots to the French contredanse and the West African calinda brought by enslaved laborers to colonial Saint-Domingue."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Haitian Meringue is parent of Kontradans: Méringue animated the concluding movement of the Haitian kontradans.",
+     "Haitian Meringue is parent of Carabinier: A dance from the Haitian Revolution combining European forms with Kongo rhythm that evolved into méringue.",
+     "Haitian Meringue is parent of Calinda: African dance brought by enslaved people from which Haitian méringue derives.",
+     "Haitian Meringue is child of Compas: Modern Haitian popular dance music directly descended from traditional méringue."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Begin with feet in a relaxed parallel stance, maintaining upright spine and soft knees",
+     "Shift body weight gracefully from the right foot to the left foot, keeping movement continuous and light",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Haitian musicians and dancers turned the French contredanse and sacred Kongo drumming into the sweet, gliding defiance of the national méringue.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the gentle continuous weight shift and posture",
+   "level": "Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the gentle continuous weight shift and posture.",
+      "Level: Foundations. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Haitian social dancer and music historian, welcoming and precise, emphasizing poise, light feet, and cultural dignity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, relaxed posture inherited from salon contredanse, with lifted chest and soft knee joints to facilitate smooth balance.",
+      "Standard salon partner hold, or gentle open framing during informal social dancing; arms remain stable while hips move.",
+      "Subtle, rolling figure-eight or circular rotation of the hips termed gouyad (or mabouya), kept soft and continuous without rigid isolations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 68 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Begin with feet in a relaxed parallel stance, maintaining upright spine and soft knees",
+      "Step 2: Shift body weight gracefully from the right foot to the left foot, keeping movement continuous and light",
+      "Footwork from the sources: Graceful, fluid shifts of body weight between feet, stepping lightly across the floor in synchronization with the five-pulse rhythm.",
+      "Drill: Stand parallel with soft knees, swaying side to side to count 1-2"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Engage a gentle, continuous rolling motion through the hips and pelvis (gouyad)",
+      "Step 4: Step laterally to the beat, matching the 'long-short-long-short-long' pattern of the quintolet",
+      "Drill: Practice transferring 100% weight smoothly without bobbing the head"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate light traveling steps across the floor on regular beats"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Exaggerated or sharp hip shaking; stiff knees that disrupt the uninterrupted, airy gliding quality of the footwork."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count. · For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count.",
+      "For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 98 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the gentle continuous weight shift and posture.",
+      "Méringue has served as a primary national symbol for Haiti, claimed equally by elite classes and proletarian communities.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Step to the quintolet syncopated pulse",
+   "level": "Rhythm Integration",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Step to the quintolet syncopated pulse.",
+      "Level: Rhythm Integration. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Haitian social dancer and music historian, welcoming and precise, emphasizing poise, light feet, and cultural dignity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, relaxed posture inherited from salon contredanse, with lifted chest and soft knee joints to facilitate smooth balance.",
+      "Standard salon partner hold, or gentle open framing during informal social dancing; arms remain stable while hips move.",
+      "Subtle, rolling figure-eight or circular rotation of the hips termed gouyad (or mabouya), kept soft and continuous without rigid isolations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 68 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Coordinate foot placement with subtle weight transfer to maintain uninterrupted gliding flow",
+      "Drill: Clap the 'dak-ta-dak-ta-dak' pattern (long-short-long-short-long)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Gouyad: A continuous, gentle rolling rotation of the pelvis and hips performed during weight shifts.",
+      "Quintolet weight shift: Fluid weight transitions matching the uneven long-short-long-short-long subdivisions of the five-beat figure.",
+      "Drill: Step through the five-pulse subdivison within a single measure"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Alternate between steady walking and the syncopated quintolet footwork"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Exaggerated or sharp hip shaking; stiff knees that disrupt the uninterrupted, airy gliding quality of the footwork."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count. · For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count.",
+      "For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Partner couple dancing travelling counter-clockwise around the room in salons, or processional mass movement in carnival spaces."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 98 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Step to the quintolet syncopated pulse.",
+      "Distinguished Haitian composers of the nineteenth and twentieth centuries composed classical méringues.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Layer the circular rolling hip action over partner footwork",
+   "level": "The Gouyad",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Layer the circular rolling hip action over partner footwork.",
+      "Level: The Gouyad. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Haitian social dancer and music historian, welcoming and precise, emphasizing poise, light feet, and cultural dignity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, relaxed posture inherited from salon contredanse, with lifted chest and soft knee joints to facilitate smooth balance.",
+      "Standard salon partner hold, or gentle open framing during informal social dancing; arms remain stable while hips move.",
+      "Subtle, rolling figure-eight or circular rotation of the hips termed gouyad (or mabouya), kept soft and continuous without rigid isolations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 68 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step laterally to the beat, matching the 'long-short-long-short-long' pattern of the quintolet",
+      "Step 2: Coordinate foot placement with subtle weight transfer to maintain uninterrupted gliding flow",
+      "Drill: Isolate pelvic circles (gouyad / mabouya) while holding stationary balance"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Gouyad: A continuous, gentle rolling rotation of the pelvis and hips performed during weight shifts.",
+      "Quintolet weight shift: Fluid weight transitions matching the uneven long-short-long-short-long subdivisions of the five-beat figure.",
+      "Drill: Execute the gouyad while shifting weight from right to left foot"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Dance the full five-beat pattern with a partner in closed ballroom hold"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Exaggerated or sharp hip shaking; stiff knees that disrupt the uninterrupted, airy gliding quality of the footwork."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count. · For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the gentle gouyad pelvic rocking and ribcage shifts while seated upright in a sturdy chair, tapping toes to the five-beat quintolet count.",
+      "For children: 'The Mabouya Lizard Glide': children imagine moving like the graceful mabouya lizard, transferring weight without making a sound on the floor."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Partner couple dancing travelling counter-clockwise around the room in salons, or processional mass movement in carnival spaces."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 98 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Layer the circular rolling hip action over partner footwork.",
+      "Méringue traces its roots to the French contredanse and the West African calinda brought by enslaved laborers to colonial Saint-Domingue.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 98,
+  "meter": "2/4",
+  "rhythm_pattern": "Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse",
+  "instruments": [
+   "Guitar",
+   "Piano",
+   "Lute",
+   "Trumpet",
+   "Saxophone",
+   "Flute",
+   "Clarinet",
+   "Acoustic percussion"
+  ],
+  "vocal_style": "Poetic solo and antiphonal chorus singing in Haitian Creole or French, ranging from lyrical romanticism to biting carnival satire",
+  "musical_form": "Alternation of rhythmic quintolet motifs in brass/wind registers with sustained, heavily vibrated melodic phrases",
+  "mood": [
+   "Lyrical",
+   "Graceful",
+   "Satirical",
+   "Syncopated",
+   "Nostalgic"
+  ],
+  "sound_description": "An elegant acoustic texture led by sweeping piano arpeggios, warm brass countermelodies, and acoustic strumming. The signature quintolet rhythm ripples through woodwinds and horns, answered by sustained melodic phrases enriched with wide vibrato and punctuated by light skin percussion.",
+  "listen_before_composing": [
+   "Choucoune (Ti Zwazo) — Michel Mauléart Monton / Oswald Durand",
+   "Maria — Occide Jeanty / Musique du Palais",
+   "La Dangereuse — Ludovic Lamothe",
+   "Nibo — Ludovic Lamothe",
+   "Méringue populaire — Justin Elie",
+   "Zizipan — Occide Jeanty"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Haitian Meringue (Haiti). Meter 2/4. Tempo about 98 bpm. Rhythm pattern: Quintolet (cinquillo) five-beat figure (dak-ta-dak-ta-dak) alternating with steady underlying pulse. Instruments: Guitar, Piano, Lute, Trumpet, Saxophone, Flute, Clarinet, Acoustic percussion. Vocal style: Poetic solo and antiphonal chorus singing in Haitian Creole or French, ranging from lyrical romanticism to biting carnival satire. Form: Alternation of rhythmic quintolet motifs in brass/wind registers with sustained, heavily vibrated melodic phrases. Mood: Lyrical, Graceful, Satirical, Syncopated, Nostalgic. It should sound like this: An elegant acoustic texture led by sweeping piano arpeggios, warm brass countermelodies, and acoustic strumming. The signature quintolet rhythm ripples through woodwinds and horns, answered by sustained melodic phrases enriched with wide vibrato and punctuated by light skin percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 68
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 98
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "8sFkZ3ooabM",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dance developed across two contrasting social settings: indoor salons and outdoor carnival parades. In salons, ballrooms, and official state functions—such as performances by the Musique du Palais—couples danced in formal evening wear. In working-class urban neighborhoods and carnival celebrations, the méringue was performed outdoors in the streets without need for sound systems, microphones, or formal theaters, accompanied by acoustic instruments and community participation.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Close-up of polished shoes shifting weight effortlessly on wooden floorboards",
+   "A piano keyboard sounding Lamothe's gentle five-pulse rhythm",
+   "Brass horn sections alternating motifs under bright Caribbean sunlight",
+   "The graceful, fluid circular motion of dancers' hips in slow motion"
+  ],
+  "costume_notes": "The dance developed across two contrasting social settings: indoor salons and outdoor carnival parades. In salons, ballrooms, and official state functions—such as performances by the Musique du Palais—couples danced in formal evening wear. In working-class urban neighborhoods and carnival celebrations, the méringue was performed outdoors in the streets without need for sound systems, microphones, or formal theaters, accompanied by acoustic instruments and community participation.",
+  "setting_notes": "Méringue has served as a primary national symbol for Haiti, claimed equally by elite classes and proletarian communities. In formal settings, it embodied patriotic and cultural pride, with pieces composed for national ceremonies or dedicated to notable individuals. During Port-au-Prince Carnival, proletarian audiences used the méringue as a vehicle for public criticism and political satire. These carnival méringues featured sharp, formulaic insults directed against political elites and unpopular figures in power, functioning similarly to calypso picong.",
+  "map": {
+   "country": "Haiti",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "42 tutorial(s) of the latin-caribbean family studied",
+  "videos_studied": 42,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 2"
+  ],
+  "cues": [
+   "let it go",
+   "open lunge",
+   "simple turn",
+   "illusion",
+   "keep the connection with the foot",
+   "transfer the weight",
+   "lead with upper body",
+   "left right left",
+   "right left right",
+   "shift your weight",
+   "hands above the waist",
+   "one two three tap five six seven tap"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "slow_practice",
+   "full_demo",
+   "follow_along",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/M%C3%A9ringue",
+  "https://www.wikidata.org/wiki/Q3333303",
+  "https://fr.wikipedia.org/wiki/Méringue",
+  "https://es.wikipedia.org/wiki/Méringue"
+ ],
+ "claims_verified": 9,
+ "claims": 11,
+ "polished": false,
+ "input_fingerprint": "767daa0d8948c152cb22ed954d7a143ae37bff79f03b885f8e986b65d900945b",
+ "hero_checked": "pass"
+}

@@ -2,7 +2,7 @@
  "slug": "butoh",
  "name": "Butoh",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
+ "built_at": "2026-12-22T19:51:42Z",
  "researched_at": "2026-12-03T12:35:57Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -308,16 +308,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: 背中にクボミができ (creating a hollow in the back)",
+      "Teachers of this dance warn against: 膝がマッスクナな状態では滑れない (knees straight cannot slide)"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -450,16 +450,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: 背中にクボミができ (creating a hollow in the back)",
+      "Teachers of this dance warn against: 膝がマッスクナな状態では滑れない (knees straight cannot slide)"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -592,16 +592,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: 背中にクボミができ (creating a hollow in the back)",
+      "Teachers of this dance warn against: 膝がマッスクナな状態では滑れない (knees straight cannot slide)"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -819,29 +819,32 @@
   ]
  },
  "teaching_formula": {
-  "source": "4 tutorial(s) of this dance studied",
-  "videos_studied": 4,
+  "source": "5 tutorial(s) of this dance studied",
+  "videos_studied": 5,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, side",
+   "views used by most teachers: front, side, back",
    "tempo progression: slow → full"
   ],
   "cues": [
+   "shisei",
+   "ayumi",
+   "sokuashi",
+   "sumi-tori",
+   "tomari",
    "very very slow movement",
    "shift it over to your whole body",
    "let gravity do a lot of the work",
    "become that water",
    "what does it feel like",
    "neutral face",
-   "gradual face",
-   "silent scream",
-   "hand face",
-   "subtle movement",
-   "wild tongue",
-   "crossed eye"
+   "gradual face"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "背中にクボミができ (creating a hollow in the back)",
+   "膝がマッスクナな状態では滑れない (knees straight cannot slide)"
+  ],
   "segment_order": [
    "intro",
    "breakdown",
@@ -850,6 +853,36 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Shisei",
+    "counts": "",
+    "description": "Posture setup with aligned shoulders and hips."
+   },
+   {
+    "name": "Ayumi",
+    "counts": "",
+    "description": "Sliding walk maintaining posture."
+   },
+   {
+    "name": "Sokuashi",
+    "counts": "",
+    "description": "Neutral foot position with parallel feet."
+   },
+   {
+    "name": "Sumi-tori",
+    "counts": "",
+    "description": "Corner turning technique."
+   },
+   {
+    "name": "Idokoro-mawari",
+    "counts": "",
+    "description": "Turning without changing foot position."
+   },
+   {
+    "name": "Kake-mawari",
+    "counts": "",
+    "description": "Wrapping turn around a fixed axis."
+   },
    {
     "name": "Grave",
     "counts": "",
@@ -869,36 +902,6 @@
     "name": "Shock",
     "counts": "",
     "description": "A sudden, sharp movement."
-   },
-   {
-    "name": "Pulse",
-    "counts": "",
-    "description": "A rhythmic, internal movement often induced by rapid breathing."
-   },
-   {
-    "name": "Joint Spring",
-    "counts": "",
-    "description": "A movement that utilizes gravity and subtle spring in the joints."
-   },
-   {
-    "name": "qualities of air",
-    "counts": "improvisational",
-    "description": "Light, airy movements inspired by wind and breath"
-   },
-   {
-    "name": "qualities of water",
-    "counts": "improvisational",
-    "description": "Fluid, continuous movements inspired by being inside a pool of water"
-   },
-   {
-    "name": "qualities of fire",
-    "counts": "improvisational",
-    "description": "Energetic, dynamic movements inspired by fire"
-   },
-   {
-    "name": "qualities of earth",
-    "counts": "improvisational",
-    "description": "Grounded, hard movements with stillness inspired by earth"
    }
   ]
  },
@@ -909,8 +912,7 @@
   "a verified recording to listen to",
   "the hero video's vision check",
   "the music & instruments section",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Butoh",
@@ -923,6 +925,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d6d7433c85300331158456db1d0bcb8ab75aa7d1de44b7b15c187a580fbcc226",
+ "input_fingerprint": "3b558d6a381f81dcf1c6db491f411b9b173ea1de9ff308b029a5224e0fefbaf7",
  "hero_checked": null
 }

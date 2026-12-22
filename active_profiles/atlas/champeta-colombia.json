@@ -1,0 +1,180 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "danced as a pair or alone",
+      "hips_and_torso": "erotic, agitated, and sensual movements",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "danced as a pair or also alone",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A named dance figure in champeta.",
+          "name": "Cama"
+        },
+        {
+          "description": "A named dance figure in champeta.",
+          "name": "Sacerdote"
+        },
+        {
+          "description": "A named dance figure in champeta.",
+          "name": "Caballito"
+        },
+        {
+          "description": "A named dance figure in champeta.",
+          "name": "Caracol"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "voice",
+        "percussion",
+        "electric guitar",
+        "bass",
+        "conga drums",
+        "synthesiser"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "energetic",
+        "sensual",
+        "rebellious"
+      ],
+      "musical_form": "divided into three sequential parts: introductory music, the chorus, and el Espeluque",
+      "reference_recordings": [
+        {
+          "artist": "Giblack",
+          "title": "El Avioncito"
+        },
+        {
+          "artist": "El Sayayin",
+          "title": "Paola"
+        }
+      ],
+      "rhythm_pattern": "marked by powerful repetitive rhythms and placas (interruptions counter to the rhythm)",
+      "sound_description": "The rhythmic base dominates over melodic and harmonic lines, featuring electric guitars, conga drums, and synthesisers with powerful repetitive rhythms and digital interruptions.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "popular language with lyrics challenging social and economic exclusion"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Cama",
+        "Sacerdote",
+        "Caballito",
+        "Caracol"
+      ],
+      "formation": "Danced as a pair or alone",
+      "level_notes": "not described in sources",
+      "rhythm": "Dominant rhythmic base divided into three sequential parts: introductory music, chorus, and el Espeluque"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "ec19f25f817f2ef878ebafdb2be3b6feba33aea8533ea3c4fe5d7dcc2be57c8f",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise footwork counts for signature moves like Cama and Caracol? Evidence needed: Field interviews with Cartagena master dancers."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:champeta-colombia",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Champeta",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c1c79f7c047c2742",
+      "next_evidence": "Field interviews with Cartagena master dancers.",
+      "question": "What are the precise footwork counts for signature moves like Cama and Caracol?",
+      "source": "https://de.wikipedia.org/wiki/Champeta",
+      "status": "candidate_unreviewed",
+      "why_needed": "Instructors need exact step-by-step breakdowns for teaching."
+    }
+  ],
+  "research_file": "research_results/champeta-colombia.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "champeta-colombia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Champeta",
+    "https://www.wikidata.org/wiki/Q1061165",
+    "https://es.wikipedia.org/wiki/Champeta",
+    "https://fr.wikipedia.org/wiki/Champeta",
+    "https://pt.wikipedia.org/wiki/Champeta",
+    "https://de.wikipedia.org/wiki/Champeta",
+    "https://archive.org/details/9789585003941"
+  ],
+  "state": "researching",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/cySmEweerkE.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=cySmEweerkE"
+    }
+  ]
+}

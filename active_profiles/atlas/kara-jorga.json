@@ -1,13 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-extension of the wrists"
+        ],
+        "counts": "Emphasis on the 4-beat horse gait.",
+        "duration_minutes": "3",
+        "game_version": "Imitate different horses (the pacer, the galloper) using the joint movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid shoulder shrugging",
+          "High-impact bouncing"
+        ],
+        "counts": "Simple 1-2-3-4 count for shoulder shakes.",
+        "seated_version": "Focus entirely on the 'buwin biyi' (shoulder and hand joint movements) while seated.",
+        "standing_version": "Gentle weight shifting in place to mimic the gait without lifting feet high.",
+        "tempo_and_range": "Reduced tempo; focus on small, fluid joint movements."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Focus on rhythmic moves of the hand joints.",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic moves depicting an ambling gait.",
+      "formation_and_space": "Can be performed in place or moving forward; often used in large group flash mobs.",
+      "hips_and_torso": "Intense rhythmic movement of the shoulder joints.",
+      "levels_and_jumps": "Low springy bounces; no high jumps described.",
+      "partnering": "None; primarily solo or unison group.",
+      "posture": "Springy and upright, mimicking a horse rider.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic, isolated movements of the shoulder and hand joints.",
+          "name": "Buwin biyi"
+        }
+      ],
+      "tempo_feel": "Steady and rhythmic, matching the 'jorga' pace.",
+      "what_to_avoid": "Stiffness in the upper body; the dance requires fluid joint isolation."
+    },
+    "music_profile": {
+      "instruments": [
+        "Dombyra"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "rhythmic",
+        "lively",
+        "pastoral",
+        "energetic"
+      ],
+      "musical_form": "Kui",
+      "reference_recordings": [
+        {
+          "artist": "Various",
+          "title": "Kara Jorga (Pop version)"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Kara Jorga (Traditional Dombyra version)"
+        }
+      ],
+      "rhythm_pattern": "Ambling horse gait (jorga)",
+      "sound_description": "The sound is defined by the percussive and melodic strumming of the dombyra, creating a steady, driving rhythm that mimics the hoofbeats of a pacer horse.",
+      "tempo_bpm": "",
+      "vocal_style": "Instrumental kui (traditional) or pop vocals (modern)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Assume a springy, upright posture mimicking a rider",
+        "Initiate rhythmic shaking or rolling of the shoulder joints",
+        "Coordinate hand joint movements with the shoulder rhythm",
+        "Perform rhythmic leg kicks or steps that mimic a horse's ambling gait"
+      ],
+      "formation": "Solo, group flash mob, or staged ensemble",
+      "level_notes": "Beginners focus on the 'buwin biyi' (joint) movements of the shoulders before adding the footwork.",
+      "rhythm": "Four-beat ambling gait (jorga)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4cc637f400a0674f937e95bcd01dba82dedfd251097db116683449063bb01d18",
+  "fingerprint": "a3739aa2b02614e8e6fdefbfb25fd5e68594275b006b2511ab326e8c8d628c27",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +93,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +109,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific differences in joint articulation between the 'folk' style from China and the 'professional' style from Kazakhstan? Evidence needed: https://en.wikipedia.org/wiki/Kara_Jorga"
     ]
   },
   "id": "atlas:kara-jorga",
@@ -45,8 +121,18 @@
   ],
   "music_options": [],
   "name": "Kara Jorga",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1241660b8510bcc1",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kara_Jorga",
+      "question": "What are the specific differences in joint articulation between the 'folk' style from China and the 'professional' style from Kazakhstan?",
+      "source": "https://en.wikipedia.org/wiki/Kara_Jorga",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the movement profile accurately reflects both living traditions rather than just the staged version."
+    }
+  ],
+  "research_file": "research_results/kara-jorga.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +144,7 @@
   "slug": "kara-jorga",
   "sources": [
     "https://en.wikipedia.org/wiki/Kara_Jorga",
-    "https://centralasiaprogram.org/uncategorized/kazakh-dance-culture-and-the-origins-of-kara-zhorga/"
+    "https://www.wikidata.org/wiki/Q19656079"
   ],
   "state": "researching",
   "video_evidence": []

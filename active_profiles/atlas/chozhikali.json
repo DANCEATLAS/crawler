@@ -1,13 +1,72 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "One hand grips and spins a palm-leaf umbrella in circles while the opposite hand holds a bamboo stick like sword and shield",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic stepping starting slowly, advancing to brisk steps, culminating in high jumps and tight foot patterns",
+      "formation_and_space": "Circle formation for Kudachozhi; house-to-house courtyard and threshold visits for Thiruvathirachozhi",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "High jumps executed during the concluding Kudakuthikali phase",
+      "partnering": "Ensemble circular coordination in Kudachozhi; dramatic theatrical interaction between Muthi, Yama, and Chitragupta in Thiruvathirachozhi",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Rapid change of steps and dynamic high jumps performed when the rhythm and song become tightly accelerated",
+          "name": "Kudakuthikali"
+        },
+        {
+          "description": "Spinning and waving a palm-leaf umbrella in continuous circular arcs while stepping to the percussive pulse",
+          "name": "Umbrella spin"
+        }
+      ],
+      "tempo_feel": "Starts slowly and accelerates continuously into rapid, brisk sequences",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "chenda",
+        "elathalam"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritual",
+        "dramatic",
+        "percussive",
+        "satirical",
+        "accelerating"
+      ],
+      "musical_form": "Lead singer introduces verses with choral response, accelerating as the rhythmic cycle tightens",
+      "reference_recordings": [],
+      "rhythm_pattern": "Starts slowly to the beat and accelerates progressively until the tempo tightens into brisk cadences",
+      "sound_description": "Resonant, driving strikes on the cylindrical chenda accented by the bright metallic chime of elathalam, supporting antiphonal vocal chanting that moves from slow mythic narratives to fast, urgent pulses.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response question-and-answer singing accompanied by dramatic spoken dialogue"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Assume a standing position in a circle holding a palm-leaf umbrella in one hand and a bamboo stick in the other",
+        "Spin and wave the palm-leaf umbrella in a circle in coordination with the lead singer's beat",
+        "Take slow rhythmic steps following the call-and-response vocal verse",
+        "Accelerate movement into brisk steps as the rhythm becomes tight (Kudakuthikali)",
+        "Jump high and land taking rhythmic steps to complete the performance cycle"
+      ],
+      "formation": "Standing circle (Kudachozhi) or procession and courtyard theatrical group (Thiruvathirachozhi)",
+      "level_notes": "Beginners focus on synchronising the umbrella spin and bamboo stick hold with measured circular stepping before attempting the rapid jumps of Kudakuthikali.",
+      "rhythm": "Accents driven by chenda and elathalam progressing from a slow cadence to a tight, accelerated tempo"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2f8c083079f0a3536e66e56cedb597c8ca8e18922b2e4f59e14bcb1a78aaba7f",
+  "fingerprint": "ddc2d25d790a740e8fc85b86a07ad36f40de542b00f4f3133708dff3d3a18db3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +74,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific rhythmic talas and vocal meters govern the transition into Kudakuthikali? Evidence needed: Ethnomusicological field recordings or regional folklore studies documenting Valluvanad percussion patterns for Kudachozhi."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -27,7 +86,8 @@
       "language: current human review with evidence and scope",
       "rights: current human review with evidence and scope",
       "social_accessibility: current human review with evidence and scope",
-      "Declare languages, audiences, session modes and territories covered by review"
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: Are there community restrictions regarding who may embody Yama, Chitragupta, or Chozhi in non-ritual or educational settings? Evidence needed: Consultation with Pulaya community cultural authorities and traditional ritual practitioners from Thalappilli and Ottapalam Taluks."
     ],
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
@@ -45,8 +105,27 @@
   ],
   "music_options": [],
   "name": "Chozhikali",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c051cf45181a59d2",
+      "next_evidence": "Ethnomusicological field recordings or regional folklore studies documenting Valluvanad percussion patterns for Kudachozhi.",
+      "question": "What specific rhythmic talas and vocal meters govern the transition into Kudakuthikali?",
+      "source": "https://en.wikipedia.org/wiki/Chozhikali",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided source notes that rhythm accelerates into Kudakuthikali but does not document the musical meter, counts, or specific drum strokes required to teach it."
+    },
+    {
+      "domain": "review",
+      "id": "ed9f61e1b76bfd77",
+      "next_evidence": "Consultation with Pulaya community cultural authorities and traditional ritual practitioners from Thalappilli and Ottapalam Taluks.",
+      "question": "Are there community restrictions regarding who may embody Yama, Chitragupta, or Chozhi in non-ritual or educational settings?",
+      "source": "https://en.wikipedia.org/wiki/Chozhikali",
+      "status": "candidate_unreviewed",
+      "why_needed": "The dance is performed as a sacred ritual by Hindu and Pulaya community members to please deities and ward off illness; learning protocols must respect community boundaries."
+    }
+  ],
+  "research_file": "research_results/chozhikali.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +137,8 @@
   "slug": "chozhikali",
   "sources": [
     "https://en.wikipedia.org/wiki/Chozhikali",
-    "http://www.keralaculture.org/chozhikali-folkart/598"
+    "https://www.wikidata.org/wiki/Q13112100"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

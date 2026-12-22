@@ -1,0 +1,158 @@
+{
+ "slug": "dainichido-bugaku",
+ "version": 4,
+ "fingerprint": "f4bdd734b2db0b5d",
+ "asked_at": "2026-12-22T20:01:36Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
+   "kind": "encyclopedia",
+   "chars": 1476
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Dainichidō_bugaku",
+   "kind": "encyclopedia",
+   "chars": 2042
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00275",
+   "kind": "register",
+   "chars": 1330
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance is performed annually on January 2nd from dawn until noon.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
+   "said_too": [
+    {
+     "source": "https://ich.unesco.org/en/RL/00275",
+     "kind": "register",
+     "the_same_encyclopedia": false,
+     "quote": "On the second day of each year, the 2 January, the people of these communities proceed from dedicated sites to the shrine, where they perform nine sacred dances from dawn to noon as a prayer for happiness in the New Year."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is maintained by four specific local communities.",
+   "stands_on": "https://ich.unesco.org/en/RL/00275",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance includes masks of the shishi and Vairocana.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ritual was interrupted for approximately sixty years in the 18th century.",
+   "stands_on": "https://ich.unesco.org/en/RL/00275",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "The dances have a 1300-year history (Nara period), and though interrupted for nearly sixty years in the late eighteenth century, the dances, some of which may include children or masks, are still practiced on January second from sunrise to noon in shrines throughout communities in Osato, Azukisawa, Nagamine, and Taniuc"
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Dainichidō_bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": false,
+     "quote": "Les danses ont une histoire de 1 300 ans : elles remontent à la période de Nara, même si leur pratique a été interrompue pendant près de soixante ans à la fin du XVIIIe siècle."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The current order of performance includes seven specific dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Dainichidō_bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "L'ordre actuel comprend sept danses : Gongen-mai, Koma-mai (danse du poulain), Uhen-mai, Tori-mai (danse de l'oiseau), Godaison-mai, Kôshô-mai et Dengaku-mai."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is considered the spiritual core of the community's solidarity.",
+   "stands_on": "https://ich.unesco.org/en/RL/00275",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 11,
+  "same": 4,
+  "otherwise": 0,
+  "part": 3,
+  "no": 1,
+  "the_two_differed": 2,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Dainichidō_bugaku",
+   "quote": "Ces danses, dont certaines peuvent inclure des enfants ou des masques, sont pratiquées le 2 janvier, du lever du soleil jusqu'à midi, dans les sanctuaires des communautés d'Osato, Azukisawa, Nagamine, et Taniuchi, y compris Hachimantai.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
+   "quote": "The dances, some of which may include children or masks, are still practiced on January second from sunrise to noon in shrines throughout communities in Osato, Azukisawa, Nagamine, and Taniuchi, including Hachimantai.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Dainichidō_bugaku",
+   "quote": "Ces danses, dont certaines peuvent inclure des enfants ou des masques, sont pratiquées le 2 janvier, du lever du soleil jusqu'à midi, dans les sanctuaires des communautés d'Osato, Azukisawa, Nagamine, et Taniuchi, y compris Hachimantai.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Dainichidō_bugaku",
+   "quote": "On utilise des masques de shishi et vairocana.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://ich.unesco.org/en/RL/00275",
+   "quote": "Some of the dances involve masks (including the imaginary lion-like ''shishi'' of myths), others include child dancers, reflecting variations among the four groups.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
+   "quote": "The dances have a 1300-year history (Nara period), and though interrupted for nearly sixty years in the late eighteenth century, the dances, some of which may include children or masks, are still practiced on January second from sunrise to ",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

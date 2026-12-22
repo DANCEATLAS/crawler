@@ -1,6 +1,6 @@
 # Habanera — episode pack
 
-*Status: draft · built 2026-12-21 · judge 8.6 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 8.6 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section
 
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
+Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
 
 Sources (7): https://en.wikipedia.org/wiki/Contradanza; https://www.wikidata.org/wiki/Q835562; https://es.wikipedia.org/wiki/Habanera; https://fr.wikipedia.org/wiki/Habanera; https://pt.wikipedia.org/wiki/Habanera; https://de.wikipedia.org/wiki/Habanera_(Tanz); https://archive.org/details/modernpianocompo02unse

@@ -1,75 +1,121 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "High lifts",
+          "Heavy weight bearing on young spines",
+          "Collisions"
+        ],
+        "counts": "Uncounted, organic play.",
+        "duration_minutes": "15",
+        "game_version": "Play 'Sticky Points' where partners must keep a soft ball or palm touching while moving together across the room without dropping contact."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Unsupported falls",
+          "Floor tumbles",
+          "Bearing partner's full weight",
+          "Rapid directional shifts"
+        ],
+        "counts": "Not applicable; movement is uncounted.",
+        "seated_version": "Perform the Small Dance seated in a chair, focusing on spinal micro-adjustments and gentle touch contact through palms or arms with a partner.",
+        "standing_version": "Perform slow weight-shifting standing near a wall or barre for support while maintaining visual or gentle touch contact.",
+        "tempo_and_range": "Maintain slow, deliberate movement with reduced range of motion; avoid rapid turns."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure dancers maintain responsive tactile awareness rather than rigid muscular control or forced choreography.",
+          "source": "https://en.wikipedia.org/wiki/Contact_improvisation"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Small Dance somatic baseline alignment.",
+          "source": "https://en.wikipedia.org/wiki/Contact_improvisation"
+        },
+        {
+          "description": "Maintaining a continuous rolling point of contact.",
+          "source": "https://de.wikipedia.org/wiki/Contact_Improvisation"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to safely execute floor rolling and bear partial partner weight.",
+          "source": "https://en.wikipedia.org/wiki/Contact_improvisation"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Open jam session and round-robin performance structure.",
+          "source": "https://fr.wikipedia.org/wiki/Contact_Improvisation"
+        }
+      ]
+    },
     "movement_profile": {
-      "arms_and_hands": "Used primarily as responsive sensors and structural supports rather than decorative gestures; grasping is minimized in favor of continuous rolling contact.",
+      "arms_and_hands": "Used for tactile sensing, offering support, and guiding shared momentum without rigid grabbing or gripping.",
       "difficulty": "intermediate",
-      "footwork": "Uncodified, shifting fluidly between barefoot floor contact, weight-bearing lunges, and suspended flight.",
-      "formation_and_space": "Fluid multi-directional pathways across the floor, often operating inside a circular 'round robin' boundary.",
-      "hips_and_torso": "The primary fulcrum for weight exchange; rolling along the ribcage, pelvis, and back to share and redirect gravitational mass.",
-      "levels_and_jumps": "Constant transitions from floor-level rolls and prone positions up through athletic jumps, shoulder lifts, and falls.",
-      "partnering": "Continuous physical contact, exchanging body weight, counterbalancing, lifting, and tumbling in duet.",
-      "posture": "Relaxed, alert, and grounded with softened joints, ready to yield to gravity or absorb a partner's weight.",
+      "footwork": "footwork_with_counts not described in sources",
+      "formation_and_space": "Duets within open studio spaces, frequently arranged in round-robin performance circles or open jams.",
+      "hips_and_torso": "Central to weight bearing, rolling points of contact, and balanced weight transfers.",
+      "levels_and_jumps": "Ranging from low floor work (rolling, sliding) to medium standing levels, high dynamic jumps, and acrobatic lifts.",
+      "partnering": "Continuous physical touch centered on giving, bearing, and rolling through mutual weight.",
+      "posture": "Relaxed, prepared, continuously aware, and adaptable to shifting gravitational alignment.",
       "signature_moves": [
         {
-          "description": "Standing meditative exploration paying deep attention to micro-weight transfers and postural corrections.",
+          "description": "Standing solo meditation observing tiny involuntary postural adjustments that maintain balance.",
           "name": "Small Dance"
         },
         {
-          "description": "Spherical floor tumbling technique adapted from martial arts to dissipate impact safely.",
-          "name": "Aikido Roll"
+          "description": "Continuous, smooth movement maintaining a single shifting point of tactile contact between partners.",
+          "name": "Rolling Point"
         },
         {
-          "description": "Assuming a quadrupedal position on hands and knees to support a partner's mass across the back.",
-          "name": "Table-Top"
+          "description": "On all fours on the floor, providing a stable platform to support a partner's body weight.",
+          "name": "Table-Top Position"
         },
         {
-          "description": "Rolling across the floor beneath a partner who rolls on top, exchanging continuous surface contact.",
+          "description": "Rolling over the floor or across a partner's back while maintaining continuous rolling contact.",
           "name": "Surfing"
-        },
-        {
-          "description": "Balancing and shifting mutual trajectory while maintaining a contact point between skulls.",
-          "name": "Head-to-Head Improvisation"
         }
       ],
-      "tempo_feel": "Fluid and onflowing, shifting unpredictably between absolute stillness, slow rolling, and explosive athletic collisions.",
-      "what_to_avoid": "Avoid stiffening joints, clinging with gripping hands, forcing choreographic intentions, or neglecting the partner's balance and safety cues."
+      "tempo_feel": "Varies spontaneously from stillness and micro-movements to fast dynamic falls and athletic lifts.",
+      "what_to_avoid": "Avoid forced muscular grabbing, forcing movement against joint structures, or losing tactile awareness of shared weight."
     },
     "music_profile": {
-      "instruments": [
-        "not described in sources"
-      ],
+      "instruments": [],
       "meter": "not described in sources",
       "mood_keywords": [
         "attentive",
-        "meditative",
-        "spontaneous",
-        "dynamic",
-        "responsive"
+        "somatic",
+        "fluid",
+        "unstructured"
       ],
-      "musical_form": "not described in sources",
+      "musical_form": "Improvisational or silent",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "Contact Improvisation has no set instrumentation, score, or tempo described in primary sources. Jams and stagings frequently unfold in complete acoustic silence punctuated only by audible breath, feet sliding on wood, clothes brushing against canvas or skin, and the dull thuds of body weight dropping onto sprung floors or mats.",
-      "tempo_bpm": "",
+      "sound_description": "Contact Improvisation is generally performed in silence or accompanied by live, open-ended acoustic or electronic improvisation that follows the organic physical pacing of the dancers.",
+      "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Small Dance: Stand upright in stillness, eyes open or soft, noticing micro-weight shifts and postural adjustments along the vertical axis.",
-        "Aikido Roll: Soften knees, curve the spine diagonally, and roll smoothly across the floor across the diagonal of the back without striking bony prominences.",
-        "Table-Top Support: Drop to hands and knees with a stable spine, allowing a partner to drape or roll their torso across the back.",
-        "Rolling Point of Contact: Make physical touch with a partner's arm, back, or shoulder; move together without sliding, rolling the contact point continuously across surfaces.",
-        "Surfing: Lie prone or crawl slowly while the partner drapes across the back, transferring weight and sliding over your rolling form."
+        "Small Dance: Stand upright in stillness, observing internal micro-adjustments of balance and weight.",
+        "Rolling Point of Contact: Maintain continuous physical touch with a partner while moving, allowing the touchpoint to roll smoothly over body surfaces.",
+        "Table-Top Position: Support a partner's weight on all fours with a stable flat back.",
+        "Aikido Roll: Roll shoulder-to-hip across the floor to absorb weight and transition smoothly into or out of contact.",
+        "Surfing: Pass fluidly over a partner's rolling or kneeling body using shared momentum."
       ],
-      "formation": "Duets embedded within an open circle or peripheral group in a 'round robin' jam structure.",
-      "level_notes": "Beginners focus on somatic awareness, safe floor rolling, releasing muscle tension, and sensing the partner's weight before attempting lifts or dynamic drops.",
-      "rhythm": "Non-metric; tempo and phrasing are determined entirely by breath, gravity, inertia, and physical momentum."
+      "formation": "Duets, small shifting groups, or open circles in round-robin format.",
+      "level_notes": "Beginners focus on sensory awareness, giving and receiving weight safely, and basic rolling techniques before entering open jams.",
+      "rhythm": "Non-metric and improvised; governed by physical momentum, gravity, and breath rather than musical counts."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d8930a0cad7d9e4015a282d2df568a744a20afb7b4a4d075863a391c10c4f6ed",
+  "fingerprint": "8fbac81001a25015b645111e053002cddf920763aa48ab3b7d33829774aa5b1b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -77,8 +123,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
+      "movement: footwork",
       "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: How do non-metric somatic movement practices translate to standardized interactive teaching tools without imposing rigid musical counts? Evidence needed: Somatic movement pedagogy literature on non-metric movement tracking."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -102,7 +149,17 @@
   ],
   "music_options": [],
   "name": "Contact Improvisation",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f8de60404a652ce9",
+      "next_evidence": "Somatic movement pedagogy literature on non-metric movement tracking.",
+      "question": "How do non-metric somatic movement practices translate to standardized interactive teaching tools without imposing rigid musical counts?",
+      "source": "https://en.wikipedia.org/wiki/Contact_improvisation",
+      "status": "candidate_unreviewed",
+      "why_needed": "Contact Improvisation lacks metric structure and prescribed footwork counts."
+    }
+  ],
   "research_file": "research_results/contact-improvisation.json",
   "runtime_active": false,
   "scope": {
@@ -118,7 +175,8 @@
     "https://www.wikidata.org/wiki/Q1128456",
     "https://es.wikipedia.org/wiki/Contact_improvisación",
     "https://fr.wikipedia.org/wiki/Contact_Improvisation",
-    "https://pt.wikipedia.org/wiki/Contato_improvisação"
+    "https://pt.wikipedia.org/wiki/Contato_improvisação",
+    "https://de.wikipedia.org/wiki/Contact_Improvisation"
   ],
   "state": "researching",
   "video_evidence": [

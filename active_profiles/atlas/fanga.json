@@ -1,13 +1,54 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "drum"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "welcoming",
+        "ceremonial",
+        "invocational"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A rhythmic drum pattern accompanying vocal chants in Yoruba and Vai set to the melody of Li'l Liza Jane.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Chanted lyrics using Yoruba and Vai terms (alafia, ashe, fanga) set to folk melody"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "59be6e56f872f7cce9d500b2efeb33cfaf87b5d1ba977d4fd4aaa20653fe3f16",
+  "fingerprint": "dd021ec5e7d772b98195201814bf51648f173e8d46cd1c685d251030327c728c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +56,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +74,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific arm gestures and footwork steps constitute the core choreography of Fanga as established by Pearl Primus? Evidence needed: Archival video footage or written choreographic notation of Pearl Primus's Fanga."
     ]
   },
   "id": "atlas:fanga",
@@ -45,8 +86,18 @@
   ],
   "music_options": [],
   "name": "Fanga",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "ad1d81aa1cbd6c1c",
+      "next_evidence": "Archival video footage or written choreographic notation of Pearl Primus's Fanga.",
+      "question": "What specific arm gestures and footwork steps constitute the core choreography of Fanga as established by Pearl Primus?",
+      "source": "https://en.wikipedia.org/wiki/Fanga_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique details are absent from the text sources, preventing interactive step instruction."
+    }
+  ],
+  "research_file": "research_results/fanga.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +109,8 @@
   "slug": "fanga",
   "sources": [
     "https://en.wikipedia.org/wiki/Fanga_(dance)",
-    "Source: Fanga (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Fanga_(dance)"
+    "https://www.wikidata.org/wiki/Q5433812"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

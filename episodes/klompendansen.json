@@ -2,7 +2,7 @@
  "slug": "klompendansen",
  "name": "Klompendansen",
  "pack_version": "e2",
- "built_at": "2026-12-21T22:13:55Z",
+ "built_at": "2026-12-22T19:51:43Z",
  "researched_at": "2026-12-19T16:05:10Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -184,7 +184,7 @@
     "narration": [
      "Before we go, one step. Tap the toe of the wooden clog against the floor to produce a crisp strike",
      "Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat",
-     "Count it: .",
+     "Count it: 3-and-step-shuffle / step-step-step-step.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -248,7 +248,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 3-and-step-shuffle / step-step-step-step.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -276,7 +276,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "3-and-step-shuffle / step-step-step-step",
      "repetitions": 3
     },
     {
@@ -291,7 +291,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "3-and-step-shuffle / step-step-step-step",
      "repetitions": 3
     },
     {
@@ -333,7 +333,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 3-and-step-shuffle / step-step-step-step.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -397,7 +397,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 3-and-step-shuffle / step-step-step-step.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -424,7 +424,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "3-and-step-shuffle / step-step-step-step",
      "repetitions": 3
     },
     {
@@ -442,7 +442,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "3-and-step-shuffle / step-step-step-step",
      "repetitions": 3
     },
     {
@@ -484,7 +484,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 3-and-step-shuffle / step-step-step-step.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -548,7 +548,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 3-and-step-shuffle / step-step-step-step.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -575,7 +575,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "3-and-step-shuffle / step-step-step-step",
      "repetitions": 3
     },
     {
@@ -592,7 +592,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "3-and-step-shuffle / step-step-step-step",
      "repetitions": 3
     },
     {
@@ -634,7 +634,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 3-and-step-shuffle / step-step-step-step.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -798,41 +798,50 @@
   ]
  },
  "teaching_formula": {
-  "source": "455 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 455,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "3-and-step-shuffle / step-step-step-step",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
+   "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
-   "1-2-3-4",
-   "1-2-3-4-5-6-7-8",
-   "1-2-3",
-   "1 2 3 4",
-   "5-6-7-8",
-   "un dos tres",
-   "hop back",
-   "un dos",
-   "remate",
-   "let's go",
-   "putar",
-   "adelante atrs"
+   "heel heel heel heel",
+   "step and step and step",
+   "forward back forward back",
+   "step shuffle step step step step"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "full_demo",
    "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "full_demo"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Step-shuffle",
+    "counts": "3-and",
+    "description": "Step on left foot, then shuffle with right foot; Facing away from the camera",
+    "t": "5:52"
+   },
+   {
+    "name": "heel beats",
+    "counts": "heel-heel",
+    "description": ""
+   },
+   {
+    "name": "taps",
+    "counts": "tap-step",
+    "description": ""
+   },
+   {
+    "name": "shuffle",
+    "counts": "forward-back-step",
+    "description": ""
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -848,6 +857,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "26ddd32a2926f9a1ccf792f6b35a6b1008f0bdf018d6517052547b69c6863bbc",
+ "input_fingerprint": "5cbd1d0a102fa98db7ed8ba3f883c45da1c7d491bff7f60cc870fe7bfe9cfafb",
  "hero_checked": "pass"
 }

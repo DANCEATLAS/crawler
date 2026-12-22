@@ -1,0 +1,80 @@
+{
+ "youtube_id": "SqMQzHXAqv0",
+ "slug": "indlamu-south-africa",
+ "dance": "Indlamu",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:18:20Z",
+ "url": "https://www.youtube.com/watch?v=SqMQzHXAqv0",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor field, public performance",
+  "dancers": "large group of men",
+  "formation_and_space": "initially a line, then moving in a group across the field",
+  "posture": "upright torso, deep knee bends, weight shifts",
+  "footwork": "high kicks, stomping, jumping, landing on the beat",
+  "arms_and_hands": "arms held high, holding sticks and shields",
+  "hips_and_torso": "dynamic, powerful movements, torso bends",
+  "partnering": "none",
+  "levels_jumps_turns": "high jumps, deep squats, floor work",
+  "costume_and_props": "traditional Zulu attire, animal skins, fur leg bands, sticks, shields",
+  "cannot_infer": "exact weight transfer and fast footwork due to camera movement and distance",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 1,
+    "end_s": 10,
+    "what": "high, powerful kicks with legs lifted to the chest"
+   },
+   {
+    "start_s": 12,
+    "end_s": 20,
+    "what": "rhythmic stomping while holding shields and sticks high"
+   },
+   {
+    "start_s": 40,
+    "end_s": 50,
+    "what": "group jumping in unison"
+   },
+   {
+    "start_s": 100,
+    "end_s": 110,
+    "what": "individual dancers performing high jumps and kicks"
+   },
+   {
+    "start_s": 230,
+    "end_s": 240,
+    "what": "synchronized high jumps with legs tucked"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:44Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Zulu men performing traditional Indlamu dance with high kicks and stomping",
+    "why": "The video features traditional Zulu attire, shields, and the characteristic high-kicking and rhythmic stomping that define the Indlamu war dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

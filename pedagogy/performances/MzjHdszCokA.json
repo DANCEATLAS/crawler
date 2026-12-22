@@ -1,0 +1,71 @@
+{
+ "youtube_id": "MzjHdszCokA",
+ "slug": "vira",
+ "dance": "Vira",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:18:09Z",
+ "url": "https://www.youtube.com/watch?v=MzjHdszCokA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "public square in a town, likely a festival or cultural event",
+  "dancers": "large group of men and women, dancing in pairs",
+  "formation_and_space": "large circle formation, with pairs facing each other and moving in a circular path",
+  "posture": "upright torso, knees slightly bent, weight shifts between feet",
+  "footwork": "rhythmic stepping, often involving small hops or skips on the beat",
+  "arms_and_hands": "arms are raised above the head, hands clapping rhythmically",
+  "hips_and_torso": "torso remains relatively upright, with some swaying movement",
+  "partnering": "couples face each other, maintaining a distance while dancing in sync",
+  "levels_jumps_turns": "dancers perform small jumps and turns, maintaining a consistent level",
+  "costume_and_props": "traditional Portuguese folk costumes: women in colorful skirts, blouses, and headscarves; men in vests, shirts, and hats",
+  "cannot_infer": "exact footwork details due to camera angles and distance",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "guitar"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "dancers in a circle, arms raised, clapping in rhythm while stepping"
+   },
+   {
+    "start_s": 25,
+    "end_s": 30,
+    "what": "a couple dancing together, arms extended, spinning in place"
+   },
+   {
+    "start_s": 55,
+    "end_s": 60,
+    "what": "the entire group in a large circle, spinning and moving in a coordinated fashion"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:39Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Portuguese folk dance performed in a circle by couples.",
+    "why": "The video features the characteristic circle formation, raised arms, traditional Portuguese costumes, and rhythmic stepping consistent with the Vira dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

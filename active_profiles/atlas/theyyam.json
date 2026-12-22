@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "The sequence of kalaasams must advance systematically through the first to eighth step without skipping intermediary beats.",
+          "source": "https://en.wikipedia.org/wiki/Theyyam"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Kalaasam footwork drill: rehearsing the systematic foot strikes from step one through step eight aligned with percussion beats.",
+          "source": "https://en.wikipedia.org/wiki/Theyyam"
+        },
+        {
+          "description": "Thottam recitation practice: intoning mythic narrative poetry prior to adorning full ceremonial costume.",
+          "source": "https://en.wikipedia.org/wiki/Theyyam"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High cardiovascular endurance and physical strength to support heavy headdresses (mudi) and wield weaponry during open runs.",
+          "source": "https://en.wikipedia.org/wiki/Theyyam"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Open courtyard solo invocation performed in front of a village shrine or sacred grove surrounded by gathered devotees and accompaniment drummers.",
+          "source": "https://en.wikipedia.org/wiki/Theyyam"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding the kadthala (sword) and shield, executing sweeping martial gestures and directional brandishing",
+      "difficulty": "advanced",
+      "footwork": "Systematic progression through kalaasam footwork cycles from step one through step eight",
+      "formation_and_space": "Solo ritual performer moving through open temple courtyards, shrine perimeters, and surrounding open earth",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Ground-level stepping, running across the courtyard, and elevated ritual posturing",
+      "partnering": "Solo performance with ritualized interactions toward hereditary drummers and kneeling devotees",
+      "posture": "Erect, dynamic ritual stance maintaining balance beneath heavy headgear while wielding sword and shield",
+      "signature_moves": [
+        {
+          "description": "Codified rhythmic dance footwork sequence executed systematically from the first to the eighth step.",
+          "name": "Kalaasam"
+        },
+        {
+          "description": "Sacred walking and running path tracing the exterior perimeter of the shrine while brandishing weapons.",
+          "name": "Circumambulation"
+        }
+      ],
+      "tempo_feel": "Accelerating from steady solemn recitations into explosive rhythmic footwork and rapid running bursts",
+      "what_to_avoid": "Avoid secularization, unauthorized performance outside ritual contexts, or imitation by uninitiated outsiders without hereditary rights."
+    },
+    "music_profile": {
+      "instruments": [
+        "chenda",
+        "tudi",
+        "kuzhal",
+        "veekni"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "numinous",
+        "frenzied",
+        "fierce",
+        "hypnotic",
+        "devotional"
+      ],
+      "musical_form": "Introductory vocal recitations (Thottam) accompanied by drums, transitioning into high-intensity percussion accompaniments during dance kalaasams",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic accompaniment executed in set patterns across eight structured steps of kalaasams",
+      "sound_description": "The sonic texture is dominated by the thunderous, high-volume strikes of the cylindrical chenda drum intertwined with the rustic beats of the tudi and veekni. Piercing, microtonal phrases from the double-reed kuzhal wind pipe cut through the percussion, framing resonant Malayalam and Old Malayalam vocal chants that narrate regional myths.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Thottam pattu ritual chanting and recitative poetry narrating deity myths"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Circumambulate the central shrine carrying the ceremonial kadthala (sword) and shield",
+        "Kalaasam step 1: initiate rhythmic stepping aligned with the opening chenda drum cadence",
+        "Kalaasam steps 2 through 7: progress systematically through structured acceleration of rhythmic foot strikes",
+        "Kalaasam step 8: execute the concluding terminal strike of the rhythmic sequence before breaking into an open courtyard run"
+      ],
+      "formation": "Solo sacred invocation moving dynamically within an open-air temple courtyard and around the shrine",
+      "level_notes": "Initiation begins in childhood within designated hereditary practitioner families; training requires physical conditioning, percussion competence, ritual chanting, and strict adherence to caste-held custodial lineages.",
+      "rhythm": "Codified metric drum cycles driven by chenda, tudi, and veekni in set ritual rhythms"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b67bb429da5f715f27ac2c59b52829f982938a72f8b85f92bafe6f345fdd6b63",
+  "fingerprint": "2cda32d753cf3da232431d82404c5a5ba4beb0f39893a970411777a842ad75ff",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +99,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "Investigate: What are the exact metrical counts (talas) and foot-strike patterns for each of the eight steps in a traditional Theyyam kalaasam? Evidence needed: Transcriptions of ritual chenda drum talas and accompanying foot patterns documented in regional field studies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -30,7 +112,8 @@
       "Declare languages, audiences, session modes and territories covered by review"
     ],
     "rights": [
-      "Two musically reviewed choices with composition AND recording rights for intended uses"
+      "Two musically reviewed choices with composition AND recording rights for intended uses",
+      "Investigate: Which specific caste councils and practitioner tharavads hold custodial rights over the public demonstration and digital archiving of Theyyam choreographic patterns? Evidence needed: Customary agreement protocols with Malayan, Vannan, and Velan community associations in Kannur and Kasaragod."
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
@@ -45,7 +128,26 @@
   ],
   "music_options": [],
   "name": "Theyyam",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "96ed05b3ae97948c",
+      "next_evidence": "Transcriptions of ritual chenda drum talas and accompanying foot patterns documented in regional field studies.",
+      "question": "What are the exact metrical counts (talas) and foot-strike patterns for each of the eight steps in a traditional Theyyam kalaasam?",
+      "source": "https://en.wikipedia.org/wiki/Theyyam",
+      "status": "candidate_unreviewed",
+      "why_needed": "Precise teaching and interactive rhythm tracking require explicit subdivision of the eight kalaasam steps."
+    },
+    {
+      "domain": "rights",
+      "id": "8e34ad5a9701695e",
+      "next_evidence": "Customary agreement protocols with Malayan, Vannan, and Velan community associations in Kannur and Kasaragod.",
+      "question": "Which specific caste councils and practitioner tharavads hold custodial rights over the public demonstration and digital archiving of Theyyam choreographic patterns?",
+      "source": "https://fr.wikipedia.org/wiki/Theyyam",
+      "status": "candidate_unreviewed",
+      "why_needed": "Theyyam is a sacred hereditary tradition with strict community ownership, requiring explicit cultural permissions before any instructional simulation is published."
+    }
+  ],
   "research_file": "research_results/theyyam.json",
   "runtime_active": false,
   "scope": {
@@ -58,7 +160,10 @@
   "slug": "theyyam",
   "sources": [
     "https://en.wikipedia.org/wiki/Theyyam",
-    "https://www.keralatourism.org/artforms/theyyam-ritual/1/"
+    "https://www.wikidata.org/wiki/Q1639582",
+    "https://fr.wikipedia.org/wiki/Theyyam",
+    "https://de.wikipedia.org/wiki/Teyyam",
+    "https://it.wikipedia.org/wiki/Theyyam"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

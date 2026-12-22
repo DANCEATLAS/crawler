@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Active wielding of swords and shields; arms are used for both attack and defense maneuvers.",
+      "difficulty": "advanced",
+      "footwork": "Stepping, jumps, and turns integrated with weapon strikes.",
+      "formation_and_space": "Linear formation advancing toward temple entrances/effigies; includes a specific retreat sequence.",
+      "hips_and_torso": "Highly mobile with deep bends and extensions.",
+      "levels_and_jumps": "Includes leaps and low-level martial stances.",
+      "partnering": "None; performed as a synchronized troupe.",
+      "posture": "Deep bends and body extensions derived from Kalarippayattu, often mimicking animal stances.",
+      "signature_moves": [
+        {
+          "description": "A distinct movement sequence involving weapon handling.",
+          "name": "Pidichakali"
+        },
+        {
+          "description": "A running or retreating movement sequence.",
+          "name": "Vela ottam"
+        }
+      ],
+      "tempo_feel": "Vigorous and athletic.",
+      "what_to_avoid": "Avoid facial expressions (bhava) as the focus is purely on rhythm and martial form."
+    },
+    "music_profile": {
+      "instruments": [
+        "maddalam",
+        "thavil",
+        "ilathalam",
+        "kombu",
+        "kuzhal"
+      ],
+      "meter": "Complex rhythmic cycles (Tala)",
+      "mood_keywords": [
+        "martial",
+        "vigorous",
+        "ritualistic",
+        "rhythmic"
+      ],
+      "musical_form": "Instrumental percussion ensemble",
+      "reference_recordings": [],
+      "rhythm_pattern": "Percussive and driving, provided by panchavadyam",
+      "sound_description": "A dense, layered percussion sound dominated by the maddalam and thavil drums, punctuated by the clashing of ilathalam cymbals and the occasional blare of the kombu horn.",
+      "tempo_bpm": "",
+      "vocal_style": "None (no lyrics)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Deep body extension and bend (Kalari-based)",
+        "Sword and shield strike (Pidichakali)",
+        "Rhythmic advance toward effigies",
+        "Vela ottam (running/retreating sequence)"
+      ],
+      "formation": "Linear troupe with younger dancers in front, elders behind, and flag bearers at the rear",
+      "level_notes": "Requires significant physical training and knowledge of arms.",
+      "rhythm": "Tala-based percussion without lyrics"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "15582a56734c115c16d8dd2d31defd250103ed22cdbeb29fbca01de2257e29fe",
+  "fingerprint": "4be337d0abdc6958a84318469c835799f68c6c754534261b04a60b9d2b52b8d8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +75,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific 'animal postures' from Kalarippayattu used in Velakali? Evidence needed: https://archive.org/details/celebrationoflif0000pani"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +92,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns for the 'vela ottam' retreat? Evidence needed: https://en.wikipedia.org/wiki/Velakali"
     ]
   },
   "id": "atlas:velakali",
@@ -45,7 +104,26 @@
   ],
   "music_options": [],
   "name": "Velakali",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b850fd7655ce451e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Velakali",
+      "question": "What are the specific footwork patterns for the 'vela ottam' retreat?",
+      "source": "https://en.wikipedia.org/wiki/Velakali",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the transition from advance to retreat which is central to the ritual."
+    },
+    {
+      "domain": "research",
+      "id": "9dea391b393ad55e",
+      "next_evidence": "https://archive.org/details/celebrationoflif0000pani",
+      "question": "Are there specific 'animal postures' from Kalarippayattu used in Velakali?",
+      "source": "https://archive.org/details/celebrationoflif0000pani",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions animal-like postures in related dances but does not specify which ones are used in Velakali."
+    }
+  ],
   "research_file": "research_results/velakali.json",
   "runtime_active": false,
   "scope": {
@@ -57,9 +135,10 @@
   },
   "slug": "velakali",
   "sources": [
-    "https://www.keralatourism.org/artforms/velakali-martial-art/10/",
-    "https://en.wikipedia.org/wiki/Velakali"
+    "https://en.wikipedia.org/wiki/Velakali",
+    "https://www.wikidata.org/wiki/Q3595573",
+    "https://archive.org/details/celebrationoflif0000pani"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

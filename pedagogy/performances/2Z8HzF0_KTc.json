@@ -1,0 +1,82 @@
+{
+ "youtube_id": "2Z8HzF0_KTc",
+ "slug": "son-jarocho",
+ "dance": "Son Jarocho",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:14:18Z",
+ "url": "https://www.youtube.com/watch?v=2Z8HzF0_KTc",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public plaza in front of an illuminated historical building at night, wet ground reflecting lights",
+  "dancers": "group of 14 female dancers with face paint resembling sugar skulls (calaveras)",
+  "formation_and_space": "line formation facing forward, moving in unison across the plaza space",
+  "posture": "upright torso, balanced on the balls of the feet with knees slightly flexed",
+  "footwork": "quick shifting steps and small foot taps on the beats of the music; exact foot contact cannot be seen due to wide skirts",
+  "arms_and_hands": "holding the edges of large ruffled skirts to wave them up and down, and holding unlit candles balanced vertically on their heads with one hand occasionally touching the head",
+  "hips_and_torso": "minimal torso movement, upper body kept upright and still while arms and skirts create dynamic motion",
+  "partnering": "none",
+  "levels_jumps_turns": "upright level maintained throughout, occasional pivoting turns while waving skirts",
+  "costume_and_props": "white ruffled Mexican folk dresses with red sashes, embroidered black aprons, colorful hair flowers, face painted as calaveras, and a small glass candle holder balanced on the head",
+  "cannot_infer": "exact foot placement and weight transfer obscured by long voluminous skirts",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "folk harp",
+    "requinto"
+   ],
+   "vocals": "call and response",
+   "tempo_feel": "moderate",
+   "meter_feel": "compound"
+  },
+  "signature_moments": [
+   {
+    "start_s": 21,
+    "end_s": 25,
+    "what": "dancers place hands on their heads to steady candles while stepping in place"
+   },
+   {
+    "start_s": 52,
+    "end_s": 59,
+    "what": "synchronized wide sweeping motion lifting the white skirt edges high with both arms"
+   },
+   {
+    "start_s": 108,
+    "end_s": 115,
+    "what": "dancers turn around while holding skirts extended outwards behind them"
+   },
+   {
+    "start_s": 140,
+    "end_s": 146,
+    "what": "arms extended forward holding skirt ripples while moving feet in quick rhythm"
+   },
+   {
+    "start_s": 208,
+    "end_s": 214,
+    "what": "line of dancers moving together with continuous undulating skirt movement"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:35Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of the Son Jarocho song La Bruja",
+    "why": "The performance features traditional Son Jarocho instrumentation, skirt work, and rhythmic footwork consistent with the regional folk tradition of Veracruz.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

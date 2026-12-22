@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "currulao",
  "name": "Currulao",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CO",
@@ -13,16 +13,20 @@
   "name": "Currulao",
   "country": "Colombia & Ecuador",
   "country_code": "CO",
+  "flag_emoji": "🇨🇴",
   "region": "Pacific coast / Esmeraldas",
+  "family": "african-diaspora",
   "era": "Colonial to present",
-  "tagline": "Afro-Pacific marimba courtship dance.",
-  "profile": "An Afro-descendant marimba dance-music of Colombia's South Pacific coast (Choco, Valle del Cauca, Cauca, Narino) and Ecuador's Esmeraldas, in 6/8 with interlocking polyrhythms and call-and-response vocals (Smithsonian Folklife; Music of Colombia, Wikipedia). The ensemble centers on the marimba de chonta, cununo drums, bombo and guasa shaker; a courtship dance with handkerchief play and ritual links to arrullos and alabaos.",
-  "insight": "Currulao is integral to UNESCO's 'Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador' (file 01099): inscribed via Decision 5.COM 6.8 (Nairobi, 2010) and extended on 2 December 2015 in Windhoek to include Ecuador (UNESCO ICH).",
+  "tagline": "Afro-Pacific courtship dance of circling figures, handkerchiefs, and cununos.",
+  "profile": "Currulao is a folkloric dance and musical genre of the Pacific coast of Colombia and the Esmeraldas province of Ecuador. Originating in the colonial era among enslaved African miners along western river basins, it is traditionally known as bambuco viejo. Performed by loose couples, the dance depicts courtship through intersecting paths, rotations, advances, and retreats. The man courts his partner with strong, agile gestures and handkerchief waving while the woman maintains a quiet, composed grace.",
+  "insight": "Named after the African cununo drum, currulao matches a man's vigorous kicks, leaps, and handkerchief snaps against a woman's calm gliding across figures of eight.",
   "aliases": [
    "marimba dance",
    "baile de marimba",
    "bambuco viejo",
-   "bereju"
+   "bereju",
+   "bambuco antiguo",
+   "cununao"
   ],
   "related": [
    "abozao",
@@ -32,8 +36,13 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-and-esmeraldas-province-of-ecuador-01099",
-   "https://en.wikipedia.org/wiki/Music_of_Colombia"
+   "https://en.wikipedia.org/wiki/Music_of_Colombia",
+   "https://en.wikipedia.org/wiki/Music_of_Latin_America",
+   "https://www.wikidata.org/wiki/Q5794983",
+   "https://es.wikipedia.org/wiki/Currulao",
+   "https://archive.org/details/honoringafrocol1226beta"
   ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Music_of_Latin_America",
   "wikidata_qid": "Q5794983",
   "unesco": true,
   "hero_video_youtube_id": "71hH12fD8oM",
@@ -45,15 +54,442 @@
   },
   "lat": 3.88,
   "lng": -77.07,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-22T17:35:51Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Currulao, historically known as bambuco viejo or bambuco antiguo, is the principal traditional dance and musical genre of Afro-descendant communities along the Pacific coast of Colombia and the province of Esmeraldas in Ecuador. Its linguistic root connects directly to cununao, referencing the cununo drums of African heritage that drive the rhythmic core of the Pacific region. Originating over four hundred years ago during the colonial era, the tradition carries the cultural lineage of enslaved Africans who worked in the mining camps along the western river basins.\n\nDanced by loose couples, currulao unfolds as an expressive courtship drama intertwined with themes of love and nature. The choreography is built upon two concurrent movement dynamics: direct linear progression and circular rotation. Couples trace small circles that weave across the floor in patterns resembling a figure eight. Core choreographic figures feature dancers confronting each other in groups, advancing and retreating in sequential order, crossing spatial paths, executing spins, and performing dynamic jumps. Throughout the interaction, dancers maintain a ritual seriousness of expression alongside an upright, slender posture.\n\nThe dynamic contrast between roles defines the dance. The male dancer executes agile, vigorous movements loaded with physical strength, yet controlled so as not to disrupt the overall harmony of the piece. He works actively to woo his partner, deploying flirtatious steps, kicks, knee bends, fanning motions, and sharp, sweeping gestures with a handheld handkerchief. In contrast, the female partner dances calmly and smoothly, holding a steady center while acknowledging his advances with subtle gestures, posture, and coordinated handkerchief work.\n\nMusically, currulao is anchored by the Afro-Pacific percussion ensemble, specifically the cununos alongside regional traditions linked to coastal marimba music. Regional variations have developed over time across Pacific communities, producing distinct movement and rhythmic nuances identified with traditions such as berejú, patacoré, juga, bámbara negra, caderona, and pango. Renowned contemporary exponents such as Nidia Góngora and the group Canalón de Timbiquí continue to sustain and share the genre internationally.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Aterciopelados_-_Bumbershoot_2010_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Aterciopelados_-_Bumbershoot_2010_-_02.jpg/1280px-Aterciopelados_-_Bumbershoot_2010_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Joe Mabel / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAterciopelados_-_Bumbershoot_2010_-_02.jpg",
+    "description": "Aterciopelados play at Bumbershoot, Seattle Center, Seattle, Washington."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Man%C3%A1_-_Rock_in_Rio_Madrid_2012_-_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Man%C3%A1_-_Rock_in_Rio_Madrid_2012_-_57.jpg/1280px-Man%C3%A1_-_Rock_in_Rio_Madrid_2012_-_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 2000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Carlos Delgado / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMan%C3%A1_-_Rock_in_Rio_Madrid_2012_-_57.jpg",
+    "description": "Maná in concert in Rock in Rio in Madrid in 2012."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Brazilian_singer%2C_Daniela_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Brazilian_singer%2C_Daniela_Mercury.jpg/1280px-Brazilian_singer%2C_Daniela_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4368,
+    "height": 2912,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Ministry of Culture of Brazil / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrazilian_singer%2C_Daniela_Mercury.jpg",
+    "description": "Musical Entertainment with the participation of artists in the context of the celebrations of 510 years of the discovery of Brazil and 35 years of Independence of Cape Verde"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Erika_Ender_pic_by_Raymond_Collazo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Erika_Ender_pic_by_Raymond_Collazo.jpg/1280px-Erika_Ender_pic_by_Raymond_Collazo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2985,
+    "height": 4506,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Erikaender / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AErika_Ender_pic_by_Raymond_Collazo.jpg",
+    "description": "Erika Ender. Cantante, Compositora, Actriz, Productora de TV"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mirella_Cesa_en_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mirella_Cesa_en_2016.jpg/1280px-Mirella_Cesa_en_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 6016,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "LocoWiki / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMirella_Cesa_en_2016.jpg",
+    "description": "Mirella Cesa en 2016"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Los_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Los_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg/1280px-Los_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1727,
+    "height": 1139,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "No especificado / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALos_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg",
+    "description": "Image of Los Prisioneros in Pelo magazine, Argentina, 1985."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%28Auch%29_Fl%C3%BBte_de_pan_d%C3%A9cor%C3%A9_%27Mus%C3%A9e_des_Am%C3%A9riques%27_-_Auch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/%28Auch%29_Fl%C3%BBte_de_pan_d%C3%A9cor%C3%A9_%27Mus%C3%A9e_des_Am%C3%A9riques%27_-_Auch.jpg/1280px-%28Auch%29_Fl%C3%BBte_de_pan_d%C3%A9cor%C3%A9_%27Mus%C3%A9e_des_Am%C3%A9riques%27_-_Auch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2421,
+    "height": 7167,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Didier Descouens / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%28Auch%29_Fl%C3%BBte_de_pan_d%C3%A9cor%C3%A9_%27Mus%C3%A9e_des_Am%C3%A9riques%27_-_Auch.jpg",
+    "description": ""
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-02T21:14:52Z",
    "soft_fail": []
+  }
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Currulao, also known historically as bambuco viejo or bambuco antiguo, carries an African heritage brought by enslaved women and men who arrived more than 400 years ago. Its origins are tied to the colonial mining camps along the western river basins of Colombia's Pacific coast. The word currulao traces to cununao, referring directly to the cununo drums of African origin.",
+   "how_it_is_danced": "The dance is performed by loose couples centered on courtship themes. The choreography combines circular rotation with linear travel, weaving small circles into figures of eight. Key formations include group confrontations, sequential advances and retreats, intersecting crossings, spins, and jumps. The male dancer performs vigorous, forceful movements, seducing the woman with kicks, bends, fans, and sharp handkerchief snaps, while the woman dances with calm, tranquil composure.",
+   "music_and_instruments": "Currulao is both a dance and a prominent musical rhythm of the Pacific region. Its music is deeply connected to African drumming traditions, highlighted by the cununo drum, from which its name derives. In Colombia and the Esmeraldas province of Ecuador, it is also intertwined with coastal marimba music traditions.",
+   "costume_and_setting": "Dancers perform with handheld handkerchiefs (pañuelos), which serve as central props for gestural play, fanning, and snapping. The dancers maintain an aesthetic defined by slender poise and a focused ritual seriousness in their facial expressions.",
+   "occasions_and_meaning": "Currulao expresses themes of love, nature, and courtship, while holding references to an ancestral sacramental rite of strength and magic. It reflects more than four centuries of Afro-descendant cultural heritage and ancestral identity in the Pacific lowlands.",
+   "notable_figures": "Leading exponents of currulao include singer Nidia Góngora and the musical group Canalón de Timbiquí, who achieved a Grammy nomination for their work celebrating Pacific folklore.",
+   "regional_variants": "The dance pattern has experienced regional modifications, associated with specific local forms and styles including berejú, patacoré, juga, bámbara negra, caderona, and pango. In Ecuador, the name bambuco antiguo is still commonly applied to the genre.",
+   "lineage": "Originating from enslaved African populations in colonial river mining settlements, currulao retains strong ancestral African ties while showing colonial-era historical contacts, including Spanish influences noted in Pacific music forms."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Face partner in loose couple formation and establish a slender, upright posture with ritual seriousness.",
+    "Advance and retreat sequentially along direct lines toward and away from partner.",
+    "Trace rotating circular paths that weave into figures of eight across the floor.",
+    "Execute crossings and intersections between partners while manipulating a handkerchief.",
+    "Male role incorporates vigorous kicks, knee bends, spins, jumps, and sharp handkerchief flourishes while female role glides smoothly and calmly."
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Loose couples dancing simultaneously in linear and circular paths, forming small circles, figures of eight, and group confrontations.",
+   "level_notes": "Beginners focus on the figure-eight spatial pathways and the contrast between male energetic vigor and female tranquil carriage."
+  },
+  "claims": [
+   {
+    "text": "Currulao is a musical genre and folkloric dance originating in Colombia.",
+    "source": "https://www.wikidata.org/wiki/Q5794983"
+   },
+   {
+    "text": "The dance is primarily practiced in the Pacific region of Colombia and the Esmeraldas province of Ecuador.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "Currulao is traditionally known as bambuco viejo, a name still used in Ecuador.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "The name currulao derives from cununao, referencing the African-descendant cununo drums.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "Enslaved African miners introduced the foundational cultural influences along western river basins over 400 years ago.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "The dance is performed by loose couples depicting themes of love and nature.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "Male dancers use forceful movements, kicks, and handkerchief snaps while women dance calmly.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "The choreography combines rotational and direct movements tracing small circles in figures of eight.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "Prominent choreographic figures include group confrontations, advances and retreats, crossings, spins, and jumps.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "The dance pattern has regional variants such as berejú, patacoré, juga, bámbara negra, caderona, and pango.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "Canalón de Timbiquí and Nidia Góngora are notable musical exponents, earning a Grammy nomination for their work.",
+    "source": "https://es.wikipedia.org/wiki/Currulao"
+   },
+   {
+    "text": "The Pacific frog Epipedobates currulao was named in honor of the Pacific music and dance genre currulao or bambuco viejo.",
+    "source": "https://archive.org/details/honoringafrocol1226beta"
+   }
+  ],
+  "citation": {
+   "claims": 12,
+   "supported": 12,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Aterciopelados - Bumbershoot 2010 - 02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Aterciopelados_-_Bumbershoot_2010_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Aterciopelados_-_Bumbershoot_2010_-_02.jpg/1280px-Aterciopelados_-_Bumbershoot_2010_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Joe Mabel",
+    "description": "Aterciopelados play at Bumbershoot, Seattle Center, Seattle, Washington.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAterciopelados_-_Bumbershoot_2010_-_02.jpg",
+    "attribution": "Joe Mabel / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Maná - Rock in Rio Madrid 2012 - 57.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Man%C3%A1_-_Rock_in_Rio_Madrid_2012_-_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Man%C3%A1_-_Rock_in_Rio_Madrid_2012_-_57.jpg/1280px-Man%C3%A1_-_Rock_in_Rio_Madrid_2012_-_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 2000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Carlos Delgado",
+    "description": "Maná in concert in Rock in Rio in Madrid in 2012.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMan%C3%A1_-_Rock_in_Rio_Madrid_2012_-_57.jpg",
+    "attribution": "Carlos Delgado / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Brazilian singer, Daniela Mercury.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Brazilian_singer%2C_Daniela_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Brazilian_singer%2C_Daniela_Mercury.jpg/1280px-Brazilian_singer%2C_Daniela_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4368,
+    "height": 2912,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Ministry of Culture of Brazil",
+    "description": "Musical Entertainment with the participation of artists in the context of the celebrations of 510 years of the discovery of Brazil and 35 years of Independence of Cape Verde",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrazilian_singer%2C_Daniela_Mercury.jpg",
+    "attribution": "Ministry of Culture of Brazil / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Erika Ender pic by Raymond Collazo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Erika_Ender_pic_by_Raymond_Collazo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Erika_Ender_pic_by_Raymond_Collazo.jpg/1280px-Erika_Ender_pic_by_Raymond_Collazo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2985,
+    "height": 4506,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Erikaender",
+    "description": "Erika Ender. Cantante, Compositora, Actriz, Productora de TV",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AErika_Ender_pic_by_Raymond_Collazo.jpg",
+    "attribution": "Erikaender / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Mirella Cesa en 2016.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mirella_Cesa_en_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mirella_Cesa_en_2016.jpg/1280px-Mirella_Cesa_en_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 6016,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LocoWiki",
+    "description": "Mirella Cesa en 2016",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMirella_Cesa_en_2016.jpg",
+    "attribution": "LocoWiki / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Los Prisioneros - Revista Pelo Argentina 1987.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Los_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Los_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg/1280px-Los_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1727,
+    "height": 1139,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "No especificado",
+    "description": "Image of Los Prisioneros in Pelo magazine, Argentina, 1985.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALos_Prisioneros_-_Revista_Pelo_Argentina_1987.jpg",
+    "attribution": "No especificado / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:(Auch) Flûte de pan décoré 'Musée des Amériques' - Auch.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%28Auch%29_Fl%C3%BBte_de_pan_d%C3%A9cor%C3%A9_%27Mus%C3%A9e_des_Am%C3%A9riques%27_-_Auch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/%28Auch%29_Fl%C3%BBte_de_pan_d%C3%A9cor%C3%A9_%27Mus%C3%A9e_des_Am%C3%A9riques%27_-_Auch.jpg/1280px-%28Auch%29_Fl%C3%BBte_de_pan_d%C3%A9cor%C3%A9_%27Mus%C3%A9e_des_Am%C3%A9riques%27_-_Auch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2421,
+    "height": 7167,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Didier Descouens",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%28Auch%29_Fl%C3%BBte_de_pan_d%C3%A9cor%C3%A9_%27Mus%C3%A9e_des_Am%C3%A9riques%27_-_Auch.jpg",
+    "attribution": "Didier Descouens / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific musical meter and exact tempo (BPM) are not detailed in the sources.",
+   "Costume textile details are not described in the sources beyond the use of handkerchiefs."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "cununos",
+    "marimba"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "ancestral",
+    "ritual",
+    "vigorous",
+    "agile",
+    "courtship"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Driven by the prominent pulse of African-derived cununo drums and coastal percussion, creating an agile, driving foundation for courtship dance."
+  },
+  "movement_profile": {
+   "posture": "Slender, upright carriage with a serious, ritual facial expression.",
+   "footwork": "Sequence of advancing and retreating steps, agile turns, kicks, knee bends, and jumps.",
+   "arms_and_hands": "Handheld handkerchief manipulations including fanning, brisk waving, and flirtatious gestural play.",
+   "hips_and_torso": "Controlled torso maintaining vertical harmony despite forceful male kicks and deep knee flexions.",
+   "formation_and_space": "Small circles weaving into a figure eight, incorporating group confrontations, linear advances, retreats, and partner crossings.",
+   "partnering": "Loose couple courtship; dancers do not hold each other physically but interact through handkerchief play, spatial lines, and contrasting energetic roles.",
+   "tempo_feel": "Agile and vigorous.",
+   "signature_moves": [
+    {
+     "name": "Ocho",
+     "description": "Spatial pathway tracing small interlocking circles that form a figure eight."
+    },
+    {
+     "name": "Juego de pañuelo",
+     "description": "Expressive flicking, fanning, and snapping of a handheld handkerchief toward the partner."
+    },
+    {
+     "name": "Patadas y flexiones",
+     "description": "Forceful kicks and deep knee bends performed by the male dancer during courtship displays."
+    }
+   ],
+   "levels_and_jumps": "Male role features elevated leaps, jumps, and low knee bends; female role remains primarily upright and level.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid breaking the dance's harmony with uncoordinated excessive force; avoid breaking the ritual seriousness of the facial expression."
+  },
+  "episode_brief": {
+   "title_hook": "The Courtship of the Pacific Rainforest",
+   "logline": "Along the Pacific rivers of Colombia and Ecuador, dancers trace ancient figures of eight to the pulse of cununo drums, enacting a powerful courtship with flying handkerchiefs.",
+   "beats": [
+    "Open along the riverbanks of the Pacific lowlands with the sound of the cununo drum.",
+    "Introduce the historical roots of the dance among enslaved African river miners over four centuries ago.",
+    "Break down the spatial footprint of currulao: small rotational circles intersecting into a figure of eight.",
+    "Showcase the sharp contrast between the man's forceful kicks and the woman's tranquil composure.",
+    "Explore the handling and language of the handkerchief during partner confrontation.",
+    "Highlight modern guardians of the tradition including Nidia Góngora and Canalón de Timbiquí."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Foundation",
+     "goal": "Master the loose couple spatial geometry and posture.",
+     "drills": [
+      "Practice the upright, slender stance with focused ritual facial presence.",
+      "Walk linear advances and retreats confronting a partner.",
+      "Trace the interlocking figure-of-eight pathway across the floor."
+     ]
+    },
+    {
+     "level": "Handkerchief & Interaction",
+     "goal": "Integrate handkerchief manipulation with spatial crossings.",
+     "drills": [
+      "Execute basic handkerchief fanning and snapping motions.",
+      "Coordinate handkerchief waving while passing through partner intersections.",
+      "Practice rotational turns while maintaining visual focus on partner."
+     ]
+    },
+    {
+     "level": "Stylisation & Dynamics",
+     "goal": "Differentiate male vigorous accents from female tranquil glide.",
+     "drills": [
+      "Drill male kicks and knee bends without sacrificing postural balance.",
+      "Refine the female smooth traveling step along circular paths.",
+      "Combine jumps, turns, and handkerchief snaps in full couple improvisation."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "White handkerchiefs fluttering and snapping through the air.",
+    "Overhead patterns showing dancers tracing figures of eight.",
+    "Hands striking cununo drums.",
+    "Contrasting close-ups of serene female footwork and explosive male kicks."
+   ],
+   "instructor_persona": "A focused, grounded Afro-Pacific master dancer who emphasizes ritual respect, posture, and sharp handkerchief technique.",
+   "music_cue": "An unbroken rhythm driven by cununo drums and Pacific percussion."
+  },
+  "connections": [
+   {
+    "name": "Berejú",
+    "relation": "variant",
+    "note": "A regional variant and rhythm linked to the broader currulao dance pattern."
+   },
+   {
+    "name": "Patacoré",
+    "relation": "variant",
+    "note": "A regional style sharing movement and rhythmic roots with currulao."
+   },
+   {
+    "name": "Juga",
+    "relation": "variant",
+    "note": "A related Afro-Pacific musical and choreographic form."
+   },
+   {
+    "name": "Caderona",
+    "relation": "variant",
+    "note": "A Pacific coastal dance variant related to currulao."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count.",
+    "standing_version": "Step gently along the figure-eight floor path at a steady walking cadence; omit leaps, jumps, and explosive kicks, replacing them with modest low-impact heel taps.",
+    "tempo_and_range": "Reduce the spatial size of the figure eight and perform movements at a relaxed, moderate tempo.",
+    "counts": "Count steps in steady 4-count or 8-count walking phrases.",
+    "avoid": [
+     "Jumps",
+     "High kicks",
+     "Deep knee flexions",
+     "Abrupt turns that risk balance"
+    ]
+   },
+   "children": {
+    "game_version": "Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle.",
+    "duration_minutes": "20",
+    "counts": "Simplified 4-count walking and fanning beats.",
+    "avoid": [
+     "Uncontrolled forceful kicking",
+     "Colliding during intersecting crosses"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-22T17:35:51Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "via": {
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -108,6 +544,15 @@
    }
   }
  ],
- "fingerprint": "66617adc45f43231",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/currulao.json"
+ },
+ "fingerprint": "6cbaa6bcc2a2243c",
+ "updated": "2026-12-22"
 }

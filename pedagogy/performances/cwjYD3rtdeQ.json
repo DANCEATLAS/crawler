@@ -1,0 +1,73 @@
+{
+ "youtube_id": "cwjYD3rtdeQ",
+ "slug": "chilena-mexico",
+ "dance": "Chilena",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:17:31Z",
+ "url": "https://www.youtube.com/watch?v=cwjYD3rtdeQ",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "large outdoor amphitheater stage with a band on risers in the background and a large seated audience",
+  "dancers": "large group of mixed couples, roughly 12 to 14 pairs of men and women",
+  "formation_and_space": "starts in a long horizontal line across the stage, then pairs break out into individual couple formations moving around the space",
+  "posture": "upright torso, erect posture, with slight forward inclination during energetic footwork",
+  "footwork": "quick heel and toe tapping steps, lively rhythmic shifting of weight on the beat",
+  "arms_and_hands": "women hold and wave large ruffled skirts, men hold a handkerchief in one hand and wave it in the air; both wear straw hats",
+  "hips_and_torso": "minimal hip movement, torso remains upright and stable while limbs and skirts move dynamically",
+  "partnering": "couples dance facing each other, occasionally holding hands or circling around one another with arm extensions",
+  "levels_jumps_turns": "frequent spinning turns of both partners, upright posture maintained with no floor work or jumps",
+  "costume_and_props": "women wear colorful, tiered ruffled long dresses with white blouses and jewelry; men wear white trousers, white shirts, red neckerchiefs, and straw hats; props include handkerchiefs and colorful skirts",
+  "cannot_infer": "rapid footwork details are obscured by long skirts and low camera angles",
+  "music_heard": {
+   "instruments": [
+    "brass instruments",
+    "accordions",
+    "percussion",
+    "drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 12,
+    "end_s": 22,
+    "what": "Dancers step outward from a straight line while sweeping their skirts and waving handkerchiefs in unison."
+   },
+   {
+    "start_s": 47,
+    "end_s": 60,
+    "what": "Couples pair up and execute circular turns while holding handkerchiefs overhead and manipulating their full skirts."
+   },
+   {
+    "start_s": 204,
+    "end_s": 220,
+    "what": "Dancers perform synchronized stepping while exchanging sides with their partners in a lively pattern."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:23Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Mexican coastal couple dance performance of chilenas.",
+    "why": "The video features couples performing chilenas at the Guelaguetza, matching the regional style, instrumentation, and traditional courtship gestures described for the Mexican chilena.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

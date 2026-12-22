@@ -1,0 +1,275 @@
+{
+ "youtube_id": "oWDxLxFFpZY",
+ "slug": "step-dance-ireland",
+ "dance": "Irish stepdance",
+ "title": "How to Do a Beginner Routine | Irish Step Dancing",
+ "channel": "Howcast",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-22T18:59:09Z",
+ "url": "https://www.youtube.com/watch?v=oWDxLxFFpZY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains concepts using linguistic analogies, comparing dance vocabulary to letters and sequences to words. She breaks down the routine step-by-step and demonstrates with a second dancer.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "intro",
+    "note": "Instructor introduces combining Irish step dancing moves into a beginner routine."
+   },
+   {
+    "t": "0:41",
+    "segment": "breakdown",
+    "note": "Demonstrating three basic Irish dance moves: skips, point hop backs, and side sevens."
+   },
+   {
+    "t": "1:26",
+    "segment": "breakdown",
+    "note": "Combining the moves into an 8-bar sequence on the right side."
+   },
+   {
+    "t": "2:34",
+    "segment": "breakdown",
+    "note": "Demonstrating the same sequence symmetrically on the left side."
+   },
+   {
+    "t": "3:13",
+    "segment": "follow_along",
+    "note": "Demonstrating the beginner routine continuously on both right and left sides."
+   }
+  ],
+  "counting_scheme": "1-2-3-2-2-3-3-2-3-4-2-3",
+  "cues": [
+   "Ready and 1 2 3"
+  ],
+  "metaphors": [
+   "Your vocabulary as being letters and your sequence as being words"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "skips",
+    "counts": "1-2-3 / 2-2-3 / 3-2-3",
+    "description": "a series of hops on one foot while the other foot is held in front, alternating feet; arms at sides",
+    "t": "0:45"
+   },
+   {
+    "name": "side seven",
+    "counts": "1-2-3-4-5-6-7",
+    "description": "a series of hops and steps moving to the side; arms at sides",
+    "t": "1:11"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear analogies connecting vocabulary to letters and sequences to words",
+    "Breaking down the routine into right and left sides"
+   ],
+   "what_hinders": [
+    "No close-up footwork explanation during the breakdown"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:17",
+    "text": "Now it is time to take that vocabulary and put it into a sequence."
+   },
+   {
+    "t": "2:25",
+    "text": "In Irish dance, to choreograph a step, we always do eight bars on the right side."
+   },
+   {
+    "t": "3:41",
+    "text": "That is one example of how to do a beginner routine in Irish dance."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 4,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Instructor stands talking to camera while a second dancer stands silently beside her.",
+    "viewpoint": "front",
+    "cannot_infer": "unknown",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 41,
+    "end_s": 50,
+    "topic": "movement",
+    "observation": "Instructor demonstrates skips while counting aloud.",
+    "viewpoint": "front",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 97,
+    "end_s": 102,
+    "topic": "movement",
+    "observation": "Demonstration of point hop backs focusing on lower body.",
+    "viewpoint": "front",
+    "cannot_infer": "upper body posture",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Explains choreography using a linguistic metaphor comparing dance steps to letters and words.",
+  "steps_first_study": [
+   {
+    "name": "skips",
+    "counts": "1-2-3",
+    "description": "Skipping steps performed in a circle."
+   },
+   {
+    "name": "point hop backs",
+    "counts": "1-2",
+    "description": "Pointing and hopping backward."
+   },
+   {
+    "name": "side sevens",
+    "counts": "1-2-3-4-5-6-7",
+    "description": "Traveling step to the side."
+   }
+  ]
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-22T19:08:42Z",
+  "window": {
+   "start_s": 21,
+   "end_s": 501,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "0:45",
+      "name": "skips",
+      "counts": "1-2-3 / 2-2-3 / 3-2-3",
+      "feet": "a series of hops on one foot while the other foot is held in front, alternating feet",
+      "body": "arms at sides"
+     },
+     {
+      "t": "0:58",
+      "name": "point hop back",
+      "counts": "1-2",
+      "feet": "point the toe of one foot in front, then hop on the other foot while bringing the first foot behind the supporting leg",
+      "body": "arms at sides"
+     },
+     {
+      "t": "1:11",
+      "name": "side seven",
+      "counts": "1-2-3-4-5-6-7",
+      "feet": "a series of hops and steps moving to the side",
+      "body": "arms at sides"
+     }
+    ],
+    "pattern": "The routine consists of 4 skips, 2 point hop backs, and a side seven, repeated on both the right and left sides.",
+    "cannot_tell": "The exact tempo of the music is not provided.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3 / 5-6-7",
+    "steps": [
+     {
+      "t": "0:43",
+      "name": "skips",
+      "counts": "1-2-3 / 2-2-3 / 3-2-3",
+      "feet": "three hops on each foot, traveling in a circle",
+      "body": "arms by sides"
+     },
+     {
+      "t": "0:58",
+      "name": "point hop backs",
+      "counts": "1-2 / 1-2",
+      "feet": "two point hop backs",
+      "body": "arms by sides"
+     },
+     {
+      "t": "1:10",
+      "name": "side sevens",
+      "counts": "1-2-3-4-5-6-7",
+      "feet": "side seven steps traveling right",
+      "body": "arms by sides"
+     },
+     {
+      "t": "1:33",
+      "name": "skips",
+      "counts": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+      "feet": "four skips in a circle around oneself",
+      "body": "arms by sides"
+     },
+     {
+      "t": "1:44",
+      "name": "point hop backs",
+      "counts": "1-2",
+      "feet": "two point hop backs starting right foot first",
+      "body": "arms by sides"
+     },
+     {
+      "t": "1:51",
+      "name": "side sevens",
+      "counts": "1-2-3-4-5-6-7",
+      "feet": "side sevens traveling right",
+      "body": "arms by sides"
+     },
+     {
+      "t": "2:44",
+      "name": "skips",
+      "counts": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+      "feet": "four skips in a circle around oneself starting left foot",
+      "body": "arms by sides"
+     },
+     {
+      "t": "2:51",
+      "name": "point hop backs",
+      "counts": "1-2",
+      "feet": "two point hop backs starting with left foot",
+      "body": "arms by sides"
+     },
+     {
+      "t": "2:53",
+      "name": "side sevens",
+      "counts": "1-2-3-4-5-6-7",
+      "feet": "side sevens traveling left",
+      "body": "arms by sides"
+     }
+    ],
+    "pattern": "The routine consists of skips in a circle, point hop backs, and side sevens performed first on the right side (8 counts), then symmetrically repeated on the left side (8 counts).",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.67,
+  "agree": "same_moments"
+ }
+}

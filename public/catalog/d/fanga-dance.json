@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "fanga-dance",
  "name": "Fanga",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "LR"
@@ -67,28 +67,16 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "teaching_held": {
+   "why": "same_dance",
+   "with": "fanga"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-12-06T19:41:14Z",
    "soft_fail": []
-  },
-  "tutorials": [
-   {
-    "youtube_id": "cUFBRK2Vyjk",
-    "title": "Fanga Alafia Dance (Step by step) Video",
-    "channel": "Mrs. Prestwood's Music Channel",
-    "level": "general",
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "7jlD-AKQ9IE",
-    "title": "AFRICAN DANCE ~ LEARNING \"FANGA ALAFIA\" WELCOME DANCE SONG (Funga Alafia Dance)",
-    "channel": "His Hem Dance Ministry",
-    "level": "general",
-    "lesson_status": "candidate"
-   }
-  ]
+  }
  },
  "profile": {
   "sections": {
@@ -100,12 +88,6 @@
    "notable_figures": "Key figures include Pearl Primus, who wrote the 1959 version; Asadata Dafora, an early practitioner in the US; Babatunde Olatunji, who popularized it in Harlem; and LaRocque Bey, who composed the accompanying song.",
    "regional_variants": "The dance has roots in Liberia and Sierra Leone, but the most widely known version is the one developed in the United States by Primus and Olatunji, which incorporates African American folk melodies.",
    "lineage": "Fanga is linked to the National Dance Company of Liberia and was passed down through Pearl Primus to her students, including Merle Afida Derby and Joan Akwasiba Derby."
-  },
-  "teaching": {
-   "rhythm": "Based on the Fanga drum rhythm",
-   "formation": "not described in sources",
-   "level_notes": "Accessible as a welcome dance, but requires understanding of the rhythmic relationship with the drum.",
-   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -166,28 +148,6 @@
    ],
    "sound_description": "The sound is characterized by prominent drumming (fanga) and a vocal melody derived from the American folk song Li'l Liza Jane. Lyrics include the words alafia and ashe."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Gestures of invocation to the earth and sky",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "not described in sources",
-   "partnering": "None",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "Invocation to the Earth",
-     "description": "A symbolic gesture directed toward the ground as part of the opening ceremony."
-    },
-    {
-     "name": "Invocation to the Sky",
-     "description": "A symbolic gesture directed toward the heavens."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Rhythm of Welcome",
    "logline": "Discover how a Liberian invocation became a cornerstone of African dance in America through the vision of Pearl Primus.",
@@ -204,7 +164,6 @@
     "Hands reaching upward and downward",
     "The vibrant energy of a Harlem dance studio in the 1960s"
    ],
-   "instructor_persona": "A cultural historian and dancer who emphasizes the symbolic weight of every gesture.",
    "music_cue": "The Fanga drum rhythm transitioning into the 'Li'l Liza Jane' melody with vocal chants."
   },
   "connections": [
@@ -217,40 +176,14 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the invocation gestures to the earth and sky while seated, focusing on arm extension and torso alignment.",
-    "standing_version": "Perform the greeting steps with a chair for balance, reducing the depth of the reach to the earth.",
-    "tempo_and_range": "Slow the drum rhythm to allow for deliberate, mindful gestures.",
-    "counts": "Use a simple 4-count pulse for the arm movements.",
-    "avoid": [
-     "Deep bending to the floor",
-     "Rapid weight shifts"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where children mimic the invocation gestures and shout 'Alafia!'",
-    "duration_minutes": "5",
-    "counts": "Simple 1-2-3-4 marching counts.",
-    "avoid": [
-     "Complex rhythmic syncopation",
-     "Long periods of standing still"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-29T19:19:37Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
-  "of": 15,
+  "have": 5,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -263,272 +196,18 @@
    "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
- "lessons": [
-  {
-   "youtube_id": "7jlD-AKQ9IE",
-   "url": "https://www.youtube.com/watch?v=7jlD-AKQ9IE",
-   "title": "AFRICAN DANCE ~ LEARNING \"FANGA ALAFIA\" WELCOME DANCE SONG (Funga Alafia Dance)",
-   "channel": "His Hem Dance Ministry",
-   "analysed_on": "2026-12-14",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "call-and-response",
-   "parts": [
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "intro",
-     "note": "Introduction and welcoming context about ancestors and energy"
-    },
-    {
-     "t": "0:25",
-     "seconds": 25,
-     "segment": "breakdown",
-     "note": "Breaking down the Funga Alafia song lyrics and clapping rhythm"
-    },
-    {
-     "t": "1:27",
-     "seconds": 87,
-     "segment": "music_practice",
-     "note": "Practicing rhythm and song together"
-    },
-    {
-     "t": "2:32",
-     "seconds": 152,
-     "segment": "slow_practice",
-     "note": "Slow practice and identifying parts students struggle with"
-    },
-    {
-     "t": "3:35",
-     "seconds": 215,
-     "segment": "follow_along",
-     "note": "Call-and-response song practice"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Funga Alafia song and rhythm",
-     "counts": "call-and-response",
-     "description": "Singing and clapping the welcome song"
-    }
-   ],
-   "cues": [
-    "Funga alafia, ashe, ashe",
-    "Kambo e lei kambo, ashe, ashe",
-    "You sing"
-   ],
-   "images": [
-    "energy of the doctor King",
-    "energy of the ancestors"
-   ],
-   "common_mistakes": [
-    "having trouble with the second song line"
-   ],
-   "teacher_style": "The teacher breaks down song lyrics and rhythm patterns step by step, demonstrating call-and-response vocal delivery. She encourages students patiently and uses repetition to ensure correct pronunciation and timing.",
-   "distinctive_method": "Focusing intensely on call-and-response song lyrics, pronunciation, and clapping rhythm as the primary foundational lesson before dance movement.",
-   "what_works": [
-    "breaking lyrics into smaller chunks",
-    "call-and-response repetition"
-   ],
-   "what_hinders": [
-    "only audio and rhythm shown without dance step demonstration"
-   ],
-   "evidence": [
-    {
-     "start_s": 9,
-     "end_s": 24,
-     "topic": "teaching",
-     "observation": "Teacher speaking over a static image explaining background and context of the song",
-     "viewpoint": "front",
-     "cannot_infer": "any dance movement",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 25,
-     "end_s": 50,
-     "topic": "teaching",
-     "observation": "Teacher clapping hands and singing the first lines of the song",
-     "viewpoint": "front",
-     "cannot_infer": "any dance movement",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "cUFBRK2Vyjk",
-   "url": "https://www.youtube.com/watch?v=cUFBRK2Vyjk",
-   "title": "Fanga Alafia Dance (Step by step) Video",
-   "channel": "Mrs. Prestwood's Music Channel",
-   "analysed_on": "2026-12-15",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "step-close-step-close",
-   "parts": [
-    {
-     "t": "0:13",
-     "seconds": 13,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the footwork for the Fanga Alafia dance."
-    },
-    {
-     "t": "1:05",
-     "seconds": 65,
-     "segment": "breakdown",
-     "note": "The teacher introduces the English choreography."
-    },
-    {
-     "t": "3:05",
-     "seconds": 185,
-     "segment": "layering",
-     "note": "The teacher adds hand movements to the existing footwork."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Fanga Alafia footwork",
-     "counts": "step-close-step-close",
-     "description": "A rhythmic stepping pattern moving side to side."
-    },
-    {
-     "name": "English choreography",
-     "description": "A sequence of arm movements accompanying the English lyrics."
-    },
-    {
-     "name": "Hand movements",
-     "description": "A turning motion with the hands, described as opening cabinets."
-    }
-   ],
-   "cues": [
-    "step, close, step, close",
-    "welcome to everyone",
-    "open arms",
-    "peace, love, goodwill to you",
-    "we're glad you've come"
-   ],
-   "images": [
-    "opening cabinets"
-   ],
-   "teacher_style": "The teacher uses a direct, step-by-step instructional approach, breaking down movements into manageable segments. She maintains a positive and encouraging tone throughout the lesson, frequently checking in with the students.",
-   "distinctive_method": "The teacher uses a layering approach, teaching the footwork first, then the English choreography, and finally adding hand movements to the Fanga section.",
-   "what_works": [
-    "The teacher breaks down the dance into small, manageable parts.",
-    "The teacher uses clear, repetitive verbal cues."
-   ],
-   "what_hinders": [
-    "The video lacks a variety of camera angles, which can make it difficult to see the footwork clearly."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in front of the camera and explains the dance.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 13,
-     "end_s": 20,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the footwork by stepping to the side and closing.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 105,
-     "end_s": 110,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the arm movements for the English lyrics.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 312,
-     "end_s": 318,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the hand movements while stepping.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "CsX_jGr5ylk",
-   "url": "https://www.youtube.com/watch?v=CsX_jGr5ylk",
-   "analysed_on": "2026-12-06",
-   "observation": {
-    "setting": "on a stage indoors with a painted tropical sunset backdrop during a school or community program",
-    "dancers": "a group of children, predominantly young girls, mixed ages",
-    "formation_and_space": "group arranged in rows across the stage, moving across the stage and traveling in a line off stage",
-    "posture": "upright torso with soft knees, slight forward lean during energetic stepping",
-    "footwork": "bouncing steps on the beat with side-to-side weight shifts and traveling steps",
-    "arms_and_hands": "arms raised overhead or extended outward, clapping and gesturing rhythmically",
-    "hips_and_torso": "subtle torso bends and hip movement coordinated with arm gestures",
-    "partnering": "none, solo dancing within a group formation",
-    "levels_jumps_turns": "low level leaps and small jumps, staying mostly upright with grounded steps",
-    "costume_and_props": "children wear dark leggings and tops with colorful patterned wraps or skirts of different colors",
-    "cannot_infer": "exact foot placement and rapid weight changes are obscured by wide shots and video resolution",
-    "music_heard": {
-     "instruments": [
-      "drum"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 30,
-      "end_s": 42,
-      "what": "dancers step side to side while raising and waving arms overhead to the rhythm"
-     },
-     {
-      "start_s": 46,
-      "end_s": 60,
-      "what": "group bounces on knees while clapping hands and turning in place"
-     },
-     {
-      "start_s": 105,
-      "end_s": 115,
-      "what": "dancers perform higher knee-lifts and energetic leaps while traveling across the stage"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
+ "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Fanga): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 6,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/fanga-dance.json"
  },
- "fingerprint": "266b763cdc6e0e89",
+ "fingerprint": "73538d66994ebad7",
  "updated": "2026-12-22"
 }

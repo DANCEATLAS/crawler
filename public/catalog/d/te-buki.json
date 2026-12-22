@@ -2,9 +2,8 @@
  "contract": "da_dance_v1",
  "slug": "te-buki",
  "name": "Te Buki",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "te-kaimatoa",
  "countries": [
   "KI"
  ],
@@ -229,14 +228,14 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 6,
   "of": 6,
-  "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   }
-  ]
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
  "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
@@ -248,6 +247,6 @@
   "polished": false,
   "file": "episodes/te-buki.json"
  },
- "fingerprint": "76a31e704ea53f2e",
+ "fingerprint": "a5d4d7c6b2c57d3f",
  "updated": "2026-12-22"
 }

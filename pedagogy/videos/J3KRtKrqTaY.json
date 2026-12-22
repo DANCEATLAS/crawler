@@ -5,7 +5,7 @@
  "title": "Butoh Walking – Mastering Suriashi (Tutorial)",
  "channel": "Juju Alishina",
  "viewer_ratio": 0.5,
- "analysed_at": "2026-12-20T17:24:20Z",
+ "analysed_at": "2026-12-22T18:59:56Z",
  "url": "https://www.youtube.com/watch?v=J3KRtKrqTaY",
  "evidence_version": 2,
  "identity_card": true,
@@ -16,6 +16,169 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 2
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates technique with meticulous anatomical precision, explaining both the physical adjustments and the underlying principles of each movement. She guides students through precise footwork and posture breakdown with a calm, instructional tone.",
+  "language": "Japanese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Introduction to Suriashi"
+   },
+   {
+    "t": "0:09",
+    "segment": "breakdown",
+    "note": "Shisei: Posture"
+   },
+   {
+    "t": "1:13",
+    "segment": "breakdown",
+    "note": "Ayumi: Walk"
+   },
+   {
+    "t": "1:24",
+    "segment": "breakdown",
+    "note": "Sokuashi, Sotowa, and Uchiwa foot positions"
+   },
+   {
+    "t": "2:11",
+    "segment": "breakdown",
+    "note": "Turning Corners and Sumi-tori"
+   },
+   {
+    "t": "5:21",
+    "segment": "breakdown",
+    "note": "Idokoro-mawari"
+   },
+   {
+    "t": "5:44",
+    "segment": "breakdown",
+    "note": "Kake-mawari"
+   },
+   {
+    "t": "7:00",
+    "segment": "breakdown",
+    "note": "Tomari: Stop - End of Suriashi"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "Shisei",
+   "Ayumi",
+   "Sokuashi",
+   "Sumi-tori",
+   "Tomari"
+  ],
+  "metaphors": [
+   "脚の裏が地面についている (Soles of the feet stay touching the floor)",
+   "床を掃じをするように (As if sweeping the floor with the soles of the feet)"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "背中にクボミができ (Creating a hollow in the back)",
+   "膝がマッスクナな状態では滑れない (Knees straight cannot slide)"
+  ],
+  "safety": [
+   "後ろ過ギたも前えすぎてもいけませゞ (Cannot be too far back or too far forward)"
+  ],
+  "steps_taught": [
+   {
+    "name": "Shisei",
+    "counts": "",
+    "description": "Posture setup with aligned shoulders and hips."
+   },
+   {
+    "name": "Ayumi",
+    "counts": "",
+    "description": "Sliding walk maintaining posture."
+   },
+   {
+    "name": "Sokuashi",
+    "counts": "",
+    "description": "Neutral foot position with parallel feet."
+   },
+   {
+    "name": "Sumi-tori",
+    "counts": "",
+    "description": "Corner turning technique."
+   },
+   {
+    "name": "Idokoro-mawari",
+    "counts": "",
+    "description": "Turning without changing foot position."
+   },
+   {
+    "name": "Kake-mawari",
+    "counts": "",
+    "description": "Wrapping turn around a fixed axis."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear close-ups of footwork",
+    "Step-by-step nomenclature breakdown"
+   ],
+   "what_hinders": [
+    "Language barrier for non-Japanese speakers without subtitles"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "一番最初に大切なことは姿勢を整えることです。"
+   },
+   {
+    "t": "1:27",
+    "text": "この両足をそろえた状態を側足と言いまス。"
+   },
+   {
+    "t": "3:14",
+    "text": "この撫足は膝がマッスグナな状態では滑れないので"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 9,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates posture adjustment from side view.",
+    "viewpoint": "side, unknown",
+    "cannot_infer": "exact muscle tension",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 124,
+    "end_s": 146,
+    "topic": "movement",
+    "observation": "Close-up of feet demonstrating Sokuashi position.",
+    "viewpoint": "overhead, unknown",
+    "cannot_infer": "weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 209,
+    "end_s": 220,
+    "topic": "movement",
+    "observation": "Demonstration of turning corners with sliding steps.",
+    "viewpoint": "side, unknown",
+    "cannot_infer": "surface friction",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Detailed anatomical naming of traditional Japanese movement components combined with close-up footwork shots."
+ },
+ "attempts": 3
 }

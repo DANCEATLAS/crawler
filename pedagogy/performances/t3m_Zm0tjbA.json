@@ -1,0 +1,81 @@
+{
+ "youtube_id": "t3m_Zm0tjbA",
+ "slug": "palo-de-mayo-nicaragua",
+ "dance": "Palo de Mayo",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:13:25Z",
+ "url": "https://www.youtube.com/watch?v=t3m_Zm0tjbA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A street parade in a town, with spectators on the sidewalks and a decorated tree being carried.",
+  "dancers": "A large group of mixed men, women, and children.",
+  "formation_and_space": "A procession moving along the street, with dancers in lines or loose groups.",
+  "posture": "Upright torso, knees slightly bent, weight shifting from side to side.",
+  "footwork": "A rhythmic stepping pattern, often involving side-to-side steps or small hops, keeping time with the beat.",
+  "arms_and_hands": "Arms are often held out to the sides, sometimes moving in coordination with the hips, or holding the edges of skirts.",
+  "hips_and_torso": "Prominent hip movements, including swaying and circular rotations.",
+  "partnering": "Mostly individual or group dancing, with some instances of close proximity but no formal partner holds.",
+  "levels_jumps_turns": "Occasional small jumps and turns, with some dancers performing low-level movements like squats.",
+  "costume_and_props": "Colorful, layered skirts for women, often with ruffles; men wear casual or matching shirts and pants; some participants wear headscarves or hats.",
+  "cannot_infer": "The fast-paced nature of the parade and the camera movement make it difficult to discern precise footwork or weight transfer in every instance.",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "synthesizer"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "Dancers moving in a line with rhythmic hip swaying and side-to-side steps."
+   },
+   {
+    "start_s": 14,
+    "end_s": 18,
+    "what": "A pair of dancers moving together with coordinated hip and arm movements."
+   },
+   {
+    "start_s": 35,
+    "end_s": 40,
+    "what": "Dancers performing a low-level squatting movement while keeping the rhythm."
+   },
+   {
+    "start_s": 50,
+    "end_s": 55,
+    "what": "Women in colorful skirts performing a circular hip movement while moving forward."
+   },
+   {
+    "start_s": 240,
+    "end_s": 245,
+    "what": "A group of dancers performing a synchronized hip-shaking movement while in a low stance."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A street parade featuring Palo de Mayo dance movements and music.",
+    "why": "The video depicts a street parade in Bluefields with rhythmic hip movements and music consistent with the modern Nicaraguan Palo de Mayo festival tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

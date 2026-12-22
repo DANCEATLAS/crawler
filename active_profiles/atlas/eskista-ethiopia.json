@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "overstraining the neck muscles"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "3",
+        "game_version": "A short mirroring game focusing on shoulder shakes and simple steps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid jerking of the neck",
+          "deep knee bends"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements.",
+        "standing_version": "Standing upright without deep knee bends, focusing on gentle shoulder isolations.",
+        "tempo_and_range": "Reduced tempo and smaller range of motion for neck and shoulders."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Relatively small foot movements, often reduced to simple steps.",
+      "formation_and_space": "Performed in almost every corner of the country, individually or in groups, from village celebrations to modern stages.",
+      "hips_and_torso": "Rapid, rhythmic isolations and vertical rolling waves of the shoulders, chest, head, and neck.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Standing with bent knees and vertical upper body orientation.",
+      "signature_moves": [
+        {
+          "description": "Rapid, rhythmic rolling and vertical shaking of the shoulders, chest, head, and neck.",
+          "name": "Shoulder and chest wave"
+        }
+      ],
+      "tempo_feel": "Rapid and rhythmic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "vibrant",
+        "joyful",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Kassmasse",
+          "title": "Maleda"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Traditional Amhara music or modern Ethiopian tracks featuring energetic rhythms that support rapid upper-body isolations.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Simple foot steps with bent knees",
+        "Vertical shoulder and chest rolls/waves",
+        "Isolated neck and head movements"
+      ],
+      "formation": "Solo or group formation",
+      "level_notes": "Described as arguably one of the most technical forms of African traditional dance due to the complexity of upper-body isolations.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "9a966741bd6072cf4aa47171cf58cc07cb0da8bb45be9307a2a0b924603cfa26",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific regional rhythmic variations exist across the Amhara and Tigray highlands? Evidence needed: Ethnomusicological field recordings and detailed regional dance documentation from Ethiopia."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the precise footwork patterns coordinated with the rapid shoulder rolls in modern and traditional contexts? Evidence needed: High-resolution instructional video breakdowns of traditional Eskista practitioners."
+    ]
+  },
+  "id": "atlas:eskista-ethiopia",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Eskista",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "5121c27004f7f103",
+      "next_evidence": "Ethnomusicological field recordings and detailed regional dance documentation from Ethiopia.",
+      "question": "What specific regional rhythmic variations exist across the Amhara and Tigray highlands?",
+      "source": "https://en.wikipedia.org/wiki/Eskista",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources mention various rhythmic, regional, and stylistic varieties but do not detail their specific musical signatures."
+    },
+    {
+      "domain": "video",
+      "id": "92f6410899ad7fe3",
+      "next_evidence": "High-resolution instructional video breakdowns of traditional Eskista practitioners.",
+      "question": "How are the precise footwork patterns coordinated with the rapid shoulder rolls in modern and traditional contexts?",
+      "source": "https://de.wikipedia.org/wiki/Eskista",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note foot movements are simple and reduced, but visual breakdown is needed for accurate instruction."
+    }
+  ],
+  "research_file": "research_results/eskista-ethiopia.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "eskista-ethiopia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eskista",
+    "https://www.wikidata.org/wiki/Q12409005",
+    "https://de.wikipedia.org/wiki/Eskista"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/SUxnATzP9o4.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=SUxnATzP9o4"
+    }
+  ]
+}

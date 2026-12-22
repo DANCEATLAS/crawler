@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher breaks down the choreography into structured sections, demonstrating movements step-by-step while explaining counts and directions. She is joined by an assistant to show full movement execution.",
   "language": "English",
@@ -163,5 +163,25 @@
   ],
   "distinctive_method": "Labeling song sections clearly as Chorus, A, and B to structure the choreography breakdown."
  },
- "attempts": 2
+ "attempts": 2,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:23:37Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A fitness or pop-style choreography routine",
+    "why": "The video teaches a structured pop choreography using salsa and grapevine steps, which does not match the aggressive, improvisational Angolan street dance style described.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Zumba or fitness dance choreography to the song Danza Kuduro",
+    "why": "The video teaches a fitness-style choreography with grapevines and salsa steps to the song, unrelated to the Angolan street dance Kuduro.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

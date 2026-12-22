@@ -1,13 +1,132 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Uncontrolled forceful kicking",
+          "Colliding during intersecting crosses"
+        ],
+        "counts": "Simplified 4-count walking and fanning beats.",
+        "duration_minutes": "20",
+        "game_version": "Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "High kicks",
+          "Deep knee flexions",
+          "Abrupt turns that risk balance"
+        ],
+        "counts": "Count steps in steady 4-count or 8-count walking phrases.",
+        "seated_version": "Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count.",
+        "standing_version": "Step gently along the figure-eight floor path at a steady walking cadence; omit leaps, jumps, and explosive kicks, replacing them with modest low-impact heel taps.",
+        "tempo_and_range": "Reduce the spatial size of the figure eight and perform movements at a relaxed, moderate tempo."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure the male dancer's vigorous movements and kicks do not compromise the balance and overall harmony of the couple.",
+          "source": "https://es.wikipedia.org/wiki/Currulao"
+        },
+        {
+          "description": "Verify dancers maintain an upright, slender carriage and facial ritual seriousness during courtship gestures.",
+          "source": "https://es.wikipedia.org/wiki/Currulao"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Tracing the spatial pathway combining circular rotation and direct movement to form figures of eight.",
+          "source": "https://es.wikipedia.org/wiki/Currulao"
+        },
+        {
+          "description": "Executing sequential group confrontations, advances, and retreats between partners.",
+          "source": "https://es.wikipedia.org/wiki/Currulao"
+        },
+        {
+          "description": "Male partner dynamic drill practicing kicks, knee flexions, and sharp handkerchief gestures while maintaining dance harmony.",
+          "source": "https://es.wikipedia.org/wiki/Currulao"
+        },
+        {
+          "description": "Female partner styling drill focusing on calm, tranquil carriage and subtle handkerchief play.",
+          "source": "https://es.wikipedia.org/wiki/Currulao"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to execute agile footwork, knee flexions, jumps, and sharp directional turns.",
+          "source": "https://es.wikipedia.org/wiki/Currulao"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Performed by loose couples (parejas sueltas) interacting through confrontation, crossings, advances, and retreats.",
+          "source": "https://es.wikipedia.org/wiki/Currulao"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Handheld handkerchief manipulations including fanning, brisk waving, and flirtatious gestural play.",
+      "difficulty": "intermediate",
+      "footwork": "Sequence of advancing and retreating steps, agile turns, kicks, knee bends, and jumps.",
+      "formation_and_space": "Small circles weaving into a figure eight, incorporating group confrontations, linear advances, retreats, and partner crossings.",
+      "hips_and_torso": "Controlled torso maintaining vertical harmony despite forceful male kicks and deep knee flexions.",
+      "levels_and_jumps": "Male role features elevated leaps, jumps, and low knee bends; female role remains primarily upright and level.",
+      "partnering": "Loose couple courtship; dancers do not hold each other physically but interact through handkerchief play, spatial lines, and contrasting energetic roles.",
+      "posture": "Slender, upright carriage with a serious, ritual facial expression.",
+      "signature_moves": [
+        {
+          "description": "Spatial pathway tracing small interlocking circles that form a figure eight.",
+          "name": "Ocho"
+        },
+        {
+          "description": "Expressive flicking, fanning, and snapping of a handheld handkerchief toward the partner.",
+          "name": "Juego de pañuelo"
+        },
+        {
+          "description": "Forceful kicks and deep knee bends performed by the male dancer during courtship displays.",
+          "name": "Patadas y flexiones"
+        }
+      ],
+      "tempo_feel": "Agile and vigorous.",
+      "what_to_avoid": "Avoid breaking the dance's harmony with uncoordinated excessive force; avoid breaking the ritual seriousness of the facial expression."
+    },
+    "music_profile": {
+      "instruments": [
+        "cununos",
+        "marimba"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ancestral",
+        "ritual",
+        "vigorous",
+        "agile",
+        "courtship"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Driven by the prominent pulse of African-derived cununo drums and coastal percussion, creating an agile, driving foundation for courtship dance.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Face partner in loose couple formation and establish a slender, upright posture with ritual seriousness.",
+        "Advance and retreat sequentially along direct lines toward and away from partner.",
+        "Trace rotating circular paths that weave into figures of eight across the floor.",
+        "Execute crossings and intersections between partners while manipulating a handkerchief.",
+        "Male role incorporates vigorous kicks, knee bends, spins, jumps, and sharp handkerchief flourishes while female role glides smoothly and calmly."
+      ],
+      "formation": "Loose couples dancing simultaneously in linear and circular paths, forming small circles, figures of eight, and group confrontations.",
+      "level_notes": "Beginners focus on the figure-eight spatial pathways and the contrast between male energetic vigor and female tranquil carriage.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "469f995598f78188e1a070a6a2f8c05f5ffb79ba73add410d2ca30a31132384e",
+  "fingerprint": "0f12fc0a04a430612890d748616113e703ba5963302f4de5aed017fce1c041ee",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +134,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "Investigate: What are the specific choreographic distinctions between the regional variants such as berejú, patacoré, and caderona in comparison to standard currulao? Evidence needed: Ethnochoreological fieldwork or regional dance manuals documenting Pacific Afro-Colombian dance styles."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +162,18 @@
   ],
   "music_options": [],
   "name": "Currulao",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3a0d3e34683cdffd",
+      "next_evidence": "Ethnochoreological fieldwork or regional dance manuals documenting Pacific Afro-Colombian dance styles.",
+      "question": "What are the specific choreographic distinctions between the regional variants such as berejú, patacoré, and caderona in comparison to standard currulao?",
+      "source": "https://es.wikipedia.org/wiki/Currulao",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source identifies these regional modifications but does not explain how their steps and floor patterns differ from standard currulao."
+    }
+  ],
+  "research_file": "research_results/currulao.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +184,10 @@
   },
   "slug": "currulao",
   "sources": [
-    "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-and-esmeraldas-province-of-ecuador-01099",
-    "https://en.wikipedia.org/wiki/Music_of_Colombia"
+    "https://en.wikipedia.org/wiki/Music_of_Latin_America",
+    "https://www.wikidata.org/wiki/Q5794983",
+    "https://es.wikipedia.org/wiki/Currulao",
+    "https://archive.org/details/honoringafrocol1226beta"
   ],
   "state": "researching",
   "video_evidence": []

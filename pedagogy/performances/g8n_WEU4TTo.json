@@ -1,0 +1,77 @@
+{
+ "youtube_id": "g8n_WEU4TTo",
+ "slug": "kolomyika",
+ "dance": "Kolomyika",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:12:26Z",
+ "url": "https://www.youtube.com/watch?v=g8n_WEU4TTo",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large, indoor ballroom with a wooden dance floor, likely a wedding reception.",
+  "dancers": "A large group of mixed men and women, including a bride and groom, and a young child.",
+  "formation_and_space": "The dancers form a large circle, then break into smaller groups, pairs, and soloists, moving across the floor.",
+  "posture": "Upright torso, with knees bent and active, especially during jumps and squats.",
+  "footwork": "Fast, rhythmic stepping, including hops, kicks, and rapid footwork that aligns with the beat of the music.",
+  "arms_and_hands": "Dancers hold hands in a circle, raise arms above their heads, or extend them to the sides; some use their hands to clap or gesture.",
+  "hips_and_torso": "The torso remains relatively upright, with some swaying and turning; hips are active during the jumps and squats.",
+  "partnering": "The bride and groom dance together, and other couples or groups hold hands or link arms.",
+  "levels_jumps_turns": "Frequent jumps, squats, and turns; some dancers perform acrobatic-like jumps and floor-based movements.",
+  "costume_and_props": "The bride wears a white wedding dress with a floral headpiece; the groom wears a suit; other dancers wear formal evening attire.",
+  "cannot_infer": "The fast pace and camera movements make it difficult to discern the exact footwork and weight transfer in some sequences.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "violin",
+    "drums"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The bride and groom lead the group in a circle, holding hands and moving in a rhythmic, hopping step."
+   },
+   {
+    "start_s": 45,
+    "end_s": 55,
+    "what": "A group of men in suits perform a synchronized sequence of deep squats and high kicks."
+   },
+   {
+    "start_s": 135,
+    "end_s": 145,
+    "what": "Two men perform a series of deep, rapid squats while holding hands."
+   },
+   {
+    "start_s": 225,
+    "end_s": 235,
+    "what": "A man performs a series of acrobatic jumps and floor-based movements."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:20:17Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Ukrainian wedding reception featuring traditional Kolomyika dance elements and acrobatic tricks.",
+    "why": "The video depicts the characteristic circle formation, rhythmic footwork, and acrobatic tricks typical of the Kolomyika as performed in the Ukrainian diaspora.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

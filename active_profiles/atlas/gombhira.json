@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex political satire",
+          "Heavy wooden masks"
+        ],
+        "counts": "Simplified rhythmic clapping.",
+        "duration_minutes": "10",
+        "game_version": "A 'Nana and Nati' role-playing game where children take turns reporting 'news' from their day."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Deep knee bends",
+          "Rapid weight shifts"
+        ],
+        "counts": "Simple 1-2-3-4 rhythmic pulse.",
+        "seated_version": "Perform the satirical dialogue and hand gestures while seated, focusing on the character storytelling.",
+        "standing_version": "Slowed rhythmic walking with a focus on character posture rather than vigorous stamping.",
+        "tempo_and_range": "Reduced tempo to allow for clear vocal delivery."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "A duet between a 'grandfather' and 'grandson' character, often supported by a chorus.",
+          "source": "https://en.wikipedia.org/wiki/Gombhira"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Expressive gesturing used to emphasize satirical points",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two performers in a central space, often surrounded by a chorus or audience",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Interactive dialogue-based movement between two performers",
+      "posture": "Theatrical and character-driven; the grandfather often adopts a stooped or elder posture",
+      "signature_moves": [
+        {
+          "description": "The rhythmic back-and-forth movement and speech between the grandfather and grandson characters",
+          "name": "Nana-Nati Dialogue"
+        }
+      ],
+      "tempo_feel": "Rhythmic and conversational",
+      "what_to_avoid": "Avoid overly stylized classical movements; the form is grounded and folk-oriented."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "satirical",
+        "biting",
+        "rhythmic",
+        "theatrical"
+      ],
+      "musical_form": "Call and response between two leads and a chorus",
+      "reference_recordings": [
+        {
+          "artist": "Chapai Nakshi Gomvira team",
+          "title": "Gomvira song"
+        }
+      ],
+      "rhythm_pattern": "Distinctive folk rhythm supporting satirical dialogue",
+      "sound_description": "The sound is dominated by the vocal interplay between the two lead performers, characterized by a mocking and ridiculing tone set against a rhythmic backdrop.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Satirical, mocking, and conversational"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rhythmic walking to establish the character of the grandfather or grandson",
+        "Gesturing towards the partner during satirical dialogue",
+        "Stamping in time with the distinctive Gombhira rhythm",
+        "Coordinated turns during the chorus sections"
+      ],
+      "formation": "Duet (grandfather and grandson) with a supporting chorus",
+      "level_notes": "Focus on the characterization and the timing of the satirical delivery.",
+      "rhythm": "Distinctive, driving folk rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "19c89b6e5d1ebf2e6f0f9470cee44eff7ec2ae5f37d0c9d3c53d7f9efb2414e6",
+  "fingerprint": "3009ba8ed171db98074624487bc8ee2b4e121f3cbe65c0bc38ec8407d1be9c42",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +94,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: Which specific musical instruments accompany the Gombhira songs in the Malda and Chapai Nawabganj traditions? Evidence needed: https://en.wikipedia.org/wiki/Gombhira"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +113,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns that constitute the 'distinctive rhythm' mentioned in the text? Evidence needed: https://en.wikipedia.org/wiki/Gombhira"
     ]
   },
   "id": "atlas:gombhira",
@@ -45,8 +125,27 @@
   ],
   "music_options": [],
   "name": "Gombhira",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c9887c8442809ff6",
+      "next_evidence": "https://en.wikipedia.org/wiki/Gombhira",
+      "question": "What are the specific footwork patterns that constitute the 'distinctive rhythm' mentioned in the text?",
+      "source": "https://en.wikipedia.org/wiki/Gombhira",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate movement instructions beyond general characterization."
+    },
+    {
+      "domain": "research",
+      "id": "4678ed95f259f92f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Gombhira",
+      "question": "Which specific musical instruments accompany the Gombhira songs in the Malda and Chapai Nawabganj traditions?",
+      "source": "https://en.wikipedia.org/wiki/Gombhira",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately reconstruct the music profile for a composer."
+    }
+  ],
+  "research_file": "research_results/gombhira.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +157,7 @@
   "slug": "gombhira",
   "sources": [
     "https://en.wikipedia.org/wiki/Gombhira",
-    "https://mapacademy.io/article/gambhira/"
+    "https://www.wikidata.org/wiki/Q61363131"
   ],
   "state": "researching",
   "video_evidence": []

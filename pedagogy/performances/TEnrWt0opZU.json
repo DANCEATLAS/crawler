@@ -1,0 +1,76 @@
+{
+ "youtube_id": "TEnrWt0opZU",
+ "slug": "te-buki",
+ "dance": "Te Buki",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:10:48Z",
+ "url": "https://www.youtube.com/watch?v=TEnrWt0opZU",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor public event, likely a university campus open day, with a stage area under a canopy.",
+  "dancers": "A group of young women dancing, with a group of young men sitting behind them, singing and playing instruments.",
+  "formation_and_space": "The women are in a single horizontal line, moving in unison, sometimes shifting positions.",
+  "posture": "Upright torso, knees slightly bent, weight shifts from side to side.",
+  "footwork": "Small, rhythmic steps, often involving side-to-side movement, with the feet staying close to the ground.",
+  "arms_and_hands": "Arms are extended, often at shoulder height, with fluid, expressive hand movements that mimic natural elements.",
+  "hips_and_torso": "Prominent hip movements, including rhythmic swaying and isolations, which are central to the dance.",
+  "partnering": "None.",
+  "levels_jumps_turns": "The dancers remain at a standing level, with no jumps or floor work, but they do perform turns.",
+  "costume_and_props": "The dancers wear traditional Kiribati attire, including grass skirts, shell necklaces, and headpieces.",
+  "cannot_infer": "The video quality is low, making it difficult to see the precise footwork or the details of the dancers' expressions.",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "clapping"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The dancers perform a rhythmic hip sway while keeping their upper bodies relatively still."
+   },
+   {
+    "start_s": 47,
+    "end_s": 55,
+    "what": "The dancers extend their arms and perform fluid hand movements while continuing the hip sway."
+   },
+   {
+    "start_s": 105,
+    "end_s": 115,
+    "what": "The dancers perform a synchronized turn while maintaining their arm positions."
+   },
+   {
+    "start_s": 223,
+    "end_s": 233,
+    "what": "The dancers perform a series of rhythmic hip movements while moving in a line."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:24:13Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of women performing a traditional Kiribati hip-swaying dance.",
+    "why": "The description matches the core characteristics of Te Buki, including the female-only dancers, hip-swaying focus, and traditional Kiribati attire and musical accompaniment.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

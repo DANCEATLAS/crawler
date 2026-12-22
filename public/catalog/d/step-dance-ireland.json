@@ -36,7 +36,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Irish_stepdance",
   "wikidata_qid": "Q1865501",
   "unesco": false,
-  "hero_video_youtube_id": "JLeCLRK8Ws8",
+  "hero_video_youtube_id": "AldzG27h0mg",
+  "video_stack": [
+   {
+    "youtube_id": "AldzG27h0mg",
+    "role": "hero",
+    "title": "☘️ Irish Dance Performance in Belfast | Pure Celtic Vibes 🎶",
+    "channel": "RealToChat",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -77,11 +86,9 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-12T18:44:30Z",
+   "checked_at": "2026-12-22T18:41:12Z",
    "soft_fail": [
-    "hd",
-    "named",
-    "camera_ok"
+    "not_vertical"
    ]
   },
   "related_slugs": [
@@ -346,23 +353,140 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "oWDxLxFFpZY",
+   "url": "https://www.youtube.com/watch?v=oWDxLxFFpZY",
+   "title": "How to Do a Beginner Routine | Irish Step Dancing",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-2-2-3-3-2-3-4-2-3",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Instructor introduces combining Irish step dancing moves into a beginner routine."
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "Demonstrating three basic Irish dance moves: skips, point hop backs, and side sevens."
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "breakdown",
+     "note": "Combining the moves into an 8-bar sequence on the right side."
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "Demonstrating the same sequence symmetrically on the left side."
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "follow_along",
+     "note": "Demonstrating the beginner routine continuously on both right and left sides."
+    }
+   ],
+   "steps": [
+    {
+     "name": "skips",
+     "counts": "1-2-3 / 2-2-3 / 3-2-3",
+     "description": "a series of hops on one foot while the other foot is held in front, alternating feet; arms at sides",
+     "t": "0:45",
+     "seconds": 45
+    },
+    {
+     "name": "side seven",
+     "counts": "1-2-3-4-5-6-7",
+     "description": "a series of hops and steps moving to the side; arms at sides",
+     "t": "1:11",
+     "seconds": 71
+    }
+   ],
+   "cues": [
+    "Ready and 1 2 3"
+   ],
+   "images": [
+    "Your vocabulary as being letters and your sequence as being words"
+   ],
+   "teacher_style": "The instructor explains concepts using linguistic analogies, comparing dance vocabulary to letters and sequences to words. She breaks down the routine step-by-step and demonstrates with a second dancer.",
+   "distinctive_method": "Explains choreography using a linguistic metaphor comparing dance steps to letters and words.",
+   "what_works": [
+    "Clear analogies connecting vocabulary to letters and sequences to words",
+    "Breaking down the routine into right and left sides"
+   ],
+   "what_hinders": [
+    "No close-up footwork explanation during the breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Instructor stands talking to camera while a second dancer stands silently beside her.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 41,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Instructor demonstrates skips while counting aloud.",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 97,
+     "end_s": 102,
+     "topic": "movement",
+     "observation": "Demonstration of point hop backs focusing on lower body.",
+     "viewpoint": "front",
+     "cannot_infer": "upper body posture",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.1-flash-lite",
+     "gemini-3.5-flash-lite"
+    ],
+    "counts_alike": 0.67,
+    "from_s": 21,
+    "to_s": 501,
+    "asked_on": "2026-12-22",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -372,6 +496,6 @@
   "polished": false,
   "file": "episodes/step-dance-ireland.json"
  },
- "fingerprint": "c007b3f2bb4a623b",
+ "fingerprint": "dd779e6156dd0dcc",
  "updated": "2026-12-22"
 }

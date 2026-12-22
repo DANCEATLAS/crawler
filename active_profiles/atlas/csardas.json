@@ -1,13 +1,107 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex boot slaps that disrupt balance",
+          "Over-twisting partner arms"
+        ],
+        "counts": "1-2 to the right, 1-2 to the left.",
+        "duration_minutes": "15",
+        "game_version": "The Spinning Tavern Game: Children form circles or pairs, moving slow on low notes and whirling fast when the violin speeds up."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pirouettes",
+          "High-impact hops",
+          "Sudden direction changes"
+        ],
+        "counts": "Count 1-2-3-4 side steps smoothly without sudden acceleration.",
+        "seated_version": "Perform two side taps right and two side taps left while seated, swaying the upper body in opposition.",
+        "standing_version": "Execute slow lateral steps while holding onto a chair back or ballet barre for balance, keeping knees soft.",
+        "tempo_and_range": "Maintain a steady moderate tempo; limit lateral step width and avoid fast spin releases."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the basic 2-step lateral csárdáslépés with counter-torso sway.",
+          "source": "https://fr.wikipedia.org/wiki/Cs%C3%A1rd%C3%A1s"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Partnered shoulder-waist hold, alternating single-arm open grips, or solo arm positioning during separation patterns (dobás).",
+      "difficulty": "intermediate",
+      "footwork": "Lateral double side-steps (two right, two left), front-and-back steps (öreges), syncopated single steps (szapora), and percussive leg/boot slaps (csapásolás) for men.",
+      "formation_and_space": "Couples rotating on the spot, expanding into larger circular tracks, or executing dynamic partner separations.",
+      "hips_and_torso": "Torso sways gracefully in the direction opposite to the side step during the initial movement half.",
+      "levels_and_jumps": "Ground-level side steps shifting to mid-level turns and light jumps/hops during the szökős csárdás phase.",
+      "partnering": "Versatile couple connection ranging from tight dual turns with offset shoulders to complete spin release separations.",
+      "posture": "Upright spine with fluid upper-body counter-rotations counterbalancing side steps.",
+      "signature_moves": [
+        {
+          "description": "The male leader uses right-arm momentum to spin the female follower in two complete pirouettes around him while moving diagonally.",
+          "name": "Hátradobás"
+        },
+        {
+          "description": "The leader releases the follower to perform basic waiting steps while he executes solo boot-slapping percussive moves (csapásolás).",
+          "name": "Eldobás"
+        }
+      ],
+      "tempo_feel": "Starts slow and majestic, building up gradually or abruptly into energetic, fast-paced jumping and turning variations.",
+      "what_to_avoid": "Avoid stiff, static torsos; the upper body must counter-balance the lateral leg steps for proper style."
+    },
+    "music_profile": {
+      "instruments": [
+        "First violin (prím)",
+        "Second violin / Viola (kontra)",
+        "Double bass",
+        "Hurdy-gurdy (tekerőlant - historical)"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "dramatic",
+        "passionate",
+        "spirited",
+        "accelerating",
+        "joyous"
+      ],
+      "musical_form": "Multi-sectional dynamic structure transitioning from slow (lassú) to fast (friss), with regional tempo variations (ritka, sűrű, szökős).",
+      "reference_recordings": [
+        {
+          "artist": "Vittorio Monti",
+          "title": "Csárdás for Violin and Piano"
+        },
+        {
+          "artist": "Johann Strauss II",
+          "title": "Klänge der Heimat (Die Fledermaus)"
+        }
+      ],
+      "rhythm_pattern": "Basso continuo structure driven by double bass on strong downbeats, accented chordal fills on counter-beats by viola/kontra.",
+      "sound_description": "Carpathian string band texture featuring a soaring lead violin, rhythmically accented viola chords on off-beats, and a grounding bowed double bass line that accelerates from a slow lament into an explosive, rapid-fire finale.",
+      "tempo_bpm": "Varies from slow lassú (~60-80 BPM) to fast friss (140+ BPM)",
+      "vocal_style": "Participatory folk singing by dancers during slow and fast transitions."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step right with right foot on beat 1",
+        "Close left foot to right foot on beat 2",
+        "Step right with right foot on beat 3",
+        "Close left foot to right foot with tap or weight shift on beat 4",
+        "Repeat the sequence starting left: Step left, close right, step left, close right"
+      ],
+      "formation": "Couples in closed/open hold, or gender-segregated/mixed circles",
+      "level_notes": "Beginners master the fundamental two-step side pattern (csárdáslépés) and opposite torso counter-balance before adding spinning turns.",
+      "rhythm": "2/4 or 4/4 meter with dual tempo structure (slow lassú into fast friss)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3f5f32942cfcaca16a6d014973bf333243beb456491d585eb6d1170f0f632c7f",
+  "fingerprint": "e291f4e2335a49c059f9c4881f464ae692a1396524fd2e565da722a2ba62348d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +109,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,7 +136,7 @@
   "music_options": [],
   "name": "Csardas",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/csardas.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +148,12 @@
   "slug": "csardas",
   "sources": [
     "https://en.wikipedia.org/wiki/Cs%C3%A1rd%C3%A1s",
-    "Source: Csárdás on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Cs%C3%A1rd%C3%A1s"
+    "https://www.wikidata.org/wiki/Q725991",
+    "https://es.wikipedia.org/wiki/Zarda_(baile)",
+    "https://fr.wikipedia.org/wiki/Csárdás",
+    "https://pt.wikipedia.org/wiki/Csárdás",
+    "https://de.wikipedia.org/wiki/Csárdás",
+    "https://ich.unesco.org/en/RL/01892"
   ],
   "state": "researching",
   "video_evidence": [

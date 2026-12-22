@@ -1,6 +1,6 @@
 # Ahidus — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
 
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
+Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
 
 Sources (6): https://en.wikipedia.org/wiki/Ahidus; https://www.wikidata.org/wiki/Q2635155; https://fr.wikipedia.org/wiki/Ahidous; https://pt.wikipedia.org/wiki/Ahidous; https://de.wikipedia.org/wiki/Ahidous; https://it.wikipedia.org/wiki/Ahidous

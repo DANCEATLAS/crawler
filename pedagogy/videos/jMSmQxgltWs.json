@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor uses a friendly, encouraging tone and breaks down each tap step into clear, bite-sized components. She frequently uses repetition and side-by-side split screens to show both full body and close-up footwork.",
   "language": "English",
@@ -125,5 +125,25 @@
   ],
   "distinctive_method": "Uses a persistent split-screen format showing a close-up of the instructor's feet in synchronization with the full-body view."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:23:58Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a beginner tap dance tutorial set to the song Sing, Sing, Sing",
+    "why": "The video teaches tap dance steps to a jazz song, which is unrelated to the traditional Papua New Guinean tribal gathering known as a sing-sing.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A beginner tap dance tutorial",
+    "why": "The video title and content explicitly show a tap dance tutorial to the jazz song \"Sing, Sing, Sing\", not a Papua New Guinea sing-sing gathering.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

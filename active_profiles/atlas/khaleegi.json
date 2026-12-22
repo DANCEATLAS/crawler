@@ -1,13 +1,85 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex hair movements that may cause tangling or discomfort."
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "duration_minutes": "3-5 minutes",
+        "game_version": "A game where children mimic the movements of sea creatures using scarves as thobes."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Shuffling steps that may affect balance.",
+          "Rapid or vigorous hair whipping."
+        ],
+        "counts": "Simplified counts for arm and head movements.",
+        "seated_version": "Perform the hand gestures and thobe manipulation while seated.",
+        "standing_version": "Perform the upper body movements without the shuffling footwork.",
+        "tempo_and_range": "Reduced tempo and range of motion for hair swaying."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands make figures representing sea creatures or feelings; arms manipulate the thobe.",
+      "difficulty": "beginner",
+      "footwork": "Slow, shuffling fashion.",
+      "formation_and_space": "Rows of dancers in close proximity.",
+      "hips_and_torso": "Hips remain mainly stationary.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright, feminine, and delicate.",
+      "signature_moves": [
+        {
+          "description": "Moving the wide thobe to create figures resembling sea waves.",
+          "name": "Thobe Undulation"
+        },
+        {
+          "description": "Moving long hair from side to side, back and forth, or in circles.",
+          "name": "Hair Swaying"
+        }
+      ],
+      "tempo_feel": "Rhythmical and slow.",
+      "what_to_avoid": "Avoid moving the hips excessively, as they should remain stationary."
+    },
+    "music_profile": {
+      "instruments": [
+        "Hand clapping"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "celebratory",
+        "rhythmic"
+      ],
+      "musical_form": "Traditional Arabian Peninsula music",
+      "reference_recordings": [],
+      "rhythm_pattern": "Adani and Nagazy rhythms",
+      "sound_description": "The music is characterized by traditional Arabian rhythms, specifically the Adani and Nagazy styles, accompanied by the sound of hand clapping.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Lyrics are central to the dance; the dancer must understand the meaning to express it."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Slow shuffling steps while maintaining stationary hips.",
+        "Rhythmic swaying of the hair from side to side or in circles.",
+        "Manipulation of the thobe fabric to create wave-like motions.",
+        "Hand gestures representing sea creatures or feelings."
+      ],
+      "formation": "Rows of dancers in close proximity.",
+      "level_notes": "Beginner: Focus on thobe manipulation and hand gestures. Intermediate: Incorporating rhythmic hair movement. Advanced: Coordinating all elements with the lyrical meaning of the music.",
+      "rhythm": "Adani and Nagazy rhythms, accompanied by hand clapping."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "267f5f7f68b2053f722daabc6ff0c8a63f22f616abdfb5927070ac05e1ef652e",
+  "fingerprint": "7adfc113a42c9f525ea73bba5f0dd348b9b3224a2c530eab4dfa50ff45bb4fff",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +87,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, named regional variations of Khaleegy beyond the general countries listed? Evidence needed: Ethnographic studies of Gulf dance traditions."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +115,18 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Khaleegi",
-  "open_questions": [],
+  "name": "Khaleegy",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3d69f62fc1b7bd2c",
+      "next_evidence": "Ethnographic studies of Gulf dance traditions.",
+      "question": "Are there specific, named regional variations of Khaleegy beyond the general countries listed?",
+      "source": "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a more granular understanding of the dance's diversity."
+    }
+  ],
   "research_file": "research_results/khaleegi.json",
   "runtime_active": false,
   "scope": {
@@ -57,8 +138,9 @@
   },
   "slug": "khaleegi",
   "sources": [
-    "https://en.wikipedia.org/wiki/Khaleeji",
-    "Source: Khaleeji on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Khaleeji"
+    "https://en.wikipedia.org/wiki/Khaleegy_(dance)",
+    "https://www.wikidata.org/wiki/Q17081998",
+    "https://es.wikipedia.org/wiki/Khaleegy_(danza)"
   ],
   "state": "researching",
   "video_evidence": []

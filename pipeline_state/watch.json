@@ -35,7 +35,12 @@
     "https://europepmc.org/article/MED/43139024",
     "https://europepmc.org/article/MED/43173624",
     "https://europepmc.org/article/MED/43058267",
-    "https://europepmc.org/article/MED/42933194"
+    "https://europepmc.org/article/MED/42933194",
+    "https://europepmc.org/article/MED/42904386",
+    "https://europepmc.org/article/MED/42896149",
+    "https://europepmc.org/article/MED/42843433",
+    "https://europepmc.org/article/MED/42789792",
+    "https://europepmc.org/article/MED/42754841"
    ],
    "teaching_with_devices": [
     "https://europepmc.org/article/MED/43019538",
@@ -82,7 +87,7 @@
   },
   "last_read": {
    "makers_of_motion": "2026-12-21",
-   "why_people_stay": "2026-12-14",
+   "why_people_stay": "2026-12-22",
    "teaching_with_devices": "2026-12-15",
    "makers_of_music": "2026-12-16",
    "children_and_devices": "2026-12-17",
@@ -92,7 +97,7 @@
   },
   "read": {
    "makers_of_motion": 10,
-   "why_people_stay": 5,
+   "why_people_stay": 10,
    "teaching_with_devices": 5,
    "makers_of_music": 5,
    "children_and_devices": 5,
@@ -102,7 +107,7 @@
   },
   "kept": {
    "makers_of_motion": 6,
-   "why_people_stay": 4,
+   "why_people_stay": 8,
    "teaching_with_devices": 3,
    "makers_of_music": 3,
    "children_and_devices": 2,
@@ -526,6 +531,70 @@
      "read": "gemini-3.1-flash-lite",
      "confirmed": "gemini-3.5-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-22",
+    "subject": "why_people_stay",
+    "title": "Individually Prescribed In-Bed Exergaming Using Nintendo Ring Fit Adventure in Posttransplant Inpatients With Marked Functional Impairment After Intensive Care: Prospective Single-Arm Feasibility Study",
+    "published": "2026-10-20",
+    "journal": "JMIR serious games",
+    "address": "https://europepmc.org/article/MED/42904386",
+    "says": "Nintendo Ring Fit Adventure in-bed exergaming is feasible and safe for posttransplant inpatients with marked functional impairment after intensive care.",
+    "touches": "P5",
+    "how": "supports",
+    "why": "Shows exergaming is feasible and safe for patients with physical limitations.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-22",
+    "subject": "why_people_stay",
+    "title": "Physiological Responses, Exercise Intensity, and Enjoyment During Ring Fit Adventure in Adults With Chronic Diseases: Single-Arm, Pre-Post Experimental Study",
+    "published": "2026-10-19",
+    "journal": "JMIR formative research",
+    "address": "https://europepmc.org/article/MED/42896149",
+    "says": "Ring Fit Adventure gameplay in adults with chronic diseases yields a mean continuous heart rate of 111.6 bpm, reaching 67.2% of age-predicted maximum.",
+    "touches": "C2",
+    "how": "supports",
+    "why": "Provides physiological intensity data for exergaming in adults with health conditions.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-22",
+    "subject": "why_people_stay",
+    "title": "A 12-week dance intervention to improve quality of life and depressive symptoms in institutionalized older adults: A multicenter pilot study PASAPAS",
+    "published": "2026-10-07",
+    "journal": "Experimental gerontology",
+    "address": "https://europepmc.org/article/MED/42843433",
+    "says": "A 12-week group dance intervention for institutionalized older adults significantly decreased depressive symptoms by 27% with high adherence despite frailty.",
+    "touches": "L12.4",
+    "how": "supports",
+    "why": "Demonstrates dance reduces depressive symptoms in older adults with high adherence.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-22",
+    "subject": "why_people_stay",
+    "title": "Artificial Intelligence in Extended Reality and Digital Rehabilitation Technologies for Fall Prevention in Older Adults: A Rapid Review of the Evidence",
+    "published": "2026-09-17",
+    "journal": "NeuroRehabilitation",
+    "address": "https://europepmc.org/article/MED/42754841",
+    "says": "Extended reality and virtual reality interventions improve mobility, movement quality, and muscular strength in older adults, with high engagement and low dropout rates.",
+    "touches": "L12.5",
+    "how": "supports",
+    "why": "Confirms XR interventions improve mobility and strength while maintaining high participant engagement.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -659,8 +728,22 @@
     ],
     "how": "read",
     "kept": 4
+   },
+   {
+    "day": "2026-12-22",
+    "subject": "why_people_stay",
+    "in_the_index": 25,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 4,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 4
    }
   ],
-  "turn": 9
+  "turn": 10
  }
 }

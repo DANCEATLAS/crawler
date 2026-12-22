@@ -148,5 +148,56 @@
   ],
   "distinctive_method": "Breaking down traditional regional dance movements by separating footwork practice from arm placement and body posture instructions before combining them with music."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-22T19:08:04Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "nokta-bas-bas-at-koy / 1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:20",
+      "name": "basic step",
+      "counts": "",
+      "feet": "right foot taps, right foot steps, left foot steps, right foot lifts and places",
+      "body": "arms at sides"
+     },
+     {
+      "t": "1:05",
+      "name": "bouncing step",
+      "counts": "1-2-3-4-5",
+      "feet": "bouncing on both feet",
+      "body": "arms raised at 45 degrees, fingers snapping"
+     },
+     {
+      "t": "1:26",
+      "name": "bouncing with tap",
+      "counts": "nokta-3-4-nokta",
+      "feet": "right foot taps, left foot bounces, right foot lifts and places",
+      "body": "arms at sides"
+     },
+     {
+      "t": "3:36",
+      "name": "turn",
+      "counts": "1-2-3-4-5",
+      "feet": "bouncing on both feet while turning",
+      "body": "arms raised at 45 degrees, fingers snapping"
+     }
+    ],
+    "pattern": "The basic step is repeated with the right and left foot, followed by a bouncing step, and then a turn.",
+    "cannot_tell": "The video is in Turkish, which I cannot follow, but the steps are clearly demonstrated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
 }

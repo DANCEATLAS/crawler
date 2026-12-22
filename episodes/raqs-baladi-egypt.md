@@ -343,10 +343,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 4-3-2-1
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: grow tall; tuck and roll; open and expand; roll it up
-Common mistakes the studied teachers name: hurt knees; stiff upper body; weak ankles
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: grow tall; tuck and roll; open and expand; roll it up; step forward and back; shift side to side; draw a circle with one hip; bend your knees slightly; keep your pelvis tucked in
+Common mistakes the studied teachers name: hurt knees; stiff upper body; weak ankles; struggling with the steps at first
 
 Sources (4): https://en.wikipedia.org/wiki/Baladi; https://www.wikidata.org/wiki/Q804596; https://de.wikipedia.org/wiki/Baladi; https://it.wikipedia.org/wiki/Baladi

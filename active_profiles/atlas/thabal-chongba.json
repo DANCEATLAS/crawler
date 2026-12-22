@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Pulling too hard on hands",
+          "Uneven terrain"
+        ],
+        "counts": "1 (Hop), 2 (Swing)",
+        "duration_minutes": "10",
+        "game_version": "A 'follow the leader' style circle where the speed increases as the moon 'rises'."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Hops",
+          "Jumps",
+          "Rapid tempo changes"
+        ],
+        "counts": "1-2, 1-2 (Step, Swing)",
+        "seated_version": "Perform the leg swing and arm-holding motion while seated in a circle, tapping feet to the rhythm.",
+        "standing_version": "Walk the rhythm in a circle without the hop to reduce impact on joints.",
+        "tempo_and_range": "Maintain a slow, steady tempo; reduce the height of the leg swing."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Thabal Hop: Balancing on one leg while swinging the other.",
+          "source": "https://en.wikipedia.org/wiki/Thabal_chongba"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Large communal circle where participants clutch hands.",
+          "source": "https://en.wikipedia.org/wiki/Thabal_chongba"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Clutched hands forming a chain",
+      "difficulty": "beginner",
+      "footwork": "Hop on one foot and swing the free leg across",
+      "formation_and_space": "Large circle or multiple concentric rows in an open outdoor area",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Small rhythmic hops",
+      "partnering": "Group connection through joined hands",
+      "posture": "Upright, joined hands with participants on either side",
+      "signature_moves": [
+        {
+          "description": "A rhythmic hop on one leg while the other leg swings across the body.",
+          "name": "Thabal Hop"
+        }
+      ],
+      "tempo_feel": "Varies from slow and low to fast and high",
+      "what_to_avoid": "Breaking the chain of hands; losing the rhythmic synchronization with the drum."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums",
+        "Flute",
+        "Cymbals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "communal",
+        "rhythmic",
+        "energetic"
+      ],
+      "musical_form": "Continuous rhythmic accompaniment that varies in speed",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic beating of drums with high and low variations",
+      "sound_description": "The soundscape is dominated by the persistent, rhythmic pulse of drums, punctuated by the melodic lines of the flute and the sharp accents of cymbals. The music follows a dynamic arc, shifting between slow, low-intensity sections and fast, high-pitched sequences.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Folk songs (traditional)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Join hands with neighbors to form a continuous circle",
+        "Listen for the drum beat to establish the tempo",
+        "Hop on one foot while simultaneously swinging the free leg across the front of the body",
+        "Shift weight and repeat the hop on the other foot to advance the circle clockwise or counter-clockwise"
+      ],
+      "formation": "Concentric circles",
+      "level_notes": "Accessible to all community members; the primary challenge is maintaining the hopping synchronization in a large group.",
+      "rhythm": "Rhythmic drum beats with alternating slow and fast sections"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0515d832586311cd05fbf98ab4c71d07677685bbd160efdf572b1a9f02fdb984",
+  "fingerprint": "5982681ea3e984ddd209e0bb023f17997fc9bd043c658725ff0db934404aa5d2",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +98,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: Are there specific hand-clutching techniques (e.g., palm-to-palm, finger-lock) used to maintain the chain during fast tempos? Evidence needed: https://en.wikipedia.org/wiki/Thabal_chongba"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +116,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the specific direction of the circle's rotation (clockwise or counter-clockwise)? Evidence needed: https://en.wikipedia.org/wiki/Thabal_chongba"
     ]
   },
   "id": "atlas:thabal-chongba",
@@ -45,8 +128,27 @@
   ],
   "music_options": [],
   "name": "Thabal Chongba",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "acf1f9d5365c3fe0",
+      "next_evidence": "https://en.wikipedia.org/wiki/Thabal_chongba",
+      "question": "What is the specific direction of the circle's rotation (clockwise or counter-clockwise)?",
+      "source": "https://en.wikipedia.org/wiki/Thabal_chongba",
+      "status": "candidate_unreviewed",
+      "why_needed": "Crucial for choreographic accuracy and group synchronization in an interactive setting."
+    },
+    {
+      "domain": "research",
+      "id": "2f70baf4ecb25d11",
+      "next_evidence": "https://en.wikipedia.org/wiki/Thabal_chongba",
+      "question": "Are there specific hand-clutching techniques (e.g., palm-to-palm, finger-lock) used to maintain the chain during fast tempos?",
+      "source": "https://en.wikipedia.org/wiki/Thabal_chongba",
+      "status": "candidate_unreviewed",
+      "why_needed": "Safety and stability during the hopping motion depend on the grip."
+    }
+  ],
+  "research_file": "research_results/thabal-chongba.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +159,8 @@
   },
   "slug": "thabal-chongba",
   "sources": [
-    "https://en.wikipedia.org/wiki/Dances_of_Manipur",
-    "https://www.ifp.co.in/editorial/the-spirit-of-yaoshang"
+    "https://en.wikipedia.org/wiki/Thabal_chongba",
+    "https://www.wikidata.org/wiki/Q7708832"
   ],
   "state": "researching",
   "video_evidence": []

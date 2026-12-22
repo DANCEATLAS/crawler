@@ -1,59 +1,74 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Hold coconut shells and strike them against torso shells and other dancers' shells",
-      "difficulty": "Beginner to intermediate (based on rhythmic precision and speed)",
-      "footwork": "Not described in sources",
-      "formation_and_space": "Multiple male dancers perform interacting strikes; specific formation not described",
-      "hips_and_torso": "Torso exposed with shells above nipples; movement involves striking shells on torso",
-      "levels_and_jumps": "Not described",
-      "partnering": "Dancers strike shells worn by others, implying close interaction",
-      "posture": "Upright, shirtless, with shells strapped to torso and hands",
+      "arms_and_hands": "Arms move to strike coconut shells held in hands against shells on the body or other dancers",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Torso is used as a surface for striking coconut shells",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Dancers strike shells worn by other performers",
+      "posture": "Shirtless, upright",
       "signature_moves": [
         {
-          "description": "Striking coconut shells on hands against shells on torso or other dancers",
-          "name": "Shell Striking"
+          "description": "Striking coconut shells against one another or against shells attached to the body",
+          "name": "Shell striking"
         }
       ],
-      "tempo_feel": "Fast and rhythmic in time with drumbeat",
-      "what_to_avoid": "No cultural restrictions noted; respect the martial and cultural significance"
+      "tempo_feel": "Fast",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "drum",
-        "coconut shells (percussive)"
+        "Drums"
       ],
-      "meter": "not specified",
+      "meter": "not described in sources",
       "mood_keywords": [
-        "energetic",
-        "martial",
+        "fast",
         "rhythmic",
-        "competitive"
+        "energetic"
       ],
-      "musical_form": "not described",
+      "musical_form": "not described in sources",
       "reference_recordings": [],
-      "rhythm_pattern": "Percussive clapping of coconut shells in time with fast drumbeat",
-      "sound_description": "",
-      "tempo_bpm": "fast (exact bpm not specified)",
-      "vocal_style": "not described"
+      "rhythm_pattern": "Fast drumbeat",
+      "sound_description": "The music is defined by a fast drumbeat that provides the tempo for the rhythmic clacking of coconut shells.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Stand shirtless wearing red with coconut shells strapped to torso and hands",
-        "Hold coconut shells in hands ready to strike",
-        "Strike hand shells against torso shells in rhythmic patterns",
-        "Strike hand shells against shells worn by other dancers",
-        "Maintain fast tempo in sync with drumbeat"
+        "Striking coconut shells held in hands against shells on the torso",
+        "Striking coconut shells held in hands against shells held by another performer"
       ],
-      "formation": "Not specifically described; performed by multiple male dancers interacting",
-      "level_notes": "Beginners start by learning to strike shells rhythmically and in time with the drumbeat",
-      "rhythm": "Fast drumbeat with percussive coconut shell clapping"
+      "formation": "not described in sources",
+      "level_notes": "Requires high physical skill and precision in striking shells.",
+      "rhythm": "Fast drumbeat"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ad8824700a2992ee283e45a039b3df583f7da13e5a8a5e3cd2911e1550dfb027",
+  "fingerprint": "e67c1fbf5f4a947c1d5461546d2628d3478bc574ecd46567b394ed9e2fe00e4e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -61,9 +76,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, formation_and_space",
-      "music_structure: sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, formation_and_space, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns used in Maglalatik? Evidence needed: Instructional videos or detailed ethnographic studies of Philippine folk dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -87,7 +103,17 @@
   ],
   "music_options": [],
   "name": "Maglalatik",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "0938198317338c34",
+      "next_evidence": "Instructional videos or detailed ethnographic studies of Philippine folk dance.",
+      "question": "What are the specific footwork patterns used in Maglalatik?",
+      "source": "https://en.wikipedia.org/wiki/Maglalatik",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources do not describe the footwork, which is essential for teaching the dance."
+    }
+  ],
   "research_file": "research_results/maglalatik.json",
   "runtime_active": false,
   "scope": {

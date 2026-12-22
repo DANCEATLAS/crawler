@@ -734,9 +734,99 @@
      "on": "2026-12-21"
     }
    ]
+  },
+  {
+   "id": "R50",
+   "what": "The exact angular velocity tolerance for rotational balance recovery during sudden partner displacement.",
+   "why": "Without precise joint torque and recovery velocity thresholds, the mentor will praise a dangerous off-balance recovery that causes ankle sprains.",
+   "fill": "Biomechanics lab force-plate and IMU captures of competitive dancers recovering from induced slips.",
+   "count": "1,420 recovery trajectories across 12 partner styles.",
+   "named_by": [
+    {
+     "chair": "competitive_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "R51",
+   "what": "The millimeter-level floor-contact footprint map for precise foot placement verification.",
+   "why": "A dancer cannot be corrected precisely if the mentor only sees general body blobs instead of exact ball-versus-heel contact timing.",
+   "fill": "High-speed infrared foot pressure mat recordings synchronized with skeletal tracking.",
+   "count": "340,000 individual step contact frames.",
+   "named_by": [
+    {
+     "chair": "competitive_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "R52",
+   "what": "Geometric collision boundaries for solo and partner interaction",
+   "why": "Without precise spatial boundaries, the mentor cannot prevent the learner from hitting objects or their partner, leading to injury or failure of the instructional model.",
+   "fill": "Standardized volumetric bounding boxes for specific dance styles and movement ranges.",
+   "count": "0 of 1875 dances",
+   "named_by": [
+    {
+     "chair": "competitive_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "R53",
+   "what": "Normalization of limb-length ratios for avatar scaling",
+   "why": "A learner cannot replicate a mentor's movement if the mentor's proportions are static and incompatible with the learner's anthropometry.",
+   "fill": "A scaling algorithm that maps joint-to-joint ratios rather than absolute coordinates.",
+   "count": "0 of 1875 dances",
+   "named_by": [
+    {
+     "chair": "competitive_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "R54",
+   "what": "The 'weight-shift' trigger threshold for rhythmic accuracy",
+   "why": "Dancers move based on center-of-gravity shifts, not just limb position; missing this makes the mentor's feedback visually accurate but physically wrong.",
+   "fill": "Force plate data or pressure-mapping profiles for foundational steps.",
+   "count": "0 of 1875 dances",
+   "named_by": [
+    {
+     "chair": "competitive_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "R55",
+   "what": "Corrective pedagogical hierarchy for movement errors",
+   "why": "The mentor lacks a rule for which error to fix first (e.g., footwork vs. posture), causing learner frustration and inefficient correction.",
+   "fill": "A weighted priority matrix for technical faults based on dance lineage.",
+   "count": "0 of 1875 dances",
+   "named_by": [
+    {
+     "chair": "competitive_dancer",
+     "part": "body_and_eyes",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-22"
+    }
+   ]
   }
  ],
- "last_id": 49,
+ "last_id": 55,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -833,6 +923,18 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-21",
    "who": "A dance ethnologist specialized in the politics of body representation and movement preservation."
+  },
+  {
+   "by": "competitive_dancer",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-22",
+   "who": "A sports biomechanist specializing in competitive dance injury prevention."
+  },
+  {
+   "by": "competitive_dancer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-22",
+   "who": "A biomechanics engineer specializing in human-computer interaction and motion capture."
   }
  ],
  "said_to_be_wrong": [
@@ -849,7 +951,7 @@
    "says": "The list of 'what a child can do' assumes developmental capability is a static fact rather than a cultural interpretation that varies by region."
   }
  ],
- "turn": 10,
+ "turn": 11,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -860,6 +962,7 @@
   "blind_learner": 1,
   "keeper_of_a_tradition": 1,
   "musician_of_the_style": 1,
-  "ethnomusicologist": 1
+  "ethnomusicologist": 1,
+  "competitive_dancer": 1
  }
 }

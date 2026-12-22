@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chilena-mexico",
  "name": "Chilena",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -374,28 +374,13 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
    "mistakes": "lesson",
@@ -532,6 +517,208 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "FgvdzW9mDeg",
+   "url": "https://www.youtube.com/watch?v=FgvdzW9mDeg",
+   "title": "Tutorial para bailar Chilena Ecuatoriana - Paso a Paso",
+   "channel": "Edison Anchundia (Danza Patrimonial)",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3-y",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of the teacher and guest dancers."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "First step taught: punto simple con giro."
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "breakdown",
+     "note": "Second step taught: triple al aire con gancho."
+    },
+    {
+     "t": "3:12",
+     "seconds": 192,
+     "segment": "breakdown",
+     "note": "Third step taught: trenzado al aire."
+    },
+    {
+     "t": "4:17",
+     "seconds": 257,
+     "segment": "breakdown",
+     "note": "Fourth step taught: arroz quebrado."
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "breakdown",
+     "note": "Fifth step taught: paseillo de medio pelo."
+    },
+    {
+     "t": "6:27",
+     "seconds": 387,
+     "segment": "breakdown",
+     "note": "Sixth step taught: cepillado de chilena."
+    },
+    {
+     "t": "7:30",
+     "seconds": 450,
+     "segment": "breakdown",
+     "note": "Seventh step taught: chilena step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Punto simple con giro",
+     "counts": "1 y 2 y 3 y cambio",
+     "description": "Simple point moving forward with a small turn to change sides."
+    },
+    {
+     "name": "Triple al aire con gancho",
+     "counts": "1-2-3",
+     "description": "Triple air movement with a hook."
+    },
+    {
+     "name": "Trenzado al aire",
+     "counts": "1-2-3",
+     "description": "Stepping front, back, front in the air like a braid."
+    },
+    {
+     "name": "Arroz quebrado",
+     "counts": "1-2-3",
+     "description": "Heel movement breaking rice inward and opening."
+    },
+    {
+     "name": "Paseillo de medio pelo",
+     "counts": "1-2-3",
+     "description": "Forward and backward steps incorporating a screw/tornillo turn."
+    },
+    {
+     "name": "Cepillado de chilena",
+     "counts": "1-2-3",
+     "description": "Three brushing steps ending with a slide and position change."
+    },
+    {
+     "name": "Chilena",
+     "counts": "1-2-3",
+     "description": "Crossing steps ending with a jump to switch sides."
+    }
+   ],
+   "cues": [
+    "1 y 2 y 3 y cambio",
+    "Adentro abre",
+    "Paso adelante atrás"
+   ],
+   "images": [
+    "Imaginaros que tenemos un poco de arroz en el piso y lo vamos a quebrar con los talones",
+    "El trenzado es un movimiento que va a manera de trenza"
+   ],
+   "teacher_style": "The teacher demonstrates each traditional step clearly, breaking down counts verbally before practicing with music. He includes supporting dancers to show the couple dynamic.",
+   "distinctive_method": "Uses vivid imagery like 'breaking rice with your heels' to make traditional folk footwork relatable and memorable.",
+   "what_works": [
+    "Step names are displayed on screen",
+    "Clear transition from slow demonstration to music practice"
+   ],
+   "what_hinders": [
+    "Footwork details can be hard to see clearly from the front-only angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands centrally speaking to camera with two supporting dancers in traditional attire in the background.",
+     "viewpoint": "front",
+     "cannot_infer": "audio quality",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot tapping and handkerchief movement slowly without music.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 138,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "Teacher performs the step alongside music with backup dancers mirroring or performing partner choreography.",
+     "viewpoint": "front",
+     "cannot_infer": "foot placement details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "cwjYD3rtdeQ",
+   "url": "https://www.youtube.com/watch?v=cwjYD3rtdeQ",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "large outdoor amphitheater stage with a band on risers in the background and a large seated audience",
+    "dancers": "large group of mixed couples, roughly 12 to 14 pairs of men and women",
+    "formation_and_space": "starts in a long horizontal line across the stage, then pairs break out into individual couple formations moving around the space",
+    "posture": "upright torso, erect posture, with slight forward inclination during energetic footwork",
+    "footwork": "quick heel and toe tapping steps, lively rhythmic shifting of weight on the beat",
+    "arms_and_hands": "women hold and wave large ruffled skirts, men hold a handkerchief in one hand and wave it in the air; both wear straw hats",
+    "hips_and_torso": "minimal hip movement, torso remains upright and stable while limbs and skirts move dynamically",
+    "partnering": "couples dance facing each other, occasionally holding hands or circling around one another with arm extensions",
+    "levels_jumps_turns": "frequent spinning turns of both partners, upright posture maintained with no floor work or jumps",
+    "costume_and_props": "women wear colorful, tiered ruffled long dresses with white blouses and jewelry; men wear white trousers, white shirts, red neckerchiefs, and straw hats; props include handkerchiefs and colorful skirts",
+    "cannot_infer": "rapid footwork details are obscured by long skirts and low camera angles",
+    "music_heard": {
+     "instruments": [
+      "brass instruments",
+      "accordions",
+      "percussion",
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 22,
+      "what": "Dancers step outward from a straight line while sweeping their skirts and waving handkerchiefs in unison."
+     },
+     {
+      "start_s": 47,
+      "end_s": 60,
+      "what": "Couples pair up and execute circular turns while holding handkerchiefs overhead and manipulating their full skirts."
+     },
+     {
+      "start_s": 204,
+      "end_s": 220,
+      "what": "Dancers perform synchronized stepping while exchanging sides with their partners in a lively pattern."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -543,6 +730,6 @@
   "polished": false,
   "file": "episodes/chilena-mexico.json"
  },
- "fingerprint": "14ac59e826e1972f",
+ "fingerprint": "15af2a80f15c63f0",
  "updated": "2026-12-22"
 }

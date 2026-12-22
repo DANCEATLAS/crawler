@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "diski-dance",
  "name": "Diski Dance",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZA"
@@ -41,6 +41,10 @@
   ],
   "tier": "needs_curation",
   "_is_sacred": false,
+  "research_gate": "reject",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-22T17:58:44Z",
+  "pipeline_version": "v3.3",
   "tutorials": [
    {
     "youtube_id": "gbTvvRN7IB0",
@@ -55,6 +59,50 @@
    "bobaraba",
    "indlamu"
   ]
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 7,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -138,8 +186,150 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "o_ocuPqmRcM",
+   "url": "https://www.youtube.com/watch?v=o_ocuPqmRcM",
+   "title": "Diski Dance Made Easy Part 2 South Africa",
+   "channel": "dancemoresa",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the group."
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps with counts."
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "music_practice",
+     "note": "The group practices the dance with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kick",
+     "counts": "1-2-3-4",
+     "description": "A series of kicks performed while moving forward."
+    },
+    {
+     "name": "Cross",
+     "counts": "1-2-3-4",
+     "description": "Crossing the feet while moving."
+    },
+    {
+     "name": "Jump",
+     "counts": "1-2-3-4",
+     "description": "A jump followed by a specific movement."
+    },
+    {
+     "name": "Point",
+     "counts": "1-2-3-4",
+     "description": "Pointing the foot in different directions."
+    },
+    {
+     "name": "Rock",
+     "counts": "1-2-3-4",
+     "description": "A rocking motion with the body."
+    },
+    {
+     "name": "Header",
+     "counts": "1-2-3-4",
+     "description": "Simulating a football header movement."
+    }
+   ],
+   "cues": [
+    "kick",
+    "cross",
+    "jump",
+    "up",
+    "down",
+    "point",
+    "hold",
+    "rock"
+   ],
+   "teacher_style": "The teacher leads a group of students through the choreography, providing verbal counts and cues. She demonstrates the steps clearly while facing the same direction as the students.",
+   "distinctive_method": "The teacher uses football-related terminology to describe the dance steps.",
+   "what_works": [
+    "The teacher counts clearly.",
+    "The group demonstrates the steps together."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 9,
+     "topic": "teaching",
+     "observation": "The teacher introduces the group members.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 9,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The group performs a series of kicks.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The group performs a series of crosses.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The group performs a series of jumps.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The group performs a series of points.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 50,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The group performs a series of rocks.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
- "fingerprint": "c03ca99c71e0baa8",
+ "fingerprint": "327fda75793e0c38",
  "updated": "2026-12-22"
 }

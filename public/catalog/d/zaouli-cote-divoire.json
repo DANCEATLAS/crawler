@@ -323,19 +323,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    }
   ],
   "via": {
+   "signature_moves": "performance",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -428,6 +425,52 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "_94viw75ulc",
+   "url": "https://www.youtube.com/watch?v=_94viw75ulc",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "Outdoor dirt ground performance space surrounded by spectators and structures with thatched roofs and a banner in the background",
+    "dancers": "One solo masked dancer accompanied by another person on the ground",
+    "formation_and_space": "Solo dancer in an open dirt space, later in the video surrounded by a circle of seated and standing spectators",
+    "posture": "Torso upright, knees slightly bent, weight centered over rapid leg and foot action",
+    "footwork": "Extremely fast, rapid small stepping and vibrating footwork on the beat, producing dust from the ground",
+    "arms_and_hands": "Arms held slightly away from the body with held tasseled objects hanging downward",
+    "hips_and_torso": "Torso remains relatively stable while lower body executes rapid footwork",
+    "partnering": "None",
+    "levels_jumps_turns": "Low level with rapid knee bouncing and vibrating steps; no major jumps or turns visible in the first segment",
+    "costume_and_props": "Elaborate masked costume with horned headdress, fringed or tasseled garments covering the body, leg ornaments and bells, and held tassel props",
+    "cannot_infer": "Exact acoustic instrumentation, because the audio track contains added electronic remix music rather than traditional live drumming; exact weight transfer and micro-movements of feet due to video compression and dust obscuring the ankles.",
+    "music_heard": {
+     "instruments": [
+      "electronic beat",
+      "synth bass"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Rapid vibrating footwork with the dancer kicking dust up from the dirt ground while wearing a horned mask and fringed costume."
+     },
+     {
+      "start_s": 114,
+      "end_s": 124,
+      "what": "Solo masked dancer performing intense, high-speed vibrating footwork in the center of a dense circle of spectators."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -437,6 +480,6 @@
   "polished": false,
   "file": "episodes/zaouli-cote-divoire.json"
  },
- "fingerprint": "eb7e13ee4f6b1e45",
+ "fingerprint": "76d7f555cba2bfa2",
  "updated": "2026-12-22"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bumba-meu-boi",
  "name": "Bumba-meu-boi",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -490,24 +490,231 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "nk9lFzGhNHg",
+   "url": "https://www.youtube.com/watch?v=nk9lFzGhNHg",
+   "title": "Quer aprender uma coreografia de Bumba Meu Boi do Maranhão? Basta assistir esse vídeo até o final!",
+   "channel": "Idelfonso Loyola",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Introduction and overview of the choreography"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Teaching step 1"
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "breakdown",
+     "note": "Teaching step 2"
+    },
+    {
+     "t": "1:56",
+     "seconds": 116,
+     "segment": "breakdown",
+     "note": "Teaching step 3"
+    },
+    {
+     "t": "2:39",
+     "seconds": 159,
+     "segment": "breakdown",
+     "note": "Teaching step 4"
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "Teaching step 5"
+    },
+    {
+     "t": "3:56",
+     "seconds": 236,
+     "segment": "breakdown",
+     "note": "Teaching step 6"
+    },
+    {
+     "t": "4:18",
+     "seconds": 258,
+     "segment": "breakdown",
+     "note": "Teaching step 7"
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "breakdown",
+     "note": "Teaching step 8"
+    },
+    {
+     "t": "5:38",
+     "seconds": 338,
+     "segment": "recap",
+     "note": "Full review of all eight steps"
+    },
+    {
+     "t": "7:46",
+     "seconds": 466,
+     "segment": "music_practice",
+     "note": "Dancing with music wearing a traditional headpiece"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passo 1",
+     "counts": "1-2-3",
+     "description": "Basic rhythmic stepping starting with the right foot."
+    },
+    {
+     "name": "Passo 2",
+     "counts": "1-2-3",
+     "description": "Step and drag motion starting with the right foot."
+    },
+    {
+     "name": "Passo 3",
+     "counts": "1-2-3",
+     "description": "Side crossing steps starting right and left."
+    },
+    {
+     "name": "Passo 4",
+     "counts": "1-2-3",
+     "description": "Square pattern variation with turns."
+    },
+    {
+     "name": "Passo 5",
+     "counts": "1-2-3",
+     "description": "Front and back stepping pattern."
+    },
+    {
+     "name": "Passo 6",
+     "counts": "1-2-3",
+     "description": "Left turn variation on forward steps."
+    },
+    {
+     "name": "Passo 7",
+     "counts": "1-2-3",
+     "description": "Step back with a turn."
+    },
+    {
+     "name": "Passo 8",
+     "counts": "1-2-3",
+     "description": "Swinging balance step front and back."
+    }
+   ],
+   "cues": [
+    "1, 2, 3",
+    "Pisa e arrasta",
+    "Frente e pra trás"
+   ],
+   "teacher_style": "The teacher breaks down the choreography step-by-step into eight variations and reviews them at the end. He maintains an encouraging tone throughout.",
+   "distinctive_method": "Breaking down a folk dance into numbered variations matched to specific musical phrases.",
+   "what_works": [
+    "Clear numbering of each step variation",
+    "Demonstrating from the back for easy following"
+   ],
+   "what_hinders": [
+    "Repetitive verbal explanations that can feel lengthy"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 44,
+     "topic": "movement",
+     "observation": "Teacher demonstrates basic stepping in place facing front",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 51,
+     "topic": "movement",
+     "observation": "Teacher demonstrates stepping facing away from camera",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "facial expression",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 112,
+     "end_s": 121,
+     "topic": "movement",
+     "observation": "Teacher demonstrates step and drag facing front",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "floor grip",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "W-TqC1IIV38",
+   "url": "https://www.youtube.com/watch?v=W-TqC1IIV38",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "theatrical stage with blue backdrop and star projection, live musicians visible in the background",
+    "dancers": "group of about ten mixed dancers, plus one performer inside an elaborate bull costume",
+    "formation_and_space": "group forming a circle and lines, traveling across the stage and rotating around the central bull costume",
+    "posture": "upright with upright torso, light knees, and bouncy weight distribution",
+    "footwork": "fast stepping and skipping pattern on the beat; exact foot contact cannot be seen due to stage lighting and fast motion",
+    "arms_and_hands": "arms held open, raised overhead, or gesturing widely; some holding ribbon-decorated hats or costume elements",
+    "hips_and_torso": "minimal isolated hip movement, occasional torso turns and bounces",
+    "partnering": "none as contact partnering; group circles around the central bull character",
+    "levels_jumps_turns": "frequent small jumps, quick turns, and occasional low crouches",
+    "costume_and_props": "one large bull costume with a red skirt; surrounding dancers wear feathered headdresses, fringed outfits, boots, and elaborate hats with long colorful ribbons",
+    "cannot_infer": "exact foot placement and rapid weight transfer details are obscured by low lighting, quick motion, and wide stage shots",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "keyboard"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 115,
+      "end_s": 125,
+      "what": "bull costume spins rapidly in the center while surrounding dancers step and circle with ribbon hats"
+     },
+     {
+      "start_s": 199,
+      "end_s": 210,
+      "what": "group forms a wide circle around the central bull and performs coordinated jumps and arm raises"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -517,6 +724,6 @@
   "polished": false,
   "file": "episodes/bumba-meu-boi.json"
  },
- "fingerprint": "f01fc5b899ec4913",
+ "fingerprint": "b3883d0495c37169",
  "updated": "2026-12-22"
 }

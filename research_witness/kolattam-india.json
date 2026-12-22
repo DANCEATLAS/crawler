@@ -1,0 +1,96 @@
+{
+ "slug": "kolattam-india",
+ "version": 4,
+ "fingerprint": "5b4b78e71612c5eb",
+ "asked_at": "2026-12-22T20:09:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kolattam",
+   "kind": "encyclopedia",
+   "chars": 3140
+  },
+  {
+   "url": "https://archive.org/details/celebrationoflif0000pani",
+   "kind": "book",
+   "chars": 1915
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kolattam is an ancient folk dance practiced mainly in Tamil Nadu and Kerala.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolattam",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name 'Kolattam' is derived from 'kol' meaning 'stick' and 'attam' meaning 'dance' in the Tamil language.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolattam",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers use two lacquered short sticks, usually made of wood and about 1.5 ft in length.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolattam",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Andhra Pradesh and Telangana, a group comprises 8 to 40 dancers who move in two circles, with the outer circle striking the sticks of the inner circle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolattam",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pinnal Kolattam involves dancers holding ribbons suspended from a fixture to create symmetrical braids.",
+   "stands_on": "https://archive.org/details/celebrationoflif0000pani",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed during the harvest season and for a fortnight in the Karthigai month.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kolattam",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 5,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Kolattam",
+   "quote": "Pinnal kolattam uses ropes instead of sticks.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

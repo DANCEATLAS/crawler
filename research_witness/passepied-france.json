@@ -1,0 +1,149 @@
+{
+ "slug": "passepied-france",
+ "version": 4,
+ "fingerprint": "09ac97a21b729d42",
+ "asked_at": "2026-12-22T19:59:12Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Passepied",
+   "kind": "encyclopedia",
+   "chars": 3970
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Passepied",
+   "kind": "encyclopedia",
+   "chars": 3740
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Paspié",
+   "kind": "encyclopedia",
+   "chars": 2850
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Passepied",
+   "kind": "encyclopedia",
+   "chars": 1661
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Passepied",
+   "kind": "encyclopedia",
+   "chars": 2043
+  },
+  {
+   "url": "https://archive.org/details/modernpianocompo02unse",
+   "kind": "book",
+   "chars": 3061
+  },
+  {
+   "url": "https://archive.org/details/concertfoliofoli00elma",
+   "kind": "book",
+   "chars": 2176
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The passepied originated as a Breton branle and was adapted for courtly use in the 16th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Passepied",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Passepied",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Mentionné dès le XVIe siècle, les auteurs s'accordent toujours sur son origine bretonne."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest historical mention of the passepied was by Noël du Fail in 1548.",
+   "stands_on": "https://en.wikipedia.org/wiki/Passepied",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Passepied",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le mot est attesté dès 1532."
+    }
+   ]
+  },
+  {
+   "text": "Johann Mattheson described the dance as fast and frivolous in 1739.",
+   "stands_on": "https://en.wikipedia.org/wiki/Passepied",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The folk version of the passepied is a ronde that alternates between moving left and stationary steps.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Passepied",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name 'passepied' refers to the crossing of the feet.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Passepied",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Passepied",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The passepied (French pronunciation: [pasˈpje], \"pass-foot\", from a characteristic dance step) is a French court dance."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is still practised in Brittany today.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Passepied",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Passepied",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Passepied  (auch Pachpi) ist sowohl ein historischer französischer Rundtanz der Barockmusik aus dem 16. und 17. Jahrhundert als auch ein traditioneller bretonischer Tanz."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 3,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Passepied",
+   "quote": "Johann Mattheson schrieb über den Passepied: … es finden sich bei der Unruhe und Wankelmütigkeit eines solchen Passepied lange der Eifer, der Zorn oder die Hitze nicht, die man bei einer flüchtigen Gigue antrifft.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

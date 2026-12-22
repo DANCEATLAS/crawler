@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "thabal-chongba",
  "name": "Thabal Chongba",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,11 +12,13 @@
   "name": "Thabal Chongba",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "Manipur",
+  "family": "folk-circle",
   "era": "Traditional (pre-Hindu origin; formalised early 18th c.)",
-  "tagline": "Manipuri Meitei moonlight circle dance during Yaoshang",
-  "profile": "Thabal Chongba (Meitei: thabal = moonlight, chongba = dance) is a Manipuri folk dance in which young men and women join hands in concentric circles and dance under the moon, with rhythmic hopping steps, during the five-to-six-day Yaoshang festival (Manipur's spring festival coinciding with Holi) (Wikipedia, Dances of Manipur; Imphal Free Press). Traditionally performed in natural moonlight to folk songs accompanied by the pung drum and pena, it has long served as one of the few socially sanctioned occasions for young Meitei men and women to meet (Way2Barak; Imphal Free Press). Modern versions feature organised gatherings with bands playing drums, flutes and saxophones (Google Arts & Culture).",
-  "insight": "Rooted in pre-Hindu Meitei society, the dance was elevated into a structured Yaoshang ritual after King Pamheiba adopted Gaudiya Vaishnavism around 1717, blending indigenous moonlight circle dances with Vaishnava devotion; it endures as a vehicle of community bonding and youth socialisation (Grokipedia; The Verandah Club).",
+  "tagline": "A Manipuri circle dance under the moonlight during the Yaoshang festival.",
+  "profile": "Thabal Chongba is a traditional Meitei folk dance from Manipur, India, performed during the spring festival of Yaoshang. Participants join hands to form a large circle, or multiple concentric circles if the crowd is large, moving to the rhythmic beat of drums and flutes. The dance is characterized by a specific hopping motion where dancers balance on one foot while swinging the other across. Historically performed under natural moonlight, it remains a vital communal activity for social interaction among the youth.",
+  "insight": "During the five days of Yaoshang, Meitei youth form concentric circles to perform a rhythmic hopping step that serves as a rare, socially sanctioned opportunity for young men and women to hold hands.",
   "aliases": [
    "Thabal Chongba",
    "Moonlight Dance",
@@ -31,7 +33,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Dances_of_Manipur",
-   "https://www.ifp.co.in/editorial/the-spirit-of-yaoshang"
+   "https://www.ifp.co.in/editorial/the-spirit-of-yaoshang",
+   "https://en.wikipedia.org/wiki/Thabal_chongba",
+   "https://www.wikidata.org/wiki/Q7708832"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Thabal_chongba",
   "wikidata_qid": "Q7708832",
@@ -39,10 +43,30 @@
   "hero_video_youtube_id": "BO2CYe3mglA",
   "lat": 24.817,
   "lng": 93.9368,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-22T17:32:06Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Thabal Chongba, which translates literally to 'dancing by moonlight,' is a cornerstone of the Yaoshang festival in Manipur. The dance is a communal expression of the Meitei people, occurring nightly across every locality for the duration of the five-day spring celebration. As the moon rises over the hills, the sound of the flute, drums, and cymbals signals the start of the gathering. The dance serves as a significant social bridge, providing a structured environment where young men and women can interact and hold hands, a practice traditionally restricted in other contexts.\n\nThe performance space is typically an open ground within a locality. Dancers form a wide circle, clutching each other's hands to create an unbroken chain. If the number of participants exceeds the capacity of a single ring, they form two or three rows, ensuring that everyone in the community can participate regardless of skill level. The movement is synchronized to the music, which fluctuates in tempo and intensity, guiding the dancers through patterns of slow and fast rhythms.\n\nTechnically, the dance relies on a rhythmic hopping step. Dancers hop on one foot while swinging the free leg across the body, slowly advancing the circle's position. The music is provided by traditional instruments like the drum and flute, though modern iterations may include cymbals. The atmosphere is one of collective energy, where the high and low pitches of the instruments dictate the height and speed of the steps. Despite the introduction of modern lighting, the tradition maintains its connection to the lunar cycle, beginning only after moonrise.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Thabal_Chongba_Imphal_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Thabal_Chongba_Imphal_image.jpg/1280px-Thabal_Chongba_Imphal_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1470,
+    "height": 827,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Titodutta / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThabal_Chongba_Imphal_image.jpg",
+    "description": "Thabal Chongba dance image at Imphal April 2019"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -54,6 +78,224 @@
    "pung-cholom",
    "huiyen-lallong"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance is a traditional folk form of the Meitei people in Manipur. It is inextricably linked to Yaoshang, a festival that coincides with the full moon of the month of Lamta. While its exact date of origin is not specified in the sources, it is described as an 'earlier' tradition that was originally performed exclusively by the light of the moon to the accompaniment of folk songs.",
+   "how_it_is_danced": "Participants join hands to form a circle. The primary movement involves hopping on one foot while swinging the free leg across the body. This motion allows the entire circle to advance slowly. The dance accommodates large numbers by forming multiple concentric rows. The synchronization follows the rhythm of the music, which varies between slow and fast tempos.",
+   "music_and_instruments": "The musical foundation is the rhythmic beating of drums. This is accompanied by the flute and cymbals. The music is described as having varied dynamics, including high and low pitches and shifting tempos that the dancers must follow.",
+   "costume_and_setting": "The dance takes place in every locality during the five days of the Yaoshang festival. The traditional setting is outdoors, beginning as soon as the moon rises over the hills. There is no specific costume described in the sources beyond the communal nature of the gathering.",
+   "occasions_and_meaning": "Thabal Chongba is performed during Yaoshang, the Manipuri spring festival. It functions as a community bonding exercise and a social venue for youth. It is a 'circle dance' where 'everybody and anybody' can participate, emphasizing inclusivity within the locality.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "The dance is performed in every locality across Manipur during the festival; however, specific regional stylistic differences are not detailed in the sources.",
+   "lineage": "Thabal Chongba is classified as a subclass of circle dance and Indian folk dance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Join hands with neighbors to form a continuous circle",
+    "Listen for the drum beat to establish the tempo",
+    "Hop on one foot while simultaneously swinging the free leg across the front of the body",
+    "Shift weight and repeat the hop on the other foot to advance the circle clockwise or counter-clockwise"
+   ],
+   "rhythm": "Rhythmic drum beats with alternating slow and fast sections",
+   "formation": "Concentric circles",
+   "level_notes": "Accessible to all community members; the primary challenge is maintaining the hopping synchronization in a large group."
+  },
+  "claims": [
+   {
+    "text": "The dance is performed by joining hands in a circle and hopping on one foot.",
+    "source": "https://en.wikipedia.org/wiki/Thabal_chongba"
+   },
+   {
+    "text": "It is a traditional part of the Yaoshang festival in Manipur.",
+    "source": "https://en.wikipedia.org/wiki/Thabal_chongba"
+   },
+   {
+    "text": "The dance begins when the moon rises and is accompanied by drums and flutes.",
+    "source": "https://en.wikipedia.org/wiki/Thabal_chongba"
+   },
+   {
+    "text": "Participants form multiple rows if the number of dancers is large.",
+    "source": "https://en.wikipedia.org/wiki/Thabal_chongba"
+   },
+   {
+    "text": "The music features rhythmic drumming and varies in tempo.",
+    "source": "https://en.wikipedia.org/wiki/Thabal_chongba"
+   },
+   {
+    "text": "The dance is classified as an Indian folk dance and a circle dance.",
+    "source": "https://www.wikidata.org/wiki/Q7708832"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Thabal Chongba Imphal image.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Thabal_Chongba_Imphal_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Thabal_Chongba_Imphal_image.jpg/1280px-Thabal_Chongba_Imphal_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1470,
+    "height": 827,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Titodutta",
+    "description": "Thabal Chongba dance image at Imphal April 2019",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThabal_Chongba_Imphal_image.jpg",
+    "attribution": "Titodutta / Wikimedia Commons / CC0"
+   }
+  ],
+  "gaps": [
+   "Specific song titles or lyrics are not provided.",
+   "Detailed costume descriptions for modern or traditional versions are missing.",
+   "The exact BPM or musical meter is not specified.",
+   "Specific names of famous performers or troupes are not listed."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Rhythmic beating of drums with high and low variations",
+   "instruments": [
+    "Drums",
+    "Flute",
+    "Cymbals"
+   ],
+   "vocal_style": "Folk songs (traditional)",
+   "musical_form": "Continuous rhythmic accompaniment that varies in speed",
+   "mood_keywords": [
+    "festive",
+    "communal",
+    "rhythmic",
+    "energetic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The soundscape is dominated by the persistent, rhythmic pulse of drums, punctuated by the melodic lines of the flute and the sharp accents of cymbals. The music follows a dynamic arc, shifting between slow, low-intensity sections and fast, high-pitched sequences."
+  },
+  "movement_profile": {
+   "posture": "Upright, joined hands with participants on either side",
+   "footwork": "Hop on one foot and swing the free leg across",
+   "arms_and_hands": "Clutched hands forming a chain",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Large circle or multiple concentric rows in an open outdoor area",
+   "partnering": "Group connection through joined hands",
+   "tempo_feel": "Varies from slow and low to fast and high",
+   "signature_moves": [
+    {
+     "name": "Thabal Hop",
+     "description": "A rhythmic hop on one leg while the other leg swings across the body."
+    }
+   ],
+   "levels_and_jumps": "Small rhythmic hops",
+   "difficulty": "beginner",
+   "what_to_avoid": "Breaking the chain of hands; losing the rhythmic synchronization with the drum."
+  },
+  "episode_brief": {
+   "title_hook": "Dancing Under the Meitei Moon",
+   "logline": "Discover how a simple hopping circle dance becomes the heartbeat of Manipur's spring festival, uniting a community under the full moon.",
+   "beats": [
+    "The moon rises over the Manipuri hills, signaling the start of the night.",
+    "The first beats of the drum and the call of the flute echo through the locality.",
+    "Young men and women gather in an open field, tentatively joining hands.",
+    "The circle expands, becoming a massive, rotating chain of dancers.",
+    "The tempo shifts from a slow walk to a vigorous hopping rhythm.",
+    "Close-up on the footwork: the hop and the cross-swing of the leg.",
+    "The scene fades as multiple concentric circles fill the screen under the moonlight."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Chain",
+     "goal": "Establish the circle formation",
+     "drills": [
+      "Form a circle and practice clutching hands firmly but comfortably",
+      "Walk in a circle to the slow drum beat to find collective timing"
+     ]
+    },
+    {
+     "level": "The Swing",
+     "goal": "Master the leg movement",
+     "drills": [
+      "Stand in place and practice swinging one leg across the other",
+      "Coordinate the swing with a small bounce on the standing leg"
+     ]
+    },
+    {
+     "level": "The Thabal Chongba",
+     "goal": "Combine hopping and advancing",
+     "drills": [
+      "Perform the hop-swing while moving slowly to the side",
+      "Respond to tempo changes in the music from slow to fast"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The full moon",
+    "Concentric circles of people",
+    "Hands tightly gripped",
+    "Dust rising from the rhythmic hopping"
+   ],
+   "instructor_persona": "A local community elder who emphasizes the joy of connection and the rhythm of the drum over technical perfection.",
+   "music_cue": "A solo drum intro that gradually adds flute and increases in tempo."
+  },
+  "connections": [
+   {
+    "name": "Circle dance",
+    "relation": "parent",
+    "note": "Thabal Chongba is a specific regional manifestation of the universal circle dance form."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the leg swing and arm-holding motion while seated in a circle, tapping feet to the rhythm.",
+    "standing_version": "Walk the rhythm in a circle without the hop to reduce impact on joints.",
+    "tempo_and_range": "Maintain a slow, steady tempo; reduce the height of the leg swing.",
+    "counts": "1-2, 1-2 (Step, Swing)",
+    "avoid": [
+     "Hops",
+     "Jumps",
+     "Rapid tempo changes"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' style circle where the speed increases as the moon 'rises'.",
+    "duration_minutes": "10",
+    "counts": "1 (Hop), 2 (Swing)",
+    "avoid": [
+     "Pulling too hard on hands",
+     "Uneven terrain"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-22T17:32:06Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "via": {
+   "rhythm": "performance"
+  }
  },
  "performances": [
   {
@@ -97,6 +339,15 @@
    }
   }
  ],
- "fingerprint": "8733182b9275f820",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/thabal-chongba.json"
+ },
+ "fingerprint": "96583441d7143d80",
+ "updated": "2026-12-22"
 }

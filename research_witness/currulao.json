@@ -1,0 +1,157 @@
+{
+ "slug": "currulao",
+ "version": 4,
+ "fingerprint": "c7be8eb999a218cc",
+ "asked_at": "2026-12-22T19:56:25Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Music_of_Latin_America",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Currulao",
+   "kind": "encyclopedia",
+   "chars": 2916
+  },
+  {
+   "url": "https://archive.org/details/honoringafrocol1226beta",
+   "kind": "book",
+   "chars": 4022
+  },
+  {
+   "url": "https://doi.org/10.3897/zookeys.1226.123803",
+   "kind": "study",
+   "chars": 2322,
+   "index": "doaj",
+   "title": "Honoring the Afro-Colombian musical culture with the naming of Epipedobates currulao sp. nov. (Anura, Dendrobatidae), a frog from the Pacific rainforests"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Currulao is a musical genre and folkloric dance originating in Colombia.",
+   "stands_on": "https://www.wikidata.org/wiki/Q5794983",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is primarily practiced in the Pacific region of Colombia and the Esmeraldas province of Ecuador.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Currulao is traditionally known as bambuco viejo, a name still used in Ecuador.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [
+    {
+     "source": "https://archive.org/details/honoringafrocol1226beta",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "A new species of poison frog is described from the Pacific lowlands of southwestern Colombia: Epipedobates currulao sp. nov., named for the Pacific music and dance genre known as \"currulao\" or \"bambuco viejo\"."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name currulao derives from cununao, referencing the African-descendant cununo drums.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Enslaved African miners introduced the foundational cultural influences along western river basins over 400 years ago.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed by loose couples depicting themes of love and nature.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Male dancers use forceful movements, kicks, and handkerchief snaps while women dance calmly.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The choreography combines rotational and direct movements tracing small circles in figures of eight.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Prominent choreographic figures include group confrontations, advances and retreats, crossings, spins, and jumps.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance pattern has regional variants such as berejú, patacoré, juga, bámbara negra, caderona, and pango.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Canalón de Timbiquí and Nidia Góngora are notable musical exponents, earning a Grammy nomination for their work.",
+   "stands_on": "https://es.wikipedia.org/wiki/Currulao",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Pacific frog Epipedobates currulao was named in honor of the Pacific music and dance genre currulao or bambuco viejo.",
+   "stands_on": "https://archive.org/details/honoringafrocol1226beta",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://doi.org/10.3897/zookeys.1226.123803",
+   "quote": "A new species of poison frog is described from the Pacific lowlands of southwestern Colombia: Epipedobates currulao sp. nov., named for the Pacific music and dance genre known as \"currulao\" or \"bambuco viejo\".",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Music_of_Latin_America",
+   "quote": "Music from the Pacific coast such features rhythms such as the currulao —which is tinged with Spanish influence— and the Jota chocoana (along with many more afro-drum predominating music forms)—tinged with African and Aboriginal influence.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

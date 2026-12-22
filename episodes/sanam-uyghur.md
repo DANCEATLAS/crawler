@@ -1,6 +1,6 @@
 # Sanam — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Oasis: Sanam
 NARRATION: This is Sanam. Traditional to present.
-ON SCREEN: Hero video, first 10 seconds (rJoXn1kwMaY)
+ON SCREEN: Hero video, first 10 seconds (0Ebzxf1Abss)
 ON SCREEN: Title card: Sanam · China · Traditional to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dance is improvisational, with performers following the tempo of 
 NARRATION: Movements include characteristic neck slides and specific gestures of the elbows, eyes, and fingers.
 NARRATION: Dancers and singers remain separated during the performance.
 NARRATION: Watch for Neck movements, Upper body gestures.
-ON SCREEN: Hero video full screen, 30–45 s (rJoXn1kwMaY)
+ON SCREEN: Hero video full screen, 30–45 s (0Ebzxf1Abss)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers and singers are separated.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -294,7 +294,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Sanam is commonly performed during weddings, festive occasions, and parties within the oasis towns of Xinjiang.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'rJoXn1kwMaY', 'checked_by_vision_model': False, 'title': 'Ye sanam teri akh katili #shorts #trending #viral #ytshorts #viralvideo #trendingshorts #new'}
+Hero video: {'youtube_id': '0Ebzxf1Abss', 'checked_by_vision_model': False, 'title': 'Roza Rana and Sanam Johar best performance must watch.'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Oasis town landscapes, Naghra and sunay instruments, Close-ups of hand and neck movements
@@ -304,9 +304,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
+Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
 
 Sources (2): https://en.wikipedia.org/wiki/Sanam_(dance); https://www.wikidata.org/wiki/Q2797513

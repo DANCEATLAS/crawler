@@ -1,6 +1,6 @@
 # Highland Fling — episode pack
 
-*Status: draft · built 2026-12-21 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand on spot, raise left arm curved upward and place right hand on hip
 NARRATION: Hop on left foot while extending right toe to second position with heel raised (count 1)
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Strathspey rhythm with dotted phrasing in 4/4 time.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NARRATION: Step 1: Stand on spot, raise left arm curved upward and place right h
 NARRATION: Step 2: Hop on left foot while extending right toe to second position with heel raised (count 1)
 NARRATION: Footwork from the sources: Rhythmical hops on one foot while the working leg extends to second position with heel raised, then pulls sharply behind or in front of the supporting calf with toe pointing down.
 NARRATION: Drill: Practice hopping four counts on the left foot, then four counts on the right foot.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hop on left foot while bringing right foot up behind left leg with toe pointing down (count 2)
@@ -132,7 +132,7 @@ NARRATION: Step 4: Hop on left foot while extending right toe to second position
 NARRATION: Drill: Hold the left hand raised aloft while placing right hand on hip, then switch cleanly on cue.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the Shedding pattern while seated upright in a sturdy chair: alternate extending the toe into second position with raised heel, followed by lifting the foot to tap behind and in front of the opposite ankle, while executing opposing arm positions. · For children: Place a small marked square or cardboard disc on the floor; dancers must perform the hops and toe taps without letting their landing foot step outside the target square. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 118 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Strathspey rhythm with dotted phrasing in 4/4 time.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +192,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop on left foot while bringing right foot up in front of left leg with toe pointing down (count 4)
 NARRATION: Drill: Hop on left while extending right toe to second position (count 1).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shedding: The mandatory opening step involving hopping on one foot while extending the free leg to second position and drawing it alternately behind and in front of the leg.
@@ -204,7 +204,7 @@ NARRATION: Drill: Hop on left while drawing right toe behind the ankle, toe poin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the Shedding pattern while seated upright in a sturdy chair: alternate extending the toe into second position with raised heel, followed by lifting the foot to tap behind and in front of the opposite ankle, while executing opposing arm positions. · For children: Place a small marked square or cardboard disc on the floor; dancers must perform the hops and toe taps without letting their landing foot step outside the target square. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance confined strictly to a single spot; competitors are required to keep the initial and final steps anchored in that same place.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 118 bpm
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Strathspey rhythm with dotted phrasing in 4/4 time.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,10 +265,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Hop on left foot while extending right toe to second position with heel raised (count 3)
 NARRATION: Step 2: Hop on left foot while bringing right foot up in front of left leg with toe pointing down (count 4)
 NARRATION: Drill: Drill quarter-turns toward the left hand while executing continuous hops on the left foot.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shake and turn: Step combining hopping foot shakes with quarter-turn rotations on each count.
@@ -277,7 +277,7 @@ NARRATION: Drill: Combine turning hops with alternating front and back leg place
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,7 +296,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the Shedding pattern while seated upright in a sturdy chair: alternate extending the toe into second position with raised heel, followed by lifting the foot to tap behind and in front of the opposite ankle, while executing opposing arm positions. · For children: Place a small marked square or cardboard disc on the floor; dancers must perform the hops and toe taps without letting their landing foot step outside the target square. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance confined strictly to a single spot; competitors are required to keep the initial and final steps anchored in that same place.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 118 bpm
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 36 tutorial(s) of the stage-contemporary family studied · videos studied: 36
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; lets start with arms; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; rounded back over; up to your knees; stand all the way up
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: full; repetitions per step: about 4
+Cues: push that turnout; point in front; point behind
 
 Sources (6): https://en.wikipedia.org/wiki/Highland_Fling; https://www.wikidata.org/wiki/Q1617922; https://fr.wikipedia.org/wiki/Highland_Fling; https://de.wikipedia.org/wiki/Highland_Fling; https://archive.org/details/danceman086; https://archive.org/details/danceman044

@@ -1,0 +1,120 @@
+{
+ "slug": "csardas",
+ "qc_at": "2026-12-22T18:33:49Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 9.3,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Csardas"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "70"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Born in 18th-century Austrian military recruiting camps as verbunkos, the csárdá"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "614"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "4845"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/8 rate=0.75"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "7"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Hungary"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 10,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "notes": "Accurate, richly detailed, and well-structured profile with great instructional and cultural depth.",
+  "verdict": "publish"
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "sections_filled",
+  "judge_score=9.3"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 6,
+  "rate": 0.75
+ },
+ "researched_at": "2026-12-22T17:11:08Z"
+}

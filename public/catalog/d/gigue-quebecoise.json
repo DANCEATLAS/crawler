@@ -275,24 +275,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "study_video",
@@ -302,8 +290,70 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "UrMj4XZ7Kdw",
+   "url": "https://www.youtube.com/watch?v=UrMj4XZ7Kdw",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "public stage performance, theatrical lighting",
+    "dancers": "mixed group of men and women, varying in age",
+    "formation_and_space": "group formations including lines, circles, and couples; dancers move across the stage",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic, percussive stepping, including heel and toe taps, shuffles, and stamps; precise footwork is difficult to see due to camera distance and low resolution",
+    "arms_and_hands": "arms held at sides, on hips, or raised; hands sometimes hold props like fabric or are joined with partners",
+    "hips_and_torso": "torso remains relatively stable while legs and feet perform the rhythmic steps",
+    "partnering": "couples hold hands or embrace; some group interaction involves holding fabric or forming circles",
+    "levels_jumps_turns": "mostly upright, some small jumps and turns",
+    "costume_and_props": "traditional-style clothing including long skirts, aprons, vests, and hats; some segments use fabric strips or props",
+    "cannot_infer": "exact weight transfer and intricate footwork details are obscured by camera distance and low resolution",
+    "music_heard": {
+     "instruments": [
+      "fiddle",
+      "accordion",
+      "piano"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 3,
+      "end_s": 10,
+      "what": "rhythmic, percussive footwork with rapid heel and toe strikes"
+     },
+     {
+      "start_s": 116,
+      "end_s": 125,
+      "what": "group circle formation with synchronized stepping"
+     },
+     {
+      "start_s": 155,
+      "end_s": 165,
+      "what": "couples in a circle performing a turning step"
+     },
+     {
+      "start_s": 226,
+      "end_s": 235,
+      "what": "dancers moving in a circle while holding a long piece of fabric"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -313,6 +363,6 @@
   "polished": false,
   "file": "episodes/gigue-quebecoise.json"
  },
- "fingerprint": "b1facf1d67a2c392",
+ "fingerprint": "78e76328925b5ace",
  "updated": "2026-12-22"
 }

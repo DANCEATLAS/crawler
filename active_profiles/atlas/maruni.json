@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex multi-part suites",
+          "Heavy ornaments that may fall"
+        ],
+        "counts": "Simplified 1-2-3-4 counts.",
+        "duration_minutes": "10",
+        "game_version": "The 'Dhatu Waray' game: one child plays the liar-clown and others must maintain the dance rhythm without laughing."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "Deep knee bends",
+          "Long durations of standing"
+        ],
+        "counts": "Simple 4/4 or 2/4 pulse counts.",
+        "seated_version": "Focus on hand gestures and upper body swaying to the madal rhythm while seated.",
+        "standing_version": "Slowed-down walking steps following the basic tal, using a chair for balance.",
+        "tempo_and_range": "Reduced tempo; focus on the rhythmic pulse rather than complex sequences."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group performance with a designated clown figure (Dhatu Waray) providing improvisational interaction.",
+          "source": "https://en.wikipedia.org/wiki/Maruni"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group formation; includes a clown (Dhatu Waray) who moves freely to interact with the audience or dancers",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "none",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Comedic, improvisational movements by the clown figure to provide relief",
+          "name": "Dhatu Waray antics"
+        }
+      ],
+      "tempo_feel": "Rhythmic and celebratory",
+      "what_to_avoid": "Lack of synchronization with the madal tal; disrespecting the traditional sequence of the dance parts"
+    },
+    "music_profile": {
+      "instruments": [
+        "Madal",
+        "Naumati Baja (9-instrument orchestra)",
+        "Basuri (flute)",
+        "Murali (flute)",
+        "Sahandi"
+      ],
+      "meter": "Varies by section (Khyali, Jhyaure, etc.)",
+      "mood_keywords": [
+        "festive",
+        "commemorative",
+        "rhythmic",
+        "vibrant"
+      ],
+      "musical_form": "Multi-part suite including Jhyaure, Saran Maruni, and Khyali",
+      "reference_recordings": [
+        {
+          "artist": "Subi Shah (archival)",
+          "title": "Pangdure (Maruni) Folk Dances"
+        }
+      ],
+      "rhythm_pattern": "Genre-defining rhythmic cycles (tal) played on the madal",
+      "sound_description": "The sound is dominated by the resonant, earthy thumping of the madal drum, layered with the high-pitched melodies of flutes and the brassy ensemble of the Naumati Baja.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Song-dance format where dancers or accompaniment sing folk tunes"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Follow the madal rhythm (tal)",
+        "Execute the Jhyaure sequence",
+        "Execute the Khyali sequence",
+        "Perform the concluding welfare sequence"
+      ],
+      "formation": "Group dance, often including a central or roaming clown figure (Dhatu Waray)",
+      "level_notes": "Requires understanding of traditional Nepali rhythmic cycles and the ability to perform long, multi-part suites.",
+      "rhythm": "Complex rhythmic cycles (tal) played on the madal"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cf1cd2d16c1d65a76302f518f3f151f3f205152b2fc650c790b338eab247d4d1",
+  "fingerprint": "352eea6664d3a05076b45e84dbb9cc0af3cb9059c6e68e1ac5069ae73455fb26",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What are the specific 'nine instruments' used in the Naumati Baja for Maruni? Evidence needed: https://en.wikipedia.org/wiki/Maruni"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +117,7 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Investigate: What are the specific footwork patterns for the 'Jhyaure' vs 'Khyali' sections? Evidence needed: https://archive.org/details/c6fe7937-03a4-4388-8652-f2b1829af7da"
     ]
   },
   "id": "atlas:maruni",
@@ -44,7 +128,26 @@
   ],
   "music_options": [],
   "name": "Maruni",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6e999ef4ed5b8d25",
+      "next_evidence": "https://archive.org/details/c6fe7937-03a4-4388-8652-f2b1829af7da",
+      "question": "What are the specific footwork patterns for the 'Jhyaure' vs 'Khyali' sections?",
+      "source": "https://archive.org/details/c6fe7937-03a4-4388-8652-f2b1829af7da",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources name the sections but do not describe the physical steps needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "8440de9acd6896fb",
+      "next_evidence": "https://en.wikipedia.org/wiki/Maruni",
+      "question": "What are the specific 'nine instruments' used in the Naumati Baja for Maruni?",
+      "source": "https://en.wikipedia.org/wiki/Maruni",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete music profile for composers or orchestrators."
+    }
+  ],
   "research_file": "research_results/maruni.json",
   "runtime_active": false,
   "scope": {
@@ -57,10 +160,16 @@
   "slug": "maruni",
   "sources": [
     "https://en.wikipedia.org/wiki/Maruni",
-    "https://www.farsightnepal.com/news/maruni-an-ethnic-dance-tale"
+    "https://www.wikidata.org/wiki/Q6777970",
+    "https://archive.org/details/c6fe7937-03a4-4388-8652-f2b1829af7da"
   ],
   "state": "researching",
   "video_evidence": [
+    {
+      "file": "pedagogy/videos/S60wjpgSECs.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=S60wjpgSECs"
+    },
     {
       "file": "pedagogy/videos/YFi72NBQXX8.json",
       "status": "candidate_unreviewed",

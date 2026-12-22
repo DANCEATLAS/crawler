@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "welsh-stepdance",
  "name": "Welsh stepdance (Clocsio)",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -223,14 +223,14 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 6,
   "of": 6,
-  "missing": [
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   }
-  ]
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
  "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
  "episodes": {
@@ -242,6 +242,6 @@
   "polished": false,
   "file": "episodes/welsh-stepdance.json"
  },
- "fingerprint": "5c9726a0ed5d348a",
+ "fingerprint": "27cffc7c1042b403",
  "updated": "2026-12-22"
 }

@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-21T22:47:34Z_
+_Generated 2026-12-22T20:17:31Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ _Generated 2026-12-21T22:47:34Z_
 | abhinavabharati | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | folk-dance-forms-of-odisha | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | ligo | reject | 10.0 | judge_score=10.0, not_a_dance |  |
+| john-wall-dance | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -90,6 +91,7 @@ _Generated 2026-12-21T22:47:34Z_
 | tonada-chilena | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | doina | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | guarania | reject | 9.7 | judge_score=9.7, not_a_dance |  |
+| diski-dance | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -174,6 +176,7 @@ _Generated 2026-12-21T22:47:34Z_
 | tony-barrand | reject | 9.25 | judge_score=9.25, not_a_dance |  |
 | blackface-and-morris-dancing | reject | 9.25 | judge_score=9.25, not_a_dance |  |
 | roy-dommett | reject | 9.25 | judge_score=9.25, not_a_dance, sacred |  |
+| falak-tajikistan | reject | 9.25 | judge_score=9.25, not_a_dance |  |
 | duckwalk | reject | 9.1 | judge_score=9.1, doubts=1, not_a_dance |  |
 | rada | reject | 9.1 | judge_score=9.1, not_a_dance, sacred |  |
 | japanese-traditional-dance | reject | 9.1 | judge_score=9.1, not_a_dance, sacred |  |
@@ -300,9 +303,6 @@ _Generated 2026-12-21T22:47:34Z_
 | galicia-spain | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | georgian-language | reject | 8.65 | not_duplicate, judge_score=8.65, not_a_dance | georgian-folk-dance |
 | greek-language | reject | 8.65 | judge_score=8.65, not_a_dance |  |
-| index-of-dance-articles | reject | 8.65 | country, judge_score=8.65, not_a_dance |  |
-| israelis | reject | 8.65 | judge_score=8.65, not_a_dance |  |
-| jewish | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

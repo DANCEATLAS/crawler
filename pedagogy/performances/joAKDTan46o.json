@@ -1,10 +1,11 @@
 {
  "youtube_id": "joAKDTan46o",
- "slug": "sasa",
+ "slug": "sasa-samoa",
  "dance": "Sasa",
  "kind": "performance",
- "analysed_at": "2026-11-22T20:17:02Z",
+ "analysed_at": "2026-12-22T19:17:55Z",
  "url": "https://www.youtube.com/watch?v=joAKDTan46o",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,21 +15,21 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "Outdoor stage performance at a festival, with a large seated audience and a decorated backdrop.",
-  "dancers": "A large group of young men and a few young boys, shirtless and bare-chested with necklaces and purple and white waist wraps.",
-  "formation_and_space": "A wide horizontal line across the stage, transitioning between seated, kneeling, and standing positions.",
-  "posture": "Upright when standing, but mostly performing seated or kneeling with straight backs and engaged torsos.",
-  "footwork": "Seated leg positions with crossed ankles or extended legs; standing feet apart with weight shifts on beats; footwork details partially occluded while seated.",
-  "arms_and_hands": "Energetic hand clapping, precise arm extensions, and slaps against the chest, thighs, and arms synchronized to the rhythm.",
-  "hips_and_torso": "Torsos lean back or twist while seated; occasional chest slaps and forward bows.",
-  "partnering": "None; group choreography with independent unison movement.",
-  "levels_jumps_turns": "Transitions between sitting cross-legged on the floor, kneeling on one or both knees, and standing upright.",
-  "costume_and_props": "Matching purple and white fabric wraps around the waist, white shell or seed necklaces; some wear headbands; no handheld props.",
-  "cannot_infer": "Exact footwork details for seated members are occluded by their placement and low camera angles.",
+  "setting": "outdoor stage at a public festival",
+  "dancers": "large group of young men, with one young boy in the center",
+  "formation_and_space": "rows, facing the audience",
+  "posture": "upright torso, knees bent, weight centered",
+  "footwork": "mostly seated, with some standing and jumping movements; footwork is obscured by the seated position",
+  "arms_and_hands": "rhythmic clapping, slapping of chest, arms, and thighs, and extended arm gestures",
+  "hips_and_torso": "torso remains relatively upright, with some rhythmic swaying and bending",
+  "partnering": "none",
+  "levels_jumps_turns": "seated, kneeling, and standing levels; some jumping and quick transitions between levels",
+  "costume_and_props": "traditional Samoan attire: lavalava (wrap-around skirt), bare chests, and shell necklaces",
+  "cannot_infer": "footwork is largely obscured by the seated position; fast movements make it difficult to see exact hand placements",
   "music_heard": {
    "instruments": [
-    "guitar",
-    "drum"
+    "drums",
+    "guitar"
    ],
    "vocals": "chorus",
    "tempo_feel": "fast",
@@ -36,32 +37,47 @@
   },
   "signature_moments": [
    {
-    "start_s": 26,
-    "end_s": 32,
-    "what": "Dancers lean back onto their elbows while seated and clap in unison to the beat."
+    "start_s": 0,
+    "end_s": 5,
+    "what": "rhythmic clapping and slapping of the chest and thighs while seated"
    },
    {
-    "start_s": 116,
-    "end_s": 124,
-    "what": "Small boy dances through the seated line while performers clap and shout."
+    "start_s": 16,
+    "end_s": 20,
+    "what": "synchronized arm movements and clapping while seated"
    },
    {
-    "start_s": 218,
-    "end_s": 224,
-    "what": "Dancers rise to kneeling positions with arms outstretched and clapping."
+    "start_s": 33,
+    "end_s": 37,
+    "what": "arms extended to the sides with rhythmic hand movements"
+   },
+   {
+    "start_s": 53,
+    "end_s": 57,
+    "what": "arms raised and lowered in a synchronized, sweeping motion"
+   },
+   {
+    "start_s": 147,
+    "end_s": 151,
+    "what": "arms extended and moved in a rhythmic, wave-like motion"
+   },
+   {
+    "start_s": 219,
+    "end_s": 223,
+    "what": "dancers transition from a seated to a kneeling position while clapping"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-08T01:39:14Z",
+  "asked_at": "2026-12-22T19:22:32Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Samoan Sasa and Fa'ataupati performed by a group of young men.",
-    "why": "The description of synchronized body percussion, seated and standing transitions, and rhythmic clapping matches the traditional Samoan Sasa dance.",
+    "shows": "A traditional Samoan Sasa performance by a group of young men.",
+    "why": "The video features synchronized seated rhythmic clapping, chest slapping, and arm gestures characteristic of the Sasa, performed in traditional Samoan attire.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

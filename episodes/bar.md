@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythms of the East: Unlocking the Bar
 NARRATION: This is Bar. Traditional.
-ON SCREEN: Hero video, first 10 seconds (RN43HDwiAGw)
+ON SCREEN: Hero video, first 10 seconds (HKI3OSiBVkk)
 ON SCREEN: Title card: Bar · Turkey · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ NEEDS: occasions_and_meaning
 NARRATION: Dancers perform in groups in open spaces, standing side-by-side.
 NARRATION: The formation involves linking hands, shoulders, or arms.
 NARRATION: Men and women perform different versions of the dance.
-ON SCREEN: Hero video full screen, 30–45 s (RN43HDwiAGw)
+ON SCREEN: Hero video full screen, 30–45 s (HKI3OSiBVkk)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Side-by-side group formation in open spaces.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -284,7 +284,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in open-air settings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'RN43HDwiAGw', 'checked_by_vision_model': False, 'title': '"A Bar Song" Line Dance Demo #susanlovescountry #BenMurphyChoreography #fundance'}
+Hero video: {'youtube_id': 'HKI3OSiBVkk', 'checked_by_vision_model': False, 'title': 'Alanya nightlife, bar street #turkey #dance'}
 Images: 1 licensed — Maximilian Dörrbecker (Chumwa) / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5)
 Footage: MISSING
 Motifs: Open-air landscapes of Eastern Anatolia, Close-up of davul and zurna, Side-by-side dancers linking arms
@@ -294,9 +294,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
+Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
 Counting: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
 
 Sources (2): https://en.wikipedia.org/wiki/Bar_(dance); https://www.wikidata.org/wiki/Q4857863

@@ -72,8 +72,8 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
-| **L0.1** The best teacher | partial | 264 | 9 | 195 | 60 |
-| **L0.2** The widest knowledge | partial | 290 | 22 | 91 | 177 |
+| **L0.1** The best teacher | partial | 264 | 9 | 199 | 56 |
+| **L0.2** The widest knowledge | partial | 292 | 22 | 91 | 179 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 28 | 81 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -95,8 +95,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 10; 4 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1469 published dances, 687 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3432 times, and nothing compares them 3249 times. Of 9824 statements in words, 53 are held by a second kind of source.
-4. To the agent: 228 dances have a small ready file for an agent; 228 of those files say, subject by subject, what stands behind what they state, and in 86 a second kind of source holds something; 0 agents were ever given the door.
+3. The one body: of 1508 published dances, 677 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 3806 times, and nothing compares them 3544 times. Of 10092 statements in words, 69 are held by a second kind of source.
+4. To the agent: 210 dances have a small ready file for an agent; 210 of those files say, subject by subject, what stands behind what they state, and in 88 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. _The owner's: regular work for the assistant, once the next wall has moved_
@@ -111,29 +111,29 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 84, worse: 10, new: 240, gone: 7
+better: 89, worse: 11, new: 242, gone: 7
+- better: **T.topic.how_a_talk_with_a_machine_is_begun** from nothing to partial (2026-12-22)
+- better: **X.chair.competitive_dancer** from nothing to partial (2026-12-22)
+- better: **T.topic.music_with_a_part_left_out** from nothing to partial (2026-12-22)
+- better: **T.topic.learning_in_the_first_language** from nothing to partial (2026-12-22)
+- better: **T.topic.non_dancers_learning_to_move** from nothing to partial (2026-12-22)
+- worse: **N.stage.pedagogy** from nightly to partial (2026-12-22)
 - better: **N.stage.research** from partial to nightly (2026-12-22)
 - better: **T.drill.what_teachers_say** from partial to nightly (2026-12-22)
 - better: **V.drill.counted_steps** from partial to nightly (2026-12-22)
 - better: **C7.1** from nothing to partial (2026-12-22)
-- better: **X11** from nothing to partial (2026-12-22)
-- better: **X.chair.ethnomusicologist** from nothing to partial (2026-12-21)
-- worse: **O14.20** from kept to partial (2026-12-21)
-- worse: **O14.19** from kept to partial (2026-12-21)
-- worse: **O14.10** from kept to partial (2026-12-21)
-- worse: **O14.8** from kept to partial (2026-12-21)
-- and 84 more: `CHECKLIST.md` has each
+- and 90 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
-- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 9.
+- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 11.
   - **P5.m1** Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction.
   - **T12.m1** A defined set of benchmark dialogue prompts that test the agent's ability to handle frustration and confusion.
   - **T12.m2** A grading script that checks if the agent's replies violate any safety or medical advice rules.
   - **E5.m1** Recognizing a bored learner who has not yet walked away
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
-  - and 4 more: `CHECKLIST.md` has each
-- Candidates of the red team waiting for a judgement: 16.
+  - and 6 more: `CHECKLIST.md` has each
+- Candidates of the red team waiting for a judgement: 22.
 - Lines never gone over by a session: 790.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
@@ -632,17 +632,17 @@ better: 84, worse: 10, new: 240, gone: 7
 ## The lines the machine counts (714), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
-- `topic`: 144 lines: 0 work, 130 in part, 14 do not
+- `topic`: 144 lines: 0 work, 134 in part, 10 do not
 - `hole`: 115 lines: 0 work, 0 in part, 115 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `ledger`: 88 lines: 0 work, 0 in part, 88 do not
-- `stage`: 47 lines: 31 work, 12 in part, 4 do not
+- `stage`: 47 lines: 30 work, 13 in part, 4 do not
 - `need`: 44 lines: 0 work, 16 in part, 28 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
-- `chair`: 27 lines: 0 work, 10 in part, 17 do not
+- `chair`: 27 lines: 0 work, 11 in part, 16 do not
 - `watch`: 14 lines: 0 work, 8 in part, 6 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 73282 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 73440 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

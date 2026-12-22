@@ -73,7 +73,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circle with other participants.
 NARRATION: Clap hands in a rhythmic pattern to maintain time.
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: the rhythm is maintained by the singing and clapping, not by.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -100,7 +100,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: the rhythm is maintained by the singing and clapping, not by.
 NARRATION: Rhythm pattern: Rhythmic hand-clapping..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -115,14 +115,14 @@ NARRATION: Drill: Maintain a steady beat with hands.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: the rhythm is maintained by the singing and clapping, not by · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow the lead singer's song with collective singing.
 NARRATION: Drill: Move in a circle while clapping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: the rhythm is maintained by the singing and clapping, not by · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,7 +139,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: the rhythm is maintained by the singing and clapping, not by.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -168,7 +168,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: the rhythm is maintained by the singing and clapping, not by.
 NARRATION: Rhythm pattern: Rhythmic hand-clapping..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -182,7 +182,7 @@ NARRATION: Step 2: Clap hands in a rhythmic pattern to maintain time.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: the rhythm is maintained by the singing and clapping, not by · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow the lead singer's song with collective singing.
@@ -190,7 +190,7 @@ NARRATION: Harvesting imitation: Dancers imitate various harvesting activities.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: the rhythm is maintained by the singing and clapping, not by · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,7 +206,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: the rhythm is maintained by the singing and clapping, not by.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle formation; men may form an outer circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -234,7 +234,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: the rhythm is maintained by the singing and clapping, not by.
 NARRATION: Rhythm pattern: Rhythmic hand-clapping..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -248,14 +248,14 @@ NARRATION: Step 2: Follow the lead singer's song with collective singing.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: the rhythm is maintained by the singing and clapping, not by · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Harvesting imitation: Dancers imitate various harvesting activities.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: the rhythm is maintained by the singing and clapping, not by · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -271,7 +271,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: the rhythm is maintained by the singing and clapping, not by.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle formation; men may form an outer circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -308,10 +308,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: the rhythm is maintained by the singing and clapping, not by
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: look at your hands; jump on your right leg; bend nicely; dip in the front
+Cues: clap your hands; move in a circle; look at your hands; jump on your right leg; bend nicely; dip in the front
 Common mistakes the studied teachers name: உடம்பு மாறாது
 
 Sources (2): https://en.wikipedia.org/wiki/Kummi; https://www.wikidata.org/wiki/Q3534322

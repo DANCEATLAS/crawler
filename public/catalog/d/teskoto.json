@@ -319,16 +319,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 10,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
    },
    {
     "key": "signature_moves",
@@ -342,8 +338,52 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "EkM_jbc5eJw",
+   "url": "https://www.youtube.com/watch?v=EkM_jbc5eJw",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "A large, professional stage with a dark background and a seated orchestra in the back.",
+    "dancers": "A group of 12 men, all dressed in traditional attire.",
+    "formation_and_space": "The dancers form a long, single-file line that eventually curves into a large circle.",
+    "posture": "The dancers maintain an upright, proud posture with their torsos held straight.",
+    "footwork": "The footwork is deliberate and rhythmic, involving a series of steps, hops, and lifts. The dancers often lift one leg high while balancing on the other, with the steps landing precisely on the beat.",
+    "arms_and_hands": "The dancers hold hands, creating a chain. Some dancers hold a small red cloth in one hand, which they wave rhythmically.",
+    "hips_and_torso": "The torso remains relatively still, with the focus on the leg movements and the overall coordination of the group.",
+    "partnering": "The dancers are connected by holding hands, moving as a single, cohesive unit.",
+    "levels_jumps_turns": "The dance involves significant changes in levels, with the dancers frequently squatting low and then rising back up. There are no jumps or complex turns.",
+    "costume_and_props": "The dancers wear white shirts with red embroidery, dark vests, white trousers, and traditional footwear. Some hold a small red cloth.",
+    "cannot_infer": "The low-resolution video makes it difficult to see the precise footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "tapan (large drum)",
+      "zurna (wind instrument)"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 103,
+      "end_s": 115,
+      "what": "The dancers, in a circle, perform a sequence of high leg lifts while holding hands."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -353,6 +393,6 @@
   "polished": false,
   "file": "episodes/teskoto.json"
  },
- "fingerprint": "e827c675ee255c32",
+ "fingerprint": "a332f28e9c7eb6d9",
  "updated": "2026-12-22"
 }

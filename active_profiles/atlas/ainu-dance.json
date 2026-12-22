@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Dancers form a large circle, supported by onlookers who sing vocal accompaniment without musical instruments.",
+          "source": "https://ich.unesco.org/en/RL/00278"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Large circle of dancers surrounded by onlookers",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Mimicking the movements of a living bear during the Iyomante ceremony.",
+          "name": "Bear movement mimicry"
+        },
+        {
+          "description": "Imitating the calls and physical motions of local animals or insects.",
+          "name": "Animal and insect mimicry"
+        },
+        {
+          "description": "Ceremonial dancing utilizing swords or bows.",
+          "name": "Ritual weapon dance"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "reverent",
+        "animist",
+        "communal",
+        "ritual"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompaniment consists entirely of voices chanting and singing without any musical instrumentation, creating a pure vocal texture shared between dancers and watching community members.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Unaccompanied singing by dancers and onlookers"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Large circle of dancers",
+      "level_notes": "Participants gather in a circle; footwork patterns are not described in sources.",
+      "rhythm": "Vocal unaccompanied rhythmic singing"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "64cd17c061b51e45809d83256a44ff00302c75d653369891cf29f621f5f32473",
+  "fingerprint": "47d7979358ccceffc887e36a723b28d4a9bb3c74b6780314eefb638e1f1f12c5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +75,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What are the specific named footwork sequences and counts across regional Ainu circle dances? Evidence needed: Ethnochoreological documentation and field recordings of Hokkaido kotan dance traditions."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +105,18 @@
   ],
   "music_options": [],
   "name": "Ainu dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "10788cdcfa135854",
+      "next_evidence": "Ethnochoreological documentation and field recordings of Hokkaido kotan dance traditions.",
+      "question": "What are the specific named footwork sequences and counts across regional Ainu circle dances?",
+      "source": "https://ich.unesco.org/en/RL/00278",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles lack footwork, counts, and step mechanics required to structure step-by-step interactive teaching."
+    }
+  ],
+  "research_file": "research_results/ainu-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +127,10 @@
   },
   "slug": "ainu-dance",
   "sources": [
-    "https://ich.unesco.org/en/RL/traditional-ainu-dance-00278",
-    "https://www.japanhouselondon.uk/read-and-watch/ainu-song-and-dance/"
+    "https://en.wikipedia.org/wiki/Ainu_culture",
+    "https://www.wikidata.org/wiki/Q113025331",
+    "https://ich.unesco.org/en/RL/00278"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

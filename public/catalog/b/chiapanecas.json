@@ -223,7 +223,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -233,11 +233,15 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "traditional attire",
+     "second": "voluminous long ruffled skirts with colorful floral patterns"
+    }
    },
    "formation": {
     "grade": "one",
@@ -264,11 +268,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "stepping pattern",
+     "second": "stepping on the beat"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -292,7 +300,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -317,10 +325,10 @@
   },
   "counts": {
    "held": 0,
-   "general": 0,
+   "general": 2,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 4,
+   "read": 3,
+   "not_compared": 0,
    "one": 8
   }
  },

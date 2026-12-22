@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex long-sequence memorization",
+          "Heavy wool costumes in heat"
+        ],
+        "counts": "Simplified 1-2-3-4 counts.",
+        "duration_minutes": "10",
+        "game_version": "The 'Rosa' pairing becomes a game of matching colors or symbols to find a partner."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid polka spins",
+          "Quick changes in direction",
+          "Jumping"
+        ],
+        "counts": "Use a steady 1-2-3-4 count for all transitions to simplify.",
+        "seated_version": "Perform the arm gestures and hand-clapping patterns of the figures while seated in a circle.",
+        "standing_version": "Focus on the walking polonaise figures; replace fast spins with gentle turns.",
+        "tempo_and_range": "Reduce tempo by 20%; limit the distance traveled during figure changes."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Begins in a long processional line; moves into square sets for figure dancing.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Low impact; primarily walking and turning.",
+      "partnering": "Couples; bridesmaids and groomsmen paired by the hosts.",
+      "posture": "Upright and formal, reflecting its courtly origins.",
+      "signature_moves": [
+        {
+          "description": "The opening polonaise figure where the bridal couple pairs the dancers.",
+          "name": "Rosa"
+        }
+      ],
+      "tempo_feel": "Shifts from slow and processional to brisk and spinning.",
+      "what_to_avoid": "Breaking the sequence of figures; improper pairing during the ceremonial opening."
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Harmonium",
+        "Double bass",
+        "Brass instruments (historical)"
+      ],
+      "meter": "Mixed (3/4, 2/4, 4/4)",
+      "mood_keywords": [
+        "ceremonial",
+        "festive",
+        "structured",
+        "communal"
+      ],
+      "musical_form": "Suite (Potpourri)",
+      "reference_recordings": [
+        {
+          "artist": "Konsta Jylhä",
+          "title": "Purppuripelimannit recordings"
+        }
+      ],
+      "rhythm_pattern": "Changes per figure; includes polonaise, waltz, and polka rhythms.",
+      "sound_description": "A sequence of distinct melodies played primarily on fiddles, transitioning from stately processional marches to lively triple-meter dances and fast duple-meter polkas.",
+      "tempo_bpm": "Variable",
+      "vocal_style": "Instrumental"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Polonaise walk in pairs",
+        "Square formation setup",
+        "Figure transitions",
+        "Waltz or Polka rotation"
+      ],
+      "formation": "Couples in lines or squares.",
+      "level_notes": "Requires high memory for figure sequences.",
+      "rhythm": "Variable; transitions between 3/4, 2/4, and 4/4 meters depending on the figure."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d172a86b045e06ff0d69bc9d5b2573938f2a0d762e43797d7c1e7156fb748828",
+  "fingerprint": "ad9ba556d7190313955efadc8008ef0b4907f2d5b76d28dfc90472c253278ee8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -16,9 +95,9 @@
     ],
     "research": [
       "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How many distinct figures are required for a performance to be classified as a full Purpuri in the Kaustinen tradition? Evidence needed: https://www.wikidata.org/wiki/Q118288522"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +113,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand-hold transitions between the 'Rosa' and the subsequent square figures? Evidence needed: https://www.wikidata.org/wiki/Q118288522"
     ]
   },
   "id": "atlas:purpuri",
@@ -45,8 +125,27 @@
   ],
   "music_options": [],
   "name": "Purpuri",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "93c1693013271e8c",
+      "next_evidence": "https://www.wikidata.org/wiki/Q118288522",
+      "question": "What are the specific hand-hold transitions between the 'Rosa' and the subsequent square figures?",
+      "source": "https://www.wikidata.org/wiki/Q118288522",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the transition between the processional and the figure dance."
+    },
+    {
+      "domain": "research",
+      "id": "f72cd975a6c3f692",
+      "next_evidence": "https://www.wikidata.org/wiki/Q118288522",
+      "question": "How many distinct figures are required for a performance to be classified as a full Purpuri in the Kaustinen tradition?",
+      "source": "https://www.wikidata.org/wiki/Q118288522",
+      "status": "candidate_unreviewed",
+      "why_needed": "The suite length varies; a standard curriculum needs a defined sequence."
+    }
+  ],
+  "research_file": "research_results/purpuri.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +156,8 @@
   },
   "slug": "purpuri",
   "sources": [
-    "https://wiki.aineetonkulttuuriperinto.fi/wiki/The_%E2%80%98purpuri%E2%80%99_dance_in_the_Kokkola_area",
     "https://www.wikidata.org/wiki/Q118288522"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

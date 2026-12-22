@@ -1,0 +1,425 @@
+{
+ "slug": "ainu-dance",
+ "name": "Ainu dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:42Z",
+ "researched_at": "2026-12-22T17:57:34Z",
+ "qc_score": 9.45,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An Ainu cultural practitioner guiding movements with respect for animist traditions and vocal-rhythmic coordination.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ainu dance",
+   "Traditional Ainu dance",
+   "Ainu rimse"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ainu dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Singing to the Spirit World: Hokkaido's Circle of Dance",
+     "This is Ainu dance. 13th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (xvtEdVfAJtw)",
+     "Title card: Ainu dance · Japan · 13th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Ainu culture developed from around the 13th century in the late Kamakura period, originating through a blend of local Hokkaido Jōmon and Okhotsk subcultures.",
+     "Dance developed within small village units called kotan as an integral practice linked to animist spirituality and relations with the natural environment."
+    ],
+    "on_screen": [
+     "Map: Japan · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Dance is performed to worship and thank nature, grounded in the animist belief that deities inhabit the surrounding environment.",
+     "It serves as a central element in major religious rites such as the Iyomante ceremony, where a bear deity's spirit is escorted back to the divine world.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The traditional style involves a large circle of dancers moving together.",
+     "Accompaniment is sung by dancers or onlookers without instruments.",
+     "Movements include improvisational entertainment, ritual forms with swords and bows, and detailed animal mimicry, such as adopting the movements of a living bear.",
+     "Watch for Bear movement mimicry, Animal and insect mimicry, Ritual weapon dance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (xvtEdVfAJtw)",
+     "Captions name each signature move as it appears",
+     "Formation: Large circle of dancers surrounded by onlookers"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional Ainu dance is performed without musical instrumentation.",
+     "Onlookers and dancers provide accompaniment entirely through vocal singing.",
+     "Accompaniment consists entirely of voices chanting and singing without any musical instrumentation, creating a pure vocal texture shared between dancers and watching community members."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed in kotan villages and traditional cise dwellings, dances are today enacted at banquets, communal ceremonies, cultural festivals, and privately in daily life."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Ainu cultural practices arose from the fusion of earlier Hokkaido Jōmon and Okhotsk subcultures and are linked culturally to circumpacific traditions across Northeast Asia and North America."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ainu dance is shares music of Iyomante: Iyomante is the bear-sending ceremony in which this dance style plays a central role."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Ainu dances often function as religious rites to worship nature, send back spirits (ramak), and conduct solemn ceremonies such as the bear-sending ritual (Iyomante)."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the shadow of northern Hokkaido's forests, Ainu communities form sacred circles to honour the deities of nature solely through voice and animal-inspired movement.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": "Unaccompanied singing by dancers and onlookers",
+  "musical_form": null,
+  "mood": [
+   "reverent",
+   "animist",
+   "communal",
+   "ritual"
+  ],
+  "sound_description": "Accompaniment consists entirely of voices chanting and singing without any musical instrumentation, creating a pure vocal texture shared between dancers and watching community members.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ainu dance (Japan). Vocal style: Unaccompanied singing by dancers and onlookers. Mood: reverent, animist, communal, ritual. It should sound like this: Accompaniment consists entirely of voices chanting and singing without any musical instrumentation, creating a pure vocal texture shared between dancers and watching community members. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "xvtEdVfAJtw",
+   "checked_by_vision_model": true,
+   "title": "Akan Ainu Dance & Song: Crane Dance"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically performed in kotan villages and traditional cise dwellings, dances are today enacted at banquets, communal ceremonies, cultural festivals, and privately in daily life.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AInaw.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACarte_ainu.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AAinuBearSacrificeCirca1870.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Inaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Inaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "No machine-readable author provided. Hno3 assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AInaw.jpg",
+    "description": "Photo of some ceremonial implements, Inaw, in the Kayano Shigeru Nibutani Ainu Museum in Nibutani, Hokkaido, Japan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Carte_ainu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/53/Carte_ainu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACarte_ainu.JPG",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/AinuBearSacrificeCirca1870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AinuBearSacrificeCirca1870.jpg/1280px-AinuBearSacrificeCirca1870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "After Hirasawa Byōzan 平沢屏山 (1822–1876)[2] / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAinuBearSacrificeCirca1870.jpg",
+    "description": "Second scene (of 5) depicting Ainu bear-sending ceremony (iomante). Japanese painting c. 1870 (1850s-80s) by a re-copyist of  Murakami Shimanojō (pen name Hata Awagimaro), 1799.[1]"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ainu_ceremonial_dress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ainu_ceremonial_dress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAinu_ceremonial_dress.jpg",
+    "description": "Ainu_ceremonial_dress"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ainusch%C3%B6nheit_%28Sammlung_B%C3%A4lz%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ainusch%C3%B6nheit_%28Sammlung_B%C3%A4lz%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAinusch%C3%B6nheit_%28Sammlung_B%C3%A4lz%29.jpg",
+    "description": "Figure 263 Ainu Beauty (collection Bälz)."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ainu_doll%2C_early_20th_century%2C_wood_and_cloth%2C_Shiraoi%2C_Hokkaido%2C_Biship_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ainu_doll%2C_early_20th_century%2C_wood_and_cloth%2C_Shiraoi%2C_Hokkaido%2C_Biship_Museum.JPG/1280px-Ainu_doll%2C_early_20th_century%2C_wood_and_cloth%2C_Shiraoi%2C_Hokkaido%2C_Biship_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haa900 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAinu_doll%2C_early_20th_century%2C_wood_and_cloth%2C_Shiraoi%2C_Hokkaido%2C_Biship_Museum.JPG",
+    "description": "Ainu doll, early 20th century, wood and cloth, Shiraoi, Hokkaido, Biship Museum"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ainu_necklace%2C_early_20th_century%2C_metal_and_fiber%2C_Shiraoi%2C_Hokkaido%2C_Biship_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ainu_necklace%2C_early_20th_century%2C_metal_and_fiber%2C_Shiraoi%2C_Hokkaido%2C_Biship_Museum.JPG/1280px-Ainu_necklace%2C_early_20th_century%2C_metal_and_fiber%2C_Shiraoi%2C_Hokkaido%2C_Biship_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haa900 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAinu_necklace%2C_early_20th_century%2C_metal_and_fiber%2C_Shiraoi%2C_Hokkaido%2C_Biship_Museum.JPG",
+    "description": "Ainu necklace, early 20th century, metal and fiber, Shiraoi, Hokkaido, Biship Museum"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ainuwomantattoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ainuwomantattoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "アイヌカムイ / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAinuwomantattoo.jpg",
+    "description": "アイヌ女性の伝統的刺青文様"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Circular gathering of performers",
+   "Performers singing without instruments",
+   "Hand and body postures imitating natural creatures"
+  ],
+  "costume_notes": "Historically performed in kotan villages and traditional cise dwellings, dances are today enacted at banquets, communal ceremonies, cultural festivals, and privately in daily life.",
+  "setting_notes": "Dance is performed to worship and thank nature, grounded in the animist belief that deities inhabit the surrounding environment. It serves as a central element in major religious rites such as the Iyomante ceremony, where a bear deity's spirit is escorted back to the divine world.",
+  "map": {
+   "country": "Japan",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "476 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 476,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ainu_culture",
+  "https://www.wikidata.org/wiki/Q113025331",
+  "https://ich.unesco.org/en/RL/00278"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "de434719aeb014629109dbffce21759de49d76430089ab016cfc7dae7f45ee7b",
+ "hero_checked": "pass"
+}

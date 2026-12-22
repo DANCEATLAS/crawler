@@ -1,0 +1,165 @@
+{
+ "slug": "bugaku",
+ "version": 4,
+ "fingerprint": "4f93cb46bcf6c22a",
+ "asked_at": "2026-12-22T20:00:06Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bugaku",
+   "kind": "encyclopedia",
+   "chars": 3300
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Bugaku",
+   "kind": "encyclopedia",
+   "chars": 6825
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Bugaku",
+   "kind": "encyclopedia",
+   "chars": 4108
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00275",
+   "kind": "register",
+   "chars": 1330
+  },
+  {
+   "url": "https://doi.org/10.3390/rel13070582",
+   "kind": "study",
+   "chars": 1165,
+   "index": "doaj",
+   "title": "Gagaku in Medieval Japanese Religion"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Bugaku has been performed for the Japanese imperial court for over twelve hundred years.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bugaku",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed on a square platform of approximately 5.5 to 6 yards.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Bugaku",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il Bugaku si pratica su una piattaforma quadrata, solitamente di cinque metri e mezzo di lato."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The movements are characterized by natural metaphors such as a tree in a breeze.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bugaku",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les descriptions de ces manuels utilisent souvent des métaphores naturelles pour décrire comment doivent être leurs mouvements. Les danseurs peuvent être incités à se comporter comme un arbre se balançant dans une brise fraîche."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The repertoire includes depictions of legendary battles and mythical beasts like dragons.",
+   "stands_on": "https://it.wikipedia.org/wiki/Bugaku",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tadamaro Ono is a 39th-generation musician in an unbroken line of gagaku performers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bugaku",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tadamarō Ono est un musicien de palais dont la famille a joué pour les empereurs du Japon pendant près de mille deux cents ans. Cela fait de lui le représentant de la 39e génération dans une lignée familiale ininterrompue de musiciens gagaku de cour."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Tadamaro Ono è attualmente il musicista del palazzo imperiale giapponese, e i suoi antenati avrebbero prestato servizio a corte per circa milleduecento anni. È il trentanovesimo della sua stirpe."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was kept secret from the public until after World War II.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Bugaku",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In this way, it has been known only to the nobility, although after World War II, the dance was opened to the public"
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Bugaku",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "fino alla seconda guerra mondiale esso rimase però sostanzialmente ignoto alle classi subalterne, mentre in seguito fu divulgato prima al pubblico giapponese"
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 6,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Bugaku",
+   "quote": "Pendant plus de mille deux cents ans, cette danse est restée un secret distinctif des classes supérieures.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Bugaku",
+   "quote": "It is performed on a square platform, usually 6 yards by 6 yards.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Bugaku",
+   "quote": "Quelques danses bugaku représentent des batailles légendaires, d'autres rapportent des rencontres avec des personnages divins ou des bêtes mythiques comme le phénix ; une célèbre pièce montre deux dragons qui s'ébattent.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

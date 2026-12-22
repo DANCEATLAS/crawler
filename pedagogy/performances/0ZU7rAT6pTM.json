@@ -1,0 +1,76 @@
+{
+ "youtube_id": "0ZU7rAT6pTM",
+ "slug": "magunatip-sabah",
+ "dance": "Magunatip",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:15:43Z",
+ "url": "https://www.youtube.com/watch?v=0ZU7rAT6pTM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor stage, public performance",
+  "dancers": "mixed group of men and women",
+  "formation_and_space": "dancers move between bamboo poles held by others",
+  "posture": "upright, knees bent for agility",
+  "footwork": "rhythmic stepping and jumping between moving bamboo poles",
+  "arms_and_hands": "arms extended or held at sides, hands often open",
+  "hips_and_torso": "minimal movement, focus on leg agility",
+  "partnering": "none",
+  "levels_jumps_turns": "jumping, crouching",
+  "costume_and_props": "traditional attire with feathered headdresses, bamboo poles",
+  "cannot_infer": "exact footwork details due to camera angle and speed",
+  "music_heard": {
+   "instruments": [
+    "bamboo poles",
+    "percussion"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "dancers jumping between rhythmically clapped bamboo poles"
+   },
+   {
+    "start_s": 18,
+    "end_s": 25,
+    "what": "dancers stepping in and out of the bamboo grid"
+   },
+   {
+    "start_s": 50,
+    "end_s": 55,
+    "what": "dancer crouching while jumping between the poles"
+   },
+   {
+    "start_s": 149,
+    "end_s": 152,
+    "what": "final pose with dancers kneeling and arms extended"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:22:02Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Murut Magunatip bamboo dance performance on stage.",
+    "why": "The description confirms the use of bamboo poles, rhythmic jumping, and traditional attire, which are the defining characteristics of the Murut Magunatip dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

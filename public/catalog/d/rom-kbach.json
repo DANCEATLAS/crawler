@@ -61,7 +61,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -69,36 +69,145 @@
     "label": "passed every quality gate and the independent judge"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "0XJb9lPtCaE",
+   "url": "https://www.youtube.com/watch?v=0XJb9lPtCaE",
+   "title": "របៀបរាំចង្វាក់រាំក្បាច់ របៀបទី១ How to dance Kbach Style I",
+   "channel": "Sim Saran",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "Khmer",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "intro",
+     "note": "The teacher introduces the dance style and explains the basic footwork."
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the footwork for the first step."
+    },
+    {
+     "t": "2:12",
+     "seconds": 132,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand movements."
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "follow_along",
+     "note": "The teacher has students demonstrate the steps."
+    },
+    {
+     "t": "4:15",
+     "seconds": 255,
+     "segment": "follow_along",
+     "note": "The teacher has students demonstrate the hand movements."
+    },
+    {
+     "t": "5:04",
+     "seconds": 304,
+     "segment": "follow_along",
+     "note": "The teacher has students perform the full sequence."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1",
+     "counts": "1-2",
+     "description": "The basic footwork involves moving the left foot forward and then dragging the right foot to meet it."
+    },
+    {
+     "name": "Hand movements",
+     "counts": "1-2",
+     "description": "The hand movements involve pinching the right hand and moving it upward while looking at the left hand."
+    }
+   ],
+   "cues": [
+    "បោះទៅខាងមុខ",
+    "អូសជើងស្តាំ",
+    "ផ្អៀងជើងឆ្វេង",
+    "ជីបដៃស្តាំ"
+   ],
+   "common_mistakes": [
+    "The teacher emphasizes not to forget to twist the foot slightly for easier movement."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements herself. She also uses students to model the steps, ensuring the audience can see the dance from different perspectives.",
+   "distinctive_method": "The teacher uses a combination of verbal instruction and visual demonstration, including having students model the steps, to teach the dance.",
+   "what_works": [
+    "The teacher breaks down the movements into small, manageable parts.",
+    "The use of students to demonstrate the steps provides a clear visual aid."
+   ],
+   "what_hinders": [
+    "The lack of clear, consistent counting can make it difficult to follow the rhythm of the dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork by moving her left foot forward and then dragging her right foot to meet it.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 212,
+     "end_s": 220,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hand movements by pinching her right hand and moving it upward while looking at her left hand.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 314,
+     "end_s": 325,
+     "topic": "teaching",
+     "observation": "The teacher has two students demonstrate the footwork while she observes and provides feedback.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 415,
+     "end_s": 425,
+     "topic": "teaching",
+     "observation": "The teacher has a student demonstrate the hand movements while she observes and provides feedback.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "OWf7AG1X0zc",
    "url": "https://www.youtube.com/watch?v=OWf7AG1X0zc",
@@ -233,6 +342,6 @@
    }
   }
  ],
- "fingerprint": "d99427475e922bba",
+ "fingerprint": "d9d4d629252b674c",
  "updated": "2026-12-22"
 }

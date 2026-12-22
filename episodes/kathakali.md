@@ -1,6 +1,6 @@
 # Kathakali — episode pack
 
-*Status: draft · built 2026-12-22 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -8,7 +8,7 @@
 **Instructor:** An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition.
 **Say it:** Kathakali, Attakatha, Ramanattam
 
-## Episode 1 · Meet Kathakali · 9 min
+## Episode 1 · Meet Kathakali · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Painted Gods of Kerala
@@ -78,14 +78,10 @@ NARRATION: Kathakali is influence of Mudiyettu: Ritual drama of Kerala depicting
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Assume the foundational stance adapted from Kalaripayattu, knees bent outward with feet planted wide.
-NARRATION: Execute basic rhythmic stamp patterns in sync with the percussion beats.
-NARRATION: Count it: count the Traditional Indian classical talas bar out loud, then in pairs of bars.
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: While traditionally performed at Hindu temple festivals dramatizing spiritual narratives from Hindu epics, Kathakali is a dramatic theatrical art form and court-developed genre rather than a restricted esoteric ritual.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Step into the night-long world of Kathakali, where martial acrobatics, drumming, and micro-movements of the eyes bring Hindu epics to life before an ancient brass lamp.
@@ -93,225 +89,7 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the basic wide stance and primary finger codifications. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the basic wide stance and primary finger codifications..
-NARRATION: Level: Level 1: Stance and Mudra Foundations. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, wide-seated stance influenced by Kalaripayattu, featuring deeply bent knees, outward-turned feet, and an erect, balanced spine.
-NARRATION: Articulate, codified manual signs using 24 root mudras from the Hastha Lakshanadeepika, held with muscular precision and clear spatial lines.
-NARRATION: Grounded, stable torso capable of athletic lunges, turns, and controlled shifts of weight.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Traditional Indian classical talas bar out loud, then in pairs of bars. The meter is Traditional Indian classical talas.
-NARRATION: Rhythm pattern: Chempata rhythm and other metered tala cycles corresponding to dramatic action.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Assume the foundational stance adapted from Kalaripayattu, knees bent outward with feet planted wide.
-NARRATION: Step 2: Execute basic rhythmic stamp patterns in sync with the percussion beats.
-NARRATION: Footwork from the sources: Rhythmic, precise foot patterns matching the drum cycles, executed with firm floor contact and athletic agility.
-NARRATION: Drill: Practice holding the wide-seated bent-knee stance for two minutes.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Traditional Indian classical talas bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Isolate facial muscle movements across the eyes, eyebrows, cheeks, and lips to project basic bhavas.
-NARRATION: Step 4: Form the primary mudras of the Hastha Lakshanadeepika with precise thumb and finger positioning.
-NARRATION: Drill: Execute the foundational hand positions of the 24 basic mudras.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-COUNTS: count the Traditional Indian classical talas bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize simple eye sweeps across horizontal planes without head movement.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Casual upright posture; slack finger positioning during mudras; uncontrolled blinking or shifting of the gaze; rushing past rhythmic drum cadences.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Traditional Indian classical talas bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the basic wide stance and primary finger codifications..
-NARRATION: Traditionally staged during temple festivals and palace celebrations, Kathakali enactments traditionally began at dusk and ran continuously through dawn, culminating at daybreak with the climactic defeat or slaying of an evil character.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Isolate facial expressions while stepping in meter. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Isolate facial expressions while stepping in meter..
-NARRATION: Level: Level 2: The Navarasas and Rhythmic Stepping. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, wide-seated stance influenced by Kalaripayattu, featuring deeply bent knees, outward-turned feet, and an erect, balanced spine.
-NARRATION: Articulate, codified manual signs using 24 root mudras from the Hastha Lakshanadeepika, held with muscular precision and clear spatial lines.
-NARRATION: Grounded, stable torso capable of athletic lunges, turns, and controlled shifts of weight.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Traditional Indian classical talas bar out loud, then in pairs of bars. The meter is Traditional Indian classical talas.
-NARRATION: Rhythm pattern: Chempata rhythm and other metered tala cycles corresponding to dramatic action.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Step through the Kalasham transition sequence, synchronizing rhythmic foot strikes with the chenda and madhalam.
-NARRATION: Drill: Drill individual eyebrow, cheek, and lip isolations for Raudra (anger) and Sringara (love).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Traditional Indian classical talas bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Kalasham: A standardized pure dance rhythmic sequence used to conclude or punctuate narrative dialogue verses.
-NARRATION: Tiranokku: The dramatic 'curtain-look' entrance where villainous or fierce characters slowly peer over a hand-held silk sheet.
-NARRATION: Drill: Step in four-beat cycles matching the basic strike of the madhalam drum.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Traditional Indian classical talas bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine a two-step turn with the presentation of a mudra phrase.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Casual upright posture; slack finger positioning during mudras; uncontrolled blinking or shifting of the gaze; rushing past rhythmic drum cadences.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Traditional Indian classical talas bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Frontal orientation facing the central oil lamp and audience, moving between deep stage positions and proximity to the light source.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate facial expressions while stepping in meter..
-NARRATION: Prominent historical figures in the development of Kathakali include playwright and ruler Kottarakkara Thampuran, Kottayathu Thampuran, and the 18th-century reformer Kaplingad Narayanan Nambudiri.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Perform a complete pure dance punctuation pattern with full coordination. · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform a complete pure dance punctuation pattern with full coordination..
-NARRATION: Level: Level 3: The Kalasham Sequence. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: An exacting, seasoned Kathakali asan (master) trained at Kerala Kalamandalam, demonstrating stern discipline, micro-precision of the eyes, and profound reverence for the tradition.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Low, wide-seated stance influenced by Kalaripayattu, featuring deeply bent knees, outward-turned feet, and an erect, balanced spine.
-NARRATION: Articulate, codified manual signs using 24 root mudras from the Hastha Lakshanadeepika, held with muscular precision and clear spatial lines.
-NARRATION: Grounded, stable torso capable of athletic lunges, turns, and controlled shifts of weight.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Traditional Indian classical talas bar out loud, then in pairs of bars. The meter is Traditional Indian classical talas.
-NARRATION: Rhythm pattern: Chempata rhythm and other metered tala cycles corresponding to dramatic action.
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Form the primary mudras of the Hastha Lakshanadeepika with precise thumb and finger positioning.
-NARRATION: Step 2: Step through the Kalasham transition sequence, synchronizing rhythmic foot strikes with the chenda and madhalam.
-NARRATION: Drill: Rehearse the rapid footwork pattern of a standard Kalasham in Chempata rhythm.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-COUNTS: count the Traditional Indian classical talas bar out loud, then in pairs of bars · repetitions: 3
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Navarasa display: Rapid, isolated facial expressions conveying nine distinct emotional states through intense eye and facial muscle manipulation.
-NARRATION: Drill: Integrate full arm extensions, mudra locks, and sudden eye focus at the final cadence.
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-COUNTS: count the Traditional Indian classical talas bar out loud, then in pairs of bars · repetitions: 3
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute a dynamic lunge and recovery into the neutral grounded stance.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Casual upright posture; slack finger positioning during mudras; uncontrolled blinking or shifting of the gaze; rushing past rhythmic drum cadences.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform mudra storytelling and the nine navarasas while seated upright on a sturdy chair, eliminating the strenuous wide knee bend. · For children: A character face-making game where learners imitate the nine emotional expressions (navarasas) and use simple hand mudras to represent animals and warriors. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Traditional Indian classical talas bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Frontal orientation facing the central oil lamp and audience, moving between deep stage positions and proximity to the light source.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform a complete pure dance punctuation pattern with full coordination..
-NARRATION: Kathakali incorporates technical, aesthetic, and structural elements from older Kerala theatrical and ritual forms, including Kutiyattam, Krishnanattam, and Ashtapadiyattom.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -336,7 +114,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 84 tutorial(s) of the classical-court family studied · videos studied: 84
+Source: 87 tutorial(s) of the classical-court family studied · videos studied: 87
 Counting: count the Traditional Indian classical talas bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 2; shoulders down; sindhet; 1 2 3 4; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 5 6 7 8; phm thp thp; chui

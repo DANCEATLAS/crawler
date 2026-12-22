@@ -2,9 +2,9 @@
  "slug": "jig-ireland",
  "name": "Jig",
  "pack_version": "e2",
- "built_at": "2026-12-22T02:52:32Z",
- "researched_at": "2026-12-04T19:05:09Z",
- "qc_score": 10.0,
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T17:09:53Z",
+ "qc_score": 9.5,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,15 +45,15 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A disciplined but spirited feis adjudicator who values rhythmic clarity over flashy height.",
+   "persona": "A disciplined but encouraging Irish dance master who emphasizes the 'lift' in the feet.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Jig",
+   "slip jig",
+   "treble jig",
    "port",
-   "gigue",
-   "giga",
-   "an port"
+   "gigue"
   ]
  },
  "episode_1": {
@@ -64,7 +64,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "In 1600, the actor Will Kempe danced a jig for over 100 miles from London to Norwich, a feat of endurance that cemented the dance's reputation for athletic, high-energy performance.",
+     "The Hundred-Mile Dance",
      "This is Jig. 16th century to present."
     ],
     "on_screen": [
@@ -78,9 +78,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "The jig appeared in 16th-century England, with early mentions by Sir Henry Sydney in 1569 regarding 'Irish jigs' danced by anglo-irish ladies.",
-     "It was used as a humorous post-play farce in Elizabethan theatre, notably by actors Richard Tarlton and William Kempe.",
-     "It was adopted in Ireland in the mid-16th century and Scotland in the 17th century."
+     "The term likely derives from the French 'giguer' (to jump) or Italian 'giga'.",
+     "It was a known dance in 16th-century England, often used as a post-play entertainment featuring a mix of solo, paired, and country dance styles.",
+     "In 1600, Will Kempe famously danced a jig from London to Norwich."
     ],
     "on_screen": [
      "Map: Ireland · Europe",
@@ -93,8 +93,9 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Originally a popular folk entertainment and theatrical afterpiece, the jig is now a central component of Irish competitive dance and social 'ceilidh' gatherings.",
-     "It also serves as a ritual element in some traditions, such as the 'Lachera' in Italy or as a solo display in English Morris dancing.",
+     "In the 16th century, it was a humorous post-play farce.",
+     "In Ireland, it is a primary form of traditional social and competitive dance.",
+     "In 19th-century America, the 'sand jig' was performed on sand-strewn stages in variety and vaudeville shows.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -107,15 +108,15 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dance typically features two eight-bar parts, each performed on the right foot then the left.",
-     "In light jigs, dancers use the 'rising step' (hop, hop back, hop back 2-3).",
-     "Slip jigs are performed high on the toes with gliding movements.",
+     "The most common structure is two eight-bar parts, performing two different steps, each once on the right foot and once on the left.",
+     "In the light jig, the 'rise and grind' (or rising step) is standard: weight on the left foot, lift the right, hop on the left twice while bringing the right behind, then shift weight.",
+     "Slip jigs are danced high on the toes with graceful movements.",
      "Watch for Rise and Grind, Treble."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (595AKDailds)",
      "Captions name each signature move as it appears",
-     "Formation: Solo performance in a limited space or traveling across the floor in slip jigs"
+     "Formation: Solo performance or group sets; dancers often move in linear or circular paths depending on the variant."
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
    },
@@ -124,16 +125,16 @@
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "Jigs are transcribed in compound metre, most commonly 6/8 (double jig), 9/8 (slip jig), or 12/8 (single jig).",
-     "The music is characterized by groups of three eighth notes.",
-     "Listen for the Fiddle, Pipe and tabor, Flute, Melodeon.",
+     "Jigs are transcribed in compound metre, typically 6/8 (double jig), 9/8 (slip jig), or 12/8 (single jig).",
+     "The double jig pattern is three eighth notes twice per bar, while the single jig often follows a quarter note-eighth note pattern.",
+     "Listen for the Fiddle, Pipe and tabor, Melodeon, Banjo.",
      "The pulse is 6/8 at about 116 beats a minute.",
-     "A driving, rolling rhythm created by constant eighth-note triplets. The melody is typically bright and fast-paced, often played on a fiddle or flute with sharp ornamentation."
+     "A driving, rolling triple-feel rhythm dominated by eighth-note runs. The sound is characterized by the bright, percussive attack of the fiddle or the sharp rhythmic punctuation of hard shoes in treble versions."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Listen later: The Irish Washerwoman — Traditional; St Patrick's Day — Traditional",
-     "Waveform or rhythm-pattern graphic: Three eighth notes per beat (DA-da-da DA-da-da)"
+     "Listen later: Drunken Gauger — Traditional; Blackthorn Stick — Traditional",
+     "Waveform or rhythm-pattern graphic: Three eighth notes twice per bar (double jig)"
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
    },
@@ -142,9 +143,9 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Modern Irish jigs are performed in either soft shoes (ghillies) for light and slip jigs, or hard shoes (heavy shoes) for treble jigs.",
-     "Historical 'sand jigs' were performed on sand-strewn stages to enhance the sound of shuffles.",
-     "Competitive settings (feiseanna) require specific school or solo costumes, while social jigs occur in sessions and country dances."
+     "Performed in either soft shoes (ghillies) for light and slip jigs, or hard shoes (heavy shoes) for treble jigs.",
+     "Historically, it was performed in villages at May festivals or as stage entertainment.",
+     "In modern times, it is central to 'feiseanna' (competitions) and social dance sessions."
     ],
     "on_screen": [
      "Image gallery: 2 licensed images with attribution",
@@ -160,9 +161,9 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "William Kempe (Elizabethan actor), Master Juba (African-American dancer), John Diamond (minstrel dancer), Kitty O'Neil (sand jigger), and Howard 'Sandman' Sims (tap dancer).",
-     "Variants include the French gigue, Italian giga (notably in the Apennines), Scottish country dance jigs, and the North American minstrel and sand jigs.",
-     "The jig is a parent to modern tap dance through its 19th-century fusion with African-American shuffle steps."
+     "Will Kempe (1600 London-to-Norwich dancer), Master Juba (famous 19th-century African-American jig dancer), John Diamond (Irish-American rival to Juba), and Howard 'Sandman' Sims (noted sand dancer).",
+     "Variants include the French Canadian jig, the Métis jig in Canada, the Italian 'giga' (a courtship dance), and the 'Morris Jig' in Southern England performed by soloists with sticks or over crossed clay pipes ('Bacca-pipes').",
+     "The jig evolved into the Baroque 'gigue' in the 17th century."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -175,9 +176,9 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Jig is sibling of Reel: The two primary quicktime forms in Irish and Scottish dance.",
-     "Jig is variant of Gigue: The Baroque courtly adaptation of the folk jig.",
-     "Jig is child of Tap dance: Evolved from the 19th-century American 'straight' and 'sand' jigs."
+     "Jig is sibling of Reel: The two primary quicktime dance forms in Irish and Scottish tradition.",
+     "Jig is child of Gigue: The Baroque courtly evolution of the folk jig.",
+     "Jig is influence of Tap dance: Minstrel jigs were crucial to the evolution of 20th-century tap."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -205,7 +206,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "From the rowdy stages of Shakespeare's London to the precision of modern world championships, discover how the jig became the pulse of a nation.",
+     "From Shakespearean stages to modern world championships, discover how a 16th-century endurance feat became the rhythmic soul of Ireland.",
      "Sources: 5 references are listed with the profile."
     ],
     "on_screen": [
@@ -221,7 +222,7 @@
    "chapter": 1,
    "title": "First steps",
    "goal": "Master the 6/8 bounce",
-   "level": "Beginner",
+   "level": "1",
    "scenes": [
     {
      "code": "welcome",
@@ -229,8 +230,8 @@
      "duration_s": 45,
      "narration": [
       "Chapter 1 — First steps. Today: Master the 6/8 bounce.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A disciplined but spirited feis adjudicator who values rhythmic clarity over flashy height."
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A disciplined but encouraging Irish dance master who emphasizes the 'lift' in the feet."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -242,9 +243,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, stable torso with arms held at the sides (Irish style)",
-      "Held straight down at the sides in competitive Irish dance; may hold sticks or handkerchiefs in Morris jigs",
-      "Minimal movement in the upper body to emphasize leg speed"
+      "Stable and upright upper body with arms held straight at the sides.",
+      "Typically held rigid at the sides in Irish step; may hold sticks or handkerchiefs in Morris variants.",
+      "Minimal movement in the torso; energy is concentrated in the legs and feet."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -257,7 +258,7 @@
      "duration_s": 60,
      "narration": [
       "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
-      "Rhythm pattern: Three eighth notes per beat (DA-da-da DA-da-da).",
+      "Rhythm pattern: Three eighth notes twice per bar (double jig).",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -273,8 +274,8 @@
      "narration": [
       "Step 1: Weight on left foot, lift right foot",
       "Step 2: Hop on left foot once",
-      "Footwork from the sources: Rapid crossing, hopping, and weight shifting primarily on the balls of the feet",
-      "Drill: Marching in place to 6/8 time"
+      "Footwork from the sources: Rapid steps on the balls of the feet; 'hits' on heel or toe, 'hops' on one foot, and 'springs' off both feet.",
+      "Drill: Weight shifting on the balls of the feet to a 6/8 beat"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -290,8 +291,8 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Hop on left foot again, bringing right foot behind left",
-      "Step 4: Shift weight to right foot, left foot in air",
-      "Drill: The basic 'hop-back' movement"
+      "Step 4: Shift weight onto right foot",
+      "Drill: The basic 'hop' on one foot while maintaining a still torso"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -307,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Switching from right foot lead to left foot lead"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,16 +321,16 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Excessive upper body swaying or arm movement; landing flat-footed in light jigs"
+      "Excessive upper body movement or swinging arms; landing flat-footed in light jigs."
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'hop-back' rhythm using toe-taps and heel-clicks while seated, maintaining the 6/8 pulse. · For children: The 'Sandman' challenge: try to make the most rhythmic sound on a small patch of floor."
+      "Options card: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination."
      ],
      "music": "silence",
      "options": [
-      "Seated or supported option: Perform the 'hop-back' rhythm using toe-taps and heel-clicks while seated, maintaining the 6/8 pulse.",
-      "For children: The 'Sandman' challenge: try to make the most rhythmic sound on a small patch of floor."
+      "Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated.",
+      "For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination."
      ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
@@ -354,7 +354,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: Master the 6/8 bounce.",
-      "Originally a popular folk entertainment and theatrical afterpiece, the jig is now a central component of Irish competitive dance and social 'ceilidh' gatherings.",
+      "In the 16th century, it was a humorous post-play farce.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -368,17 +368,17 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Rise and Grind",
-   "level": "Intermediate",
+   "goal": "The Light Jig Basic",
+   "level": "2",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Rise and Grind.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A disciplined but spirited feis adjudicator who values rhythmic clarity over flashy height."
+      "Chapter 2 — Building the dance. Today: The Light Jig Basic.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A disciplined but encouraging Irish dance master who emphasizes the 'lift' in the feet."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -390,9 +390,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, stable torso with arms held at the sides (Irish style)",
-      "Held straight down at the sides in competitive Irish dance; may hold sticks or handkerchiefs in Morris jigs",
-      "Minimal movement in the upper body to emphasize leg speed"
+      "Stable and upright upper body with arms held straight at the sides.",
+      "Typically held rigid at the sides in Irish step; may hold sticks or handkerchiefs in Morris variants.",
+      "Minimal movement in the torso; energy is concentrated in the legs and feet."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -405,7 +405,7 @@
      "duration_s": 60,
      "narration": [
       "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
-      "Rhythm pattern: Three eighth notes per beat (DA-da-da DA-da-da).",
+      "Rhythm pattern: Three eighth notes twice per bar (double jig).",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -420,8 +420,8 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Hop on right foot",
-      "Step 2: Shift weight left-right-left-right (2-3-4-5)",
-      "Drill: Executing the full 'hop, hop back, hop back 2-3' sequence"
+      "Step 2: Shift weight left-right-left-right (back 2-3-4)",
+      "Drill: The 'hop, hop-back' sequence"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -436,155 +436,9 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Rise and Grind: A standard light jig step involving a series of hops and weight shifts (hop, hop back, hop back 2-3-4-5)",
-      "Treble: A rapid two-sound percussive strike with the toe of a hard shoe",
-      "Drill: Maintaining a still upper body while moving feet"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Increasing tempo to 116 bpm"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Excessive upper body swaying or arm movement; landing flat-footed in light jigs"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'hop-back' rhythm using toe-taps and heel-clicks while seated, maintaining the 6/8 pulse. · For children: The 'Sandman' challenge: try to make the most rhythmic sound on a small patch of floor."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'hop-back' rhythm using toe-taps and heel-clicks while seated, maintaining the 6/8 pulse.",
-      "For children: The 'Sandman' challenge: try to make the most rhythmic sound on a small patch of floor."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
-      "Full tempo, the whole sequence, twice. Formation: Solo performance in a limited space or traveling across the floor in slip jigs"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 116 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: The Rise and Grind.",
-      "William Kempe (Elizabethan actor), Master Juba (African-American dancer), John Diamond (minstrel dancer), Kitty O'Neil (sand jigger), and Howard 'Sandman' Sims (tap dancer).",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "the dancing it fully of Jig",
-   "level": null,
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Jig.",
-      "Level: advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A disciplined but spirited feis adjudicator who values rhythmic clarity over flashy height."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright, stable torso with arms held at the sides (Irish style)",
-      "Held straight down at the sides in competitive Irish dance; may hold sticks or handkerchiefs in Morris jigs",
-      "Minimal movement in the upper body to emphasize leg speed"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
-      "Rhythm pattern: Three eighth notes per beat (DA-da-da DA-da-da).",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 81 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Hop on right foot",
-      "Step 2: Shift weight left-right-left-right (2-3-4-5)"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Rise and Grind: A standard light jig step involving a series of hops and weight shifts (hop, hop back, hop back 2-3-4-5)",
-      "Treble: A rapid two-sound percussive strike with the toe of a hard shoe"
+      "Rise and Grind: A standard light jig step involving a series of hops and weight shifts: hop, hop-back, hop-back-2-3-4.",
+      "Treble: A rapid percussive strike of the hard shoe against the floor.",
+      "Drill: The 'back-2-3-4' weight shift"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -614,16 +468,16 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Excessive upper body swaying or arm movement; landing flat-footed in light jigs"
+      "Excessive upper body movement or swinging arms; landing flat-footed in light jigs."
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'hop-back' rhythm using toe-taps and heel-clicks while seated, maintaining the 6/8 pulse. · For children: The 'Sandman' challenge: try to make the most rhythmic sound on a small patch of floor."
+      "Options card: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination."
      ],
      "music": "silence",
      "options": [
-      "Seated or supported option: Perform the 'hop-back' rhythm using toe-taps and heel-clicks while seated, maintaining the 6/8 pulse.",
-      "For children: The 'Sandman' challenge: try to make the most rhythmic sound on a small patch of floor."
+      "Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated.",
+      "For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination."
      ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
@@ -633,7 +487,7 @@
      "duration_s": 120,
      "narration": [
       "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
-      "Full tempo, the whole sequence, twice. Formation: Solo performance in a limited space or traveling across the floor in slip jigs"
+      "Full tempo, the whole sequence, twice. Formation: Solo performance or group sets; dancers often move in linear or circular paths depending on the variant."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -646,8 +500,155 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the dancing it fully of Jig.",
-      "The jig is a parent to modern tap dance through its 19th-century fusion with African-American shuffle steps.",
+      "You can now: The Light Jig Basic.",
+      "Will Kempe (1600 London-to-Norwich dancer), Master Juba (famous 19th-century African-American jig dancer), John Diamond (Irish-American rival to Juba), and Howard 'Sandman' Sims (noted sand dancer).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Treble Timing",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Treble Timing.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A disciplined but encouraging Irish dance master who emphasizes the 'lift' in the feet."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Stable and upright upper body with arms held straight at the sides.",
+      "Typically held rigid at the sides in Irish step; may hold sticks or handkerchiefs in Morris variants.",
+      "Minimal movement in the torso; energy is concentrated in the legs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Three eighth notes twice per bar (double jig).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 81 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Hop on right foot",
+      "Step 2: Shift weight left-right-left-right (back 2-3-4)",
+      "Drill: Executing a single treble strike in hard shoes"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Rise and Grind: A standard light jig step involving a series of hops and weight shifts: hop, hop-back, hop-back-2-3-4.",
+      "Treble: A rapid percussive strike of the hard shoe against the floor.",
+      "Drill: Combining stamps and clicks into a 6/8 phrase"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Excessive upper body movement or swinging arms; landing flat-footed in light jigs."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated.",
+      "For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance or group sets; dancers often move in linear or circular paths depending on the variant."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 116 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Treble Timing.",
+      "The jig evolved into the Baroque 'gigue' in the 17th century.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -665,28 +666,27 @@
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": 116,
   "meter": "6/8",
-  "rhythm_pattern": "Three eighth notes per beat (DA-da-da DA-da-da)",
+  "rhythm_pattern": "Three eighth notes twice per bar (double jig)",
   "instruments": [
    "Fiddle",
    "Pipe and tabor",
-   "Flute",
    "Melodeon",
-   "Accordion"
+   "Banjo"
   ],
-  "vocal_style": "Often instrumental; historically accompanied by song in theatrical 'farce' jigs",
+  "vocal_style": "Historically included song-drama; modern is primarily instrumental",
   "musical_form": "AABB (two eight-bar parts repeated)",
   "mood": [
    "lively",
-   "vivacious",
+   "cheerful",
    "rhythmic",
-   "energetic"
+   "athletic"
   ],
-  "sound_description": "A driving, rolling rhythm created by constant eighth-note triplets. The melody is typically bright and fast-paced, often played on a fiddle or flute with sharp ornamentation.",
+  "sound_description": "A driving, rolling triple-feel rhythm dominated by eighth-note runs. The sound is characterized by the bright, percussive attack of the fiddle or the sharp rhythmic punctuation of hard shoes in treble versions.",
   "listen_before_composing": [
-   "The Irish Washerwoman — Traditional",
-   "St Patrick's Day — Traditional"
+   "Drunken Gauger — Traditional",
+   "Blackthorn Stick — Traditional"
   ],
-  "prompt": "Original instrumental composition in the musical world of Jig (Ireland). Meter 6/8. Tempo about 116 bpm. Rhythm pattern: Three eighth notes per beat (DA-da-da DA-da-da). Instruments: Fiddle, Pipe and tabor, Flute, Melodeon, Accordion. Vocal style: Often instrumental; historically accompanied by song in theatrical 'farce' jigs. Form: AABB (two eight-bar parts repeated). Mood: lively, vivacious, rhythmic, energetic. It should sound like this: A driving, rolling rhythm created by constant eighth-note triplets. The melody is typically bright and fast-paced, often played on a fiddle or flute with sharp ornamentation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Jig (Ireland). Meter 6/8. Tempo about 116 bpm. Rhythm pattern: Three eighth notes twice per bar (double jig). Instruments: Fiddle, Pipe and tabor, Melodeon, Banjo. Vocal style: Historically included song-drama; modern is primarily instrumental. Form: AABB (two eight-bar parts repeated). Mood: lively, cheerful, rhythmic, athletic. It should sound like this: A driving, rolling triple-feel rhythm dominated by eighth-note runs. The sound is characterized by the bright, percussive attack of the fiddle or the sharp rhythmic punctuation of hard shoes in treble versions. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -725,10 +725,10 @@
    "title": null
   },
   "wardrobe": {
-   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
-   "dress_the_narrator": false,
-   "restricted_attire": true,
-   "from_sources": "Modern Irish jigs are performed in either soft shoes (ghillies) for light and slip jigs, or hard shoes (heavy shoes) for treble jigs. Historical 'sand jigs' were performed on sand-strewn stages to enhance the sound of shuffles. Competitive settings (feiseanna) require specific school or solo costumes, while social jigs occur in sessions and country dances.",
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performed in either soft shoes (ghillies) for light and slip jigs, or hard shoes (heavy shoes) for treble jigs. Historically, it was performed in villages at May festivals or as stage entertainment. In modern times, it is central to 'feiseanna' (competitions) and social dance sessions.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AHaymakersJig.jpg",
     "https://commons.wikimedia.org/wiki/File%3AJig_shoe_3.jpg"
@@ -760,13 +760,13 @@
   ],
   "footage": [],
   "motifs": [
-   "Rapid-fire feet against a wooden floor",
-   "Dust rising from a sand-strewn stage",
-   "The 6/8 wave pattern in sheet music",
-   "Traditional ghillies (soft shoes) lacing up"
+   "Close-ups of rapid footwork in slow motion",
+   "The contrast between soft ghillies and heavy hard shoes",
+   "Historical woodcuts of Will Kempe",
+   "Sand being scattered on a wooden stage"
   ],
-  "costume_notes": "Modern Irish jigs are performed in either soft shoes (ghillies) for light and slip jigs, or hard shoes (heavy shoes) for treble jigs. Historical 'sand jigs' were performed on sand-strewn stages to enhance the sound of shuffles. Competitive settings (feiseanna) require specific school or solo costumes, while social jigs occur in sessions and country dances.",
-  "setting_notes": "Originally a popular folk entertainment and theatrical afterpiece, the jig is now a central component of Irish competitive dance and social 'ceilidh' gatherings. It also serves as a ritual element in some traditions, such as the 'Lachera' in Italy or as a solo display in English Morris dancing.",
+  "costume_notes": "Performed in either soft shoes (ghillies) for light and slip jigs, or hard shoes (heavy shoes) for treble jigs. Historically, it was performed in villages at May festivals or as stage entertainment. In modern times, it is central to 'feiseanna' (competitions) and social dance sessions.",
+  "setting_notes": "In the 16th century, it was a humorous post-play farce. In Ireland, it is a primary form of traditional social and competitive dance. In 19th-century America, the 'sand jig' was performed on sand-strewn stages in variety and vaudeville shows.",
   "map": {
    "country": "Ireland",
    "region": "Europe",
@@ -779,8 +779,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "455 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 455,
+  "source": "476 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 476,
   "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -794,10 +794,10 @@
    "1-2-3",
    "1 2 3 4",
    "5-6-7-8",
+   "remate",
    "un dos tres",
    "hop back",
    "un dos",
-   "remate",
    "let's go",
    "putar",
    "adelante atrs"
@@ -827,9 +827,9 @@
   "https://de.wikipedia.org/wiki/Jig",
   "https://it.wikipedia.org/wiki/Giga_(danza_popolare)"
  ],
- "claims_verified": 8,
- "claims": 8,
+ "claims_verified": 7,
+ "claims": 7,
  "polished": false,
- "input_fingerprint": "747a362e7cfc20e9e41dd1730657eaf3470e9eea6e606189cb4c7b117ef3c8e2",
+ "input_fingerprint": "195556427a131dec2a79290658ce2a5dfa059bbdd42a26a3a2c27eb1cfcb6b3a",
  "hero_checked": "pass"
 }

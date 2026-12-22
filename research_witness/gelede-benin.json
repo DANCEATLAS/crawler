@@ -1,0 +1,128 @@
+{
+ "slug": "gelede-benin",
+ "version": 4,
+ "fingerprint": "f1e8b2fefdce9ff5",
+ "asked_at": "2026-12-22T20:04:23Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/G%E1%BA%B9l%E1%BA%B9d%E1%BA%B9",
+   "kind": "encyclopedia",
+   "chars": 11354
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gèlèdé",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gelede",
+   "kind": "encyclopedia",
+   "chars": 2615
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Guelede",
+   "kind": "encyclopedia",
+   "chars": 2547
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gelede",
+   "kind": "encyclopedia",
+   "chars": 979
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00002",
+   "kind": "register",
+   "chars": 1945
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Gelede is a masked song-and-dance ceremony of the Yoruba-Nago community spread over Benin, Nigeria and Togo.",
+   "stands_on": "https://ich.unesco.org/en/RL/00002",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Gelede society is the only known masked society governed by women.",
+   "stands_on": "https://ich.unesco.org/en/RL/00002",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The ceremony pays tribute to the primordial mother, Iya Nla.",
+   "stands_on": "https://ich.unesco.org/en/RL/00002",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The festival is preceded by an all-night concert called Efe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gẹlẹdẹ",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Gelede headdress is not a mask that covers the face, but rests on top of the head.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gẹlẹdẹ",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Guelede",
+   "quote": "Guelede (em iorubá: Gẹ̀lẹ̀dẹ̀) é originalmente uma forma de sociedade secreta feminina de caráter religioso existente nas sociedades tradicionais iorubás.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://en.wikipedia.org/wiki/G%E1%BA%B9l%E1%BA%B9d%E1%BA%B9",
+   "quote": "The mythological origins are directly connected to Iya Nla, or the Great Mother, and her connection to motherhood and twins.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Guelede",
+   "quote": "O guelede é precedido por uma cerimônia chamada Efe, que tem lugar na noite anterior.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Guelede",
+   "quote": "A máscara (ou adorno de cabeça, uma vez que não cobrem o rosto) é um par de um conjunto usado pelos homens vestidos como mulheres mascaradas para divertir, e aplacar as mães que são consideradas muito poderosas, e podem usar os seus poderes",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

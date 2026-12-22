@@ -1,0 +1,156 @@
+{
+ "slug": "cham-dance-tibet-china",
+ "version": 4,
+ "fingerprint": "a783830217475562",
+ "asked_at": "2026-12-22T20:01:31Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cham_dance",
+   "kind": "encyclopedia",
+   "chars": 4879
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cham_(baile)",
+   "kind": "encyclopedia",
+   "chars": 2632
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cham_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1946
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Cham_(dança)",
+   "kind": "encyclopedia",
+   "chars": 4168
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cham-Mysterien",
+   "kind": "encyclopedia",
+   "chars": 2126
+  },
+  {
+   "url": "https://ich.unesco.org/en/RL/00337",
+   "kind": "register",
+   "chars": 1357
+  },
+  {
+   "url": "https://doi.org/10.3390/rel17060720",
+   "kind": "study",
+   "chars": 2091,
+   "index": "doaj",
+   "title": "Sacredness, Transcendence, and Secularity: Visualizing the Political-Spiritual Space of Kumbum Monastery"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The cham dance is a lively masked and costumed dance associated with some sects of Tibetan Buddhism.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cham_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Cham_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Cham (en tibetano: འཆམ་, Wylie: 'cham; en chino: 跳欠; pinyin: tiàoqiàn),​​ es una animada danza ejecutada con máscaras y disfraces, asociada con algunas sectas del budismo tibetano y festivales budistas."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The leader of the cham keeps time with percussion instruments like cymbals.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cham_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "An iteration of the dance commemorates the assassination of King Langdarma in 841 CE by Lhalung Pelgyi Dorje.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cham_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tsam dance was introduced to Mongolia in the early 19th century and gained popularity.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cham_dance",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Cham_(dança)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A dança Tsam (em mongol : Цам) não foi introduzida na Mongólia até o início do século XIX, mas rapidamente ganhou popularidade e visibilidade com celebrações como o festival Tsam."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The origins of Cham mysteries lie in the ritual dances and songs of shamanism.",
+   "stands_on": "https://de.wikipedia.org/wiki/Cham-Mysterien",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers beat drums and move similarly to Bön magicians playing shaman drums.",
+   "stands_on": "https://de.wikipedia.org/wiki/Cham-Mysterien",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Black Hat dance is a Vajrakilaya dance frequently depicted in paintings.",
+   "stands_on": "https://en.wikipedia.org/wiki/Cham_dance",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Cham_(dança)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A dança do chapéu preto é uma dança Vajrakilaya e é a dança mais frequentemente retratada em pinturas."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 5,
+  "same": 3,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Cham_(baile)",
+   "quote": "El líder del cham es típicamente un músico, quien mantiene el compás usando algún instrumento de percusión como platillos, siendo la única excepción el dramyin cham, donde el compás se mantiene usando un dramyin, una especie de laúd de siet",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Cham_(dança)",
+   "quote": "Uma outra dança dessa é realizada na véspera de Losar, o ano novo tibetano, para comemorar o assassinato do cruel rei tibetano Langdarma em 841 A.C por um monge chamado Lahlungpa Pelgyi Dorje.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

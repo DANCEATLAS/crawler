@@ -1,0 +1,82 @@
+{
+ "youtube_id": "JHqS1bOOLVc",
+ "slug": "square-dance",
+ "dance": "Square dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:19:34Z",
+ "url": "https://www.youtube.com/watch?v=JHqS1bOOLVc",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large, indoor hall with a wooden floor, likely a community dance event.",
+  "dancers": "A group of adult men and women, dancing in couples.",
+  "formation_and_space": "The dancers are arranged in a large circle, forming a square dance formation.",
+  "posture": "Upright, relaxed, and natural.",
+  "footwork": "The dancers perform a walking step, moving in time with the music. The specific footwork is difficult to see due to the camera angle and distance.",
+  "arms_and_hands": "The dancers hold hands in a circle, and in couples, they use various holds such as the promenade hold and the swing hold.",
+  "hips_and_torso": "The dancers' torsos are generally upright, with some movement during the swings.",
+  "partnering": "The dancers are in couples, with frequent changes of partners as directed by the caller.",
+  "levels_jumps_turns": "The dancers perform turns and swings, with no jumps or floor work.",
+  "costume_and_props": "Casual, everyday clothing.",
+  "cannot_infer": "The specific footwork is difficult to see due to the camera angle and distance.",
+  "music_heard": {
+   "instruments": [
+    "fiddle",
+    "guitar",
+    "banjo"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The dancers join hands in a circle and move to the left."
+   },
+   {
+    "start_s": 18,
+    "end_s": 25,
+    "what": "The dancers swing their partners."
+   },
+   {
+    "start_s": 30,
+    "end_s": 35,
+    "what": "The ladies move into the center and back out."
+   },
+   {
+    "start_s": 113,
+    "end_s": 118,
+    "what": "The dancers perform the 'Rip and Snort' variation, where they move through the center of the circle."
+   },
+   {
+    "start_s": 150,
+    "end_s": 155,
+    "what": "The dancers form a 'Texas Star' formation."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:23:06Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional American square dance featuring a caller and specific figures.",
+    "why": "The video depicts a caller-led group dance with couples, partner changes, and traditional figures like the Texas Star, which are core to square dancing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

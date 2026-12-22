@@ -1,0 +1,835 @@
+{
+ "slug": "polka-paraguaya",
+ "name": "Polka Paraguaya",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-21T20:19:08Z",
+ "qc_score": 9.55,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A Paraguayan folk dance instructor from an Asunción cultural center",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Polka Paraguaya",
+   "polca paraguaya",
+   "danza paraguaya",
+   "Paraguayan polka",
+   "purahéi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Polka Paraguaya",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the River Plate: Unlocking Polka Paraguaya",
+     "This is Polka Paraguaya. 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (83WILv8HZBw)",
+     "Title card: Polka Paraguaya · Paraguay · 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The genre originated from the evolution of Spanish and Jesuit musical influences in Paraguay, which gradually transformed into distinct rhythms during the 19th century under the era of Carlos Antonio López.",
+     "The term and basic concept arrived from European salon dances around 1845, quickly taking root in Asunción.",
+     "In the 1920s, composer José Asunción Flores adapted elements of the polka to invent the guarania, and in the 1970s Oscar Nelson Safuán created the avanzada style."
+    ],
+    "on_screen": [
+     "Map: Paraguay · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The polka serves as the maximum expression of Paraguayan cultural and folkloric heritage.",
+     "It is celebrated nationally on September 15th pursuant to Law No. 4366, commemorating cultural figures and serving as an emblem of national identity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed as paired, linked, and independent couples executing steps derived from the European half-step or sobrepaso.",
+     "Public and private dance academies across Paraguay teach the form primarily to students, incorporating various traditional figures and movement dynamics."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (83WILv8HZBw)",
+     "Signature moves — MISSING",
+     "Formation: Paired independent couples"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical structure relies on a unique simultaneous polyrhythm featuring a 3/4 accompaniment against a two-beat melody.",
+     "The traditional instrumentation centers on the Paraguayan harp and the criolla guitar, alongside the requinto and accordion.",
+     "Listen for the guitarra, arpa paraguaya, requinto, acordeón.",
+     "The pulse is 3/4 with simultaneous binary melody.",
+     "A distinct creole sound characterized by the simultaneous juxtaposition of a ternary 3/4 rhythm in the accompaniment against a binary two-beat melody, typically anchored by the agile plucked strings of the Paraguayan harp and acoustic guitar."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Campamento Cerro León — traditional; Alfonso Loma — traditional",
+     "Waveform or rhythm-pattern graphic: Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performed at community events, festivals, and formal social circles.",
+     "Traditional attire accompanies the dance in academic and stage presentations across Paraguay."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Prominent composers and performers include Emigdio Ayala Báez, Agustín Barboza, Emilio Biggi, Emilio Bobadilla Cáceres, Oscar Cardozo Ocampo, Mauricio Cardozo Ocampo, Hilarión Correa, Félix Fernández, Emiliano R. Fernández, Maneco Galeano, Florentín Giménez, Herminio Giménez, Juan Carlos Moreno González, Carlos Noguera, Agustín Pío Barrios, Eladio Martínez, and Luis Alberto del Paraná.",
+     "Variants include polca syryry, polca kyre'y, polca correntina, polca popo, polca saraki, polca galopa, polca jekutu, polca valseada, and the electronic polca jahe'o.",
+     "Derived from European Bohemian polka introduced in the 1840s and fused with colonial Spanish-Jesuit missionary music."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Polka Paraguaya is child of Guarania: Created in the 1920s by José Asunción Flores using slower, melancholy elements derived from the polka paraguaya.",
+     "Polka Paraguaya is sibling of Chamamé: Shared folk music tradition prevalent in northeast Argentina and Brazil."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Linked couple embrace (parejas enlazadas)",
+     "Half-step or sobrepaso movement",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 19th-century European salon dance transformed into Paraguay's signature polyrhythmic folk tradition.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Understand the paired linkage and basic half-step concept",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Understand the paired linkage and basic half-step concept.",
+      "Level: Beginner. ",
+      "Your instructor: A Paraguayan folk dance instructor from an Asunción cultural center"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Linked couple embrace (parejas enlazadas)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 with simultaneous binary melody.",
+      "Rhythm pattern: Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Linked couple embrace (parejas enlazadas)",
+      "Step 2: Half-step or sobrepaso movement",
+      "Footwork from the sources: Derived from the European half-step or sobrepaso",
+      "Drill: Maintain posture in a paired embrace"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Practice the basic half-step weight transfer"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated rhythmic tapping and upper body posture work mirroring the 3/4 accompaniment. · For children: A simplified partner-linking walking game matching the basic half-step rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic tapping and upper body posture work mirroring the 3/4 accompaniment.",
+      "For children: A simplified partner-linking walking game matching the basic half-step rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Understand the paired linkage and basic half-step concept.",
+      "The polka serves as the maximum expression of Paraguayan cultural and folkloric heritage.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Polka Paraguaya",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Polka Paraguaya.",
+      "Level: intermediate. ",
+      "Your instructor: A Paraguayan folk dance instructor from an Asunción cultural center"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Linked couple embrace (parejas enlazadas)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 with simultaneous binary melody.",
+      "Rhythm pattern: Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Linked couple embrace (parejas enlazadas)",
+      "Step 2: Half-step or sobrepaso movement"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated rhythmic tapping and upper body posture work mirroring the 3/4 accompaniment. · For children: A simplified partner-linking walking game matching the basic half-step rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic tapping and upper body posture work mirroring the 3/4 accompaniment.",
+      "For children: A simplified partner-linking walking game matching the basic half-step rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Paired independent couples"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Polka Paraguaya.",
+      "Prominent composers and performers include Emigdio Ayala Báez, Agustín Barboza, Emilio Biggi, Emilio Bobadilla Cáceres, Oscar Cardozo Ocampo, Mauricio Cardozo Ocampo, Hilarión Correa, Félix Fernández, Emiliano R. Fernández, Maneco Galeano, Florentín Giménez, Herminio Giménez, Juan Carlos Moreno González, Carlos Noguera, Agustín Pío Barrios, Eladio Martínez, and Luis Alberto del Paraná.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Polka Paraguaya",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Polka Paraguaya.",
+      "Level: advanced. ",
+      "Your instructor: A Paraguayan folk dance instructor from an Asunción cultural center"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Linked couple embrace (parejas enlazadas)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 with simultaneous binary melody.",
+      "Rhythm pattern: Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Linked couple embrace (parejas enlazadas)",
+      "Step 2: Half-step or sobrepaso movement"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated rhythmic tapping and upper body posture work mirroring the 3/4 accompaniment. · For children: A simplified partner-linking walking game matching the basic half-step rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic tapping and upper body posture work mirroring the 3/4 accompaniment.",
+      "For children: A simplified partner-linking walking game matching the basic half-step rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Paired independent couples"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Polka Paraguaya.",
+      "Derived from European Bohemian polka introduced in the 1840s and fused with colonial Spanish-Jesuit missionary music.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4 with simultaneous binary melody",
+  "rhythm_pattern": "Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento)",
+  "instruments": [
+   "guitarra",
+   "arpa paraguaya",
+   "requinto",
+   "acordeón",
+   "trombón",
+   "trompeta",
+   "clarinete",
+   "tambor"
+  ],
+  "vocal_style": "Vocal or instrumental; lyrical themes cover epic battles, philosophical conflicts, and poetry",
+  "musical_form": null,
+  "mood": [
+   "lively",
+   "festive",
+   "peasant",
+   "quejumbroso"
+  ],
+  "sound_description": "A distinct creole sound characterized by the simultaneous juxtaposition of a ternary 3/4 rhythm in the accompaniment against a binary two-beat melody, typically anchored by the agile plucked strings of the Paraguayan harp and acoustic guitar.",
+  "listen_before_composing": [
+   "Campamento Cerro León — traditional",
+   "Alfonso Loma — traditional"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Polka Paraguaya (Paraguay). Meter 3/4 with simultaneous binary melody. Rhythm pattern: Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento). Instruments: guitarra, arpa paraguaya, requinto, acordeón, trombón, trompeta, clarinete, tambor. Vocal style: Vocal or instrumental; lyrical themes cover epic battles, philosophical conflicts, and poetry. Mood: lively, festive, peasant, quejumbroso. It should sound like this: A distinct creole sound characterized by the simultaneous juxtaposition of a ternary 3/4 rhythm in the accompaniment against a binary two-beat melody, typically anchored by the agile plucked strings of the Paraguayan harp and acoustic guitar. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "83WILv8HZBw",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performed at community events, festivals, and formal social circles. Traditional attire accompanies the dance in academic and stage presentations across Paraguay.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APedro_Juan_Caballero36.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Pedro_Juan_Caballero36.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/26/Pedro_Juan_Caballero36.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Overkill53 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APedro_Juan_Caballero36.png",
+    "description": "Paraguayans dancing folklore in a park of Pedro Juan Caballero."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Paraguayan harp strings",
+   "Acoustic guitar fretboard",
+   "Couples dancing in traditional formation"
+  ],
+  "costume_notes": "Performed at community events, festivals, and formal social circles. Traditional attire accompanies the dance in academic and stage presentations across Paraguay.",
+  "setting_notes": "The polka serves as the maximum expression of Paraguayan cultural and folkloric heritage. It is celebrated nationally on September 15th pursuant to Law No. 4366, commemorating cultural figures and serving as an emblem of national identity.",
+  "map": {
+   "country": "Paraguay",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "476 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 476,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "signature moves",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Paraguayan_polka",
+  "https://www.wikidata.org/wiki/Q7134728",
+  "https://es.wikipedia.org/wiki/Polka_paraguaya",
+  "https://fr.wikipedia.org/wiki/Polka_paraguayenne",
+  "https://pt.wikipedia.org/wiki/Polca_paraguaia"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "50930d6d7a0f277d2ff2eafeba169e03afd4814233335975aa2d33daef99e6ea",
+ "hero_checked": "pass"
+}

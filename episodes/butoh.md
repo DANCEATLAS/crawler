@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-22 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; the music & instruments section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; the music & instruments section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced practitioner of contemporary avant-garde dance theatre.
@@ -123,9 +123,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: 背中にクボミができ (creating a hollow in the back)
+NARRATION: Teachers of this dance warn against: 膝がマッスクナな状態では滑れない (knees straight cannot slide)
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -185,9 +186,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: 背中にクボミができ (creating a hollow in the back)
+NARRATION: Teachers of this dance warn against: 膝がマッスクナな状態では滑れない (knees straight cannot slide)
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -247,9 +249,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: 背中にクボミができ (creating a hollow in the back)
+NARRATION: Teachers of this dance warn against: 膝がマッスクナな状態では滑れない (knees straight cannot slide)
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -289,9 +292,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 4 tutorial(s) of this dance studied · videos studied: 4
+Source: 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: very very slow movement; shift it over to your whole body; let gravity do a lot of the work; become that water; what does it feel like; neutral face; gradual face; silent scream; hand face; subtle movement; wild tongue; crossed eye
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: shisei; ayumi; sokuashi; sumi-tori; tomari; very very slow movement; shift it over to your whole body; let gravity do a lot of the work; become that water; what does it feel like; neutral face; gradual face
+Common mistakes the studied teachers name: 背中にクボミができ (creating a hollow in the back); 膝がマッスクナな状態では滑れない (knees straight cannot slide)
 
 Sources (6): https://en.wikipedia.org/wiki/Butoh; https://www.wikidata.org/wiki/Q1018001; https://es.wikipedia.org/wiki/Butō; https://fr.wikipedia.org/wiki/Butō; https://pt.wikipedia.org/wiki/Butoh; https://de.wikipedia.org/wiki/Butoh

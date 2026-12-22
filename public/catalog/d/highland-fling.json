@@ -321,19 +321,156 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "frA_HK1QOjM",
+   "url": "https://www.youtube.com/watch?v=frA_HK1QOjM",
+   "title": "Learn to Highland Fling",
+   "channel": "Fergus Scottish Festival Official",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "intro",
+     "note": "The teacher introduces herself and her two assistants."
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "context",
+     "note": "The teacher explains the two arm positions used in the dance."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "intro",
+     "note": "The teacher explains the bow at the beginning of the dance."
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the shedding step."
+    },
+    {
+     "t": "2:11",
+     "seconds": 131,
+     "segment": "breakdown",
+     "note": "The teacher explains the pattern of the first step."
+    },
+    {
+     "t": "2:22",
+     "seconds": 142,
+     "segment": "breakdown",
+     "note": "The teacher explains the Highland Fling turn."
+    },
+    {
+     "t": "3:27",
+     "seconds": 207,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the toe-heel step."
+    },
+    {
+     "t": "4:50",
+     "seconds": 290,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the crossover step."
+    },
+    {
+     "t": "6:00",
+     "seconds": 360,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the last shedding step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Shedding",
+     "counts": "8 counts",
+     "description": "A step involving hopping and placing the foot to the side, back, and front."
+    },
+    {
+     "name": "Toe-Heel",
+     "counts": "8 counts",
+     "description": "A step involving toe-heels while hopping."
+    },
+    {
+     "name": "Crossover",
+     "counts": "8 counts",
+     "description": "A step involving hopping and switching feet in a crossover motion."
+    },
+    {
+     "name": "Last Shedding",
+     "counts": "8 counts",
+     "description": "A variation of the shedding step used at the end of the dance."
+    }
+   ],
+   "cues": [
+    "Push that turnout",
+    "Point in front",
+    "Point behind"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements with two assistants. She uses a supportive and encouraging tone, breaking down complex steps into manageable parts.",
+   "distinctive_method": "The teacher uses two assistants to demonstrate the steps, which provides a clear visual reference for the students.",
+   "what_works": [
+    "The teacher breaks down each step into smaller, manageable parts.",
+    "The use of two assistants allows for clear visual demonstrations from different angles."
+   ],
+   "what_hinders": [
+    "The video lacks slow-motion demonstrations, which could make it difficult for beginners to follow the footwork."
+   ],
+   "evidence": [
+    {
+     "start_s": 15,
+     "end_s": 44,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the two arm positions, first with hands on hips and then with one arm raised.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 117,
+     "end_s": 133,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the shedding step, showing the foot placement and the hop.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 344,
+     "end_s": 356,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the toe-heel step, showing the foot placement and the hop.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "CfE7jHThiUc",
@@ -393,6 +530,6 @@
   "polished": false,
   "file": "episodes/highland-fling.json"
  },
- "fingerprint": "30327f8eb85d09a0",
+ "fingerprint": "c2b5ec7e37a3fbe8",
  "updated": "2026-12-22"
 }

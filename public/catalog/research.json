@@ -3,31 +3,30 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 144,
-  "read": 127,
-  "next": 6,
-  "waiting": 3,
+  "read": 131,
+  "next": 5,
+  "waiting": 0,
   "thin": 8,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 64,
-  "papers": 78,
-  "papers_shown": 78,
-  "findings_checked": 585,
+  "owner_read": 68,
+  "papers": 80,
+  "papers_shown": 80,
+  "findings_checked": 599,
   "searches": 58,
-  "searches_asked": 41
+  "searches_asked": 42
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "non_dancers_learning_to_move",
-  "dance_and_its_music_together",
-  "learning_in_the_first_language",
-  "mouth_music_for_dancing",
-  "music_with_a_part_left_out",
-  "how_a_talk_with_a_machine_is_begun"
+  "a_machine_that_speaks_first",
+  "how_a_figure_moves_when_it_talks",
+  "a_figure_almost_human",
+  "the_smallest_reactions",
+  "reading_a_feeling_from_a_voice"
  ],
  "groups": [
   {
@@ -1074,12 +1073,44 @@
     {
      "key": "non_dancers_learning_to_move",
      "name": "non dancers learning to move",
-     "state": "next",
+     "state": "read",
      "tags": [
       "dance_is_for_everyone",
       "body_adaptation"
      ],
-     "on": "2026-12-01"
+     "on": "2026-12-22",
+     "principle": "Expertise in movement changes how the brain observes actions, as non-dancers do not show the same neural activation patterns when watching dance movements as professionals do.",
+     "for_the_teacher": [
+      "Build movements for beginners by connecting them to everyday actions they already know, since their action observation network responds differently to specialized dance styles."
+     ],
+     "findings": [
+      {
+       "finding": "Power in alpha and lower beta frequency bands was reduced when dancers watched dance movements, but non-dancers did not show this response.",
+       "quote": "Power in alpha and lower beta frequency bands was significantly reduced if dancers watched dance movements but not if non-dancers watched dance movements",
+       "source": "https://europepmc.org/article/MED/18598273"
+      },
+      {
+       "finding": "Expert dancers activated the action observation network to a greater extent than non-dancers when viewing dance sequences.",
+       "quote": "Dancers also activated the action observation network (AON) to greater extent than Non-Dancers when viewing dance sequences.",
+       "source": "https://europepmc.org/article/MED/29230170"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/18598273",
+       "title": "Expertise in dance modulates alpha/beta event-related desynchronization during action observation",
+       "authors": "Orgs G, Dombrowski JH, Heil M, Jansen-Osmann P.",
+       "year": "2008",
+       "journal": "The European journal of neuroscience"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/29230170",
+       "title": "The Dancing Brain: Structural and Functional Signatures of Expert Dance Training",
+       "authors": "Burzynska AZ, Finc K, Taylor BK, Knecht AM, Kramer AF.",
+       "year": "2017",
+       "journal": "Frontiers in human neuroscience"
+      }
+     ]
     },
     {
      "key": "conditions_shape_movement",
@@ -1514,12 +1545,59 @@
     {
      "key": "dance_and_its_music_together",
      "name": "dance and its music together",
-     "state": "next",
+     "state": "read",
      "tags": [
       "music_early",
       "counts_and_rhythm"
      ],
-     "on": "2026-12-08"
+     "on": "2026-12-22",
+     "principle": "Integrating music and movement supports human well-being and cognitive function by aligning physical actions with rhythmic, narrative structures.",
+     "for_the_teacher": [
+      "Ensure students master basic movement patterns in time to the music before introducing improvisational tasks.",
+      "Use music as a core component of the lesson to leverage its role in supporting emotional and physical vitality.",
+      "Structure lessons to include rhythmic repetition to help students internalize the connection between the music and their movement."
+     ],
+     "when_it_does_not_apply": "The findings regarding therapeutic efficacy are specific to children with autism-spectrum disorders and adults with Parkinson's disease.",
+     "findings": [
+      {
+       "finding": "Music and movement are deeply connected through innate rhythmic patterns that support human well-being and social resilience.",
+       "quote": "the psychobiological purpose of our innate musicality grows from the integrated rhythms of energy in the brain for prospective, sensation-seeking affective guidance of vitality of movement.",
+       "source": "https://europepmc.org/article/MED/30337892"
+      },
+      {
+       "finding": "Learning dance steps in time to music is a foundational stage before moving toward improvisation.",
+       "quote": "In all of these dance forms, specific movement patterns initially are learned through repetition and performed in time-to-music. Once the basic steps are mastered, students may be encouraged to improvise",
+       "source": "https://europepmc.org/article/MED/26925029"
+      },
+      {
+       "finding": "Multimodal programs combining dance and music can effectively improve behavioral outcomes in children.",
+       "quote": "The efficacy of an 8-week multimodal yoga, dance, and music therapy program based on the relaxation response (RR) was developed and examined.",
+       "source": "https://europepmc.org/article/MED/21992466"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/30337892",
+       "title": "The Human Nature of Music",
+       "authors": "Malloch S, Trevarthen C.",
+       "year": "2018",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/26925029",
+       "title": "Verbal Auditory Cueing of Improvisational Dance: A Proposed Method for Training Agency in Parkinson's Disease",
+       "authors": "Batson G, Hugenschmidt CE, Soriano CT.",
+       "year": "2016",
+       "journal": "Frontiers in neurology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/21992466",
+       "title": "Relaxation response-based yoga improves functioning in young children with autism: a pilot study",
+       "authors": "Rosenblatt LE, Gorantla S, Torres JA, Yarmush RS, Rao S, Park ER, Denninger JW, Benson H, Fricchione GL, Bernstein B, Levine JB.",
+       "year": "2011",
+       "journal": "Journal of alternative and complementary medicine (New York, N.Y.)"
+      }
+     ]
     }
    ]
   },
@@ -1785,22 +1863,47 @@
     {
      "key": "learning_in_the_first_language",
      "name": "learning in the first language",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "from_what_you_already_do",
       "dance_is_for_everyone"
      ],
-     "on": "2026-12-15"
+     "on": "2026-12-22"
     },
     {
      "key": "mouth_music_for_dancing",
      "name": "mouth music for dancing",
-     "state": "next",
+     "state": "read",
      "tags": [
       "counts_and_rhythm",
       "culture_and_meaning"
      ],
-     "on": "2026-12-15"
+     "on": "2026-12-22",
+     "principle": "Mouth music, or vocalized rhythm, serves as a traditional tool to provide musical accompaniment for dancing when instruments are unavailable.",
+     "for_the_teacher": [
+      "Use vocalized rhythms or 'mouth music' to help students internalize the tempo and phrasing of a dance when instrumental music is not available.",
+      "Encourage students to use rhythmic vocables to help them remember the timing of complex dance steps."
+     ],
+     "findings": [
+      {
+       "finding": "Mouth music was historically used to provide musical accompaniment for dance when instruments were not present.",
+       "quote": "Historically, they were used to accompany dancing in the absence of instruments and to transmit instrumental tunes orally.",
+       "source": "https://en.wikipedia.org/wiki/Puirt_%C3%A0_beul"
+      },
+      {
+       "finding": "These vocal songs are specifically designed to replicate the rhythmic structures of dance tunes.",
+       "quote": "We also have puirt a beul or mouth music—songs in which the rhythm of the words is meant to replicate the rhythm of certain dance tunes.",
+       "source": "https://en.wikipedia.org/wiki/Puirt_%C3%A0_beul"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Puirt_%C3%A0_beul",
+       "title": "Puirt à beul",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
     },
     {
      "key": "songs_that_time_the_work",
@@ -1879,12 +1982,12 @@
     {
      "key": "music_with_a_part_left_out",
      "name": "music with a part left out",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "music_early",
       "layering"
      ],
-     "on": "2026-12-15"
+     "on": "2026-12-22"
     },
     {
      "key": "music_taught_through_movement",
@@ -2589,16 +2692,59 @@
     {
      "key": "how_a_talk_with_a_machine_is_begun",
      "name": "how a talk with a machine is begun",
-     "state": "next",
+     "state": "read",
      "tags": [
       "checks_in",
       "quick_win"
+     ],
+     "on": "2026-12-22",
+     "principle": "Small talk serves as a vital verbal handshake that builds rapport and makes interactions feel more natural and comfortable for the user.",
+     "when_it_does_not_apply": "Findings regarding small talk preferences may differ between adolescents and adults, and all cited sources are preprints or observational studies that may not generalize to all cultural contexts.",
+     "findings": [
+      {
+       "finding": "Small talk is essential for building rapport and improving the perceived sociability of conversational AI.",
+       "quote": "Beyond mere formality, small talk plays a pivotal role in social dynamics, serving as a verbal handshake for building rapport and understanding.",
+       "source": "https://arxiv.org/abs/2412.18023"
+      },
+      {
+       "finding": "Users often associate small talk with positive sentiment during chatbot interactions.",
+       "quote": "In contrast, small talk with the chatbot was largely accompanied by positive sentiment.",
+       "source": "https://europepmc.org/article/MED/36596214"
+      },
+      {
+       "finding": "Adolescents specifically prefer chatbots that engage in small talk and offer broader support beyond the primary task.",
+       "quote": "Youth also wanted a chatbot to provide small talk and broader support (e.g., technical support with the tool) rather than specifically in relation to health behaviors.",
+       "source": "https://europepmc.org/article/MED/34858919"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2412.18023",
+       "title": "More than Chit-Chat: Developing Robots for Small-Talk Interactions",
+       "authors": "Rebecca Ramnauth, Dražen Brščić, Brian Scassellati",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/36596214",
+       "title": "User-Chatbot Conversations During the COVID-19 Pandemic: Study Based on Topic Modeling and Sentiment Analysis",
+       "authors": "Chin H, Lima G, Shin M, Zhunis A, Cha C, Choi J, Cha M.",
+       "year": "2023",
+       "journal": "Journal of medical Internet research"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/34858919",
+       "title": "Participatory Development and Pilot Testing of an Adolescent Health Promotion Chatbot",
+       "authors": "Maenhout L, Peuters C, Cardon G, Compernolle S, Crombez G, DeSmet A.",
+       "year": "2021",
+       "journal": "Frontiers in public health"
+      }
      ]
     },
     {
      "key": "a_machine_that_speaks_first",
      "name": "a machine that speaks first",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "autonomy",
       "checks_in"
@@ -2774,7 +2920,7 @@
     {
      "key": "how_a_figure_moves_when_it_talks",
      "name": "how a figure moves when it talks",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "mirror_view"
      ]
@@ -2782,7 +2928,7 @@
     {
      "key": "a_figure_almost_human",
      "name": "a figure almost human",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "character_and_attitude"
      ]
@@ -2790,7 +2936,7 @@
     {
      "key": "the_smallest_reactions",
      "name": "the smallest reactions",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "names_the_feeling"
      ],
@@ -2799,7 +2945,7 @@
     {
      "key": "reading_a_feeling_from_a_voice",
      "name": "reading a feeling from a voice",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "names_the_feeling"
      ],
@@ -6868,6 +7014,85 @@
  ],
  "papers": [
   {
+   "key": "paper-ppr-ppr1197851",
+   "title": "Creative Entanglements: Riffing with Posthuman Arts-Based Inquir",
+   "on": "2026-12-22",
+   "tags": [
+    "play_and_variation",
+    "learner_as_dancer"
+   ],
+   "authors": "Wainwright R, PhD, Stevens S, PhD.",
+   "year": "2025",
+   "url": "https://europepmc.org/article/PPR/PPR1197851",
+   "cited_by": 0,
+   "principle": "Creativity is not just a human act but an interaction between human and nonhuman forces, such as technology and the environment.",
+   "for_the_teacher": [
+    "Encourage learners to treat the music, the floor, and the space as active partners in their movement rather than just passive background elements.",
+    "Invite students to experiment with 'riffing' on a movement, allowing the physical sensations and the environment to influence how they adapt the steps."
+   ],
+   "findings": [
+    {
+     "finding": "Creativity should be viewed as a collaborative process involving both human and nonhuman participants.",
+     "quote": "disputing the idea that humans are the sole drivers of creativity and knowledge production",
+     "source": "https://europepmc.org/article/PPR/PPR1197851"
+    },
+    {
+     "finding": "An open-ended approach to creative practice allows for the discovery of new ways of being and seeing.",
+     "quote": "advocates an open-ended research approach, where researcher-artists engage with unfolding forces to create new ways of seeing and being",
+     "source": "https://europepmc.org/article/PPR/PPR1197851"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/PPR/PPR1197851",
+     "title": "Creative Entanglements: Riffing with Posthuman Arts-Based Inquir",
+     "authors": "Wainwright R, PhD, Stevens S, PhD.",
+     "year": "2025"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-42076930",
+   "title": "The Impact of Dance Interventions on Adolescents' Prosocial Behavior: A Scoping Review",
+   "on": "2026-12-22",
+   "tags": [
+    "social_connection",
+    "counts_and_rhythm"
+   ],
+   "authors": "Brown CL, Mason CLJ, Hancox JE, Deal CJ, Du M.",
+   "year": "2026",
+   "journal": "Journal of adolescence",
+   "url": "https://europepmc.org/article/MED/42076930",
+   "cited_by": 0,
+   "principle": "Dance interventions can foster prosocial behaviors like empathy and cooperation through shared rhythmic and synchronized movement experiences.",
+   "for_the_teacher": [
+    "Incorporate collaborative choreography tasks where students must work together to create movement.",
+    "Use synchronized movement exercises to build a sense of shared rhythm and peer connection among students."
+   ],
+   "when_it_does_not_apply": "The findings are based on studies predominantly involving female participants and short-term program structures, which may limit generalizability to male adolescents or long-term developmental outcomes.",
+   "findings": [
+    {
+     "finding": "Synchronized movement and shared rhythm are key mechanisms that help adolescents develop prosocial skills.",
+     "quote": "Mechanisms such as synchronized movement, shared rhythm, and collaborative choreography facilitated these effects.",
+     "source": "https://europepmc.org/article/MED/42076930"
+    },
+    {
+     "finding": "Dance programs can improve emotional expression and peer connection among adolescents.",
+     "quote": "Reported outcomes included enhanced empathy, cooperation, emotional expression, and peer connection.",
+     "source": "https://europepmc.org/article/MED/42076930"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/42076930",
+     "title": "The Impact of Dance Interventions on Adolescents' Prosocial Behavior: A Scoping Review",
+     "authors": "Brown CL, Mason CLJ, Hancox JE, Deal CJ, Du M.",
+     "year": "2026",
+     "journal": "Journal of adolescence"
+    }
+   ]
+  },
+  {
    "key": "paper-med-34293715",
    "title": "Comparison of exergames versus conventional exercises on the cognitive skills of older adults: a systematic review with meta-analysis",
    "on": "2026-12-21",
@@ -10174,6 +10399,6 @@
    ]
   }
  ],
- "fingerprint": "e008947896edc33a",
- "updated": "2026-12-21"
+ "fingerprint": "2dcb3a47925dd33d",
+ "updated": "2026-12-22"
 }

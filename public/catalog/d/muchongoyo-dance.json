@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "muchongoyo-dance",
  "name": "Muchongoyo dance",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "muchongoyo",
  "countries": [
@@ -12,10 +12,14 @@
   "slug": "muchongoyo-dance",
   "name": "Muchongoyo dance",
   "country": "Zimbabwe",
+  "country_code": "ZW",
+  "flag_emoji": "🇿🇼",
   "region": "Southern Africa",
-  "tagline": "presentational dance and drumming style that emphasizes acrobatic and stomping sequences to dazzle spectato…",
-  "profile": "Muchongoyo is a presentational dance and drumming style that emphasizes acrobatic and stomping sequences to dazzle spectators during gatherings or competitions with a complementary rythme of sharp claps. In Zimbabwe, it is the most well-liked Ndau dance. In Zimbabwe's Chipinge, Chimanimani, Chiredzi, and Buhera districts, muchongoyo is a traditional dance that is performed for celebratory purposes or events of cultural significance such as burials of chief and royals. It particularly identifies with the Ndau people, though less strongly identifies with the Tsonga (Shangani) people.",
-  "insight": "Around 2010, the two galas were on their way out.",
+  "family": "ritual-sacred",
+  "era": "20th and 21st century",
+  "tagline": "A Zimbabwean Ndau dance featuring synchronized stomping, acrobatic displays, and a cow-horn formation.",
+  "profile": "Muchongoyo is a traditional dance of the Ndau people in Zimbabwe, characterized by powerful, synchronized foot-stomping and acrobatic sequences. Performed by both men and women, the dance utilizes a distinct cow-horn formation to showcase rhythmic precision and collective energy. Historically rooted in warrior culture, it is now a celebratory staple at weddings, festivals, and commemorative events.",
+  "insight": "In 2013, the Garahwa Muchongoyo group performed at the Harare International Festival of the Arts, signaling a shift from local community galas to national tourism platforms.",
   "aliases": [
    "Shangani"
   ],
@@ -28,17 +32,38 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Muchongoyo_dance",
-   "Source: Muchongoyo dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Muchongoyo_dance"
+   "Source: Muchongoyo dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Muchongoyo_dance",
+   "https://www.wikidata.org/wiki/Q113480594"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Muchongoyo_dance",
   "wikidata_qid": "Q113480594",
   "unesco": false,
   "hero_video_youtube_id": "rGvUxtc2QUs",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-22T18:16:30Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Muchongoyo is a traditional dance primarily associated with the Ndau people of Zimbabwe, particularly in the Chipinge, Chimanimani, Chiredzi, and Buhera districts. The name is derived from the Ndau word 'kuchongoya', which translates to 'to stamp one's foot'. Historically, the dance served as a preparation for warriors before battle and a celebration of victory afterward. Today, it is performed at diverse social and cultural events, including traditional weddings, chief installation ceremonies, harvest festivals, and funerals of chiefs or royals.\n\nThe dance is performed by both men and women, with a specific spatial arrangement known as the 'cow horn formation'. A typical group consists of eight men and eight women. The front row is composed of six male dancers, while two men play drums in the middle, and the women occupy the rear. The performance follows a structured progression: it begins with 'Mungeneso', a solo introductory act by a lead dancer called 'chikopo', who uses whistles to signal instructions. This is followed by 'chibhubhubhu', a phase of synchronized, choreographed stomping. If a dancer fails to maintain the rhythm, they are viewed as an outcast. As the performance continues, dancers may collapse as a ruse to rest, while women provide encouragement through singing and clapping. The final phases include 'chigiyo', where dancers display individual talents in solos or duos, and 'mubudiso', the exit sequence.\n\nMuchongoyo has evolved through various community-led galas. In the 1960s and 1970s, wealthy individuals known as 'Makorwa' organized competitions. In the early 2000s, politicians and businessmen like Wilson Kumbula and Enock Porusingazi established out-of-school galas in Chipinge. By 2013, the dance gained national visibility through the Ndau Festival of the Arts and performances at the Harare International Festival of the Arts (HIFA). The attire is highly specific: men wear 'mbikiza' vests, 'ngututu' or feathers on the head, 'zvihlabvu' or 'machoba' on limbs, and 'manyatera' sandals. Women wear 'maqeyo' headpieces, 'zvipetu' combs, 'ketani' ties, 'matimwa' beads, 'madhuku' breast-covering doeks, 'chikisa' miniskirts, and 'matuza' aluminum arm rings.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mucho12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mucho12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 638,
+    "height": 475,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Baah Thomas / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMucho12.png",
+    "description": "muchongoyo dance performed by changadzi"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": false,
+  "tradition_status": "living",
   "teaching_held": {
-   "why": "same_dance",
-   "with": "muchongoyo"
+   "why": "family"
   },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
@@ -54,7 +79,132 @@
    "gumboot"
   ]
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Muchongoyo): the story is told, the dance is not taught under any of its entries.",
- "fingerprint": "d71e93025ccc513b",
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originates from the Ndau people of Zimbabwe. Historically, the violent foot stomping was used to chastise warriors before battle and celebrate success afterward. It is now practiced for entertainment at weddings, festivals, and funerals.",
+   "how_it_is_danced": "The dance uses a cow-horn formation with eight men and eight women. The sequence begins with the Mungeneso, followed by the synchronized chibhubhubhu, individual chigiyo, and the mubudiso exit.",
+   "music_and_instruments": "Music is provided by drums, clapping, and singing. The lead dancer uses a whistle to direct the choreography.",
+   "costume_and_setting": "Men wear mbikiza vests, ngututu or feathers, zvihlabvu or machoba, and manyatera sandals. Women wear maqeyo, zvipetu, ketani, matimwa beads, madhuku, chikisa miniskirts, and matuza arm rings.",
+   "occasions_and_meaning": "Performed for celebratory purposes or events of cultural significance such as burials of chief and royals, weddings, and harvest festivals.",
+   "notable_figures": "Wilson Kumbula, Enock Porusingazi, Marcia Moyana, Phillip Kusasa.",
+   "regional_variants": "Known as Muchongolo among the Tsonga (Shangani) people.",
+   "lineage": "Identifies primarily with the Ndau people, with secondary identification among the Tsonga (Shangani)."
+  },
+  "claims": [
+   {
+    "text": "Muchongoyo is a presentational dance and drumming style that emphasizes acrobatic and stomping sequences to dazzle spectators during gatherings or competitions with a complementary rythme of sharp claps.",
+    "source": "https://en.wikipedia.org/wiki/Muchongoyo_dance"
+   },
+   {
+    "text": "The word Muchongoyo comes from the Ndau word kuchongoya, which means to stamp one's foot.",
+    "source": "https://en.wikipedia.org/wiki/Muchongoyo_dance"
+   },
+   {
+    "text": "The dance is performed in a cow horn formation, often with eight men and eight women.",
+    "source": "https://en.wikipedia.org/wiki/Muchongoyo_dance"
+   },
+   {
+    "text": "A lead dancer known as chikopo performs a solo introductory act called Mungeneso, using a whistle to give instructions.",
+    "source": "https://en.wikipedia.org/wiki/Muchongoyo_dance"
+   },
+   {
+    "text": "Around 2010, the two galas were on their way out.",
+    "source": "https://en.wikipedia.org/wiki/Muchongoyo_dance"
+   },
+   {
+    "text": "Muchongoyo is a traditional dance that is performed for celebratory purposes or events of cultural significance such as burials of chief and royals.",
+    "source": "https://en.wikipedia.org/wiki/Muchongoyo_dance"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Mucho12.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mucho12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mucho12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 638,
+    "height": 475,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Baah Thomas",
+    "description": "muchongoyo dance performed by changadzi",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMucho12.png",
+    "attribution": "Baah Thomas / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific musical meter and tempo counts are not provided in the sources.",
+   "Detailed physical posture and torso movement descriptions are absent.",
+   "Specific pedagogical drills for teaching the dance are not documented."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "drums"
+   ],
+   "vocal_style": "Women sing words to inspire the dancers.",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "celebratory",
+    "energetic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A rhythmic blend of drumming, synchronized sharp clapping, and vocal singing, directed by the whistling of a lead dancer."
+  },
+  "episode_brief": {
+   "title_hook": "The Stomp of the Ndau",
+   "logline": "Discover the rhythmic precision and warrior history of Zimbabwe's Muchongoyo dance.",
+   "beats": [
+    "Introduction to the Ndau people and the meaning of the word kuchongoya.",
+    "Historical context of the dance as a warrior preparation tool.",
+    "Explanation of the cow-horn formation and the roles of the dancers.",
+    "Demonstration of the Mungeneso introductory act.",
+    "Breakdown of the chibhubhubhu synchronized stomping.",
+    "Overview of the costume elements and their significance.",
+    "The evolution of the dance through community galas."
+   ],
+   "visual_motifs": [
+    "Cow-horn formation",
+    "Traditional vests and beads",
+    "Dust rising from synchronized stomping"
+   ],
+   "music_cue": "Drums and rhythmic clapping."
+  },
+  "connections": [
+   {
+    "name": "Muchongolo",
+    "relation": "variant",
+    "note": "The name used for the dance by the Tsonga (Shangani) people."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-22T18:16:30Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
+ },
+ "teaching_withheld": "Filed under ritual and sacred dances: the story is told, the dance is not taught until it has been read against what its own community has published.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/muchongoyo-dance.json"
+ },
+ "fingerprint": "1f087f68407494f8",
  "updated": "2026-12-22"
 }

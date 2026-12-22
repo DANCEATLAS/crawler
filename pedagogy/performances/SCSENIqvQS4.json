@@ -1,0 +1,86 @@
+{
+ "youtube_id": "SCSENIqvQS4",
+ "slug": "sheethankan-thullal",
+ "dance": "Sheethankan Thullal",
+ "kind": "performance",
+ "analysed_at": "2026-12-22T19:10:37Z",
+ "url": "https://www.youtube.com/watch?v=SCSENIqvQS4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A simple, indoor, white-walled room with a concrete floor, with three musicians sitting on the floor to the left of the dancer.",
+  "dancers": "One solo male dancer.",
+  "formation_and_space": "The dancer moves within a small, central area, occasionally moving forward and backward.",
+  "posture": "The dancer maintains a deep, wide-legged squat (ardhamandala) for much of the performance, with the torso held upright.",
+  "footwork": "The dancer performs rhythmic, percussive steps, often lifting the feet and striking the floor with the heels or balls of the feet in time with the music. The exact weight transfer is difficult to see due to the camera angle and the dancer's costume.",
+  "arms_and_hands": "The arms are held in various positions, often extended or bent at the elbows, with the hands performing intricate mudras (gestures). The dancer also holds small, decorative, fan-like objects in each hand.",
+  "hips_and_torso": "The torso remains relatively stable, while the hips and legs are used to maintain the deep squat and facilitate the rhythmic movements.",
+  "partnering": "None.",
+  "levels_jumps_turns": "The dancer stays primarily at a low level due to the deep squat, but occasionally performs small jumps and turns.",
+  "costume_and_props": "The dancer wears a traditional, brightly colored costume with a layered skirt, a decorated chest piece, and a headpiece. The dancer's face is painted with makeup. The dancer holds two small, fan-like props.",
+  "cannot_infer": "The low-resolution video and the dancer's elaborate costume make it difficult to see the exact footwork and weight transfer.",
+  "music_heard": {
+   "instruments": [
+    "drum",
+    "cymbals"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "The dancer performs a deep, wide-legged squat while rhythmically striking the floor with their feet."
+   },
+   {
+    "start_s": 13,
+    "end_s": 18,
+    "what": "The dancer performs a series of rhythmic, percussive steps while maintaining a deep squat."
+   },
+   {
+    "start_s": 25,
+    "end_s": 30,
+    "what": "The dancer performs intricate hand gestures while moving their arms in a fluid, rhythmic motion."
+   },
+   {
+    "start_s": 42,
+    "end_s": 47,
+    "what": "The dancer performs a series of rhythmic, percussive steps while maintaining a deep squat."
+   },
+   {
+    "start_s": 50,
+    "end_s": 55,
+    "what": "The dancer performs intricate hand gestures while moving their arms in a fluid, rhythmic motion."
+   },
+   {
+    "start_s": 103,
+    "end_s": 108,
+    "what": "The dancer performs a series of rhythmic, percussive steps while maintaining a deep squat."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-22T19:24:09Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Sheethankan Thullal performance with a dancer and musicians.",
+    "why": "The video title and description of the performer, musicians, and traditional Kerala dance elements align with the characteristics of Sheethankan Thullal.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

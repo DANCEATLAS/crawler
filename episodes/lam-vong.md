@@ -1,6 +1,6 @@
 # Lam Vong — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -8,7 +8,7 @@
 **Instructor:** A graceful elder from a regional arts department, emphasizing patience and the 'flow' of the hands.
 **Say it:** Lam Vong, Lamvong, Fonelamvonglao, Ramwong, Roam vong
 
-## Episode 1 · Meet Lam Vong · 8 min
+## Episode 1 · Meet Lam Vong · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Circle of the Khene
@@ -76,10 +76,14 @@ NARRATION: Lam Vong is parent of Ramthon: An older Thai folk dance that is consi
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Lam Vong is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Form two concentric circles: men inside, women outside
+NARRATION: Position hands behind the body with palms folded and fingers at right angles to wrists
+NARRATION: Count it: .
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the slow-motion elegance of the Lao national dance where community is built through graceful gestures and concentric circles.
@@ -87,7 +91,214 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master the hand position · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master the hand position.
+NARRATION: Level: 1. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A graceful elder from a regional arts department, emphasizing patience and the 'flow' of the hands.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright and graceful
+NARRATION: Hands move in opposite directions (left/right); palms folded with fingers at right angles to wrists; fingers straightening and bending
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Steady beat marked by drums.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Form two concentric circles: men inside, women outside
+NARRATION: Step 2: Position hands behind the body with palms folded and fingers at right angles to wrists
+NARRATION: Footwork from the sources: Simple footwork moving in time to the rhythm and in the opposite direction of the partner
+NARRATION: Drill: Wrist flexibility: holding fingers at 90 degrees
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Bring hands forward to face level while straightening and bending fingers
+NARRATION: Step 4: Step in time with the drum beat, moving in the opposite direction of your partner
+NARRATION: Drill: The 'straighten and bend' finger rhythm
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Oppositional hand movement (left hand out, right hand in)
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Physical contact between partners
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform the eight hand movements while seated in a circle, focusing on wrist flexibility and finger articulation. · For children: The 'Harvest Circle': children dance around a central object, trying to mirror the leader's hand gestures without breaking the circle.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the eight hand movements while seated in a circle, focusing on wrist flexibility and finger articulation. · For children: The 'Harvest Circle': children dance around a central object, trying to mirror the leader's hand gestures without breaking the circle. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the hand position.
+NARRATION: Lam Vong is performed during weddings, festivals, harvest celebrations, and to welcome guests.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Coordinate feet and hands · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Coordinate feet and hands.
+NARRATION: Level: 2. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A graceful elder from a regional arts department, emphasizing patience and the 'flow' of the hands.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright and graceful
+NARRATION: Hands move in opposite directions (left/right); palms folded with fingers at right angles to wrists; fingers straightening and bending
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Steady beat marked by drums.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Rotate the entire formation counter-clockwise
+NARRATION: Drill: Walking the counter-clockwise circle to a drum beat
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Eight movements: A specific cycle of eight movements that repeat throughout the dance
+NARRATION: Drill: Syncing the hand flick with the foot step
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Maintaining the 'no-touch' distance from a partner
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Physical contact between partners
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform the eight hand movements while seated in a circle, focusing on wrist flexibility and finger articulation. · For children: The 'Harvest Circle': children dance around a central object, trying to mirror the leader's hand gestures without breaking the circle.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the eight hand movements while seated in a circle, focusing on wrist flexibility and finger articulation. · For children: The 'Harvest Circle': children dance around a central object, trying to mirror the leader's hand gestures without breaking the circle. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circles moving counter-clockwise around a central decorated pole or vase
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Coordinate feet and hands.
+NARRATION: Thai Prime Minister Plaek Phibunsongkhram is noted for patronizing the dance (as Ramwong) during World War II to promote national culture over Western influences.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — The Eight-Step Cycle · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: The Eight-Step Cycle.
+NARRATION: Level: 3. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor: A graceful elder from a regional arts department, emphasizing patience and the 'flow' of the hands.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright and graceful
+NARRATION: Hands move in opposite directions (left/right); palms folded with fingers at right angles to wrists; fingers straightening and bending
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Rhythm pattern: Steady beat marked by drums.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Step in time with the drum beat, moving in the opposite direction of your partner
+NARRATION: Step 2: Rotate the entire formation counter-clockwise
+NARRATION: Drill: Executing the full 8-count sequence
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Eight movements: A specific cycle of eight movements that repeat throughout the dance
+NARRATION: Drill: Rotating as a group while maintaining the concentric rings
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Physical contact between partners
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Perform the eight hand movements while seated in a circle, focusing on wrist flexibility and finger articulation. · For children: The 'Harvest Circle': children dance around a central object, trying to mirror the leader's hand gestures without breaking the circle.
+MUSIC: silence
+OPTIONS: Seated or supported option: Perform the eight hand movements while seated in a circle, focusing on wrist flexibility and finger articulation. · For children: The 'Harvest Circle': children dance around a central object, trying to mirror the leader's hand gestures without breaking the circle. (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circles moving counter-clockwise around a central decorated pole or vase
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: The Eight-Step Cycle.
+NARRATION: It belongs to a broader Southeast Asian family of circle dances including the Khmer Romvong and Thai Ramwong, all derived from the Khmer words for 'dance' and 'circle'.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -99,7 +310,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in diverse settings including paddy fields, wedding halls, and government offices. A decorated pole or a vase of flowers is often placed at the center of the circle to serve as a focal point for the dancers.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'IFvRqwpwRpE', 'checked_by_vision_model': True, 'title': 'Lao Lamvong Dance - ຟ້ອນລໍາວົງລາວ - Fone Lamvong Lao'}
@@ -112,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
+Source: 476 tutorial(s) of the folk-circle family studied · videos studied: 476
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; remate; un dos tres; hop back; un dos; let's go; putar; adelante atrs
 
 Sources (3): https://en.wikipedia.org/wiki/Romvong; https://www.wikidata.org/wiki/Q6586192; https://fr.wikipedia.org/wiki/Romvong

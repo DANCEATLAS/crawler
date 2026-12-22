@@ -278,7 +278,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 10,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -286,24 +286,77 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "SqMQzHXAqv0",
+   "url": "https://www.youtube.com/watch?v=SqMQzHXAqv0",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor field, public performance",
+    "dancers": "large group of men",
+    "formation_and_space": "initially a line, then moving in a group across the field",
+    "posture": "upright torso, deep knee bends, weight shifts",
+    "footwork": "high kicks, stomping, jumping, landing on the beat",
+    "arms_and_hands": "arms held high, holding sticks and shields",
+    "hips_and_torso": "dynamic, powerful movements, torso bends",
+    "partnering": "none",
+    "levels_jumps_turns": "high jumps, deep squats, floor work",
+    "costume_and_props": "traditional Zulu attire, animal skins, fur leg bands, sticks, shields",
+    "cannot_infer": "exact weight transfer and fast footwork due to camera movement and distance",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 10,
+      "what": "high, powerful kicks with legs lifted to the chest"
+     },
+     {
+      "start_s": 12,
+      "end_s": 20,
+      "what": "rhythmic stomping while holding shields and sticks high"
+     },
+     {
+      "start_s": 40,
+      "end_s": 50,
+      "what": "group jumping in unison"
+     },
+     {
+      "start_s": 100,
+      "end_s": 110,
+      "what": "individual dancers performing high jumps and kicks"
+     },
+     {
+      "start_s": 230,
+      "end_s": 240,
+      "what": "synchronized high jumps with legs tucked"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -313,6 +366,6 @@
   "polished": false,
   "file": "episodes/indlamu-south-africa.json"
  },
- "fingerprint": "3d223d6092edca23",
+ "fingerprint": "0cf5c63321fe7702",
  "updated": "2026-12-22"
 }

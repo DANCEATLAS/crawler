@@ -298,19 +298,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
    }
   ],
   "via": {
+   "posture": "performance",
    "rhythm": "lesson",
    "study_video": "lesson"
   }
@@ -466,6 +463,57 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "FKZU0oeTH-E",
+   "url": "https://www.youtube.com/watch?v=FKZU0oeTH-E",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor paved performance space at night, illuminated by string lights, with a group of onlookers standing in an arc behind the dancers",
+    "dancers": "mixed group of youths: a core pair of one male and one female dancer performing in the center, flanked and backed by a curved line of standing female and male observers in colorful attire",
+    "formation_and_space": "a large semicircle of observers framing an open central floor where a solo pair performs facing each other or moving side-by-side",
+    "posture": "upright torso with occasional forward bends and dynamic knee lifts, weight shifting actively between feet",
+    "footwork": "fast, rhythmic stepping and stamping on the spot and traveling, lifting knees high and stepping sharply to the beat",
+    "arms_and_hands": "the male dancer holds a long wooden staff in one hand, gesturing and raising it; the female dancer holds a small prop knife or dagger in one hand, extending arms, raising them overhead, and holding the sides of her flared skirt",
+    "hips_and_torso": "torso remains mostly upright with intermittent bowing and dipping; hips move in coordination with fast footwork and spins",
+    "partnering": "non-contact partnering with coordinated mirroring, facing each other, passing, and final posed embrace",
+    "levels_jumps_turns": "frequent fast spins, sharp turns, deep dips and kneeling lunges, low bows, and high knee raises",
+    "costume_and_props": "dancers wear matching yellow shirts with text 'OURO PRETO', orange trousers or layered ruffled skirts in orange and red with gold-trimmed patterned boots and headgear (male wears a wide-brimmed cangaceiro-style hat); onlookers wear diverse colorful ruffled skirts and casual wear",
+    "cannot_infer": "exact foot placement details and subtle weight shifts are partially obscured by distance and lighting glare on the white pavement",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 7,
+      "end_s": 17,
+      "what": "male dancer holding a long staff and female dancer holding a knife perform steps and low bows facing the audience"
+     },
+     {
+      "start_s": 156,
+      "end_s": 170,
+      "what": "dancers perform rapid high-stepping knee raises while turning in place to the accelerating music beat"
+     },
+     {
+      "start_s": 224,
+      "end_s": 230,
+      "what": "male dancer drops to one knee with staff while female dancer poses with hand on hip next to him"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -475,6 +523,6 @@
   "polished": false,
   "file": "episodes/xaxado.json"
  },
- "fingerprint": "327b9833d8f7128b",
+ "fingerprint": "faf466271cb03fd0",
  "updated": "2026-12-22"
 }

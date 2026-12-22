@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "highland-dance",
  "name": "Highland dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -447,19 +447,214 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "MHqVLBjJRts",
+   "url": "https://www.youtube.com/watch?v=MHqVLBjJRts",
+   "title": "Learn how to Highland Dance",
+   "channel": "New Gate Arts & Culture Centre",
+   "analysed_on": "2026-12-22",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the purpose of the video."
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the Pas de Basque step."
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "layering",
+     "note": "The teacher introduces a jump to the Pas de Basque step."
+    },
+    {
+     "t": "3:04",
+     "seconds": 184,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand position and the High Cut step."
+    },
+    {
+     "t": "3:31",
+     "seconds": 211,
+     "segment": "follow_along",
+     "note": "The teacher leads a practice session combining Pas de Basque and High Cuts."
+    },
+    {
+     "t": "4:53",
+     "seconds": 293,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson and encourages further practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pas de Basque",
+     "counts": "1-2-3-4",
+     "description": "A step involving a side step, a step on top, and a stamp."
+    },
+    {
+     "name": "High Cut",
+     "counts": "1-2-3-4",
+     "description": "A step involving changing feet while keeping hands in an elevated position."
+    }
+   ],
+   "cues": [
+    "Step on top and stamp",
+    "Jump on top and stamp",
+    "Change foot"
+   ],
+   "images": [
+    "Middle finger to thumb"
+   ],
+   "teacher_style": "The teacher is encouraging and friendly, focusing on making the steps accessible for home practice. She uses clear, step-by-step instructions and provides both verbal cues and visual demonstrations.",
+   "distinctive_method": "The teacher uses a combination of sitting instruction and standing demonstration, and includes a student for the final practice segments.",
+   "what_works": [
+    "Clear verbal instructions",
+    "Repetitive practice",
+    "Demonstration from different angles"
+   ],
+   "what_hinders": [
+    "Lack of music during the initial breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 7,
+     "topic": "teaching",
+     "observation": "The teacher is sitting in a chair, speaking directly to the camera.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 108,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Pas de Basque step, showing the side step, the step on top, and the stamp.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 142,
+     "end_s": 148,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Pas de Basque step with a jump.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 232,
+     "end_s": 240,
+     "topic": "movement",
+     "observation": "A student demonstrates the Pas de Basque step from the back.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 313,
+     "end_s": 320,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the High Cut step with hands in an elevated position.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 415,
+     "end_s": 422,
+     "topic": "movement",
+     "observation": "A student demonstrates the High Cut step from the front.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "LWShyxXQecU",
+   "url": "https://www.youtube.com/watch?v=LWShyxXQecU",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor Highland games, on a raised wooden platform on a grass field, with spectators in bleachers in the background",
+    "dancers": "two women",
+    "formation_and_space": "side-by-side, facing the audience",
+    "posture": "upright torso, shoulders back, knees bent during jumps and steps",
+    "footwork": "precise, rapid, and intricate footwork, including toe-heel steps, hops, and kicks, performed on the balls of the feet",
+    "arms_and_hands": "arms held high above the head with hands in a specific position, sometimes moving to the hips or out to the sides",
+    "hips_and_torso": "torso remains relatively still and upright while the legs perform complex movements",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent jumps and hops, with legs extended or bent in the air",
+    "costume_and_props": "traditional Highland dance dresses with white aprons, lace-up bodices, and ghillies (soft dance shoes)",
+    "cannot_infer": "the exact name of the specific Highland dance being performed, as it is a general Highland dance performance",
+    "music_heard": {
+     "instruments": [
+      "bagpipes"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "a series of rapid, precise hops on one foot while the other foot performs a quick, intricate pattern"
+     },
+     {
+      "start_s": 7,
+      "end_s": 12,
+      "what": "a jump with both arms raised high above the head, followed by a quick, sharp movement of the legs"
+     },
+     {
+      "start_s": 20,
+      "end_s": 25,
+      "what": "a series of jumps with one leg extended to the side, while the other leg remains bent"
+     },
+     {
+      "start_s": 40,
+      "end_s": 45,
+      "what": "a quick, sharp turn while maintaining an upright posture and precise footwork"
+     },
+     {
+      "start_s": 55,
+      "end_s": 60,
+      "what": "a series of rapid, intricate steps with arms held high, showcasing agility and precision"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -469,6 +664,6 @@
   "polished": false,
   "file": "episodes/highland-dance.json"
  },
- "fingerprint": "6fe98a33d588a7ab",
+ "fingerprint": "a7c412c351bf7977",
  "updated": "2026-12-22"
 }

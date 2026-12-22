@@ -1,0 +1,395 @@
+{
+ "slug": "kushtdepdi",
+ "name": "Kushtdepdi",
+ "pack_version": "e2",
+ "built_at": "2026-12-22T19:51:43Z",
+ "researched_at": "2026-12-22T17:52:25Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A master practitioner from a Turkmen folklore ensemble, emphasizing the spiritual intent behind every stomp.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kushtdepdi",
+   "Küştdepdi aýdym we tans dessury"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kushtdepdi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Circle that Drives Out Evil",
+     "This is Kushtdepdi. 21st Century (Living Tradition)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (dQtEDtOuv28)",
+     "Title card: Kushtdepdi · Turkmenistan · 21st Century (Living Tradition)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kushtdepdi is a long-standing Turkmen tradition, primarily rooted in the western Balkan Province along the Caspian Sea.",
+     "It has evolved from a local ritual into a national symbol of Turkmenistan, preserved through generations as both a spiritual rite and entertainment.",
+     "In 2017, the tradition received international recognition through its inscription on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity."
+    ],
+    "on_screen": [
+     "Map: Turkmenistan · Central Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Kushtdepdi is integral to life-cycle events such as births and weddings, as well as national celebrations.",
+     "The ritual serves as a tool for conveying good wishes and fostering social cohesion.",
+     "The specific movements of stomping and clapping are meant to expel evil, while the concluding prayer seeks fertility and peace from nature.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in a circular formation, either partially or completely closed.",
+     "Dancers follow a specific sequence: three steps starting on the right foot, followed by a simultaneous stomp and clap.",
+     "The movements of the hands, gestures, and footsteps must strictly accord with the tune and the improvised poetry.",
+     "Watch for The Expulsion Stomp."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (dQtEDtOuv28)",
+     "Captions name each signature move as it appears",
+     "Formation: Partially or completely closed circles; dancers surround a central pair of singers."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is characterized by improvised singing and rhythmic vocalizations.",
+     "A lead singer, typically male, provides the primary rhythmic cues with sounds like 'ha-uhha-ha' or 'oyha-oy'.",
+     "Listen for the Voice, Handclaps.",
+     "The sound is dominated by rhythmic, percussive vocalizations and the collective clapping of the audience. It begins with the melodic, traditional singing of elder women before transitioning into a faster, more rhythmic improvised poetic exchange between a male and female soloist."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Kushtdepdi — Miras Folk Dance Ensemble",
+     "Waveform or rhythm-pattern graphic: Vocal-led rhythmic improvisation with audience clapping"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear traditional Turkmen dress.",
+     "Seated elder women, who begin the ritual, are specifically noted for wearing traditional attire while delivering moral messages.",
+     "The dance occurs in various settings, from family homes during births and weddings to large-scale state ceremonies and parades."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The tradition is maintained by master practitioners (both men and women) who pass knowledge to students.",
+     "While specific historical individuals are not named, modern singers like Mustafa Sandal, Arsen Shakhunts, and Mehrnigar Rustam have performed versions of the Kushtdepdi song in Turkish, Russian, and Uzbek respectively.",
+     "While primarily concentrated in the Balkan Province (western Turkmenistan), the practice exists in the Ahal, Mary, Daşoguz, and Lebap provinces.",
+     "The dance is transmitted through two main channels: informal oral learning from master singers to amateurs within the community, and formal training provided by specialized music schools and cultural centers."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kushtdepdi is sibling of Biyelgee: Both are Central Asian traditions involving ritualized gestures and community storytelling."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "While it contains ritual elements to expel evil and prayers to nature, it is described as a public performing art and entertainment component of celebrations."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the deserts of Turkmenistan, a rhythmic circle of dancers and improvised poets perform a ritual to cleanse the community and welcome the future.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Vocal-led rhythmic improvisation with audience clapping",
+  "instruments": [
+   "Voice",
+   "Handclaps"
+  ],
+  "vocal_style": "Improvised poetry and rhythmic vocalizations (e.g., 'ha-uhha-ha', 'oyha-oy')",
+  "musical_form": "Call and response; starts with elder women's songs followed by a central duo",
+  "mood": [
+   "positive",
+   "energetic",
+   "communal",
+   "spiritual"
+  ],
+  "sound_description": "The sound is dominated by rhythmic, percussive vocalizations and the collective clapping of the audience. It begins with the melodic, traditional singing of elder women before transitioning into a faster, more rhythmic improvised poetic exchange between a male and female soloist.",
+  "listen_before_composing": [
+   "Kushtdepdi — Miras Folk Dance Ensemble"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kushtdepdi (Turkmenistan). Rhythm pattern: Vocal-led rhythmic improvisation with audience clapping. Instruments: Voice, Handclaps. Vocal style: Improvised poetry and rhythmic vocalizations (e.g., 'ha-uhha-ha', 'oyha-oy'). Form: Call and response; starts with elder women's songs followed by a central duo. Mood: positive, energetic, communal, spiritual. It should sound like this: The sound is dominated by rhythmic, percussive vocalizations and the collective clapping of the audience. It begins with the melodic, traditional singing of elder women before transitioning into a faster, more rhythmic improvised poetic exchange between a male and female soloist. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "dQtEDtOuv28",
+   "checked_by_vision_model": false,
+   "title": "Mustafa Sandal - Kuşt Depti"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers wear traditional Turkmen dress. Seated elder women, who begin the ritual, are specifically noted for wearing traditional attire while delivering moral messages. The dance occurs in various settings, from family homes during births and weddings to large-scale state ceremonies and parades.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AIndependence_Day_Parade_-_Flickr_-_Kerri-Jo_%28176%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AIndependence_Day_Parade_-_Flickr_-_Kerri-Jo_%28240%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AIndependence_Day_Parade_-_Flickr_-_Kerri-Jo_%28242%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28176%29.jpg/1280px-Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kerri-Jo Stewart from Vancouver, Canada / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIndependence_Day_Parade_-_Flickr_-_Kerri-Jo_%28176%29.jpg",
+    "description": "Celebrating the 20th year of independence in Turkmenistan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28240%29.jpg/1280px-Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kerri-Jo Stewart from Vancouver, Canada / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIndependence_Day_Parade_-_Flickr_-_Kerri-Jo_%28240%29.jpg",
+    "description": "Celebrating the 20th year of independence in Turkmenistan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28242%29.jpg/1280px-Independence_Day_Parade_-_Flickr_-_Kerri-Jo_%28242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kerri-Jo Stewart from Vancouver, Canada / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIndependence_Day_Parade_-_Flickr_-_Kerri-Jo_%28242%29.jpg",
+    "description": "Celebrating the 20th year of independence in Turkmenistan"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Traditional Turkmen embroidery and headwear",
+   "Dust rising from the synchronized stomping",
+   "The contrast between seated elders and moving youth",
+   "The Caspian Sea coastline (Balkan Province)"
+  ],
+  "costume_notes": "Performers wear traditional Turkmen dress. Seated elder women, who begin the ritual, are specifically noted for wearing traditional attire while delivering moral messages. The dance occurs in various settings, from family homes during births and weddings to large-scale state ceremonies and parades.",
+  "setting_notes": "Kushtdepdi is integral to life-cycle events such as births and weddings, as well as national celebrations. The ritual serves as a tool for conveying good wishes and fostering social cohesion. The specific movements of stomping and clapping are meant to expel evil, while the concluding prayer seeks fertility and peace from nature.",
+  "map": {
+   "country": "Turkmenistan",
+   "region": "Central Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "476 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 476,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3-4-5-6-7-8",
+   "1-2-3",
+   "1 2 3 4",
+   "5-6-7-8",
+   "remate",
+   "un dos tres",
+   "hop back",
+   "un dos",
+   "let's go",
+   "putar",
+   "adelante atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kushtdepdi",
+  "https://www.wikidata.org/wiki/Q16669340",
+  "https://ich.unesco.org/en/RL/01259"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "fd6fa6d7d432e82cc72569c9084d6bc188faede356f348bc53330cb5e1f2f5b1",
+ "hero_checked": null
+}

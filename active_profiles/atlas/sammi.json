@@ -1,20 +1,44 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Swinging hands from the sides to meet in front.",
-      "difficulty": "not described in sources",
+      "arms_and_hands": "Swing their hands bringing them up from the sides, right in front",
+      "difficulty": "beginner",
       "footwork": "not described in sources",
-      "formation_and_space": "Circle formation.",
+      "formation_and_space": "Danced in a circle, standing in a ring",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
       "partnering": "not described in sources",
       "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "Swinging hands from the sides to meet in front of the body.",
-          "name": "Arm Swing"
+          "description": "Dancers stand in a ring and swing their hands bringing them up from the sides, right in front.",
+          "name": "Ring hand swing"
         }
       ],
       "tempo_feel": "not described in sources",
@@ -23,29 +47,26 @@
     "music_profile": {
       "instruments": [],
       "meter": "not described in sources",
-      "mood_keywords": [
-        "traditional",
-        "folk"
-      ],
+      "mood_keywords": [],
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "Not described in sources.",
+      "sound_description": "not described in sources",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Refrain-based singing, specifically the song \"Sammi Meri waar.\""
+      "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Stand in a circle formation.",
-        "Swing arms from the sides to the front."
+        "Stand in a ring formation",
+        "Swing hands up from the sides to the front"
       ],
-      "formation": "Circle",
-      "level_notes": "Not described in sources.",
-      "rhythm": "Not described in sources."
+      "formation": "Circle (ring)",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a795195524a116b05d4895ff105ddbe57ff1fdb8c9d8dd08812938a789414d96",
+  "fingerprint": "023aa526cd308e40e3dd710eeb7f775d89f29ee265fd15ba9e71d6e324dd7658",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -55,7 +76,8 @@
     "research": [
       "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific instrumentation and rhythm patterns accompany the Sammi song refrain? Evidence needed: Ethnomusicological field recordings or detailed surveys of Punjabi folk music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -82,7 +104,17 @@
   ],
   "music_options": [],
   "name": "Sammi",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "1f27e0edad011d51",
+      "next_evidence": "Ethnomusicological field recordings or detailed surveys of Punjabi folk music.",
+      "question": "What specific instrumentation and rhythm patterns accompany the Sammi song refrain?",
+      "source": "https://en.wikipedia.org/wiki/Sammi_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile lacks source-supported tempo, meter, and instrument details."
+    }
+  ],
   "research_file": "research_results/sammi.json",
   "runtime_active": false,
   "scope": {

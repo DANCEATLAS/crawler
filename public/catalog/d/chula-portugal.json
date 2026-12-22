@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chula-portugal",
  "name": "Chula",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PT",
@@ -257,24 +257,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "lesson_plan": "lesson",
@@ -282,6 +270,109 @@
   }
  },
  "lessons": [
+  {
+   "youtube_id": "0_DbhlofnuA",
+   "url": "https://www.youtube.com/watch?v=0_DbhlofnuA",
+   "title": "Aprenda a fazer o Passo de Chula \"Belisca\" | AQUECIMENTO SCSC",
+   "channel": "Mestre Chula",
+   "analysed_on": "2026-12-22",
+   "level": "intermediate",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "Demonstrating footwork and explaining ankle stretch."
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "other",
+     "note": "Reading comments and drinking water."
+    },
+    {
+     "t": "3:50",
+     "seconds": 230,
+     "segment": "breakdown",
+     "note": "Breaking down the basic zapateio steps."
+    },
+    {
+     "t": "5:01",
+     "seconds": 301,
+     "segment": "breakdown",
+     "note": "Explaining the samba variation and practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Zapateio básico",
+     "counts": "1-10",
+     "description": "Basic tapping step with foot stretches and lifts"
+    },
+    {
+     "name": "Samba",
+     "counts": "1-10",
+     "description": "Basic step with a hopping movement imitating samba rhythms"
+    },
+    {
+     "name": "Belisca",
+     "counts": "1-10",
+     "description": "Specific chula step involving kicking and tapping sequences"
+    }
+   ],
+   "cues": [
+    "Puxa esquerda",
+    "Fecha",
+    "Chuta",
+    "Volta"
+   ],
+   "images": [
+    "Como se fosse dobrar um arame a fim de quebrar"
+   ],
+   "common_mistakes": [
+    "Not stretching the ankle enough, leading to ankle strain",
+    "Losing posture during movement"
+   ],
+   "safety": [
+    "Always stretch your ankles to avoid injury"
+   ],
+   "teacher_style": "The instructor demonstrates steps clearly while breaking down mechanics and posture advice. He frequently engages viewers by reading comments and answering questions during the practice.",
+   "distinctive_method": "Integrating live comments and viewer interaction directly into the middle of a dance instruction segment.",
+   "what_works": [
+    "Clear step-by-step breakdown",
+    "Demonstrations from multiple angles"
+   ],
+   "what_hinders": [
+    "Interuptions to read viewer comments"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "Instructor demonstrating leg stretch and foot tapping on a wooden platform facing forward.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 410,
+     "end_s": 422,
+     "topic": "movement",
+     "observation": "Instructor performing zapateio steps viewed from behind.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "exact floor friction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "cXyXmBxYMRQ",
    "url": "https://www.youtube.com/watch?v=cXyXmBxYMRQ",
@@ -404,6 +495,47 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "qqrKpRFnvLE",
+   "url": "https://www.youtube.com/watch?v=qqrKpRFnvLE",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "indoor hall with wooden floor, seated audience at tables around the perimeter, banners and decorations on the walls",
+    "dancers": "several young men and boys, group performance with solo dancing",
+    "formation_and_space": "dancers stand stationary around a long wooden pole on the floor while one dances around and over it",
+    "posture": "upright torso, slight forward lean, knees flexed during stepping",
+    "footwork": "fast rhythmic stamping, heel-toe clicks, hopping on one foot while the other kicks or extends",
+    "arms_and_hands": "arms move actively, hands on hips, gesturing, or held out for balance",
+    "hips_and_torso": "torso relatively upright, subtle shifts with weight changes",
+    "partnering": "none, solo dancing in the presence of others",
+    "levels_jumps_turns": "low hops, high kicks, jumping over the pole on the floor, slight turns",
+    "costume_and_props": "traditional gaucho attire with baggy trousers, boots, shirts, vests or jackets, neckerchiefs, and a long wooden pole placed on the floor as a prop",
+    "cannot_infer": "exact footwork details during very rapid stamping due to camera angle and video resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 27,
+      "end_s": 32,
+      "what": "dancer rapidly leaps back and forth over the long wooden pole on the floor while performing high kicks and foot stamps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -413,6 +545,6 @@
   "polished": false,
   "file": "episodes/chula-portugal.json"
  },
- "fingerprint": "e141da0b0d91b2d2",
+ "fingerprint": "d5b68fa74442a48a",
  "updated": "2026-12-22"
 }

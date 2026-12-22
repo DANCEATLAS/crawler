@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -34,7 +34,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "The music is defined by a strong backbeat played by the electric guitar on the second and fourth beats of a 4/4 bar.",
+   "value": "Characterized by prominent offbeat guitar stabs or backbeats grounded by driving basslines and drums, accelerating from relaxed reggae grooves to rapid ska, punk, or drum-and-bass drops.",
    "witnesses": [
     "the dance's research"
    ]
@@ -46,7 +46,7 @@
   },
   "meter": {
    "state": "one witness",
-   "value": "4/4",
+   "value": "4/4 with strong offbeat emphasis",
    "witnesses": [
     "the dance's research"
    ]
@@ -62,7 +62,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Prominent backbeat on beats two and four.",
+   "value": "Offbeat skank guitar stabs, heavy basslines, syncopated backbeats, or fast drum-and-bass beat drops",
    "witnesses": [
     "the dance's research"
    ]
@@ -116,7 +116,10 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Electric guitar"
+    "Guitar",
+    "Horns",
+    "Bass guitar",
+    "Drums"
    ],
    "witnesses": [
     "the dance's research"
@@ -124,7 +127,11 @@
    "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Varies by genre from Jamaican vocal chants and reggae to punk vocals and grime MCing",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -138,7 +145,11 @@
  },
  "form": {
   "form": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Varies from traditional verse-chorus ska to drum-and-bass structures with build-ups and beat drops",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "length": {
    "state": "missing"
@@ -197,5 +208,5 @@
   "the_tradition_is_named": "Jamaica, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-22"
 }

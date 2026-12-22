@@ -116,9 +116,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 83 tutorial(s) of the african-diaspora family studied · videos studied: 83
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; bend your knees; rock step; 1-2-3-4; 1 2 3 4 5 6 7 8; un dos tres; triple step; have fun; 1-2-3-4-5-6-7-8; flexin de rodillas; movimiento de cadera; lado lado
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: perna esquerda para trs; vamos l; mais um; bate embaixo para cima
 
 Sources (6): https://en.wikipedia.org/wiki/Maculel%C3%AA_(stick_dance); https://www.wikidata.org/wiki/Q476719; https://pt.wikipedia.org/wiki/Maculelê; https://es.wikipedia.org/wiki/Maculelé; https://fr.wikipedia.org/wiki/Maculelê; https://de.wikipedia.org/wiki/Maculelê

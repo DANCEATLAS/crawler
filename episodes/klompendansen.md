@@ -1,6 +1,6 @@
 # Klompendansen — episode pack
 
-*Status: draft · built 2026-12-21 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; the music & instruments section
 
@@ -72,7 +72,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Tap the toe of the wooden clog against the floor to produce a crisp strike
 NARRATION: Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat
-NARRATION: Count it: .
+NARRATION: Count it: 3-and-step-shuffle / step-step-step-step.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -99,7 +99,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 3-and-step-shuffle / step-step-step-step.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -114,12 +114,14 @@ NARRATION: Drill: Weight shifting from side to side in flat-soled clogs
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate toe taps and heel drops between left and right feet to create continuous percussive meter
 NARRATION: Drill: Single toe touch without shifting body weight
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -138,7 +140,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 3-and-step-shuffle / step-step-step-step.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -167,7 +169,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 3-and-step-shuffle / step-step-step-step.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -181,6 +183,7 @@ NARRATION: Drill: Alternate right toe tap and right heel drop
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate toe taps and heel drops between left and right feet to create continuous percussive meter
@@ -190,6 +193,7 @@ NARRATION: Drill: Alternate left toe tap and left heel drop
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,7 +212,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 3-and-step-shuffle / step-step-step-step.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -237,7 +241,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 3-and-step-shuffle / step-step-step-step.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -251,6 +255,7 @@ NARRATION: Drill: Forward stepping toe-heel sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Toe tap: Striking the forward tip of the wooden clog against the floor to produce an acoustic snap.
@@ -259,6 +264,7 @@ NARRATION: Drill: Rhythm acceleration matching a steady metronome
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,7 +283,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 3-and-step-shuffle / step-step-step-step.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -314,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 455 tutorial(s) of the folk-circle family studied · videos studied: 455
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3-4-5-6-7-8; 1-2-3; 1 2 3 4; 5-6-7-8; un dos tres; hop back; un dos; remate; let's go; putar; adelante atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 3-and-step-shuffle / step-step-step-step
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: heel heel heel heel; step and step and step; forward back forward back; step shuffle step step step step
 
 Sources (2): https://en.wikipedia.org/wiki/Klompendansen; https://www.wikidata.org/wiki/Q25497462

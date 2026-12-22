@@ -1,6 +1,6 @@
 # Bhangra — episode pack
 
-*Status: withheld-chapters · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-22 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -8,7 +8,7 @@
 **Instructor:** A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
 **Say it:** Bhangra, Bhangda, Punjabi folk dance, bhangra dance
 
-## Episode 1 · Meet Bhangra · 8 min
+## Episode 1 · Meet Bhangra · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drum That Made a Harvest Roar
@@ -74,10 +74,14 @@ NARRATION: Bhangra is influence of Luddi: Regional folk dance incorporated into 
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Bhangra is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+NARRATION: Before we go, one step. Vigorous leg kicks
+NARRATION: Leaps and explosive jumps
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Chapter 1 takes it slowly from here.
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore how farmers' field celebrations in Punjab evolved into a global dance phenomenon driven by the syncopated beat of the dhol.
@@ -85,7 +89,229 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — Master the basic posture and shoulder thrusts to a syncopated rhythm. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: Master the basic posture and shoulder thrusts to a syncopated rhythm..
+NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright with slightly bent knees, engaging the core for explosive movement
+NARRATION: Upraised, thrusting arm movements and dynamic shoulder actions
+NARRATION: Active bends and powerful torso twists
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Rhythm pattern: Syncopated swinging rhythmic character with accents on weak beats.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Vigorous leg kicks
+NARRATION: Step 2: Leaps and explosive jumps
+NARRATION: Footwork from the sources: Vigorous kicks, leaps, and dynamic stepping patterns synchronized to drum beats
+NARRATION: Drill: Soft knee bounce maintaining a steady pulse
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Body bends with torso action
+NARRATION: Step 4: Upraised and thrusting arm movements
+NARRATION: Drill: Single shoulder shrugging on the beat
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Arm raise and thrust coordination
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: slouching while doing bhangra
+NARRATION: Teachers of this dance warn against: not keeping knees bent
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Master the basic posture and shoulder thrusts to a syncopated rhythm..
+NARRATION: Bhangra is especially associated with the vernal Vaisakhi harvest festival between April and May, and was historically performed on full moon nights after sowing wheat seeds.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — Integrate vigorous leg kicks and forward bends. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: Integrate vigorous leg kicks and forward bends..
+NARRATION: Level: Development. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright with slightly bent knees, engaging the core for explosive movement
+NARRATION: Upraised, thrusting arm movements and dynamic shoulder actions
+NARRATION: Active bends and powerful torso twists
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Rhythm pattern: Syncopated swinging rhythmic character with accents on weak beats.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Shoulder shrugging and thrusting
+NARRATION: Drill: Controlled low leg extensions
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Vigorous Kicks and Leaps: Explosive leg extensions and high jumps paired with upward arm thrusts
+NARRATION: Shoulder Thrusts: Rhythmic shrugging and thrusting of the shoulders to the beat of the dhol
+NARRATION: Drill: Torso bends paired with arm swings
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: combining shoulder action with stepping
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: slouching while doing bhangra
+NARRATION: Teachers of this dance warn against: not keeping knees bent
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Traditional open circle in village spaces; organized lines or formations on stage
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Integrate vigorous leg kicks and forward bends..
+NARRATION: Key figures include the Deepak family of Sunam (Manohar, Avtar, and Gurbachan) and dhol player Bhana Ram Sunami, who pioneered staged bhangra in the 1950s, as well as freestyle skater Janvi Jindal, who innovated 'Bhangra on Skates'.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — Execute high-energy leaps and vocal refrains. · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: Execute high-energy leaps and vocal refrains..
+NARRATION: Level: Performance. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+NARRATION: Upright with slightly bent knees, engaging the core for explosive movement
+NARRATION: Upraised, thrusting arm movements and dynamic shoulder actions
+NARRATION: Active bends and powerful torso twists
+ON SCREEN: Instructor front then side view; freeze-frame on validated posture
+MUSIC: silence
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Rhythm pattern: Syncopated swinging rhythmic character with accents on weak beats.
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Step 1: Upraised and thrusting arm movements
+NARRATION: Step 2: Shoulder shrugging and thrusting
+NARRATION: Drill: Small explosive jumps in place
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Vigorous Kicks and Leaps: Explosive leg extensions and high jumps paired with upward arm thrusts
+NARRATION: Shoulder Thrusts: Rhythmic shrugging and thrusting of the shoulders to the beat of the dhol
+NARRATION: Drill: Adding shouted refrains of Bale-Bale
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Full circle choreography drill
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: slouching while doing bhangra
+NARRATION: Teachers of this dance warn against: not keeping knees bent
+ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
+MUSIC: silence
+OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Traditional open circle in village spaces; organized lines or formations on stage
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: Execute high-energy leaps and vocal refrains..
+NARRATION: Bhangra traces its roots to Punjabi agricultural celebrations and martial practices linked to dances like the bagha, and has heavily influenced modern global popular music and hip-hop fusions.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -97,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear colorful attire including a lungi, kurta, waistcoat, and turban. Traditionally performed in open village spaces, the dance later transitioned to college stages, cultural shows, and international competition arenas.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'pTHfk-HRr7k', 'checked_by_vision_model': True, 'title': None}
