@@ -158,22 +158,24 @@ class Films(unittest.TestCase):
         ids = {"les-1": {"lesson": True, "ready": True}, "les-closed": {"lesson": True, "ready": False}, "hero-gone": {"lesson": False, "ready": False}}
         store, rep = {"left-the-door": {"read_on": "2026-11-30", "there": True}}, Rep()
         films.check(store, ids, ask, "2026-12-02", rep)
-        self.assertEqual(asked, [("videos", "les-1,hero-gone,les-closed"), ("commentThreads", "les-1"), ("commentThreads", "les-closed")])       # a ready dance's films first
+        self.assertEqual(asked, [("videos", "les-1,hero-gone,les-closed")])       # the films' own facts in one question; no comment is asked for (closed on 22 December 2026, pipeline/closed.py)
         self.assertEqual(store["hero-gone"], {"read_on": "2026-12-02", "rules": films.RULES, "there": False, "gone_since": "2026-12-02"})
         self.assertEqual((store["les-1"]["published"], store["les-1"]["seconds"], store["les-1"]["embeddable"], len(store["les-1"]["chapters"])), ("2019-05-02", 300, True, 4))
-        self.assertEqual((store["les-1"]["comments"], store["les-1"]["clicked"], store["les-1"]["moments"]), (2, 2, [{"s": 45, "n": 2, "stuck": 0, "clicked": 2}]))
-        self.assertEqual(store["les-closed"]["comments"], "closed")
+        for film in ("les-1", "les-closed"):
+            for key in ("comments", "clicked", "stuck", "moments", "comments_read_on"):
+                self.assertNotIn(key, store[film])
+        self.assertEqual(rep.counters["lessons_whose_comments_wait_unread"], 2)
         self.assertNotIn("left-the-door", store)
         self.assertEqual((rep.counters["gone_and_still_in_the_door"], rep.counters["three_years_old_or_more"], rep.counters["with_chapters"]), (1, 2, 2))
         self.assertNotIn("Finally", json.dumps(store))                               # no comment is kept
         films.check(store, ids, ask, "2026-12-10", Rep())
-        self.assertEqual(len(asked), 3)
+        self.assertEqual(len(asked), 1)
         films.check(store, ids, ask, "2026-12-23", Rep())
-        self.assertEqual(len(asked), 6)
+        self.assertEqual(len(asked), 2)
         self.assertEqual(store["hero-gone"]["gone_since"], "2026-12-02")
-        store["les-1"]["rules"] = store["les-1"]["comments_rules"] = films.RULES - 1                              # read under older words: read again
+        store["les-1"]["rules"] = films.RULES - 1                                                                 # read under older words: read again
         films.check(store, ids, ask, "2026-12-24", Rep())
-        self.assertEqual(asked[6:], [("videos", "les-1"), ("commentThreads", "les-1")])
+        self.assertEqual(asked[2:], [("videos", "les-1")])
 
     def test_a_hero_that_is_gone_goes_to_the_front_of_the_hero_check_once(self):
         from . import hero_qc

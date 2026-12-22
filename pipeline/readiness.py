@@ -24,8 +24,9 @@ import os
 from collections import Counter
 from .research import _said, _said_not, has_count_sequence
 from .footage import confirmed as footage_confirmed, licensed as footage_licensed
+from .restriction import HELD
 
-STANDARD = "AR-1"
+STANDARD = "AR-2"   # 22 December 2026: the writer's steps count only where the profile describes the footwork; ready needs a lesson watched (see evaluate)
 ITEMS = (("published", "passed every quality gate and the independent judge"),
          ("story", "origins, meaning and occasions, dress and setting — written from sources"),
          ("status", "known to be living, revived or historical"),
@@ -39,7 +40,7 @@ ITEMS = (("published", "passed every quality gate and the independent judge"),
          ("lesson_plan", "ordered basic steps or a lesson ladder"),
          ("mistakes", "what to avoid: common mistakes or safety"),
          ("hero_video", "a hero video that passed the vision check"),
-         ("study_video", "a lesson or performance the machine studied, with timestamps"),
+         ("study_video", "a lesson the machine studied, with timestamps"),
          ("picture", "a licensed picture or licensed footage"))
 LABEL = dict(ITEMS)
 TEACHING = ("footwork_counts", "posture", "arms", "formation", "signature_moves", "lesson_plan", "mistakes", "study_video")
@@ -89,6 +90,14 @@ def evaluate(style, rec, qc, lessons=(), shows=()):
         and (_said(secs.get("costume_and_setting")) or any(_said(s.get("costume_and_props")) for s in S)))
     put("status", p.get("tradition_status") in ("living", "revived", "historical"))
     steps = [str(s) for s in (teach.get("basic_steps") or []) if len(str(s).strip()) >= 12 and not _said_not(str(s))]
+    # 22 December 2026 (AR-2). The writer's list of steps and its ladder of lessons count only when the profile's own
+    # movement section describes the footwork. A second reader found 203 profiles that list "basic steps" while that
+    # section says "not described in sources": the list is the writer filling a gap, and it filled the lesson-plan item
+    # of 25 dances counted as ready. Where the sources are silent, only a lesson that was watched fills these items.
+    silent = _said_not(mv.get("footwork"))
+    ladder = [] if silent else (eb.get("lesson_ladder") or [])
+    if silent:
+        steps = []
     # From a lesson: two or more steps with the counts the teacher gave. Or one: a lesson of a dance that is one step
     # teaches no second, and that one counts when two different readers of the video named the same moment, the same
     # count and the same feet (pipeline/pedagogy.py, the steps question, agreement "one_step"; 30 November 2026).
@@ -106,17 +115,23 @@ def evaluate(style, rec, qc, lessons=(), shows=()):
     heard = any((s.get("music_heard") or {}).get("instruments") for s in S)
     put("sound", bool(mp.get("instruments")) and (_said(mp.get("sound_description")) or _said(mp.get("rhythm_pattern"))),
         performance=(bool(mp.get("instruments")) or heard) and (_said(mp.get("sound_description")) or _said(mp.get("rhythm_pattern")) or heard))
-    put("lesson_plan", len(steps) >= 3 or len(eb.get("lesson_ladder") or []) >= 3,
+    put("lesson_plan", len(steps) >= 3 or len(ladder) >= 3,
         lesson=any(len(x.get("lesson_structure") or []) >= 3 and len(x.get("steps_taught") or []) >= 2 for x in L))
     put("mistakes", _said(mv.get("what_to_avoid")), lesson=any((x.get("common_mistakes") or x.get("safety")) for x in L))
     put("hero_video", (style.get("hero_qc") or {}).get("verdict") == "pass")
-    put("study_video", False, lesson=bool(L), performance=bool(S))
+    # AR-2: "video to learn from" (the owner's definition, 16 November) is a lesson. A performance shows the dance and
+    # fills posture, arms, formation and sound above; it does not show how the dance is taught, and six dances stood as
+    # ready with no lesson watched at all.
+    put("study_video", False, lesson=bool(L))
     put("picture", bool(rec.get("images") or rec.get("footage") or style.get("images")))
     # Teaching is withheld when the writer, reading the sources, called the dance sacred or restricted, or the original
     # catalogue marked it so, or a reading of the profile found a restriction in its own words (pipeline/restriction.py:
     # the judging stage writes that into its index). A bare keyword hit ("ceremony" in a page about court ballet) is not
     # a restriction: it is recorded as ritual_context so the lesson carries the cultural note and a reviewer looks first.
-    sacred = bool(p.get("is_sacred") or (style.get("_is_sacred") and style.get("origin") != "pipeline") or qc.get("restriction") == "restricted")
+    # 22 December 2026: or the catalogue holds the entry back (the field the build writes on it): it is marked and not
+    # yet read, it is filed under ritual and sacred, or another entry of the same dance is withheld. One dance, one ruling.
+    sacred = bool(p.get("is_sacred") or (style.get("_is_sacred") and style.get("origin") != "pipeline") or qc.get("restriction") == "restricted"
+                  or style.get(HELD))
     ritual = bool(rec.get("sacred_cue_flag")) and not sacred
     need = STORY if sacred else tuple(k for k, _ in ITEMS)
     missing = [k for k in need if not got.get(k)]
@@ -127,6 +142,8 @@ def evaluate(style, rec, qc, lessons=(), shows=()):
     else:
         state = "active_ready" if not missing else "building"
     out = {"have": len(need) - len(missing), "of": len(need), "missing": missing, "via": via, "state": state}
+    if sacred and isinstance(style.get(HELD), dict) and style[HELD].get("why") != "own":
+        out["withheld_because"] = style[HELD]["why"]       # not the dance's own mark: unread, family or same_dance (pipeline/restriction.py)
     if ritual:
         out["ritual_context"] = True
     return out

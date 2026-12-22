@@ -59,11 +59,36 @@ class TheWindow(unittest.TestCase):
 class SideBySide(unittest.TestCase):
     def test_two_readings_agree_count_by_count_and_a_mirrored_reading_is_seen_as_such(self):
         one, two = reading("left", "right", "left", "cannot tell"), reading("left", "right", "right", "left")
-        self.assertEqual(W.agree(one, two), {"counts": [4, 4], "compared": 3, "same_foot": 2, "mirrored": 1, "where_compared": 4, "same_where": 4})
+        self.assertEqual(W.agree(one, two), {"counts": [4, 4], "set_side_by_side": 4, "compared": 3, "same_foot": 2, "mirrored": 1, "where_compared": 4, "same_where": 4})
         flipped = reading("right", "left", "right")
         got = W.agree(reading("left", "right", "left"), flipped)
         self.assertEqual((got["same_foot"], got["mirrored"]), (0, 3))
         self.assertEqual(W.agree(None, one)["compared"], 0)
+
+    def test_a_count_is_set_beside_the_same_count_and_not_beside_the_same_place(self):
+        # the second reader began one count later and wrote the "and": by place every row would be one off
+        count = lambda n, foot, where="forward": {"count": n, "foot": foot, "does": "steps", "where": where, "weight": "yes"}
+        one = {"counts": [count("1", "left"), count("2", "right"), count("3", "left"), count("4", "right")]}
+        two = {"counts": [count("2", "right"), count("and", "left"), count("3", "left"), count("4.", "right"), count("5", "left")]}
+        got = W.agree(one, two)
+        self.assertEqual((got["set_side_by_side"], got["compared"], got["same_foot"]), (3, 3, 3))
+        self.assertEqual(W.agree(two, one)["same_foot"], 3)                     # the same whichever reading comes first
+
+    def test_a_count_named_twice_is_compared_by_its_turn(self):
+        count = lambda n, foot: {"count": n, "foot": foot, "does": "steps", "where": "forward", "weight": "yes"}
+        one = {"counts": [count("1", "left"), count("2", "right"), count("1", "right"), count("2", "left")]}
+        two = {"counts": [count("1", "left"), count("2", "right"), count("1", "left"), count("2", "left")]}
+        got = W.agree(one, two)
+        self.assertEqual((got["set_side_by_side"], got["same_foot"]), (4, 3))
+
+    def test_the_count_a_reader_named_in_one_spelling(self):
+        self.assertEqual([W.label({"count": c}) for c in ("1", " 2 ", "and", "&", "4 and", "3+", "count 5", "", None, "one")], ["1", "2", "&", "&", "4&", "3&", "5", "", "", ""])
+        self.assertEqual(W.label(None), "")
+
+    def test_readings_that_name_no_count_are_compared_by_place(self):
+        count = lambda foot: {"count": "", "foot": foot, "does": "steps", "where": "forward", "weight": "yes"}
+        got = W.agree({"counts": [count("left"), count("right")]}, {"counts": [count("left"), count("left")]})
+        self.assertEqual((got["set_side_by_side"], got["same_foot"]), (2, 1))
 
     def test_the_sum_counts_only_windows_that_two_readers_read_both_ways(self):
         whole = {"readings": {"far": {"a": reading("cannot tell", "left"), "b": reading("right", "left")}, "close": {"a": reading("left", "right"), "b": reading("left", "right")}}}

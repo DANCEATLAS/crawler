@@ -18,6 +18,7 @@ pipeline_state/deepwatch_trial.json. A reader is not given the dance's name. Not
 reader wrote is a candidate that nobody has checked against the screen.
 """
 import os
+import re
 import time
 
 from .common import Report, jload, jsave, today
@@ -82,13 +83,36 @@ def told(reading):
 MIRROR = {"left": "right", "right": "left"}
 
 
+def label(c):
+    """The count a reader named, in one spelling: "1", "2", "&", "4&". Empty when it named none."""
+    word = str((c or {}).get("count") or "").strip().lower().replace("and", "&").replace("+", "&")
+    return re.sub(r"[^0-9&]", "", word)
+
+
+def by_label(counts):
+    """A reading's counts by the count each was given; a count named twice (two bars written out) is kept by its turn."""
+    turn, out = {}, {}
+    for c in counts:
+        k = label(c)
+        if k:
+            out[(k, turn.get(k, 0))] = c
+            turn[k] = turn.get(k, 0) + 1
+    return out
+
+
 def agree(one, two):
-    """Two readings of one window set side by side, count by count in the order written.
-    compared: counts on which both name a foot. same_foot, same_where: of those. mirrored: same_foot if one reader's left is the other's right
-    throughout, which is what a dancer facing the camera does to a reader that forgets whose left is meant."""
+    """Two readings of one window set side by side by the count each reader named: "3" beside "3", whatever place it has
+    in the list. Until 22 December 2026 they were set side by side by their place, so a reader that began one count later,
+    or wrote the "and" between two counts, was compared one row off for the rest of the window; the first trial, counted
+    that way, said the two readers agreed on the foot on 6 of 16 counts at one frame a second where they agreed on 9.
+    A reading that names no count at all is compared by place, as before.
+    compared: counts on which both name a foot. same_foot, same_where: of those. mirrored: same_foot if one reader's left
+    is the other's right throughout, which is what a dancer facing the camera does to a reader that forgets whose left is meant."""
     a, b = (one or {}).get("counts") or [], (two or {}).get("counts") or []
-    out = {"counts": [len(a), len(b)], "compared": 0, "same_foot": 0, "mirrored": 0, "where_compared": 0, "same_where": 0}
-    for x, y in zip(a, b):
+    la, lb = by_label(a), by_label(b)
+    pairs = [(la[k], lb[k]) for k in la if k in lb] if la and lb else list(zip(a, b))
+    out = {"counts": [len(a), len(b)], "set_side_by_side": len(pairs), "compared": 0, "same_foot": 0, "mirrored": 0, "where_compared": 0, "same_where": 0}
+    for x, y in pairs:
         if x["foot"] != NOT_TOLD and y["foot"] != NOT_TOLD:
             out["compared"] += 1
             out["same_foot"] += x["foot"] == y["foot"]
@@ -97,7 +121,6 @@ def agree(one, two):
             out["where_compared"] += 1
             out["same_where"] += x["where"] == y["where"]
     return out
-
 
 def summary(windows):
     """What the trial shows, added up over the windows that two readers read both ways."""

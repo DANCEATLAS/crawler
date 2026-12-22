@@ -69,7 +69,7 @@ def music_cleared(track, today):
             and all((track.get("uses") or {}).get(k) is True for k in MUSIC_USES))
 
 
-def build_profile(kind, slug, entry, research, videos, supplement, approvals, today, discovered_questions=None):
+def build_profile(kind, slug, entry, research, videos, supplement, approvals, today, discovered_questions=None, ruling=None):
     profile = research.get("profile") or {}
     material = {"entry": entry, "research": research, "videos": videos, "supplement": supplement}
     open_questions = RR.questions(profile.get("activation_questions"), allowed_sources=set(research.get("sources") or []))
@@ -114,6 +114,11 @@ def build_profile(kind, slug, entry, research, videos, supplement, approvals, to
         gaps[question["domain"]].append("Investigate: " + question["question"] + " Evidence needed: " + question["next_evidence"])
     restricted = bool(profile.get("is_sacred") or entry.get("is_sacred") or research.get("sacred_cue_flag")
                       or supplement.get("teaching_withheld"))
+    if ruling is not None:
+        # One ruling for the whole atlas (22 December 2026, pipeline/restriction.py). This file had a rule of its own (the
+        # bare keyword mark) and said "withheld" of 754 dances on the day the open door said it of 348: two public files,
+        # two answers to one question. For an Atlas entry the answer is now the door's, given by the same function.
+        restricted = bool(ruling) or bool(supplement.get("teaching_withheld"))
     # Research and contextual appreciation continue; a flag cannot override the
     # existing sacred/restricted-teaching policy.
     if restricted:
@@ -149,6 +154,8 @@ def run(root=".", today=None):
     registry = RR.read(root / "pipeline_state/readiness_findings.json", {})
     findings = RR.open_findings(registry, today)
     question_counts = Counter()
+    from . import restriction
+    line = read(root / "pipeline_state/active_ready.json").get("profiles") or {}     # the starting line's states: this stage runs after it
     by_slug = defaultdict(list)
     for path in sorted((root / "pedagogy/videos").glob("*.json")):
         rec = read(path)
@@ -168,7 +175,8 @@ def run(root=".", today=None):
             research = read(root / "research_results" / (slug + ".json")) if kind == "atlas" else supplement.get("research", {})
             videos = by_slug.get(slug, []) if kind == "atlas" else supplement.get("videos", [])
             dossier = build_profile(kind, slug, entry, research, videos, supplement, approvals.get(pid, []), today,
-                                    RR.for_profile(findings, pid))
+                                    RR.for_profile(findings, pid),
+                                    ruling=restriction.withheld(entry, (line.get(slug) or {}).get("state")) if kind == "atlas" else None)
             question_counts.update(q["domain"] for q in dossier["open_questions"])
             path = "active_profiles/" + kind + "/" + slug + ".json"
             written += write_changed(root / path, dossier)

@@ -21,6 +21,51 @@ from .taxonomy import COUNTRIES_N
 JUDGE = """You classify catalogue entries for an encyclopedia of dance traditions. For each entry decide whether it is a DANCE TRADITION OR STYLE (a named way of dancing practised by people: folk, social, ritual, classical, street, partner, stage genres and specific named dances) — as opposed to a country, a place, a TV show, a company or troupe, a person, a song, a festival, an instrument, a music genre with no dance of its own, or a generic category page.
 Return JSON: {"results": [{"slug": str, "is_dance": bool, "category": "dance|country|place|tv_show|group_or_company|person|song_or_album|festival|instrument|music_genre_only|category_page|other", "confidence": 0-1, "note": "<=15 words"}]}"""
 
+def twins(styles):
+    """slug -> the mark of its group, for every entry that stands in the list more than once, by the rule this audit
+    merges by: a shared Wikidata item with names at least half alike, a shared article with names three quarters alike,
+    or one name. The audit itself looks at the bundled catalogue only, so a dance the pipeline found a second time was
+    never compared with its first entry: on 22 December 2026 the published list held 1,857 entries and 1,637 dances.
+    This function is the same rule over any list; the open door uses it to count a dance once (pipeline/door.py).
+    Stricter than restriction.one_dance on purpose: here two entries must be the same dance, there it is enough that
+    they may be."""
+    parent = {s: s for s in styles}
+
+    def top(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def join(a, b):
+        a, b = top(a), top(b)
+        if a != b:
+            parent[max(a, b)] = min(a, b)
+
+    for key, alike in (("wikidata_qid", 0.5), ("wikipedia_url", 0.75)):
+        groups = defaultdict(list)
+        for slug in sorted(styles):
+            v = str((styles[slug] or {}).get(key) or "").strip().rstrip("/").lower()
+            if v:
+                groups[v].append(slug)
+        for slugs in groups.values():
+            for i, a in enumerate(slugs):
+                for b in slugs[i + 1:]:
+                    if similarity((styles[a] or {}).get("name") or a, (styles[b] or {}).get("name") or b) >= alike:
+                        join(a, b)
+    names = defaultdict(list)
+    for slug in sorted(styles):
+        names[norm((styles[slug] or {}).get("name"))].append(slug)
+    for n, slugs in names.items():
+        if n:
+            for b in slugs[1:]:
+                join(slugs[0], b)
+    size = defaultdict(int)
+    for s in styles:
+        size[top(s)] += 1
+    return {s: top(s) for s in styles if size[top(s)] > 1}
+
+
 def deterministic(styles, research):
     decisions = {}
     def mark(slug, decision, reason, into=None):

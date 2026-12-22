@@ -23,6 +23,7 @@ from collections import Counter
 from .common import norm, now_iso
 from .purpose import PURPOSE
 from .readiness import LABEL, STANDARD, _by_slug, _given, _load
+from . import closed, restriction
 from .taxonomy import COUNTRIES_N, FAMILIES, ISO_TO_REGION, REGIONS
 
 BASE = "https://raw.githubusercontent.com/DANCEATLAS/crawler/main/public/catalog/"
@@ -37,13 +38,15 @@ RENAMED = {"how_is_danced": "how_it_is_danced"}                    # a key the w
 NOTE = "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json."
 RULES = [
     "Everything here was gathered and written by a machine from public sources and checked against them: quotes, links, timestamps. It has not been reviewed by a person, cleared for rights or tested on learners. Say so when you use it.",
-    "A dance with teaching_withheld is sacred or restricted. Tell its story with care. Never teach it, and never rebuild its steps from other sources.",
+    "A dance with teaching_withheld is sacred or restricted, or is held back until that has been read: the field says which (its own mark, an entry of the same dance that is withheld, the family it is filed under, a mark nobody has read yet). Tell its story with care. Never teach it, and never rebuild its steps from other sources. One dance has one ruling: when one entry of it is withheld, all are.",
+    "An entry with same_as repeats a dance the list already holds under another entry: read the entry it names, and count the dance once (index.json, counted_once).",
     "Never invent steps, counts, origins, credits or rankings. What is missing is missing: readiness.missing names it.",
     "What a machine saw in a video is a candidate, not a verified fact (verification: model_candidate). A performance never supplies counts.",
     "Teach from bdf_teaching_system.json: dna is the default behaviour, adjustments and mentor.feelings answer a difficulty or a feeling, learner_model is what to keep in mind about one person. It is evidence, not a verdict. mentor_brief.json holds the same in a few thousand words, sized to sit beside one dance in a conversation.",
     "Atlas (traditions) and Viral (challenges and dance culture) are separate collections.",
     "Videos, pictures and music are linked, never copied. A link is not a licence to reuse.",
-    "The state active_ready means the machine has gathered everything a teaching service needs for that dance. Activation still needs human review, music rights and platform tests (ACTIVE_PROFILE_STANDARD.md).",
+    "The state active_ready means the machine has gathered everything a teaching service needs for that dance, a lesson it watched among it. Activation still needs human review, music rights and platform tests (ACTIVE_PROFILE_STANDARD.md).",
+    "No file here carries a sentence a learner wrote, a telephone number or an address from a film's title, or a score made of likes and views. Where a profile's own sources do not describe the footwork, no list of steps is shown for it (teaching.steps_not_shown).",
 ]
 FILES = (("manifest.json", "da_manifest_v1", "where to start: every file, its contract and the standing rules"),
          ("index.json", "da_index_v1", "every dance in a few fields, with the address and fingerprint of its own file"),
@@ -81,7 +84,8 @@ SECTIONS = {"card": "identity and the short story: names, places, era, family, h
             "lessons": "lessons the machine studied: parts with their time, steps with counts, cues, common mistakes, what works",
             "performances": "what the machine saw in the dance's own performance video",
             "episodes": "the state of the draft scripts and where they are",
-            "teaching_withheld": "present on a sacred or restricted dance: why nothing is taught"}
+            "teaching_withheld": "present on a sacred or restricted dance: why nothing is taught",
+            "same_as": "present when this entry is a second entry of a dance the atlas already holds: the entry to read instead"}
 PREFIXES = ("the ", "republic of ", "kingdom of ", "state of ", "federal republic of ", "people s republic of ")
 ONE_COUNTRY_WITH_AND = {norm(x) for x in ("Antigua and Barbuda", "Bosnia and Herzegovina", "Saint Kitts and Nevis", "Saint Vincent and the Grenadines",
                                           "Sao Tome and Principe", "Trinidad and Tobago")}
@@ -112,12 +116,9 @@ def _sacred(style, ready):
     """Is teaching withheld? The readiness measure decides for a dance the writer has researched and the gates passed:
     it read the sources, and a bare keyword such as "ceremony" is ritual context, not a restriction (LEDGER rule 3).
     Until then the catalogue's broader flags decide, on the careful side."""
-    state = (ready or {}).get("state")
-    if state in WITHHELD_STATES:
-        return True
-    if state in ("active_ready", "building"):
-        return False
-    return bool(style.get("is_sacred") or style.get("_is_sacred"))
+    # 22 December 2026: one function for every published file (pipeline/restriction.py). It adds what this one lacked:
+    # an entry the catalogue holds back is withheld whatever the measure says of it.
+    return restriction.withheld(style, (ready or {}).get("state"))
 
 
 def _full(d):
@@ -173,7 +174,7 @@ def lesson(rec):
                                 "t": s.get("t"), "seconds": _secs(s.get("t")) if s.get("t") else None}))
     parts = [_full({"t": p.get("t"), "seconds": _secs(p.get("t")), "segment": p.get("segment"), "note": p.get("note")})
              for p in e.get("lesson_structure") or [] if isinstance(p, dict)]
-    return _full({"youtube_id": rec.get("youtube_id"), "url": rec.get("url"), "title": rec.get("title"), "channel": rec.get("channel"),
+    return _full({"youtube_id": rec.get("youtube_id"), "url": rec.get("url"), "title": closed.no_contact(rec.get("title")), "channel": closed.no_contact(rec.get("channel")),
                   "analysed_on": str(rec.get("analysed_at") or "")[:10], "level": e.get("level"), "language": e.get("language"),
                   "counting_scheme": e.get("counting_scheme") if _given(e.get("counting_scheme")) else None,
                   "parts": parts, "steps": steps, "cues": _said(e.get("cues")), "images": _said(e.get("metaphors")),
@@ -213,14 +214,43 @@ def light(style, ready, lessons):
     return e
 
 
-def dance(slug, style, deep, ready, lessons, shows, pack):
+ORDER_OF_STATES = ("active_ready", "building", "story_ready_teaching_withheld", "teaching_withheld", "not_published", "listed")
+
+
+def counted_once(styles, ready, lessons):
+    """{slug: the entry to read instead}, for every entry that repeats a dance the list already holds (22 December 2026).
+    The rule is the audit's own (pipeline/audit.py, twins). Of the entries of one dance the one kept is the one furthest
+    along: its state first, then the lessons watched, then the shorter slug. Nothing is merged here and no entry is
+    removed: the list says which entries are one dance, and counts the dance once."""
+    from .audit import twins
+    groups = {}
+    for slug, mark in twins(styles).items():
+        groups.setdefault(mark, []).append(slug)
+    rank = lambda s: (ORDER_OF_STATES.index((ready.get(s) or {}).get("state") or "listed") if ((ready.get(s) or {}).get("state") or "listed") in ORDER_OF_STATES else len(ORDER_OF_STATES),
+                      -len(lessons.get(s) or ()), len(s), s)
+    out = {}
+    for group in groups.values():
+        keep = min(group, key=rank)
+        out.update({s: keep for s in group if s != keep})
+    return out
+
+
+def dance(slug, style, deep, ready, lessons, shows, pack, names=None, same_as=None):
     """Everything about one dance. No clock inside: the content alone decides whether the file changes."""
     sacred = _sacred(style, ready)
     out = {"contract": "da_dance_v1", "slug": slug, "name": style.get("name") or slug, "state": (ready or {}).get("state") or "listed", "note": NOTE}
+    if same_as:
+        out["same_as"] = same_as
     cs = places(style.get("country"), style.get("country_code"))
     if cs:
         out["countries"] = cs
     card = _full(style)
+    # the last gate before the open files (22 December 2026, pipeline/closed.py): nothing counted or copied from comments
+    # beside a lesson, no score on a film, no telephone number or address for mail in a title, whatever the build left
+    if isinstance(card.get("tutorials"), list):
+        card["tutorials"] = [closed.card_lesson(l) for l in card["tutorials"]]
+    if isinstance(card.get("video_stack"), list):
+        card["video_stack"] = [closed.film(v) for v in card["video_stack"]]
     if sacred:
         card.pop("tutorials", None)
         if isinstance(card.get("video_stack"), list):      # the hero passed the vision check as a performance and stays
@@ -240,7 +270,9 @@ def dance(slug, style, deep, ready, lessons, shows, pack):
                                   "missing": [{"key": k, "label": LABEL.get(k, k)} for k in ready.get("missing") or []],
                                   "via": ready.get("via"), "ritual_context": bool(ready.get("ritual_context")) or None})
     if sacred:
-        out["teaching_withheld"] = str(style.get("sacred_note") or "").strip() or "Sacred or restricted: the story is told, the dance is not taught."
+        hold = style.get(restriction.HELD) if isinstance(style.get(restriction.HELD), dict) else {}
+        # the dance's own note when it has one; when it is held for another reason, the reason is said (22 December 2026)
+        out["teaching_withheld"] = (str(style.get("sacred_note") or "").strip() if hold.get("why", "own") == "own" else "") or restriction.note(hold or {"why": "own"}, names)
     else:
         if lessons:
             out["lessons"] = [lesson(x) for x in sorted(lessons, key=lambda x: str(x.get("youtube_id")))]
@@ -566,22 +598,39 @@ def run(root=".", today=None):
     packs = (_load(C("episodes.json"), {}) or {}).get("packs") or {}
     lessons, shows = _by_slug(P("pedagogy", "videos")), _by_slug(P("pedagogy", "performances"))
     index, written, names = {}, 0, {}
+    kept = Counter()                                                          # what the open files must not hold, counted in what was written
+    every_name = {s: (styles[s] or {}).get("name") or s for s in styles}     # a withheld dance's note may name another entry
+    again = counted_once({s: styles[s] for s in styles if s not in retired}, ready, lessons)       # entries that repeat a dance the list already holds
     for slug in sorted(styles):
         if slug in retired:
             continue
         st = styles[slug]
         names[slug] = st.get("name") or slug
-        doc = dance(slug, st, deep.get(slug), ready.get(slug), lessons.get(slug), shows.get(slug), packs.get(slug))
+        doc = dance(slug, st, deep.get(slug), ready.get(slug), lessons.get(slug), shows.get(slug), packs.get(slug), every_name, again.get(slug))
+        kept.update(closed.found(doc))
         fp, updated, new = write_dance(C("d", slug + ".json"), doc, today)
         written += new
         index[slug] = dict(light(st, ready.get(slug), lessons.get(slug)), fp=fp, updated=updated)
+        if slug in again:
+            index[slug]["same_as"] = again[slug]
     removed = 0
     for f in glob.glob(C("d", "*.json")):
         if os.path.basename(f)[:-5] not in index:
             os.remove(f)
             removed += 1
     states = Counter(e["state"] for e in index.values())
-    _save_index(C("index.json"), {"contract": "da_index_v1", "generated_at": gen, "count": len(index), "states": dict(sorted(states.items())), "file": "d/{slug}.json", **facets(index)},
+    # The night looks at what it has just published (22 December 2026): no dance withheld under one entry and open under
+    # another, nothing filed under ritual and sacred left open. Counted on the list itself, whatever the stages before did.
+    readings = _load(P("pipeline_state", restriction.STATE), {}) or {}
+    seen = restriction.contradictions({s: {"state": e["state"], "is_sacred": e.get("is_sacred"), "family": styles[s].get("family"),
+                                           "wikidata_qid": styles[s].get("wikidata_qid"), "name": styles[s].get("name")} for s, e in index.items()},
+                                      freed={s for s in index if restriction.person_says(readings.get(s)) == "open"})
+    once = Counter(e["state"] for e in index.values() if not e.get("same_as"))
+    _save_index(C("index.json"), {"contract": "da_index_v1", "generated_at": gen, "count": len(index), "states": dict(sorted(states.items())),
+                                  "counted_once": {"what_this_is": "The list holds some dances under two or three entries (the same Wikidata item or article with a like name, or one name). "
+                                                             "An entry that repeats a dance carries same_as; counted without them, the list holds this many dances.",
+                                                   "dances": len(index) - len(again), "entries_that_repeat_a_dance": len(again), "states": dict(sorted(once.items()))},
+                                  "file": "d/{slug}.json", **facets(index)},
                 index, {k: retired[k] for k in sorted(retired)})
     owner = (_load(P("pipeline_state", "vision_status.json"), {}) or {}).get("owner_action")
     _save(C("machine.json"), machine(_load(P("pipeline_state", "runs.json"), []), _load(P("pipeline_state", "active_ready_history.json"), []), state, names, owner, gen,
@@ -610,12 +659,26 @@ def run(root=".", today=None):
                                "base": BASE, "rules": RULES, "files": files,
                                "dance_file": {"pattern": "d/{slug}.json", "contract": "da_dance_v1", "count": len(index), "bytes": d_bytes, "sections": SECTIONS,
                                               "changes": "A dance file carries no clock. Compare the fingerprint in index.json (fp) with the one you kept and fetch only what moved."},
-                               "counts": dict(state.get("counts") or {}, in_the_door=len(index)),
+                               "counts": dict(state.get("counts") or {}, in_the_door=len(index), dances_counted_once=len(index) - len(again),
+                                              active_ready_counted_once=once.get("active_ready", 0)),
                                "teaching": _full({"file": "bdf_teaching_system.json", "how_to_use": teaching.get("how_to_use")}),
                                "whole_library": {"bytes_behind_this_door": total + d_bytes,
                                                  "copy": "A dated copy of the whole repository is published every month: https://github.com/DANCEATLAS/crawler/releases",
                                                  "note": "Small enough to keep on a phone or to load into an agent that works without a connection."},
                                "read_more": {"vision": "https://github.com/DANCEATLAS/crawler/blob/main/PRODUCT_VISION.md", "state": "https://github.com/DANCEATLAS/crawler/blob/main/LEDGER.md",
                                              "starting_line": "https://github.com/DANCEATLAS/crawler/blob/main/ACTIVE_READY.md"}})
-    return {"counters": {"dances": len(index), "written": written, "removed": removed, "bytes": d_bytes, "viral": (chart or {}).get("count", 0), "research_topics": ((shelf or {}).get("counts") or {}).get("topics", 0),
-                         **{"state_" + k: v for k, v in states.items()}}}
+    out = {"counters": {"dances": len(index), "written": written, "removed": removed, "bytes": d_bytes, "viral": (chart or {}).get("count", 0), "research_topics": ((shelf or {}).get("counts") or {}).get("topics", 0),
+                        "teaching_withheld": sum(1 for e in index.values() if e.get("is_sacred")),
+                        "dances_counted_once": len(index) - len(again), "entries_that_repeat_a_dance": len(again), "ready_counted_once": once.get("active_ready", 0),
+                        "one_dance_two_rulings": len(seen["one_dance_two_rulings"]), "ritual_and_sacred_not_withheld": len(seen["ritual_and_sacred_not_withheld"]),
+                        "titles_with_a_contact": kept["contact"], "rows_with_something_from_comments": kept["learners"], "films_with_a_score": kept["scores"],
+                        **{"state_" + k: v for k, v in states.items()}}}
+    if seen["one_dance_two_rulings"] or seen["ritual_and_sacred_not_withheld"]:
+        # everything is written; the run is marked failed so that it is seen (run "build" before "door": the build writes the ruling on each entry)
+        out["error"] = ("the rule about sacred dances does not hold in what was published: one dance with two rulings "
+                        + json.dumps(seen["one_dance_two_rulings"][:5]) + "; ritual and sacred, not withheld " + json.dumps(seen["ritual_and_sacred_not_withheld"][:8]))
+    if kept["contact"] or kept["learners"] or kept["scores"]:
+        out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
+            f"the open files hold what they must not: {kept['contact']} titles with a telephone number or an address, "
+            f"{kept['learners']} rows with something counted or copied from comments, {kept['scores']} films with a score")
+    return out

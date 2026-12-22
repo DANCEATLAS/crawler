@@ -136,7 +136,7 @@ class ReadinessTests(unittest.TestCase):
 
     def test_one_run_can_carry_several_stages_in_the_order_given(self):
         self.assertEqual(run.stages_of("door"), ["door"])
-        self.assertEqual(run.stages_of("build, episodes,activation,readiness,door"), ["build", "episodes", "activation", "readiness", "door"])
+        self.assertEqual(run.stages_of("build, episodes,readiness,activation,door"), ["build", "episodes", "readiness", "activation", "door"])
         self.assertEqual(run.stages_of("daily")[0], "bootstrap")
         self.assertEqual(run.stages_of("daily")[-1], "report")
         for wrong in ("", ",", "biuld", "build,dor", "build,daily", "daily,door"):   # the night is never a part of a chain

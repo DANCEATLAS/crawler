@@ -26,6 +26,28 @@ from .research import RESULTS_DIR
 from .qc import QC_DIR
 from .sync import build_payload
 from .footage import confirmed as footage_confirmed
+from . import closed, restriction
+
+HELD_BACK = ("teaching", "movement_profile", "adaptations")     # what the deep profile of a withheld dance never carries (the same keys the open door removes)
+NOT_SHOWN = "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
+
+
+def honest_steps(deep):
+    """A deep profile as it may be published (22 December 2026): where its own movement section says the footwork is not
+    described in the sources, the list of "basic steps" and the ladder of lessons are the writer filling a gap, and they
+    are not shown (the starting line does not count them either: pipeline/readiness.py, AR-2). True when something was taken out."""
+    from .research import _said_not
+    mv, teach, eb = deep.get("movement_profile") or {}, deep.get("teaching"), deep.get("episode_brief")
+    if not _said_not(mv.get("footwork")):
+        return False
+    changed = False
+    if isinstance(teach, dict) and teach.get("basic_steps"):
+        deep["teaching"] = dict({k: v for k, v in teach.items() if k != "basic_steps"}, steps_not_shown=NOT_SHOWN)
+        changed = True
+    if isinstance(eb, dict) and eb.get("lesson_ladder"):
+        deep["episode_brief"] = {k: v for k, v in eb.items() if k != "lesson_ladder"}
+        changed = True
+    return changed
 
 CATALOG_DIR = os.environ.get("CATALOG_DIR", "public/catalog")
 SACRED_SLUGS = set()
@@ -55,7 +77,7 @@ def attach_media(slug, style, heroes, hero_qc, tutorials, studied=None):
     if e:
         style["hero_qc"] = {k: e.get(k) for k in ("verdict", "checked_at", "soft_fail")}
     t = tutorials.get(slug) or {}
-    if style.get("_is_sacred") or style.get("is_sacred"):
+    if style.get("_is_sacred") or style.get("is_sacred") or style.get(restriction.HELD):
         style.pop("tutorials", None)
     elif isinstance(t, dict) and t.get("lessons"):
         # a candidate lesson (found by title and engagement only) is shown once the video study confirmed it teaches
@@ -67,12 +89,20 @@ def attach_media(slug, style, heroes, hero_qc, tutorials, studied=None):
             style["tutorials"] = shown
         else:
             style.pop("tutorials", None)
+    # 22 December 2026 (pipeline/closed.py): a lesson on a card is its film, title, teacher, level and state, and nothing
+    # counted or copied from the comments under it; a film in the stack carries no score; no title carries a telephone
+    # number or an address for mail. This holds for the lessons and films the bundled catalogue brought with it as well.
+    if isinstance(style.get("tutorials"), list):
+        style["tutorials"] = [closed.card_lesson(l) for l in style["tutorials"]]
+    if isinstance(style.get("video_stack"), list):
+        style["video_stack"] = [closed.film(v) for v in style["video_stack"]]
 
 def run(include_review=False):
     rep = Report("build")
     app = {s["slug"]: dict(s) for s in load_app_catalog()}
     if not app:
         rep.error("app_catalog.json missing — run bootstrap first"); return rep.finish()
+    swept = closed.sweep(".")      # before anything is read: the stored files are cleaned of what the crawl of earlier days kept (22 December 2026)
     heroes = jload("hero_results.json", {}) or {}
     hq = load_state("hero_qc.json", {})
     tutorials = jload("tutorial_results.json", {}) or {}
@@ -84,6 +114,8 @@ def run(include_review=False):
     v2 = {}
     retired = []
     counters = Counter()
+    for name, n in swept.items():
+        counters["cleaned_rows_" + name.replace(".json", "")] = n
     audit = load_state("audit.json", {})
     gone = {k: v for k, v in audit.items() if v.get("decision") in ("retire", "merge")}
     # 1. existing app dances
@@ -100,6 +132,7 @@ def run(include_review=False):
                         st["aliases"] = list(st.get("aliases") or []) + [a]
         styles[slug] = st
     # 2. researched profiles (existing or new)
+    own, readings = {}, load_state(restriction.STATE, {}) or {}       # what each entry earns alone about its teaching, and the readings it rests on
     for slug, q in qindex.items():
         gate = q.get("publish_gate")
         rec = jload(os.path.join(RESULTS_DIR, slug + ".json"))
@@ -167,6 +200,30 @@ def run(include_review=False):
             if p.get("tradition_status"):
                 st["tradition_status"] = p.get("tradition_status")
         styles[slug] = st
+        own[slug] = restriction.own_ruling(st, rec, q, readings.get(slug))
+    # One dance, one ruling (22 December 2026, pipeline/restriction.py). Whether teaching is withheld is decided here,
+    # for the whole catalogue at once, and written on the entry: every later stage reads it there. Until this day each
+    # entry was ruled on alone, so one dance could be withheld under one entry and taught under another, and the older
+    # single file of deep profiles listed the steps of 324 of the 356 dances whose teaching the door withheld.
+    for slug, st in styles.items():
+        if slug not in own:
+            own[slug] = restriction.own_ruling(st, None, None, readings.get(slug))
+    held = restriction.holds(styles, own, readings)
+    for slug, st in styles.items():
+        if slug in held:
+            st[restriction.HELD] = held[slug]
+        else:
+            st.pop(restriction.HELD, None)
+        if slug in v2 and restriction.withheld(st):
+            for k in HELD_BACK:
+                v2[slug].pop(k, None)
+            if isinstance(v2[slug].get("episode_brief"), dict):
+                v2[slug]["episode_brief"] = {k: v for k, v in v2[slug]["episode_brief"].items() if k not in ("lesson_ladder", "instructor_persona")}
+            counters["deep_profile_teaching_withheld"] += 1
+        elif slug in v2 and honest_steps(v2[slug]):
+            counters["deep_profile_steps_not_shown"] += 1
+    for why in restriction.ORDER:
+        counters["teaching_held_" + why] = sum(1 for h in held.values() if h.get("why") == why)
     # Final pass: new and original entries receive the same media treatment.
     for slug, st in styles.items():
         attach_media(slug, st, heroes, hq, tutorials, studied)
