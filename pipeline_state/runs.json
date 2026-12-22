@@ -1,27 +1,5 @@
 [
  {
-  "stage": "footage",
-  "started": "2026-12-15T07:42:30Z",
-  "finished": "2026-12-15T07:42:30Z",
-  "counters": {
-   "unanswered": 3,
-   "stopped_early": 1,
-   "lists_waiting": 27,
-   "llm_calls": 2,
-   "llm_failures": 2,
-   "llm_requests": 3,
-   "llm_unanswered": 3,
-   "llm_unserved": 3
-  },
-  "notes": [
-   "footage lists: 1010 read before, 27 to read, 27 this run",
-   "no model answered for 3 lists in a row: the rest wait for the next run",
-   "model trouble: model_gone 2, no_model_available 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "pictures",
   "started": "2026-12-15T07:42:30Z",
   "finished": "2026-12-15T07:42:49Z",
@@ -11432,6 +11410,29 @@
   "notes": [
    "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); E3 (6 parts of the launch rest on it)",
    "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "deepwatch",
+  "started": "2026-12-22T03:00:44Z",
+  "finished": "2026-12-22T03:59:23Z",
+  "counters": {
+   "questions": 120,
+   "windows": 30,
+   "questions_with_no_answer": 2,
+   "windows_read_both_ways_by_two": 28,
+   "llm_calls": 135,
+   "llm_failures": 16,
+   "llm_requests": 120,
+   "llm_unanswered": 2,
+   "llm_unserved": 2
+  },
+  "notes": [
+   "28 windows read by two readers both ways. At one frame a second the two named a foot on 253 of 260 counts and, where both did, named the same foot on 68 of 97 (28 if one reader's left is the other's right). At 8 frames a second and full detail: a foot on 264 of 267 counts, the same foot on 56 of 106 (49 mirrored); the same direction on 41 of 101 against 52 of 97. The side of the picture the foot is on: the same on 44 of 97 far and 36 of 106 close. The dancer's foot worked out by rule from it: the same on 33 of 78 far and 27 of 79 close. A reader's own foot was the rule's foot on 97 of 202 counts far and 91 of 195 close. Windows both readers saw from the front: 11 far, 10 close; in those, the same foot as said on 18 of 42 close",
+   "model trouble: waited_seconds 684, overloaded 16",
+   "answered by: gemini-3.1-flash-lite 60, gemini-3.5-flash-lite 58"
   ],
   "errors": [],
   "version": "v3.3"

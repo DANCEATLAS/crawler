@@ -1,6 +1,7 @@
 {
  "what_this_is": "A trial run by hand: the window of a lesson in which the teacher shows the step, read by two models at the service's one frame a second and low detail (far) and at 8 frames a second and full detail (close). Readers are not told the dance. Candidates: nobody checked a reading against the screen.",
- "on": "2026-12-21",
+ "trial": 2,
+ "on": "2026-12-22",
  "close_frames_a_second": 8,
  "readers": [
   "gemini-3.5-flash-lite",
@@ -21,6 +22,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -28,6 +30,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -35,50 +38,40 @@
        {
         "count": "3",
         "foot": "left",
-        "does": "steps",
-        "where": "in place",
+        "screen": "right",
+        "does": "closes",
+        "where": "right",
         "weight": "yes"
        },
        {
         "count": "4",
-        "foot": "none",
-        "does": "holds",
-        "where": "in place",
-        "weight": "no"
-       },
-       {
-        "count": "5",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
        },
        {
-        "count": "6",
+        "count": "5",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
-        "count": "7",
+        "count": "6",
         "foot": "right",
-        "does": "steps",
-        "where": "in place",
+        "screen": "left",
+        "does": "closes",
+        "where": "left",
         "weight": "yes"
-       },
-       {
-        "count": "8",
-        "foot": "none",
-        "does": "holds",
-        "where": "in place",
-        "weight": "no"
        }
       ],
       "said": [
-       "we're going to go forward with the left",
-       "replace back on the right and then close left",
-       "that's the basic step off the salsa"
+       "both do the same step",
+       "go forward with the left",
+       "replace back on the right"
       ],
       "times_shown": 2
      },
@@ -89,6 +82,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -96,6 +90,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -103,6 +98,7 @@
        {
         "count": "3",
         "foot": "left",
+        "screen": "left",
         "does": "closes",
         "where": "in place",
         "weight": "yes"
@@ -110,6 +106,7 @@
        {
         "count": "5",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
@@ -117,6 +114,7 @@
        {
         "count": "6",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -124,6 +122,7 @@
        {
         "count": "7",
         "foot": "right",
+        "screen": "right",
         "does": "closes",
         "where": "in place",
         "weight": "yes"
@@ -145,6 +144,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -152,20 +152,23 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "left",
         "does": "steps",
-        "where": "in place",
+        "where": "back",
         "weight": "yes"
        },
        {
         "count": "3",
         "foot": "left",
+        "screen": "left",
         "does": "closes",
-        "where": "left",
+        "where": "in place",
         "weight": "yes"
        },
        {
         "count": "4",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
@@ -173,22 +176,24 @@
        {
         "count": "5",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
-        "where": "in place",
+        "where": "forward",
         "weight": "yes"
        },
        {
         "count": "6",
         "foot": "right",
+        "screen": "left",
         "does": "closes",
-        "where": "right",
+        "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "step forward left",
-       "replace on right",
-       "switch weight"
+       "go forward with the left",
+       "replace on to the right",
+       "close left foot and switch weight"
       ],
       "times_shown": 2
      },
@@ -199,6 +204,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -206,20 +212,39 @@
        {
         "count": "2",
         "foot": "right",
-        "does": "steps",
-        "where": "in place",
-        "weight": "yes"
-       },
-       {
-        "count": "3",
-        "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
        },
        {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
         "count": "4",
         "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -228,34 +253,44 @@
       "said": [
        "Just get off your couch",
        "and follow along",
-       "basic step"
+       "with a basic step"
       ],
-      "times_shown": 2
+      "times_shown": 3
      }
     }
    },
    "compare": {
     "far": {
      "counts": [
-      8,
+      6,
       6
      ],
-     "compared": 6,
+     "set_side_by_side": 5,
+     "compared": 5,
      "same_foot": 3,
      "mirrored": 2,
-     "where_compared": 6,
-     "same_where": 4
+     "where_compared": 5,
+     "same_where": 2,
+     "screen_compared": 5,
+     "same_screen": 1,
+     "rule_compared": 5,
+     "same_by_rule": 1
     },
     "close": {
      "counts": [
       6,
-      4
+      6
      ],
-     "compared": 4,
-     "same_foot": 4,
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 6,
      "mirrored": 0,
-     "where_compared": 4,
-     "same_where": 2
+     "where_compared": 6,
+     "same_where": 6,
+     "screen_compared": 6,
+     "same_screen": 3,
+     "rule_compared": 6,
+     "same_by_rule": 3
     }
    }
   },
@@ -272,59 +307,51 @@
       "counts": [
        {
         "count": "1",
-        "foot": "left",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "left",
+        "where": "right",
         "weight": "yes"
        },
        {
         "count": "2",
-        "foot": "right",
-        "does": "closes",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
         "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "left",
         "weight": "yes"
        },
        {
-        "count": "4",
-        "foot": "none",
-        "does": "holds",
-        "where": "in place",
-        "weight": "no"
-       },
-       {
         "count": "5",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "right",
+        "where": "in place",
         "weight": "yes"
        },
        {
         "count": "6",
         "foot": "left",
-        "does": "closes",
-        "where": "in place",
-        "weight": "yes"
-       },
-       {
-        "count": "7",
-        "foot": "right",
+        "screen": "left",
         "does": "steps",
-        "where": "right",
-        "weight": "yes"
-       },
-       {
-        "count": "8",
-        "foot": "none",
-        "does": "holds",
         "where": "in place",
-        "weight": "no"
+        "weight": "yes"
        }
       ],
       "said": [],
@@ -337,6 +364,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "left",
         "weight": "yes"
@@ -344,35 +372,24 @@
        {
         "count": "2",
         "foot": "right",
-        "does": "steps",
+        "screen": "right",
+        "does": "closes",
         "where": "in place",
         "weight": "yes"
        },
        {
         "count": "3",
-        "foot": "left",
-        "does": "steps",
-        "where": "in place",
-        "weight": "yes"
-       },
-       {
-        "count": "4",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "right",
         "weight": "yes"
        },
        {
-        "count": "5",
+        "count": "4",
         "foot": "left",
-        "does": "steps",
-        "where": "in place",
-        "weight": "yes"
-       },
-       {
-        "count": "6",
-        "foot": "right",
-        "does": "steps",
+        "screen": "left",
+        "does": "closes",
         "where": "in place",
         "weight": "yes"
        }
@@ -390,63 +407,55 @@
       "counts": [
        {
         "count": "1",
-        "foot": "left",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "left",
+        "where": "right",
         "weight": "yes"
        },
        {
         "count": "2",
-        "foot": "right",
-        "does": "closes",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
         "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "left",
         "weight": "yes"
        },
        {
-        "count": "4",
-        "foot": "right",
-        "does": "touches",
-        "where": "in place",
-        "weight": "no"
-       },
-       {
         "count": "5",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "right",
+        "where": "in place",
         "weight": "yes"
        },
        {
         "count": "6",
         "foot": "left",
-        "does": "closes",
-        "where": "in place",
-        "weight": "yes"
-       },
-       {
-        "count": "7",
-        "foot": "right",
+        "screen": "left",
         "does": "steps",
-        "where": "right",
-        "weight": "yes"
-       },
-       {
-        "count": "8",
-        "foot": "left",
-        "does": "touches",
         "where": "in place",
-        "weight": "no"
+        "weight": "yes"
        }
       ],
       "said": [
-       "side to side basic step"
+       "Side To Side Basic Step"
       ],
       "times_shown": 2
      },
@@ -457,6 +466,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "left",
         "weight": "yes"
@@ -464,6 +474,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "closes",
         "where": "in place",
         "weight": "yes"
@@ -471,6 +482,7 @@
        {
         "count": "3",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "left",
         "weight": "yes"
@@ -478,6 +490,7 @@
        {
         "count": "4",
         "foot": "right",
+        "screen": "right",
         "does": "touches",
         "where": "in place",
         "weight": "no"
@@ -485,6 +498,7 @@
        {
         "count": "5",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "right",
         "weight": "yes"
@@ -492,6 +506,7 @@
        {
         "count": "6",
         "foot": "left",
+        "screen": "left",
         "does": "closes",
         "where": "in place",
         "weight": "yes"
@@ -499,6 +514,7 @@
        {
         "count": "7",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "right",
         "weight": "yes"
@@ -506,6 +522,7 @@
        {
         "count": "8",
         "foot": "left",
+        "screen": "left",
         "does": "touches",
         "where": "in place",
         "weight": "no"
@@ -521,25 +538,35 @@
    "compare": {
     "far": {
      "counts": [
-      8,
-      6
+      6,
+      4
      ],
-     "compared": 6,
-     "same_foot": 3,
+     "set_side_by_side": 4,
+     "compared": 4,
+     "same_foot": 2,
      "mirrored": 2,
-     "where_compared": 6,
-     "same_where": 3
+     "where_compared": 4,
+     "same_where": 1,
+     "screen_compared": 4,
+     "same_screen": 2,
+     "rule_compared": 4,
+     "same_by_rule": 2
     },
     "close": {
      "counts": [
-      8,
+      6,
       8
      ],
-     "compared": 8,
-     "same_foot": 8,
-     "mirrored": 0,
-     "where_compared": 8,
-     "same_where": 8
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 2,
+     "mirrored": 4,
+     "where_compared": 6,
+     "same_where": 2,
+     "screen_compared": 6,
+     "same_screen": 2,
+     "rule_compared": 6,
+     "same_by_rule": 2
     }
    }
   },
@@ -557,13 +584,15 @@
        {
         "count": "1",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
         "count": "2",
-        "foot": "left",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -571,6 +600,7 @@
        {
         "count": "3",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -578,13 +608,15 @@
        {
         "count": "4",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
         "count": "5",
-        "foot": "right",
+        "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -592,15 +624,63 @@
        {
         "count": "6",
         "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "9",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "10",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "11",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "12",
+        "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "It's going to look like this",
-       "Quick quick slow",
-       "We're going to turn face the back"
+       "It's going to look like this.",
+       "Quick, quick, slow."
       ],
       "times_shown": 1
      },
@@ -610,28 +690,32 @@
       "counts": [
        {
         "count": "1",
-        "foot": "left",
+        "foot": "right",
+        "screen": "left",
         "does": "steps",
         "where": "left",
         "weight": "yes"
        },
        {
         "count": "2",
-        "foot": "right",
+        "foot": "left",
+        "screen": "right",
         "does": "steps",
-        "where": "in place",
+        "where": "right",
         "weight": "yes"
        },
        {
         "count": "3",
-        "foot": "left",
+        "foot": "right",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "quick quick slow"
+       "It's going to look like this",
+       "Quick quick slow"
       ],
       "times_shown": 4
      }
@@ -644,63 +728,39 @@
        {
         "count": "1",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
         "count": "2",
-        "foot": "left",
-        "does": "steps",
-        "where": "left",
-        "weight": "yes"
-       },
-       {
-        "count": "3",
         "foot": "right",
-        "does": "steps",
-        "where": "right",
-        "weight": "yes"
-       },
-       {
-        "count": "4",
-        "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
-        "count": "5",
+        "count": "3",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "right",
+        "where": "in place",
         "weight": "yes"
        },
        {
-        "count": "6",
-        "foot": "left",
-        "does": "steps",
-        "where": "left",
-        "weight": "yes"
-       },
-       {
-        "count": "7",
+        "count": "4",
         "foot": "right",
-        "does": "steps",
-        "where": "right",
-        "weight": "yes"
-       },
-       {
-        "count": "8",
-        "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "quick quick slow",
-       "quick quick slow",
+       "It's gonna look like this",
+       "Quick quick slow",
        "Gonna turn face the back"
       ],
       "times_shown": 2
@@ -711,28 +771,48 @@
       "counts": [
        {
         "count": "1",
-        "foot": "left",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "back",
+        "where": "right",
         "weight": "yes"
        },
        {
         "count": "2",
-        "foot": "right",
+        "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
         "count": "3",
-        "foot": "left",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "forward",
+        "where": "in place",
         "weight": "yes"
        },
        {
         "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
         "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -741,7 +821,7 @@
       "said": [
        "quick quick slow",
        "quick quick slow",
-       "and we're going to turn"
+       "we are going to turn"
       ],
       "times_shown": 3
      }
@@ -750,25 +830,35 @@
    "compare": {
     "far": {
      "counts": [
-      6,
+      12,
       3
      ],
+     "set_side_by_side": 3,
      "compared": 3,
-     "same_foot": 0,
-     "mirrored": 3,
+     "same_foot": 2,
+     "mirrored": 1,
      "where_compared": 3,
-     "same_where": 2
+     "same_where": 1,
+     "screen_compared": 3,
+     "same_screen": 1,
+     "rule_compared": 3,
+     "same_by_rule": 1
     },
     "close": {
      "counts": [
-      8,
-      4
+      4,
+      6
      ],
+     "set_side_by_side": 4,
      "compared": 4,
-     "same_foot": 0,
-     "mirrored": 4,
+     "same_foot": 2,
+     "mirrored": 2,
      "where_compared": 4,
-     "same_where": 1
+     "same_where": 2,
+     "screen_compared": 4,
+     "same_screen": 2,
+     "rule_compared": 4,
+     "same_by_rule": 2
     }
    }
   },
@@ -786,14 +876,63 @@
        {
         "count": "1",
         "foot": "left",
-        "does": "cannot tell",
+        "screen": "right",
+        "does": "holds",
         "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "bend one knee at a time",
-       "pretend that you are tired"
+       "position"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "We're going to bend one knee",
+       "at a time"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "no",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "cannot tell",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "place your hands on your waist",
+       "you are going to pretend that you",
+       "are tired, you're leaning"
       ],
       "times_shown": 1
      },
@@ -804,6 +943,7 @@
        {
         "count": "1",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "right",
         "weight": "yes"
@@ -811,90 +951,16 @@
        {
         "count": "2",
         "foot": "left",
-        "does": "closes",
-        "where": "in place",
-        "weight": "yes"
-       },
-       {
-        "count": "3",
-        "foot": "left",
-        "does": "steps",
-        "where": "left",
-        "weight": "yes"
-       },
-       {
-        "count": "4",
-        "foot": "right",
+        "screen": "left",
         "does": "closes",
         "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "We're going to bend one knee at a time.",
-       "Whenever you have both hands, you place both your hands on your waist.",
-       "You're going to pretend that you're tired."
-      ],
-      "times_shown": 1
-     }
-    },
-    "close": {
-     "gemini-3.5-flash-lite": {
-      "feet_seen": "yes",
-      "facing": "front",
-      "counts": [
-       {
-        "count": "1",
-        "foot": "none",
-        "does": "holds",
-        "where": "in place",
-        "weight": "cannot tell"
-       }
-      ],
-      "said": [
-       "place your hands on your waist",
-       "pretend that you're tired",
-       "you're leaning"
-      ],
-      "times_shown": 1
-     },
-     "gemini-3.1-flash-lite": {
-      "feet_seen": "yes",
-      "facing": "front",
-      "counts": [
-       {
-        "count": "1",
-        "foot": "left",
-        "does": "steps",
-        "where": "left",
-        "weight": "yes"
-       },
-       {
-        "count": "2",
-        "foot": "right",
-        "does": "closes",
-        "where": "in place",
-        "weight": "yes"
-       },
-       {
-        "count": "3",
-        "foot": "left",
-        "does": "steps",
-        "where": "left",
-        "weight": "yes"
-       },
-       {
-        "count": "4",
-        "foot": "right",
-        "does": "closes",
-        "where": "in place",
-        "weight": "yes"
-       }
-      ],
-      "said": [
-       "bend one knee",
-       "straighten up",
-       "usually on one side"
+       "bend one knee and straighten up",
+       "usually on one side",
+       "bend knee and straighten up"
       ],
       "times_shown": 1
      }
@@ -904,24 +970,34 @@
     "far": {
      "counts": [
       1,
-      4
+      2
      ],
+     "set_side_by_side": 1,
      "compared": 1,
-     "same_foot": 0,
-     "mirrored": 1,
+     "same_foot": 1,
+     "mirrored": 0,
      "where_compared": 1,
-     "same_where": 0
+     "same_where": 1,
+     "screen_compared": 1,
+     "same_screen": 0,
+     "rule_compared": 1,
+     "same_by_rule": 0
     },
     "close": {
      "counts": [
       1,
-      4
+      2
      ],
-     "compared": 1,
+     "set_side_by_side": 1,
+     "compared": 0,
      "same_foot": 0,
      "mirrored": 0,
-     "where_compared": 1,
-     "same_where": 0
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
     }
    }
   },
@@ -939,34 +1015,90 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "left",
-        "weight": "yes"
-       },
-       {
-        "count": "and",
-        "foot": "right",
-        "does": "closes",
-        "where": "in place",
         "weight": "yes"
        },
        {
         "count": "2",
-        "foot": "left",
-        "does": "steps",
-        "where": "left",
-        "weight": "yes"
-       },
-       {
-        "count": "3",
         "foot": "right",
+        "screen": "right",
         "does": "closes",
         "where": "in place",
         "weight": "yes"
        },
        {
-        "count": "4",
+        "count": "3",
         "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Side close side",
+       "And two times close"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
         "does": "closes",
         "where": "in place",
         "weight": "yes"
@@ -974,8 +1106,7 @@
       ],
       "said": [
        "side close side",
-       "two times close",
-       "close close"
+       "two times close"
       ],
       "times_shown": 1
      }
@@ -988,13 +1119,15 @@
        {
         "count": "2",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
-        "where": "in place",
+        "where": "back",
         "weight": "yes"
        },
        {
         "count": "3",
         "foot": "right",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -1002,24 +1135,50 @@
        {
         "count": "4",
         "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "cannot tell",
+        "weight": "yes"
+       },
+       {
+        "count": "&",
+        "foot": "right",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "cannot tell",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        },
        {
-        "count": "5",
-        "foot": "right",
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "Cha Time Step",
-       "Side",
-       "Close"
+       "side close",
+       "side and two steps close",
+       "two times close"
       ],
-      "times_shown": 1
+      "times_shown": 2
      },
      "gemini-3.1-flash-lite": {
       "feet_seen": "yes",
@@ -1028,6 +1187,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "left",
         "weight": "yes"
@@ -1035,6 +1195,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "closes",
         "where": "in place",
         "weight": "yes"
@@ -1042,18 +1203,77 @@
        {
         "count": "3",
         "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "chasse",
-       "side close side",
-       "two steps in place"
+       "chasse which is side close side",
+       "two steps on the spot or closes",
+       "chasse which is side close side"
       ],
       "times_shown": 2
      }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      5,
+      5
+     ],
+     "set_side_by_side": 5,
+     "compared": 5,
+     "same_foot": 4,
+     "mirrored": 1,
+     "where_compared": 5,
+     "same_where": 5,
+     "screen_compared": 5,
+     "same_screen": 4,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      7,
+      6
+     ],
+     "set_side_by_side": 4,
+     "compared": 4,
+     "same_foot": 1,
+     "mirrored": 3,
+     "where_compared": 2,
+     "same_where": 1,
+     "screen_compared": 4,
+     "same_screen": 2,
+     "rule_compared": 0,
+     "same_by_rule": 0
     }
    }
   },
@@ -1071,6 +1291,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1078,6 +1299,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1085,48 +1307,39 @@
        {
         "count": "3",
         "foot": "left",
-        "does": "steps",
-        "where": "forward",
-        "weight": "yes"
-       },
-       {
-        "count": "&",
-        "foot": "right",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
        },
        {
         "count": "4",
-        "foot": "left",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
        },
        {
         "count": "5",
-        "foot": "right",
+        "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
        },
        {
         "count": "6",
-        "foot": "left",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
        },
        {
         "count": "7",
-        "foot": "right",
-        "does": "steps",
-        "where": "forward",
-        "weight": "yes"
-       },
-       {
-        "count": "&",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1134,41 +1347,43 @@
        {
         "count": "8",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
        }
       ],
       "said": [
-       "and here we go",
        "rock step",
-       "trip step step step step trip step"
+       "triple step",
+       "step step step triple step"
       ],
-      "times_shown": 2
-     }
-    },
-    "close": {
-     "gemini-3.5-flash-lite": {
+      "times_shown": 3
+     },
+     "gemini-3.1-flash-lite": {
       "feet_seen": "yes",
-      "facing": "front",
+      "facing": "back",
       "counts": [
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
-        "where": "forward",
+        "where": "back",
         "weight": "yes"
        },
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "forward",
+        "where": "in place",
         "weight": "yes"
        },
        {
         "count": "3",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1176,6 +1391,7 @@
        {
         "count": "4",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1183,6 +1399,7 @@
        {
         "count": "5",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1190,6 +1407,77 @@
        {
         "count": "6",
         "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "rock step",
+       "triple step",
+       "triple step"
+      ],
+      "times_shown": 3
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1209,6 +1497,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "back",
         "weight": "yes"
@@ -1216,6 +1505,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -1223,6 +1513,7 @@
        {
         "count": "3",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1230,17 +1521,52 @@
        {
         "count": "4",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
        }
       ],
       "said": [
-       "rock step",
-       "triple step"
+       "rock step triple step",
+       "step triple step"
       ],
       "times_shown": 8
      }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      8,
+      7
+     ],
+     "set_side_by_side": 7,
+     "compared": 7,
+     "same_foot": 7,
+     "mirrored": 0,
+     "where_compared": 7,
+     "same_where": 5,
+     "screen_compared": 7,
+     "same_screen": 7,
+     "rule_compared": 7,
+     "same_by_rule": 7
+    },
+    "close": {
+     "counts": [
+      6,
+      4
+     ],
+     "set_side_by_side": 4,
+     "compared": 4,
+     "same_foot": 4,
+     "mirrored": 0,
+     "where_compared": 4,
+     "same_where": 2,
+     "screen_compared": 4,
+     "same_screen": 4,
+     "rule_compared": 4,
+     "same_by_rule": 4
     }
    }
   },
@@ -1252,57 +1578,10 @@
    "readings": {
     "far": {
      "gemini-3.5-flash-lite": {
-      "feet_seen": "yes",
-      "facing": "front",
-      "counts": [
-       {
-        "count": "1",
-        "foot": "cannot tell",
-        "does": "cannot tell",
-        "where": "cannot tell",
-        "weight": "cannot tell"
-       },
-       {
-        "count": "2",
-        "foot": "cannot tell",
-        "does": "cannot tell",
-        "where": "cannot tell",
-        "weight": "cannot tell"
-       },
-       {
-        "count": "3",
-        "foot": "cannot tell",
-        "does": "cannot tell",
-        "where": "cannot tell",
-        "weight": "cannot tell"
-       },
-       {
-        "count": "5",
-        "foot": "cannot tell",
-        "does": "cannot tell",
-        "where": "cannot tell",
-        "weight": "cannot tell"
-       },
-       {
-        "count": "6",
-        "foot": "cannot tell",
-        "does": "cannot tell",
-        "where": "cannot tell",
-        "weight": "cannot tell"
-       },
-       {
-        "count": "7",
-        "foot": "cannot tell",
-        "does": "cannot tell",
-        "where": "cannot tell",
-        "weight": "cannot tell"
-       }
-      ],
-      "said": [
-       "and shift",
-       "you want to make sure",
-       "you're not bringing your heels up"
-      ],
+      "feet_seen": "no",
+      "facing": "cannot tell",
+      "counts": [],
+      "said": [],
       "times_shown": 0
      },
      "gemini-3.1-flash-lite": {
@@ -1312,6 +1591,7 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "left",
         "weight": "yes"
@@ -1319,6 +1599,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -1326,6 +1607,7 @@
        {
         "count": "3",
         "foot": "left",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -1339,39 +1621,39 @@
     },
     "close": {
      "gemini-3.5-flash-lite": {
-      "feet_seen": "partly",
+      "feet_seen": "yes",
       "facing": "side",
       "counts": [
        {
         "count": "1",
-        "foot": "cannot tell",
-        "does": "cannot tell",
-        "where": "cannot tell",
-        "weight": "cannot tell"
-       }
-      ],
-      "said": [
-       "Bring your heels up",
-       "You're not bringing your",
-       "You're not bringing the"
-      ],
-      "times_shown": 1
-     },
-     "gemini-3.1-flash-lite": {
-      "feet_seen": "yes",
-      "facing": "front",
-      "counts": [
-       {
-        "count": "1",
-        "foot": "right",
+        "foot": "left",
+        "screen": "right",
         "does": "steps",
-        "where": "in place",
+        "where": "forward",
         "weight": "yes"
        }
       ],
       "said": [
-       "Shift",
-       "You're not bringing your heels up"
+       "bring your heel up",
+       "not bringing your heels up"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "you're not bringing your heels up"
       ],
       "times_shown": 1
      }
@@ -1380,25 +1662,35 @@
    "compare": {
     "far": {
      "counts": [
-      6,
+      0,
       3
      ],
+     "set_side_by_side": 0,
      "compared": 0,
      "same_foot": 0,
      "mirrored": 0,
      "where_compared": 0,
-     "same_where": 0
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
     },
     "close": {
      "counts": [
       1,
       1
      ],
-     "compared": 0,
+     "set_side_by_side": 1,
+     "compared": 1,
      "same_foot": 0,
-     "mirrored": 0,
-     "where_compared": 0,
-     "same_where": 0
+     "mirrored": 1,
+     "where_compared": 1,
+     "same_where": 0,
+     "screen_compared": 1,
+     "same_screen": 1,
+     "rule_compared": 0,
+     "same_by_rule": 0
     }
    }
   },
@@ -1411,11 +1703,12 @@
     "far": {
      "gemini-3.5-flash-lite": {
       "feet_seen": "yes",
-      "facing": "cannot tell",
+      "facing": "side",
       "counts": [
        {
         "count": "1",
         "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1423,6 +1716,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1430,13 +1724,15 @@
        {
         "count": "3",
         "foot": "left",
+        "screen": "right",
         "does": "steps",
-        "where": "forward",
+        "where": "left",
         "weight": "yes"
        },
        {
         "count": "4",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
@@ -1444,6 +1740,7 @@
        {
         "count": "5",
         "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
@@ -1451,13 +1748,1471 @@
        {
         "count": "6",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
-        "where": "back",
+        "where": "right",
         "weight": "yes"
        }
       ],
       "said": [
-       "our seven favorite waltz moves for beginners"
+       "learn the basic",
+       "seven favorite waltz moves"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "and feel confident"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "you've just learned the basics",
+       "some new moves",
+       "our favorite waltz moves"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "you've just learned the basics",
+       "some new moves",
+       "a social dance"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      6,
+      3
+     ],
+     "set_side_by_side": 3,
+     "compared": 3,
+     "same_foot": 0,
+     "mirrored": 3,
+     "where_compared": 3,
+     "same_where": 2,
+     "screen_compared": 3,
+     "same_screen": 2,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      6,
+      6
+     ],
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 6,
+     "mirrored": 0,
+     "where_compared": 6,
+     "same_where": 3,
+     "screen_compared": 6,
+     "same_screen": 2,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "big-apple",
+   "youtube_id": "8SR9nDmkldI",
+   "start_s": 6,
+   "end_s": 18,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "touches",
+        "where": "in place",
+        "weight": "no"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "touches",
+        "where": "in place",
+        "weight": "no"
+       }
+      ],
+      "said": [],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "kicks",
+        "where": "forward",
+        "weight": "no"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "right",
+        "does": "kicks",
+        "where": "forward",
+        "weight": "no"
+       }
+      ],
+      "said": [
+       "I found an armful of sweetness"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "kicks",
+        "where": "forward",
+        "weight": "no"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "kicks",
+        "where": "forward",
+        "weight": "no"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "turns",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "found an armful of sweetness",
+       "set up happy",
+       "belongs to me"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "kicks",
+        "where": "forward",
+        "weight": "no"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "kicks",
+        "where": "forward",
+        "weight": "no"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "the big apple",
+       "part 2"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      8,
+      8
+     ],
+     "set_side_by_side": 8,
+     "compared": 8,
+     "same_foot": 0,
+     "mirrored": 8,
+     "where_compared": 8,
+     "same_where": 3,
+     "screen_compared": 8,
+     "same_screen": 8,
+     "rule_compared": 8,
+     "same_by_rule": 8
+    },
+    "close": {
+     "counts": [
+      8,
+      8
+     ],
+     "set_side_by_side": 8,
+     "compared": 8,
+     "same_foot": 2,
+     "mirrored": 6,
+     "where_compared": 8,
+     "same_where": 2,
+     "screen_compared": 8,
+     "same_screen": 2,
+     "rule_compared": 8,
+     "same_by_rule": 2
+    }
+   }
+  },
+  {
+   "slug": "ballroom-dance",
+   "youtube_id": "u0oggGCS28g",
+   "start_s": 46,
+   "end_s": 59,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "take your partner by yourself doesn't matter",
+       "always guys going to start with the left leg",
+       "social lesson right now"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "we always gonna start with the left leg",
+       "for simplicity"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Always guys can start with the left leg",
+       "for simplicity",
+       "remember it's a social lesson right now"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Find your left leg",
+       "Remember it's a slow",
+       "Slow slow quick quick"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      6,
+      6
+     ],
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 6,
+     "mirrored": 0,
+     "where_compared": 6,
+     "same_where": 4,
+     "screen_compared": 6,
+     "same_screen": 2,
+     "rule_compared": 6,
+     "same_by_rule": 2
+    },
+    "close": {
+     "counts": [
+      6,
+      6
+     ],
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 0,
+     "mirrored": 6,
+     "where_compared": 6,
+     "same_where": 4,
+     "screen_compared": 6,
+     "same_screen": 0,
+     "rule_compared": 6,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "condong",
+   "youtube_id": "5jCdvzDVP2s",
+   "start_s": 101,
+   "end_s": 125,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "partly",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "2",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "3",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "4",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "Hop",
+       "Pilas kanan",
+       "Sogok langsung"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Pilas kanan",
+       "Sogo",
+       "Langsung tanjak"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "ngalih langkah",
+       "ngalih nged",
+       "nyurudur"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Sledet kanan",
+       "Sledet tengah",
+       "Sledet kiri"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      4,
+      6
+     ],
+     "set_side_by_side": 4,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      4,
+      8
+     ],
+     "set_side_by_side": 4,
+     "compared": 4,
+     "same_foot": 0,
+     "mirrored": 4,
+     "where_compared": 4,
+     "same_where": 2,
+     "screen_compared": 4,
+     "same_screen": 0,
+     "rule_compared": 4,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "batuque",
+   "youtube_id": "Kn1-anzDK3Q",
+   "start_s": 252,
+   "end_s": 270,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "no",
+      "facing": "cannot tell",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [],
+      "times_shown": 0
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "no",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "I will try to dance slowly",
+       "so you can follow the steps",
+       "okay"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "partly",
+      "facing": "cannot tell",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "èsè ya mo de",
+       "Ndà tè ntaṛà boyè",
+       "tòǹgà siwò"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "partly",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "on se dit",
+       "doucement",
+       "on se dit doucement"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      1,
+      1
+     ],
+     "set_side_by_side": 1,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      1,
+      2
+     ],
+     "set_side_by_side": 1,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "bolero",
+   "youtube_id": "r6nn3w5AeMY",
+   "start_s": 0,
+   "end_s": 12,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "no",
+      "facing": "cannot tell",
+      "counts": [],
+      "said": [],
+      "times_shown": 0
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Bases del Bolero Clásico"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "no",
+      "facing": "cannot tell",
+      "counts": [],
+      "said": [
+       "Bailemos",
+       "Bases del Bolero Clásico",
+       "Lucía Jiménez y Javier Acuña"
+      ],
+      "times_shown": 0
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Hola hola somos",
+       "Lucia Jimenez y Javier Acuna"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      0,
+      3
+     ],
+     "set_side_by_side": 0,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      0,
+      8
+     ],
+     "set_side_by_side": 0,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "acro-dance",
+   "youtube_id": "uuq6UbhrgM4",
+   "start_s": 47,
+   "end_s": 59,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "no",
+      "facing": "cannot tell",
+      "counts": [],
+      "said": [
+       "Grab your legs and tuck and roll",
+       "Make sure your back is really warm right here",
+       "Find that little stretch in your back here"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "See you on the floor",
+       "Grab your legs",
+       "Tuck and roll"
       ],
       "times_shown": 1
      }
@@ -1469,7 +3224,148 @@
       "counts": [
        {
         "count": "1",
+        "foot": "both",
+        "screen": "both",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "Make sure your back is really rounded",
+       "in that little stretching",
+       "Here back here good"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "both",
+        "screen": "both",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "both",
+        "screen": "both",
+        "does": "turns",
+        "where": "back",
+        "weight": "no"
+       },
+       {
+        "count": "4",
+        "foot": "both",
+        "screen": "both",
+        "does": "turns",
+        "where": "back",
+        "weight": "no"
+       },
+       {
+        "count": "5",
+        "foot": "both",
+        "screen": "both",
+        "does": "turns",
+        "where": "back",
+        "weight": "no"
+       },
+       {
+        "count": "6",
+        "foot": "both",
+        "screen": "both",
+        "does": "turns",
+        "where": "back",
+        "weight": "no"
+       },
+       {
+        "count": "7",
+        "foot": "both",
+        "screen": "both",
+        "does": "turns",
+        "where": "back",
+        "weight": "no"
+       },
+       {
+        "count": "8",
+        "foot": "both",
+        "screen": "both",
+        "does": "turns",
+        "where": "back",
+        "weight": "no"
+       }
+      ],
+      "said": [
+       "See you on the floor",
+       "Grab your legs and tuck",
+       "And roll"
+      ],
+      "times_shown": 2
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      0,
+      4
+     ],
+     "set_side_by_side": 0,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      1,
+      8
+     ],
+     "set_side_by_side": 1,
+     "compared": 1,
+     "same_foot": 1,
+     "mirrored": 1,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 1,
+     "same_screen": 1,
+     "rule_compared": 1,
+     "same_by_rule": 1
+    }
+   }
+  },
+  {
+   "slug": "argentine-tango",
+   "youtube_id": "9WyB6fnVsKk",
+   "start_s": 10,
+   "end_s": 22,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
         "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1477,6 +3373,7 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1484,6 +3381,7 @@
        {
         "count": "3",
         "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1491,6 +3389,55 @@
        {
         "count": "4",
         "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1498,22 +3445,405 @@
        {
         "count": "5",
         "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
        },
        {
         "count": "6",
-        "foot": "right",
+        "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
        }
       ],
+      "said": [],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       }
+      ],
       "said": [
-       "you've just learned the basics",
-       "some new moves at a social dance",
-       "favorite waltz moves for beginners"
+       "slow",
+       "quick",
+       "quick"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      5,
+      8
+     ],
+     "set_side_by_side": 5,
+     "compared": 5,
+     "same_foot": 5,
+     "mirrored": 0,
+     "where_compared": 5,
+     "same_where": 1,
+     "screen_compared": 5,
+     "same_screen": 2,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      6,
+      4
+     ],
+     "set_side_by_side": 4,
+     "compared": 4,
+     "same_foot": 0,
+     "mirrored": 4,
+     "where_compared": 4,
+     "same_where": 1,
+     "screen_compared": 4,
+     "same_screen": 2,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "funana",
+   "youtube_id": "s3zoVhxxq8E",
+   "start_s": 0,
+   "end_s": 12,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Prepare toi",
+       "Ca commence dans"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "prepare toi ca commence dans"
       ],
       "times_shown": 1
      },
@@ -1524,6 +3854,246 @@
        {
         "count": "1",
         "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "touches",
+        "where": "in place",
+        "weight": "no"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "left",
+        "does": "touches",
+        "where": "in place",
+        "weight": "no"
+       }
+      ],
+      "said": [
+       "prepare toi",
+       "ca commence dans"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      8,
+      8
+     ],
+     "set_side_by_side": 8,
+     "compared": 8,
+     "same_foot": 0,
+     "mirrored": 8,
+     "where_compared": 8,
+     "same_where": 0,
+     "screen_compared": 8,
+     "same_screen": 0,
+     "rule_compared": 8,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      8,
+      8
+     ],
+     "set_side_by_side": 8,
+     "compared": 8,
+     "same_foot": 4,
+     "mirrored": 4,
+     "where_compared": 8,
+     "same_where": 4,
+     "screen_compared": 8,
+     "same_screen": 4,
+     "rule_compared": 8,
+     "same_by_rule": 4
+    }
+   }
+  },
+  {
+   "slug": "regency-dance",
+   "youtube_id": "0Y8CqRlh3-k",
+   "start_s": 440,
+   "end_s": 464,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "So let's try that all together",
+       "Three chasses and a jeté assemblé",
+       "5 6 ready go"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "three chasses and a jete assemble"
+      ],
+      "times_shown": 2
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "back",
         "weight": "yes"
@@ -1531,6 +4101,740 @@
        {
         "count": "2",
         "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "left",
+        "does": "kicks",
+        "where": "back",
+        "weight": "no"
+       }
+      ],
+      "said": [
+       "pas de assemble"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "chasse",
+       "jeté assemble"
+      ],
+      "times_shown": 4
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      8,
+      4
+     ],
+     "set_side_by_side": 4,
+     "compared": 4,
+     "same_foot": 4,
+     "mirrored": 0,
+     "where_compared": 4,
+     "same_where": 0,
+     "screen_compared": 4,
+     "same_screen": 4,
+     "rule_compared": 4,
+     "same_by_rule": 4
+    },
+    "close": {
+     "counts": [
+      8,
+      8
+     ],
+     "set_side_by_side": 8,
+     "compared": 8,
+     "same_foot": 8,
+     "mirrored": 0,
+     "where_compared": 8,
+     "same_where": 0,
+     "screen_compared": 8,
+     "same_screen": 0,
+     "rule_compared": 8,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "pointe-technique",
+   "youtube_id": "GWGPOHZazgY",
+   "start_s": 327,
+   "end_s": 339,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "press over those shoes",
+       "go through the demi point",
+       "weight in the balls of the feet"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "press over those shoes",
+       "through the demi point",
+       "weight in the balls of the feet"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "shoes",
+       "and demi-point",
+       "weight in the ball"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "press over those shoes",
+       "weight in the ball",
+       "those are the feet"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      2,
+      6
+     ],
+     "set_side_by_side": 2,
+     "compared": 2,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 2,
+     "same_where": 2,
+     "screen_compared": 2,
+     "same_screen": 0,
+     "rule_compared": 2,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      2,
+      8
+     ],
+     "set_side_by_side": 2,
+     "compared": 2,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 2,
+     "same_where": 0,
+     "screen_compared": 2,
+     "same_screen": 0,
+     "rule_compared": 2,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "ciranda",
+   "youtube_id": "dII1mMDJZ1U",
+   "start_s": 395,
+   "end_s": 415,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Frente e tras",
+       "Frente e tras",
+       "Com o derro oito"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "frente e atrás",
+       "frente e trás",
+       "frente e trás"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Ciranda com a Perna D",
+       "Frente e tras",
+       "Repete 4 Giros com Balanço"
+      ],
+      "times_shown": 4
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "frente e trás",
+       "frente e trás",
+       "frente e trás"
+      ],
+      "times_shown": 4
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      8,
+      8
+     ],
+     "set_side_by_side": 8,
+     "compared": 8,
+     "same_foot": 8,
+     "mirrored": 0,
+     "where_compared": 8,
+     "same_where": 8,
+     "screen_compared": 8,
+     "same_screen": 0,
+     "rule_compared": 8,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      4,
+      4
+     ],
+     "set_side_by_side": 4,
+     "compared": 4,
+     "same_foot": 4,
+     "mirrored": 0,
+     "where_compared": 4,
+     "same_where": 0,
+     "screen_compared": 4,
+     "same_screen": 4,
+     "rule_compared": 4,
+     "same_by_rule": 4
+    }
+   }
+  },
+  {
+   "slug": "mambo",
+   "youtube_id": "C3t1BbE6B6g",
+   "start_s": 11,
+   "end_s": 25,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
@@ -1538,6 +4842,173 @@
        {
         "count": "3",
         "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "our first dance is merengue",
+       "we are going to start with our left foot",
+       "march on the spot"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "5 6 march on the spot",
+       "march 2 3 4 5 6",
+       "do it again"
+      ],
+      "times_shown": 2
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Our first dance is merengue",
+       "We're going to start with our left foot",
+       "March on the spot"
+      ],
+      "times_shown": 3
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1545,6 +5016,7 @@
        {
         "count": "4",
         "foot": "right",
+        "screen": "left",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1552,6 +5024,7 @@
        {
         "count": "5",
         "foot": "left",
+        "screen": "right",
         "does": "steps",
         "where": "forward",
         "weight": "yes"
@@ -1559,42 +5032,2137 @@
        {
         "count": "6",
         "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Our first step is merengue",
+       "March on the spot",
+       "Do it again"
+      ],
+      "times_shown": 3
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      8,
+      8
+     ],
+     "set_side_by_side": 8,
+     "compared": 8,
+     "same_foot": 8,
+     "mirrored": 0,
+     "where_compared": 8,
+     "same_where": 8,
+     "screen_compared": 8,
+     "same_screen": 0,
+     "rule_compared": 8,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      2,
+      6
+     ],
+     "set_side_by_side": 2,
+     "compared": 2,
+     "same_foot": 2,
+     "mirrored": 0,
+     "where_compared": 2,
+     "same_where": 0,
+     "screen_compared": 2,
+     "same_screen": 0,
+     "rule_compared": 2,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "buchaechum-korea",
+   "youtube_id": "pG-Ehiala80",
+   "start_s": 35,
+   "end_s": 47,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "no",
+      "facing": "cannot tell",
+      "counts": [],
+      "said": [],
+      "times_shown": 0
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "no",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "none",
+        "screen": "none",
+        "does": "holds",
+        "where": "in place",
+        "weight": "no"
+       }
+      ],
+      "said": [
+       "The object I'm holding",
+       "is a fan called Buchae",
+       "in Korean"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "no",
+      "facing": "cannot tell",
+      "counts": [],
+      "said": [
+       "The object I'm holding in my hand is a fan called Buchae in Korean.",
+       "Collaboration between beautiful Korean culture and this fan brought",
+       "a cool breeze into a nice dance move."
+      ],
+      "times_shown": 0
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "no",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "none",
+        "screen": "none",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "The object I'm holding",
+       "is a fan called Buchae",
+       "in Korean"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      0,
+      1
+     ],
+     "set_side_by_side": 0,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      0,
+      1
+     ],
+     "set_side_by_side": 0,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "hully-gully",
+   "youtube_id": "BDBCZ8hdUfY",
+   "start_s": 210,
+   "end_s": 222,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Somebody that has some augmented step in it",
+       "So for the first in the first 8 you have it can cross",
+       "Keep cross"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "you have to cross"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "right",
+        "does": "kicks",
+        "where": "forward",
+        "weight": "no"
+       }
+      ],
+      "said": [
+       "so four",
+       "first",
+       "in the first eight you have a"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
         "does": "steps",
         "where": "in place",
         "weight": "yes"
        }
       ],
       "said": [
-       "So you've just learned the basics",
-       "or you're looking to learn",
-       "some new moves"
+       "step in",
+       "step out",
+       "kick cross"
+      ],
+      "times_shown": 2
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      8,
+      2
+     ],
+     "set_side_by_side": 2,
+     "compared": 2,
+     "same_foot": 2,
+     "mirrored": 0,
+     "where_compared": 2,
+     "same_where": 0,
+     "screen_compared": 2,
+     "same_screen": 0,
+     "rule_compared": 2,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      4,
+      6
+     ],
+     "set_side_by_side": 4,
+     "compared": 4,
+     "same_foot": 2,
+     "mirrored": 2,
+     "where_compared": 4,
+     "same_where": 0,
+     "screen_compared": 4,
+     "same_screen": 2,
+     "rule_compared": 4,
+     "same_by_rule": 2
+    }
+   }
+  },
+  {
+   "slug": "son-de-los-diablos",
+   "youtube_id": "PqXz2YWwQZE",
+   "start_s": 413,
+   "end_s": 435,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "lo hacen bastante rápido y dicen",
+       "tipo paso selva y se acabo",
+       "con la rátmica de un 1 2 3"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "con la rítmica de un dos tres"
       ],
       "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "1",
+       "2",
+       "3"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "lo hacen rapidísimo",
+       "tipo paso selva",
+       "se acabó"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      6,
+      3
+     ],
+     "set_side_by_side": 3,
+     "compared": 3,
+     "same_foot": 3,
+     "mirrored": 0,
+     "where_compared": 3,
+     "same_where": 1,
+     "screen_compared": 3,
+     "same_screen": 3,
+     "rule_compared": 3,
+     "same_by_rule": 3
+    },
+    "close": {
+     "counts": [
+      3,
+      4
+     ],
+     "set_side_by_side": 3,
+     "compared": 3,
+     "same_foot": 0,
+     "mirrored": 3,
+     "where_compared": 3,
+     "same_where": 0,
+     "screen_compared": 3,
+     "same_screen": 3,
+     "rule_compared": 3,
+     "same_by_rule": 3
+    }
+   }
+  },
+  {
+   "slug": "viennese-waltz",
+   "youtube_id": "DZn1ogwbAQA",
+   "start_s": 0,
+   "end_s": 12,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Viennese Waltz Tutorial"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "cannot tell",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "cannot tell",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "closes",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "Viennese Waltz Tutorial"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      6,
+      6
+     ],
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 6,
+     "mirrored": 0,
+     "where_compared": 6,
+     "same_where": 4,
+     "screen_compared": 6,
+     "same_screen": 3,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      6,
+      6
+     ],
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 4,
+     "mirrored": 2,
+     "where_compared": 4,
+     "same_where": 4,
+     "screen_compared": 6,
+     "same_screen": 2,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "khon-thailand",
+   "youtube_id": "OHB70uO-KI8",
+   "start_s": 36,
+   "end_s": 57,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "both",
+        "screen": "both",
+        "does": "holds",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "หย่องซ้าย",
+       "ท่าที่๑ หย่องซ้าย"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "both",
+        "screen": "both",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "ท่าที่หนึ่ง",
+       "หย่องซ้าย"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "ห่องข้าย"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "หย่องซ้าย",
+       "ขา ทั้ง สอง ข้าง",
+       "ทำ ท่า หย่อง"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      1,
+      1
+     ],
+     "set_side_by_side": 1,
+     "compared": 1,
+     "same_foot": 1,
+     "mirrored": 1,
+     "where_compared": 1,
+     "same_where": 1,
+     "screen_compared": 1,
+     "same_screen": 1,
+     "rule_compared": 1,
+     "same_by_rule": 1
+    },
+    "close": {
+     "counts": [
+      1,
+      1
+     ],
+     "set_side_by_side": 1,
+     "compared": 1,
+     "same_foot": 0,
+     "mirrored": 1,
+     "where_compared": 1,
+     "same_where": 0,
+     "screen_compared": 1,
+     "same_screen": 0,
+     "rule_compared": 1,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "fa-ataupati",
+   "youtube_id": "44SQSjciofc",
+   "start_s": 14,
+   "end_s": 32,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "partly",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "all standing together",
+       "in a good stance",
+       "keep your back straight"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "all standing together",
+       "make sure you in a good stance",
+       "like you are on a horse"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "no",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "cannot tell",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "cannot tell",
+        "where": "cannot tell",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "all standing together",
+       "in a good stance like this",
+       "pretend you're on a horse"
+      ],
+      "times_shown": 0
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "back straight",
+       "bent down",
+       "straight"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      1,
+      4
+     ],
+     "set_side_by_side": 1,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    },
+    "close": {
+     "counts": [
+      1,
+      2
+     ],
+     "set_side_by_side": 1,
+     "compared": 0,
+     "same_foot": 0,
+     "mirrored": 0,
+     "where_compared": 0,
+     "same_where": 0,
+     "screen_compared": 0,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "rueda-de-casino",
+   "youtube_id": "WhYRzXQzB_k",
+   "start_s": 14,
+   "end_s": 26,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "1",
+       "2",
+       "3"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "back",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "uno",
+       "dos",
+       "mujeres"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "forward",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "back",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "conteo",
+       "mujeres"
+      ],
+      "times_shown": 3
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "conteo",
+       "mujeres"
+      ],
+      "times_shown": 2
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      6,
+      6
+     ],
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 6,
+     "mirrored": 0,
+     "where_compared": 6,
+     "same_where": 2,
+     "screen_compared": 6,
+     "same_screen": 3,
+     "rule_compared": 6,
+     "same_by_rule": 3
+    },
+    "close": {
+     "counts": [
+      6,
+      6
+     ],
+     "set_side_by_side": 6,
+     "compared": 6,
+     "same_foot": 0,
+     "mirrored": 6,
+     "where_compared": 6,
+     "same_where": 0,
+     "screen_compared": 6,
+     "same_screen": 0,
+     "rule_compared": 0,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "afro-fusion",
+   "youtube_id": "SpTFND6uH9E",
+   "start_s": 103,
+   "end_s": 118,
+   "readings": {
+    "far": {
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "side to side",
+       "going and dropping"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "holds",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "2",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "holds",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "3",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "holds",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "4",
+        "foot": "cannot tell",
+        "screen": "cannot tell",
+        "does": "holds",
+        "where": "in place",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "the upper body and lower body",
+       "we go each side",
+       "side to side"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "side to side",
+       "as we go"
+      ],
+      "times_shown": 2
+     }
+    }
+   }
+  },
+  {
+   "slug": "rebolation",
+   "youtube_id": "r_EFeRL1X4o",
+   "start_s": 46,
+   "end_s": 58,
+   "readings": {
+    "far": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "colocar o peso do corpo",
+       "na parte da frente do pé"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "right",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "conseguir fazer esse movimento",
+       "fazer alguns exercícios",
+       "colocar o peso do corpo na parte da frente"
+      ],
+      "times_shown": 1
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "front",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "right",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "steps",
+        "where": "left",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "conseguir fazer esse movimento",
+       "colocar o peso do corpo",
+       "na frente do pé"
+      ],
+      "times_shown": 1
+     }
+    }
+   },
+   "compare": {
+    "far": {
+     "counts": [
+      2,
+      2
+     ],
+     "set_side_by_side": 2,
+     "compared": 2,
+     "same_foot": 0,
+     "mirrored": 2,
+     "where_compared": 2,
+     "same_where": 1,
+     "screen_compared": 2,
+     "same_screen": 1,
+     "rule_compared": 2,
+     "same_by_rule": 1
+    },
+    "close": {
+     "counts": [
+      8,
+      8
+     ],
+     "set_side_by_side": 8,
+     "compared": 8,
+     "same_foot": 8,
+     "mirrored": 0,
+     "where_compared": 8,
+     "same_where": 8,
+     "screen_compared": 8,
+     "same_screen": 0,
+     "rule_compared": 8,
+     "same_by_rule": 0
+    }
+   }
+  },
+  {
+   "slug": "blues-dancing",
+   "youtube_id": "pnRIZPhJ138",
+   "start_s": 136,
+   "end_s": 149,
+   "readings": {
+    "far": {
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "banging my knees against the drum",
+       "let's just do that together one more time"
+      ],
+      "times_shown": 1
+     }
+    },
+    "close": {
+     "gemini-3.5-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "right",
+        "screen": "right",
+        "does": "cannot tell",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "2",
+        "foot": "right",
+        "screen": "right",
+        "does": "cannot tell",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "3",
+        "foot": "right",
+        "screen": "right",
+        "does": "cannot tell",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "4",
+        "foot": "right",
+        "screen": "right",
+        "does": "cannot tell",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "5",
+        "foot": "right",
+        "screen": "right",
+        "does": "cannot tell",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "6",
+        "foot": "right",
+        "screen": "right",
+        "does": "cannot tell",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "7",
+        "foot": "right",
+        "screen": "right",
+        "does": "cannot tell",
+        "where": "in place",
+        "weight": "cannot tell"
+       },
+       {
+        "count": "8",
+        "foot": "right",
+        "screen": "right",
+        "does": "cannot tell",
+        "where": "in place",
+        "weight": "cannot tell"
+       }
+      ],
+      "said": [
+       "Let's just do that together",
+       "Let's just do that one more time",
+       "Let's just store that number"
+      ],
+      "times_shown": 2
+     },
+     "gemini-3.1-flash-lite": {
+      "feet_seen": "yes",
+      "facing": "side",
+      "counts": [
+       {
+        "count": "1",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "2",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "3",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "4",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "5",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "6",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "7",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       },
+       {
+        "count": "8",
+        "foot": "left",
+        "screen": "left",
+        "does": "steps",
+        "where": "in place",
+        "weight": "yes"
+       }
+      ],
+      "said": [
+       "And knees again",
+       "It's a drum",
+       "Let's just do that together"
+      ],
+      "times_shown": 4
      }
     }
    }
   }
  ],
+ "earlier": [
+  {
+   "trial": 1,
+   "on": "2026-12-21",
+   "summary": {
+    "windows": 8,
+    "read_both_ways_by_two": 5,
+    "far": {
+     "counts_written": 51,
+     "counts_with_a_foot_named": 45,
+     "compared": 16,
+     "same_foot": 6,
+     "mirrored": 8,
+     "where_compared": 16,
+     "same_where": 9
+    },
+    "close": {
+     "counts_written": 45,
+     "counts_with_a_foot_named": 44,
+     "compared": 17,
+     "same_foot": 12,
+     "mirrored": 4,
+     "where_compared": 17,
+     "same_where": 11
+    }
+   }
+  }
+ ],
  "summary": {
-  "windows": 8,
-  "read_both_ways_by_two": 5,
+  "windows": 30,
+  "read_both_ways_by_two": 28,
   "far": {
-   "counts_written": 51,
-   "counts_with_a_foot_named": 45,
-   "compared": 16,
-   "same_foot": 6,
-   "mirrored": 8,
-   "where_compared": 16,
-   "same_where": 9
+   "counts_written": 260,
+   "counts_with_a_foot_named": 253,
+   "compared": 97,
+   "same_foot": 68,
+   "mirrored": 28,
+   "where_compared": 97,
+   "same_where": 52,
+   "screen_compared": 97,
+   "same_screen": 44,
+   "rule_compared": 78,
+   "same_by_rule": 33,
+   "turned_by_the_reader": 202,
+   "turned_rightly": 97,
+   "windows_seen_from_the_front": 11,
+   "front_compared": 30,
+   "front_same_foot": 9,
+   "front_same_by_rule": 14
   },
   "close": {
-   "counts_written": 45,
-   "counts_with_a_foot_named": 44,
-   "compared": 17,
-   "same_foot": 12,
-   "mirrored": 4,
-   "where_compared": 17,
-   "same_where": 11
+   "counts_written": 267,
+   "counts_with_a_foot_named": 264,
+   "compared": 106,
+   "same_foot": 56,
+   "mirrored": 49,
+   "where_compared": 101,
+   "same_where": 41,
+   "screen_compared": 106,
+   "same_screen": 36,
+   "rule_compared": 79,
+   "same_by_rule": 27,
+   "turned_by_the_reader": 195,
+   "turned_rightly": 91,
+   "windows_seen_from_the_front": 10,
+   "front_compared": 42,
+   "front_same_foot": 18,
+   "front_same_by_rule": 13
   }
  }
 }
