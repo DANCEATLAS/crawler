@@ -2,6 +2,12 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models or launch; Lovable builds only as the prepared batches of `LOVABLE_BATCHES.md` (owner, 21 November).
 
+## Owner update — 22 December 2026, 08:59: solve them
+
+**His words, as he wrote them (English).** "open chrome" and, in the same minute: "i need you to solve all the issues of these critical matters".
+
+(The matters are what the second reader found on 21 December and the two limits he asked about that afternoon, films and music. He asks for them solved, not reported. What was mended that day, what was not and why, and the order from there: `LEDGER.md`, open item 57; the holes one by one: `VULNERABILITIES.md`, J42 to J52. One thing was put to him, because his own rule asks his yes for it: whether what the mentor's research holds from learners' comments is taken out.)
+
 ## Owner update — 21 December 2026, 14:26: films learned deeply; the music's limit
 
 **His words, as he wrote them (English).** "yes ok - go - also make sure videos are learned deeply - how can that happen - most of the dancing insight is from analyzing movement or mimicking - i want to know this is solved. also i want to solve the music rights and music researched. i want to know both in vid/music you find me the best, you learn from vids or mimick is key to learn the dance, developing this capacity is key, can this be now happening? or just save dif videos based on te crowd wisdom analysis. i need to know the dance teaching has hacked this limit and also the music limit."
