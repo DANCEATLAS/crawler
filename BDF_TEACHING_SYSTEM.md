@@ -12,7 +12,7 @@ _Rebuilt 2026-12-23 by `pipeline/teaching.py`. It grows every night at no cost. 
 | Dances and dance families those lessons cover | 190 dances, 10 families |
 | Learner comments read (kept as themes, no names) | 19,661 |
 | Moments where a teacher adapts to a difficulty | 455 |
-| Research notes with checked quotes | 135 of 147 topics, and 82 papers from the open search (616 findings) |
+| Research notes with checked quotes | 138 of 147 topics, and 84 papers from the open search (633 findings) |
 | Teaching practices backed by two or more kinds of evidence | 39 of 43 (28 by all three) |
 | Default rules that stand on teachers and studies alone, with nothing from learners' comments | 38 of 39 |
 | Answers to a difficulty that stand on what the films show | 18 of 25 (7 on learners' comments alone) |
@@ -20,7 +20,7 @@ _Rebuilt 2026-12-23 by `pipeline/teaching.py`. It grows every night at no cost. 
 
 Three kinds of evidence are joined for every practice: **teachers** (at least three ranked teachers do it), **learners** (their comments speak of it) and **research** (a note with checked quotes). ●●● means all three.
 
-New in the last seven days: 130 lessons studied (Akosua Akoto, Alyssa Kuhn, Arthritis Adventure, Anna McNulty, BHANGRAlicious, Baila Facilito, Ballet For All, Ballet Reign, Ballet with Kate), 58 research notes.
+New in the last seven days: 130 lessons studied (Akosua Akoto, Alyssa Kuhn, Arthritis Adventure, Anna McNulty, BHANGRAlicious, Baila Facilito, Ballet For All, Ballet Reign, Ballet with Kate), 63 research notes.
 
 ## The teaching DNA so far
 
@@ -34,9 +34,9 @@ What a teacher does, wherever two or more kinds of evidence agree. This list gro
 **Build it**
 - Teach one small piece at a time and practise it before adding the next. ●●● (271 teachers in 10 dance families; 177 learner comments; 7 research notes)
 - Feet first; add arms, styling and turns only when the feet are steady. ●●● (131 teachers in 10 dance families; 7 learner comments; 3 research notes)
-- Start slow and speed up in steps to full tempo. ●●● (61 teachers in 10 dance families; 17 learner comments; 3 research notes)
+- Start slow and speed up in steps to full tempo. ●●● (61 teachers in 10 dance families; 17 learner comments; 4 research notes)
 - Count out loud or speak the rhythm. ●●● (120 teachers in 10 dance families; 36 learner comments; 26 research notes)
-- Bring in the music early, not only at the end. ●●● (83 teachers in 9 dance families; 28 learner comments; 17 research notes)
+- Bring in the music early, not only at the end. ●●● (83 teachers in 9 dance families; 28 learner comments; 18 research notes)
 - Repeat more than feels necessary, with follow-along rounds. ●●● (184 teachers in 10 dance families; 42 learner comments; 18 research notes)
 - End with a recap and one small practice to take away. ●●● (35 teachers in 8 dance families; 4 learner comments; 7 research notes)
 - Once a step holds, change one thing (the song, the direction, where it starts) and let the learner find it again. ●● (13 teachers in 6 dance families; 0 learner comments; 1 research note)
@@ -53,15 +53,15 @@ What a teacher does, wherever two or more kinds of evidence agree. This list gro
 **Stay with it**
 - Get the learner dancing something real in the first minutes. ●●● (155 teachers in 10 dance families; 28 learner comments; 5 research notes)
 - Tell learners they can do it, and name each small win. ●●● (182 teachers in 10 dance families; 49 learner comments; 17 research notes)
-- Treat mistakes as normal, and show your own. ●●● (63 teachers in 10 dance families; 5 learner comments; 10 research notes)
+- Treat mistakes as normal, and show your own. ●●● (63 teachers in 10 dance families; 5 learner comments; 12 research notes)
 - Bring humour and visible joy. ●●● (47 teachers in 8 dance families; 104 learner comments; 20 research notes)
-- Offer choices: the tempo, the variation, when to pause. ●●● (34 teachers in 7 dance families; 5 learner comments; 19 research notes)
-- Connect the learner with others: a partner, a challenge, something to share. ●●● (28 teachers in 9 dance families; 8 learner comments; 43 research notes)
+- Offer choices: the tempo, the variation, when to pause. ●●● (34 teachers in 7 dance families; 5 learner comments; 20 research notes)
+- Connect the learner with others: a partner, a challenge, something to share. ●●● (28 teachers in 9 dance families; 8 learner comments; 45 research notes)
 - Give a reason to come back: the next step, a series, a routine. ●●● (171 teachers in 10 dance families; 20 learner comments; 26 research notes)
 
 **Fit the person**
 - Name the common mistake and show the fix. ●●● (92 teachers in 10 dance families; 17 learner comments; 3 research notes)
-- Offer an easier version the moment a step is hard. ●●● (38 teachers in 6 dance families; 5 learner comments; 9 research notes)
+- Offer an easier version the moment a step is hard. ●●● (38 teachers in 6 dance families; 5 learner comments; 10 research notes)
 - Offer a harder version to those who are ready. ●●● (91 teachers in 10 dance families; 23 learner comments; 12 research notes)
 - Give options for different bodies, small rooms and no partner. ●●● (39 teachers in 8 dance families; 105 learner comments; 19 research notes)
 - Teach learners how to check themselves. ●●● (31 teachers in 8 dance families; 11 learner comments; 12 research notes)
@@ -70,10 +70,10 @@ What a teacher does, wherever two or more kinds of evidence agree. This list gro
 **Be a mentor**
 - Say what the learner may be feeling, and answer it. ●● (168 teachers in 10 dance families; 0 learner comments; 8 research notes)
 - Share your own beginnings and struggles. ●● (15 teachers in 4 dance families; 0 learner comments; 4 research notes)
-- Say, and show, that dance belongs to everybody. ●●● (82 teachers in 10 dance families; 19 learner comments; 6 research notes)
+- Say, and show, that dance belongs to everybody. ●●● (82 teachers in 10 dance families; 19 learner comments; 7 research notes)
 - Treat the learner as a dancer from the first minute. ●●● (21 teachers in 7 dance families; 3 learner comments; 8 research notes)
 - Show the road ahead and how long it honestly takes. ●●● (23 teachers in 9 dance families; 6 learner comments; 8 research notes)
-- Ask the learner to notice how it felt. ●● (55 teachers in 9 dance families; 0 learner comments; 14 research notes)
+- Ask the learner to notice how it felt. ●● (55 teachers in 9 dance families; 0 learner comments; 15 research notes)
 - Give permission to pause and to come back tomorrow. ●● (43 teachers in 8 dance families; 0 learner comments; 7 research notes)
 
 **Pass it on**
@@ -393,8 +393,8 @@ _anyone can dance: any body, any age, no talent needed._
 - Line Dance with Coral (Line dance, [0:24](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=24s)): The teacher introduces herself and the dance, emphasizing that it is very basic and can be done to almost any song.
 - Learners (say it clicked, 10): accessibility for older adults
 - Learners (find hard, 5): feeling shy or too old to learn
+- Research (what keeps people from dancing): Barriers to dancing include physical limitations, aesthetic and socio-economic hurdles, and cultural exclusion, while enjoyment and positive relationships foster commitment.
 - Research (embarrassment and body image): Body-oriented movement and dance interventions help improve body image, physical efficacy, and embodied awareness. → Focus on building the learner's sense of physical efficacy and capability through movement.
-- Research (moving in a heavy body): For adults with higher BMI, physical activity and weight management are hindered by motivation barriers, mental health declines, and weight stigma, but supported by high autonomous motivation, self-efficacy, and enjoyable, low-cost, group-based activities.
 
 ### Normalise mistakes ●●●
 _mistakes are expected; the teacher makes light of them or shows their own._
@@ -403,8 +403,8 @@ _mistakes are expected; the teacher makes light of them or shows their own._
 - Oleg Astakhov (Swing, [1:30](https://www.youtube.com/watch?v=RUCbV8C9CVE&t=90s)): The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier.
 - Line Dance with Coral (Line dance, [2:18](https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s)): The teacher says it can get confusing if you don't do it lots of times, and then repeats the sequence.
 - Learners (find hard, 5): looking silly or funny in the mirror
+- Research (what keeps people from dancing): Barriers to dancing include physical limitations, aesthetic and socio-economic hurdles, and cultural exclusion, while enjoyment and positive relationships foster commitment.
 - Research (growth mindset): Believing that abilities can be developed through effort helps learners embrace challenges, learn from mistakes, and stay engaged in skill acquisition. → Praise learners specifically for their effort, persistence, and the strategies they use rather than labeling them as naturally talented.
-- Research (psychological safety): Psychological safety creates an environment where learners feel free to take risks and focus on the task at hand without fear of judgment or negative consequences for making mistakes. → Explicitly state at the beginning of the lesson that mistakes are a normal and expected part of the learning process.
 
 ### Tempo ramp ●●●
 _slow first, then faster, then full speed._
@@ -990,6 +990,13 @@ Replacing small amounts of sitting time with light physical activity is benefici
 - In a cross-sectional analysis of 1,937 adults, replacing sedentary behavior with light-intensity physical activity was associated with more favorable outcomes for diabetes risk markers. — "For diabetes risk markers, replacing SB with LIPA was associated with more favorable outcomes." ([source](https://europepmc.org/article/MED/26461112))
 - In a study of 173 adults (67 men and 106 women with a mean age of 53.3 years), objectively measured light-intensity physical activity was negatively and significantly associated with 2-h plasma glucose. — "light-intensity activity time (b = -0.25, -0.45 to -0.06, P = 0.012) and moderate- to vigorous-intensity activity time (b = -1.07, -1.77 to -0.37, P = 0.003) were negatively associated." ([source](https://europepmc.org/article/MED/17473059))
 - Substitute light-intensity activity for sedentary time as a practical preventive strategy to reduce health risks. — "suggest that substituting light-intensity activity for television viewing or other sedentary time may be a practical and achievable preventive strategy to reduce the risk of type 2 diabetes and cardiovascular disease." ([source](https://europepmc.org/article/MED/17473059))
+
+### A machine that speaks first
+Proactive voice assistants can enhance user engagement and provide the right information at the right time, but poorly timed interventions risk interrupting users, causing distraction, annoyance, or privacy violations.
+- Proactive voice assistants can enhance user engagement and facilitate quicker insights during interactive tasks. — "Results suggest that the proactive assistant enhanced user engagement and facilitated quicker insights." ([source](https://arxiv.org/abs/2409.10797))
+- Proactive interactions initiated without prompting carry the danger of interrupting the user too much, which can be distracting or annoying. — "However, achieving this is not straightforward, since there is the danger it could interrupt what the user is doing too much, resulting in it being distracting or annoying." ([source](https://arxiv.org/abs/2005.01322))
+- Unprompted interventions by a device risk unwittingly revealing sensitive or private information to third parties. — "Furthermore, it could unwittingly, reveal sensitive/private information to third parties." ([source](https://arxiv.org/abs/2005.01322))
+- Limits: Findings are based on preprints that have not been reviewed by other researchers.
 
 ### A passion that is good and one that holds
 Harmonious passion supports well-being and positive affect, whereas obsessive passion is linked to negative outcomes, problematic behaviors, and decreased well-being.
@@ -1620,15 +1627,7 @@ Mouth music, or vocalized rhythm, serves as a traditional tool to provide musica
 - For the teacher: Use vocalized rhythms or 'mouth music' to help students internalize the tempo and phrasing of a dance when instrumental music is not available.
 - For the teacher: Encourage students to use rhythmic vocables to help them remember the timing of complex dance steps.
 
-### Movement sonification
-Adding real-time sound to movement improves motor learning and precision by engaging auditory-motor brain areas alongside vision and proprioception.
-- Combining sound with movement helps people learn complex motor skills with greater precision and reliability. — "A growing number of studies indicates an enhanced impact of multimodal stimuli on motor perception, motor control and motor learning in terms of better precision and reliability of the related actions." ([source](https://europepmc.org/article/MED/27303255))
-- Real-time movement sonification can accelerate the acquisition of a complex motor skill compared to visual feedback alone. — "Participants treated with additional movement sonification showed better performance compared to both other groups." ([source](https://europepmc.org/article/MED/27303255))
-- Auditory information interacts closely with motor areas of the brain to support movement execution, control, and learning. — "Numerous neurobiological and behavioral studies have demonstrated the close interaction between auditory and motor areas of the brain, and the importance of auditory information for movement execution, control, and learning." ([source](https://europepmc.org/article/MED/30809175))
-- For the teacher: Use real-time sound cues or musical rhythms linked to the learner's motion parameters to reinforce correct movement execution.
-- Limits: Concurrent error-based auditory feedback may be impractical or less effective for complex 3-dimensional tasks if it leads to the correction of task-irrelevant errors.
-
-## Papers found by the open search (82; the most cited first)
+## Papers found by the open search (84; the most cited first)
 
 ### Action observation and acquired motor skills: an fmri study with expert dancers
 Brain activation during action observation is significantly modulated by the observer's personal motor repertoire and expertise.

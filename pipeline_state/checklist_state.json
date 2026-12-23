@@ -124,7 +124,7 @@
    "lines": 1335,
    "by_hand": 603,
    "by_the_machine": 11,
-   "questions": 803,
+   "questions": 806,
    "questions_by_the_machine": 83,
    "ties": 1137,
    "hold": 12,
@@ -202,7 +202,7 @@
   "P13": "nothing",
   "T1": "partial",
   "T1.1": "partial",
-  "T1.2": "partial",
+  "T1.2": "nightly",
   "T1.3": "partial",
   "T2": "partial",
   "T3": "partial",
@@ -332,7 +332,7 @@
   "C7": "partial",
   "C7.1": "nightly",
   "C7.2": "nothing",
-  "C7.3": "partial",
+  "C7.3": "nightly",
   "C8": "nothing",
   "C9": "paper",
   "C10": "nothing",
@@ -350,7 +350,7 @@
   "O9": "unknown",
   "O10": "nothing",
   "N1": "partial",
-  "N1.9": "partial",
+  "N1.9": "nightly",
   "N1.1": "partial",
   "N.hole.J8": "gap",
   "N1.2": "partial",
@@ -1338,7 +1338,7 @@
   "T.topic.dance_and_troubles_of_the_mind": "partial",
   "T.topic.dance_and_sleep": "partial",
   "T.topic.dance_and_how_a_person_sees_themselves": "partial",
-  "T.topic.what_keeps_people_from_dancing": "nothing",
+  "T.topic.what_keeps_people_from_dancing": "partial",
   "T.topic.a_first_step_for_a_person_who_does_not_move": "partial",
   "T.topic.moving_in_a_heavy_body": "partial",
   "T.topic.speaking_without_pressure": "partial",
@@ -1351,7 +1351,7 @@
   "T.topic.a_passion_that_is_good_and_one_that_holds": "partial",
   "T.topic.when_moving_itself_becomes_a_compulsion": "partial",
   "T.topic.how_a_talk_with_a_machine_is_begun": "partial",
-  "T.topic.a_machine_that_speaks_first": "nothing",
+  "T.topic.a_machine_that_speaks_first": "partial",
   "T.topic.taking_turns_with_a_machine": "partial",
   "T.topic.a_figure_that_stays_with_a_person_for_months": "partial",
   "T2.1": "partial",
@@ -1455,9 +1455,9 @@
   "N.open.55": "gap",
   "N.open.56": "gap",
   "N.open.57": "gap",
-  "T.topic.what_learners_find_hard_in_a_dance_class": "nothing",
+  "T.topic.what_learners_find_hard_in_a_dance_class": "partial",
   "T.topic.what_learners_say_helped_them_learn_to_dance": "partial",
-  "T.topic.why_learners_stop_coming_to_dance_classes": "partial",
+  "T.topic.why_learners_stop_coming_to_dance_classes": "nothing",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
@@ -5397,6 +5397,55 @@
    "how": "new",
    "to": "partial",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T1.2",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "C7.3",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N1.9",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.what_keeps_people_from_dancing",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.a_machine_that_speaks_first",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.what_learners_find_hard_in_a_dance_class",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.why_learners_stop_coming_to_dance_classes",
+   "how": "worse",
+   "from": "partial",
+   "to": "nothing"
   }
  ]
 }

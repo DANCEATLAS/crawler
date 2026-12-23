@@ -1,34 +1,5 @@
 [
  {
-  "stage": "sync",
-  "started": "2026-12-16T07:20:01Z",
-  "finished": "2026-12-16T07:21:22Z",
-  "counters": {
-   "patched": 34,
-   "inserted_publish": 10,
-   "inserted_review": 5,
-   "patch_nomatch": 2,
-   "skipped_reject_new": 1
-  },
-  "notes": [
-   "dances columns known: 32; pipeline columns present: []",
-   "sync targets: 52"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "report",
-  "started": "2026-12-16T07:21:22Z",
-  "finished": "2026-12-16T07:21:26Z",
-  "counters": {
-   "review_items": 992
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "health",
   "started": "2026-12-16T19:30:35Z",
   "finished": "2026-12-16T19:30:35Z",
@@ -11577,6 +11548,87 @@
    "ties_open": 1087,
    "never_gone_over_by_a_session": 796,
    "still_one_line": 400,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 201,
+   "shield_said_and_every_line_at_nothing": 55,
+   "shield_oldest_said_at_nothing_days": 42,
+   "shield_messages_of_the_chat": 83,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 163,
+   "grew_by": 15
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); E3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "teaching",
+  "started": "2026-12-23T04:51:18Z",
+  "finished": "2026-12-23T04:55:02Z",
+  "counters": {
+   "science_ok": 3,
+   "science_kept": 1,
+   "science_thin": 1,
+   "science_left_for_a_night_the_index_answers": 1,
+   "science_asked_and_did_not_stand_with_an_index_away": 1,
+   "paper_ok": 2,
+   "paper_thin": 2,
+   "llm_calls": 19,
+   "llm_failures": 8,
+   "llm_requests": 10,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "an open index of papers did not answer tonight (arXiv): 1 subject left unread; nothing was written against them and they are asked again tomorrow",
+   "asked about and did not stand while an index was away, nothing written: how_a_figure_moves_when_it_talks (0 of 0 quotes found in 4 sources; the reader said they are not about it)",
+   "teachers ranked: 1009; lessons to study for method: 0 (budget 12, 3 on the basics, 0 of them a teacher's talk; 3 read once more for the practices added since they were read, 70 such lessons waiting); engine on",
+   "model trouble: overloaded 3, day_quota_used_up 3, model_gone 1, unusable_answer 1",
+   "refused for quota: gemini-3.1-flash-lite (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 500, retry in 11306s); gemini-3.8-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 11140s); gemini-3.7-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 11140s)",
+   "answered by: gemini-3.5-flash-lite 7, gemini-3.6-flash 2, gemini-3.1-flash-lite 1",
+   "teaching research: 439 lessons of 405 teachers studied (438 with the mentor look), 138 topic notes and 84 paper notes, 39 practices with two or more kinds of evidence"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-23T04:55:04Z",
+  "finished": "2026-12-23T04:55:04Z",
+  "counters": {
+   "page_read_in_full_characters": 74440,
+   "lines": 1335,
+   "written_by_hand": 603,
+   "proposed_by_the_machine": 11,
+   "moved_in_7_days_better": 95,
+   "moved_in_7_days_worse": 11,
+   "moved_in_7_days_new": 227,
+   "moved_in_7_days_gone": 7,
+   "do_not_work": 759,
+   "work_in_part": 466,
+   "work": 110,
+   "questions_nobody_has_answered": 806,
+   "ties_declared": 1137,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 38,
+   "ties_open": 1087,
+   "never_gone_over_by_a_session": 796,
+   "still_one_line": 397,
    "not_reached_from_the_launch": 0,
    "documents_never_read_for_the_list": 19,
    "not_on_the_list": 0,

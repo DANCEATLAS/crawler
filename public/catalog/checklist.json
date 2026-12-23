@@ -35,12 +35,12 @@
     "says": "The best teacher",
     "state": "partial",
     "rests_on": 270,
-    "work": 9,
-    "partly": 207,
-    "do_not": 54,
+    "work": 10,
+    "partly": 208,
+    "do_not": 52,
     "by_hand": 48,
     "by_hand_that_do_not_work": 29,
-    "questions": 72,
+    "questions": 75,
     "weakest": [
      "T2.3",
      "T2.2",
@@ -341,8 +341,8 @@
     "says": "The law of the first countries allows it: children, machines that befriend, privacy, music",
     "state": "nothing",
     "rests_on": 30,
-    "work": 3,
-    "partly": 6,
+    "work": 4,
+    "partly": 5,
     "do_not": 21,
     "by_hand": 21,
     "by_hand_that_do_not_work": 15,
@@ -451,23 +451,23 @@
   "counted_by_the_machine": 721,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 11,
   "by_state": {
-   "nightly": 80,
+   "nightly": 83,
    "proven": 0,
    "kept": 27,
-   "partial": 467,
+   "partial": 466,
    "unknown": 107,
-   "nothing": 367,
+   "nothing": 365,
    "paper": 99,
    "gap": 188
   },
-  "work": 107,
-  "partly": 467,
-  "do_not_work": 761,
-  "questions_nobody_has_answered": 803,
+  "work": 110,
+  "partly": 466,
+  "do_not_work": 759,
+  "questions_nobody_has_answered": 806,
   "questions_asked_by_the_machine": 83,
   "never_gone_over_by_a_session": 796,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 400,
+  "still_one_line": 397,
   "say_nothing_of_what_is_not_understood": 94,
   "ties": {
    "declared": 1137,
@@ -515,8 +515,8 @@
    "lines_a_reading_bears_on": 19
   },
   "moved_in_the_last_7_days": {
-   "better": 89,
-   "worse": 10,
+   "better": 95,
+   "worse": 11,
    "new": 227,
    "gone": 7
   },
@@ -1500,7 +1500,7 @@
    ]
   },
   "where_the_night_goes": {
-   "lines_the_night_feeds": 371,
+   "lines_the_night_feeds": 373,
    "of_them_in_the_weakest_domains": 52,
    "the_weakest_domains": [
     "B",
@@ -1588,7 +1588,7 @@
      "lines": 32,
      "do_not_work": 23,
      "fed_by_the_night": 3,
-     "rose_in_30_days": 2,
+     "rose_in_30_days": 3,
      "share_that_does_not_work": 0.72
     },
     {
@@ -1624,7 +1624,7 @@
      "lines": 180,
      "do_not_work": 115,
      "fed_by_the_night": 51,
-     "rose_in_30_days": 11,
+     "rose_in_30_days": 12,
      "share_that_does_not_work": 0.64
     },
     {
@@ -1667,10 +1667,10 @@
      "id": "T",
      "name": "The mentor: how dancing is taught",
      "lines": 265,
-     "do_not_work": 50,
-     "fed_by_the_night": 197,
-     "rose_in_30_days": 52,
-     "share_that_does_not_work": 0.19
+     "do_not_work": 48,
+     "fed_by_the_night": 199,
+     "rose_in_30_days": 56,
+     "share_that_does_not_work": 0.18
     }
    ]
   },
@@ -2132,8 +2132,8 @@
    "why": "Children, health, privacy, rights, the peoples the dances belong to.",
    "lines": 32,
    "by_hand": 22,
-   "work": 3,
-   "partly": 6,
+   "work": 4,
+   "partly": 5,
    "do_not": 23,
    "questions": 19,
    "share_that_does_not_work": 0.72,
@@ -2188,8 +2188,8 @@
    "why": "The nightly work, its engines, its window, its records.",
    "lines": 180,
    "by_hand": 20,
-   "work": 35,
-   "partly": 30,
+   "work": 36,
+   "partly": 29,
    "do_not": 115,
    "questions": 36,
    "share_that_does_not_work": 0.64,
@@ -2258,11 +2258,11 @@
    "why": "The DNA of BDF: the research into how the best teachers teach, and the conversation it holds.",
    "lines": 265,
    "by_hand": 43,
-   "work": 9,
-   "partly": 206,
-   "do_not": 50,
-   "questions": 70,
-   "share_that_does_not_work": 0.19,
+   "work": 10,
+   "partly": 207,
+   "do_not": 48,
+   "questions": 73,
+   "share_that_does_not_work": 0.18,
    "not_reached_from_the_launch": 0
   }
  ],
@@ -7262,7 +7262,7 @@
    },
    {
     "line": "T1.2",
-    "state": "partial",
+    "state": "nightly",
     "waits_for": "P4",
     "whose_state_is": "nothing"
    },
@@ -7436,7 +7436,7 @@
    },
    {
     "line": "C7.3",
-    "state": "partial",
+    "state": "nightly",
     "waits_for": "X3.2",
     "whose_state_is": "nothing"
    },
@@ -9900,6 +9900,55 @@
   {
    "day": "2026-12-23",
    "id": "T.topic.why_learners_stop_coming_to_dance_classes",
+   "how": "worse",
+   "from": "partial",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.what_learners_find_hard_in_a_dance_class",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.a_machine_that_speaks_first",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.what_keeps_people_from_dancing",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N1.9",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "C7.3",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T1.2",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.why_learners_stop_coming_to_dance_classes",
    "how": "new",
    "to": "partial",
    "by": "what the machine counts"
@@ -11247,55 +11296,6 @@
    "how": "better",
    "from": "nothing",
    "to": "partial"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "A11.20",
-   "how": "better",
-   "from": "paper",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "A11.7",
-   "how": "better",
-   "from": "paper",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "N.open.50",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "N.hole.J33",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "N.stage.dossier",
-   "how": "new",
-   "to": "partial",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "X3.1",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "A11.20",
-   "how": "new",
-   "to": "paper",
-   "by": "a session"
   }
  ],
  "forecasts": [
@@ -11462,7 +11462,6 @@
    "P11",
    "P13",
    "T1.1",
-   "T1.2",
    "T1.3",
    "T5",
    "T11",
@@ -11519,7 +11518,6 @@
    "X10.3",
    "C3.m1",
    "C7.2",
-   "C7.3",
    "C8",
    "C9",
    "C10.m2",
@@ -11532,7 +11530,6 @@
    "O8",
    "O9",
    "O10",
-   "N1.9",
    "N9",
    "N10.1",
    "F1.1",
@@ -15271,7 +15268,8 @@
    "state": "partial",
    "not_understood": [
     "22 December: the three sources are named and none is built as a replacement. The lesson reader already keeps 'common mistakes' as the teacher says them; the shelf of studies exists; the product has no learners yet. Until the owner answers Q11 the themes written from comments stand in the research, and nothing is added to them.",
-    "23 December: built for what is hard, from the films and (asked, not yet answered) from studies that asked learners. Nothing takes the place of 'what a lesson meant to learners', of 'what made a step fall into place', of the order of teachers, or of 7 answers known from comments alone. Whether a moment marked 'before a hard part' is one was read by eye on a handful. The product's own learners: none yet."
+    "23 December: built for what is hard, from the films and (asked, not yet answered) from studies that asked learners. Nothing takes the place of 'what a lesson meant to learners', of 'what made a step fall into place', of the order of teachers, or of 7 answers known from comments alone. Whether a moment marked 'before a hard part' is one was read by eye on a handful. The product's own learners: none yet.",
+    "23 December, after the run: the film witness is published. The studies: 'what learners find hard' did not stand on its first reading, its search was wrong and was corrected the same day; its second reading is not read."
    ],
    "added": "2026-12-22",
    "examined": "2026-12-23"
@@ -15281,9 +15279,9 @@
    "parent": "T1",
    "domain": "T",
    "text": "When it is hard: the difficulty as teachers name it on film, what they do at the hard moment, what they offer; three teachers or more",
-   "state": "partial",
+   "state": "nightly",
    "not_understood": [
-    "23 December: the published research carries it from the night of 23 December; that night is not read. A hard moment is what one cheap reader marked as one; no second reader looks at it."
+    "23 December: a hard moment is what one cheap reader marked as one; no second reader looks at it, and no learner has been met with any of these answers."
    ],
    "with": [
     "T8",
@@ -17131,7 +17129,7 @@
    "parent": "C7",
    "domain": "C",
    "text": "No page calls sacred a dance it teaches: a dance filed under ritual and sacred and read as open shows no family in the open files",
-   "state": "partial",
+   "state": "nightly",
    "not_understood": [
     "23 December (J54): found by opening the Polonaise's page as a visitor. The filing itself is still wrong for such dances: eight families have no place for a martial game or a dance of war. 100 entries show no family; a second filing by the writer is not built."
    ],
@@ -17383,7 +17381,7 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's first step reaches no network: a test that would is refused there and named, and the step fails on the name",
-   "state": "partial",
+   "state": "nightly",
    "not_understood": [
     "23 December (J56): built on the day two tests were found reaching an index. Its first night is not read. The old crawler's own connections are outside it. What else differs between this machine and the night's (the clock beyond two zones, keys in its surroundings) is guarded only where somebody thought of it."
    ],
@@ -27215,7 +27213,8 @@
    "text": "What BDF gives that a filmed lesson cannot: 'the student beats his teacher'",
    "state": "nothing",
    "not_understood": [
-    "He said on 2 December that people do not really learn to dance from a filmed lesson. Everything the mentor knows is drawn from filmed lessons. What is the part a film cannot give, and where is the evidence for it?"
+    "He said on 2 December that people do not really learn to dance from a filmed lesson. Everything the mentor knows is drawn from filmed lessons. What is the part a film cannot give, and where is the evidence for it?",
+    "23 December, a lead from the index of education, read by one cheap model from an abstract (eric.ed.gov, EJ1138167, a study of Greek traditional dance, 2016): a person with little or no relation to dance is likely to learn a dance from the video service, 'yet it is questionable what kind of dance'. The paper itself was not read. It is the first source on this line that speaks to what a film can and cannot give."
    ],
    "with": [
     "T15",
@@ -27223,7 +27222,7 @@
     "E3"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-23"
   },
   {
    "id": "T17",
@@ -30992,8 +30991,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: what keeps people from dancing",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "5 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-16",
    "bound": {
     "kind": "topic",
@@ -31161,8 +31160,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: a machine that speaks first",
-   "state": "nothing",
-   "figure": "no note of it yet",
+   "state": "partial",
+   "figure": "3 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-16",
    "bound": {
     "kind": "topic",
@@ -31294,7 +31293,8 @@
    "text": "The reader of studies asks the index that holds its subject: teaching and the learner's side are asked of the index of education research",
    "state": "partial",
    "not_understood": [
-    "23 December: its first night is not read. Whether a peer-reviewed abstract says what learners said, or only that they were asked, is not known. The directory of open journals and the French archive are still asked nothing about teaching (J55)."
+    "23 December: its first night is not read. Whether a peer-reviewed abstract says what learners said, or only that they were asked, is not known. The directory of open journals and the French archive are still asked nothing about teaching (J55).",
+    "23 December, the first run against the index (atlas_daily 152): it answered for all six subjects asked; three that stood on nothing stand. The three searches of the learner's side brought records that were not about them: they had been tried by hand and their records counted, not read (J55). Corrected to the index's own descriptor for dance education; what stands on the corrected searches is not known. For mentoring the findings that stood came from the encyclopedia and a paper on medicine, not from the index's papers on mentoring in dance: nothing tells the reader which sources are the subject's own."
    ],
    "with": [
     "T1.1",
@@ -32835,8 +32835,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: what learners find hard in a dance class",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "4 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-23",
    "bound": {
     "kind": "topic",
@@ -32861,8 +32861,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: why learners stop coming to dance classes",
-   "state": "partial",
-   "figure": "1 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "nothing",
+   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-23",
    "bound": {
     "kind": "topic",

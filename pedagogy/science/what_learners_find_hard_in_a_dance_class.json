@@ -5,54 +5,80 @@
   "regression",
   "normalise_mistakes"
  ],
- "written_at": "2026-12-23T04:36:09Z",
+ "written_at": "2026-12-23T04:51:20Z",
  "question": 2,
  "sources": [
   {
-   "url": "https://eric.ed.gov/?id=EJ1248836",
+   "url": "https://eric.ed.gov/?id=EJ851732",
    "kind": "paper",
-   "title": "\"I'm Gonna Shake and Shimmy\" or May Be Not: Choreographing \"Hairspray\" -- A Practice as Research Project",
-   "authors": "Lidbury, Clare",
-   "year": "2020",
+   "title": "Mirror and Phrase Difficulty Influence Dancer Attention and Body Satisfaction",
+   "authors": "Dearborn, Karen; Harring, Kathleen; Young, Christina; O'Rourke, Emily",
+   "year": "2006",
+   "journal": "Journal of Dance Education",
+   "cited_by": 0
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1014630",
+   "kind": "paper",
+   "title": "Barriers to Dance Training for Young People with Disabilities",
+   "authors": "Aujla, Imogen J.; Redding, Emma",
+   "year": "2013",
+   "journal": "British Journal of Special Education",
+   "cited_by": 0
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1371607",
+   "kind": "paper",
+   "title": "Young, Talented Dancers in Contemporary Dance Training: Widening Participation and Fair Access, Rhetoric or Reality?",
+   "authors": "Pickard, Angela",
+   "year": "2022",
    "journal": "Research in Dance Education",
    "cited_by": 0
   },
   {
-   "url": "https://eric.ed.gov/?id=EJ931585",
+   "url": "https://eric.ed.gov/?id=EJ1402634",
    "kind": "paper",
-   "title": "Assessing Dance in Physical Education for the Novice to Experienced Assessor",
-   "authors": "Cone, Stephen; Cone, Theresa Purcell",
-   "year": "2011",
-   "journal": "Strategies: A Journal for Physical and Sport Educators",
-   "cited_by": 0
-  },
-  {
-   "url": "https://eric.ed.gov/?id=EJ1116576",
-   "kind": "paper",
-   "title": "What Do Playing the Trombone, Becoming a Comedian and Teaching in Executive Education Programs Have in Common? (Reflections from Decades of Bad Jokes and Wrong Notes)",
-   "authors": "Straussman, Jeffrey D.",
-   "year": "2016",
-   "journal": "Teaching Public Administration",
-   "cited_by": 0
-  },
-  {
-   "url": "https://eric.ed.gov/?id=EJ1513082",
-   "kind": "paper",
-   "title": "Tool, Tutor, or Crutch?: A Grounded Theory of Cognitive Scaffolding and Offloading in AI-Assisted Programming Education",
-   "authors": "Dandan Liu; Guangrui Fan; Lihu Pan",
-   "year": "2026",
-   "journal": "International Journal of STEM Education",
+   "title": "Effectiveness of an Extended-Reality Interactive Learning System in a Dance Training Course",
+   "authors": "Xu, Wei; Xing, Qian-Wen; Zhu, Jing-Dong; Liu, Xiao; Jin, Pin-Nv",
+   "year": "2023",
+   "journal": "Education and Information Technologies",
    "cited_by": 0
   }
  ],
  "read_from": [
   "ERIC"
  ],
- "quotes_offered": 0,
- "findings": [],
- "principle": "None of the sources contain information about what learners find hard in a dance class.",
- "for_the_teacher": [],
- "when_it_does_not_apply": "",
- "said_not_about_it": true,
- "status": "thin"
+ "eric_search": "subject:\"Dance Education\" AND subject:(\"Student Attitudes\" OR \"Barriers\" OR \"Difficulty Level\") AND description:(difficult OR difficulties OR challenging OR struggle OR barriers)",
+ "quotes_offered": 4,
+ "findings": [
+  {
+   "finding": "Complex dance phrases and the presence of mirrors can increase a learner's self-awareness and cognitive load.",
+   "quote": "Psychological studies on objective self-awareness, the ability to see one's self as an object, suggest that the mirrors magnify this state.",
+   "source": "https://eric.ed.gov/?id=EJ851732"
+  },
+  {
+   "finding": "Learners with disabilities encounter specific aesthetic, attitudinal, and logistical barriers that hinder their participation in dance training.",
+   "quote": "The main barriers identified were aesthetic, attitudinal, training-related and logistical in nature, with further barriers related to physical access and a lack of knowledge or available information",
+   "source": "https://eric.ed.gov/?id=EJ1014630"
+  },
+  {
+   "finding": "Traditional dance teaching methods often struggle to provide the personalized feedback and attention required by individual students.",
+   "quote": "In regular dance teaching, teachers find it difficult to pay attention to and meet the specific needs of each student.",
+   "source": "https://eric.ed.gov/?id=EJ1402634"
+  },
+  {
+   "finding": "Technology can assist in dance learning by reducing the cognitive load placed on students during the instruction process.",
+   "quote": "Moreover, XR has the potential to enhance learning experience by reducing the cognitive load of students in dance learning.",
+   "source": "https://eric.ed.gov/?id=EJ1402634"
+  }
+ ],
+ "principle": "Learners face difficulties in dance due to cognitive load, physical and aesthetic barriers, and the challenge of receiving personalized attention in a group setting.",
+ "for_the_teacher": [
+  "Use chunking to break down complex phrases to reduce the learner's cognitive load.",
+  "Provide clear, personalized feedback options to address the difficulty of meeting individual needs in a group.",
+  "Offer body adaptation options to lower physical and logistical barriers for diverse learners.",
+  "Normalize the experience of self-consciousness by focusing on the movement rather than the mirror image."
+ ],
+ "when_it_does_not_apply": "The findings regarding socio-economic barriers are specific to young, talented dancers in the UK, and the XR study was conducted with female vocational students in China.",
+ "status": "ok"
 }

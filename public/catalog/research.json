@@ -3,27 +3,26 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 147,
-  "read": 135,
-  "next": 6,
+  "read": 138,
+  "next": 4,
   "waiting": 0,
-  "thin": 6,
+  "thin": 5,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 69,
-  "papers": 82,
-  "papers_shown": 82,
-  "findings_checked": 616,
+  "owner_read": 71,
+  "papers": 84,
+  "papers_shown": 84,
+  "findings_checked": 633,
   "searches": 58,
-  "searches_asked": 43
+  "searches_asked": 44
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "what_keeps_people_from_dancing",
-  "a_machine_that_speaks_first",
+  "what_learners_say_helped_them_learn_to_dance",
   "how_a_figure_moves_when_it_talks",
   "a_figure_almost_human",
   "the_smallest_reactions",
@@ -2789,10 +2788,46 @@
     {
      "key": "a_machine_that_speaks_first",
      "name": "a machine that speaks first",
-     "state": "next",
+     "state": "read",
      "tags": [
       "autonomy",
       "checks_in"
+     ],
+     "on": "2026-12-23",
+     "principle": "Proactive voice assistants can enhance user engagement and provide the right information at the right time, but poorly timed interventions risk interrupting users, causing distraction, annoyance, or privacy violations.",
+     "when_it_does_not_apply": "Findings are based on preprints that have not been reviewed by other researchers.",
+     "findings": [
+      {
+       "finding": "Proactive voice assistants can enhance user engagement and facilitate quicker insights during interactive tasks.",
+       "quote": "Results suggest that the proactive assistant enhanced user engagement and facilitated quicker insights.",
+       "source": "https://arxiv.org/abs/2409.10797"
+      },
+      {
+       "finding": "Proactive interactions initiated without prompting carry the danger of interrupting the user too much, which can be distracting or annoying.",
+       "quote": "However, achieving this is not straightforward, since there is the danger it could interrupt what the user is doing too much, resulting in it being distracting or annoying.",
+       "source": "https://arxiv.org/abs/2005.01322"
+      },
+      {
+       "finding": "Unprompted interventions by a device risk unwittingly revealing sensitive or private information to third parties.",
+       "quote": "Furthermore, it could unwittingly, reveal sensitive/private information to third parties.",
+       "source": "https://arxiv.org/abs/2005.01322"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://arxiv.org/abs/2409.10797",
+       "title": "ArticulatePro: A Comparative Study on a Proactive and Non-Proactive Assistant in a Climate Data Exploration Task",
+       "authors": "Roderick Tabalba, Christopher J. Lee, Giorgio Tran, Nurit Kirshenbaum, Jason Leigh",
+       "year": "2024",
+       "journal": "arXiv (a preprint: not reviewed)"
+      },
+      {
+       "url": "https://arxiv.org/abs/2005.01322",
+       "title": "Building Proactive Voice Assistants: When and How (not) to Interact",
+       "authors": "O. Miksik, I. Munasinghe, J. Asensio-Cubero, S. Reddy Bethi, S-T. Huang, S. Zylfo, X. Liu, T. Nica, A. Mitrocsak, S. Mezza, R. Beard, R. Shi, R. Ng, P. Mediano,",
+       "year": "2020",
+       "journal": "arXiv (a preprint: not reviewed)"
+      }
      ]
     },
     {
@@ -3374,12 +3409,77 @@
     {
      "key": "what_keeps_people_from_dancing",
      "name": "what keeps people from dancing",
-     "state": "next",
+     "state": "read",
      "tags": [
       "dance_is_for_everyone",
       "normalise_mistakes"
      ],
-     "on": "2026-12-19"
+     "on": "2026-12-23",
+     "principle": "Barriers to dancing include physical limitations, aesthetic and socio-economic hurdles, and cultural exclusion, while enjoyment and positive relationships foster commitment.",
+     "findings": [
+      {
+       "finding": "Young people with disabilities face aesthetic, attitudinal, training-related, and logistical barriers alongside physical access issues.",
+       "quote": "The main barriers identified were aesthetic, attitudinal, training-related and logistical in nature, with further barriers related to physical access and a lack of knowledge or available information about opportunities.",
+       "source": "https://eric.ed.gov/?id=EJ1014630"
+      },
+      {
+       "finding": "Socio-economic disadvantage acts as a significant barrier to accessing high-quality dance training for talented young dancers.",
+       "quote": "Socio-economic disadvantage can be a significant barrier to accessing high-quality dance training for young, talented dancers.",
+       "source": "https://eric.ed.gov/?id=EJ1371607"
+      },
+      {
+       "finding": "Enjoyment is the most important factor relating to commitment among young dancers, stemming from self-expression, movement sensations, and performance feelings.",
+       "quote": "Enjoyment was the most important factor relating to commitment, and stemmed from several sources such as self-expression, movement sensations and feelings associated with performing.",
+       "source": "https://eric.ed.gov/?id=EJ1029500"
+      },
+      {
+       "finding": "Eurocentric traditions and classical ballet requirements in dance academies transmit harmful messages and negatively affect the self-esteem of dancers of color.",
+       "quote": "For dancers of color, assimilation to Eurocentric requisites of body type, dress code, and casting can take a heavy toll on self-esteem and psychological well-being.",
+       "source": "https://eric.ed.gov/?id=EJ1271256"
+      },
+      {
+       "finding": "Identified barriers for sedentary older adults beginning physical activity include low self-efficacy, pre-existing medical conditions, physical limitations, time constraints, and culture.",
+       "quote": "Identified barriers to sedentary older adults beginning activity include low self-efficacy, pre-existing medical conditions, physical limitations, time constraints, and culture.",
+       "source": "https://europepmc.org/article/MED/26393993"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://eric.ed.gov/?id=EJ1014630",
+       "title": "Barriers to Dance Training for Young People with Disabilities",
+       "authors": "Aujla, Imogen J.; Redding, Emma",
+       "year": "2013",
+       "journal": "British Journal of Special Education"
+      },
+      {
+       "url": "https://eric.ed.gov/?id=EJ1371607",
+       "title": "Young, Talented Dancers in Contemporary Dance Training: Widening Participation and Fair Access, Rhetoric or Reality?",
+       "authors": "Pickard, Angela",
+       "year": "2022",
+       "journal": "Research in Dance Education"
+      },
+      {
+       "url": "https://eric.ed.gov/?id=EJ1029500",
+       "title": "A Qualitative Investigation of Commitment to Dance: Findings from the UK Centres for Advanced Training",
+       "authors": "Aujla, Imogen Jane; Nordin-Bates, Sanna; Redding, Emma",
+       "year": "2014",
+       "journal": "Research in Dance Education"
+      },
+      {
+       "url": "https://eric.ed.gov/?id=EJ1271256",
+       "title": "Calling for Cultural Humility in Ballet Academies and Companies: A Complementary Construct to Diversity, Equity, and Inclusion Initiatives",
+       "authors": "James, Tobin",
+       "year": "2020",
+       "journal": "Journal of Dance Education"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/26393993",
+       "title": "The Effectiveness of Dance Interventions to Improve Older Adults' Health: A Systematic Literature Review",
+       "authors": "Hwang PW, Braun KL.",
+       "year": "2015",
+       "journal": "Alternative therapies in health and medicine"
+      }
+     ]
     },
     {
      "key": "a_first_step_for_a_person_who_does_not_move",
@@ -6419,12 +6519,65 @@
     {
      "key": "what_learners_find_hard_in_a_dance_class",
      "name": "what learners find hard in a dance class",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "regression",
       "normalise_mistakes"
      ],
-     "on": "2026-12-23"
+     "on": "2026-12-23",
+     "principle": "Learners face difficulties in dance due to cognitive load, physical and aesthetic barriers, and the challenge of receiving personalized attention in a group setting.",
+     "for_the_teacher": [
+      "Use chunking to break down complex phrases to reduce the learner's cognitive load.",
+      "Provide clear, personalized feedback options to address the difficulty of meeting individual needs in a group.",
+      "Offer body adaptation options to lower physical and logistical barriers for diverse learners.",
+      "Normalize the experience of self-consciousness by focusing on the movement rather than the mirror image."
+     ],
+     "when_it_does_not_apply": "The findings regarding socio-economic barriers are specific to young, talented dancers in the UK, and the XR study was conducted with female vocational students in China.",
+     "findings": [
+      {
+       "finding": "Complex dance phrases and the presence of mirrors can increase a learner's self-awareness and cognitive load.",
+       "quote": "Psychological studies on objective self-awareness, the ability to see one's self as an object, suggest that the mirrors magnify this state.",
+       "source": "https://eric.ed.gov/?id=EJ851732"
+      },
+      {
+       "finding": "Learners with disabilities encounter specific aesthetic, attitudinal, and logistical barriers that hinder their participation in dance training.",
+       "quote": "The main barriers identified were aesthetic, attitudinal, training-related and logistical in nature, with further barriers related to physical access and a lack of knowledge or available information",
+       "source": "https://eric.ed.gov/?id=EJ1014630"
+      },
+      {
+       "finding": "Traditional dance teaching methods often struggle to provide the personalized feedback and attention required by individual students.",
+       "quote": "In regular dance teaching, teachers find it difficult to pay attention to and meet the specific needs of each student.",
+       "source": "https://eric.ed.gov/?id=EJ1402634"
+      },
+      {
+       "finding": "Technology can assist in dance learning by reducing the cognitive load placed on students during the instruction process.",
+       "quote": "Moreover, XR has the potential to enhance learning experience by reducing the cognitive load of students in dance learning.",
+       "source": "https://eric.ed.gov/?id=EJ1402634"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://eric.ed.gov/?id=EJ851732",
+       "title": "Mirror and Phrase Difficulty Influence Dancer Attention and Body Satisfaction",
+       "authors": "Dearborn, Karen; Harring, Kathleen; Young, Christina; O'Rourke, Emily",
+       "year": "2006",
+       "journal": "Journal of Dance Education"
+      },
+      {
+       "url": "https://eric.ed.gov/?id=EJ1014630",
+       "title": "Barriers to Dance Training for Young People with Disabilities",
+       "authors": "Aujla, Imogen J.; Redding, Emma",
+       "year": "2013",
+       "journal": "British Journal of Special Education"
+      },
+      {
+       "url": "https://eric.ed.gov/?id=EJ1402634",
+       "title": "Effectiveness of an Extended-Reality Interactive Learning System in a Dance Training Course",
+       "authors": "Xu, Wei; Xing, Qian-Wen; Zhu, Jing-Dong; Liu, Xiao; Jin, Pin-Nv",
+       "year": "2023",
+       "journal": "Education and Information Technologies"
+      }
+     ]
     },
     {
      "key": "what_learners_say_helped_them_learn_to_dance",
@@ -7210,6 +7363,90 @@
   }
  ],
  "papers": [
+  {
+   "key": "paper-med-29176669",
+   "title": "Modulation of individual auditory-motor coordination dynamics through interpersonal visual coupling",
+   "on": "2026-12-23",
+   "tags": [
+    "music_early",
+    "social_connection"
+   ],
+   "authors": "Miyata K, Varlet M, Miura A, Kudo K, Keller PE.",
+   "year": "2017",
+   "journal": "Scientific reports",
+   "url": "https://europepmc.org/article/MED/29176669",
+   "cited_by": 30,
+   "principle": "Being able to see someone else performing rhythmic movements helps individuals synchronize better and reduces personal differences in auditory-motor coordination.",
+   "for_the_teacher": [
+    "Provide a clear visual demonstration or a virtual partner on screen so learners can visually couple with a moving figure while following the beat."
+   ],
+   "findings": [
+    {
+     "finding": "Visual interaction between participants leads to more consistent relative phases during rhythmic movement tasks.",
+     "quote": "The results indicated that the relative phases between paired participants' movements were closer to 0° and less variable when participants could see each other.",
+     "source": "https://europepmc.org/article/MED/29176669"
+    },
+    {
+     "finding": "Seeing a partner helps minimize individual coordination differences through behavioral assimilation.",
+     "quote": "visibility of the partner reduced individual differences in the dynamics of auditory-motor coordination by modulating coordination variability and the frequency of phase transitions",
+     "source": "https://europepmc.org/article/MED/29176669"
+    },
+    {
+     "finding": "Visual coupling supports interpersonal entrainment during whole-body movements tied to an auditory beat.",
+     "quote": "visual coupling takes place when paired participants can see each other and leads to interpersonal entrainment during rhythmic auditory-motor coordination",
+     "source": "https://europepmc.org/article/MED/29176669"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/29176669",
+     "title": "Modulation of individual auditory-motor coordination dynamics through interpersonal visual coupling",
+     "authors": "Miyata K, Varlet M, Miura A, Kudo K, Keller PE.",
+     "year": "2017",
+     "journal": "Scientific reports"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-25548831",
+   "title": "Community-based adapted tango dancing for individuals with Parkinson's disease and older adults",
+   "on": "2026-12-23",
+   "tags": [
+    "tempo_ramp",
+    "social_connection"
+   ],
+   "authors": "Hackney ME, McKee K.",
+   "year": "2014",
+   "journal": "Journal of visualized experiments : JoVE",
+   "url": "https://europepmc.org/article/MED/25548831",
+   "cited_by": 36,
+   "principle": "Adapted tango teaching methods improve mobility and balance through structured practices focusing on simple step elements, varied speeds, rhythms, and multi-directional movements.",
+   "for_the_teacher": [
+    "Include practice with movement initiation and cessation, varied speeds, and different rhythms.",
+    "Direct the learner's attention toward precise foot placement and whole body coordination."
+   ],
+   "findings": [
+    {
+     "finding": "Adapted tango incorporates movement initiation and cessation alongside multi-directional perturbations and varied speeds.",
+     "quote": "Adapted tango involves movement initiation and cessation, multi-directional perturbations, varied speeds and rhythms.",
+     "source": "https://europepmc.org/article/MED/25548831"
+    },
+    {
+     "finding": "Program efficacy is maximized by focusing on specific elements like foot placement and whole body coordination.",
+     "quote": "Focus on foot placement, whole body coordination, and attention to partner, path of movement, and aesthetics likely underlie adapted tango's demonstrated efficacy for improving mobility and balance.",
+     "source": "https://europepmc.org/article/MED/25548831"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/25548831",
+     "title": "Community-based adapted tango dancing for individuals with Parkinson's disease and older adults",
+     "authors": "Hackney ME, McKee K.",
+     "year": "2014",
+     "journal": "Journal of visualized experiments : JoVE"
+    }
+   ]
+  },
   {
    "key": "paper-med-42496484",
    "title": "Oculomotor Dance Task: Implications for Audio-Visual-Cued Spatial Learning",
@@ -10687,6 +10924,6 @@
    ]
   }
  ],
- "fingerprint": "02e34257f7a13661",
+ "fingerprint": "bf5963e554f01e05",
  "updated": "2026-12-23"
 }

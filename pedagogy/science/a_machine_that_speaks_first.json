@@ -1,0 +1,104 @@
+{
+ "key": "a_machine_that_speaks_first",
+ "topic": "a machine that speaks first",
+ "tags": [
+  "autonomy",
+  "checks_in"
+ ],
+ "written_at": "2026-12-23T04:53:29Z",
+ "question": 2,
+ "sources": [
+  {
+   "url": "https://arxiv.org/abs/2503.05150",
+   "kind": "preprint",
+   "title": "Interpersonal Memory Matters: A New Task for Proactive Dialogue Utilizing Conversational History",
+   "authors": "Bowen Wu, Wenqing Wang, Haoran Li, Ying Li, Jingsong Yu, Baoxun Wang",
+   "year": "2025",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2409.10797",
+   "kind": "preprint",
+   "title": "ArticulatePro: A Comparative Study on a Proactive and Non-Proactive Assistant in a Climate Data Exploration Task",
+   "authors": "Roderick Tabalba, Christopher J. Lee, Giorgio Tran, Nurit Kirshenbaum, Jason Leigh",
+   "year": "2024",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://arxiv.org/abs/2005.01322",
+   "kind": "preprint",
+   "title": "Building Proactive Voice Assistants: When and How (not) to Interact",
+   "authors": "O. Miksik, I. Munasinghe, J. Asensio-Cubero, S. Reddy Bethi, S-T. Huang, S. Zylfo, X. Liu, T. Nica, A. Mitrocsak, S. Mezza, R. Beard, R. Shi, R. Ng, P. Mediano,",
+   "year": "2020",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "cited_by": 0
+  },
+  {
+   "url": "https://europepmc.org/article/MED/32832938",
+   "kind": "paper",
+   "title": "kBot: Knowledge-enabled Personalized Chatbot for Asthma Self-Management",
+   "authors": "Kadariya D, Venkataramanan R, Yip HY, Kalra M, Thirunarayanan K, Sheth A.",
+   "year": "2019",
+   "journal": "Proceedings of ... International Conference on Smart Computing (SMARTCOMP). International Conference on Smart Computing",
+   "cited_by": 38
+  },
+  {
+   "url": "https://europepmc.org/article/MED/29259237",
+   "kind": "paper",
+   "title": "Adaptation of Stability during Perturbed Walking in Parkinson's Disease",
+   "authors": "Martelli D, Luo L, Kang J, Kang UJ, Fahn S, Agrawal SK.",
+   "year": "2017",
+   "journal": "Scientific reports",
+   "cited_by": 36
+  },
+  {
+   "url": "https://europepmc.org/article/MED/37948108",
+   "kind": "paper",
+   "title": "Feasibility of a Text Messaging-Integrated and Chatbot-Interfaced Self-Management Program for Symptom Control in Patients With Gastrointestinal Cancer Undergoing Chemotherapy: Pilot Mixed Methods Study",
+   "authors": "Gomaa S, Posey J, Bashir B, Basu Mallick A, Vanderklok E, Schnoll M, Zhan T, Wen KY.",
+   "year": "2023",
+   "journal": "JMIR formative research",
+   "cited_by": 23
+  },
+  {
+   "url": "https://europepmc.org/article/MED/40369671",
+   "kind": "paper",
+   "title": "An analytic research and review of the literature on practice of artificial intelligence in healthcare",
+   "authors": "Mizna S, Arora S, Saluja P, Das G, Alanesi WA.",
+   "year": "2025",
+   "journal": "European journal of medical research",
+   "cited_by": 19
+  }
+ ],
+ "read_from": [
+  "arXiv",
+  "Europe PMC"
+ ],
+ "quotes_offered": 3,
+ "findings": [
+  {
+   "finding": "Proactive voice assistants can enhance user engagement and facilitate quicker insights during interactive tasks.",
+   "quote": "Results suggest that the proactive assistant enhanced user engagement and facilitated quicker insights.",
+   "source": "https://arxiv.org/abs/2409.10797"
+  },
+  {
+   "finding": "Proactive interactions initiated without prompting carry the danger of interrupting the user too much, which can be distracting or annoying.",
+   "quote": "However, achieving this is not straightforward, since there is the danger it could interrupt what the user is doing too much, resulting in it being distracting or annoying.",
+   "source": "https://arxiv.org/abs/2005.01322"
+  },
+  {
+   "finding": "Unprompted interventions by a device risk unwittingly revealing sensitive or private information to third parties.",
+   "quote": "Furthermore, it could unwittingly, reveal sensitive/private information to third parties.",
+   "source": "https://arxiv.org/abs/2005.01322"
+  }
+ ],
+ "principle": "Proactive voice assistants can enhance user engagement and provide the right information at the right time, but poorly timed interventions risk interrupting users, causing distraction, annoyance, or privacy violations.",
+ "for_the_teacher": [
+  "Deliver proactive guidance and suggestions only when they directly support the current task, avoiding unwanted interruptions that could annoy the learner.",
+  "Refrain from speaking up unprompted if there is any risk of exposing private or sensitive matters to others nearby."
+ ],
+ "when_it_does_not_apply": "Findings are based on preprints that have not been reviewed by other researchers.",
+ "status": "ok"
+}
