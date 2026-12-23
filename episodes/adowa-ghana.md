@@ -1,6 +1,6 @@
 # Adowa — episode pack
 
-*Status: draft · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-23 · judge 9.7 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Adowa · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Antelope Language of Ghana
+NARRATION: This is the antelope language of Ghana.
 NARRATION: This is Adowa. Traditional Akan.
 ON SCREEN: Hero video, first 10 seconds (okmQbOkJ_II)
 ON SCREEN: Title card: Adowa · Ghana · Traditional Akan
@@ -43,7 +43,7 @@ NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
 NARRATION: An adowa ensemble includes a lead singer, a chorus of middle-aged women, and percussion instruments.
-NARRATION: The women accompany themselves with hand-clapping, a double bell (dawure), or a single bell (atoke).
+NARRATION: The women accompany themselves with hand-clapping, a double bell, or a single bell.
 NARRATION: Listen for the atumpan, apentemma, petia, brenko.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
@@ -67,15 +67,16 @@ ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Adowa is variant of Adzewa: Another Akan musical and dance form from the coast with distinct songs and rhythms.
+NARRATION: Adowa is a variant of Adzewa, another Akan musical and dance form from the coast with distinct songs and rhythms.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Apply pressure and move the right foot forward
-NARRATION: Perform symbolic hand movements while holding a white cloth
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Before we go, try one step.
+NARRATION: Apply pressure and move the right foot forward.
+NARRATION: Perform symbolic hand movements while holding a white cloth.
+NARRATION: Count it: 1, 2, 3, 4, 5, 6, 7, 8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -90,20 +91,20 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — Learn basic footwork and white cloth handling · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic footwork and white cloth handling.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
-NARRATION: Your instructor: Akan cultural dance instructor
+NARRATION: Chapter 1. First steps. Today: learn basic footwork and white cloth handling.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
+NARRATION: Your instructor is an Akan cultural dance instructor.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth
-NARRATION: movements of the torso, hands, arms, and feet
+NARRATION: Perform symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
+NARRATION: Use movements of the torso, hands, arms, and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 1, 2, 3, 4, 5, 6, 7, 8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -111,17 +112,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Apply pressure and move the right foot forward
-NARRATION: Step 2: Perform symbolic hand movements while holding a white cloth
-NARRATION: Footwork from the sources: apply pressure and move the right foot forward
-NARRATION: Drill: Apply pressure and move right foot forward
+NARRATION: Step 1: Apply pressure and move the right foot forward.
+NARRATION: Step 2: Perform symbolic hand movements while holding a white cloth.
+NARRATION: Footwork from the sources: apply pressure and move the right foot forward.
+NARRATION: Drill: Apply pressure and move the right foot forward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Hold and move white cloth with hand gestures
+NARRATION: Drill: Hold and move the white cloth with hand gestures.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -148,7 +149,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic footwork and white cloth handling.
+NARRATION: You can now learn basic footwork and white cloth handling.
 NARRATION: Adowa is used as a communication medium to express emotions, tell stories, and accompany song meanings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -165,13 +166,13 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth
-NARRATION: movements of the torso, hands, arms, and feet
+NARRATION: Perform symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
+NARRATION: Use movements of the torso, hands, arms, and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 1, 2, 3, 4, 5, 6, 7, 8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -179,8 +180,8 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Apply pressure and move the right foot forward
-NARRATION: Step 2: Perform symbolic hand movements while holding a white cloth
+NARRATION: Step 1: Apply pressure and move the right foot forward.
+NARRATION: Step 2: Perform symbolic hand movements while holding a white cloth.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -213,7 +214,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Adowa.
+NARRATION: You can now build the dance of Adowa.
 NARRATION: Notable public performances of adowa include those by SP Kofi Sarpong in 2017, Alban Bagbin in 2018, Nana Ama McBrown in 2022, Memphis Depay in 2023, Grand P in 2023, Yaw Osafo-Marfo in 2024, Richard Ofori in 2024, boxer Freezy Macbones in 2025, and the Dzenbii cultural group.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -230,13 +231,13 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth
-NARRATION: movements of the torso, hands, arms, and feet
+NARRATION: Perform symbolic hand movements and gestures told through hands and arms, accentuated by holding a white cloth.
+NARRATION: Use movements of the torso, hands, arms, and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 1, 2, 3, 4, 5, 6, 7, 8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -244,8 +245,8 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Apply pressure and move the right foot forward
-NARRATION: Step 2: Perform symbolic hand movements while holding a white cloth
+NARRATION: Step 1: Apply pressure and move the right foot forward.
+NARRATION: Step 2: Perform symbolic hand movements while holding a white cloth.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Adowa.
+NARRATION: You can now dance Adowa fully.
 NARRATION: Rooted in traditional Akan culture and oral history regarding antelope movements, it maintains distinct boundaries from coastal Akan forms like adzewa.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

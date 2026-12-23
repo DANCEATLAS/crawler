@@ -6,9 +6,9 @@
  "teacher": "Salsa and Bachata Lessons",
  "teacher_key": "salsa-and-bachata-lessons",
  "teacher_score": 10.2,
- "analysed_at": "2026-12-21T21:21:46Z",
+ "analysed_at": "2026-12-23T04:37:25Z",
  "url": "https://www.youtube.com/watch?v=6GwpZOan7Yw",
- "comments_read": 9,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -16,6 +16,127 @@
   "resolution": "low",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "method": {
+  "teacher_system": "The teacher introduces the rhythm and cultural context of Cuban Rumba, breaks down footwork and upper body posture step by step, and finally integrates them with music.",
+  "signature": "Explaining the rhythmic differences between salsa and afro-rumba and detailing specific body isolations for each step.",
+  "screen": {
+   "views": [
+    "front",
+    "mirror"
+   ],
+   "on_screen": [
+    "counts",
+    "step_names"
+   ],
+   "editing": []
+  },
+  "practices": [
+   {
+    "tag": "counts_and_rhythm",
+    "t": "1:35",
+    "what": "Demonstrating the rumba clave timing with a delay on the third beat."
+   },
+   {
+    "tag": "feel_and_groove",
+    "t": "3:19",
+    "what": "Explaining how to bend knees and maintain the proper posture for rumba."
+   },
+   {
+    "tag": "chunking",
+    "t": "5:44",
+    "what": "Breaking down the second basic step, Yambú, focusing on side steps and upper body movement."
+   },
+   {
+    "tag": "chunking",
+    "t": "8:20",
+    "what": "Introducing the third step, Gachá, with backward steps and weight distribution."
+   }
+  ],
+  "adaptations": [
+   {
+    "t": "2:37",
+    "difficulty": "Stepping flat-footed or on toes",
+    "adjustment": "Try putting the ball of the foot or step the whole foot based on personal comfort",
+    "kind": "easier"
+   },
+   {
+    "t": "6:33",
+    "difficulty": "Keeping heels down versus ball of feet",
+    "adjustment": "Choose between heel down for a heavier feel or ball of feet for a more bouncy feel",
+    "kind": "other"
+   },
+   {
+    "t": "8:34",
+    "difficulty": "Lifting heels in high heels for ladies",
+    "adjustment": "Keep weight on the ball of the foot or stay flat if needed",
+    "kind": "easier"
+   }
+  ],
+  "entry_points": [
+   "rhythm_first",
+   "feet_first"
+  ],
+  "pace": {
+   "talk_vs_move": "balanced",
+   "seconds_before_first_movement": 128,
+   "pieces_taught": 3
+  },
+  "mentor": {
+   "voice": [
+    "warm",
+    "patient",
+    "precise",
+    "passionate",
+    "playful",
+    "calm"
+   ],
+   "beliefs": [],
+   "feelings": [],
+   "moments": [
+    {
+     "t": "0:00",
+     "moment": "opening",
+     "says": "The teacher welcomes viewers to the island of Cyprus, introduces himself as Alexsander, and explains that this Afro-Cuban Rumba lesson is in response to a viewer's request.",
+     "tag": "other"
+    },
+    {
+     "t": "1:09",
+     "moment": "before_hard_part",
+     "says": "The teacher advises salsa dancers to start rumba on the right foot, explaining the clave timing and the delayed third beat before demonstrating the rhythm.",
+     "tag": "error_correction"
+    },
+    {
+     "t": "3:20",
+     "moment": "after_mistake",
+     "says": "The teacher points out the common mistake of not bending the knees, demonstrates how stiff and incorrect it looks, and shows the proper knee-bent posture.",
+     "tag": "error_correction"
+    },
+    {
+     "t": "5:44",
+     "moment": "before_hard_part",
+     "says": "The teacher introduces the second step, Yambu, explaining it as a side step version of salsa adapted into three steps and reminding learners to start with the right foot.",
+     "tag": "progression"
+    }
+   ],
+   "what_stays": "The teacher leaves the learner feeling equipped with foundational Afro-Cuban Rumba steps, rhythm awareness, and the confidence to practice styling at their own pace."
+  },
+  "learner_voice": {
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
+  },
+  "limits": "No learner comments were supplied to analyze viewer struggles or feedback."
+ },
+ "kind": "lesson",
+ "status": "ok",
+ "attempts": 2,
+ "mentor_look": {
+  "at": "2026-12-23T04:39:22Z",
+  "attempts": 1,
+  "status": "ok",
+  "moments": 4,
+  "beliefs": 0,
+  "feelings": 0
+ }
 }

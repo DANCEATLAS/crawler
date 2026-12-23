@@ -6,9 +6,9 @@
  "teacher": "Marcos Sasone",
  "teacher_key": "marcos-sasone",
  "teacher_score": 38.5,
- "analysed_at": "2026-11-24T22:18:06Z",
+ "analysed_at": "2026-12-23T04:38:35Z",
  "url": "https://www.youtube.com/watch?v=5vg9_EC_IJI",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher suggests using a metronome at a moderate speed and clapping along with it. He then explains how to align rhythmically by anticipating the beat rather than just reacting visually.",
-  "signature": "",
+  "teacher_system": "The teacher introduces a metronome to help learners find and maintain a steady beat. He guides them to clap along with the metronome, emphasizing the importance of listening over watching. He suggests a daily practice routine to internalize the rhythm.",
+  "signature": "The teacher frames the practice of finding the beat as a 'prescription' of 5 minutes daily, comparing it to taking medicine.",
   "screen": {
    "views": [
     "front"
@@ -28,29 +28,30 @@
   },
   "practices": [
    {
-    "tag": "counts_and_rhythm",
-    "t": "0:31",
-    "what": "Set a metronome app to a moderate speed, such as 60 or 70."
+    "tag": "repetition",
+    "t": "0:48",
+    "what": "The teacher demonstrates clapping along with a metronome, using two fingers on each hand to keep the beat."
    },
    {
-    "tag": "counts_and_rhythm",
-    "t": "0:40",
-    "what": "Try to clap along with the metronome using two fingers in each hand."
-   },
-   {
-    "tag": "counts_and_rhythm",
+    "tag": "recap_and_practice_plan",
     "t": "3:05",
-    "what": "Practice 5 minutes daily using headphones with a metronome and clapping."
+    "what": "The teacher prescribes a 5-minute daily practice of listening to a metronome and clapping along to internalize the rhythm."
    }
   ],
-  "adaptations": [],
+  "adaptations": [
+   {
+    "t": "2:34",
+    "difficulty": "Some learners have a tendency to subdivide the beat.",
+    "adjustment": "The teacher accepts this as an alternative way to establish synchrony with the pulse.",
+    "kind": "different_body"
+   }
+  ],
   "entry_points": [
-   "count_first",
    "rhythm_first"
   ],
   "pace": {
    "talk_vs_move": "mostly_talk",
-   "seconds_before_first_movement": 31,
+   "seconds_before_first_movement": 48,
    "pieces_taught": 1
   },
   "mentor": {
@@ -58,12 +59,18 @@
     "calm",
     "patient",
     "direct",
-    "warm"
+    "warm",
+    "precise"
    ],
    "beliefs": [
     {
      "t": "3:22",
      "belief": "Rhythm internalizes over time with short daily practice, transforming early struggles into natural timing within ten days.",
+     "about": "how_people_learn"
+    },
+    {
+     "t": "4:10",
+     "belief": "Consistent practice with a metronome helps internalize the beat, preventing rushing or dragging.",
      "about": "how_people_learn"
     }
    ],
@@ -91,39 +98,16 @@
    "what_stays": "The teacher leaves the learner feeling capable of mastering rhythm through simple, consistent daily practice."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Trouble keeping time or staying on beat while dancing, singing, or playing instruments",
-     "tag": "other",
-     "count": 13
-    },
-    {
-     "theme": "Entering too early or too late, losing track of time in songs",
-     "tag": "other",
-     "count": 4
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "The exercise and explanation are extremely helpful and working well",
-     "tag": "other",
-     "count": 5
-    }
-   ],
+   "struggles": [],
+   "clicked": [],
    "requests": [],
-   "meant": [
-    {
-     "theme": "Expressing gratitude and blessings for the teacher and lesson",
-     "tag": "other",
-     "count": 10
-    }
-   ]
+   "meant": []
   },
-  "limits": "The video is a teacher talk with no dancing demonstrated, focusing purely on rhythm exercises with a metronome."
+  "limits": "The video does not show the metronome screen or the sound of the metronome clearly, making it difficult to follow the rhythm being taught."
  },
- "kind": "teacher_talk",
+ "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-25T21:11:45Z",
   "attempts": 1,

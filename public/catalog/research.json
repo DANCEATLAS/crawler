@@ -2,26 +2,27 @@
  "contract": "da_research_v1",
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
-  "topics": 144,
-  "read": 131,
-  "next": 5,
+  "topics": 147,
+  "read": 135,
+  "next": 6,
   "waiting": 0,
-  "thin": 8,
+  "thin": 6,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 78,
-  "owner_read": 68,
-  "papers": 80,
-  "papers_shown": 80,
-  "findings_checked": 599,
+  "owner_read": 69,
+  "papers": 82,
+  "papers_shown": 82,
+  "findings_checked": 616,
   "searches": 58,
-  "searches_asked": 42
+  "searches_asked": 43
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
+  "what_keeps_people_from_dancing",
   "a_machine_that_speaks_first",
   "how_a_figure_moves_when_it_talks",
   "a_figure_almost_human",
@@ -559,12 +560,56 @@
     {
      "key": "peer_tutoring_of_movement",
      "name": "peer tutoring of movement",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "teach_back",
       "error_correction"
      ],
-     "on": "2026-12-21"
+     "on": "2026-12-23",
+     "principle": "Peer tutoring and reciprocal roles empower learners to engage actively, take responsibility, and improve skills through structured collaboration and observation.",
+     "for_the_teacher": [
+      "Invite learners to take turns coaching or observing a peer to build collaboration and active engagement."
+     ],
+     "when_it_does_not_apply": "Some students may worry about boring content, difficult skills, or discipline problems if peer roles are not structured well.",
+     "findings": [
+      {
+       "finding": "Students taking on peer tutoring roles experience active learning, satisfaction in mastering skills, and observe their partner's improvements.",
+       "quote": "Students perceived their learning as active and comfortable. They were satisfied with their mastery of skills, taking peer tutoring roles, engaging in observing, taking care of others and seeing their partner's improvement.",
+       "source": "https://eric.ed.gov/?id=EJ955531"
+      },
+      {
+       "finding": "Reciprocal teaching operates by having participants take turns in the role of the teacher to foster engagement and collaboration.",
+       "quote": "Reciprocal teaching is best represented as a dialogue between teachers and students in which participants take turns assuming the role of teacher.",
+       "source": "https://en.wikipedia.org/wiki/Reciprocal_teaching"
+      },
+      {
+       "finding": "Peer-mediated conditions increase instructional and physical interactions and activity engagement time for learners.",
+       "quote": "During peer-mediated and voluntary peer support conditions, the instructional and physical interaction behaviors between students with SMD and their peers increased, while social interactions remained low. The activity engagement time data increased for all target students throughout intervention sessions.",
+       "source": "https://europepmc.org/article/MED/18493089"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://eric.ed.gov/?id=EJ955531",
+       "title": "Mosston's Reciprocal Style of Teaching: A Pilot Study in Hong Kong",
+       "authors": "Li, Chung; Kam, Wai Keung",
+       "year": "2011",
+       "journal": "New Horizons in Education"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Reciprocal_teaching",
+       "title": "Reciprocal teaching",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/18493089",
+       "title": "The effect of peer tutoring on interaction behaviors in inclusive physical education",
+       "authors": "Klavina A, Block ME.",
+       "year": "2008",
+       "journal": "Adapted physical activity quarterly : APAQ"
+      }
+     ]
     },
     {
      "key": "peer_mentoring",
@@ -3329,7 +3374,7 @@
     {
      "key": "what_keeps_people_from_dancing",
      "name": "what keeps people from dancing",
-     "state": "thin",
+     "state": "next",
      "tags": [
       "dance_is_for_everyone",
       "normalise_mistakes"
@@ -3729,13 +3774,58 @@
     {
      "key": "online_dance_learning",
      "name": "online dance learning",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "split_screen",
       "mirror_view",
       "social_connection"
      ],
-     "on": "2026-12-20"
+     "on": "2026-12-23",
+     "principle": "Online instruction and digital tools can effectively support dance learning by increasing student connectivity, engagement, and opportunities to take charge of their own education.",
+     "for_the_teacher": [
+      "Empower learners to customize their practice pace and take charge of their learning path using digital tools."
+     ],
+     "when_it_does_not_apply": "The outcome of using online videos differs if the user already has prior knowledge of dance.",
+     "findings": [
+      {
+       "finding": "Digital technologies in education increase students' opportunities to customize and take charge of their learning.",
+       "quote": "These developments have increased opportunities for students to customize and take charge of their own learning.",
+       "source": "https://eric.ed.gov/?id=EJ1105021"
+      },
+      {
+       "finding": "Teaching dance in a virtual format dissolves traditional hierarchies between experts and learners.",
+       "quote": "teaching dance in a virtual format dissolves the traditional hierarchies between dance experts and learners as well as the boundaries between academic disciplines and artistic styles.",
+       "source": "https://eric.ed.gov/?id=EJ847370"
+      },
+      {
+       "finding": "Individuals with little or no relation to dance are likely to learn dance through YouTube, though the exact form learned may vary.",
+       "quote": "It was proved that someone with little or no relation to dance is likely to learn dance with the use of YouTube, yet it is questionable what kind of dance will actually learn",
+       "source": "https://eric.ed.gov/?id=EJ1138167"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://eric.ed.gov/?id=EJ1105021",
+       "title": "Toward Transformation: Digital Tools for Online Dance Pedagogy",
+       "authors": "Parrish, Mila",
+       "year": "2016",
+       "journal": "Arts Education Policy Review"
+      },
+      {
+       "url": "https://eric.ed.gov/?id=EJ847370",
+       "title": "Teaching Dance in an Online Setting",
+       "authors": "Caldwell, Linda Almar; Milling-Robbins, Stephanie",
+       "year": "2007",
+       "journal": "Journal of Dance Education"
+      },
+      {
+       "url": "https://eric.ed.gov/?id=EJ1138167",
+       "title": "Learning and Digital Environment of Dance--The Case of Greek Traditional Dance in Youtube",
+       "authors": "Gratsiouni, Dimitra; Koutsouba, Maria; Venetsanou, Foteini; Tyrovola, Vasiliki",
+       "year": "2016",
+       "journal": "European Journal of Open, Distance and E-Learning"
+      }
+     ]
     }
    ]
   },
@@ -5621,6 +5711,16 @@
        "journal": "Perceptual and motor skills"
       }
      ]
+    },
+    {
+     "key": "why_learners_stop_coming_to_dance_classes",
+     "name": "why learners stop coming to dance classes",
+     "state": "thin",
+     "tags": [
+      "reason_to_return",
+      "long_road"
+     ],
+     "on": "2026-12-23"
     }
    ]
   },
@@ -6315,6 +6415,59 @@
        "journal": "Frontiers in human neuroscience"
       }
      ]
+    },
+    {
+     "key": "what_learners_find_hard_in_a_dance_class",
+     "name": "what learners find hard in a dance class",
+     "state": "thin",
+     "tags": [
+      "regression",
+      "normalise_mistakes"
+     ],
+     "on": "2026-12-23"
+    },
+    {
+     "key": "what_learners_say_helped_them_learn_to_dance",
+     "name": "what learners say helped them learn to dance",
+     "state": "read",
+     "tags": [
+      "error_correction",
+      "praise_and_expectancy"
+     ],
+     "on": "2026-12-23",
+     "principle": "Students benefit when teachers articulate the how and why of practice, prioritize community building, and integrate cultural context with movement learning.",
+     "for_the_teacher": [
+      "Clearly explain the how and why behind each movement practice.",
+      "Integrate the cultural context and background of the dance directly into the movement lessons."
+     ],
+     "findings": [
+      {
+       "finding": "Articulating the how and why of teaching practice and prioritizing community building helps learners.",
+       "quote": "articulating the \"how\" and \"why\" of teaching practice, making implicit knowledge of teaching explicit, prioritising community building and inclusion",
+       "source": "https://eric.ed.gov/?id=EJ1085055"
+      },
+      {
+       "finding": "Combining cultural content learning directly with movement learning supports students.",
+       "quote": "I apply a combined learning method that interlocks content learning of Afro-Haitian culture with their movement learning.",
+       "source": "https://eric.ed.gov/?id=EJ1171038"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://eric.ed.gov/?id=EJ1085055",
+       "title": "Confessions of a Teacher with Two Left Feet: Using Self-Study to Examine the Challenges of Teaching Dance in PETE",
+       "authors": "Baker, Kellie",
+       "year": "2015",
+       "journal": "Asia-Pacific Journal of Health, Sport and Physical Education"
+      },
+      {
+       "url": "https://eric.ed.gov/?id=EJ1171038",
+       "title": "Risk and ReORIENTations: An Asianist Approach to Teaching Afro-Haitian Dance",
+       "authors": "Young, Angeline",
+       "year": "2018",
+       "journal": "Journal of Dance Education"
+      }
+     ]
     }
    ]
   },
@@ -6859,12 +7012,56 @@
     {
      "key": "mentoring",
      "name": "mentoring",
-     "state": "thin",
+     "state": "read",
      "tags": [
       "own_story",
       "long_road"
      ],
-     "on": "2026-12-21"
+     "on": "2026-12-23",
+     "principle": "Mentoring provides crucial guidance, skill demonstration, and ongoing support from an experienced practitioner to help learners master complex tasks and develop professionally.",
+     "for_the_teacher": [
+      "Offer clear demonstrations and ongoing guidance to help learners work through challenging steps.",
+      "Encourage continued practice and active follow-up beyond the initial lesson to support true skill mastery."
+     ],
+     "findings": [
+      {
+       "finding": "Mentorship involves an experienced person teaching, guiding, and supporting a less experienced learner.",
+       "quote": "A mentor is someone who teaches or gives help and advice to a less experienced and often younger person.",
+       "source": "https://en.wikipedia.org/wiki/Mentorship"
+      },
+      {
+       "finding": "Mastery of difficult skills often requires continued practice and active mentoring beyond the initial classroom setting.",
+       "quote": "Mastery of ventilation skills and integration of skills into case management may not be achievable in the classroom setting without additional practice, continued learning, and active mentoring in the workplace.",
+       "source": "https://europepmc.org/article/MED/21763669"
+      },
+      {
+       "finding": "Role modeling and mentoring are key contributors to professional identity formation and skill development.",
+       "quote": "Five themes emerged from the study as follows: (i) domain-specific self-efficacy, (ii) role modeling and mentoring, (iii) professional socialization with peers, (iv) learning environment (LE), and (v) reflection.",
+       "source": "https://europepmc.org/article/MED/34697792"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mentorship",
+       "title": "Mentorship",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/21763669",
+       "title": "Helping Babies Breathe: global neonatal resuscitation program development and formative educational evaluation",
+       "authors": "Singhal N, Lockyer J, Fidler H, Keenan W, Little G, Bucher S, Qadir M, Niermeyer S.",
+       "year": "2012",
+       "journal": "Resuscitation"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/34697792",
+       "title": "Professional identity formation: The key contributors and dental students' concerns",
+       "authors": "Kwon JH, Shuler CF, von Bergmann H.",
+       "year": "2022",
+       "journal": "Journal of dental education"
+      }
+     ]
     },
     {
      "key": "deliberate_practice",
@@ -7013,6 +7210,97 @@
   }
  ],
  "papers": [
+  {
+   "key": "paper-med-42496484",
+   "title": "Oculomotor Dance Task: Implications for Audio-Visual-Cued Spatial Learning",
+   "on": "2026-12-23",
+   "tags": [
+    "repetition",
+    "music_early",
+    "counts_and_rhythm"
+   ],
+   "authors": "Petrovski M, Beheiry S, Das UU, Rooprai S, Karimi A, Simon RJ, Bar RJ, Wami S, DeSouza JFX.",
+   "year": "2026",
+   "journal": "Vision (Basel, Switzerland)",
+   "url": "https://europepmc.org/article/MED/42496484",
+   "cited_by": 0,
+   "principle": "Research shows that healthy adults can successfully learn eye movement choreographies and significantly improve their timing on beat through repeated practice and observation.",
+   "for_the_teacher": [
+    "Have learners observe a sequence multiple times before asking them to perform it from memory.",
+    "Include repeated practice sessions so learners can improve both their movement accuracy and their timing on beat."
+   ],
+   "findings": [
+    {
+     "finding": "Participants successfully learned an eye movement choreography by observing it multiple times and performing it from memory.",
+     "quote": "The experiment consisted of a learning phase, where participants observed the sequence five times with 30 s breaks, and a performance phase, where they performed the sequence five times from memory on a gray screen without visual cues.",
+     "source": "https://europepmc.org/article/MED/42496484"
+    },
+    {
+     "finding": "There was a significant improvement in the percentage of total movements performed correctly from the first session to the last session.",
+     "quote": "Results showed a significant improvement in percentage of total movements performed correctly between the first session (g1; M = 40%, SD = 7.2%) and the last session (g5; M = 69.7%, SD = 22.8%).",
+     "source": "https://europepmc.org/article/MED/42496484"
+    },
+    {
+     "finding": "Participants significantly improved their average time on beat from the intended choreography timing across repeated sessions.",
+     "quote": "Similarly, there was significant improvement in the average time on beat from the intended choreography timing, between the first session (g1; M = 0.29, SD = 0.06) and the fifth session (g5; M = 0.46, SD = 0.12).",
+     "source": "https://europepmc.org/article/MED/42496484"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/42496484",
+     "title": "Oculomotor Dance Task: Implications for Audio-Visual-Cued Spatial Learning",
+     "authors": "Petrovski M, Beheiry S, Das UU, Rooprai S, Karimi A, Simon RJ, Bar RJ, Wami S, DeSouza JFX.",
+     "year": "2026",
+     "journal": "Vision (Basel, Switzerland)"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-30708147",
+   "title": "Long-term memory for contemporary dance is distributed and collaborative",
+   "on": "2026-12-23",
+   "tags": [
+    "social_connection",
+    "repetition"
+   ],
+   "authors": "Stevens CJ, Vincs K, deLahunta S, Old E.",
+   "year": "2019",
+   "journal": "Acta psychologica",
+   "url": "https://europepmc.org/article/MED/30708147",
+   "cited_by": 7,
+   "principle": "Memory for complex movement relies on collaborative strategies, contextual cues, and moving to search for memory.",
+   "for_the_teacher": [
+    "Encourage learners to keep moving physically to help trigger their memory of the sequence.",
+    "Provide opportunities to practice in pairs or small groups to support collective memory recall."
+   ],
+   "findings": [
+    {
+     "finding": "Dancers use collaborative strategies and moving to help recall choreography.",
+     "quote": "two strategies for recall: looking for movement by moving and collaborative sketching.",
+     "source": "https://europepmc.org/article/MED/30708147"
+    },
+    {
+     "finding": "Recall errors manifest in specific ways such as detail, order, omission, and additions.",
+     "quote": "Four types of errors were observed: errors of detail, order, omission, and additions.",
+     "source": "https://europepmc.org/article/MED/30708147"
+    },
+    {
+     "finding": "Duet excerpts yield more detailed recall compared to complex group sections.",
+     "quote": "The most detailed recall (73-96%) was for the two duet excerpts with significantly poorer recall of excerpts from complex group sections of a dance.",
+     "source": "https://europepmc.org/article/MED/30708147"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/30708147",
+     "title": "Long-term memory for contemporary dance is distributed and collaborative",
+     "authors": "Stevens CJ, Vincs K, deLahunta S, Old E.",
+     "year": "2019",
+     "journal": "Acta psychologica"
+    }
+   ]
+  },
   {
    "key": "paper-ppr-ppr1197851",
    "title": "Creative Entanglements: Riffing with Posthuman Arts-Based Inquir",
@@ -10399,6 +10687,6 @@
    ]
   }
  ],
- "fingerprint": "2dcb3a47925dd33d",
- "updated": "2026-12-22"
+ "fingerprint": "02e34257f7a13661",
+ "updated": "2026-12-23"
 }

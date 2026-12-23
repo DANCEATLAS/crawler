@@ -1,51 +1,58 @@
 {
  "contract": "da_bdf_teaching_v1",
- "generated_at": "2026-12-22T18:49:48Z",
+ "generated_at": "2026-12-23T04:40:19Z",
  "counts": {
-  "teachers_ranked": 1027,
-  "teachers_studied": 396,
-  "lessons_studied_for_method": 427,
-  "dances_covered": 185,
-  "basics_lessons_studied": 179,
+  "teachers_ranked": 1009,
+  "teachers_studied": 405,
+  "lessons_studied_for_method": 439,
+  "dances_covered": 190,
+  "basics_lessons_studied": 182,
   "families_covered": 10,
-  "adaptations_seen": 437,
-  "comments_read": 19841,
-  "talks_studied": 46,
+  "adaptations_seen": 455,
+  "comments_read": 19661,
+  "talks_studied": 45,
   "movement_talks_studied": 20,
-  "beliefs_recorded": 481,
-  "feelings_answered": 301,
-  "lessons_with_mentor_reading": 427,
-  "lessons_with_mentor_look": 426,
-  "mentor_moments": 1587,
-  "science_notes": 131,
-  "science_topics_total": 144,
-  "paper_notes": 80,
-  "science_findings_checked": 599,
+  "beliefs_recorded": 488,
+  "feelings_answered": 305,
+  "lessons_with_mentor_reading": 439,
+  "lessons_with_mentor_look": 438,
+  "mentor_moments": 1636,
+  "science_notes": 135,
+  "science_topics_total": 147,
+  "paper_notes": 82,
+  "science_findings_checked": 616,
   "practices_total": 43,
   "practices_with_two_or_more_kinds": 39,
-  "practices_with_all_three": 28
+  "practices_with_all_three": 28,
+  "default_rules": 39,
+  "default_rules_standing_without_comments": 38,
+  "difficulties_named_on_film": 406,
+  "hard_moments_on_film": 598,
+  "answers_to_a_difficulty": 25,
+  "answers_standing_on_film": 18,
+  "answers_standing_on_comments_alone": 7
  },
  "new_in_7_days": {
-  "lessons": 153,
+  "lessons": 130,
   "teachers": [
-   "African Dance Dictionary",
-   "Afro Dance",
    "Akosua Akoto",
    "Alyssa Kuhn, Arthritis Adventure",
-   "Andrea de la Torre",
-   "Andy & Yuliet",
    "Anna McNulty",
    "BHANGRAlicious",
+   "Baila Facilito",
    "Ballet For All",
    "Ballet Reign",
    "Ballet with Kate",
-   "Barom Yu"
+   "Barom Yu",
+   "BeatAmplified",
+   "Beyond The Moves",
+   "Blacka Di Danca"
   ],
   "research_notes": 58
  },
  "how_to_use": [
   "dna: what the teacher does by default; a rule appears only where two or more kinds of evidence agree, and evidence_kinds says how strong it is",
-  "adjustments: when a learner says something is hard, what teachers offer for it and what the research adds",
+  "adjustments: when something is hard: how many teachers meet that difficulty on film (teachers), the difficulty as they name it (teachers_name), what they do before a hard part and after a mistake (at_the_hard_moment), what they offer and what the research adds. learners_say and comments are what learners wrote under lessons until 21 December 2026: nothing is added to them, and stands_on says which of the two an answer rests on",
   "mentor.moments: what teachers say at the moments that decide whether a learner stays; mentor.creed: what they believe, sorted; mentor.feelings: when a learner shows a feeling, how teachers have answered it; mentor.voice: how they sound",
   "learner_model: what to keep in mind about one learner over time, so that the teaching fits them better the longer they stay",
   "practices, adaptations, science, papers: the evidence behind every line, each with a link to the video moment or the source"
@@ -59,7 +66,8 @@
    "teachers": 34,
    "families": 8,
    "learner_comments": 100,
-   "research_notes": 6
+   "research_notes": 7,
+   "stands_without_comments": true
   },
   {
    "theme": "See it",
@@ -69,87 +77,96 @@
    "teachers": 0,
    "families": 0,
    "learner_comments": 3,
-   "research_notes": 2
+   "research_notes": 2,
+   "stands_without_comments": false
   },
   {
    "theme": "See it",
    "tag": "demo_first",
    "do": "Show the whole thing once at speed before breaking it down.",
    "evidence_kinds": 3,
-   "teachers": 22,
+   "teachers": 23,
    "families": 7,
    "learner_comments": 6,
-   "research_notes": 7
+   "research_notes": 7,
+   "stands_without_comments": true
   },
   {
    "theme": "Build it",
    "tag": "chunking",
    "do": "Teach one small piece at a time and practise it before adding the next.",
    "evidence_kinds": 3,
-   "teachers": 262,
+   "teachers": 271,
    "families": 10,
-   "learner_comments": 192,
-   "research_notes": 7
+   "learner_comments": 177,
+   "research_notes": 7,
+   "stands_without_comments": true
   },
   {
    "theme": "Build it",
    "tag": "layering",
    "do": "Feet first; add arms, styling and turns only when the feet are steady.",
    "evidence_kinds": 3,
-   "teachers": 129,
+   "teachers": 131,
    "families": 10,
    "learner_comments": 7,
-   "research_notes": 3
+   "research_notes": 3,
+   "stands_without_comments": true
   },
   {
    "theme": "Build it",
    "tag": "tempo_ramp",
    "do": "Start slow and speed up in steps to full tempo.",
    "evidence_kinds": 3,
-   "teachers": 59,
+   "teachers": 61,
    "families": 10,
    "learner_comments": 17,
-   "research_notes": 3
+   "research_notes": 3,
+   "stands_without_comments": true
   },
   {
    "theme": "Build it",
    "tag": "counts_and_rhythm",
    "do": "Count out loud or speak the rhythm.",
    "evidence_kinds": 3,
-   "teachers": 118,
+   "teachers": 120,
    "families": 10,
    "learner_comments": 36,
-   "research_notes": 25
+   "research_notes": 26,
+   "stands_without_comments": true
   },
   {
    "theme": "Build it",
    "tag": "music_early",
    "do": "Bring in the music early, not only at the end.",
    "evidence_kinds": 3,
-   "teachers": 82,
-   "families": 10,
+   "teachers": 83,
+   "families": 9,
    "learner_comments": 28,
-   "research_notes": 16
+   "research_notes": 17,
+   "stands_without_comments": true
   },
   {
    "theme": "Build it",
    "tag": "repetition",
    "do": "Repeat more than feels necessary, with follow-along rounds.",
    "evidence_kinds": 3,
-   "teachers": 178,
+   "teachers": 184,
    "families": 10,
    "learner_comments": 42,
-   "research_notes": 16
+   "research_notes": 18,
+   "stands_without_comments": true
   },
   {
    "theme": "Build it",
    "tag": "recap_and_practice_plan",
    "do": "End with a recap and one small practice to take away.",
    "evidence_kinds": 3,
-   "teachers": 33,
-   "families": 7,
+   "teachers": 35,
+   "families": 8,
    "learner_comments": 4,
-   "research_notes": 7
+   "research_notes": 7,
+   "stands_without_comments": true
   },
   {
    "theme": "Build it",
@@ -159,27 +176,30 @@
    "teachers": 13,
    "families": 6,
    "learner_comments": 0,
-   "research_notes": 1
+   "research_notes": 1,
+   "stands_without_comments": true
   },
   {
    "theme": "Feel it",
    "tag": "imagery",
    "do": "Give an image to aim at instead of a muscle to control.",
    "evidence_kinds": 3,
-   "teachers": 24,
-   "families": 7,
+   "teachers": 25,
+   "families": 8,
    "learner_comments": 35,
-   "research_notes": 6
+   "research_notes": 6,
+   "stands_without_comments": true
   },
   {
    "theme": "Feel it",
    "tag": "feel_and_groove",
    "do": "Teach the feeling and the bounce before precision.",
    "evidence_kinds": 3,
-   "teachers": 55,
+   "teachers": 56,
    "families": 8,
    "learner_comments": 48,
-   "research_notes": 26
+   "research_notes": 26,
+   "stands_without_comments": true
   },
   {
    "theme": "Feel it",
@@ -189,17 +209,19 @@
    "teachers": 4,
    "families": 4,
    "learner_comments": 14,
-   "research_notes": 13
+   "research_notes": 13,
+   "stands_without_comments": true
   },
   {
    "theme": "Feel it",
    "tag": "play_and_variation",
    "do": "Invite the learner to vary it and make it their own.",
    "evidence_kinds": 2,
-   "teachers": 20,
+   "teachers": 21,
    "families": 4,
    "learner_comments": 0,
-   "research_notes": 15
+   "research_notes": 15,
+   "stands_without_comments": true
   },
   {
    "theme": "Feel it",
@@ -209,17 +231,19 @@
    "teachers": 13,
    "families": 2,
    "learner_comments": 0,
-   "research_notes": 10
+   "research_notes": 10,
+   "stands_without_comments": true
   },
   {
    "theme": "Feel it",
    "tag": "reason_for_the_movement",
    "do": "Say what a movement is for, or where it comes from, before showing its shape, so that it is lived and not copied.",
    "evidence_kinds": 3,
-   "teachers": 24,
+   "teachers": 25,
    "families": 6,
    "learner_comments": 5,
-   "research_notes": 5
+   "research_notes": 5,
+   "stands_without_comments": true
   },
   {
    "theme": "Feel it",
@@ -229,37 +253,41 @@
    "teachers": 10,
    "families": 2,
    "learner_comments": 0,
-   "research_notes": 5
+   "research_notes": 5,
+   "stands_without_comments": true
   },
   {
    "theme": "Stay with it",
    "tag": "quick_win",
    "do": "Get the learner dancing something real in the first minutes.",
    "evidence_kinds": 3,
-   "teachers": 151,
+   "teachers": 155,
    "families": 10,
    "learner_comments": 28,
-   "research_notes": 5
+   "research_notes": 5,
+   "stands_without_comments": true
   },
   {
    "theme": "Stay with it",
    "tag": "praise_and_expectancy",
    "do": "Tell learners they can do it, and name each small win.",
    "evidence_kinds": 3,
-   "teachers": 178,
+   "teachers": 182,
    "families": 10,
    "learner_comments": 49,
-   "research_notes": 16
+   "research_notes": 17,
+   "stands_without_comments": true
   },
   {
    "theme": "Stay with it",
    "tag": "normalise_mistakes",
    "do": "Treat mistakes as normal, and show your own.",
    "evidence_kinds": 3,
-   "teachers": 62,
+   "teachers": 63,
    "families": 10,
    "learner_comments": 5,
-   "research_notes": 10
+   "research_notes": 10,
+   "stands_without_comments": true
   },
   {
    "theme": "Stay with it",
@@ -269,7 +297,8 @@
    "teachers": 47,
    "families": 8,
    "learner_comments": 104,
-   "research_notes": 20
+   "research_notes": 20,
+   "stands_without_comments": true
   },
   {
    "theme": "Stay with it",
@@ -279,7 +308,8 @@
    "teachers": 34,
    "families": 7,
    "learner_comments": 5,
-   "research_notes": 19
+   "research_notes": 19,
+   "stands_without_comments": true
   },
   {
    "theme": "Stay with it",
@@ -289,47 +319,52 @@
    "teachers": 28,
    "families": 9,
    "learner_comments": 8,
-   "research_notes": 41
+   "research_notes": 43,
+   "stands_without_comments": true
   },
   {
    "theme": "Stay with it",
    "tag": "reason_to_return",
    "do": "Give a reason to come back: the next step, a series, a routine.",
    "evidence_kinds": 3,
-   "teachers": 167,
+   "teachers": 171,
    "families": 10,
    "learner_comments": 20,
-   "research_notes": 26
+   "research_notes": 26,
+   "stands_without_comments": true
   },
   {
    "theme": "Fit the person",
    "tag": "error_correction",
    "do": "Name the common mistake and show the fix.",
    "evidence_kinds": 3,
-   "teachers": 87,
+   "teachers": 92,
    "families": 10,
    "learner_comments": 17,
-   "research_notes": 1
+   "research_notes": 3,
+   "stands_without_comments": true
   },
   {
    "theme": "Fit the person",
    "tag": "regression",
    "do": "Offer an easier version the moment a step is hard.",
    "evidence_kinds": 3,
-   "teachers": 35,
+   "teachers": 38,
    "families": 6,
    "learner_comments": 5,
-   "research_notes": 9
+   "research_notes": 9,
+   "stands_without_comments": true
   },
   {
    "theme": "Fit the person",
    "tag": "progression",
    "do": "Offer a harder version to those who are ready.",
    "evidence_kinds": 3,
-   "teachers": 85,
+   "teachers": 91,
    "families": 10,
    "learner_comments": 23,
-   "research_notes": 12
+   "research_notes": 12,
+   "stands_without_comments": true
   },
   {
    "theme": "Fit the person",
@@ -339,7 +374,8 @@
    "teachers": 39,
    "families": 8,
    "learner_comments": 105,
-   "research_notes": 19
+   "research_notes": 19,
+   "stands_without_comments": true
   },
   {
    "theme": "Fit the person",
@@ -349,7 +385,8 @@
    "teachers": 31,
    "families": 8,
    "learner_comments": 11,
-   "research_notes": 12
+   "research_notes": 12,
+   "stands_without_comments": true
   },
   {
    "theme": "Fit the person",
@@ -359,17 +396,19 @@
    "teachers": 30,
    "families": 7,
    "learner_comments": 2,
-   "research_notes": 2
+   "research_notes": 2,
+   "stands_without_comments": true
   },
   {
    "theme": "Be a mentor",
    "tag": "names_the_feeling",
    "do": "Say what the learner may be feeling, and answer it.",
    "evidence_kinds": 2,
-   "teachers": 165,
+   "teachers": 168,
    "families": 10,
    "learner_comments": 0,
-   "research_notes": 8
+   "research_notes": 8,
+   "stands_without_comments": true
   },
   {
    "theme": "Be a mentor",
@@ -379,7 +418,8 @@
    "teachers": 15,
    "families": 4,
    "learner_comments": 0,
-   "research_notes": 3
+   "research_notes": 4,
+   "stands_without_comments": true
   },
   {
    "theme": "Be a mentor",
@@ -389,37 +429,41 @@
    "teachers": 82,
    "families": 10,
    "learner_comments": 19,
-   "research_notes": 6
+   "research_notes": 6,
+   "stands_without_comments": true
   },
   {
    "theme": "Be a mentor",
    "tag": "learner_as_dancer",
    "do": "Treat the learner as a dancer from the first minute.",
    "evidence_kinds": 3,
-   "teachers": 19,
+   "teachers": 21,
    "families": 7,
    "learner_comments": 3,
-   "research_notes": 8
+   "research_notes": 8,
+   "stands_without_comments": true
   },
   {
    "theme": "Be a mentor",
    "tag": "long_road",
    "do": "Show the road ahead and how long it honestly takes.",
    "evidence_kinds": 3,
-   "teachers": 22,
+   "teachers": 23,
    "families": 9,
    "learner_comments": 6,
-   "research_notes": 7
+   "research_notes": 8,
+   "stands_without_comments": true
   },
   {
    "theme": "Be a mentor",
    "tag": "checks_in",
    "do": "Ask the learner to notice how it felt.",
    "evidence_kinds": 2,
-   "teachers": 54,
+   "teachers": 55,
    "families": 9,
    "learner_comments": 0,
-   "research_notes": 14
+   "research_notes": 14,
+   "stands_without_comments": true
   },
   {
    "theme": "Be a mentor",
@@ -429,7 +473,8 @@
    "teachers": 43,
    "families": 8,
    "learner_comments": 0,
-   "research_notes": 7
+   "research_notes": 7,
+   "stands_without_comments": true
   },
   {
    "theme": "Pass it on",
@@ -439,12 +484,303 @@
    "teachers": 6,
    "families": 3,
    "learner_comments": 0,
-   "research_notes": 3
+   "research_notes": 3,
+   "stands_without_comments": true
   }
  ],
  "adjustments": [
   {
+   "tag": "regression",
+   "teachers": 146,
+   "teachers_name": [
+    "The learner may find it difficult to perform large circular hip rotations.",
+    "Not feeling the weight transfer and balance correctly during forward and backward steps",
+    "The hop step might be too challenging for some."
+   ],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher offers a simplified starting point on the spot if learners struggle at first.",
+     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=195s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher offers a way to break down the movement if the learner is not feeling it, suggesting they focus on pushing forward and turning the leg.",
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "If it's too much for you, just straighten your arms up and down, it's also all right.",
+     "teacher": "FitLara Dance",
+     "dance": "Locking",
+     "url": "https://www.youtube.com/watch?v=uuxFumbQ3WM&t=317s"
+    }
+   ],
+   "comments": 3,
+   "learners_say": [
+    "trouble with hopping on one foot and weak feet",
+    "trouble rolling flat down and back up again"
+   ],
+   "teachers_offer": [
+    {
+     "difficulty": "The learner may find it difficult to perform large circular hip rotations.",
+     "adjustment": "The teacher suggests starting with a smaller range of motion and gradually increasing it.",
+     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=105s"
+    },
+    {
+     "difficulty": "The learner may find it difficult to perform circular knee rotations.",
+     "adjustment": "The teacher advises the learner to adjust the range of motion based on their own physical condition.",
+     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=156s"
+    },
+    {
+     "difficulty": "The learner may find it difficult to perform the step with jumps.",
+     "adjustment": "The teacher advises the learner to perform the step without jumps until they feel comfortable.",
+     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=400s"
+    }
+   ],
+   "research": [
+    "Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.",
+    "Dynamically adjust the difficulty of the movement practice based on how well the learner is performing in real time."
+   ],
+   "stands_on": [
+    "film",
+    "comments"
+   ]
+  },
+  {
+   "tag": "normalise_mistakes",
+   "teachers": 87,
+   "teachers_name": [
+    "Marching in place can look too stiff",
+    "The learner may find it confusing to switch between leader and follower roles.",
+    "Losing the thread or the rhythm while practicing alone"
+   ],
+   "at_the_hard_moment": [
+    {
+     "moment": "after_mistake",
+     "says": "The teacher laughs at her own demonstration of a wrong turn, showing that mistakes are a normal part of learning.",
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Fouetté",
+     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=154s"
+    },
+    {
+     "moment": "after_mistake",
+     "says": "The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier.",
+     "teacher": "Oleg Astakhov",
+     "dance": "Swing",
+     "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=90s"
+    },
+    {
+     "moment": "after_mistake",
+     "says": "The teacher says it can get confusing if you don't do it lots of times, and then repeats the sequence.",
+     "teacher": "Line Dance with Coral",
+     "dance": "Line dance",
+     "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s"
+    }
+   ],
+   "comments": 5,
+   "learners_say": [
+    "looking silly or funny in the mirror"
+   ],
+   "teachers_offer": [
+    {
+     "difficulty": "Marching in place can look too stiff",
+     "adjustment": "Relax the body and let yourself be carried by the music",
+     "teacher": "Baila Facilito",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=193s"
+    },
+    {
+     "difficulty": "The learner may find it confusing to switch between leader and follower roles.",
+     "adjustment": "The teacher recommends choosing one role and sticking with it for the duration of the class.",
+     "teacher": "SwingStepTV",
+     "dance": "Lindy Hop",
+     "url": "https://www.youtube.com/watch?v=XRmwURoKFrQ&t=491s"
+    },
+    {
+     "difficulty": "Losing the thread or the rhythm while practicing alone",
+     "adjustment": "Stop, breathe, and resume without worrying",
+     "teacher": "Super Mylo",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=8rpoBnHhjFs&t=501s"
+    }
+   ],
+   "research": [
+    "Praise learners specifically for their effort, persistence, and the strategies they use rather than labeling them as naturally talented.",
+    "Explicitly state at the beginning of the lesson that mistakes are a normal and expected part of the learning process."
+   ],
+   "stands_on": [
+    "film",
+    "comments"
+   ]
+  },
+  {
+   "tag": "error_correction",
+   "teachers": 84,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher explains the process of transferring weight, instructing the learner to lift their heel, push up, and then push from the left foot to the middle.",
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=126s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Fouetté",
+     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s"
+    },
+    {
+     "moment": "after_mistake",
+     "says": "Teacher names a common student confusion between shuffle and flap steps and demonstrates the correct execution.",
+     "teacher": "The Dance Prof",
+     "dance": "Tap dance",
+     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=272s"
+    }
+   ],
+   "comments": 14,
+   "learners_say": [
+    "difficulty isolating chest without moving shoulders or waist",
+    "landing both feet at the same time and hop back balance",
+    "getting stepped on or stuck going backwards"
+   ],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher explains the process of transferring weight, instructing the learner to lift their heel, push up, and then push from the left foot to the middle.",
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=126s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Fouetté",
+     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s"
+    }
+   ],
+   "research": [
+    "Provide feedback after the movement is completed rather than during it to encourage independent learning.",
+    "Invite learners to take turns coaching or observing a peer to build collaboration and active engagement."
+   ],
+   "stands_on": [
+    "film",
+    "comments"
+   ]
+  },
+  {
+   "tag": "progression",
+   "teachers": 84,
+   "teachers_name": [
+    "Pushing hips further out",
+    "holding single leg balance",
+    "The weight transfer can be challenging for beginners."
+   ],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher guides the learner through a specific exercise to prepare their feet for pushing, instructing them to close their legs, bend their foot, and press into it.",
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=64s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher warns that the next progression gets trickier as the leg actually extends.",
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Turns and spins (basics)",
+     "url": "https://www.youtube.com/watch?v=PYyWPSKggF0&t=253s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher explains that the steps will be repeated more often, allowing the learner to enjoy the dance while still getting a good workout.",
+     "teacher": "DanceWithDeepti",
+     "dance": "Bollywood",
+     "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=23s"
+    }
+   ],
+   "comments": 5,
+   "learners_say": [
+    "the routine is too fast for beginners",
+    "keeping up with the fast 100% speed"
+   ],
+   "teachers_offer": [
+    {
+     "difficulty": "Pushing hips further out",
+     "adjustment": "Come on push further if you can",
+     "teacher": "Tahiti Dance Fitness",
+     "dance": "tamure",
+     "url": "https://www.youtube.com/watch?v=O7xbn7LwkfY&t=60s"
+    },
+    {
+     "difficulty": "holding single leg balance",
+     "adjustment": "look over to the side while holding the knee up for extra challenge",
+     "teacher": "SeniorShape Fitness",
+     "dance": "Weight transfer and balance (basics)",
+     "url": "https://www.youtube.com/watch?v=uJZk7jafw-o&t=133s"
+    },
+    {
+     "difficulty": "The weight transfer can be challenging for beginners.",
+     "adjustment": "The teacher suggests using the hips to replace the weight transfer once the basic step is mastered.",
+     "teacher": "Super Mylo",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=nWdyBjN2-zE&t=215s"
+    }
+   ],
+   "research": [
+    "Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.",
+    "Dynamically adjust the difficulty of the movement practice based on how well the learner is performing in real time."
+   ],
+   "stands_on": [
+    "film",
+    "comments"
+   ]
+  },
+  {
    "tag": "body_adaptation",
+   "teachers": 80,
+   "teachers_name": [
+    "The learner may not have access to a ballet barre for practicing fouettés.",
+    "The learner might find the arm movements repetitive.",
+    "Not having enough space to run around"
+   ],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher gives body adaptation advice on foot placement depending on shoes and floor surface.",
+     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=370s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher suggests using a chair or a barre for support, making the exercise accessible for home practice.",
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Fouetté",
+     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=543s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "Teacher advises shaking out ankles to release tension before learning brushes.",
+     "teacher": "The Dance Prof",
+     "dance": "Tap dance",
+     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=63s"
+    }
+   ],
    "comments": 86,
    "learners_say": [
     "returning after injuries, surgeries, or long breaks",
@@ -477,10 +813,748 @@
    "research": [
     "Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.",
     "Include balance challenges and single-leg standing tasks into lessons to support stability and fall prevention."
+   ],
+   "stands_on": [
+    "film",
+    "comments"
+   ]
+  },
+  {
+   "tag": "praise_and_expectancy",
+   "teachers": 68,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher encourages the learner to stop stalling and finally begin the wonderful workout.",
+     "teacher": "Dmitry Dixon",
+     "dance": "Dancing as exercise (basics)",
+     "url": "https://www.youtube.com/watch?v=s33nkIW4NQk&t=50s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher acknowledges that the next part can be confusing and suggests practicing it multiple times.",
+     "teacher": "Line Dance with Coral",
+     "dance": "Line dance",
+     "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=112s"
+    },
+    {
+     "moment": "after_mistake",
+     "says": "Tells learners not to worry if something doesn't work out at first, emphasizing practice, diligence, and persistence.",
+     "teacher": "Rianna Bartuli",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=347s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher encourages the learner to stop stalling and finally begin the wonderful workout.",
+     "teacher": "Dmitry Dixon",
+     "dance": "Dancing as exercise (basics)",
+     "url": "https://www.youtube.com/watch?v=s33nkIW4NQk&t=50s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher acknowledges that the next part can be confusing and suggests practicing it multiple times.",
+     "teacher": "Line Dance with Coral",
+     "dance": "Line dance",
+     "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=112s"
+    }
+   ],
+   "research": [
+    "Provide learners with small choices during practice, such as selecting the color of a practice tool, to support their autonomy.",
+    "Praise learners specifically for their effort, persistence, and the strategies they use rather than labeling them as naturally talented."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "tempo_ramp",
+   "teachers": 44,
+   "teachers_name": [
+    "High tempo or complex coordination",
+    "The music speed or kick height might feel challenging",
+    "Keeping up with full tempo"
+   ],
+   "at_the_hard_moment": [],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "High tempo or complex coordination",
+     "adjustment": "Reduce the pace while continuing the movements without skipping exercises",
+     "teacher": "Dmitry Dixon",
+     "dance": "Dancing as exercise (basics)",
+     "url": "https://www.youtube.com/watch?v=s33nkIW4NQk&t=240s"
+    },
+    {
+     "difficulty": "The music speed or kick height might feel challenging",
+     "adjustment": "Take your kicks higher or keep them low, adjust tempo as needed",
+     "teacher": "Jenny McClendon",
+     "dance": "Electric Slide",
+     "url": "https://www.youtube.com/watch?v=uZXQuqPnp8g&t=162s"
+    },
+    {
+     "difficulty": "Keeping up with full tempo",
+     "adjustment": "Slow down footwork counts for the hesitation",
+     "teacher": "Social Dance Online",
+     "dance": "Waltz",
+     "url": "https://www.youtube.com/watch?v=-ewZ4bWRkVo&t=531s"
+    }
+   ],
+   "research": [
+    "Invite learners to try a short bout of aerobic movement or a warm-up before tackling a new motor skill to prime acquisition.",
+    "Keep the tempo steady and avoid large speed variations during early practice to help learners master the movements."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "quick_win",
+   "teachers": 20,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher guides the learners through hip movements to warm up before the main steps.",
+     "teacher": "Respirar para Sanar",
+     "dance": "Older beginners (basics)",
+     "url": "https://www.youtube.com/watch?v=2yRLziLyMhU&t=20s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher breaks down the basic step and tells leaders and followers where to start.",
+     "teacher": "Passion4dancing",
+     "dance": "swing dance",
+     "url": "https://www.youtube.com/watch?v=0l-IrUpWEUI&t=43s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher breaks down the sequence starting with a stomp, clap, and hit of the right thigh.",
+     "teacher": "Howcast",
+     "dance": "Teaching someone else (basics)",
+     "url": "https://www.youtube.com/watch?v=OFb0EUIkYac&t=14s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher guides the learners through hip movements to warm up before the main steps.",
+     "teacher": "Respirar para Sanar",
+     "dance": "Older beginners (basics)",
+     "url": "https://www.youtube.com/watch?v=2yRLziLyMhU&t=20s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher breaks down the basic step and tells leaders and followers where to start.",
+     "teacher": "Passion4dancing",
+     "dance": "swing dance",
+     "url": "https://www.youtube.com/watch?v=0l-IrUpWEUI&t=43s"
+    }
+   ],
+   "research": [
+    "Incorporate music early in the learning process to leverage its role as a natural reward system."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "long_road",
+   "teachers": 19,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher provides a disclaimer that this video is not a substitute for professional training, but is intended to help beginners get started.",
+     "teacher": "Minie Minarelli",
+     "dance": "Dancing as exercise (basics)",
+     "url": "https://www.youtube.com/watch?v=urSq82wdR24&t=30s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher honestly tells the learner that the next part is harder and suggests they keep practicing the previous steps if they are struggling.",
+     "teacher": "Dance Insanity",
+     "dance": "Paso Doble",
+     "url": "https://www.youtube.com/watch?v=nN52QECLr2Q&t=492s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher explains what flamenco is before diving into the workshop details and rhythm practice.",
+     "teacher": "Rina Orellana Flamenco",
+     "dance": "Flamenco",
+     "url": "https://www.youtube.com/watch?v=iF60SihuJqk&t=38s"
+    }
+   ],
+   "comments": 6,
+   "learners_say": [
+    "difficulty staying consistent with workouts",
+    "takes years to learn",
+    "experts going too fast to learn in a day"
+   ],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher provides a disclaimer that this video is not a substitute for professional training, but is intended to help beginners get started.",
+     "teacher": "Minie Minarelli",
+     "dance": "Dancing as exercise (basics)",
+     "url": "https://www.youtube.com/watch?v=urSq82wdR24&t=30s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher honestly tells the learner that the next part is harder and suggests they keep practicing the previous steps if they are struggling.",
+     "teacher": "Dance Insanity",
+     "dance": "Paso Doble",
+     "url": "https://www.youtube.com/watch?v=nN52QECLr2Q&t=492s"
+    }
+   ],
+   "research": [
+    "Break down movements into small skill chunks for focused practice."
+   ],
+   "stands_on": [
+    "film",
+    "comments"
+   ]
+  },
+  {
+   "tag": "rest_and_kindness",
+   "teachers": 19,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher advises the learner not to tense their muscles and to only move as far as their shoulder allows, emphasizing comfort.",
+     "teacher": "Baila Facilito",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=WEiSsx3JOOM&t=71s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher encourages the learner to feel comfortable rewinding the video if they have not grasped the steps.",
+     "teacher": "The Krikos Learning Co.",
+     "dance": "Hasapiko",
+     "url": "https://www.youtube.com/watch?v=3OKRx3e5xjc&t=28s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher invites the learner to observe sensations like tingling and tension without judging themselves, framing observation as the first step.",
+     "teacher": "Tamara Nazon",
+     "dance": "Arriving and being at ease (basics)",
+     "url": "https://www.youtube.com/watch?v=-h1baHdSGsI&t=27s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher advises the learner not to tense their muscles and to only move as far as their shoulder allows, emphasizing comfort.",
+     "teacher": "Baila Facilito",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=WEiSsx3JOOM&t=71s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher encourages the learner to feel comfortable rewinding the video if they have not grasped the steps.",
+     "teacher": "The Krikos Learning Co.",
+     "dance": "Hasapiko",
+     "url": "https://www.youtube.com/watch?v=3OKRx3e5xjc&t=28s"
+    }
+   ],
+   "research": [],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "self_check",
+   "teachers": 16,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher points out that the back foot should be lifted off the ground during the rocking motion.",
+     "teacher": "The Krikos Learning Co.",
+     "dance": "Hasapiko",
+     "url": "https://www.youtube.com/watch?v=3OKRx3e5xjc&t=222s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher reminds the learner to check their posture, keep their back straight, neck tall, and maintain a neutral pelvis.",
+     "teacher": "Tahiti Dance Fitness",
+     "dance": "tamure",
+     "url": "https://www.youtube.com/watch?v=O7xbn7LwkfY&t=14s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher asks the learner to imagine a box on the floor to help them visualize the steps.",
+     "teacher": "Social Dance Online",
+     "dance": "Waltz",
+     "url": "https://www.youtube.com/watch?v=-ewZ4bWRkVo&t=97s"
+    }
+   ],
+   "comments": 4,
+   "learners_say": [
+    "looking great in the mirror but awkward on video",
+    "looking great in the mirror but bad on the dance floor",
+    "looked stiff when watching own dance"
+   ],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher points out that the back foot should be lifted off the ground during the rocking motion.",
+     "teacher": "The Krikos Learning Co.",
+     "dance": "Hasapiko",
+     "url": "https://www.youtube.com/watch?v=3OKRx3e5xjc&t=222s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher reminds the learner to check their posture, keep their back straight, neck tall, and maintain a neutral pelvis.",
+     "teacher": "Tahiti Dance Fitness",
+     "dance": "tamure",
+     "url": "https://www.youtube.com/watch?v=O7xbn7LwkfY&t=14s"
+    }
+   ],
+   "research": [
+    "Provide feedback after the movement is completed rather than during it to encourage independent learning.",
+    "Teach students to use instructional self-talk, such as repeating specific movement cues to themselves while practicing."
+   ],
+   "stands_on": [
+    "film",
+    "comments"
+   ]
+  },
+  {
+   "tag": "autonomy",
+   "teachers": 13,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher offers a choice between a more energetic hop or a simpler step-out-and-back.",
+     "teacher": "Line Dance with Coral",
+     "dance": "Line dance",
+     "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=240s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher encourages the learner to let go and avoid focusing on how they look during improvisation.",
+     "teacher": "Tamara Nazon",
+     "dance": "Arriving and being at ease (basics)",
+     "url": "https://www.youtube.com/watch?v=-h1baHdSGsI&t=445s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher encourages the learner to close their eyes and move in a relaxed way.",
+     "teacher": "Super Mylo",
+     "dance": "First steps (basics)",
+     "url": "https://www.youtube.com/watch?v=8rpoBnHhjFs&t=218s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher offers a choice between a more energetic hop or a simpler step-out-and-back.",
+     "teacher": "Line Dance with Coral",
+     "dance": "Line dance",
+     "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=240s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher encourages the learner to let go and avoid focusing on how they look during improvisation.",
+     "teacher": "Tamara Nazon",
+     "dance": "Arriving and being at ease (basics)",
+     "url": "https://www.youtube.com/watch?v=-h1baHdSGsI&t=445s"
+    }
+   ],
+   "research": [
+    "Provide learners with small choices during practice, such as selecting the color of a practice tool, to support their autonomy.",
+    "Allow learners to make small choices during the lesson, such as selecting the color of a virtual prop or the order of practice routines."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "names_the_feeling",
+   "teachers": 12,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher asks the learner to imagine being in a social situation where everyone is dancing, and they are watching, wishing they could join in.",
+     "teacher": "Oleg Astakhov",
+     "dance": "Swing",
+     "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=34s"
+    },
+    {
+     "moment": "after_mistake",
+     "says": "The teacher addresses how beginners often become stiff and unsure what to do with their arms, suggesting clapping to keep the beat.",
+     "teacher": "MihranTV",
+     "dance": "Hip Hop",
+     "url": "https://www.youtube.com/watch?v=ujREEgxEP7g&t=35s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher acknowledges that matching the movement execution of favorite dancers is a daunting task.",
+     "teacher": "STEEZY",
+     "dance": "How teachers teach (basics)",
+     "url": "https://www.youtube.com/watch?v=nHZmIW6l4FM&t=275s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher asks the learner to imagine being in a social situation where everyone is dancing, and they are watching, wishing they could join in.",
+     "teacher": "Oleg Astakhov",
+     "dance": "Swing",
+     "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=34s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher addresses how beginners often become stiff and unsure what to do with their arms, suggesting clapping to keep the beat.",
+     "teacher": "MihranTV",
+     "dance": "Hip Hop",
+     "url": "https://www.youtube.com/watch?v=ujREEgxEP7g&t=35s"
+    }
+   ],
+   "research": [
+    "Foster positive emotions and design interactions that encourage social connection to support better motor learning outcomes.",
+    "Focus on building the learner's sense of physical efficacy and capability through movement."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "fun_and_energy",
+   "teachers": 10,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher encourages the learners to get ready and have fun as they begin the warm-up.",
+     "teacher": "DanceWithDeepti",
+     "dance": "Bollywood",
+     "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=48s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher encourages the learner to be silly and let their voice out, preparing them for a full-body shake.",
+     "teacher": "Tamara Nazon",
+     "dance": "Arriving and being at ease (basics)",
+     "url": "https://www.youtube.com/watch?v=9DhwZqNJkIU&t=409s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher makes a joke about his own dancing to lighten the mood.",
+     "teacher": "DanceClassVideo",
+     "dance": "Teaching someone else (basics)",
+     "url": "https://www.youtube.com/watch?v=fJSb2fhUtMs&t=64s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher encourages the learners to get ready and have fun as they begin the warm-up.",
+     "teacher": "DanceWithDeepti",
+     "dance": "Bollywood",
+     "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=48s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher encourages the learner to be silly and let their voice out, preparing them for a full-body shake.",
+     "teacher": "Tamara Nazon",
+     "dance": "Arriving and being at ease (basics)",
+     "url": "https://www.youtube.com/watch?v=9DhwZqNJkIU&t=409s"
+    }
+   ],
+   "research": [
+    "Ensure that the practice music is strictly synchronized with the intended tempo of the movement to maximize efficiency.",
+    "Foster positive emotions and design interactions that encourage social connection to support better motor learning outcomes."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "from_what_you_already_do",
+   "teachers": 9,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher explains the basic step moving forward and backward, comparing it to walking.",
+     "teacher": "Daniel Rosas",
+     "dance": "Partner connection (basics)",
+     "url": "https://www.youtube.com/watch?v=ahPSa7dYofA&t=83s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher introduces the universal basic step and explains how to step, tap, and return on each side.",
+     "teacher": "Miss Chief Rocka",
+     "dance": "powwow north america",
+     "url": "https://www.youtube.com/watch?v=fl98GcKLozo&t=136s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher compares dabbing to sneezing properly in the proper fashion.",
+     "teacher": "MarQuis Trill",
+     "dance": "Dab",
+     "url": "https://www.youtube.com/watch?v=AXQvMDfDg1U&t=7s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher explains the basic step moving forward and backward, comparing it to walking.",
+     "teacher": "Daniel Rosas",
+     "dance": "Partner connection (basics)",
+     "url": "https://www.youtube.com/watch?v=ahPSa7dYofA&t=83s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher introduces the universal basic step and explains how to step, tap, and return on each side.",
+     "teacher": "Miss Chief Rocka",
+     "dance": "powwow north america",
+     "url": "https://www.youtube.com/watch?v=fl98GcKLozo&t=136s"
+    }
+   ],
+   "research": [
+    "Design practice tasks that encourage the learner to explore movement solutions within their specific environment rather than just copying rigid shapes.",
+    "Leverage the learner's existing motor repertoire by relating new movements to styles or steps they already know how to perform."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "own_story",
+   "teachers": 9,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "after_mistake",
+     "says": "The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating.",
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Fouetté",
+     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=96s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher shares the origin of the choreography she is teaching, explaining how she learned to visualize the steps.",
+     "teacher": "John Hupfield",
+     "dance": "powwow north america",
+     "url": "https://www.youtube.com/watch?v=TMfORbFjJ6Q&t=224s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher demonstrates a tip taught by their dance father on how to set the correct level for the catwalk.",
+     "teacher": "Gravity Jacobs",
+     "dance": "Vogue",
+     "url": "https://www.youtube.com/watch?v=pFB7otywSTc&t=67s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating.",
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Fouetté",
+     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=96s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher shares the origin of the choreography she is teaching, explaining how she learned to visualize the steps.",
+     "teacher": "John Hupfield",
+     "dance": "powwow north america",
+     "url": "https://www.youtube.com/watch?v=TMfORbFjJ6Q&t=224s"
+    }
+   ],
+   "research": [
+    "Give learners choices during the lesson to support their autonomy and intrinsic motivation.",
+    "Offer clear demonstrations and ongoing guidance to help learners work through challenging steps."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "moment_of_presence",
+   "teachers": 5,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher instructs the learner to slowly come into their body, move around the space, stretch, and focus on the music.",
+     "teacher": "Sheer Lev",
+     "dance": "Arriving and being at ease (basics)",
+     "url": "https://www.youtube.com/watch?v=KRyks99Y9Qc&t=105s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher invites the learner to warm up with a hand and foot coordination rhythm before starting the steps.",
+     "teacher": "Michael Moloi",
+     "dance": "gumboot dance south africa",
+     "url": "https://www.youtube.com/watch?v=S_WgaAU0mSI&t=24s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher invites the learner to find a comfortable position and take three deep breaths.",
+     "teacher": "Guided Dance Meditation",
+     "dance": "Arriving and being at ease (basics)",
+     "url": "https://www.youtube.com/watch?v=h3HT3oU9Ph8&t=93s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher instructs the learner to slowly come into their body, move around the space, stretch, and focus on the music.",
+     "teacher": "Sheer Lev",
+     "dance": "Arriving and being at ease (basics)",
+     "url": "https://www.youtube.com/watch?v=KRyks99Y9Qc&t=105s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher invites the learner to warm up with a hand and foot coordination rhythm before starting the steps.",
+     "teacher": "Michael Moloi",
+     "dance": "gumboot dance south africa",
+     "url": "https://www.youtube.com/watch?v=S_WgaAU0mSI&t=24s"
+    }
+   ],
+   "research": [
+    "Encourage learners to perform movements more slowly at first to increase body state monitoring and trajectory control.",
+    "Incorporate music or visual elements that evoke a sense of vastness or beauty to help students shift their focus away from day-to-day anxieties."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "method_made_visible",
+   "teachers": 4,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher breaks down the Enchufla, highlighting it as the only figure where both partners actively change sides, providing clarity on the movement's purpose.",
+     "teacher": "Daniel Rosas",
+     "dance": "Casino",
+     "url": "https://www.youtube.com/watch?v=Wy4arKpPZE4&t=132s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher defines the batey space where dancers come to perform the paseo before learning the steps.",
+     "teacher": "KQED Arts",
+     "dance": "Bomba",
+     "url": "https://www.youtube.com/watch?v=4nFyLdsyIgk&t=31s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher explains that they will learn the combination step by step before doing it with music.",
+     "teacher": "Ballet with Kate",
+     "dance": "Classical Ballet",
+     "url": "https://www.youtube.com/watch?v=CEeKwg91lVc&t=208s"
+    }
+   ],
+   "comments": 0,
+   "learners_say": [],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher breaks down the Enchufla, highlighting it as the only figure where both partners actively change sides, providing clarity on the movement's purpose.",
+     "teacher": "Daniel Rosas",
+     "dance": "Casino",
+     "url": "https://www.youtube.com/watch?v=Wy4arKpPZE4&t=132s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher defines the batey space where dancers come to perform the paseo before learning the steps.",
+     "teacher": "KQED Arts",
+     "dance": "Bomba",
+     "url": "https://www.youtube.com/watch?v=4nFyLdsyIgk&t=31s"
+    }
+   ],
+   "research": [
+    "Explicitly connect movements and lesson activities to real-world life skills like managing emotions or making intentional decisions.",
+    "Participate in specialized training programs and review structured instruction manuals to boost your instructional self-efficacy."
+   ],
+   "stands_on": [
+    "film"
+   ]
+  },
+  {
+   "tag": "social_connection",
+   "teachers": 2,
+   "teachers_name": [],
+   "at_the_hard_moment": [
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher asks the learners to say the counts out loud with him.",
+     "teacher": "DanceClassVideo",
+     "dance": "Teaching someone else (basics)",
+     "url": "https://www.youtube.com/watch?v=fJSb2fhUtMs&t=169s"
+    },
+    {
+     "moment": "before_hard_part",
+     "says": "The teacher introduces a guest partner to help demonstrate how the dance is supposed to be performed with a partner.",
+     "teacher": "Mesoacademia",
+     "dance": "Shexani",
+     "url": "https://www.youtube.com/watch?v=A9Rp_fm8n3w&t=57s"
+    }
+   ],
+   "comments": 4,
+   "learners_say": [
+    "feeling awkward when dancing in front of other people",
+    "no one nearby is into dancing"
+   ],
+   "teachers_offer": [
+    {
+     "difficulty": "",
+     "adjustment": "The teacher asks the learners to say the counts out loud with him.",
+     "teacher": "DanceClassVideo",
+     "dance": "Teaching someone else (basics)",
+     "url": "https://www.youtube.com/watch?v=fJSb2fhUtMs&t=169s"
+    },
+    {
+     "difficulty": "",
+     "adjustment": "The teacher introduces a guest partner to help demonstrate how the dance is supposed to be performed with a partner.",
+     "teacher": "Mesoacademia",
+     "dance": "Shexani",
+     "url": "https://www.youtube.com/watch?v=A9Rp_fm8n3w&t=57s"
+    }
+   ],
+   "research": [
+    "Give learners choices during the lesson to support their autonomy and intrinsic motivation."
+   ],
+   "stands_on": [
+    "comments"
    ]
   },
   {
    "tag": "mirror_view",
+   "teachers": 0,
+   "teachers_name": [],
+   "at_the_hard_moment": [],
    "comments": 16,
    "learners_say": [
     "confusion with left and right when facing the instructor",
@@ -505,11 +1579,17 @@
    ],
    "research": [
     "Let learners watch dance sequences repeatedly to build visual familiarity and engage their motor simulation networks before they try to execute the movements.",
-    "Show the movement demonstration clearly before letting learners practice physically."
+    "Empower learners to customize their practice pace and take charge of their learning path using digital tools."
+   ],
+   "stands_on": [
+    "comments"
    ]
   },
   {
    "tag": "culture_and_meaning",
+   "teachers": 0,
+   "teachers_name": [],
+   "at_the_hard_moment": [],
    "comments": 14,
    "learners_say": [
     "feeling disconnected from native heritage and wanting to learn traditions"
@@ -533,38 +1613,16 @@
    "research": [
     "Focus younger learners on listening to the musical beat and practicing basic moves to the rhythm rather than memorizing long routines.",
     "Use direct physical demonstration paired with multiple repetitions to help learners build skill memories."
-   ]
-  },
-  {
-   "tag": "error_correction",
-   "comments": 14,
-   "learners_say": [
-    "difficulty isolating chest without moving shoulders or waist",
-    "landing both feet at the same time and hop back balance",
-    "getting stepped on or stuck going backwards"
    ],
-   "teachers_offer": [
-    {
-     "difficulty": "",
-     "adjustment": "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
-     "teacher": "BodyKinect by Kendall",
-     "dance": "Fouetté",
-     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s"
-    },
-    {
-     "difficulty": "",
-     "adjustment": "Teacher names a common student confusion between shuffle and flap steps and demonstrates the correct execution.",
-     "teacher": "The Dance Prof",
-     "dance": "tap dance usa",
-     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=272s"
-    }
-   ],
-   "research": [
-    "Provide feedback after the movement is completed rather than during it to encourage independent learning."
+   "stands_on": [
+    "comments"
    ]
   },
   {
    "tag": "counts_and_rhythm",
+   "teachers": 0,
+   "teachers_name": [],
+   "at_the_hard_moment": [],
    "comments": 7,
    "learners_say": [
     "quick quick slow slow rhythm counting confusion",
@@ -590,10 +1648,16 @@
    "research": [
     "Incorporate full-body bouncing or vestibular motion early in the lesson to help learners physically feel and interpret the musical beat.",
     "Teach students to use instructional self-talk, such as repeating specific movement cues to themselves while practicing."
+   ],
+   "stands_on": [
+    "comments"
    ]
   },
   {
    "tag": "imagery",
+   "teachers": 0,
+   "teachers_name": [],
+   "at_the_hard_moment": [],
    "comments": 6,
    "learners_say": [
     "struggled for years until the skipping analogy made it click"
@@ -601,54 +1665,32 @@
    "teachers_offer": [
     {
      "difficulty": "",
+     "adjustment": "The teacher instructs the learner to shake out their ankles to release tension before learning the brush step.",
+     "teacher": "The Dance Prof",
+     "dance": "Tap dance",
+     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=63s"
+    },
+    {
+     "difficulty": "",
      "adjustment": "Imagine having a paintbrush in the center of your chest to paint a circle in the air.",
      "teacher": "Tamara Nazon",
      "dance": "Arriving and being at ease (basics)",
      "url": "https://www.youtube.com/watch?v=-h1baHdSGsI&t=264s"
-    },
-    {
-     "difficulty": "",
-     "adjustment": "Demonstrates the floaty texture by comparing the movement to throwing a balloon that moves fast then slows down.",
-     "teacher": "STEEZY",
-     "dance": "How teachers teach (basics)",
-     "url": "https://www.youtube.com/watch?v=nHZmIW6l4FM&t=210s"
     }
    ],
    "research": [
     "Replace a list of technical body positions with a single metaphor, such as 'imagine you are a puppet being pulled by a string'.",
     "Guide students through a brief mental rehearsal of a movement phrase before physically executing it."
-   ]
-  },
-  {
-   "tag": "long_road",
-   "comments": 6,
-   "learners_say": [
-    "difficulty staying consistent with workouts",
-    "takes years to learn",
-    "experts going too fast to learn in a day"
    ],
-   "teachers_offer": [
-    {
-     "difficulty": "",
-     "adjustment": "The teacher provides a disclaimer that this video is not a substitute for professional training, but is intended to help beginners get started.",
-     "teacher": "Minie Minarelli",
-     "dance": "Dancing as exercise (basics)",
-     "url": "https://www.youtube.com/watch?v=urSq82wdR24&t=30s"
-    },
-    {
-     "difficulty": "",
-     "adjustment": "The teacher honestly tells the learner that the next part is harder and suggests they keep practicing the previous steps if they are struggling.",
-     "teacher": "Dance Insanity",
-     "dance": "Paso Doble",
-     "url": "https://www.youtube.com/watch?v=nN52QECLr2Q&t=492s"
-    }
-   ],
-   "research": [
-    "Break down movements into small skill chunks for focused practice."
+   "stands_on": [
+    "comments"
    ]
   },
   {
    "tag": "dance_is_for_everyone",
+   "teachers": 0,
+   "teachers_name": [],
+   "at_the_hard_moment": [],
    "comments": 5,
    "learners_say": [
     "feeling shy or too old to learn"
@@ -671,10 +1713,16 @@
    ],
    "research": [
     "Focus on building the learner's sense of physical efficacy and capability through movement."
+   ],
+   "stands_on": [
+    "comments"
    ]
   },
   {
    "tag": "feel_and_groove",
+   "teachers": 0,
+   "teachers_name": [],
+   "at_the_hard_moment": [],
    "comments": 5,
    "learners_say": [
     "muscles aching quickly or feeling stiff",
@@ -683,10 +1731,10 @@
    "teachers_offer": [
     {
      "difficulty": "",
-     "adjustment": "Performs circular hip rotations to warm up the waist area.",
-     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
-     "dance": "First steps (basics)",
-     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=98s"
+     "adjustment": "Imagine a straight red line in the middle of your body representing your spine, which moves through space as you dance.",
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=17s"
     },
     {
      "difficulty": "",
@@ -699,166 +1747,9 @@
    "research": [
     "Incorporate full-body bouncing or vestibular motion early in the lesson to help learners physically feel and interpret the musical beat.",
     "Use direct physical demonstration paired with multiple repetitions to help learners build skill memories."
-   ]
-  },
-  {
-   "tag": "normalise_mistakes",
-   "comments": 5,
-   "learners_say": [
-    "looking silly or funny in the mirror"
    ],
-   "teachers_offer": [
-    {
-     "difficulty": "The learner may find it confusing to switch between leader and follower roles.",
-     "adjustment": "The teacher recommends choosing one role and sticking with it for the duration of the class.",
-     "teacher": "SwingStepTV",
-     "dance": "Lindy Hop",
-     "url": "https://www.youtube.com/watch?v=XRmwURoKFrQ&t=491s"
-    },
-    {
-     "difficulty": "Losing the thread or the rhythm while practicing alone",
-     "adjustment": "Stop, breathe, and resume without worrying",
-     "teacher": "Super Mylo",
-     "dance": "First steps (basics)",
-     "url": "https://www.youtube.com/watch?v=8rpoBnHhjFs&t=501s"
-    },
-    {
-     "difficulty": "Maintaining balance on one leg while throwing the other.",
-     "adjustment": "The teacher emphasizes the importance of shifting the full body weight onto the standing leg.",
-     "teacher": "shipra's dance class",
-     "dance": "Goli",
-     "url": "https://www.youtube.com/watch?v=rujoFt_ZYIo&t=312s"
-    }
-   ],
-   "research": [
-    "Praise learners specifically for their effort, persistence, and the strategies they use rather than labeling them as naturally talented.",
-    "Explicitly state at the beginning of the lesson that mistakes are a normal and expected part of the learning process."
-   ]
-  },
-  {
-   "tag": "progression",
-   "comments": 5,
-   "learners_say": [
-    "the routine is too fast for beginners",
-    "keeping up with the fast 100% speed"
-   ],
-   "teachers_offer": [
-    {
-     "difficulty": "Pushing hips further out",
-     "adjustment": "Come on push further if you can",
-     "teacher": "Tahiti Dance Fitness",
-     "dance": "tamure",
-     "url": "https://www.youtube.com/watch?v=O7xbn7LwkfY&t=60s"
-    },
-    {
-     "difficulty": "holding single leg balance",
-     "adjustment": "look over to the side while holding the knee up for extra challenge",
-     "teacher": "SeniorShape Fitness",
-     "dance": "Weight transfer and balance (basics)",
-     "url": "https://www.youtube.com/watch?v=uJZk7jafw-o&t=133s"
-    },
-    {
-     "difficulty": "The weight transfer can be challenging for beginners.",
-     "adjustment": "The teacher suggests using the hips to replace the weight transfer once the basic step is mastered.",
-     "teacher": "Super Mylo",
-     "dance": "First steps (basics)",
-     "url": "https://www.youtube.com/watch?v=nWdyBjN2-zE&t=215s"
-    }
-   ],
-   "research": [
-    "Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.",
-    "Dynamically adjust the difficulty of the movement practice based on how well the learner is performing in real time."
-   ]
-  },
-  {
-   "tag": "self_check",
-   "comments": 4,
-   "learners_say": [
-    "looking great in the mirror but awkward on video",
-    "looking great in the mirror but bad on the dance floor",
-    "looked stiff when watching own dance"
-   ],
-   "teachers_offer": [
-    {
-     "difficulty": "",
-     "adjustment": "The teacher points out that the back foot should be lifted off the ground during the rocking motion.",
-     "teacher": "The Krikos Learning Co.",
-     "dance": "Hasapiko",
-     "url": "https://www.youtube.com/watch?v=3OKRx3e5xjc&t=222s"
-    },
-    {
-     "difficulty": "",
-     "adjustment": "The teacher reminds the learner to maintain posture and avoid bouncing.",
-     "teacher": "Howcast",
-     "dance": "Belly dance",
-     "url": "https://www.youtube.com/watch?v=EnA1R25vK_4&t=58s"
-    }
-   ],
-   "research": [
-    "Provide feedback after the movement is completed rather than during it to encourage independent learning.",
-    "Teach students to use instructional self-talk, such as repeating specific movement cues to themselves while practicing."
-   ]
-  },
-  {
-   "tag": "social_connection",
-   "comments": 4,
-   "learners_say": [
-    "feeling awkward when dancing in front of other people",
-    "no one nearby is into dancing"
-   ],
-   "teachers_offer": [
-    {
-     "difficulty": "",
-     "adjustment": "The teacher welcomes everyone warmly and introduces the group joining the dance session.",
-     "teacher": "Respirar para Sanar",
-     "dance": "Older beginners (basics)",
-     "url": "https://www.youtube.com/watch?v=2yRLziLyMhU"
-    },
-    {
-     "difficulty": "",
-     "adjustment": "The teacher introduces two other dancers who have been practicing with her for over a year and are now capable of performing her most intense routines.",
-     "teacher": "DanceWithDeepti",
-     "dance": "Bollywood",
-     "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=30s"
-    }
-   ],
-   "research": [
-    "Give learners choices during the lesson to support their autonomy and intrinsic motivation."
-   ]
-  },
-  {
-   "tag": "regression",
-   "comments": 3,
-   "learners_say": [
-    "trouble with hopping on one foot and weak feet",
-    "trouble rolling flat down and back up again"
-   ],
-   "teachers_offer": [
-    {
-     "difficulty": "Jumps and high-impact movements causing joint stress",
-     "adjustment": "Perform the shuffle dance without jumps, keeping movements low-impact",
-     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
-     "dance": "First steps (basics)",
-     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=21s"
-    },
-    {
-     "difficulty": "Adding hops to the footwork",
-     "adjustment": "Do the movements without any hops or bounces initially until comfortable",
-     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
-     "dance": "First steps (basics)",
-     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=400s"
-    },
-    {
-     "difficulty": "The 2-step movement might be difficult for beginners.",
-     "adjustment": "The teacher suggests practicing the steps in place first.",
-     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
-     "dance": "First steps (basics)",
-     "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=195s"
-    }
-   ],
-   "research": [
-    "Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.",
-    "Dynamically adjust the difficulty of the movement practice based on how well the learner is performing in real time."
+   "stands_on": [
+    "comments"
    ]
   }
  ],
@@ -866,31 +1757,31 @@
   "voice": [
    [
     "warm",
-    354
+    364
    ],
    [
     "patient",
-    313
+    321
    ],
    [
     "precise",
-    251
+    260
    ],
    [
     "energetic",
-    219
+    226
    ],
    [
     "playful",
-    184
+    188
    ],
    [
     "calm",
-    132
+    135
    ],
    [
     "direct",
-    110
+    114
    ],
    [
     "gentle",
@@ -898,7 +1789,7 @@
    ],
    [
     "passionate",
-    50
+    51
    ],
    [
     "humorous",
@@ -909,8 +1800,8 @@
    {
     "moment": "opening",
     "title": "How they open",
-    "seen": 396,
-    "teachers": 368,
+    "seen": 408,
+    "teachers": 377,
     "examples": [
      {
       "says": "Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train.",
@@ -920,18 +1811,18 @@
       "url": "https://www.youtube.com/watch?v=7VbynFspxsM"
      },
      {
+      "says": "The teacher introduces the topic of weight transfer and balance, explaining that he will show some very important exercises to teach the learner how to transfer weight correctly.",
+      "tag": "quick_win",
+      "teacher": "Oleg Astakhov",
+      "dance": "Weight transfer and balance (basics)",
+      "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=1s"
+     },
+     {
       "says": "The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move.",
       "tag": "fun_and_energy",
       "teacher": "BodyKinect by Kendall",
       "dance": "Fouetté",
       "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=6s"
-     },
-     {
-      "says": "The teacher introduces the lesson as a social dance session, emphasizing that it is not about technique but about learning how to dance simply and easily.",
-      "tag": "dance_is_for_everyone",
-      "teacher": "Oleg Astakhov",
-      "dance": "Swing",
-      "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=4s"
      },
      {
       "says": "The teacher welcomes everyone warmly and introduces the group joining the dance session.",
@@ -959,8 +1850,8 @@
    {
     "moment": "before_hard_part",
     "title": "Before a hard part",
-    "seen": 551,
-    "teachers": 298,
+    "seen": 573,
+    "teachers": 305,
     "examples": [
      {
       "says": "The teacher offers a simplified starting point on the spot if learners struggle at first.",
@@ -970,18 +1861,18 @@
       "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=195s"
      },
      {
+      "says": "The teacher guides the learner through a specific exercise to prepare their feet for pushing, instructing them to close their legs, bend their foot, and press into it.",
+      "tag": "progression",
+      "teacher": "Oleg Astakhov",
+      "dance": "Weight transfer and balance (basics)",
+      "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=64s"
+     },
+     {
       "says": "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
       "tag": "error_correction",
       "teacher": "BodyKinect by Kendall",
       "dance": "Fouetté",
       "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=66s"
-     },
-     {
-      "says": "The teacher asks the learner to imagine being in a social situation where everyone is dancing, and they are watching, wishing they could join in.",
-      "tag": "names_the_feeling",
-      "teacher": "Oleg Astakhov",
-      "dance": "Swing",
-      "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=34s"
      },
      {
       "says": "The teacher guides the learners through hip movements to warm up before the main steps.",
@@ -1009,8 +1900,8 @@
    {
     "moment": "after_mistake",
     "title": "After a mistake",
-    "seen": 142,
-    "teachers": 115,
+    "seen": 145,
+    "teachers": 117,
     "examples": [
      {
       "says": "The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating.",
@@ -1044,7 +1935,7 @@
       "says": "Teacher names a common student confusion between shuffle and flap steps and demonstrates the correct execution.",
       "tag": "error_correction",
       "teacher": "The Dance Prof",
-      "dance": "tap dance usa",
+      "dance": "Tap dance",
       "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=272s"
      },
      {
@@ -1059,8 +1950,8 @@
    {
     "moment": "after_success",
     "title": "After a success",
-    "seen": 171,
-    "teachers": 134,
+    "seen": 177,
+    "teachers": 136,
     "examples": [
      {
       "says": "The teacher encourages the learner and expresses hope that the explanation was clear.",
@@ -1070,11 +1961,11 @@
       "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=84s"
      },
      {
-      "says": "The teacher tells the learner they are doing great and that if they can do this, they can definitely dance.",
+      "says": "The teacher encourages the learner to keep practicing the movement, noting that with enough practice, the square movement will become more like a rainbow.",
       "tag": "praise_and_expectancy",
       "teacher": "Oleg Astakhov",
-      "dance": "Swing",
-      "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=197s"
+      "dance": "Weight transfer and balance (basics)",
+      "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=196s"
      },
      {
       "says": "The teacher tells the learner to leave a like if they know the song.",
@@ -1109,9 +2000,16 @@
    {
     "moment": "check_in",
     "title": "Checking in",
-    "seen": 137,
-    "teachers": 110,
+    "seen": 138,
+    "teachers": 111,
     "examples": [
+     {
+      "says": "The teacher asks the learner to stop and check their position, ensuring they have two high balls of the feet in a pressured position.",
+      "tag": "checks_in",
+      "teacher": "Oleg Astakhov",
+      "dance": "Weight transfer and balance (basics)",
+      "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=252s"
+     },
      {
       "says": "The teacher encourages the learner to return to the basics if they feel lost or overwhelmed during the turn breakdown.",
       "tag": "rest_and_kindness",
@@ -1146,21 +2044,14 @@
       "teacher": "DanceWithDeepti",
       "dance": "Bollywood",
       "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=30s"
-     },
-     {
-      "says": "The teacher asks the learner if they are managing to follow the steps and encourages them to keep going.",
-      "tag": "checks_in",
-      "teacher": "AGAVIK999",
-      "dance": "First steps (basics)",
-      "url": "https://www.youtube.com/watch?v=VO1HD_VRCvs&t=586s"
      }
     ]
    },
    {
     "moment": "closing",
     "title": "How they close",
-    "seen": 190,
-    "teachers": 182,
+    "seen": 195,
+    "teachers": 187,
     "examples": [
      {
       "says": "The teacher transitions the learner into practicing the full sequence along with the music.",
@@ -1177,6 +2068,13 @@
       "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=553s"
      },
      {
+      "says": "The teacher praises the dancers and encourages them to layer technique step by step.",
+      "tag": "praise_and_expectancy",
+      "teacher": "BodyKinect by Kendall",
+      "dance": "Turns and spins (basics)",
+      "url": "https://www.youtube.com/watch?v=PYyWPSKggF0&t=443s"
+     },
+     {
       "says": "The teacher encourages the learner to try the dance and watch the next demo to see what song to use.",
       "tag": "reason_to_return",
       "teacher": "Line Dance with Coral",
@@ -1187,7 +2085,7 @@
       "says": "Teacher asks viewers to like, share, subscribe, and leave comments for future videos.",
       "tag": "reason_to_return",
       "teacher": "The Dance Prof",
-      "dance": "tap dance usa",
+      "dance": "Tap dance",
       "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=542s"
      },
      {
@@ -1196,13 +2094,6 @@
       "teacher": "Passion4dancing",
       "dance": "swing dance",
       "url": "https://www.youtube.com/watch?v=0l-IrUpWEUI&t=277s"
-     },
-     {
-      "says": "The teacher encourages the learner to find a class online and sign off with positive energy.",
-      "tag": "reason_to_return",
-      "teacher": "Zumba",
-      "dance": "Latin dance",
-      "url": "https://www.youtube.com/watch?v=e5rW7qjd3BY&t=566s"
      }
     ]
    }
@@ -1242,18 +2133,18 @@
       "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=23s"
      },
      {
+      "belief": "The teacher believes this video helps anyone starting from zero with no idea how to move.",
+      "about": "who_can_dance",
+      "teacher": "Baila Facilito",
+      "dance": "First steps (basics)",
+      "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=21s"
+     },
+     {
       "belief": "Anyone can dance, even if they find some steps difficult, by using a beginner-friendly, repetitive routine.",
       "about": "who_can_dance",
       "teacher": "DanceWithDeepti",
       "dance": "Bollywood",
       "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=6s"
-     },
-     {
-      "belief": "People feel like a block when they move their whole body in a single rigid block instead of parts.",
-      "about": "who_can_dance",
-      "teacher": "Baila Facilito",
-      "dance": "First steps (basics)",
-      "url": "https://www.youtube.com/watch?v=WEiSsx3JOOM&t=21s"
      },
      {
       "belief": "The teacher believes that anyone can learn the traditional Hasapiko dance by following the core steps.",
@@ -1274,7 +2165,7 @@
    {
     "about": "what_dancing_is_for",
     "title": "What dancing is for",
-    "teachers": 71,
+    "teachers": 72,
     "beliefs": [
      {
       "belief": "Dancing is for social situations, like weddings and parties, where you can have fun with others.",
@@ -1337,7 +2228,7 @@
    {
     "about": "how_people_learn",
     "title": "How people learn",
-    "teachers": 183,
+    "teachers": 186,
     "beliefs": [
      {
       "belief": "Repetition is the mother of learning for building muscle memory in the body.",
@@ -1347,11 +2238,25 @@
       "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=558s"
      },
      {
+      "belief": "Dance technique is learned layer by layer, starting with the very first progression and working forward or backward.",
+      "about": "how_people_learn",
+      "teacher": "BodyKinect by Kendall",
+      "dance": "Turns and spins (basics)",
+      "url": "https://www.youtube.com/watch?v=PYyWPSKggF0&t=448s"
+     },
+     {
       "belief": "Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance.",
       "about": "how_people_learn",
       "teacher": "Rianna Bartuli",
       "dance": "First steps (basics)",
       "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=346s"
+     },
+     {
+      "belief": "You can use these basic steps to dance calmly with a partner at a party even without specializing in salsa in line.",
+      "about": "how_people_learn",
+      "teacher": "Baila Facilito",
+      "dance": "First steps (basics)",
+      "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=512s"
      },
      {
       "belief": "Repeating steps more frequently helps beginners learn and enjoy the dance while still getting a good workout.",
@@ -1368,13 +2273,6 @@
       "url": "https://www.youtube.com/watch?v=0l-IrUpWEUI&t=25s"
      },
      {
-      "belief": "The teacher believes that breaking movements down into smaller parts is the key to overcoming stiffness and learning to dance.",
-      "about": "how_people_learn",
-      "teacher": "Baila Facilito",
-      "dance": "First steps (basics)",
-      "url": "https://www.youtube.com/watch?v=WEiSsx3JOOM&t=35s"
-     },
-     {
       "belief": "The teacher believes that learners should be able to control their own pace by rewinding the video as needed.",
       "about": "how_people_learn",
       "teacher": "The Krikos Learning Co.",
@@ -1387,13 +2285,6 @@
       "teacher": "Zumba",
       "dance": "Latin dance",
       "url": "https://www.youtube.com/watch?v=e5rW7qjd3BY&t=509s"
-     },
-     {
-      "belief": "The teacher believes that learning different dance styles step by step makes the process fun and accessible.",
-      "about": "how_people_learn",
-      "teacher": "Mote Fitness",
-      "dance": "Dancing as exercise (basics)",
-      "url": "https://www.youtube.com/watch?v=ok_OaPx5Wyg&t=286s"
      }
     ]
    },
@@ -1533,6 +2424,13 @@
     "url": "https://www.youtube.com/watch?v=s33nkIW4NQk&t=50s"
    },
    {
+    "belief": "Dance technique is learned layer by layer, starting with the very first progression and working forward or backward.",
+    "about": "how_people_learn",
+    "teacher": "BodyKinect by Kendall",
+    "dance": "Turns and spins (basics)",
+    "url": "https://www.youtube.com/watch?v=PYyWPSKggF0&t=448s"
+   },
+   {
     "belief": "Line dancing is versatile and can be performed to almost any country song.",
     "about": "what_dancing_is_for",
     "teacher": "Line Dance with Coral",
@@ -1559,6 +2457,20 @@
     "teacher": "Rianna Bartuli",
     "dance": "First steps (basics)",
     "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=346s"
+   },
+   {
+    "belief": "The teacher believes this video helps anyone starting from zero with no idea how to move.",
+    "about": "who_can_dance",
+    "teacher": "Baila Facilito",
+    "dance": "First steps (basics)",
+    "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=21s"
+   },
+   {
+    "belief": "You can use these basic steps to dance calmly with a partner at a party even without specializing in salsa in line.",
+    "about": "how_people_learn",
+    "teacher": "Baila Facilito",
+    "dance": "First steps (basics)",
+    "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=512s"
    },
    {
     "belief": "Anyone can dance, even if they find some steps difficult, by using a beginner-friendly, repetitive routine.",
@@ -1720,30 +2632,48 @@
     "teacher": "Tamara Nazon",
     "dance": "Arriving and being at ease (basics)",
     "url": "https://www.youtube.com/watch?v=-h1baHdSGsI&t=499s"
-   },
-   {
-    "belief": "Dancing is a tool to release stress, anxiety, and tension from the body while making space for new, vital energy.",
-    "about": "what_dancing_is_for",
-    "teacher": "Tamara Nazon",
-    "dance": "Arriving and being at ease (basics)",
-    "url": "https://www.youtube.com/watch?v=9DhwZqNJkIU&t=1s"
-   },
-   {
-    "belief": "Connecting to the floor and grounding helps release built-up tension in the chest and head from anxiety.",
-    "about": "how_people_learn",
-    "teacher": "Tamara Nazon",
-    "dance": "Arriving and being at ease (basics)",
-    "url": "https://www.youtube.com/watch?v=9DhwZqNJkIU&t=99s"
-   },
-   {
-    "belief": "Being gentle with oneself and giving permission to relax is a key part of the dance practice.",
-    "about": "what_dancing_is_for",
-    "teacher": "Tamara Nazon",
-    "dance": "Arriving and being at ease (basics)",
-    "url": "https://www.youtube.com/watch?v=9DhwZqNJkIU&t=535s"
    }
   ],
   "feelings": [
+   {
+    "feeling": "frustrated",
+    "seen": 77,
+    "responses": [
+     {
+      "response": "The teacher acknowledges that the movement can be difficult to explain and offers to break it down into smaller, more manageable parts.",
+      "teacher": "Oleg Astakhov",
+      "dance": "Weight transfer and balance (basics)",
+      "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s"
+     },
+     {
+      "response": "The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'.",
+      "teacher": "BodyKinect by Kendall",
+      "dance": "Fouetté",
+      "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=101s"
+     },
+     {
+      "response": "Acknowledge that à la seconde turns are complicated, but encourage learners not to give up on them.",
+      "teacher": "BodyKinect by Kendall",
+      "dance": "Fouetté",
+      "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=354s"
+     },
+     {
+      "response": "The teacher acknowledges the potential for confusion and offers to repeat the sequence to help the learner.",
+      "teacher": "Line Dance with Coral",
+      "dance": "Line dance",
+      "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s"
+     },
+     {
+      "response": "The teacher reassures the learner that it is normal for things not to work perfectly at first.",
+      "teacher": "Rianna Bartuli",
+      "dance": "First steps (basics)",
+      "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=346s"
+     }
+    ],
+    "research": [
+     "Explicitly state at the beginning of the lesson that mistakes are a normal and expected part of the learning process."
+    ]
+   },
    {
     "feeling": "awkward",
     "seen": 74,
@@ -1777,45 +2707,6 @@
       "teacher": "STEEZY",
       "dance": "Teaching someone else (basics)",
       "url": "https://www.youtube.com/watch?v=cOFpLrbdefg&t=5s"
-     }
-    ],
-    "research": [
-     "Explicitly state at the beginning of the lesson that mistakes are a normal and expected part of the learning process."
-    ]
-   },
-   {
-    "feeling": "frustrated",
-    "seen": 74,
-    "responses": [
-     {
-      "response": "The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'.",
-      "teacher": "BodyKinect by Kendall",
-      "dance": "Fouetté",
-      "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=101s"
-     },
-     {
-      "response": "Acknowledge that à la seconde turns are complicated, but encourage learners not to give up on them.",
-      "teacher": "BodyKinect by Kendall",
-      "dance": "Fouetté",
-      "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=354s"
-     },
-     {
-      "response": "The teacher acknowledges the potential for confusion and offers to repeat the sequence to help the learner.",
-      "teacher": "Line Dance with Coral",
-      "dance": "Line dance",
-      "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s"
-     },
-     {
-      "response": "The teacher reassures the learner that it is normal for things not to work perfectly at first.",
-      "teacher": "Rianna Bartuli",
-      "dance": "First steps (basics)",
-      "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=346s"
-     },
-     {
-      "response": "The teacher acknowledges that some steps can be difficult and offers a beginner-friendly version to make the dance accessible.",
-      "teacher": "DanceWithDeepti",
-      "dance": "Bollywood",
-      "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=12s"
      }
     ],
     "research": [
@@ -1902,7 +2793,7 @@
    },
    {
     "feeling": "tired",
-    "seen": 30,
+    "seen": 31,
     "responses": [
      {
       "response": "The teacher suggests that these movements are a perfect way to relax after a long day of work or study.",
@@ -2101,14 +2992,14 @@
   ],
   "what_stays": [
    {
+    "says": "The teacher leaves the learner feeling that they are capable of mastering the technical nuances of dance through focused practice and understanding the mechanics of their own body.",
+    "teacher": "Oleg Astakhov",
+    "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY"
+   },
+   {
     "says": "The teacher leaves the learner feeling capable and encouraged, emphasizing that persistence and understanding the basics are key to mastering turns.",
     "teacher": "BodyKinect by Kendall",
     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ"
-   },
-   {
-    "says": "The teacher leaves the learner feeling capable and confident that they can dance socially, regardless of their experience level.",
-    "teacher": "Oleg Astakhov",
-    "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE"
    },
    {
     "says": "The teacher leaves the learner feeling energized, supported, and capable of enjoying movement together as a group.",
@@ -2136,6 +3027,11 @@
     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8"
    },
    {
+    "says": "The teacher leaves the learner feeling capable of learning basic dance steps for multiple musical genres.",
+    "teacher": "Baila Facilito",
+    "url": "https://www.youtube.com/watch?v=ieczAz4DI3M"
+   },
+   {
     "says": "The teacher leaves the learner feeling encouraged, capable, and ready to groove step-by-step at their own pace.",
     "teacher": "FitLara Dance",
     "url": "https://www.youtube.com/watch?v=uuxFumbQ3WM"
@@ -2149,11 +3045,6 @@
     "says": "The teacher leaves the learner feeling capable of learning swing dance fundamentals from home step by step.",
     "teacher": "Passion4dancing",
     "url": "https://www.youtube.com/watch?v=0l-IrUpWEUI"
-   },
-   {
-    "says": "The teacher leaves the learner feeling capable of loosening up their body and finding their own rhythm through simple, manageable steps.",
-    "teacher": "Baila Facilito",
-    "url": "https://www.youtube.com/watch?v=WEiSsx3JOOM"
    },
    {
     "says": "The teacher leaves the learner feeling capable and in control of their own learning process.",
@@ -2187,16 +3078,8 @@
     "count": 20
    },
    {
-    "theme": "fulfilling lifelong bucket list dreams of learning tap dance as adults and seniors",
-    "count": 18
-   },
-   {
     "theme": "brought joy, smiles, and made learners feel alive and active again",
     "count": 18
-   },
-   {
-    "theme": "gave hope and inspiration to learn dancing at an older age",
-    "count": 15
    },
    {
     "theme": "connecting with family heritage and memories",
@@ -2220,6 +3103,14 @@
    },
    {
     "theme": "helping with weight loss, staying mobile as aging, and boosting mood",
+    "count": 15
+   },
+   {
+    "theme": "helped finish school pe projects and performance tasks",
+    "count": 15
+   },
+   {
+    "theme": "helped improve balance and daily mobility",
     "count": 15
    }
   ]
@@ -2248,6 +3139,28 @@
      "counts_and_rhythm",
      7
     ]
+   ],
+   "met_on_film": [
+    [
+     "regression",
+     146
+    ],
+    [
+     "normalise_mistakes",
+     87
+    ],
+    [
+     "error_correction",
+     84
+    ],
+    [
+     "progression",
+     84
+    ],
+    [
+     "body_adaptation",
+     80
+    ]
    ]
   },
   {
@@ -2255,7 +3168,7 @@
    "seen_most": [
     [
      "chunking",
-     191
+     176
     ],
     [
      "fun_and_energy",
@@ -2279,11 +3192,11 @@
    "remember": "which feeling comes up, and what answered it",
    "seen_most": [
     [
-     "awkward",
-     74
+     "frustrated",
+     77
     ],
     [
-     "frustrated",
+     "awkward",
      74
     ],
     [
@@ -2296,7 +3209,7 @@
     ],
     [
      "tired",
-     30
+     31
     ]
    ]
   },
@@ -2305,19 +3218,19 @@
    "seen_most": [
     [
      "feet_first",
-     251
+     263
     ],
     [
      "rhythm_first",
-     171
+     174
     ],
     [
      "watch_first",
-     114
+     115
     ],
     [
      "feel_first",
-     96
+     97
     ]
    ]
   },
@@ -2326,7 +3239,7 @@
    "seen_most": [
     [
      "balanced",
-     280
+     292
     ],
     [
      "mostly_move",
@@ -2343,7 +3256,7 @@
    "seen_most": [
     [
      "different_body",
-     49
+     51
     ],
     [
      "small_space",
@@ -2361,26 +3274,21 @@
    "tag": "chunking",
    "meaning": "small pieces, each practised before the next one is added",
    "do": "Teach one small piece at a time and practise it before adding the next.",
-   "lessons": 272,
+   "lessons": 283,
    "talks": 4,
-   "teachers": 262,
-   "show_it": 258,
+   "teachers": 271,
+   "show_it": 267,
    "say_it": 4,
    "families": 10,
    "share_of_lessons": 0.65,
-   "share_best_ranked": 0.69,
-   "share_others": 0.62,
+   "share_best_ranked": 0.68,
+   "share_others": 0.64,
    "learner_voice": {
     "struggles": 0,
-    "clicked": 191,
+    "clicked": 176,
     "requests": 1
    },
    "learner_themes": [
-    {
-     "kind": "clicked",
-     "theme": "clear and simple breakdown of steps made it easy to follow",
-     "count": 15
-    },
     {
      "kind": "clicked",
      "theme": "detailed and patient breakdown helped absolute beginners and self-proclaimed dance clumsy people learn",
@@ -2394,6 +3302,11 @@
     {
      "kind": "clicked",
      "theme": "clear, step-by-step breakdown of the basics",
+     "count": 12
+    },
+    {
+     "kind": "clicked",
+     "theme": "breaking the move down into micro movements and bite-sized pieces",
      "count": 12
     }
    ],
@@ -2461,9 +3374,9 @@
     {
      "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
      "dance": "First steps (basics)",
-     "t": "2:15",
-     "what": "Isolates leg and knee rotations to loosen up the joints.",
-     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=135s"
+     "t": "3:18",
+     "what": "The teacher breaks down a basic step, focusing on shifting weight between the heels and the balls of the feet.",
+     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=198s"
     },
     {
      "teacher": "BodyKinect by Kendall",
@@ -2487,21 +3400,153 @@
      "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=56s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
+  },
+  {
+   "tag": "repetition",
+   "meaning": "many repetitions, loops and follow-along rounds",
+   "do": "Repeat more than feels necessary, with follow-along rounds.",
+   "lessons": 190,
+   "talks": 5,
+   "teachers": 184,
+   "show_it": 179,
+   "say_it": 5,
+   "families": 10,
+   "share_of_lessons": 0.44,
+   "share_best_ranked": 0.52,
+   "share_others": 0.4,
+   "learner_voice": {
+    "struggles": 0,
+    "clicked": 42,
+    "requests": 0
+   },
+   "learner_themes": [
+    {
+     "kind": "clicked",
+     "theme": "clear breakdown and repetition",
+     "count": 8
+    },
+    {
+     "kind": "clicked",
+     "theme": "the ability to practice along with the video",
+     "count": 5
+    },
+    {
+     "kind": "clicked",
+     "theme": "simple and easy to follow",
+     "count": 4
+    },
+    {
+     "kind": "clicked",
+     "theme": "practicing repeatedly helped finally get the steps down",
+     "count": 3
+    }
+   ],
+   "science": [
+    {
+     "key": "deliberate_practice",
+     "topic": "deliberate practice",
+     "principle": "Expertise is acquired through deliberate practice, which involves breaking down skills into specific chunks, engaging in sustained repetition, and receiving immediate feedback.",
+     "for_the_teacher": [
+      "Break down movements into small skill chunks for focused practice.",
+      "Provide immediate feedback during practice sessions so learners can adjust their performance."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Practice_(learning_method)",
+      "https://europepmc.org/article/MED/18778378",
+      "https://europepmc.org/article/MED/15813765",
+      "https://europepmc.org/article/MED/18045365"
+     ]
+    },
+    {
+     "key": "varied_practice",
+     "topic": "varied practice",
+     "principle": "Mixing up different practice items rather than repeating the same one in blocks enhances long-term skill retention and generalization.",
+     "for_the_teacher": [
+      "Intermix different movements or variations randomly rather than drilling a single movement repeatedly in blocks."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Varied_practice",
+      "https://europepmc.org/article/MED/15130871",
+      "https://europepmc.org/article/MED/30719683",
+      "https://europepmc.org/article/MED/8702377"
+     ]
+    },
+    {
+     "key": "spacing",
+     "topic": "spacing",
+     "principle": "Spacing practice out over multiple shorter sessions is more effective for long-term learning and skill retention than packing it into fewer, longer sessions.",
+     "for_the_teacher": [
+      "Encourage learners to complete short practice sessions over multiple days rather than trying to master a step all at once in a single long session."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Distributed_practice",
+      "https://europepmc.org/article/MED/12163963",
+      "https://europepmc.org/article/MED/20921325",
+      "https://europepmc.org/article/MED/2489826"
+     ]
+    },
+    {
+     "key": "mastery_learning",
+     "topic": "mastery learning",
+     "principle": "Students achieve high competence when they master prerequisite knowledge through repeated practice and personalized time before advancing to new material.",
+     "for_the_teacher": [
+      "Ensure learners reach a high level of competence in a movement before moving on to new material.",
+      "Provide repeated opportunities and additional support for learners who do not achieve mastery initially."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Mastery_learning"
+     ]
+    }
+   ],
+   "science_notes": 18,
+   "examples": [
+    {
+     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
+     "dance": "First steps (basics)",
+     "t": "1:41",
+     "what": "The teacher demonstrates circular hip rotations, starting with a small range of motion and gradually increasing it.",
+     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=101s"
+    },
+    {
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Fouetté",
+     "t": "4:58",
+     "what": "The teacher emphasizes the importance of practicing the turn preparation a 'couple million times' to build muscle memory and improve technique.",
+     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=298s"
+    },
+    {
+     "teacher": "Oleg Astakhov",
+     "dance": "Swing",
+     "t": "4:53",
+     "what": "The teacher leads the learner through multiple repetitions of the combined side-to-side and rock step.",
+     "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=293s"
+    },
+    {
+     "teacher": "Respirar para Sanar",
+     "dance": "Older beginners (basics)",
+     "t": "1:36",
+     "what": "Repeats side-to-side hip movements with steady counts.",
+     "url": "https://www.youtube.com/watch?v=2yRLziLyMhU&t=96s"
+    }
+   ],
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "praise_and_expectancy",
    "meaning": "telling learners they can do it and celebrating small wins",
    "do": "Tell learners they can do it, and name each small win.",
-   "lessons": 170,
+   "lessons": 176,
    "talks": 13,
-   "teachers": 178,
-   "show_it": 165,
+   "teachers": 182,
+   "show_it": 169,
    "say_it": 13,
    "families": 10,
    "share_of_lessons": 0.43,
-   "share_best_ranked": 0.48,
-   "share_others": 0.4,
+   "share_best_ranked": 0.5,
+   "share_others": 0.39,
    "learner_voice": {
     "struggles": 0,
     "clicked": 49,
@@ -2592,7 +3637,7 @@
      ]
     }
    ],
-   "science_notes": 16,
+   "science_notes": 17,
    "examples": [
     {
      "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
@@ -2603,10 +3648,10 @@
     },
     {
      "teacher": "Oleg Astakhov",
-     "dance": "Swing",
-     "t": "3:17",
-     "what": "The teacher tells the learner they are doing great and that if they can do this, they can definitely dance.",
-     "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=197s"
+     "dance": "Weight transfer and balance (basics)",
+     "t": "3:16",
+     "what": "The teacher encourages the learner to keep practicing the movement, noting that with enough practice, the square movement will become more like a rainbow.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=196s"
     },
     {
      "teacher": "Respirar para Sanar",
@@ -2623,151 +3668,22 @@
      "url": "https://www.youtube.com/watch?v=s33nkIW4NQk&t=50s"
     }
    ],
-   "evidence_kinds": 3
-  },
-  {
-   "tag": "repetition",
-   "meaning": "many repetitions, loops and follow-along rounds",
-   "do": "Repeat more than feels necessary, with follow-along rounds.",
-   "lessons": 183,
-   "talks": 5,
-   "teachers": 178,
-   "show_it": 173,
-   "say_it": 5,
-   "families": 10,
-   "share_of_lessons": 0.44,
-   "share_best_ranked": 0.52,
-   "share_others": 0.39,
-   "learner_voice": {
-    "struggles": 0,
-    "clicked": 42,
-    "requests": 0
-   },
-   "learner_themes": [
-    {
-     "kind": "clicked",
-     "theme": "clear breakdown and repetition",
-     "count": 8
-    },
-    {
-     "kind": "clicked",
-     "theme": "the ability to practice along with the video",
-     "count": 5
-    },
-    {
-     "kind": "clicked",
-     "theme": "simple and easy to follow",
-     "count": 4
-    },
-    {
-     "kind": "clicked",
-     "theme": "practicing repeatedly helped finally get the steps down",
-     "count": 3
-    }
-   ],
-   "science": [
-    {
-     "key": "deliberate_practice",
-     "topic": "deliberate practice",
-     "principle": "Expertise is acquired through deliberate practice, which involves breaking down skills into specific chunks, engaging in sustained repetition, and receiving immediate feedback.",
-     "for_the_teacher": [
-      "Break down movements into small skill chunks for focused practice.",
-      "Provide immediate feedback during practice sessions so learners can adjust their performance."
-     ],
-     "sources": [
-      "https://en.wikipedia.org/wiki/Practice_(learning_method)",
-      "https://europepmc.org/article/MED/18778378",
-      "https://europepmc.org/article/MED/15813765",
-      "https://europepmc.org/article/MED/18045365"
-     ]
-    },
-    {
-     "key": "varied_practice",
-     "topic": "varied practice",
-     "principle": "Mixing up different practice items rather than repeating the same one in blocks enhances long-term skill retention and generalization.",
-     "for_the_teacher": [
-      "Intermix different movements or variations randomly rather than drilling a single movement repeatedly in blocks."
-     ],
-     "sources": [
-      "https://en.wikipedia.org/wiki/Varied_practice",
-      "https://europepmc.org/article/MED/15130871",
-      "https://europepmc.org/article/MED/30719683",
-      "https://europepmc.org/article/MED/8702377"
-     ]
-    },
-    {
-     "key": "spacing",
-     "topic": "spacing",
-     "principle": "Spacing practice out over multiple shorter sessions is more effective for long-term learning and skill retention than packing it into fewer, longer sessions.",
-     "for_the_teacher": [
-      "Encourage learners to complete short practice sessions over multiple days rather than trying to master a step all at once in a single long session."
-     ],
-     "sources": [
-      "https://en.wikipedia.org/wiki/Distributed_practice",
-      "https://europepmc.org/article/MED/12163963",
-      "https://europepmc.org/article/MED/20921325",
-      "https://europepmc.org/article/MED/2489826"
-     ]
-    },
-    {
-     "key": "mastery_learning",
-     "topic": "mastery learning",
-     "principle": "Students achieve high competence when they master prerequisite knowledge through repeated practice and personalized time before advancing to new material.",
-     "for_the_teacher": [
-      "Ensure learners reach a high level of competence in a movement before moving on to new material.",
-      "Provide repeated opportunities and additional support for learners who do not achieve mastery initially."
-     ],
-     "sources": [
-      "https://en.wikipedia.org/wiki/Mastery_learning"
-     ]
-    }
-   ],
-   "science_notes": 16,
-   "examples": [
-    {
-     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
-     "dance": "First steps (basics)",
-     "t": "8:36",
-     "what": "Repeats the learned footwork patterns multiple times to build coordination.",
-     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=516s"
-    },
-    {
-     "teacher": "BodyKinect by Kendall",
-     "dance": "Fouetté",
-     "t": "4:58",
-     "what": "The teacher emphasizes the importance of practicing the turn preparation a 'couple million times' to build muscle memory and improve technique.",
-     "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=298s"
-    },
-    {
-     "teacher": "Oleg Astakhov",
-     "dance": "Swing",
-     "t": "4:53",
-     "what": "The teacher leads the learner through multiple repetitions of the combined side-to-side and rock step.",
-     "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=293s"
-    },
-    {
-     "teacher": "Respirar para Sanar",
-     "dance": "Older beginners (basics)",
-     "t": "1:36",
-     "what": "Repeats side-to-side hip movements with steady counts.",
-     "url": "https://www.youtube.com/watch?v=2yRLziLyMhU&t=96s"
-    }
-   ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "reason_to_return",
    "meaning": "a reason to come back: the next lesson, a series, a challenge, a daily routine",
    "do": "Give a reason to come back: the next step, a series, a routine.",
-   "lessons": 156,
-   "talks": 18,
-   "teachers": 167,
-   "show_it": 150,
-   "say_it": 17,
+   "lessons": 161,
+   "talks": 17,
+   "teachers": 171,
+   "show_it": 155,
+   "say_it": 16,
    "families": 10,
    "share_of_lessons": 0.41,
-   "share_best_ranked": 0.37,
-   "share_others": 0.43,
+   "share_best_ranked": 0.35,
+   "share_others": 0.44,
    "learner_voice": {
     "struggles": 0,
     "clicked": 0,
@@ -2877,23 +3793,24 @@
     },
     {
      "teacher": "The Dance Prof",
-     "dance": "tap dance usa",
+     "dance": "Tap dance",
      "t": "9:02",
      "what": "Teacher asks viewers to like, share, subscribe, and leave comments for future videos.",
      "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=542s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "quick_win",
    "meaning": "the learner is dancing something real within the first minutes",
    "do": "Get the learner dancing something real in the first minutes.",
-   "lessons": 154,
-   "talks": 5,
-   "teachers": 151,
-   "show_it": 147,
-   "say_it": 4,
+   "lessons": 159,
+   "talks": 4,
+   "teachers": 155,
+   "show_it": 152,
+   "say_it": 3,
    "families": 10,
    "share_of_lessons": 0.37,
    "share_best_ranked": 0.39,
@@ -2995,6 +3912,13 @@
      "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=1s"
     },
     {
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "0:01",
+     "what": "The teacher introduces the topic of weight transfer and balance, explaining that he will show some very important exercises to teach the learner how to transfer weight correctly.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=1s"
+    },
+    {
      "teacher": "Respirar para Sanar",
      "dance": "Older beginners (basics)",
      "t": "0:20",
@@ -3007,25 +3931,19 @@
      "t": "1:00",
      "what": "Starts immediately with circular shoulder movements and upper body warm-ups to get moving right away.",
      "url": "https://www.youtube.com/watch?v=s33nkIW4NQk&t=60s"
-    },
-    {
-     "teacher": "The Dance Prof",
-     "dance": "tap dance usa",
-     "t": "0:01",
-     "what": "The teacher introduces tap dance basics as the bread and butter of the form, getting started right now.",
-     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=1s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "layering",
    "meaning": "feet first, then arms, styling, turns or a partner on top",
    "do": "Feet first; add arms, styling and turns only when the feet are steady.",
-   "lessons": 132,
+   "lessons": 136,
    "talks": 2,
-   "teachers": 129,
-   "show_it": 127,
+   "teachers": 131,
+   "show_it": 129,
    "say_it": 2,
    "families": 10,
    "share_of_lessons": 0.31,
@@ -3099,18 +4017,18 @@
    "science_notes": 3,
    "examples": [
     {
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "3:18",
+     "what": "Layer spine movement on top of foot presses, turning the square weight transfer into a smooth rainbow shape.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=198s"
+    },
+    {
      "teacher": "BodyKinect by Kendall",
      "dance": "Fouetté",
      "t": "8:20",
      "what": "The teacher guides students to practice the slap prep, corner hold, and second hold individually before combining them into a full turn.",
      "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=500s"
-    },
-    {
-     "teacher": "Oleg Astakhov",
-     "dance": "Swing",
-     "t": "2:48",
-     "what": "The teacher adds a subtle body sway to the side-to-side step, layering on a bit of styling.",
-     "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=168s"
     },
     {
      "teacher": "Rianna Bartuli",
@@ -3127,21 +4045,22 @@
      "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=86s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "counts_and_rhythm",
    "meaning": "counting, or the rhythm spoken or clapped (quick-quick-slow, boom-cha)",
    "do": "Count out loud or speak the rhythm.",
-   "lessons": 113,
-   "talks": 8,
-   "teachers": 118,
-   "show_it": 110,
-   "say_it": 8,
+   "lessons": 116,
+   "talks": 7,
+   "teachers": 120,
+   "show_it": 113,
+   "say_it": 7,
    "families": 10,
    "share_of_lessons": 0.28,
    "share_best_ranked": 0.29,
-   "share_others": 0.28,
+   "share_others": 0.27,
    "learner_voice": {
     "struggles": 7,
     "clicked": 26,
@@ -3229,7 +4148,7 @@
      ]
     }
    ],
-   "science_notes": 25,
+   "science_notes": 26,
    "examples": [
     {
      "teacher": "Oleg Astakhov",
@@ -3246,35 +4165,36 @@
      "url": "https://www.youtube.com/watch?v=2yRLziLyMhU&t=313s"
     },
     {
+     "teacher": "Baila Facilito",
+     "dance": "First steps (basics)",
+     "t": "2:04",
+     "what": "Counting out loud from 1 to 8 to help learners lock the rebote step into the rhythm.",
+     "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=124s"
+    },
+    {
      "teacher": "Zumba",
      "dance": "Latin dance",
      "t": "0:26",
      "what": "The teacher claps and counts to establish the rhythm of the music.",
      "url": "https://www.youtube.com/watch?v=e5rW7qjd3BY&t=26s"
-    },
-    {
-     "teacher": "Mote Fitness",
-     "dance": "Dancing as exercise (basics)",
-     "t": "0:51",
-     "what": "The teacher counts and claps to establish the rhythm for the warm-up.",
-     "url": "https://www.youtube.com/watch?v=ok_OaPx5Wyg&t=51s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "error_correction",
    "meaning": "the common mistake is named and its fix is shown",
    "do": "Name the common mistake and show the fix.",
-   "lessons": 88,
+   "lessons": 93,
    "talks": 2,
-   "teachers": 87,
-   "show_it": 85,
+   "teachers": 92,
+   "show_it": 90,
    "say_it": 2,
    "families": 10,
-   "share_of_lessons": 0.21,
-   "share_best_ranked": 0.19,
-   "share_others": 0.22,
+   "share_of_lessons": 0.22,
+   "share_best_ranked": 0.2,
+   "share_others": 0.23,
    "learner_voice": {
     "struggles": 14,
     "clicked": 3,
@@ -3319,10 +4239,46 @@
       "https://europepmc.org/article/MED/1989009",
       "https://europepmc.org/article/MED/7886280"
      ]
+    },
+    {
+     "key": "peer_tutoring_of_movement",
+     "topic": "peer tutoring of movement",
+     "principle": "Peer tutoring and reciprocal roles empower learners to engage actively, take responsibility, and improve skills through structured collaboration and observation.",
+     "for_the_teacher": [
+      "Invite learners to take turns coaching or observing a peer to build collaboration and active engagement."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Reciprocal_teaching",
+      "https://eric.ed.gov/?id=EJ1013119",
+      "https://eric.ed.gov/?id=EJ955531",
+      "https://eric.ed.gov/?id=EJ908477"
+     ]
+    },
+    {
+     "key": "what_learners_say_helped_them_learn_to_dance",
+     "topic": "what learners say helped them learn to dance",
+     "principle": "Students benefit when teachers articulate the how and why of practice, prioritize community building, and integrate cultural context with movement learning.",
+     "for_the_teacher": [
+      "Clearly explain the how and why behind each movement practice.",
+      "Integrate the cultural context and background of the dance directly into the movement lessons."
+     ],
+     "sources": [
+      "https://eric.ed.gov/?id=EJ1085055",
+      "https://eric.ed.gov/?id=EJ1220403",
+      "https://eric.ed.gov/?id=EJ1171038",
+      "https://eric.ed.gov/?id=EJ948230"
+     ]
     }
    ],
-   "science_notes": 1,
+   "science_notes": 3,
    "examples": [
+    {
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "2:06",
+     "what": "The teacher explains the process of transferring weight, instructing the learner to lift their heel, push up, and then push from the left foot to the middle.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=126s"
+    },
     {
      "teacher": "BodyKinect by Kendall",
      "dance": "Fouetté",
@@ -3332,7 +4288,7 @@
     },
     {
      "teacher": "The Dance Prof",
-     "dance": "tap dance usa",
+     "dance": "Tap dance",
      "t": "4:32",
      "what": "Teacher names a common student confusion between shuffle and flap steps and demonstrates the correct execution.",
      "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=272s"
@@ -3343,30 +4299,24 @@
      "t": "5:56",
      "what": "The teacher explains that if the learner feels pain in their legs, they should focus more on moving their hips and less on the knee bend.",
      "url": "https://www.youtube.com/watch?v=WEiSsx3JOOM&t=356s"
-    },
-    {
-     "teacher": "AGAVIK999",
-     "dance": "First steps (basics)",
-     "t": "7:17",
-     "what": "The teacher breaks down the step into smaller, manageable parts and repeats the sequence to ensure the learner understands.",
-     "url": "https://www.youtube.com/watch?v=VO1HD_VRCvs&t=437s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "progression",
    "meaning": "a harder version, styling or speed for those who are ready",
    "do": "Offer a harder version to those who are ready.",
-   "lessons": 84,
+   "lessons": 90,
    "talks": 1,
-   "teachers": 85,
-   "show_it": 84,
+   "teachers": 91,
+   "show_it": 90,
    "say_it": 1,
    "families": 10,
-   "share_of_lessons": 0.2,
+   "share_of_lessons": 0.21,
    "share_best_ranked": 0.22,
-   "share_others": 0.19,
+   "share_others": 0.2,
    "learner_voice": {
     "struggles": 5,
     "clicked": 5,
@@ -3469,41 +4419,42 @@
      "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=307s"
     },
     {
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "1:04",
+     "what": "The teacher guides the learner through a specific exercise to prepare their feet for pushing, instructing them to close their legs, bend their foot, and press into it.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=64s"
+    },
+    {
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Turns and spins (basics)",
+     "t": "4:12",
+     "what": "Practice second progression: adding the front and side extension into the passe.",
+     "url": "https://www.youtube.com/watch?v=PYyWPSKggF0&t=252s"
+    },
+    {
      "teacher": "DanceWithDeepti",
      "dance": "Bollywood",
      "t": "0:23",
      "what": "The teacher explains that the steps will be repeated more often, allowing the learner to enjoy the dance while still getting a good workout.",
      "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=23s"
-    },
-    {
-     "teacher": "Passion4dancing",
-     "dance": "swing dance",
-     "t": "4:29",
-     "what": "The teacher explains they will show how to turn the basic step on one spot.",
-     "url": "https://www.youtube.com/watch?v=0l-IrUpWEUI&t=269s"
-    },
-    {
-     "teacher": "AGAVIK999",
-     "dance": "First steps (basics)",
-     "t": "1:33",
-     "what": "The teacher announces that they will start with a warm-up before moving on to the actual dance instruction.",
-     "url": "https://www.youtube.com/watch?v=VO1HD_VRCvs&t=93s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "music_early",
    "meaning": "practice with the music early and often",
    "do": "Bring in the music early, not only at the end.",
-   "lessons": 80,
+   "lessons": 81,
    "talks": 3,
-   "teachers": 82,
-   "show_it": 79,
+   "teachers": 83,
+   "show_it": 80,
    "say_it": 3,
-   "families": 10,
+   "families": 9,
    "share_of_lessons": 0.19,
-   "share_best_ranked": 0.2,
+   "share_best_ranked": 0.19,
    "share_others": 0.19,
    "learner_voice": {
     "struggles": 0,
@@ -3593,7 +4544,7 @@
      ]
     }
    ],
-   "science_notes": 16,
+   "science_notes": 17,
    "examples": [
     {
      "teacher": "Respirar para Sanar",
@@ -3601,13 +4552,6 @@
      "t": "0:20",
      "what": "Starts moving and warming up immediately with the music and group.",
      "url": "https://www.youtube.com/watch?v=2yRLziLyMhU&t=20s"
-    },
-    {
-     "teacher": "The Dance Prof",
-     "dance": "tap dance usa",
-     "t": "6:42",
-     "what": "Applies all learned footwork to music in a guided warm-up drill.",
-     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=402s"
     },
     {
      "teacher": "FitLara Dance",
@@ -3622,23 +4566,31 @@
      "t": "3:58",
      "what": "The couple dances the basic step together to music from the front view.",
      "url": "https://www.youtube.com/watch?v=0l-IrUpWEUI&t=238s"
+    },
+    {
+     "teacher": "Baila Facilito",
+     "dance": "First steps (basics)",
+     "t": "3:38",
+     "what": "Practice the shoulder and marching movements along with a reggaeton beat.",
+     "url": "https://www.youtube.com/watch?v=WEiSsx3JOOM&t=218s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "dance_is_for_everyone",
    "meaning": "anyone can dance: any body, any age, no talent needed",
    "do": "Say, and show, that dance belongs to everybody.",
-   "lessons": 74,
-   "talks": 10,
+   "lessons": 75,
+   "talks": 9,
    "teachers": 82,
-   "show_it": 72,
-   "say_it": 10,
+   "show_it": 73,
+   "say_it": 9,
    "families": 10,
-   "share_of_lessons": 0.2,
+   "share_of_lessons": 0.19,
    "share_best_ranked": 0.25,
-   "share_others": 0.17,
+   "share_others": 0.16,
    "learner_voice": {
     "struggles": 5,
     "clicked": 14,
@@ -3749,21 +4701,22 @@
      "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=11s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "normalise_mistakes",
    "meaning": "mistakes are expected; the teacher makes light of them or shows their own",
    "do": "Treat mistakes as normal, and show your own.",
-   "lessons": 61,
+   "lessons": 63,
    "talks": 4,
-   "teachers": 62,
-   "show_it": 58,
+   "teachers": 63,
+   "show_it": 59,
    "say_it": 4,
    "families": 10,
    "share_of_lessons": 0.15,
-   "share_best_ranked": 0.18,
-   "share_others": 0.14,
+   "share_best_ranked": 0.19,
+   "share_others": 0.13,
    "learner_voice": {
     "struggles": 5,
     "clicked": 0,
@@ -3870,16 +4823,17 @@
      "url": "https://www.youtube.com/watch?v=cOFpLrbdefg&t=108s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "tempo_ramp",
    "meaning": "slow first, then faster, then full speed",
    "do": "Start slow and speed up in steps to full tempo.",
-   "lessons": 61,
+   "lessons": 63,
    "talks": 0,
-   "teachers": 59,
-   "show_it": 59,
+   "teachers": 61,
+   "show_it": 61,
    "say_it": 0,
    "families": 10,
    "share_of_lessons": 0.14,
@@ -3987,19 +4941,20 @@
      "url": "https://www.youtube.com/watch?v=qqf1FjmIqqg&t=375s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "feel_and_groove",
    "meaning": "the feeling, bounce, weight and musicality before precision",
    "do": "Teach the feeling and the bounce before precision.",
-   "lessons": 49,
+   "lessons": 50,
    "talks": 9,
-   "teachers": 55,
-   "show_it": 46,
+   "teachers": 56,
+   "show_it": 47,
    "say_it": 9,
    "families": 8,
-   "share_of_lessons": 0.14,
+   "share_of_lessons": 0.13,
    "share_best_ranked": 0.17,
    "share_others": 0.11,
    "learner_voice": {
@@ -4093,11 +5048,11 @@
    "science_notes": 26,
    "examples": [
     {
-     "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
-     "dance": "First steps (basics)",
-     "t": "1:38",
-     "what": "Performs circular hip rotations to warm up the waist area.",
-     "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=98s"
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "0:17",
+     "what": "Imagine a straight red line in the middle of your body representing your spine, which moves through space as you dance.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=17s"
     },
     {
      "teacher": "Respirar para Sanar",
@@ -4121,7 +5076,8 @@
      "url": "https://www.youtube.com/watch?v=-UqOkg4NBd4&t=243s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "fun_and_energy",
@@ -4255,7 +5211,8 @@
      "url": "https://www.youtube.com/watch?v=7aYlI4euQok&t=5s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "body_adaptation",
@@ -4268,7 +5225,7 @@
    "say_it": 1,
    "families": 8,
    "share_of_lessons": 0.09,
-   "share_best_ranked": 0.13,
+   "share_best_ranked": 0.12,
    "share_others": 0.07,
    "learner_voice": {
     "struggles": 86,
@@ -4374,7 +5331,7 @@
     },
     {
      "teacher": "The Dance Prof",
-     "dance": "tap dance usa",
+     "dance": "Tap dance",
      "t": "1:03",
      "what": "Teacher advises shaking out ankles to release tension before learning brushes.",
      "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=63s"
@@ -4387,21 +5344,22 @@
      "url": "https://www.youtube.com/watch?v=-h1baHdSGsI&t=58s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "regression",
    "meaning": "an easier version is offered when the step is hard",
    "do": "Offer an easier version the moment a step is hard.",
-   "lessons": 34,
+   "lessons": 37,
    "talks": 1,
-   "teachers": 35,
-   "show_it": 34,
+   "teachers": 38,
+   "show_it": 37,
    "say_it": 1,
    "families": 6,
-   "share_of_lessons": 0.08,
+   "share_of_lessons": 0.09,
    "share_best_ranked": 0.1,
-   "share_others": 0.07,
+   "share_others": 0.08,
    "learner_voice": {
     "struggles": 3,
     "clicked": 2,
@@ -4499,6 +5457,13 @@
      "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=195s"
     },
     {
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "9:06",
+     "what": "The teacher offers a way to break down the movement if the learner is not feeling it, suggesting they focus on pushing forward and turning the leg.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s"
+    },
+    {
      "teacher": "FitLara Dance",
      "dance": "Locking",
      "t": "5:17",
@@ -4511,16 +5476,138 @@
      "t": "2:12",
      "what": "The teacher suggests imagining heavy resistance when pulling and pushing, and offers an easier alternative if the move is too hard.",
      "url": "https://www.youtube.com/watch?v=oumzMyqK-2I&t=132s"
-    },
-    {
-     "teacher": "Shristi Shrivas",
-     "dance": "Saang",
-     "t": "2:51",
-     "what": "The teacher offers to show a simpler version of the dipping movement if the learner finds it difficult.",
-     "url": "https://www.youtube.com/watch?v=giZiw_Z6r_k&t=171s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
+  },
+  {
+   "tag": "recap_and_practice_plan",
+   "meaning": "a recap, homework or a practice routine to take away",
+   "do": "End with a recap and one small practice to take away.",
+   "lessons": 32,
+   "talks": 4,
+   "teachers": 35,
+   "show_it": 31,
+   "say_it": 4,
+   "families": 8,
+   "share_of_lessons": 0.08,
+   "share_best_ranked": 0.09,
+   "share_others": 0.08,
+   "learner_voice": {
+    "struggles": 0,
+    "clicked": 2,
+    "requests": 2
+   },
+   "learner_themes": [
+    {
+     "kind": "requests",
+     "theme": "request for a follow-along practice video with music",
+     "count": 2
+    },
+    {
+     "kind": "clicked",
+     "theme": "the structure of the workout prevents feeling lost",
+     "count": 1
+    },
+    {
+     "kind": "clicked",
+     "theme": "writing down the combination to practice at own pace",
+     "count": 1
+    }
+   ],
+   "science": [
+    {
+     "key": "motor_imagery",
+     "topic": "motor imagery",
+     "principle": "Mentally simulating movements engages motor circuits in the brain, improving performance when combined with physical practice.",
+     "for_the_teacher": [
+      "Guide students through a brief mental rehearsal of a movement phrase before physically executing it.",
+      "Pair physical movement reps with periods of vivid internal imagery, focusing on muscle sensations and visual steps."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Motor_imagery",
+      "https://europepmc.org/article/MED/22305351",
+      "https://europepmc.org/article/MED/19182047",
+      "https://europepmc.org/article/MED/28264664"
+     ]
+    },
+    {
+     "key": "habit_formation",
+     "topic": "habit formation",
+     "principle": "Behaviors transform into automatic habits through regular repetition within a consistent context, supported by preparation cues and positive rewards.",
+     "for_the_teacher": [
+      "Establish a consistent routine and preparation cue at the start of every session to trigger automatic practice habits."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Habit",
+      "https://europepmc.org/article/MED/10174219",
+      "https://europepmc.org/article/MED/16601016",
+      "https://europepmc.org/article/MED/22760451"
+     ]
+    },
+    {
+     "key": "spacing",
+     "topic": "spacing",
+     "principle": "Spacing practice out over multiple shorter sessions is more effective for long-term learning and skill retention than packing it into fewer, longer sessions.",
+     "for_the_teacher": [
+      "Encourage learners to complete short practice sessions over multiple days rather than trying to master a step all at once in a single long session."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Distributed_practice",
+      "https://europepmc.org/article/MED/12163963",
+      "https://europepmc.org/article/MED/20921325",
+      "https://europepmc.org/article/MED/2489826"
+     ]
+    },
+    {
+     "key": "retrieval_practice",
+     "topic": "retrieval practice",
+     "principle": "Actively recalling information from memory is more effective for long-term retention than passively reviewing or repeating material.",
+     "for_the_teacher": [
+      "Ask the learner to perform a dance phrase from memory before showing them the video again.",
+      "Encourage the learner to attempt a difficult step without visual aids before providing a demonstration.",
+      "Incorporate 'test' moments where the learner must recall the sequence of steps without the teacher's guidance.",
+      "Provide feedback only after the learner has made an active attempt to recall and execute the movement."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Testing_effect"
+     ]
+    }
+   ],
+   "science_notes": 7,
+   "examples": [
+    {
+     "teacher": "The Dance Prof",
+     "dance": "Tap dance",
+     "t": "6:41",
+     "what": "The teacher leads a final practice sequence incorporating all the steps learned in the lesson.",
+     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=401s"
+    },
+    {
+     "teacher": "MihranTV",
+     "dance": "Hip Hop",
+     "t": "4:24",
+     "what": "Connects all three steps together from start to finish without breaks between them.",
+     "url": "https://www.youtube.com/watch?v=ujREEgxEP7g&t=264s"
+    },
+    {
+     "teacher": "Super Mylo",
+     "dance": "First steps (basics)",
+     "t": "9:57",
+     "what": "The teacher encourages the learner to practice by replaying the video.",
+     "url": "https://www.youtube.com/watch?v=nWdyBjN2-zE&t=597s"
+    },
+    {
+     "teacher": "shipra's dance class",
+     "dance": "Goli",
+     "t": "9:50",
+     "what": "The teacher provides a final recap of the steps, preparing the learner for the next section of the dance.",
+     "url": "https://www.youtube.com/watch?v=rujoFt_ZYIo&t=590s"
+    }
+   ],
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "mirror_view",
@@ -4533,7 +5620,7 @@
    "say_it": 0,
    "families": 8,
    "share_of_lessons": 0.08,
-   "share_best_ranked": 0.11,
+   "share_best_ranked": 0.1,
    "share_others": 0.06,
    "learner_voice": {
     "struggles": 16,
@@ -4578,6 +5665,20 @@
      ]
     },
     {
+     "key": "online_dance_learning",
+     "topic": "online dance learning",
+     "principle": "Online instruction and digital tools can effectively support dance learning by increasing student connectivity, engagement, and opportunities to take charge of their own education.",
+     "for_the_teacher": [
+      "Empower learners to customize their practice pace and take charge of their learning path using digital tools."
+     ],
+     "sources": [
+      "https://eric.ed.gov/?id=EJ1378423",
+      "https://eric.ed.gov/?id=EJ847370",
+      "https://eric.ed.gov/?id=EJ1138167",
+      "https://eric.ed.gov/?id=EJ1105021"
+     ]
+    },
+    {
      "key": "observational_learning",
      "topic": "observational learning",
      "principle": "Watching a model perform helps learners acquire motor skills, and guiding their visual attention to key features further accelerates this learning.",
@@ -4605,20 +5706,9 @@
       "https://europepmc.org/article/MED/41652528",
       "https://europepmc.org/article/PPR/PPR1056573"
      ]
-    },
-    {
-     "key": "paper-med-15616133",
-     "topic": "Action observation and acquired motor skills: an FMRI study with expert dancers",
-     "principle": "Brain activation during action observation is significantly modulated by the observer's personal motor repertoire and expertise.",
-     "for_the_teacher": [
-      "Leverage the learner's existing motor repertoire by relating new movements to styles or steps they already know how to perform."
-     ],
-     "sources": [
-      "https://europepmc.org/article/MED/15616133"
-     ]
     }
    ],
-   "science_notes": 6,
+   "science_notes": 7,
    "examples": [
     {
      "teacher": "FitLara Dance",
@@ -4649,7 +5739,8 @@
      "url": "https://www.youtube.com/watch?v=C3t1BbE6B6g&t=8s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "autonomy",
@@ -4766,134 +5857,8 @@
      "url": "https://www.youtube.com/watch?v=8rpoBnHhjFs&t=218s"
     }
    ],
-   "evidence_kinds": 3
-  },
-  {
-   "tag": "recap_and_practice_plan",
-   "meaning": "a recap, homework or a practice routine to take away",
-   "do": "End with a recap and one small practice to take away.",
-   "lessons": 30,
-   "talks": 4,
-   "teachers": 33,
-   "show_it": 29,
-   "say_it": 4,
-   "families": 7,
-   "share_of_lessons": 0.08,
-   "share_best_ranked": 0.08,
-   "share_others": 0.08,
-   "learner_voice": {
-    "struggles": 0,
-    "clicked": 2,
-    "requests": 2
-   },
-   "learner_themes": [
-    {
-     "kind": "requests",
-     "theme": "request for a follow-along practice video with music",
-     "count": 2
-    },
-    {
-     "kind": "clicked",
-     "theme": "the structure of the workout prevents feeling lost",
-     "count": 1
-    },
-    {
-     "kind": "clicked",
-     "theme": "writing down the combination to practice at own pace",
-     "count": 1
-    }
-   ],
-   "science": [
-    {
-     "key": "motor_imagery",
-     "topic": "motor imagery",
-     "principle": "Mentally simulating movements engages motor circuits in the brain, improving performance when combined with physical practice.",
-     "for_the_teacher": [
-      "Guide students through a brief mental rehearsal of a movement phrase before physically executing it.",
-      "Pair physical movement reps with periods of vivid internal imagery, focusing on muscle sensations and visual steps."
-     ],
-     "sources": [
-      "https://en.wikipedia.org/wiki/Motor_imagery",
-      "https://europepmc.org/article/MED/22305351",
-      "https://europepmc.org/article/MED/19182047",
-      "https://europepmc.org/article/MED/28264664"
-     ]
-    },
-    {
-     "key": "habit_formation",
-     "topic": "habit formation",
-     "principle": "Behaviors transform into automatic habits through regular repetition within a consistent context, supported by preparation cues and positive rewards.",
-     "for_the_teacher": [
-      "Establish a consistent routine and preparation cue at the start of every session to trigger automatic practice habits."
-     ],
-     "sources": [
-      "https://en.wikipedia.org/wiki/Habit",
-      "https://europepmc.org/article/MED/10174219",
-      "https://europepmc.org/article/MED/16601016",
-      "https://europepmc.org/article/MED/22760451"
-     ]
-    },
-    {
-     "key": "spacing",
-     "topic": "spacing",
-     "principle": "Spacing practice out over multiple shorter sessions is more effective for long-term learning and skill retention than packing it into fewer, longer sessions.",
-     "for_the_teacher": [
-      "Encourage learners to complete short practice sessions over multiple days rather than trying to master a step all at once in a single long session."
-     ],
-     "sources": [
-      "https://en.wikipedia.org/wiki/Distributed_practice",
-      "https://europepmc.org/article/MED/12163963",
-      "https://europepmc.org/article/MED/20921325",
-      "https://europepmc.org/article/MED/2489826"
-     ]
-    },
-    {
-     "key": "retrieval_practice",
-     "topic": "retrieval practice",
-     "principle": "Actively recalling information from memory is more effective for long-term retention than passively reviewing or repeating material.",
-     "for_the_teacher": [
-      "Ask the learner to perform a dance phrase from memory before showing them the video again.",
-      "Encourage the learner to attempt a difficult step without visual aids before providing a demonstration.",
-      "Incorporate 'test' moments where the learner must recall the sequence of steps without the teacher's guidance.",
-      "Provide feedback only after the learner has made an active attempt to recall and execute the movement."
-     ],
-     "sources": [
-      "https://en.wikipedia.org/wiki/Testing_effect"
-     ]
-    }
-   ],
-   "science_notes": 7,
-   "examples": [
-    {
-     "teacher": "MihranTV",
-     "dance": "Hip Hop",
-     "t": "4:24",
-     "what": "Connects all three steps together from start to finish without breaks between them.",
-     "url": "https://www.youtube.com/watch?v=ujREEgxEP7g&t=264s"
-    },
-    {
-     "teacher": "Super Mylo",
-     "dance": "First steps (basics)",
-     "t": "9:57",
-     "what": "The teacher encourages the learner to practice by replaying the video.",
-     "url": "https://www.youtube.com/watch?v=nWdyBjN2-zE&t=597s"
-    },
-    {
-     "teacher": "shipra's dance class",
-     "dance": "Goli",
-     "t": "9:50",
-     "what": "The teacher provides a final recap of the steps, preparing the learner for the next section of the dance.",
-     "url": "https://www.youtube.com/watch?v=rujoFt_ZYIo&t=590s"
-    },
-    {
-     "teacher": "Ana Bensig",
-     "dance": "Step dance",
-     "t": "4:07",
-     "what": "The teacher reviews the learned chunks together and repeats them twice at a steady pace.",
-     "url": "https://www.youtube.com/watch?v=a5-ZnI4tDyI&t=247s"
-    }
-   ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "self_check",
@@ -4906,8 +5871,8 @@
    "say_it": 4,
    "families": 8,
    "share_of_lessons": 0.07,
-   "share_best_ranked": 0.11,
-   "share_others": 0.06,
+   "share_best_ranked": 0.1,
+   "share_others": 0.05,
    "learner_voice": {
     "struggles": 4,
     "clicked": 7,
@@ -5031,7 +5996,8 @@
      "url": "https://www.youtube.com/watch?v=fMEBZ59AQLk&t=63s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "social_connection",
@@ -5043,7 +6009,7 @@
    "show_it": 28,
    "say_it": 0,
    "families": 9,
-   "share_of_lessons": 0.07,
+   "share_of_lessons": 0.06,
    "share_best_ranked": 0.07,
    "share_others": 0.06,
    "learner_voice": {
@@ -5129,7 +6095,7 @@
      ]
     }
    ],
-   "science_notes": 41,
+   "science_notes": 43,
    "examples": [
     {
      "teacher": "Respirar para Sanar",
@@ -5160,20 +6126,21 @@
      "url": "https://www.youtube.com/watch?v=9DhwZqNJkIU&t=13s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "imagery",
    "meaning": "an image or comparison instead of anatomy (\"paint the floor with your toe\")",
    "do": "Give an image to aim at instead of a muscle to control.",
-   "lessons": 21,
+   "lessons": 22,
    "talks": 3,
-   "teachers": 24,
-   "show_it": 21,
+   "teachers": 25,
+   "show_it": 22,
    "say_it": 3,
-   "families": 7,
+   "families": 8,
    "share_of_lessons": 0.06,
-   "share_best_ranked": 0.08,
+   "share_best_ranked": 0.09,
    "share_others": 0.04,
    "learner_voice": {
     "struggles": 6,
@@ -5268,6 +6235,13 @@
    "science_notes": 6,
    "examples": [
     {
+     "teacher": "The Dance Prof",
+     "dance": "Tap dance",
+     "t": "1:03",
+     "what": "The teacher instructs the learner to shake out their ankles to release tension before learning the brush step.",
+     "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=63s"
+    },
+    {
      "teacher": "Tamara Nazon",
      "dance": "Arriving and being at ease (basics)",
      "t": "4:24",
@@ -5287,25 +6261,19 @@
      "t": "3:02",
      "what": "Use the image of crushing grapes with the feet to explain the Merengue feel.",
      "url": "https://www.youtube.com/watch?v=urSq82wdR24&t=182s"
-    },
-    {
-     "teacher": "Taptopia",
-     "dance": "Tap dance",
-     "t": "1:13",
-     "what": "Shakes out feet by using leg muscles while relaxing ankles to let the foot flop around.",
-     "url": "https://www.youtube.com/watch?v=LH_EyxsupRE&t=73s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "reason_for_the_movement",
    "meaning": "why this movement: the intention, the story or the history that makes a dancer move this way, given with its shape",
    "do": "Say what a movement is for, or where it comes from, before showing its shape, so that it is lived and not copied.",
-   "lessons": 9,
+   "lessons": 10,
    "talks": 16,
-   "teachers": 24,
-   "show_it": 9,
+   "teachers": 25,
+   "show_it": 10,
    "say_it": 15,
    "families": 6,
    "share_of_lessons": 0.06,
@@ -5410,21 +6378,22 @@
      "url": "https://www.youtube.com/watch?v=55ZnsTGQ9rE&t=130s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "demo_first",
    "meaning": "the whole step or phrase shown once at speed before it is broken down",
    "do": "Show the whole thing once at speed before breaking it down.",
-   "lessons": 22,
+   "lessons": 23,
    "talks": 0,
-   "teachers": 22,
-   "show_it": 22,
+   "teachers": 23,
+   "show_it": 23,
    "say_it": 0,
    "families": 7,
    "share_of_lessons": 0.05,
-   "share_best_ranked": 0.04,
-   "share_others": 0.06,
+   "share_best_ranked": 0.05,
+   "share_others": 0.05,
    "learner_voice": {
     "struggles": 0,
     "clicked": 0,
@@ -5531,16 +6500,17 @@
      "url": "https://www.youtube.com/watch?v=iq3sC5BxsrE&t=22s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "long_road",
    "meaning": "the road ahead: what this leads to, how long it honestly takes, patience",
    "do": "Show the road ahead and how long it honestly takes.",
-   "lessons": 17,
+   "lessons": 18,
    "talks": 6,
-   "teachers": 22,
-   "show_it": 17,
+   "teachers": 23,
+   "show_it": 18,
    "say_it": 5,
    "families": 9,
    "share_of_lessons": 0.05,
@@ -5624,7 +6594,7 @@
      ]
     }
    ],
-   "science_notes": 7,
+   "science_notes": 8,
    "examples": [
     {
      "teacher": "Minie Minarelli",
@@ -5655,20 +6625,21 @@
      "url": "https://www.youtube.com/watch?v=TMfORbFjJ6Q&t=417s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "learner_as_dancer",
    "meaning": "the learner is treated as a dancer already: \"you are dancing\", \"your style\"",
    "do": "Treat the learner as a dancer from the first minute.",
-   "lessons": 15,
+   "lessons": 17,
    "talks": 4,
-   "teachers": 19,
-   "show_it": 15,
+   "teachers": 21,
+   "show_it": 17,
    "say_it": 4,
    "families": 7,
-   "share_of_lessons": 0.04,
-   "share_best_ranked": 0.04,
+   "share_of_lessons": 0.05,
+   "share_best_ranked": 0.05,
    "share_others": 0.05,
    "learner_voice": {
     "struggles": 0,
@@ -5743,6 +6714,13 @@
    "science_notes": 8,
    "examples": [
     {
+     "teacher": "BodyKinect by Kendall",
+     "dance": "Turns and spins (basics)",
+     "t": "0:28",
+     "what": "The teacher welcomes the dancers and introduces herself before breaking down the steps.",
+     "url": "https://www.youtube.com/watch?v=PYyWPSKggF0&t=28s"
+    },
+    {
      "teacher": "Kathak by Guru Pali Chandra",
      "dance": "kathak india",
      "t": "0:03",
@@ -5762,16 +6740,10 @@
      "t": "0:07",
      "what": "The teacher introduces himself and his partner, and explains that this video is for absolute beginners to learn basic salsa steps without needing a partner.",
      "url": "https://www.youtube.com/watch?v=jpIJMKjxkQ0&t=7s"
-    },
-    {
-     "teacher": "Secrets of Solo",
-     "dance": "Charleston",
-     "t": "0:07",
-     "what": "The teacher welcomes the learner to the lesson and introduces the Charleston step.",
-     "url": "https://www.youtube.com/watch?v=Q26yEnuqAj4&t=7s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "culture_and_meaning",
@@ -5784,7 +6756,7 @@
    "say_it": 2,
    "families": 4,
    "share_of_lessons": 0.01,
-   "share_best_ranked": 0.0,
+   "share_best_ranked": 0.01,
    "share_others": 0.01,
    "learner_voice": {
     "struggles": 14,
@@ -5890,21 +6862,22 @@
      "url": "https://www.youtube.com/watch?v=XZMkyZk9Go8&t=156s"
     }
    ],
-   "evidence_kinds": 3
+   "evidence_kinds": 3,
+   "evidence_without_comments": 2
   },
   {
    "tag": "names_the_feeling",
    "meaning": "the teacher says out loud what the learner may be feeling (awkward, lost, frustrated) and answers it",
    "do": "Say what the learner may be feeling, and answer it.",
-   "lessons": 154,
+   "lessons": 158,
    "talks": 21,
-   "teachers": 165,
-   "show_it": 146,
+   "teachers": 168,
+   "show_it": 149,
    "say_it": 19,
    "families": 10,
    "share_of_lessons": 0.41,
-   "share_best_ranked": 0.51,
-   "share_others": 0.35,
+   "share_best_ranked": 0.52,
+   "share_others": 0.34,
    "learner_voice": {
     "struggles": 0,
     "clicked": 0,
@@ -5972,18 +6945,18 @@
    "science_notes": 8,
    "examples": [
     {
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "9:06",
+     "what": "The teacher acknowledges that the movement can be difficult to explain and offers to break it down into smaller, more manageable parts.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s"
+    },
+    {
      "teacher": "BodyKinect by Kendall",
      "dance": "Fouetté",
      "t": "1:41",
      "what": "The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'.",
      "url": "https://www.youtube.com/watch?v=Rq0ovsiB4MQ&t=101s"
-    },
-    {
-     "teacher": "Oleg Astakhov",
-     "dance": "Swing",
-     "t": "0:34",
-     "what": "The teacher validates this feeling by describing the common experience of standing on the sidelines and wanting to join in.",
-     "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE&t=34s"
     },
     {
      "teacher": "Dmitry Dixon",
@@ -6000,16 +6973,17 @@
      "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8&t=138s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "checks_in",
    "meaning": "the learner is asked to notice: how did that feel, where is your weight, what changed",
    "do": "Ask the learner to notice how it felt.",
-   "lessons": 47,
+   "lessons": 48,
    "talks": 8,
-   "teachers": 54,
-   "show_it": 46,
+   "teachers": 55,
+   "show_it": 47,
    "say_it": 8,
    "families": 9,
    "share_of_lessons": 0.13,
@@ -6081,6 +7055,13 @@
    "science_notes": 14,
    "examples": [
     {
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "4:12",
+     "what": "The teacher asks the learner to stop and check their position, ensuring they have two high balls of the feet in a pressured position.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=252s"
+    },
+    {
      "teacher": "Respirar para Sanar",
      "dance": "Older beginners (basics)",
      "t": "0:36",
@@ -6100,16 +7081,10 @@
      "t": "9:46",
      "what": "The teacher asks the learner if they are managing to follow the steps and encourages them to keep going.",
      "url": "https://www.youtube.com/watch?v=VO1HD_VRCvs&t=586s"
-    },
-    {
-     "teacher": "Mote Fitness",
-     "dance": "Dancing as exercise (basics)",
-     "t": "4:45",
-     "what": "The teacher invites a short water break and explains what the next dance style will be.",
-     "url": "https://www.youtube.com/watch?v=ok_OaPx5Wyg&t=285s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "rest_and_kindness",
@@ -6121,8 +7096,8 @@
    "show_it": 42,
    "say_it": 1,
    "families": 8,
-   "share_of_lessons": 0.11,
-   "share_best_ranked": 0.17,
+   "share_of_lessons": 0.1,
+   "share_best_ranked": 0.16,
    "share_others": 0.07,
    "learner_voice": {
     "struggles": 0,
@@ -6213,7 +7188,8 @@
      "url": "https://www.youtube.com/watch?v=3OKRx3e5xjc&t=28s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "from_what_you_already_do",
@@ -6227,7 +7203,7 @@
    "families": 7,
    "share_of_lessons": 0.07,
    "share_best_ranked": 0.04,
-   "share_others": 0.09,
+   "share_others": 0.08,
    "learner_voice": {
     "struggles": 0,
     "clicked": 2,
@@ -6298,21 +7274,22 @@
      "url": "https://www.youtube.com/watch?v=LuX6k2KqLkw&t=464s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "play_and_variation",
    "meaning": "improvise, vary, make it yours",
    "do": "Invite the learner to vary it and make it their own.",
-   "lessons": 14,
+   "lessons": 15,
    "talks": 6,
-   "teachers": 20,
-   "show_it": 14,
+   "teachers": 21,
+   "show_it": 15,
    "say_it": 6,
    "families": 4,
    "share_of_lessons": 0.05,
    "share_best_ranked": 0.07,
-   "share_others": 0.03,
+   "share_others": 0.04,
    "learner_voice": {
     "struggles": 0,
     "clicked": 0,
@@ -6412,7 +7389,8 @@
      "url": "https://www.youtube.com/watch?v=8rpoBnHhjFs&t=468s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "own_story",
@@ -6424,7 +7402,7 @@
    "show_it": 12,
    "say_it": 3,
    "families": 4,
-   "share_of_lessons": 0.04,
+   "share_of_lessons": 0.03,
    "share_best_ranked": 0.05,
    "share_others": 0.03,
    "learner_voice": {
@@ -6448,6 +7426,21 @@
       "https://europepmc.org/article/MED/31607989",
       "https://europepmc.org/article/MED/28203217",
       "https://europepmc.org/article/MED/36578680"
+     ]
+    },
+    {
+     "key": "mentoring",
+     "topic": "mentoring",
+     "principle": "Mentoring provides crucial guidance, skill demonstration, and ongoing support from an experienced practitioner to help learners master complex tasks and develop professionally.",
+     "for_the_teacher": [
+      "Offer clear demonstrations and ongoing guidance to help learners work through challenging steps.",
+      "Encourage continued practice and active follow-up beyond the initial lesson to support true skill mastery."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Mentorship",
+      "https://eric.ed.gov/?id=EJ851707",
+      "https://eric.ed.gov/?id=EJ1200652",
+      "https://eric.ed.gov/?id=EJ1022488"
      ]
     },
     {
@@ -6478,7 +7471,7 @@
      ]
     }
    ],
-   "science_notes": 3,
+   "science_notes": 4,
    "examples": [
     {
      "teacher": "BodyKinect by Kendall",
@@ -6509,7 +7502,8 @@
      "url": "https://www.youtube.com/watch?v=QXMzURWziJc"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "moment_of_presence",
@@ -6521,7 +7515,7 @@
    "show_it": 12,
    "say_it": 1,
    "families": 2,
-   "share_of_lessons": 0.04,
+   "share_of_lessons": 0.03,
    "share_best_ranked": 0.06,
    "share_others": 0.02,
    "learner_voice": {
@@ -6620,7 +7614,8 @@
      "url": "https://www.youtube.com/watch?v=G6oLzlxHd3E&t=47s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "same_thing_new_situation",
@@ -6688,7 +7683,8 @@
      "url": "https://www.youtube.com/watch?v=jRuFNGxi86w&t=354s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "character_and_attitude",
@@ -6796,7 +7792,8 @@
      "url": "https://www.youtube.com/watch?v=ms5ouV-PAX4&t=30s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "method_made_visible",
@@ -6892,7 +7889,8 @@
      "url": "https://www.youtube.com/watch?v=fSxbYZMleNw&t=88s"
     }
    ],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 2
   },
   {
    "tag": "on_screen_counts",
@@ -6954,20 +7952,21 @@
    ],
    "science_notes": 2,
    "examples": [],
-   "evidence_kinds": 2
+   "evidence_kinds": 2,
+   "evidence_without_comments": 1
   },
   {
    "tag": "what_prepares_the_move",
    "meaning": "what the body does just before the move is shown and practised alone: the shift of weight, the bend, the breath or the accent that prepares it",
    "do": "Show what the body does one beat before the move, practise that small thing alone, then put the whole move back.",
-   "lessons": 7,
+   "lessons": 9,
    "talks": 0,
-   "teachers": 7,
-   "show_it": 7,
+   "teachers": 9,
+   "show_it": 9,
    "say_it": 0,
-   "families": 4,
+   "families": 5,
    "share_of_lessons": 0.02,
-   "share_best_ranked": 0.01,
+   "share_best_ranked": 0.02,
    "share_others": 0.02,
    "learner_voice": {
     "struggles": 0,
@@ -6978,6 +7977,13 @@
    "science": [],
    "science_notes": 0,
    "examples": [
+    {
+     "teacher": "Oleg Astakhov",
+     "dance": "Weight transfer and balance (basics)",
+     "t": "1:04",
+     "what": "Close legs, put one foot on the ball of the foot, press into it, then put the heel down; repeat to prepare feet for pushing.",
+     "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=64s"
+    },
     {
      "teacher": "Jayden Rodrigues",
      "dance": "the running man",
@@ -6998,16 +8004,10 @@
      "t": "2:22",
      "what": "Shows how to lower the body's center of gravity before initiating a spin.",
      "url": "https://www.youtube.com/watch?v=ns3pS3ygXUo&t=142s"
-    },
-    {
-     "teacher": "The Art Of Tango",
-     "dance": "Gato",
-     "t": "5:06",
-     "what": "Lower your center slightly over the standing knee before taking a slow step forward to stay balanced longer.",
-     "url": "https://www.youtube.com/watch?v=7WfsUWrLlFM&t=306s"
     }
    ],
-   "evidence_kinds": 1
+   "evidence_kinds": 1,
+   "evidence_without_comments": 1
   },
   {
    "tag": "watch_the_masters",
@@ -7095,7 +8095,8 @@
      "url": "https://www.youtube.com/watch?v=F8K7hCgW6-w&t=200s"
     }
    ],
-   "evidence_kinds": 1
+   "evidence_kinds": 1,
+   "evidence_without_comments": 1
   },
   {
    "tag": "split_screen",
@@ -7154,6 +8155,20 @@
      ]
     },
     {
+     "key": "online_dance_learning",
+     "topic": "online dance learning",
+     "principle": "Online instruction and digital tools can effectively support dance learning by increasing student connectivity, engagement, and opportunities to take charge of their own education.",
+     "for_the_teacher": [
+      "Empower learners to customize their practice pace and take charge of their learning path using digital tools."
+     ],
+     "sources": [
+      "https://eric.ed.gov/?id=EJ1378423",
+      "https://eric.ed.gov/?id=EJ847370",
+      "https://eric.ed.gov/?id=EJ1138167",
+      "https://eric.ed.gov/?id=EJ1105021"
+     ]
+    },
+    {
      "key": "words_and_pictures",
      "topic": "words and pictures",
      "principle": "Information is processed and remembered better when it uses both verbal and visual channels, combining words and images.",
@@ -7165,9 +8180,10 @@
      ]
     }
    ],
-   "science_notes": 3,
+   "science_notes": 4,
    "examples": [],
-   "evidence_kinds": 1
+   "evidence_kinds": 1,
+   "evidence_without_comments": 1
   },
   {
    "tag": "teach_back",
@@ -7220,6 +8236,20 @@
      ]
     },
     {
+     "key": "peer_tutoring_of_movement",
+     "topic": "peer tutoring of movement",
+     "principle": "Peer tutoring and reciprocal roles empower learners to engage actively, take responsibility, and improve skills through structured collaboration and observation.",
+     "for_the_teacher": [
+      "Invite learners to take turns coaching or observing a peer to build collaboration and active engagement."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Reciprocal_teaching",
+      "https://eric.ed.gov/?id=EJ1013119",
+      "https://eric.ed.gov/?id=EJ955531",
+      "https://eric.ed.gov/?id=EJ908477"
+     ]
+    },
+    {
      "key": "peer_teaching",
      "topic": "peer teaching",
      "principle": "Peer teaching enhances motor skill acquisition and pedagogical understanding by requiring learners to clarify and elaborate on movements while providing structured feedback to one another.",
@@ -7234,50 +8264,38 @@
       "https://europepmc.org/article/MED/25741309",
       "https://europepmc.org/article/MED/37997820"
      ]
-    },
-    {
-     "key": "paper-med-25741309",
-     "topic": "The effects of formalized and trained non-reciprocal peer teaching on psychosocial, behavioral, pedagogical, and motor learning outcomes in physical education",
-     "principle": "Providing peer teachers with formal training and structured resources significantly improves the motor performance and learning engagement of their students.",
-     "for_the_teacher": [
-      "Provide learners with structured resources and clear pedagogical frameworks if they are asked to teach or demonstrate steps to others.",
-      "Ensure that peer-led practice sessions include specific, actionable feedback rather than just general observation.",
-      "Structure practice time clearly to maximize the amount of time students spend actively performing the movements."
-     ],
-     "sources": [
-      "https://europepmc.org/article/MED/25741309"
-     ]
     }
    ],
-   "science_notes": 7,
+   "science_notes": 8,
    "examples": [],
-   "evidence_kinds": 1
+   "evidence_kinds": 1,
+   "evidence_without_comments": 1
   }
  ],
  "adaptations": [
   {
    "kind": "easier",
    "tag": "regression",
-   "difficulty": "Jumps and high-impact movements causing joint stress",
-   "adjustment": "Perform the shuffle dance without jumps, keeping movements low-impact",
+   "difficulty": "The learner may find it difficult to perform large circular hip rotations.",
+   "adjustment": "The teacher suggests starting with a smaller range of motion and gradually increasing it.",
    "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
    "dance": "First steps (basics)",
-   "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=21s"
-  },
-  {
-   "kind": "slower",
-   "tag": "tempo_ramp",
-   "difficulty": "Large amplitude hip rotations",
-   "adjustment": "Start with a smaller amplitude and adjust based on personal physical condition",
-   "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
-   "dance": "First steps (basics)",
-   "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=106s"
+   "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=105s"
   },
   {
    "kind": "easier",
    "tag": "regression",
-   "difficulty": "Adding hops to the footwork",
-   "adjustment": "Do the movements without any hops or bounces initially until comfortable",
+   "difficulty": "The learner may find it difficult to perform circular knee rotations.",
+   "adjustment": "The teacher advises the learner to adjust the range of motion based on their own physical condition.",
+   "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
+   "dance": "First steps (basics)",
+   "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=156s"
+  },
+  {
+   "kind": "easier",
+   "tag": "regression",
+   "difficulty": "The learner may find it difficult to perform the step with jumps.",
+   "adjustment": "The teacher advises the learner to perform the step without jumps until they feel comfortable.",
    "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
    "dance": "First steps (basics)",
    "url": "https://www.youtube.com/watch?v=7VbynFspxsM&t=400s"
@@ -7310,6 +8328,15 @@
    "url": "https://www.youtube.com/watch?v=iIZTgea3lZI&t=370s"
   },
   {
+   "kind": "easier",
+   "tag": "regression",
+   "difficulty": "Not feeling the weight transfer and balance correctly during forward and backward steps",
+   "adjustment": "Break it down: push up, push forward and turn the leg, then use the front leg once the spine is fully extended",
+   "teacher": "Oleg Astakhov",
+   "dance": "Weight transfer and balance (basics)",
+   "url": "https://www.youtube.com/watch?v=3cPlLg6_WNY&t=546s"
+  },
+  {
    "kind": "no_partner",
    "tag": "body_adaptation",
    "difficulty": "The learner may not have access to a ballet barre for practicing fouettés.",
@@ -7335,6 +8362,24 @@
    "teacher": "Dmitry Dixon",
    "dance": "Dancing as exercise (basics)",
    "url": "https://www.youtube.com/watch?v=s33nkIW4NQk&t=240s"
+  },
+  {
+   "kind": "other",
+   "tag": null,
+   "difficulty": "Needing support for balance and stamina",
+   "adjustment": "Grab a bar, chair, or counter top for support",
+   "teacher": "BodyKinect by Kendall",
+   "dance": "Turns and spins (basics)",
+   "url": "https://www.youtube.com/watch?v=PYyWPSKggF0&t=159s"
+  },
+  {
+   "kind": "other",
+   "tag": null,
+   "difficulty": "Not having a person named Braden to spot",
+   "adjustment": "Find something stationary in your room like a lamp or photo on the wall",
+   "teacher": "BodyKinect by Kendall",
+   "dance": "Turns and spins (basics)",
+   "url": "https://www.youtube.com/watch?v=PYyWPSKggF0&t=340s"
   },
   {
    "kind": "easier",
@@ -7373,13 +8418,40 @@
    "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME&t=294s"
   },
   {
-   "kind": "other",
-   "tag": null,
-   "difficulty": "pounding too hard on hard surfaces",
-   "adjustment": "do not pound too much to avoid shin splints",
+   "kind": "easier",
+   "tag": "regression",
+   "difficulty": "Landing flat-footed during the flap-heel step.",
+   "adjustment": "Land the flap on the ball of the foot to allow space to drop the heel.",
    "teacher": "The Dance Prof",
-   "dance": "tap dance usa",
-   "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=379s"
+   "dance": "Tap dance",
+   "url": "https://www.youtube.com/watch?v=HZruz8wO0g8&t=313s"
+  },
+  {
+   "kind": "easier",
+   "tag": "regression",
+   "difficulty": "Starting with either foot can be confusing",
+   "adjustment": "Start with the left foot, but note it doesn't matter which foot you start with",
+   "teacher": "Baila Facilito",
+   "dance": "First steps (basics)",
+   "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=68s"
+  },
+  {
+   "kind": "mindset",
+   "tag": "normalise_mistakes",
+   "difficulty": "Marching in place can look too stiff",
+   "adjustment": "Relax the body and let yourself be carried by the music",
+   "teacher": "Baila Facilito",
+   "dance": "First steps (basics)",
+   "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=193s"
+  },
+  {
+   "kind": "easier",
+   "tag": "regression",
+   "difficulty": "Using the same foot as the instructor",
+   "adjustment": "You can use the opposite foot (right foot) if you prefer",
+   "teacher": "Baila Facilito",
+   "dance": "First steps (basics)",
+   "url": "https://www.youtube.com/watch?v=ieczAz4DI3M&t=283s"
   },
   {
    "kind": "easier",
@@ -8793,6 +9865,15 @@
    "teacher": "CHRISTINA DORNER",
    "dance": "Older beginners (basics)",
    "url": "https://www.youtube.com/watch?v=1aFNVtPi2m4&t=472s"
+  },
+  {
+   "kind": "different_body",
+   "tag": "body_adaptation",
+   "difficulty": "Some learners have a tendency to subdivide the beat.",
+   "adjustment": "The teacher accepts this as an alternative way to establish synchrony with the pulse.",
+   "teacher": "Marcos Sasone",
+   "dance": "Finding the beat (basics)",
+   "url": "https://www.youtube.com/watch?v=5vg9_EC_IJI&t=154s"
   },
   {
    "kind": "slower",
@@ -10732,6 +11813,33 @@
   {
    "kind": "easier",
    "tag": "regression",
+   "difficulty": "Stepping flat-footed or on toes",
+   "adjustment": "Try putting the ball of the foot or step the whole foot based on personal comfort",
+   "teacher": "Salsa and Bachata Lessons",
+   "dance": "Cuban Rumba",
+   "url": "https://www.youtube.com/watch?v=6GwpZOan7Yw&t=157s"
+  },
+  {
+   "kind": "other",
+   "tag": null,
+   "difficulty": "Keeping heels down versus ball of feet",
+   "adjustment": "Choose between heel down for a heavier feel or ball of feet for a more bouncy feel",
+   "teacher": "Salsa and Bachata Lessons",
+   "dance": "Cuban Rumba",
+   "url": "https://www.youtube.com/watch?v=6GwpZOan7Yw&t=393s"
+  },
+  {
+   "kind": "easier",
+   "tag": "regression",
+   "difficulty": "Lifting heels in high heels for ladies",
+   "adjustment": "Keep weight on the ball of the foot or stay flat if needed",
+   "teacher": "Salsa and Bachata Lessons",
+   "dance": "Cuban Rumba",
+   "url": "https://www.youtube.com/watch?v=6GwpZOan7Yw&t=514s"
+  },
+  {
+   "kind": "easier",
+   "tag": "regression",
    "difficulty": "The leg movement can become too large when the music is fast.",
    "adjustment": "Keep the leg movement small and close to the body.",
    "teacher": "Lisa & Samuel",
@@ -10764,96 +11872,6 @@
    "teacher": "Andrea de la Torre",
    "dance": "French Cancan",
    "url": "https://www.youtube.com/watch?v=HL2g1WuuqKU&t=109s"
-  },
-  {
-   "kind": "no_partner",
-   "tag": "body_adaptation",
-   "difficulty": "Not having a skirt to hold.",
-   "adjustment": "The teacher suggests using 'air skirt' to simulate the movement.",
-   "teacher": "Andrea de la Torre",
-   "dance": "French Cancan",
-   "url": "https://www.youtube.com/watch?v=HL2g1WuuqKU&t=136s"
-  },
-  {
-   "kind": "easier",
-   "tag": "regression",
-   "difficulty": "High-impact aerobic movement.",
-   "adjustment": "The teacher suggests leaving out the jump or bounce for a less aerobic version.",
-   "teacher": "Andrea de la Torre",
-   "dance": "French Cancan",
-   "url": "https://www.youtube.com/watch?v=HL2g1WuuqKU&t=178s"
-  },
-  {
-   "kind": "mindset",
-   "tag": "normalise_mistakes",
-   "difficulty": "missing a step or falling behind",
-   "adjustment": "keep moving and jump back in",
-   "teacher": "Rhythm&Revolution",
-   "dance": "Finding the beat (basics)",
-   "url": "https://www.youtube.com/watch?v=HY8n8T-v6ew&t=54s"
-  },
-  {
-   "kind": "slower",
-   "tag": "tempo_ramp",
-   "difficulty": "The speed of the song can be challenging for beginners.",
-   "adjustment": "The teacher plays the phrase slowly to make it easier to follow.",
-   "teacher": "PIX Series",
-   "dance": "Sanam",
-   "url": "https://www.youtube.com/watch?v=KPtD12B3hhA&t=48s"
-  },
-  {
-   "kind": "easier",
-   "tag": "regression",
-   "difficulty": "The change in notes can be confusing for some learners.",
-   "adjustment": "The teacher highlights the specific notes that change, making it easier to understand.",
-   "teacher": "PIX Series",
-   "dance": "Sanam",
-   "url": "https://www.youtube.com/watch?v=KPtD12B3hhA&t=108s"
-  },
-  {
-   "kind": "easier",
-   "tag": "regression",
-   "difficulty": "The chord changes can be difficult to coordinate with the melody.",
-   "adjustment": "The teacher keeps the chords the same while only changing the notes, simplifying the process.",
-   "teacher": "PIX Series",
-   "dance": "Sanam",
-   "url": "https://www.youtube.com/watch?v=KPtD12B3hhA&t=261s"
-  },
-  {
-   "kind": "easier",
-   "tag": "regression",
-   "difficulty": "Adding the extra melody notes can be challenging.",
-   "adjustment": "The teacher suggests playing the line first and then adding the extra notes, making it more manageable.",
-   "teacher": "PIX Series",
-   "dance": "Sanam",
-   "url": "https://www.youtube.com/watch?v=KPtD12B3hhA&t=441s"
-  },
-  {
-   "kind": "different_body",
-   "tag": "body_adaptation",
-   "difficulty": "Choosing between chords can be confusing.",
-   "adjustment": "The teacher offers a choice between two chords, allowing the learner to pick the one they prefer.",
-   "teacher": "PIX Series",
-   "dance": "Sanam",
-   "url": "https://www.youtube.com/watch?v=KPtD12B3hhA&t=463s"
-  },
-  {
-   "kind": "easier",
-   "tag": "regression",
-   "difficulty": "Playing the full song can be overwhelming.",
-   "adjustment": "The teacher simplifies the chords, making it easier for beginners to play along.",
-   "teacher": "PIX Series",
-   "dance": "Sanam",
-   "url": "https://www.youtube.com/watch?v=KPtD12B3hhA&t=543s"
-  },
-  {
-   "kind": "other",
-   "tag": null,
-   "difficulty": "Keeping the hands at the correct height.",
-   "adjustment": "Using a scarf to visualize the movement and keep the hands low.",
-   "teacher": "Mestrona Renata EFI",
-   "dance": "Samba de Roda",
-   "url": "https://www.youtube.com/watch?v=KmAZuEgGOks&t=190s"
   }
  ],
  "struggles": [
@@ -10915,11 +11933,6 @@
   {
    "tag": "other",
    "theme": "poor balance, falling frequently, and tripping incidents",
-   "count": 13
-  },
-  {
-   "tag": "other",
-   "theme": "trouble keeping time or staying on beat while dancing, singing, or playing instruments",
    "count": 13
   },
   {
@@ -11056,33 +12069,38 @@
    "tag": "other",
    "theme": "emotional challenges related to weight and self-esteem",
    "count": 8
+  },
+  {
+   "tag": "other",
+   "theme": "physical limitations or injuries affecting movement",
+   "count": 8
   }
  ],
  "screen": {
   "views": [
    [
     "front",
-    399
+    411
    ],
    [
     "back",
-    87
+    90
    ],
    [
     "side",
-    77
+    79
    ],
    [
     "split_screen",
-    72
+    73
    ],
    [
     "mirror",
-    65
+    66
    ],
    [
     "feet_closeup",
-    65
+    66
    ],
    [
     "picture_in_picture",
@@ -11096,15 +12114,15 @@
   "on_screen": [
    [
     "captions",
-    217
+    221
    ],
    [
     "step_names",
-    142
+    145
    ],
    [
     "counts",
-    23
+    25
    ],
    [
     "timer_or_progress",
@@ -11122,7 +12140,7 @@
    ],
    [
     "loop_replay",
-    20
+    21
    ],
    [
     "speed_labels",
@@ -11137,23 +12155,23 @@
  "entry_points": [
   [
    "feet_first",
-   251
+   263
   ],
   [
    "rhythm_first",
-   171
+   174
   ],
   [
    "watch_first",
-   114
+   115
   ],
   [
    "feel_first",
-   96
+   97
   ],
   [
    "count_first",
-   34
+   33
   ],
   [
    "story_first",
@@ -11165,7 +12183,7 @@
   "talk_vs_move": [
    [
     "balanced",
-    280
+    292
    ],
    [
     "mostly_move",
@@ -11186,8 +12204,8 @@
    "complaints": 0,
    "lessons_found": 31,
    "methods_studied": 2,
-   "system": "The teacher breaks down a simple dance sequence into small, manageable chunks. He teaches the basic bounce, then the footwork, then adds arm movements, and finally combines them into a routine. He uses simple, relatable imagery to explain the movements.",
-   "signature": "The teacher uses a 'video game' analogy to explain the rhythm and movement, helping learners visualize the timing and the 'hit' of the beat.",
+   "system": "The teacher begins by emphasizing the importance of proper footwear to prevent injury. He then guides the learner through a series of warm-up exercises for the hips, knees, and ankles. Finally, he breaks down the shuffle step into small, manageable pieces, focusing on weight distribution and rhythm.",
+   "signature": "The teacher uses his cat as a 'barometer' for the energy and volume of his movements, encouraging the learner to keep their practice gentle and controlled.",
    "dances": [
     "basics-first-steps",
     "basics-for-fitness",
@@ -11206,9 +12224,9 @@
    "praise": 79,
    "complaints": 1,
    "lessons_found": 6,
-   "methods_studied": 1,
-   "system": "The teacher breaks down the swing dance into small, manageable chunks: side steps, rock steps, and then combining them into a rhythm. He demonstrates each piece clearly, first in isolation and then with counts, before putting them together. He emphasizes simplicity and encourages learners to focus on the basic movement and rhythm rather than complex technique.",
-   "signature": "The teacher explicitly frames the lesson as 'social dancing' rather than 'technique', focusing on the ability to move to music in a social setting rather than perfect form.",
+   "methods_studied": 2,
+   "system": "Oleg explains the theory of weight transfer as spine movement driven by the feet, has learners practice foot presses and rolling weight transitions, then layers in hip pendulum and upper body rotation.",
+   "signature": "Visualizing the spine as a line moving through space and the feet pushing it.",
    "dances": [
     "ballroom-dance",
     "basics-weight-and-balance",
@@ -11253,9 +12271,9 @@
    "praise": 102,
    "complaints": 17,
    "lessons_found": 15,
-   "methods_studied": 1,
-   "system": "The teacher breaks down complex turns into small, manageable components, starting with basic positioning and alignment. She emphasizes the importance of core engagement, specifically closing the ribcage, to maintain balance and stability. Finally, she encourages repetitive practice of these individual components before integrating them into full turns.",
-   "signature": "The teacher uses a 'slap' technique to teach the preparation for turns, which is a unique and memorable way to help students understand the necessary body alignment.",
+   "methods_studied": 2,
+   "system": "The teacher demonstrates the full turn, breaks down individual positions and footwork step-by-step with an assistant, and layers on progressions from static holds to full rotational turns.",
+   "signature": "Using an assistant to demonstrate every detail while talking through alignment cues, followed by structured progressive layers leading into the full turn.",
    "dances": [
     "ballet",
     "basics-freestyle",
@@ -11321,8 +12339,8 @@
    "complaints": 0,
    "lessons_found": 3,
    "methods_studied": 1,
-   "system": "The teacher introduces foundational tap steps one by one, breaking down foot placements and mechanics carefully. He then combines these steps into a continuous sequence and finally sets them to music for practice.",
-   "signature": "The teacher combines anatomical precision with playful verbal phrasing (like 'just along for the ride') to make technical adjustments memorable.",
+   "system": "The teacher introduces a specific tap step, explains its mechanics, and demonstrates it in a simple, repetitive pattern. He then guides the learner through the movement, often using a mirror-view, and concludes by combining the new step with previously learned ones. The lesson is structured to build confidence through clear, incremental progression.",
+   "signature": "The teacher uses the 'syllables' of the step's name to help learners remember the rhythm and sequence of the movement.",
    "dances": [
     "basics-how-teachers-teach",
     "tap-dance",
@@ -11357,9 +12375,9 @@
    "praise": 48,
    "complaints": 1,
    "lessons_found": 13,
-   "methods_studied": 1,
-   "system": "The teacher welcomes beginners, breaks down three isolated body movements (shoulders, hips, and knees) step-by-step without tension, and finally combines them into a full routine with music.",
-   "signature": "",
+   "methods_studied": 2,
+   "system": "The teacher introduces five foundational steps for beginner social dancing, breaks down each step slowly with counts, and demonstrates how to apply them to various musical genres with music.",
+   "signature": "Structuring the entire lesson around five specific foundational steps applicable across multiple genres like cumbia, salsa, and merengue.",
    "dances": [
     "basics-finding-the-beat",
     "basics-first-steps",
@@ -11389,25 +12407,6 @@
   },
   {
    "rank": 13,
-   "teacher": "Beginner Dance Tutorials",
-   "score": 76.4,
-   "praise": 61,
-   "complaints": 5,
-   "lessons_found": 8,
-   "methods_studied": 1,
-   "system": "The teacher introduces the line dance and its structure, then breaks down each eight-count phrase step-by-step with counts and footwork. She repeats sections slowly before practicing them at tempo and linking phrases together.",
-   "signature": "mirror_view",
-   "dances": [
-    "basics-finding-the-beat",
-    "basics-first-steps",
-    "basics-musicality",
-    "cupid-shuffle",
-    "disco",
-    "sing-sing"
-   ]
-  },
-  {
-   "rank": 14,
    "teacher": "DanceWithDeepti",
    "score": 76.2,
    "praise": 41,
@@ -11419,6 +12418,24 @@
    "dances": [
     "basics-older-beginners",
     "bollywood"
+   ]
+  },
+  {
+   "rank": 14,
+   "teacher": "Beginner Dance Tutorials",
+   "score": 75.4,
+   "praise": 59,
+   "complaints": 5,
+   "lessons_found": 7,
+   "methods_studied": 1,
+   "system": "The teacher introduces the line dance and its structure, then breaks down each eight-count phrase step-by-step with counts and footwork. She repeats sections slowly before practicing them at tempo and linking phrases together.",
+   "signature": "mirror_view",
+   "dances": [
+    "basics-finding-the-beat",
+    "basics-first-steps",
+    "basics-musicality",
+    "cupid-shuffle",
+    "disco"
    ]
   },
   {
@@ -12424,22 +13441,6 @@
   },
   {
    "rank": 80,
-   "teacher": "Sharon Davis",
-   "score": 48.7,
-   "praise": 21,
-   "complaints": 3,
-   "lessons_found": 3,
-   "methods_studied": 1,
-   "system": "The teacher breaks the Charleston down into its core components: the basic step, the foot twists, and the weight shifts. She demonstrates each component separately from both front and back views before combining them into a full sequence. Finally, she encourages the learner to practice at different speeds to build confidence.",
-   "signature": "The teacher uses a 'without twists' vs 'with twists' approach to isolate the most complex part of the footwork, making it accessible for beginners.",
-   "dances": [
-    "charleston",
-    "charleston-usa",
-    "sharo"
-   ]
-  },
-  {
-   "rank": 81,
    "teacher": "High Heels Tutorials",
    "score": 47.7,
    "praise": 16,
@@ -12450,6 +13451,20 @@
    "signature": "The teacher explicitly instructs learners to practice the choreography without heels first to build confidence and focus on the movement's feeling before adding the complexity of the shoes.",
    "dances": [
     "stiletto-dance"
+   ]
+  },
+  {
+   "rank": 81,
+   "teacher": "Salsaventura",
+   "score": 47.7,
+   "praise": 16,
+   "complaints": 1,
+   "lessons_found": 1,
+   "methods_studied": 1,
+   "system": "The teacher breaks the basic salsa step into two distinct parts, teaching each separately before combining them. He uses multiple camera angles to ensure the learner can follow along from both front and back perspectives. He also provides specific technical tips to refine the movement and improve the learner's overall form.",
+   "signature": "The teacher explicitly instructs the learner to keep their hands centered to avoid looking bored and to maintain a consistent height to avoid bouncing.",
+   "dances": [
+    "basics-first-steps"
    ]
   }
  ],
@@ -17266,6 +18281,103 @@
    ]
   },
   {
+   "key": "mentoring",
+   "topic": "mentoring",
+   "tags": [
+    "own_story",
+    "long_road"
+   ],
+   "principle": "Mentoring provides crucial guidance, skill demonstration, and ongoing support from an experienced practitioner to help learners master complex tasks and develop professionally.",
+   "findings": [
+    {
+     "finding": "Mentorship involves an experienced person teaching, guiding, and supporting a less experienced learner.",
+     "quote": "A mentor is someone who teaches or gives help and advice to a less experienced and often younger person.",
+     "source": "https://en.wikipedia.org/wiki/Mentorship"
+    },
+    {
+     "finding": "Mastery of difficult skills often requires continued practice and active mentoring beyond the initial classroom setting.",
+     "quote": "Mastery of ventilation skills and integration of skills into case management may not be achievable in the classroom setting without additional practice, continued learning, and active mentoring in the workplace.",
+     "source": "https://europepmc.org/article/MED/21763669"
+    },
+    {
+     "finding": "Role modeling and mentoring are key contributors to professional identity formation and skill development.",
+     "quote": "Five themes emerged from the study as follows: (i) domain-specific self-efficacy, (ii) role modeling and mentoring, (iii) professional socialization with peers, (iv) learning environment (LE), and (v) reflection.",
+     "source": "https://europepmc.org/article/MED/34697792"
+    }
+   ],
+   "for_the_teacher": [
+    "Offer clear demonstrations and ongoing guidance to help learners work through challenging steps.",
+    "Encourage continued practice and active follow-up beyond the initial lesson to support true skill mastery."
+   ],
+   "when_it_does_not_apply": "",
+   "cited_by": 159,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mentorship",
+     "title": "Mentorship",
+     "authors": "Wikipedia contributors",
+     "year": "",
+     "journal": "Wikipedia"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ851707",
+     "title": "Creative Process Mentoring: Teaching the \"Making\" in Dance-Making",
+     "authors": "Lavender, Larry",
+     "year": "2006",
+     "journal": "Journal of Dance Education"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1200652",
+     "title": "Early Career Dance Academia: An Investigation into the DanceHE Early Career Mentor Scheme",
+     "authors": "Farrer, Rachel",
+     "year": "2018",
+     "journal": "Research in Dance Education"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1022488",
+     "title": "Artists in Schools: \"Kick Starting\" or \"Kicking Out\" Dance from New Zealand Classrooms",
+     "authors": "Snook, Barbara; Buck, Ralph",
+     "year": "2014",
+     "journal": "Journal of Dance Education"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1055479",
+     "title": "Transformative Performing Arts and Mentorship Pedagogy: Nurturing Developmental Relationships in a Multidisciplinary Dance Theatre Program for Youth",
+     "authors": "Kane, Kevin M.",
+     "year": "2014",
+     "journal": "Journal of Education and Training Studies"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/21763669",
+     "title": "Helping Babies Breathe: global neonatal resuscitation program development and formative educational evaluation",
+     "authors": "Singhal N, Lockyer J, Fidler H, Keenan W, Little G, Bucher S, Qadir M, Niermeyer S.",
+     "year": "2012",
+     "journal": "Resuscitation"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/36360544",
+     "title": "Effectiveness of Educational Interventions to Increase Skills in Evidence-Based Practice among Nurses: The EDITcare Systematic Review",
+     "authors": "Portela Dos Santos O, Melly P, Hilfiker R, Giacomino K, Perruchoud E, Verloo H, Pereira F.",
+     "year": "2022",
+     "journal": "Healthcare (Basel, Switzerland)"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/35874335",
+     "title": "Impact of Parenting Style on Early Childhood Learning: Mediating Role of Parental Self-Efficacy",
+     "authors": "Kong C, Yasmin F.",
+     "year": "2022",
+     "journal": "Frontiers in psychology"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/34697792",
+     "title": "Professional identity formation: The key contributors and dental students' concerns",
+     "authors": "Kwon JH, Shuler CF, von Bergmann H.",
+     "year": "2022",
+     "journal": "Journal of dental education"
+    }
+   ]
+  },
+  {
    "key": "mindful_movement",
    "topic": "mindful movement",
    "tags": [
@@ -18279,6 +19391,96 @@
    "instructions_held": 1
   },
   {
+   "key": "online_dance_learning",
+   "topic": "online dance learning",
+   "tags": [
+    "split_screen",
+    "mirror_view",
+    "social_connection"
+   ],
+   "principle": "Online instruction and digital tools can effectively support dance learning by increasing student connectivity, engagement, and opportunities to take charge of their own education.",
+   "findings": [
+    {
+     "finding": "Digital technologies in education increase students' opportunities to customize and take charge of their learning.",
+     "quote": "These developments have increased opportunities for students to customize and take charge of their own learning.",
+     "source": "https://eric.ed.gov/?id=EJ1105021"
+    },
+    {
+     "finding": "Teaching dance in a virtual format dissolves traditional hierarchies between experts and learners.",
+     "quote": "teaching dance in a virtual format dissolves the traditional hierarchies between dance experts and learners as well as the boundaries between academic disciplines and artistic styles.",
+     "source": "https://eric.ed.gov/?id=EJ847370"
+    },
+    {
+     "finding": "Individuals with little or no relation to dance are likely to learn dance through YouTube, though the exact form learned may vary.",
+     "quote": "It was proved that someone with little or no relation to dance is likely to learn dance with the use of YouTube, yet it is questionable what kind of dance will actually learn",
+     "source": "https://eric.ed.gov/?id=EJ1138167"
+    }
+   ],
+   "for_the_teacher": [
+    "Empower learners to customize their practice pace and take charge of their learning path using digital tools."
+   ],
+   "when_it_does_not_apply": "The outcome of using online videos differs if the user already has prior knowledge of dance.",
+   "cited_by": 10,
+   "sources": [
+    {
+     "url": "https://eric.ed.gov/?id=EJ1378423",
+     "title": "Teaching Dance in Digital Environments: Copying through Video",
+     "authors": "Dimitrakopoulou, Stella",
+     "year": "2022",
+     "journal": "Research in Drama Education"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ847370",
+     "title": "Teaching Dance in an Online Setting",
+     "authors": "Caldwell, Linda Almar; Milling-Robbins, Stephanie",
+     "year": "2007",
+     "journal": "Journal of Dance Education"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1138167",
+     "title": "Learning and Digital Environment of Dance--The Case of Greek Traditional Dance in Youtube",
+     "authors": "Gratsiouni, Dimitra; Koutsouba, Maria; Venetsanou, Foteini; Tyrovola, Vasiliki",
+     "year": "2016",
+     "journal": "European Journal of Open, Distance and E-Learning"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1105021",
+     "title": "Toward Transformation: Digital Tools for Online Dance Pedagogy",
+     "authors": "Parrish, Mila",
+     "year": "2016",
+     "journal": "Arts Education Policy Review"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/28326195",
+     "title": "Faculty Perceptions of Online Teaching Effectiveness and Indicators of Quality",
+     "authors": "Frazer C, Sullivan DH, Weatherspoon D, Hussey L.",
+     "year": "2017",
+     "journal": "Nursing research and practice"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/25743607",
+     "title": "Physical and mental workloads in professional dance teachers",
+     "authors": "Wanke EM, Schmidt M, Leslie-Spinks J, Fischer A, Groneberg DA.",
+     "year": "2015",
+     "journal": "Medical problems of performing artists"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/29676613",
+     "title": "Workshop report: \"Using Social Media and Smartphone Applications in Practical Lessons to Enhance Student Learning\" in Búzios, Brazil (August 6-8, 2017)",
+     "authors": "Lellis-Santos C, Halpin PA.",
+     "year": "2018",
+     "journal": "Advances in physiology education"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/32588945",
+     "title": "Bedside education in the art of medicine (BEAM): A learner's perspective on arts-based teaching",
+     "authors": "Kim K.",
+     "year": "2021",
+     "journal": "Journal of evaluation in clinical practice"
+    }
+   ]
+  },
+  {
    "key": "overlearning",
    "topic": "overlearning",
    "tags": [
@@ -18511,6 +19713,95 @@
      "authors": "Hofmeister EH, McCullick BA.",
      "year": "2016",
      "journal": "Journal of veterinary medical education"
+    }
+   ]
+  },
+  {
+   "key": "peer_tutoring_of_movement",
+   "topic": "peer tutoring of movement",
+   "tags": [
+    "teach_back",
+    "error_correction"
+   ],
+   "principle": "Peer tutoring and reciprocal roles empower learners to engage actively, take responsibility, and improve skills through structured collaboration and observation.",
+   "findings": [
+    {
+     "finding": "Students taking on peer tutoring roles experience active learning, satisfaction in mastering skills, and observe their partner's improvements.",
+     "quote": "Students perceived their learning as active and comfortable. They were satisfied with their mastery of skills, taking peer tutoring roles, engaging in observing, taking care of others and seeing their partner's improvement.",
+     "source": "https://eric.ed.gov/?id=EJ955531"
+    },
+    {
+     "finding": "Reciprocal teaching operates by having participants take turns in the role of the teacher to foster engagement and collaboration.",
+     "quote": "Reciprocal teaching is best represented as a dialogue between teachers and students in which participants take turns assuming the role of teacher.",
+     "source": "https://en.wikipedia.org/wiki/Reciprocal_teaching"
+    },
+    {
+     "finding": "Peer-mediated conditions increase instructional and physical interactions and activity engagement time for learners.",
+     "quote": "During peer-mediated and voluntary peer support conditions, the instructional and physical interaction behaviors between students with SMD and their peers increased, while social interactions remained low. The activity engagement time data increased for all target students throughout intervention sessions.",
+     "source": "https://europepmc.org/article/MED/18493089"
+    }
+   ],
+   "for_the_teacher": [
+    "Invite learners to take turns coaching or observing a peer to build collaboration and active engagement."
+   ],
+   "when_it_does_not_apply": "Some students may worry about boring content, difficult skills, or discipline problems if peer roles are not structured well.",
+   "cited_by": 16,
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Reciprocal_teaching",
+     "title": "Reciprocal teaching",
+     "authors": "Wikipedia contributors",
+     "year": "",
+     "journal": "Wikipedia"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1013119",
+     "title": "Peer Tutoring: Meeting the \"Demands of Inclusion in Physical Education Today\"",
+     "authors": "Cervantes, Carlos M.; Lieberman, Lauren J.; Magnesio, Betsy; Wood, Julie",
+     "year": "2013",
+     "journal": "Journal of Physical Education, Recreation & Dance"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ955531",
+     "title": "Mosston's Reciprocal Style of Teaching: A Pilot Study in Hong Kong",
+     "authors": "Li, Chung; Kam, Wai Keung",
+     "year": "2011",
+     "journal": "New Horizons in Education"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ908477",
+     "title": "Peer Tutoring for Inclusion",
+     "authors": "Temple, Viviene A.; Lynnes, Michelle D.",
+     "year": "2008",
+     "journal": "ACHPER Australia Healthy Lifestyles Journal"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1407610",
+     "title": "Visually Impaired Students' Views on Peer Tutoring in Integrated Physical Education",
+     "authors": "Justin A. Haegele; Lindsay E. Ball; Lindsey A. Nowland; M. Ally Keene; Xihe Zhu",
+     "year": "2024",
+     "journal": "Sport, Education and Society"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/18493089",
+     "title": "The effect of peer tutoring on interaction behaviors in inclusive physical education",
+     "authors": "Klavina A, Block ME.",
+     "year": "2008",
+     "journal": "Adapted physical activity quarterly : APAQ"
+    },
+    {
+     "url": "https://europepmc.org/article/MED/23751297",
+     "title": "Evidence-based practice: a quality indicator analysis of peer-tutoring in adapted physical education",
+     "authors": "Kalef L, Reid G, Macdonald C.",
+     "year": "2013",
+     "journal": "Research in developmental disabilities"
+    },
+    {
+     "url": "https://europepmc.org/article/PPR/PPR1048395",
+     "title": "Examining Special Olympics’ Unified Physical Education from the Teacher’s Perspective",
+     "authors": "Ford Z, Block ME.",
+     "year": "2025",
+     "journal": ""
     }
    ]
   },
@@ -20429,6 +21720,63 @@
      "authors": "Khacharem A.",
      "year": "2026",
      "journal": "Human movement science"
+    }
+   ]
+  },
+  {
+   "key": "what_learners_say_helped_them_learn_to_dance",
+   "topic": "what learners say helped them learn to dance",
+   "tags": [
+    "error_correction",
+    "praise_and_expectancy"
+   ],
+   "principle": "Students benefit when teachers articulate the how and why of practice, prioritize community building, and integrate cultural context with movement learning.",
+   "findings": [
+    {
+     "finding": "Articulating the how and why of teaching practice and prioritizing community building helps learners.",
+     "quote": "articulating the \"how\" and \"why\" of teaching practice, making implicit knowledge of teaching explicit, prioritising community building and inclusion",
+     "source": "https://eric.ed.gov/?id=EJ1085055"
+    },
+    {
+     "finding": "Combining cultural content learning directly with movement learning supports students.",
+     "quote": "I apply a combined learning method that interlocks content learning of Afro-Haitian culture with their movement learning.",
+     "source": "https://eric.ed.gov/?id=EJ1171038"
+    }
+   ],
+   "for_the_teacher": [
+    "Clearly explain the how and why behind each movement practice.",
+    "Integrate the cultural context and background of the dance directly into the movement lessons."
+   ],
+   "when_it_does_not_apply": "",
+   "cited_by": 0,
+   "sources": [
+    {
+     "url": "https://eric.ed.gov/?id=EJ1085055",
+     "title": "Confessions of a Teacher with Two Left Feet: Using Self-Study to Examine the Challenges of Teaching Dance in PETE",
+     "authors": "Baker, Kellie",
+     "year": "2015",
+     "journal": "Asia-Pacific Journal of Health, Sport and Physical Education"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1220403",
+     "title": "The Contribution of Experiential Learning to the Development of Cognitive and Social Skills in Secondary Education: A Case Study",
+     "authors": "Voukelatou, Gianna",
+     "year": "2019",
+     "journal": "Education Sciences"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ1171038",
+     "title": "Risk and ReORIENTations: An Asianist Approach to Teaching Afro-Haitian Dance",
+     "authors": "Young, Angeline",
+     "year": "2018",
+     "journal": "Journal of Dance Education"
+    },
+    {
+     "url": "https://eric.ed.gov/?id=EJ948230",
+     "title": "An Interpretative Phenomenological Analysis of How Professional Dance Teachers Implement Psychological Skills Training in Practice",
+     "authors": "Klockare, Ellinor; Gustafsson, Henrik; Nordin-Bates, Sanna M.",
+     "year": "2011",
+     "journal": "Research in Dance Education"
     }
    ]
   },
@@ -23285,6 +24633,47 @@
    ]
   },
   {
+   "key": "paper-med-30708147",
+   "topic": "Long-term memory for contemporary dance is distributed and collaborative",
+   "tags": [
+    "social_connection",
+    "repetition"
+   ],
+   "principle": "Memory for complex movement relies on collaborative strategies, contextual cues, and moving to search for memory.",
+   "findings": [
+    {
+     "finding": "Dancers use collaborative strategies and moving to help recall choreography.",
+     "quote": "two strategies for recall: looking for movement by moving and collaborative sketching.",
+     "source": "https://europepmc.org/article/MED/30708147"
+    },
+    {
+     "finding": "Recall errors manifest in specific ways such as detail, order, omission, and additions.",
+     "quote": "Four types of errors were observed: errors of detail, order, omission, and additions.",
+     "source": "https://europepmc.org/article/MED/30708147"
+    },
+    {
+     "finding": "Duet excerpts yield more detailed recall compared to complex group sections.",
+     "quote": "The most detailed recall (73-96%) was for the two duet excerpts with significantly poorer recall of excerpts from complex group sections of a dance.",
+     "source": "https://europepmc.org/article/MED/30708147"
+    }
+   ],
+   "for_the_teacher": [
+    "Encourage learners to keep moving physically to help trigger their memory of the sequence.",
+    "Provide opportunities to practice in pairs or small groups to support collective memory recall."
+   ],
+   "when_it_does_not_apply": "",
+   "cited_by": 7,
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/30708147",
+     "title": "Long-term memory for contemporary dance is distributed and collaborative",
+     "authors": "Stevens CJ, Vincs K, deLahunta S, Old E.",
+     "year": "2019",
+     "journal": "Acta psychologica"
+    }
+   ]
+  },
+  {
    "key": "paper-med-35310594",
    "topic": "Teaching and Curriculum of the Preschool Physical Education Major Direction in Colleges and Universities under Virtual Reality Technology",
    "tags": [
@@ -23704,6 +25093,48 @@
      "authors": "Saha S, İlbak İ, Abdi E, Deutsch J, Katanić B, Choudhary S, Choudhary PK, de Souza LN, da Silva Júnior RR, Tornóczky GJ.",
      "year": "2026",
      "journal": "Frontiers in sports and active living"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-42496484",
+   "topic": "Oculomotor Dance Task: Implications for Audio-Visual-Cued Spatial Learning",
+   "tags": [
+    "repetition",
+    "music_early",
+    "counts_and_rhythm"
+   ],
+   "principle": "Research shows that healthy adults can successfully learn eye movement choreographies and significantly improve their timing on beat through repeated practice and observation.",
+   "findings": [
+    {
+     "finding": "Participants successfully learned an eye movement choreography by observing it multiple times and performing it from memory.",
+     "quote": "The experiment consisted of a learning phase, where participants observed the sequence five times with 30 s breaks, and a performance phase, where they performed the sequence five times from memory on a gray screen without visual cues.",
+     "source": "https://europepmc.org/article/MED/42496484"
+    },
+    {
+     "finding": "There was a significant improvement in the percentage of total movements performed correctly from the first session to the last session.",
+     "quote": "Results showed a significant improvement in percentage of total movements performed correctly between the first session (g1; M = 40%, SD = 7.2%) and the last session (g5; M = 69.7%, SD = 22.8%).",
+     "source": "https://europepmc.org/article/MED/42496484"
+    },
+    {
+     "finding": "Participants significantly improved their average time on beat from the intended choreography timing across repeated sessions.",
+     "quote": "Similarly, there was significant improvement in the average time on beat from the intended choreography timing, between the first session (g1; M = 0.29, SD = 0.06) and the fifth session (g5; M = 0.46, SD = 0.12).",
+     "source": "https://europepmc.org/article/MED/42496484"
+    }
+   ],
+   "for_the_teacher": [
+    "Have learners observe a sequence multiple times before asking them to perform it from memory.",
+    "Include repeated practice sessions so learners can improve both their movement accuracy and their timing on beat."
+   ],
+   "when_it_does_not_apply": "",
+   "cited_by": 0,
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/42496484",
+     "title": "Oculomotor Dance Task: Implications for Audio-Visual-Cued Spatial Learning",
+     "authors": "Petrovski M, Beheiry S, Das UU, Rooprai S, Karimi A, Simon RJ, Bar RJ, Wami S, DeSouza JFX.",
+     "year": "2026",
+     "journal": "Vision (Basel, Switzerland)"
     }
    ]
   },

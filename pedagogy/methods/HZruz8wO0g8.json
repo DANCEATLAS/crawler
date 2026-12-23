@@ -1,14 +1,14 @@
 {
  "youtube_id": "HZruz8wO0g8",
  "slug": "tap-dance-usa",
- "dance": "tap dance usa",
+ "dance": "Tap dance",
  "title": "TAP DANCE BASICS - 5 Steps EVERY Beginner should Master",
  "teacher": "The Dance Prof",
  "teacher_key": "the-dance-prof",
  "teacher_score": 77.9,
- "analysed_at": "2026-11-24T22:18:26Z",
+ "analysed_at": "2026-12-23T04:38:43Z",
  "url": "https://www.youtube.com/watch?v=HZruz8wO0g8",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,16 +17,14 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces foundational tap steps one by one, breaking down foot placements and mechanics carefully. He then combines these steps into a continuous sequence and finally sets them to music for practice.",
-  "signature": "The teacher combines anatomical precision with playful verbal phrasing (like 'just along for the ride') to make technical adjustments memorable.",
+  "teacher_system": "The teacher introduces a specific tap step, explains its mechanics, and demonstrates it in a simple, repetitive pattern. He then guides the learner through the movement, often using a mirror-view, and concludes by combining the new step with previously learned ones. The lesson is structured to build confidence through clear, incremental progression.",
+  "signature": "The teacher uses the 'syllables' of the step's name to help learners remember the rhythm and sequence of the movement.",
   "screen": {
    "views": [
-    "front",
-    "feet_closeup"
+    "front"
    ],
    "on_screen": [
-    "step_names",
-    "captions"
+    "step_names"
    ],
    "editing": []
   },
@@ -34,55 +32,74 @@
    {
     "tag": "chunking",
     "t": "0:12",
-    "what": "Demonstrates and explains the ball-heel step in a marching pattern."
+    "what": "The teacher breaks down the ball-heel step, demonstrating the lift, the ball tap, and the heel drop."
+   },
+   {
+    "tag": "repetition",
+    "t": "0:27",
+    "what": "The teacher leads a marching pattern, repeating the ball-heel step on the right and left feet."
+   },
+   {
+    "tag": "imagery",
+    "t": "1:03",
+    "what": "The teacher instructs the learner to shake out their ankles to release tension before learning the brush step."
    },
    {
     "tag": "chunking",
-    "t": "1:00",
-    "what": "Teaches the brush step while encouraging ankle relaxation."
+    "t": "1:21",
+    "what": "The teacher demonstrates the forward brush, emphasizing keeping the ankle loose."
    },
    {
     "tag": "chunking",
-    "t": "2:06",
-    "what": "Introduces the shuffle by combining forward and backward brush movements."
+    "t": "1:40",
+    "what": "The teacher introduces the backward brush, using a J-motion to avoid swinging the leg."
+   },
+   {
+    "tag": "chunking",
+    "t": "2:02",
+    "what": "The teacher combines the forward and backward brush to form the shuffle step."
    },
    {
     "tag": "chunking",
     "t": "2:51",
-    "what": "Teaches the ball change with quick weight shifts."
+    "what": "The teacher breaks down the ball-change step, focusing on the quick weight shift."
+   },
+   {
+    "tag": "chunking",
+    "t": "3:25",
+    "what": "The teacher combines the shuffle and ball-change steps into a single sequence."
    },
    {
     "tag": "chunking",
     "t": "4:00",
-    "what": "Breaks down the flap step and how it differs from a shuffle."
+    "what": "The teacher introduces the flap step, explaining it as a brush forward followed by a step."
    },
    {
     "tag": "chunking",
-    "t": "5:05",
-    "what": "Combines flap and heel into a flap heel step."
+    "t": "5:04",
+    "what": "The teacher combines the flap and ball-heel steps into a flap-heel sequence."
    },
    {
     "tag": "chunking",
-    "t": "5:49",
-    "what": "Explains the difference between stomps and stamps."
+    "t": "5:50",
+    "what": "The teacher distinguishes between a stomp and a stamp, explaining the difference in weight distribution."
    },
    {
-    "tag": "music_early",
-    "t": "6:42",
-    "what": "Applies all learned footwork to music in a guided warm-up drill."
+    "tag": "recap_and_practice_plan",
+    "t": "6:41",
+    "what": "The teacher leads a final practice sequence incorporating all the steps learned in the lesson."
    }
   ],
   "adaptations": [
    {
-    "t": "6:19",
-    "difficulty": "pounding too hard on hard surfaces",
-    "adjustment": "do not pound too much to avoid shin splints",
-    "kind": "other"
+    "t": "5:13",
+    "difficulty": "Landing flat-footed during the flap-heel step.",
+    "adjustment": "Land the flap on the ball of the foot to allow space to drop the heel.",
+    "kind": "easier"
    }
   ],
   "entry_points": [
-   "feet_first",
-   "rhythm_first"
+   "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
@@ -98,7 +115,13 @@
     "energetic"
    ],
    "beliefs": [],
-   "feelings": [],
+   "feelings": [
+    {
+     "t": "4:32",
+     "feeling": "frustrated",
+     "response": "The teacher acknowledges that students often confuse the flap with the shuffle and provides a clear correction."
+    }
+   ],
    "moments": [
     {
      "t": "0:01",
@@ -128,40 +151,16 @@
    "what_stays": "The teacher leaves the learner feeling equipped and encouraged to master fundamental tap dance steps at their own pace."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Overwhelming first in-person class experience",
-     "tag": "other",
-     "count": 2
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "Clear and simple breakdown of steps made it easy to follow",
-     "tag": "chunking",
-     "count": 15
-    }
-   ],
-   "requests": [
-    {
-     "theme": "Requests for more beginner tutorials and future dance topics",
-     "tag": "other",
-     "count": 3
-    }
-   ],
-   "meant": [
-    {
-     "theme": "Fulfilling lifelong bucket list dreams of learning tap dance as adults and seniors",
-     "tag": "other",
-     "count": 18
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "The video focuses entirely on footwork and lower body mechanics, so upper body posture and arm styling are not covered."
+  "limits": "The video does not show the teacher's full body in every shot, and the audio quality of the tap sounds is somewhat muffled."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 2,
+ "attempts": 3,
  "mentor_look": {
   "at": "2026-11-17T06:45:05Z",
   "attempts": 1,

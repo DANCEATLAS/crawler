@@ -121,12 +121,12 @@
    "day": "2026-12-22"
   },
   {
-   "lines": 1323,
-   "by_hand": 597,
+   "lines": 1335,
+   "by_hand": 603,
    "by_the_machine": 11,
-   "questions": 792,
+   "questions": 803,
    "questions_by_the_machine": 83,
-   "ties": 1124,
+   "ties": 1137,
    "hold": 12,
    "do_not_fit": 38,
    "the_owner_said": 179,
@@ -201,7 +201,9 @@
   "P12": "nothing",
   "P13": "nothing",
   "T1": "partial",
-  "T1.1": "paper",
+  "T1.1": "partial",
+  "T1.2": "partial",
+  "T1.3": "partial",
   "T2": "partial",
   "T3": "partial",
   "T4": "paper",
@@ -330,6 +332,7 @@
   "C7": "partial",
   "C7.1": "nightly",
   "C7.2": "nothing",
+  "C7.3": "partial",
   "C8": "nothing",
   "C9": "paper",
   "C10": "nothing",
@@ -347,6 +350,7 @@
   "O9": "unknown",
   "O10": "nothing",
   "N1": "partial",
+  "N1.9": "partial",
   "N1.1": "partial",
   "N.hole.J8": "gap",
   "N1.2": "partial",
@@ -784,6 +788,7 @@
   "A11.18": "unknown",
   "A11.21": "nothing",
   "A11.22": "partial",
+  "A11.23": "paper",
   "N.stage.bootstrap": "unknown",
   "N.stage.health": "nightly",
   "N.stage.audit": "nightly",
@@ -860,7 +865,7 @@
   "T.topic.cognitive_load": "partial",
   "T.topic.words_and_pictures": "partial",
   "T.topic.mirrors_in_dance": "partial",
-  "T.topic.online_dance_learning": "nothing",
+  "T.topic.online_dance_learning": "partial",
   "T.topic.dance_pedagogy": "partial",
   "T.topic.beginners": "partial",
   "T.topic.scaffolding": "partial",
@@ -890,7 +895,7 @@
   "T.topic.human_tutoring": "partial",
   "T.topic.adaptive_tutors": "partial",
   "T.topic.virtual_coaches": "nothing",
-  "T.topic.mentoring": "nothing",
+  "T.topic.mentoring": "partial",
   "T.topic.deliberate_practice": "partial",
   "T.topic.adult_learners": "partial",
   "T.topic.dance_for_everyone": "partial",
@@ -1353,6 +1358,7 @@
   "T2.2": "nothing",
   "T2.3": "nothing",
   "T2.4": "paper",
+  "T2.5": "partial",
   "N.stage.witness": "partial",
   "N.stage.dossier": "partial",
   "N.hole.J32": "gap",
@@ -1391,7 +1397,7 @@
   "N.hole.J37": "gap",
   "O5.2": "paper",
   "O5.3": "partial",
-  "O5.4": "paper",
+  "O5.4": "partial",
   "X15.23": "paper",
   "N.hole.J38": "gap",
   "X1.5.1": "nothing",
@@ -1432,6 +1438,9 @@
   "N.hole.J51": "gap",
   "N.hole.J52": "gap",
   "N.hole.J53": "gap",
+  "N.hole.J55": "gap",
+  "N.hole.J56": "gap",
+  "N.hole.J54": "gap",
   "X1.13": "paper",
   "X1.13.1": "paper",
   "X1.13.2": "nothing",
@@ -1446,6 +1455,9 @@
   "N.open.55": "gap",
   "N.open.56": "gap",
   "N.open.57": "gap",
+  "T.topic.what_learners_find_hard_in_a_dance_class": "nothing",
+  "T.topic.what_learners_say_helped_them_learn_to_dance": "partial",
+  "T.topic.why_learners_stop_coming_to_dance_classes": "partial",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
@@ -5272,6 +5284,118 @@
    "id": "N.hole.J53",
    "how": "new",
    "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T1.1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T1.2",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T1.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "C7.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N1.9",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "A11.23",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.online_dance_learning",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.mentoring",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T2.5",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "O5.4",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N.hole.J55",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N.hole.J56",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N.hole.J54",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.what_learners_find_hard_in_a_dance_class",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.what_learners_say_helped_them_learn_to_dance",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.why_learners_stop_coming_to_dance_classes",
+   "how": "new",
+   "to": "partial",
    "by": "what the machine counts"
   }
  ]

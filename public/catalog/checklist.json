@@ -34,13 +34,13 @@
     "id": "L0.1",
     "says": "The best teacher",
     "state": "partial",
-    "rests_on": 264,
+    "rests_on": 270,
     "work": 9,
-    "partly": 199,
-    "do_not": 56,
-    "by_hand": 45,
-    "by_hand_that_do_not_work": 30,
-    "questions": 67,
+    "partly": 207,
+    "do_not": 54,
+    "by_hand": 48,
+    "by_hand_that_do_not_work": 29,
+    "questions": 72,
     "weakest": [
      "T2.3",
      "T2.2",
@@ -62,13 +62,13 @@
     "id": "L0.2",
     "says": "The widest knowledge",
     "state": "partial",
-    "rests_on": 294,
+    "rests_on": 298,
     "work": 24,
     "partly": 90,
-    "do_not": 180,
-    "by_hand": 153,
-    "by_hand_that_do_not_work": 95,
-    "questions": 251,
+    "do_not": 184,
+    "by_hand": 154,
+    "by_hand_that_do_not_work": 96,
+    "questions": 253,
     "weakest": [
      "V3",
      "X1.13.9",
@@ -340,13 +340,13 @@
     "id": "L1.10",
     "says": "The law of the first countries allows it: children, machines that befriend, privacy, music",
     "state": "nothing",
-    "rests_on": 29,
+    "rests_on": 30,
     "work": 3,
-    "partly": 5,
+    "partly": 6,
     "do_not": 21,
-    "by_hand": 20,
+    "by_hand": 21,
     "by_hand_that_do_not_work": 15,
-    "questions": 16,
+    "questions": 18,
     "weakest": [
      "C1",
      "C1.m3",
@@ -368,10 +368,10 @@
     "id": "L1.11",
     "says": "The library is locked in: enough dances stand ready on every line",
     "state": "partial",
-    "rests_on": 86,
+    "rests_on": 89,
     "work": 6,
     "partly": 30,
-    "do_not": 50,
+    "do_not": 53,
     "by_hand": 57,
     "by_hand_that_do_not_work": 26,
     "questions": 117,
@@ -446,37 +446,37 @@
   ]
  },
  "picture": {
-  "lines": 1323,
-  "written_by_hand": 597,
-  "counted_by_the_machine": 715,
+  "lines": 1335,
+  "written_by_hand": 603,
+  "counted_by_the_machine": 721,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 11,
   "by_state": {
    "nightly": 80,
    "proven": 0,
    "kept": 27,
-   "partial": 456,
+   "partial": 467,
    "unknown": 107,
-   "nothing": 368,
-   "paper": 100,
-   "gap": 185
+   "nothing": 367,
+   "paper": 99,
+   "gap": 188
   },
   "work": 107,
-  "partly": 456,
-  "do_not_work": 760,
-  "questions_nobody_has_answered": 792,
+  "partly": 467,
+  "do_not_work": 761,
+  "questions_nobody_has_answered": 803,
   "questions_asked_by_the_machine": 83,
-  "never_gone_over_by_a_session": 792,
+  "never_gone_over_by_a_session": 796,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 394,
+  "still_one_line": 400,
   "say_nothing_of_what_is_not_understood": 94,
   "ties": {
-   "declared": 1124,
+   "declared": 1137,
    "hold_with_what_made_them_hold": 12,
    "do_not_fit": 38,
-   "open": 1074,
-   "a_line_ahead_of_the_line_it_needs": 365,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 154,
-   "lines_by_hand_tied_to_nothing": 95,
+   "open": 1087,
+   "a_line_ahead_of_the_line_it_needs": 369,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 163,
+   "lines_by_hand_tied_to_nothing": 93,
    "do_not_fit_proposed_by_the_machine": 1
   },
   "not_reached_from_the_launch": 0,
@@ -515,9 +515,9 @@
    "lines_a_reading_bears_on": 19
   },
   "moved_in_the_last_7_days": {
-   "better": 85,
+   "better": 89,
    "worse": 10,
-   "new": 215,
+   "new": 227,
    "gone": 7
   },
   "shield": {
@@ -536,9 +536,9 @@
    "least_ready_part_of_the_world": "Africa",
    "its_share_ready": 0.076,
    "long_lead_items_not_begun": 6,
-   "ties_that_can_be_judged_today": 154
+   "ties_that_can_be_judged_today": 163
   },
-  "grew_by": 3,
+  "grew_by": 15,
   "since": "2026-12-22",
   "last_grew_on": "2026-12-23",
   "days_since_it_grew": 0
@@ -1500,7 +1500,7 @@
    ]
   },
   "where_the_night_goes": {
-   "lines_the_night_feeds": 367,
+   "lines_the_night_feeds": 371,
    "of_them_in_the_weakest_domains": 52,
    "the_weakest_domains": [
     "B",
@@ -1509,8 +1509,8 @@
     "L",
     "R",
     "V",
-    "C",
     "F",
+    "C",
     "W",
     "P"
    ],
@@ -1574,15 +1574,6 @@
      "share_that_does_not_work": 0.76
     },
     {
-     "id": "C",
-     "name": "Care and law",
-     "lines": 31,
-     "do_not_work": 23,
-     "fed_by_the_night": 3,
-     "rose_in_30_days": 2,
-     "share_that_does_not_work": 0.74
-    },
-    {
      "id": "F",
      "name": "Foresight",
      "lines": 53,
@@ -1590,6 +1581,15 @@
      "fed_by_the_night": 9,
      "rose_in_30_days": 13,
      "share_that_does_not_work": 0.74
+    },
+    {
+     "id": "C",
+     "name": "Care and law",
+     "lines": 32,
+     "do_not_work": 23,
+     "fed_by_the_night": 3,
+     "rose_in_30_days": 2,
+     "share_that_does_not_work": 0.72
     },
     {
      "id": "W",
@@ -1612,8 +1612,8 @@
     {
      "id": "X",
      "name": "Truth",
-     "lines": 175,
-     "do_not_work": 115,
+     "lines": 178,
+     "do_not_work": 118,
      "fed_by_the_night": 17,
      "rose_in_30_days": 22,
      "share_that_does_not_work": 0.66
@@ -1621,7 +1621,7 @@
     {
      "id": "N",
      "name": "The machine",
-     "lines": 179,
+     "lines": 180,
      "do_not_work": 115,
      "fed_by_the_night": 51,
      "rose_in_30_days": 11,
@@ -1648,8 +1648,8 @@
     {
      "id": "A",
      "name": "The library",
-     "lines": 105,
-     "do_not_work": 49,
+     "lines": 106,
+     "do_not_work": 50,
      "fed_by_the_night": 17,
      "rose_in_30_days": 6,
      "share_that_does_not_work": 0.47
@@ -1658,19 +1658,19 @@
      "id": "O",
      "name": "Money and organisation",
      "lines": 52,
-     "do_not_work": 16,
+     "do_not_work": 15,
      "fed_by_the_night": 2,
-     "rose_in_30_days": 1,
-     "share_that_does_not_work": 0.31
+     "rose_in_30_days": 2,
+     "share_that_does_not_work": 0.29
     },
     {
      "id": "T",
      "name": "The mentor: how dancing is taught",
-     "lines": 259,
-     "do_not_work": 52,
-     "fed_by_the_night": 193,
-     "rose_in_30_days": 49,
-     "share_that_does_not_work": 0.2
+     "lines": 265,
+     "do_not_work": 50,
+     "fed_by_the_night": 197,
+     "rose_in_30_days": 52,
+     "share_that_does_not_work": 0.19
     }
    ]
   },
@@ -1901,7 +1901,7 @@
    ]
   },
   "ties_to_judge_first": {
-   "can_be_judged_today": 154,
+   "can_be_judged_today": 163,
    "first": [
     {
      "between": [
@@ -1985,6 +1985,16 @@
     },
     {
      "between": [
+      "C7.3",
+      "C7.1"
+     ],
+     "says": [
+      "No page calls sacred a dance it teaches: a dance filed under ritual and sacred and read as open shows no family in the open files",
+      "A ruling belongs to a context and rests on the community's own published words; among entries of one dance, withheld wins"
+     ]
+    },
+    {
+     "between": [
       "M6",
       "C4"
      ],
@@ -2011,16 +2021,6 @@
      "says": [
       "The cut by person: for each kind of person (where they are, what they wish, what they need, what they can do), the lessons made for them and what was read in those lessons, what such learners say, what teachers do for them and what studies say (the owner, 15 December)",
       "Nothing is put before a person on one witness (rule 12)"
-     ]
-    },
-    {
-     "between": [
-      "X1.2",
-      "A2"
-     ],
-     "says": [
-      "The statements are read against the other sources gathered for their dance: a sentence copied and found word for word, a second model's judgement, a false statement in every reading (pipeline/witness.py)",
-      "Dances researched"
      ]
     }
    ]
@@ -2112,20 +2112,6 @@
    "not_reached_from_the_launch": 0
   },
   {
-   "id": "C",
-   "name": "Care and law",
-   "he": "זהירות וחוק",
-   "why": "Children, health, privacy, rights, the peoples the dances belong to.",
-   "lines": 31,
-   "by_hand": 21,
-   "work": 3,
-   "partly": 5,
-   "do_not": 23,
-   "questions": 17,
-   "share_that_does_not_work": 0.74,
-   "not_reached_from_the_launch": 0
-  },
-  {
    "id": "F",
    "name": "Foresight",
    "he": "ראיית הנולד",
@@ -2137,6 +2123,20 @@
    "do_not": 39,
    "questions": 30,
    "share_that_does_not_work": 0.74,
+   "not_reached_from_the_launch": 0
+  },
+  {
+   "id": "C",
+   "name": "Care and law",
+   "he": "זהירות וחוק",
+   "why": "Children, health, privacy, rights, the peoples the dances belong to.",
+   "lines": 32,
+   "by_hand": 22,
+   "work": 3,
+   "partly": 6,
+   "do_not": 23,
+   "questions": 19,
+   "share_that_does_not_work": 0.72,
    "not_reached_from_the_launch": 0
   },
   {
@@ -2172,11 +2172,11 @@
    "name": "Truth",
    "he": "אמת",
    "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 175,
+   "lines": 178,
    "by_hand": 100,
    "work": 6,
    "partly": 54,
-   "do_not": 115,
+   "do_not": 118,
    "questions": 232,
    "share_that_does_not_work": 0.66,
    "not_reached_from_the_launch": 0
@@ -2186,12 +2186,12 @@
    "name": "The machine",
    "he": "המכונה",
    "why": "The nightly work, its engines, its window, its records.",
-   "lines": 179,
-   "by_hand": 19,
+   "lines": 180,
+   "by_hand": 20,
    "work": 35,
-   "partly": 29,
+   "partly": 30,
    "do_not": 115,
-   "questions": 35,
+   "questions": 36,
    "share_that_does_not_work": 0.64,
    "not_reached_from_the_launch": 0
   },
@@ -2228,12 +2228,12 @@
    "name": "The library",
    "he": "הספרייה",
    "why": "Every dance of the world: listed, researched, published, ready.",
-   "lines": 105,
-   "by_hand": 82,
+   "lines": 106,
+   "by_hand": 83,
    "work": 15,
    "partly": 41,
-   "do_not": 49,
-   "questions": 110,
+   "do_not": 50,
+   "questions": 112,
    "share_that_does_not_work": 0.47,
    "not_reached_from_the_launch": 0
   },
@@ -2245,10 +2245,10 @@
    "lines": 52,
    "by_hand": 48,
    "work": 23,
-   "partly": 13,
-   "do_not": 16,
-   "questions": 40,
-   "share_that_does_not_work": 0.31,
+   "partly": 14,
+   "do_not": 15,
+   "questions": 41,
+   "share_that_does_not_work": 0.29,
    "not_reached_from_the_launch": 0
   },
   {
@@ -2256,13 +2256,13 @@
    "name": "The mentor: how dancing is taught",
    "he": "המנטור: איך מלמדים לרקוד",
    "why": "The DNA of BDF: the research into how the best teachers teach, and the conversation it holds.",
-   "lines": 259,
-   "by_hand": 40,
+   "lines": 265,
+   "by_hand": 43,
    "work": 9,
-   "partly": 198,
-   "do_not": 52,
-   "questions": 65,
-   "share_that_does_not_work": 0.2,
+   "partly": 206,
+   "do_not": 50,
+   "questions": 70,
+   "share_that_does_not_work": 0.19,
    "not_reached_from_the_launch": 0
   }
  ],
@@ -3345,6 +3345,26 @@
     "T11"
    ],
    [
+    "T1.2",
+    "T8"
+   ],
+   [
+    "T1.2",
+    "T1.1"
+   ],
+   [
+    "T1.2",
+    "P4"
+   ],
+   [
+    "T1.3",
+    "O5.4"
+   ],
+   [
+    "T1.3",
+    "T1.1"
+   ],
+   [
     "T4",
     "C10"
    ],
@@ -3761,6 +3781,14 @@
     "O14.19"
    ],
    [
+    "C7.3",
+    "C7.1"
+   ],
+   [
+    "C7.3",
+    "X3.2"
+   ],
+   [
     "C8",
     "O8"
    ],
@@ -3807,6 +3835,14 @@
    [
     "O7",
     "N10"
+   ],
+   [
+    "N1.9",
+    "N1"
+   ],
+   [
+    "N1.9",
+    "X2"
    ],
    [
     "N1.1",
@@ -4882,6 +4918,14 @@
    ],
    [
     "A11.21",
+    "A11.7"
+   ],
+   [
+    "A11.23",
+    "T2.5"
+   ],
+   [
+    "A11.23",
     "A11.7"
    ],
    [
@@ -6545,6 +6589,14 @@
     "B11"
    ],
    [
+    "T2.5",
+    "T1.1"
+   ],
+   [
+    "T2.5",
+    "A11.7"
+   ],
+   [
     "A19",
     "X1.6"
    ],
@@ -7209,6 +7261,12 @@
     "whose_state_is": "nothing"
    },
    {
+    "line": "T1.2",
+    "state": "partial",
+    "waits_for": "P4",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "T2.1",
     "state": "partial",
     "waits_for": "T4",
@@ -7373,6 +7431,12 @@
    {
     "line": "C7.1",
     "state": "nightly",
+    "waits_for": "X3.2",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "C7.3",
+    "state": "partial",
     "waits_for": "X3.2",
     "whose_state_is": "nothing"
    },
@@ -8041,6 +8105,18 @@
     "state": "partial",
     "waits_for": "A11.21",
     "whose_state_is": "nothing"
+   },
+   {
+    "line": "T2.5",
+    "state": "partial",
+    "waits_for": "A11.23",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "A11.7",
+    "state": "partial",
+    "waits_for": "A11.23",
+    "whose_state_is": "paper"
    },
    {
     "line": "P9",
@@ -9211,6 +9287,22 @@
     "T2"
    ],
    [
+    "T1.2",
+    "T8"
+   ],
+   [
+    "T1.2",
+    "T1.1"
+   ],
+   [
+    "T1.3",
+    "O5.4"
+   ],
+   [
+    "T1.3",
+    "T1.1"
+   ],
+   [
     "M6",
     "C4"
    ],
@@ -9233,6 +9325,18 @@
    [
     "C7.1",
     "O14.19"
+   ],
+   [
+    "C7.3",
+    "C7.1"
+   ],
+   [
+    "N1.9",
+    "N1"
+   ],
+   [
+    "N1.9",
+    "X2"
    ],
    [
     "N1.1",
@@ -9743,6 +9847,14 @@
     "L12.4"
    ],
    [
+    "T2.5",
+    "T1.1"
+   ],
+   [
+    "T2.5",
+    "A11.7"
+   ],
+   [
     "A19.1",
     "A19"
    ],
@@ -9785,6 +9897,118 @@
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.why_learners_stop_coming_to_dance_classes",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.what_learners_say_helped_them_learn_to_dance",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.what_learners_find_hard_in_a_dance_class",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N.hole.J54",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N.hole.J56",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N.hole.J55",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "O5.4",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T2.5",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.mentoring",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T.topic.online_dance_learning",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "A11.23",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "N1.9",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "C7.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T1.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T1.2",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-23",
+   "id": "T1.1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
   {
    "day": "2026-12-23",
    "id": "N.hole.J53",
@@ -11072,118 +11296,6 @@
    "how": "new",
    "to": "paper",
    "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "X1.9",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "X1.8",
-   "how": "new",
-   "to": "partial",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "X1.7",
-   "how": "new",
-   "to": "paper",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "A11.7",
-   "how": "better",
-   "from": "unknown",
-   "to": "paper"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "X1.6",
-   "how": "better",
-   "from": "nothing",
-   "to": "paper"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "X1.5",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "X1.2",
-   "how": "better",
-   "from": "paper",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "N.open.49",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "N.hole.J32",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "N.stage.witness",
-   "how": "new",
-   "to": "partial",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "T2.4",
-   "how": "new",
-   "to": "paper",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "T23",
-   "how": "new",
-   "to": "partial",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "T22",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "A18",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "A11.5",
-   "how": "changed",
-   "from": "unknown",
-   "to": "nothing"
-  },
-  {
-   "day": "2026-12-17",
-   "id": "A7.1",
-   "how": "new",
-   "to": "paper",
-   "by": "a session"
   }
  ],
  "forecasts": [
@@ -11301,7 +11413,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 792,
+  "never_gone_over_by_a_session": 796,
   "still_one_line": [
    "L1.1.1",
    "L1.1.2",
@@ -11350,6 +11462,8 @@
    "P11",
    "P13",
    "T1.1",
+   "T1.2",
+   "T1.3",
    "T5",
    "T11",
    "T13",
@@ -11405,6 +11519,7 @@
    "X10.3",
    "C3.m1",
    "C7.2",
+   "C7.3",
    "C8",
    "C9",
    "C10.m2",
@@ -11417,6 +11532,7 @@
    "O8",
    "O9",
    "O10",
+   "N1.9",
    "N9",
    "N10.1",
    "F1.1",
@@ -11488,6 +11604,7 @@
    "A11.18",
    "A11.21",
    "A11.22",
+   "A11.23",
    "M.go.1",
    "M.go.2",
    "M.go.3",
@@ -11647,6 +11764,7 @@
    "T2.2",
    "T2.3",
    "T2.4",
+   "T2.5",
    "A19.1",
    "A19.2",
    "A19.3",
@@ -11797,7 +11915,6 @@
   "tied_to_nothing": [
    "P4.2",
    "P4.4",
-   "T1.1",
    "B3.m1",
    "B3.m2",
    "D5.2",
@@ -11886,7 +12003,6 @@
    "N11.2",
    "O14.23",
    "O14.24",
-   "O5.4",
    "X1.6.2",
    "A20.1",
    "X1.13.1"
@@ -15138,7 +15254,8 @@
    "state": "partial",
    "not_understood": [
     "22 December (J50, J52): 'crowd wisdom' was built on learners' comments taken through the video service's interface: a lesson came in when learners praised it, teachers were put in order by praise, and a model wrote from the comments what learners find hard. The service's rules for developers (read again that morning: III.E.4.d, III.E.4.h, III.E.2) let data of the interface be kept thirty days, let nothing new be derived from it, and do not let what belongs to different owners be combined. No comment is asked for from this day, in any of the three places that asked. What was derived before still stands in the mentor's research: taking it out removes knowledge that cannot lawfully be gathered again, so it was put to the owner (Q11). What may take its place: what teachers say on film about what learners get wrong (read by the service's own model), published studies, and one day the product's own learners.",
-    "23 December: Q11 came back unanswerable for him and was decided here: nothing derived from comments is removed until its replacement stands (T1.1). Until then that body stays in the mentor's research, is not added to, and is older every day than the thirty days the service's rules allow: the replacement is the next piece of work for the mentor, before anything new."
+    "23 December: Q11 came back unanswerable for him and was decided here: nothing derived from comments is removed until its replacement stands (T1.1). Until then that body stays in the mentor's research, is not added to, and is older every day than the thirty days the service's rules allow: the replacement is the next piece of work for the mentor, before anything new.",
+    "23 December, measured before anything was changed: the default rules barely lean on the comments (38 of 39 stand without them); everything that answers a difficulty leaned on them wholly (0 of 14). The films held the witness the whole time: 437 difficulties named, 579 hard moments."
    ],
    "with": [
     "R10"
@@ -15151,11 +15268,46 @@
    "parent": "T1",
    "domain": "T",
    "text": "The learner's voice without the video service's comments: what teachers say on film, studies, our own learners",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
-    "22 December: the three sources are named and none is built as a replacement. The lesson reader already keeps 'common mistakes' as the teacher says them; the shelf of studies exists; the product has no learners yet. Until the owner answers Q11 the themes written from comments stand in the research, and nothing is added to them."
+    "22 December: the three sources are named and none is built as a replacement. The lesson reader already keeps 'common mistakes' as the teacher says them; the shelf of studies exists; the product has no learners yet. Until the owner answers Q11 the themes written from comments stand in the research, and nothing is added to them.",
+    "23 December: built for what is hard, from the films and (asked, not yet answered) from studies that asked learners. Nothing takes the place of 'what a lesson meant to learners', of 'what made a step fall into place', of the order of teachers, or of 7 answers known from comments alone. Whether a moment marked 'before a hard part' is one was read by eye on a handful. The product's own learners: none yet."
    ],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "examined": "2026-12-23"
+  },
+  {
+   "id": "T1.2",
+   "parent": "T1",
+   "domain": "T",
+   "text": "When it is hard: the difficulty as teachers name it on film, what they do at the hard moment, what they offer; three teachers or more",
+   "state": "partial",
+   "not_understood": [
+    "23 December: the published research carries it from the night of 23 December; that night is not read. A hard moment is what one cheap reader marked as one; no second reader looks at it."
+   ],
+   "with": [
+    "T8",
+    "T1.1",
+    "P4"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
+  },
+  {
+   "id": "T1.3",
+   "parent": "T1",
+   "domain": "T",
+   "text": "What still stands on learners' comments alone is named and counted, so that its removal can be put to the owner exactly",
+   "state": "partial",
+   "not_understood": [
+    "23 December: 7 answers, 15 things a lesson meant, the second line of what to remember about a learner, the third kind of evidence beside 28 practices, the order of 1,027 teachers. The removal is put to him after one night is read (rule 7: at the act, the exact thing in front of him)."
+   ],
+   "with": [
+    "O5.4",
+    "T1.1"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
   },
   {
    "id": "T2",
@@ -16953,14 +17105,15 @@
    "not_understood": [
     "21 December (J44): the ruling is made by a list of words and two small models reading an encyclopedia's article restated. 14 dances are withheld under one entry and taught under a twin; 98 entries filed under 'ritual and sacred' are being built for teaching and 11 are ready, one with a children's game the writer made up. Not mended.",
     "22 December: 'withheld wins among the entries of one dance' is built: one Wikidata item or one name is enough to carry a withholding. The other half is not: no ruling rests on a community's own published words. 108 entries are held only because the catalogue files them under ritual and sacred, 65 because a twin is held, 18 because a keyword marked them and nobody read them. Kathak, Bhangra and Soleá are held this way, and each is taught in open classes in many countries: the rule errs on the careful side and says so in the dance's own file.",
-    "22 December, later: the rule as first made opened nothing by itself and held Capoeira, the Polonaise and Soleá, because the catalogue files them under ritual and sacred: one word the writer picked from eight. Corrected the same day: the filing is a mark to be read, and the two readers that read keyword-marked profiles end the hold when both find, each quoting the profile, that the dance is danced in public and nothing restricts it. 41 entries had been read as open already; 86 wait, forty a night. The dance's own mark is opened by no reading: Kathak stays held on its writer's word."
+    "22 December, later: the rule as first made opened nothing by itself and held Capoeira, the Polonaise and Soleá, because the catalogue files them under ritual and sacred: one word the writer picked from eight. Corrected the same day: the filing is a mark to be read, and the two readers that read keyword-marked profiles end the hold when both find, each quoting the profile, that the dance is danced in public and nothing restricts it. 41 entries had been read as open already; 86 wait, forty a night. The dance's own mark is opened by no reading: Kathak stays held on its writer's word.",
+    "23 December, the profiles read and the result read by name: 100 entries filed under ritual and sacred are read as open and taught, 9 stay held by the filing. For 16 of the 100 the reading rests on the profile's silence, and the two readers do not treat silence alike (J44). The reading knows only what the profile says."
    ],
    "with": [
     "X3.2",
     "O14.19"
    ],
    "added": "2026-12-21",
-   "examined": "2026-12-22"
+   "examined": "2026-12-23"
   },
   {
    "id": "C7.2",
@@ -16972,6 +17125,22 @@
     "22 December: 191 entries are held for a reason that is not their own (family, twin, unread) and only a person's verdict opens them; nobody is asked (the owner, 2 December: automation only). Words a community published do exist for some: a nomination to the UNESCO lists is written with the community and says who may take part and what custom limits access; 46 entries carry such a reference. Nothing reads them for this. A lesson published by a teacher of the tradition is also a community's word that the dance is taught in the open, and the machine does not know who a teacher is."
    ],
    "added": "2026-12-22"
+  },
+  {
+   "id": "C7.3",
+   "parent": "C7",
+   "domain": "C",
+   "text": "No page calls sacred a dance it teaches: a dance filed under ritual and sacred and read as open shows no family in the open files",
+   "state": "partial",
+   "not_understood": [
+    "23 December (J54): found by opening the Polonaise's page as a visitor. The filing itself is still wrong for such dances: eight families have no place for a martial game or a dance of war. 100 entries show no family; a second filing by the writer is not built."
+   ],
+   "with": [
+    "C7.1",
+    "X3.2"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
   },
   {
    "id": "C8",
@@ -17208,6 +17377,22 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-21"
+  },
+  {
+   "id": "N1.9",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The night's first step reaches no network: a test that would is refused there and named, and the step fails on the name",
+   "state": "partial",
+   "not_understood": [
+    "23 December (J56): built on the day two tests were found reaching an index. Its first night is not read. The old crawler's own connections are outside it. What else differs between this machine and the night's (the clock beyond two zones, keys in its surroundings) is guarded only where somebody thought of it."
+   ],
+   "with": [
+    "N1",
+    "X2"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
   },
   {
    "id": "N1.1",
@@ -21106,7 +21291,7 @@
    "domain": "R",
    "text": "The mentor leads to a next dance that is ready",
    "state": "partial",
-   "figure": "178 of 223 dances on the starting line; 786 of 1099 that may be taught",
+   "figure": "176 of 223 dances on the starting line; 779 of 1099 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -21119,7 +21304,7 @@
    "domain": "R",
    "text": "The mentor has ten small things to put before a person without being asked",
    "state": "partial",
-   "figure": "215 of 223 dances on the starting line; 790 of 1099 that may be taught",
+   "figure": "215 of 223 dances on the starting line; 780 of 1099 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -23010,10 +23195,11 @@
     "17 December: the open index of scholarship is asked for every dance that is read for a second witness (X1.6). Abstracts only; the works themselves, and theses in other languages, are read by nothing.",
     "17 December, 16:50, after his yes: four indexes of scholarship are asked one question a dance (pipeline/witness.py). Three ask for no key: the directory of open-access journals (tried by hand: five articles on one dance of Sumatra, with abstracts in Indonesian and English), the open archive of French research (not tried: the session's reader is declined there), the index of research on education (tried: one paper for a Cajun dance). The largest answers the night's machines only with a key; the window to make one was opened for him that day.",
     "Run 134, read by eye: not one sentence of the 45 works was offered for a statement of a profile. The ten works the directory of open journals holds on one dance are about what is done with the dance (a programme of it for older people and what it did to mood and balance, a sensor that detects its steps, the personalities of people who dance it, teacher training); none says where or when it began. The largest index, with the journals of dance history and ethnology, was not asked: it has no key yet.",
-    "19 December, read by eye in the titles of two nights: most of the 117 works from the archive of French research were French works that only contained the dance's name. The question had asked for 'dans', the French word for 'in' (J35; corrected that day). Of 342 works read in two nights, two sentences were kept: a second look at whether asking by a dance's name is the right question at all."
+    "19 December, read by eye in the titles of two nights: most of the 117 works from the archive of French research were French works that only contained the dance's name. The question had asked for 'dans', the French word for 'in' (J35; corrected that day). Of 342 works read in two nights, two sentences were kept: a second look at whether asking by a dance's name is the right question at all.",
+    "23 December (J55): the index of education research was read every night by the stage that checks a profile and was never asked about teaching by the mentor's reader of studies, whose subject it holds. The map marked it 'read' and that was true. A place read by one stage and not by the stage whose subject it holds is seen by nothing."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-19"
+   "examined": "2026-12-23"
   },
   {
    "id": "A11.8",
@@ -23206,6 +23392,22 @@
    "added": "2026-12-22"
   },
   {
+   "id": "A11.23",
+   "parent": "A11",
+   "domain": "A",
+   "text": "Every index the night reads is asked by every stage whose subject it holds; the map says what each stage takes from a place",
+   "state": "paper",
+   "not_understood": [
+    "23 December: done for the index of education and the mentor's reader. Not done for the directory of open journals and the French archive; and the map's own check still passes a place that one stage reads."
+   ],
+   "with": [
+    "T2.5",
+    "A11.7"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
+  },
+  {
    "id": "N.stage.bootstrap",
    "parent": "N1",
    "domain": "N",
@@ -23224,7 +23426,7 @@
    "domain": "N",
    "text": "The night's stage: health",
    "state": "nightly",
-   "figure": "last ran 2026-12-22; no error; the night asked 821 questions of all kinds; about 1000 cheap ones are free each day; 9 lessons found wait to be watched",
+   "figure": "last ran 2026-12-22; no error; the night asked 862 questions of all kinds; about 1000 cheap ones are free each day; 9 lessons found wait to be watched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -23315,7 +23517,7 @@
    "domain": "N",
    "text": "The night's stage: teaching",
    "state": "nightly",
-   "figure": "last ran 2026-12-22; no error; of 144 subjects of study, 131 stand on findings found in their sources; of the 32 about the person, 26; 10 have a record on which nothing stood; last night 4 were read and stood and 2 did not stand",
+   "figure": "last ran 2026-12-23; no error; of 147 subjects of study, 135 stand on findings found in their sources; of the 32 about the person, 26; 9 have a record on which nothing stood; last night 4 were read and stood and 2 did not stand",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -23627,7 +23829,7 @@
    "domain": "N",
    "text": "The night's stage: checklist",
    "state": "nightly",
-   "figure": "last ran 2026-12-22; no error",
+   "figure": "last ran 2026-12-23; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -24198,8 +24400,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: online dance learning",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "3 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "topic",
@@ -24588,8 +24790,8 @@
    "parent": "T2",
    "domain": "T",
    "text": "The science of learning movement: mentoring",
-   "state": "nothing",
-   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "state": "partial",
+   "figure": "3 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "topic",
@@ -24771,7 +24973,7 @@
    "domain": "T",
    "text": "The science of learning movement: peer tutoring of movement",
    "state": "partial",
-   "figure": "1 findings with checked quotes; a machine's reading, tested on no learner",
+   "figure": "3 findings with checked quotes; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "topic",
@@ -25239,7 +25441,7 @@
    "domain": "T",
    "text": "The teachers' practice: small pieces, each practised before the next one is added",
    "state": "partial",
-   "figure": "272 lessons, 262 teachers; a machine's reading, tested on no learner",
+   "figure": "283 lessons, 271 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25252,7 +25454,7 @@
    "domain": "T",
    "text": "The teachers' practice: telling learners they can do it and celebrating small wins",
    "state": "partial",
-   "figure": "170 lessons, 178 teachers; a machine's reading, tested on no learner",
+   "figure": "176 lessons, 182 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25265,7 +25467,7 @@
    "domain": "T",
    "text": "The teachers' practice: a reason to come back: the next lesson, a series, a challenge, a daily routine",
    "state": "partial",
-   "figure": "156 lessons, 167 teachers; a machine's reading, tested on no learner",
+   "figure": "161 lessons, 171 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25278,7 +25480,7 @@
    "domain": "T",
    "text": "The teachers' practice: many repetitions, loops and follow-along rounds",
    "state": "partial",
-   "figure": "183 lessons, 178 teachers; a machine's reading, tested on no learner",
+   "figure": "190 lessons, 184 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25291,7 +25493,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is dancing something real within the first minutes",
    "state": "partial",
-   "figure": "154 lessons, 151 teachers; a machine's reading, tested on no learner",
+   "figure": "159 lessons, 155 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25304,7 +25506,7 @@
    "domain": "T",
    "text": "The teachers' practice: counting, or the rhythm spoken or clapped (quick-quick-slow, boom-cha)",
    "state": "partial",
-   "figure": "113 lessons, 118 teachers; a machine's reading, tested on no learner",
+   "figure": "116 lessons, 120 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25317,7 +25519,7 @@
    "domain": "T",
    "text": "The teachers' practice: feet first, then arms, styling, turns or a partner on top",
    "state": "partial",
-   "figure": "132 lessons, 129 teachers; a machine's reading, tested on no learner",
+   "figure": "136 lessons, 131 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25330,7 +25532,7 @@
    "domain": "T",
    "text": "The teachers' practice: practice with the music early and often",
    "state": "partial",
-   "figure": "80 lessons, 82 teachers; a machine's reading, tested on no learner",
+   "figure": "81 lessons, 83 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25343,7 +25545,7 @@
    "domain": "T",
    "text": "The teachers' practice: the common mistake is named and its fix is shown",
    "state": "partial",
-   "figure": "88 lessons, 87 teachers; a machine's reading, tested on no learner",
+   "figure": "93 lessons, 92 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25356,7 +25558,7 @@
    "domain": "T",
    "text": "The teachers' practice: a harder version, styling or speed for those who are ready",
    "state": "partial",
-   "figure": "84 lessons, 85 teachers; a machine's reading, tested on no learner",
+   "figure": "90 lessons, 91 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25369,7 +25571,7 @@
    "domain": "T",
    "text": "The teachers' practice: slow first, then faster, then full speed",
    "state": "partial",
-   "figure": "61 lessons, 59 teachers; a machine's reading, tested on no learner",
+   "figure": "63 lessons, 61 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25382,7 +25584,7 @@
    "domain": "T",
    "text": "The teachers' practice: mistakes are expected; the teacher makes light of them or shows their own",
    "state": "partial",
-   "figure": "61 lessons, 62 teachers; a machine's reading, tested on no learner",
+   "figure": "63 lessons, 63 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25395,7 +25597,7 @@
    "domain": "T",
    "text": "The teachers' practice: the feeling, bounce, weight and musicality before precision",
    "state": "partial",
-   "figure": "49 lessons, 55 teachers; a machine's reading, tested on no learner",
+   "figure": "50 lessons, 56 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25460,7 +25662,7 @@
    "domain": "T",
    "text": "The teachers' practice: a recap, homework or a practice routine to take away",
    "state": "partial",
-   "figure": "30 lessons, 33 teachers; a machine's reading, tested on no learner",
+   "figure": "32 lessons, 35 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25473,7 +25675,7 @@
    "domain": "T",
    "text": "The teachers' practice: an image or comparison instead of anatomy (\"paint the floor with your toe\")",
    "state": "partial",
-   "figure": "21 lessons, 24 teachers; a machine's reading, tested on no learner",
+   "figure": "22 lessons, 25 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25512,7 +25714,7 @@
    "domain": "T",
    "text": "The teachers' practice: the whole step or phrase shown once at speed before it is broken down",
    "state": "partial",
-   "figure": "22 lessons, 22 teachers; a machine's reading, tested on no learner",
+   "figure": "23 lessons, 23 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25525,7 +25727,7 @@
    "domain": "T",
    "text": "The teachers' practice: why this movement: the intention, the story or the history that makes a dancer move this way, given with its shape",
    "state": "partial",
-   "figure": "9 lessons, 24 teachers; a machine's reading, tested on no learner",
+   "figure": "10 lessons, 25 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25538,7 +25740,7 @@
    "domain": "T",
    "text": "The teachers' practice: the teacher says out loud what the learner may be feeling (awkward, lost, frustrated) and answers it",
    "state": "partial",
-   "figure": "154 lessons, 165 teachers; a machine's reading, tested on no learner",
+   "figure": "158 lessons, 168 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25551,7 +25753,7 @@
    "domain": "T",
    "text": "The teachers' practice: anyone can dance: any body, any age, no talent needed",
    "state": "partial",
-   "figure": "74 lessons, 82 teachers; a machine's reading, tested on no learner",
+   "figure": "75 lessons, 82 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25564,7 +25766,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is asked to notice: how did that feel, where is your weight, what changed",
    "state": "partial",
-   "figure": "47 lessons, 54 teachers; a machine's reading, tested on no learner",
+   "figure": "48 lessons, 55 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25590,7 +25792,7 @@
    "domain": "T",
    "text": "The teachers' practice: an easier version is offered when the step is hard",
    "state": "partial",
-   "figure": "34 lessons, 35 teachers; a machine's reading, tested on no learner",
+   "figure": "37 lessons, 38 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25616,7 +25818,7 @@
    "domain": "T",
    "text": "The teachers' practice: the learner is treated as a dancer already: \"you are dancing\", \"your style\"",
    "state": "partial",
-   "figure": "15 lessons, 19 teachers; a machine's reading, tested on no learner",
+   "figure": "17 lessons, 21 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25629,7 +25831,7 @@
    "domain": "T",
    "text": "The teachers' practice: the road ahead: what this leads to, how long it honestly takes, patience",
    "state": "partial",
-   "figure": "17 lessons, 22 teachers; a machine's reading, tested on no learner",
+   "figure": "18 lessons, 23 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25642,7 +25844,7 @@
    "domain": "T",
    "text": "The teachers' practice: improvise, vary, make it yours",
    "state": "partial",
-   "figure": "14 lessons, 20 teachers; a machine's reading, tested on no learner",
+   "figure": "15 lessons, 21 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -25785,7 +25987,7 @@
    "domain": "T",
    "text": "The teachers' practice: what the body does just before the move is shown and practised alone: the shift of weight, the bend, the breath or the accent that prepares it",
    "state": "partial",
-   "figure": "7 lessons, 7 teachers; a machine's reading, tested on no learner",
+   "figure": "9 lessons, 9 teachers; a machine's reading, tested on no learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "practice",
@@ -29955,7 +30157,7 @@
    "domain": "N",
    "text": "The night's stage: choices",
    "state": "partial",
-   "figure": "last ran 2026-12-23; no error; it gave little for what it spent: of 64 choices a mentor can put before a person, 55 have a ready dance with a moment of a lesson to show, 55 one in which the dance is danced, and 9 have nothing to show; 60 of 165 places have a ready dance; of 223 ready dances 94 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (3 of 5 subjects of study read)",
+   "figure": "last ran 2026-12-23; no error; it gave little for what it spent: of 64 choices a mentor can put before a person, 54 have a ready dance with a moment of a lesson to show, 54 one in which the dance is danced, and 10 have nothing to show; 60 of 165 places have a ready dance; of 223 ready dances 94 hold the dance danced; the mentor can move, sing and play nothing itself; no moment was looked at for whether it shows the thing chosen; which choice is shown first is not known (3 of 5 subjects of study read)",
    "added": "2026-12-16",
    "bound": {
     "kind": "stage",
@@ -31086,6 +31288,22 @@
    "examined": "2026-12-17"
   },
   {
+   "id": "T2.5",
+   "parent": "T2",
+   "domain": "T",
+   "text": "The reader of studies asks the index that holds its subject: teaching and the learner's side are asked of the index of education research",
+   "state": "partial",
+   "not_understood": [
+    "23 December: its first night is not read. Whether a peer-reviewed abstract says what learners said, or only that they were asked, is not known. The directory of open journals and the French archive are still asked nothing about teaching (J55)."
+   ],
+   "with": [
+    "T1.1",
+    "A11.7"
+   ],
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
+  },
+  {
    "id": "N.stage.witness",
    "parent": "N1",
    "domain": "N",
@@ -31700,11 +31918,13 @@
    "parent": "O5",
    "domain": "O",
    "text": "A decision the owner cannot weigh is decided from his briefs and told to him; his yes is asked only where his rules ask it, at the act",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
-    "23 December (J53): written the morning after it was broken. Which decisions are his is now said in rule 7: a permanent deletion, money, an account, a message in his name. Everything else that asks for knowledge he does not have (a platform's rules, the law, how dancing is taught, what is missing) is decided from what he has said and told to him in two lines. Kept so far in one case, Q11."
+    "23 December (J53): written the morning after it was broken. Which decisions are his is now said in rule 7: a permanent deletion, money, an account, a message in his name. Everything else that asks for knowledge he does not have (a platform's rules, the law, how dancing is taught, what is missing) is decided from what he has said and told to him in two lines. Kept so far in one case, Q11.",
+    "23 December, the first day under the rule: three decisions he could not weigh were made from his briefs and told, not asked (what replaces the learner's voice; which index holds studies of teaching; what a page shows for a dance filed as sacred and taught). Whether the telling was short enough for him to take in is his to say."
    ],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "examined": "2026-12-23"
   },
   {
    "id": "X15.23",
@@ -32346,6 +32566,45 @@
    }
   },
   {
+   "id": "N.hole.J55",
+   "parent": "X1",
+   "domain": "X",
+   "text": "The reader of studies never asked the index that holds how dancing is taught.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J55)",
+   "added": "2026-12-23",
+   "bound": {
+    "kind": "hole",
+    "ref": "J55"
+   }
+  },
+  {
+   "id": "N.hole.J56",
+   "parent": "X1",
+   "domain": "X",
+   "text": "Two tests reached the network, passed here, and could have stopped the night.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J56)",
+   "added": "2026-12-23",
+   "bound": {
+    "kind": "hole",
+    "ref": "J56"
+   }
+  },
+  {
+   "id": "N.hole.J54",
+   "parent": "X1",
+   "domain": "X",
+   "text": "The page called sacred a dance it taught.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J54)",
+   "added": "2026-12-23",
+   "bound": {
+    "kind": "hole",
+    "ref": "J54"
+   }
+  },
+  {
    "id": "X1.13",
    "parent": "X1",
    "domain": "X",
@@ -32569,6 +32828,45 @@
    "bound": {
     "kind": "ledger",
     "ref": "open 57"
+   }
+  },
+  {
+   "id": "T.topic.what_learners_find_hard_in_a_dance_class",
+   "parent": "T2",
+   "domain": "T",
+   "text": "The science of learning movement: what learners find hard in a dance class",
+   "state": "nothing",
+   "figure": "0 findings with checked quotes; a machine's reading, tested on no learner",
+   "added": "2026-12-23",
+   "bound": {
+    "kind": "topic",
+    "ref": "what_learners_find_hard_in_a_dance_class"
+   }
+  },
+  {
+   "id": "T.topic.what_learners_say_helped_them_learn_to_dance",
+   "parent": "T2",
+   "domain": "T",
+   "text": "The science of learning movement: what learners say helped them learn to dance",
+   "state": "partial",
+   "figure": "2 findings with checked quotes; a machine's reading, tested on no learner",
+   "added": "2026-12-23",
+   "bound": {
+    "kind": "topic",
+    "ref": "what_learners_say_helped_them_learn_to_dance"
+   }
+  },
+  {
+   "id": "T.topic.why_learners_stop_coming_to_dance_classes",
+   "parent": "T2",
+   "domain": "T",
+   "text": "The science of learning movement: why learners stop coming to dance classes",
+   "state": "partial",
+   "figure": "1 findings with checked quotes; a machine's reading, tested on no learner",
+   "added": "2026-12-23",
+   "bound": {
+    "kind": "topic",
+    "ref": "why_learners_stop_coming_to_dance_classes"
    }
   },
   {
