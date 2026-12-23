@@ -441,7 +441,10 @@ class TeachingResearchTests(Project):
         self.assertEqual((first["tag"], first["evidence_kinds"], first["teachers"], first["families"], first["learner_voice"]["clicked"]), ("mirror_view", 3, 3, 1, 18))
         # the DNA is only what two or more kinds of evidence agree on; the adjustment table starts from what learners find hard
         self.assertEqual([(d["theme"], d["tag"]) for d in s["dna"]], [("See it", "mirror_view")])
-        self.assertEqual((s["adjustments"][0]["tag"], s["adjustments"][0]["comments"], s["adjustments"][0]["learners_say"]), ("tempo_ramp", 12, ["the turn is too fast"]))
+        # 23 December 2026: an answer to a difficulty stands first on what the films show (three teachers name a difficulty when they offer an
+        # easier way), then on what learners wrote under lessons until 21 December
+        self.assertEqual([(a["tag"], a["teachers"], a["comments"], a["stands_on"]) for a in s["adjustments"]], [("regression", 3, 0, ["film"]), ("tempo_ramp", 0, 12, ["comments"])])
+        self.assertEqual((s["adjustments"][0]["teachers_name"], s["adjustments"][1]["learners_say"]), (["the turn feels too fast"], ["the turn is too fast"]))
         self.assertEqual(set(t for _, tags in teaching.THEMES for t in tags), set(teaching.PRACTICES))
         # two teachers show the practice in a lesson, one says it in a talk
         self.assertEqual((first["show_it"], first["say_it"], first["lessons"], first["talks"], s["counts"]["talks_studied"]), (2, 1, 2, 1, 1))
@@ -955,7 +958,7 @@ class TeachingResearchTests(Project):
         # are read from an encyclopedia page alone and ask no index; here they stand already, so that every subject due needs an index.)
         jsave("tutorial_results.json", LESSONS)
         jsave("pedagogy/research_state.json", {"paper_first": len(teaching.FIRST_QUERIES), "paper_search": 5})
-        of_no_index = sorted(i[0] for i in teaching.SCIENCE if not i[2] and i[0] not in teaching.ARXIV)
+        of_no_index = sorted(i[0] for i in teaching.SCIENCE if not i[2] and i[0] not in teaching.ARXIV and i[0] not in teaching.ERIC)
         for key in of_no_index:
             jsave("pedagogy/science/%s.json" % key, {"key": key, "status": "ok", "written_at": common.now_iso(), "question": teaching.QUESTION})
         model, asked_of_the_index = Model(note=dict(NOTE, tags=["imagery"])), []
@@ -965,17 +968,18 @@ class TeachingResearchTests(Project):
             asked_of_the_index.append(q)
             raise down
         with patch.object(teaching, "LLM", return_value=model), patch.object(teaching, "ytdlp_search", return_value=[]), patch.object(teaching, "europe_pmc", side_effect=away), \
-                patch.object(teaching, "arxiv", side_effect=TimeoutError()) as second, patch("pipeline.sources.wiki_page", return_value=page) as pages, patch.object(common, "log"), patch.object(common, "warn"), \
-                patch.object(teaching, "warn"):
+                patch.object(teaching, "arxiv", side_effect=TimeoutError()) as second, patch.object(teaching, "eric", side_effect=TimeoutError()) as third, \
+                patch("pipeline.sources.wiki_page", return_value=page) as pages, patch.object(common, "log"), patch.object(common, "warn"), patch.object(teaching, "warn"):
             rec = teaching.run(budget=0, science=None)
         c = rec["counters"]
-        # found away once each: the first index by the open search, the second by the first subject that asked it. Neither is asked again for
-        # every subject of the night, and no encyclopedia page is fetched for a subject that is left
-        self.assertEqual((len(asked_of_the_index), second.call_count, pages.call_count, len(of_no_index)), (1, 1, 1, 15))
+        # found away once each: the first index by the open search, the second and the third (23 December 2026, the index of education) by the
+        # first subject that asked them. None is asked again for every subject of the night, and no encyclopedia page is fetched for a subject that is
+        # left: the two pages are those of the two subjects that found an index away
+        self.assertEqual((len(asked_of_the_index), second.call_count, third.call_count, pages.call_count, len(of_no_index)), (1, 1, 1, 2, 15))
         self.assertEqual((rec["errors"], c.get("science_left_for_a_night_the_index_answers"), c.get("open_paper_search_not_answered"), c.get("science_thin"), c.get("science_no_sources"), model.asked),
                          ([], len(teaching.SCIENCE) - 15, 1, None, None, []))            # every subject due is taken in order; none could be read
         self.assertEqual((sorted(f[:-5] for f in os.listdir("pedagogy/science")), jload("pedagogy/research_state.json")["paper_search"]), (of_no_index, 5))
-        self.assertTrue(any("did not answer tonight (Europe PMC" in n and "subjects left unread" in n for n in rec["notes"]))
+        self.assertTrue(any("did not answer tonight (ERIC, Europe PMC" in n and "subjects left unread" in n for n in rec["notes"]))
 
     def test_a_subject_left_for_an_index_that_is_away_does_not_stand_in_the_way_of_the_next(self):
         # 17 December 2026 (atlas_daily 129): the first index had been away since the evening before. The six subjects due were five that only it holds and one

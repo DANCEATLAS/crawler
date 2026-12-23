@@ -261,6 +261,33 @@ class TheDoor(unittest.TestCase):
         self.assertIn("newcomer", out["error"])
         self.assertTrue(os.path.exists(os.path.join(self.root, "public", "catalog", "index.json")))     # everything was written; the run is marked failed
 
+    def test_a_dance_that_is_taught_is_not_shown_under_ritual_and_sacred(self):
+        # 23 December 2026: the page prints the family "ritual and sacred" as the one word "sacred", and showed it on the Polonaise, Capoeira
+        # and Sega, which the same page taught. A dance filed there and read as open carries read_open and no family in the open files.
+        s = self.styles()
+        for slug in ("salsa", "salsa-cuba"):
+            s[slug].update(family="ritual-sacred", read_open=True)
+        s["holy"]["family"] = "ritual-sacred"                # withheld: it keeps the family it is filed under
+        s["newcomer"]["family"] = "folk-circle"              # another family is not touched
+        library(self.root, s)
+        out = door.run(self.root, DAY)
+        self.assertNotIn("error", out)
+        index, card = read(self.root, "index.json"), read(self.root, "d/salsa.json")["card"]
+        self.assertEqual(("family" in index["dances"]["salsa"], "family" in card, card["read_open"]), (False, False, True))
+        self.assertEqual((index["dances"]["holy"]["family"], read(self.root, "d/holy.json")["card"]["family"], index["dances"]["newcomer"]["family"]), ("ritual-sacred", "ritual-sacred", "folk-circle"))
+        self.assertEqual((index["families"]["ritual-sacred"]["dances"], index["no_family"]), (1, 2))          # the list of families counts what is shown
+        self.assertEqual((out["counters"]["taught_and_shown_as_sacred"], out["counters"]["read_as_open_and_family_not_shown"]), (0, 2))
+        self.assertEqual((door.shown_family({"family": "ritual-sacred"}), door.shown_family({"family": "ritual-sacred", "read_open": True}), door.shown_family({"family": "folk-circle", "read_open": True})),
+                         ("ritual-sacred", None, "folk-circle"))
+
+    def test_a_taught_dance_shown_as_sacred_fails_the_night(self):
+        s = self.styles()
+        s["newcomer"]["family"] = "ritual-sacred"            # filed there, not held and not read: a slip in a stage before the door
+        library(self.root, s)
+        out = door.run(self.root, DAY)
+        self.assertEqual(out["counters"]["taught_and_shown_as_sacred"], 1)
+        self.assertIn("a dance that is taught is shown under the family ritual and sacred", out["error"])
+
     def test_a_person_who_read_an_entry_as_open_is_not_a_fault(self):
         s = self.styles()
         s["salsa"][HELD] = {"why": "own"}

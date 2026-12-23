@@ -38,7 +38,7 @@ RENAMED = {"how_is_danced": "how_it_is_danced"}                    # a key the w
 NOTE = "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json."
 RULES = [
     "Everything here was gathered and written by a machine from public sources and checked against them: quotes, links, timestamps. It has not been reviewed by a person, cleared for rights or tested on learners. Say so when you use it.",
-    "A dance with teaching_withheld is sacred or restricted, or is held back until that has been read: the field says which (its own mark, an entry of the same dance that is withheld, a filing under ritual and sacred or a keyword mark that has not been read as open yet). Tell its story with care. Never teach it, and never rebuild its steps from other sources. One dance has one ruling: when one entry of it is withheld, all are.",
+    "A dance with teaching_withheld is sacred or restricted, or is held back until that has been read: the field says which (its own mark, an entry of the same dance that is withheld, a filing under ritual and sacred or a keyword mark that has not been read as open yet). Tell its story with care. Never teach it, and never rebuild its steps from other sources. One dance has one ruling: when one entry of it is withheld, all are. A dance the catalogue filed under ritual and sacred whose profile two readers read as danced in public and unrestricted carries read_open and is taught; its family is not shown, because a dance that is taught is not called sacred here.",
     "An entry with same_as repeats a dance the list already holds under another entry: read the entry it names, and count the dance once (index.json, counted_once).",
     "Never invent steps, counts, origins, credits or rankings. What is missing is missing: readiness.missing names it.",
     "What a machine saw in a video is a candidate, not a verified fact (verification: model_candidate). A performance never supplies counts.",
@@ -193,9 +193,21 @@ def show(rec):
                   "seen": _full({"from_s": w.get("start_s"), "to_s": w.get("end_s"), "checked_by_a_person": bool(w.get("human_verified"))})})
 
 
+def shown_family(style):
+    """The family a visitor is shown. The catalogue files every dance under one of eight families, and the page prints the family
+    "ritual and sacred" as the one word "sacred". A dance filed there whose profile two readers read as danced in public and
+    unrestricted is taught (restriction.py), and a page must not call sacred what it teaches. Seen on 23 December 2026 on the pages of
+    the Polonaise, Capoeira and Sega. Its family is not shown; the filing stays in the working file, as the mark that sent it to be
+    read, and read_open on its card says what the reading found."""
+    fam = style.get("family")
+    return None if (fam == restriction.FAMILY and style.get("read_open")) else fam
+
+
 def light(style, ready, lessons):
     """The few fields a list, a map or a search needs. Same names as dw_app_v1 where the field existed."""
     e = {k: style[k] for k in LIGHT if style.get(k) not in EMPTY and style.get(k) is not False}
+    if "family" in e and shown_family(style) is None:
+        e.pop("family")
     if e.get("aliases"):
         e["aliases"] = [a for a in e["aliases"] if isinstance(a, str)][:8]
     cs = places(style.get("country"), style.get("country_code"))
@@ -245,6 +257,8 @@ def dance(slug, style, deep, ready, lessons, shows, pack, names=None, same_as=No
     if cs:
         out["countries"] = cs
     card = _full(style)
+    if "family" in card and shown_family(style) is None:
+        card.pop("family")
     # the last gate before the open files (22 December 2026, pipeline/closed.py): nothing counted or copied from comments
     # beside a lesson, no score on a film, no telephone number or address for mail in a title, whatever the build left
     if isinstance(card.get("tutorials"), list):
@@ -420,11 +434,15 @@ def mentor_brief(system):
         "what_this_is": "How to teach anyone to dance, as far as the nightly study has come. Use 'default' as the way to teach, 'moments' at the points that decide "
                         "whether a learner stays, 'when_it_is_hard' and 'when_a_feeling_shows' to answer the person, and 'remember' over time. It is evidence, "
                         "not a verdict: watched and read by a machine, not checked by a person, not tested on learners. The whole study with its proof is in bdf_teaching_system.json.",
-        "stands_on": _full({k: c.get(k) for k in ("teachers_studied", "lessons_studied_for_method", "comments_read", "science_findings_checked", "practices_with_two_or_more_kinds", "practices_total")}),
+        "stands_on": _full({k: c.get(k) for k in ("teachers_studied", "lessons_studied_for_method", "comments_read", "science_findings_checked", "practices_with_two_or_more_kinds", "practices_total",
+                                                  "default_rules_standing_without_comments", "answers_standing_on_film", "answers_standing_on_comments_alone")}),
         "default": [_full({"theme": r.get("theme"), "do": r.get("do"), "kinds_of_evidence": r.get("evidence_kinds")}) for r in system["dna"] if isinstance(r, dict) and r.get("do")],
         "moments": [_full({"moment": m.get("moment"), "title": m.get("title"), "seen": m.get("seen"), "teachers_do": words(m.get("examples"), "says", 3)})
                     for m in mentor.get("moments") or [] if isinstance(m, dict)],
-        "when_it_is_hard": [_full({"about": a.get("tag"), "learners_say": [str(x) for x in (a.get("learners_say") or [])[:2]],
+        # 23 December 2026: a difficulty is first what the films show (how many teachers meet it there, and the difficulty as they name it);
+        # learners_say is what learners wrote under lessons until 21 December, and nothing is added to it
+        "when_it_is_hard": [_full({"about": a.get("tag"), "teachers_on_film": a.get("teachers"), "teachers_name": [str(x) for x in (a.get("teachers_name") or [])[:2]],
+                                   "learners_say": [str(x) for x in (a.get("learners_say") or [])[:2]],
                                    "teachers_offer": words(a.get("teachers_offer"), "adjustment", 3), "research_adds": [str(x) for x in (a.get("research") or [])[:2]]})
                             for a in system.get("adjustments") or [] if isinstance(a, dict)],
         "when_a_feeling_shows": [_full({"feeling": f.get("feeling"), "seen": f.get("seen"), "teachers_answer": words(f.get("responses"), "response", 2)})
@@ -626,6 +644,8 @@ def run(root=".", today=None):
                                            "wikidata_qid": styles[s].get("wikidata_qid"), "name": styles[s].get("name")} for s, e in index.items()},
                                       freed={s for s in index if restriction.person_says(readings.get(s)) == "open"})
     once = Counter(e["state"] for e in index.values() if not e.get("same_as"))
+    # 23 December 2026: no page calls sacred a dance it teaches. Counted on the list as published.
+    shown_sacred = sorted(s for s, e in index.items() if e.get("family") == restriction.FAMILY and not e.get("is_sacred"))
     _save_index(C("index.json"), {"contract": "da_index_v1", "generated_at": gen, "count": len(index), "states": dict(sorted(states.items())),
                                   "counted_once": {"what_this_is": "The list holds some dances under two or three entries (the same Wikidata item or article with a like name, or one name). "
                                                              "An entry that repeats a dance carries same_as; counted without them, the list holds this many dances.",
@@ -671,12 +691,15 @@ def run(root=".", today=None):
                         "teaching_withheld": sum(1 for e in index.values() if e.get("is_sacred")),
                         "dances_counted_once": len(index) - len(again), "entries_that_repeat_a_dance": len(again), "ready_counted_once": once.get("active_ready", 0),
                         "one_dance_two_rulings": len(seen["one_dance_two_rulings"]), "ritual_and_sacred_not_withheld": len(seen["ritual_and_sacred_not_withheld"]),
+                        "taught_and_shown_as_sacred": len(shown_sacred), "read_as_open_and_family_not_shown": sum(1 for s in index if shown_family(styles[s]) is None and styles[s].get("family")),
                         "titles_with_a_contact": kept["contact"], "rows_with_something_from_comments": kept["learners"], "films_with_a_score": kept["scores"],
                         **{"state_" + k: v for k, v in states.items()}}}
     if seen["one_dance_two_rulings"] or seen["ritual_and_sacred_not_withheld"]:
         # everything is written; the run is marked failed so that it is seen (run "build" before "door": the build writes the ruling on each entry)
         out["error"] = ("the rule about sacred dances does not hold in what was published: one dance with two rulings "
                         + json.dumps(seen["one_dance_two_rulings"][:5]) + "; ritual and sacred, not withheld " + json.dumps(seen["ritual_and_sacred_not_withheld"][:8]))
+    if shown_sacred:
+        out["error"] = (out.get("error", "") + " " if out.get("error") else "") + "a dance that is taught is shown under the family ritual and sacred: " + json.dumps(shown_sacred[:8])
     if kept["contact"] or kept["learners"] or kept["scores"]:
         out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
             f"the open files hold what they must not: {kept['contact']} titles with a telephone number or an address, "
