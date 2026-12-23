@@ -109,9 +109,11 @@ class TheIndexOfEducation(unittest.TestCase):
     def test_a_record_is_read_as_a_paper_with_its_abstract(self):
         with patch.dict("os.environ", {"DA_SELFTEST": ""}), patch.object(teaching, "get_json", return_value=RAW) as asked:
             got = teaching.eric('dance AND (beginners OR novice)')
+        import urllib.parse
         url = asked.call_args[0][0]
         self.assertTrue(url.startswith("https://api.ies.ed.gov/eric/?"))
-        self.assertIn("search=description%3A%28dance+AND+%28beginners+OR+novice%29%29+AND+peerreviewed%3AT", url)     # the abstract is searched, and only peer-reviewed records
+        # the search goes as it is written, and only peer-reviewed records are asked for
+        self.assertEqual(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)["search"], ["(dance AND (beginners OR novice)) AND peerreviewed:T"])
         # a record with a short abstract or with no address is left out; the title is read as text
         self.assertEqual([(p["url"], p["kind"], p["title"], p["authors"], p["year"], p["journal"], p["cited_by"]) for p in got],
                          [("https://eric.ed.gov/?id=EJ1014630", "paper", 'Barriers to "Dance" Training', "Aujla, Imogen J.; Redding, Emma", "2013", "British Journal of Special Education", 0)])
@@ -142,10 +144,11 @@ class TheIndexOfEducation(unittest.TestCase):
         with patch.object(teaching, "eric", return_value=[paper, dict(paper, url="https://eric.ed.gov/?id=EJ2")]), patch.object(teaching, "europe_pmc", return_value=[]), patch.object(teaching, "warn"):
             note = teaching.science_note(item, model)
         self.assertEqual((note["status"], note["read_from"], len(note["findings"]), note["tags"], len(model.asked)), ("ok", ["ERIC"], 2, ["regression", "normalise_mistakes"], 1))
+        self.assertEqual(note["eric_search"], teaching.ERIC[item[0]])                 # the note says which search it was read with
         away = Model(note=found)
         with patch.object(teaching, "eric", side_effect=TimeoutError()), patch.object(teaching, "europe_pmc", return_value=[]), patch.object(teaching, "warn"):
             left = teaching.science_note(item, away)
-        self.assertEqual((left["status"], left["indexes_that_did_not_answer"], left["read_from"], away.asked), ("index_away", ["ERIC"], [], []))
+        self.assertEqual((left["status"], left["indexes_that_did_not_answer"], left["read_from"], "eric_search" in left, away.asked), ("index_away", ["ERIC"], [], False, []))
         # a paper of the open search is not a listed subject and says nothing about indexes
         with patch.object(teaching, "warn"):
             self.assertNotIn("read_from", teaching.science_note(("paper-x", "", "", []), Model(note=found), sources=[paper], topic="t"))
@@ -161,8 +164,30 @@ class TheIndexOfEducation(unittest.TestCase):
         asked = dict(thin, mentoring=dict(thin["mentoring"], read_from=["ERIC", "Europe PMC"]))
         self.assertEqual(teaching.pick_science(asked, len(teaching.SCIENCE), DAY), [])
         # the three subjects of the learner's own side were never read: they come before it
-        fresh = {k: v for k, v in thin.items() if k not in {i[0] for i in teaching.LEARNER_SCIENCE}}
-        self.assertEqual([i[0] for i in teaching.pick_science(fresh, len(teaching.SCIENCE), DAY)], [i[0] for i in teaching.LEARNER_SCIENCE] + ["mentoring"])
+        learner = [i[0] for i in teaching.LEARNER_SCIENCE]
+        fresh = {k: v for k, v in thin.items() if k not in learner}
+        self.assertEqual([i[0] for i in teaching.pick_science(fresh, len(teaching.SCIENCE), DAY)], learner + ["mentoring"])
+
+    def test_a_search_that_was_changed_is_read_again_at_once(self):
+        """The first run against the index (23 December 2026) showed that the three searches of the learner's side brought records that
+        were not about them; a search tried by hand had been counted, not read. A corrected search must not wait a month for its turn."""
+        now, learner = common.now_iso(), [i[0] for i in teaching.LEARNER_SCIENCE]
+        stood = {i[0]: {"key": i[0], "status": "ok", "written_at": now, "question": teaching.QUESTION} for i in teaching.SCIENCE}
+        # as the notes stood after that first run: read from the index, with no word of which search; one of the three even stood
+        first_run = dict(stood, **{k: dict(stood[k], status="thin" if n else "ok", read_from=["ERIC"]) for n, k in enumerate(learner)},
+                         mentoring=dict(stood["mentoring"], read_from=["ERIC", "Europe PMC"]))
+        self.assertEqual([i[0] for i in teaching.pick_science(first_run, len(teaching.SCIENCE), DAY)], learner)        # all three, and not the subject whose search was not changed
+        # read with today's search, each waits its usual time, standing or not
+        read = dict(first_run, **{k: dict(first_run[k], eric_search=teaching.ERIC[k]) for k in learner})
+        self.assertEqual(teaching.pick_science(read, len(teaching.SCIENCE), DAY), [])
+        # and any note read with a search that is no longer the one written is read again, whatever it says
+        older = dict(read, mentoring=dict(read["mentoring"], eric_search="dance AND mentor"))
+        self.assertEqual([i[0] for i in teaching.pick_science(older, len(teaching.SCIENCE), DAY)], ["mentoring"])
+        self.assertEqual((teaching.eric_search_stands("beginners", {"status": "thin"}), teaching.eric_search_stands("mentoring", {"status": "ok"}), teaching.eric_search_stands("mentoring", {"status": "thin"})),
+                         (True, True, False))
+        # every search of the learner's side is held to the index's own descriptor for dance
+        for k in learner:
+            self.assertIn('subject:', teaching.ERIC[k]); self.assertIn('Dance', teaching.ERIC[k])
 
 
 class TheSelfTestReachesNoNetwork(unittest.TestCase):
