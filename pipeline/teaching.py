@@ -1880,7 +1880,18 @@ def run(budget=8, science=None, only=None, looks=None):
                 unread = 0
             prev = notes.get(item[0]) or {}
             if note["status"] != "ok" and prev.get("status") == "ok":   # a failed refresh never replaces a good note
-                rep.inc("science_kept"); continue
+                rep.inc("science_kept")
+                if note.get("eric_search") and note["status"] != "failed" and not eric_search_stands(item[0], prev):
+                    # 23 December 2026 (atlas_daily 153): a note that stood was read again because its search had been changed, the new search
+                    # did not stand, and the note was kept with no word of it: it would have been asked again every night, one question a
+                    # night, for nothing. The note that stood is kept, says what the newer search brought, and waits its usual time.
+                    prev["eric_search"] = note["eric_search"]
+                    prev["newer_search_did_not_stand"] = {"read_at": note["written_at"], "status": note["status"], "said_not_about_it": bool(note.get("said_not_about_it")),
+                                                          "quotes_offered": int(note.get("quotes_offered") or 0), "findings": len(note.get("findings") or []),
+                                                          "sources": [x["url"] for x in note.get("sources") or []]}
+                    jsave(os.path.join(SCIENCE_DIR, item[0] + ".json"), prev)
+                    rep.inc("science_kept_and_its_newer_search_did_not_stand")
+                continue
             jsave(os.path.join(SCIENCE_DIR, item[0] + ".json"), note)
             if note.get("indexes_that_did_not_answer"):     # it stood on the index that answered: read again in a week, with both
                 rep.inc("science_stood_with_an_index_away")
